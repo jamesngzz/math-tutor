@@ -36,4 +36,4 @@ const t = await sb.from('teachers').upsert({ id: userId, email }).select('id').s
 if (t.error) throw t.error;
 const cls = await sb.from('classes').select('id').eq('teacher_id', userId).limit(1);
 if (!cls.data?.length) await sb.from('classes').insert({ teacher_id: userId, name: 'Toán 7', grade: 7 });
-console.log(`Giáo viên: ${email}\nMật khẩu: ${password}\nĐăng nhập ở <web>/chi`);
+console.log(`Giáo viên: ${email}\nMật khẩu: ${password}\nĐăng nhập ở <domain>/chi`);
