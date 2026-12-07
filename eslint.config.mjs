@@ -1,0 +1,23 @@
+import js from '@eslint/js';
+import tseslint from 'typescript-eslint';
+
+export default tseslint.config(
+  {
+    ignores: [
+      'legacy/**',
+      '**/.next/**',
+      '**/node_modules/**',
+      'apps/web/generated/**',
+      'apps/web/legacy-adapters/**',
+      'apps/web/next-env.d.ts',
+      'packages/schemas/src/db.types.ts',
+      'supabase/**',
+    ],
+  },
+  js.configs.recommended,
+  ...tseslint.configs.recommended,
+  {
+    files: ['scripts/**/*.mjs', '**/*.config.{js,mjs,ts}'],
+    languageOptions: { globals: { process: 'readonly', console: 'readonly', URL: 'readonly' } },
+  },
+);

@@ -1,0 +1,54 @@
+// Gộp legacy/toan7/src thành trang học sinh cho Next.js, giống build.py nhưng:
+//  - thay sync.js (P0.5, RPC + token trong URL) bằng apps/web/legacy-adapters/sync-p1.js (API + cookie);
+//  - tách localStorage theo mã em (2 em dùng chung máy không lẫn dữ liệu).
+// Không sửa gì trong legacy/. Kết quả: apps/web/generated/*.ts (không commit, sinh lại khi build).
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const src = (f) => fs.readFileSync(path.join(root, 'legacy/toan7/src', f), 'utf8');
+const adapter = (f) => fs.readFileSync(path.join(root, 'apps/web/legacy-adapters', f), 'utf8');
+
+function mustReplace(s, from, to, label) {
+  if (!s.includes(from))
+    throw new Error(`build-legacy: không tìm thấy "${label}" trong legacy, kiểm tra lại`);
+  return s.replace(from, () => to);
+}
+
+let html = src('src.html');
+for (const [tag, file] of [
+  ['TKBLOCK', 'tk_v1.js'],
+  ['HINHBLOCK', 'hinh_v1.js'],
+  ['GEOBLOCK', 'geo.js'],
+  ['GUIDEBLOCK', 'guide.js'],
+  ['GAMEBLOCK', 'game.js'],
+]) {
+  html = mustReplace(html, `/*${tag}*/`, src(file), tag);
+}
+html = mustReplace(html, '/*SYNCBLOCK*/', adapter('sync-p1.js'), 'SYNCBLOCK');
+html = mustReplace(
+  html,
+  "const KEY=DEMO?'toan7-hk1-demo':'toan7-hk1-v2';",
+  "const KEY=DEMO?'toan7-hk1-demo':'toan7-hk1-v2:'+((window.__STU&&window.__STU.code)||'');",
+  'KEY',
+);
+// Founder (07/12): trang học sinh KHÔNG có lối vào khu "chị". Khu chị chỉ ở URL /chi (đăng nhập).
+// Bản legacy có nút "Chị xem" ngay trang chính, trong đó có +1 lượt quay, làm lại chẩn đoán, xoá dữ liệu:
+// bỏ nút, và vô hiệu hàm teacher() để không còn đường nào gọi tới.
+html = mustReplace(html, '<button class="btn" id="tch">Chị xem</button>', '', 'nút Chị xem');
+html = mustReplace(html, "$('tch').onclick=teacher;", '', 'gắn nút Chị xem');
+html = mustReplace(html, 'function teacher(){', 'function teacher(){return home();', 'function teacher');
+// Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
+html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
+
+const out = path.join(root, 'apps/web/generated');
+fs.mkdirSync(out, { recursive: true });
+const write = (name, s) =>
+  fs.writeFileSync(
+    path.join(out, name),
+    `// Sinh tự động bởi scripts/build-legacy.mjs. Không sửa tay.\nexport default ${JSON.stringify(s)};\n`,
+  );
+write('student-html.ts', html);
+write('chi-html.ts', adapter('chi.html'));
+console.log(`build-legacy: student ${(html.length / 1024).toFixed(0)} KB → apps/web/generated/`);

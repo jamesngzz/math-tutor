@@ -1,0 +1,31 @@
+{
+  "name": "math-tutor",
+  "private": true,
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "build:legacy": "node scripts/build-legacy.mjs",
+    "test": "pnpm -r --if-present test",
+    "e2e": "pnpm --filter web e2e",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "db:start": "supabase start -x studio,imgproxy,edge-runtime,logflare,vector,supavisor,storage-api,inbucket,realtime",
+    "db:reset": "supabase db reset",
+    "db:test": "supabase test db",
+    "db:push": "supabase db push --linked",
+    "db:types": "supabase gen types typescript --local --schema public > packages/schemas/src/db.types.ts",
+    "teacher:create": "node --env-file=apps/web/.env.local scripts/create-teacher.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

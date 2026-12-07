@@ -12,3 +12,7 @@ supabase/.temp/
 supabase/.branches/
 .DS_Store
 legacy/toan7/src/config.json
+apps/web/generated/
+next-env.d.ts
+.vercel/
+backups/

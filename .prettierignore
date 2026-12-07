@@ -1,0 +1,10 @@
+legacy/
+supabase/
+pnpm-lock.yaml
+apps/web/generated/
+apps/web/.next/
+apps/web/legacy-adapters/
+packages/schemas/src/db.types.ts
+docs/
+*.md
+.env.example

@@ -1,0 +1,71 @@
+import { describe, expect, it } from 'vitest';
+import { attemptFromLog, clientTs, parseEvents, StudentCode } from '../src';
+
+const log = {
+  k: 'log',
+  t: 1765100000000,
+  cid: 'abc-1',
+  sid: 'abc',
+  v: 'toan7-2026-12-07c',
+  tab: 0,
+  m: 'diag',
+  d: 'KC',
+  id: 'RT_INT',
+  q: '√64 = ?',
+  a: '32',
+  ok: false,
+  f: true,
+  e: ['HALF'],
+  ms: 7421,
+};
+
+describe('parseEvents', () => {
+  it('nhận sự kiện legacy và giữ nguyên trường lạ', () => {
+    const r = parseEvents([log, { k: 'open', t: 1, cid: 'x', ua: 'UA' }]);
+    expect(r.rejected).toBe(0);
+    expect(r.ok[1]).toMatchObject({ ua: 'UA' });
+  });
+  it('bỏ sự kiện hỏng nhưng vẫn nhận phần còn lại', () => {
+    const r = parseEvents([log, { k: 'DROP TABLE', t: 1, cid: 'y' }, { t: 1 }, null]);
+    expect(r.ok).toHaveLength(1);
+    expect(r.rejected).toBe(3);
+  });
+});
+
+describe('attemptFromLog', () => {
+  it('chuyển event log thành attempt, chấm theo trình duyệt', () => {
+    const a = attemptFromLog(parseEvents([log]).ok[0]!, '2025-12-07T00:00:00.000Z');
+    expect(a).toMatchObject({
+      cid: 'abc-1',
+      mode: 'diag',
+      part: 'KC',
+      item_key: 'RT_INT',
+      response_text: '32',
+      correct: false,
+      client_correct: false,
+      first_try: true,
+      error_codes: ['HALF'],
+      active_ms: 7421,
+      graded_by: 'client',
+      item_ref: { kind: 'legacy', id: 'RT_INT' },
+    });
+  });
+  it('bỏ qua event không phải log', () => {
+    expect(attemptFromLog(parseEvents([{ k: 'open', t: 1, cid: 'o' }]).ok[0]!, null)).toBeNull();
+  });
+});
+
+describe('clientTs', () => {
+  it('bỏ thời điểm lệch quá 7 ngày', () => {
+    const now = Date.UTC(2026, 11, 7);
+    expect(clientTs(now - 1000, now)).not.toBeNull();
+    expect(clientTs(now - 8 * 86400e3, now)).toBeNull();
+  });
+});
+
+describe('StudentCode', () => {
+  it('chỉ nhận mã, không nhận tên có dấu', () => {
+    expect(StudentCode.safeParse('T7-01').success).toBe(true);
+    expect(StudentCode.safeParse('Nguyễn An').success).toBe(false);
+  });
+});

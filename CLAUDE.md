@@ -31,16 +31,21 @@ Web cho học sinh lớp 7 tự dò lỗ hổng kiến thức và tự luyện t
 - Commit nhỏ, đặt tên theo Conventional Commits. Mỗi mốc là một PR, mô tả rõ: làm gì, test gì, còn gì chưa làm.
 - Không tự ý thêm thư viện lớn. Thêm phụ thuộc mới thì ghi lý do trong `docs/ADR/`.
 
-## Lệnh
+## Lệnh (Node 22, pnpm 10)
 ```
 pnpm i            # cài đặt
-pnpm dev          # chạy web (cần `supabase start`)
+pnpm db:start     # Supabase local, cổng 553xx (543xx là của Anh 6, đừng đụng)
+pnpm dev          # chạy web (cần db:start), sinh lại trang legacy trước
 pnpm test         # vitest toàn repo
-pnpm e2e          # playwright
+pnpm e2e          # playwright (cần db:start + db:reset)
 pnpm db:reset     # supabase db reset + seed
 pnpm db:test      # pgTAP
 pnpm typecheck && pnpm lint
 ```
+Triển khai: `docs/DEPLOY.md`. Trạng thái hiện tại và vì sao giao diện học sinh vẫn là legacy: `docs/ADR/001-stack-and-p1a.md`, schema: `docs/ADR/003-schema.md`.
+
+## Trang chị
+Trang học sinh **không có nút hay link nào** dẫn tới khu "chị" (founder chốt 07/12). Trang chị chỉ ở URL `/chi`, đăng nhập Supabase Auth. Khu "Chị xem" của legacy bị gỡ lúc build (`scripts/build-legacy.mjs`).
 
 ## Khi không chắc
 Dừng lại, ghi câu hỏi vào cuối PR hoặc hỏi founder. Đừng đoán nội dung sư phạm (câu hỏi, đáp án, mã lỗi, luật thưởng).
