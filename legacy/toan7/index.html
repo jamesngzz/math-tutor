@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toán 7 · Ôn học kỳ I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool for a 12-year-old working alone at home; calm, encouraging, clear
+   IDEA the teacher's printed worksheet brought to life: teal headings, boxed questions, a calculator-like keypad
+   PICTURE the current question card; in "Tìm x" the equation grows line by line like a notebook solution
+   COLOUR paper white, ink navy, worksheet teal #176b6b, amber for streaks and focus, red only for gaps
+   TYPE Be Vietnam Pro 800 titles, Be Vietnam Pro body
+   LAYOUT one centred column max 760px; phone first; keypad docked under the question; big tap targets */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#0f1716);--card:light-dark(#fff,#16211f);--ink:light-dark(#1b2b3a,#e6eeec);--mut:light-dark(#566670,#a2b2b0);--line:light-dark(#d5dee2,#2a3a38);--teal:light-dark(#176b6b,#5cc0bc);--tealbg:light-dark(#eef6f6,#17302e);--amber:#e8a317;--ok:#2f9e5b;--bad:#cf3b2c}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--teal);color:#fff;padding:14px max(4vw,16px)}
+header .in{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header b{font-size:19px;font-weight:800}
+header .who{font-size:14px;opacity:.9}
+.prog{height:8px;background:rgba(255,255,255,.3);border-radius:9px;overflow:hidden;margin:8px auto 0;max-width:760px}
+.prog i{display:block;height:100%;background:var(--amber);transition:width .3s}
+main{max-width:760px;margin:0 auto;padding:18px max(4vw,16px) 70px}
+h1{font-size:clamp(26px,5vw,34px);line-height:1.1;margin:6px 0 10px;font-weight:800}
+.mut{color:var(--mut)}.small{font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.btn{font:inherit;font-weight:600;min-height:48px;padding:10px 20px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.big{width:100%;font-size:18px;min-height:58px;margin:6px 0;text-align:left;padding:12px 18px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,input:focus-visible,.key:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type=text]{font:inherit;font-size:20px;min-height:50px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(100%,220px)}
+.sec{font-size:13px;font-weight:700;color:var(--teal);letter-spacing:.02em}
+.q{font-size:20px;margin:6px 0 12px}
+.ctx{background:var(--tealbg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0 12px}
+.ctx svg{max-width:100%;height:auto;display:block;margin:4px auto}
+.opts{display:grid;gap:8px}
+.opt{font:inherit;text-align:left;min-height:52px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opt[aria-pressed=true]{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,var(--bg))}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg))}
+.fb{border-radius:12px;padding:12px 14px;margin:12px 0;font-size:16px}
+.fb.ok{background:color-mix(in srgb,var(--ok) 13%,var(--card));border-left:5px solid var(--ok)}
+.fb.no{background:color-mix(in srgb,var(--bad) 10%,var(--card));border-left:5px solid var(--bad)}
+.fb.hint{background:color-mix(in srgb,var(--amber) 14%,var(--card));border-left:5px solid var(--amber)}
+.fb.sol{background:var(--tealbg);border-left:5px solid var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.streak{display:flex;gap:6px;align-items:center}
+.streak i{width:22px;height:22px;border-radius:50%;border:2px solid var(--amber);display:inline-block}
+.streak i.on{background:var(--amber)}
+.skill{display:grid;grid-template-columns:12px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.dot{width:12px;height:12px;border-radius:4px;display:inline-block}
+.st-ok{background:var(--ok)}.st-self{background:var(--amber)}.st-help{background:var(--bad)}.st-unk{background:var(--line)}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;line-height:1.1;margin:0 2px}
+.fr .n{border-bottom:1.3px solid currentColor;padding:0 3px}
+.sq .rad{border-top:1.3px solid currentColor;padding:0 2px}
+.hide{display:none!important}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid var(--line);padding:6px;text-align:center}
+td input[type=text]{width:70px;font-size:18px;min-height:42px;text-align:center}
+.log td,.log th{font-size:13px;text-align:left}
+textarea{width:100%;min-height:90px;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:8px}
+/* keypad */
+.kp{margin-top:8px}
+.kd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:64px;padding:8px 10px;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-size:24px}
+.kd .lab{font-size:20px;font-weight:600}
+.ent{display:inline-flex;align-items:center;gap:2px;min-width:52px;min-height:48px;padding:4px 10px;border-radius:10px;border:2px dashed var(--line);cursor:pointer}
+.ent.on{border:2px solid var(--amber);background:color-mix(in srgb,var(--amber) 10%,var(--bg))}
+.ent .x{font-size:14px;margin-left:6px;color:var(--mut);cursor:pointer;border:0;background:none;padding:4px}
+.box{display:inline-block;min-width:28px;min-height:28px;padding:0 4px;text-align:center;border-radius:4px}
+.box.f{background:color-mix(in srgb,var(--amber) 30%,transparent)}
+.ent .fr{font-size:.85em}
+.or{font-size:16px;color:var(--mut)}
+.mi{font:inherit;font-size:22px;width:4.2em;min-height:44px;text-align:center;border:0;border-bottom:2px solid var(--line);background:transparent;color:var(--ink);outline:none}
+.mi:focus{border-bottom-color:var(--amber)}
+.fin .mi{width:3.4em;font-size:19px;min-height:36px}
+.sym{font-size:24px;font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tools .key{min-height:48px;padding:6px 14px;font-size:16px}
+.thm{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr);gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.thm .ch{display:flex;gap:6px;flex-wrap:wrap}
+.thm .ch .opt{min-height:42px;padding:6px 10px;font-size:15px}
+.proof{background:var(--card);border-left:4px solid var(--bad);padding:8px 12px;margin:8px 0;border-radius:6px}
+@media(max-width:560px){.thm{grid-template-columns:minmax(0,1fr)}}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px;max-width:420px}
+.key{font:inherit;font-size:22px;font-weight:600;min-height:54px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.key.fn{font-size:17px;background:var(--tealbg)}
+.add{margin-top:8px}
+/* solver */
+.eqs{font-size:22px;line-height:1.9;margin:6px 0 10px;padding:8px 12px;border-left:4px solid var(--teal);background:var(--tealbg);border-radius:8px}
+.eqs div{display:block}
+.eqs .why{font-size:14px;color:var(--mut);margin-left:8px}
+.acts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.expr{font-size:26px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:8px 0}
+.expr .op{font:inherit;font-size:26px;min-width:52px;min-height:52px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.expr .op[aria-pressed=true]{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 15%,var(--bg))}
+@media(max-width:560px){body{font-size:16px}.q{font-size:18px}.eqs{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+.dep{display:grid;grid-template-columns:140px 1fr;gap:2px 10px;align-items:center;margin:8px 0}.dep>span:first-child{grid-column:1/-1}.bar{height:10px;background:var(--line,#ddd);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}
+.nb{border-left:3px solid var(--teal);padding:4px 10px;margin:6px 0;font-size:15px}.lv{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--tealbg)}.lv1{background:color-mix(in srgb,var(--amber) 25%,var(--bg))}.lv2{background:color-mix(in srgb,var(--amber) 50%,var(--bg))}.lv3{background:color-mix(in srgb,var(--bad) 30%,var(--bg))}
+.nmrow{gap:6px;font-size:20px}.nmi{width:84px;font-size:20px;text-transform:uppercase;text-align:center}.fin2{flex:1;min-width:150px;font-size:18px;text-transform:uppercase}.frow{border:1px solid var(--line);border-radius:10px;padding:8px;margin:6px 0}.frow select{margin-top:6px;width:100%;font:inherit;padding:6px;border-radius:8px}.btn.sm{min-height:36px;padding:4px 12px}
+.tb{grid-template-columns:1fr 1fr}.tb .opt{min-height:44px;font-size:15px;padding:6px 10px}.ordout{min-height:40px;border:1px dashed var(--line);border-radius:10px;padding:8px;margin:6px 0}.ordl{padding:3px 0}[data-o]:disabled{opacity:.35}
+.gchip{margin-left:auto;margin-right:10px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer;display:flex;gap:10px}.gchip.hide{display:none}
+.dban{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0;font-size:15px}.dban .spp{display:flex;align-items:center;gap:8px;color:var(--mut)}.dots{display:inline-flex;gap:3px}.dots i{width:10px;height:10px;border-radius:50%;border:2px solid var(--amber)}.dots i.on{background:var(--amber)}
+.ovl{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:12px}.ovc{background:var(--card);color:var(--ink);border-radius:16px;padding:18px;max-width:720px;width:100%;max-height:92vh;overflow:auto;text-align:center}.ovc .opts{text-align:left}
+.spin{display:flex;gap:8px;justify-content:center;margin:10px 0}.spin .flip{flex:1 1 0;max-width:160px;min-width:0}.spin .pc{width:100%}@media(max-width:520px){.spin .pc .st{display:none}.spin .pc .ovr{font-size:20px}.spin .pc .nm{font-size:12px}.spin .pc svg{width:40px;height:40px}}.spin.one{margin:12px 0}.flip{display:flex;flex-direction:column;gap:8px;align-items:center;animation:flipin .6s both}@keyframes flipin{from{transform:rotateY(90deg) scale(.8);opacity:0}to{transform:none;opacity:1}}@media(prefers-reduced-motion:reduce){.flip{animation:none}}
+.pc{width:150px;border-radius:14px;padding:8px 8px 10px;color:#1b1b1b;box-shadow:0 2px 8px rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;user-select:none;touch-action:none}
+.pc .top{display:flex;width:100%;justify-content:space-between;align-items:baseline}.pc .ovr{font-size:26px;line-height:1}.pc .pos,.pc .nat{font-size:12px;font-weight:700}.pc .nm{font-weight:800;font-size:14px;margin-top:2px}.pc .tiern{font-size:11px;opacity:.8}.pc .st{display:grid;grid-template-columns:1fr 1fr;gap:1px 8px;font-size:11px;margin-top:4px;text-align:left}.pc .st i{font-style:normal;opacity:.75;font-size:9px}
+.tB{background:linear-gradient(160deg,#e3b58a,#a8693c)}.tS{background:linear-gradient(160deg,#eef1f4,#9aa5b1)}.tG{background:linear-gradient(160deg,#fbe9a0,#d4a72c)}.tL{background:linear-gradient(160deg,#f6e7ff,#a879e8 60%,#5b3aa8);color:#fff}.tL .tiern{color:#fff}
+.pc.mini{width:74px;padding:3px 3px 4px;border-radius:10px}.pc.mini .ovr{font-size:16px;position:absolute;left:5px;top:3px}.pc.mini .pos{position:absolute;right:5px;top:4px;font-size:10px}.pc.mini .nm{font-size:10px;line-height:1.1;margin-top:0;font-weight:700;max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pc.mini svg{margin-top:12px}
+.pc.sel{outline:3px solid var(--amber)}.ghost{position:fixed;pointer-events:none;z-index:60;transform:translate(-50%,-50%) scale(1.05);opacity:.9}
+.pitch{position:relative;width:100%;max-width:520px;margin:10px auto;aspect-ratio:3/4;border-radius:14px;background:repeating-linear-gradient(0deg,#2f8a3e 0 10%,#2a7e38 10% 20%);border:3px solid #e9f5e9;overflow:hidden}.pitch:before{content:'';position:absolute;left:20%;right:20%;bottom:-2px;height:16%;border:2px solid rgba(255,255,255,.7);border-bottom:none}.pitch:after{content:'';position:absolute;left:30%;right:30%;top:46%;aspect-ratio:1;border:2px solid rgba(255,255,255,.6);border-radius:50%}
+.slot{position:absolute;transform:translate(-50%,-50%);z-index:2;min-width:74px;min-height:86px;display:flex;align-items:center;justify-content:center}.slot.empty{border:2px dashed rgba(255,255,255,.8);border-radius:10px;color:#fff;font-size:12px;width:70px;height:84px;background:rgba(0,0,0,.12)}.slot.can{box-shadow:0 0 0 3px var(--amber);border-radius:10px}.slot.over{box-shadow:0 0 0 4px #fff;border-radius:10px}
+.benchl{display:flex;gap:6px;margin-top:8px;min-height:90px;overflow-x:auto;padding-bottom:4px}.benchl .pc{flex:0 0 auto}.gcard{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.hero{border-color:var(--amber)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(30px);background:#1b2b3a;color:#fff;padding:10px 16px;border-radius:12px;opacity:0;transition:.25s;z-index:70;pointer-events:none}#toast.show{opacity:1;transform:translateX(-50%)}
+.rules li{margin:6px 0}table.rw{width:100%;border-collapse:collapse}table.rw td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}.btn.done{opacity:.7}.big{font-size:22px}
+.draw{margin:8px 0 0;color:var(--teal);font-weight:600}.legend{margin:0 0 8px}
+
+/* ===== giao diện mới: chủ đề sân bóng, tối ưu cho laptop ===== */
+:root{color-scheme:light;--bg:#eef3ee;--card:#fff;--ink:#14261d;--mut:#5d6d66;--line:#d6e1d9;--teal:#13753f;--tealbg:#e9f5ed;--amber:#f2a900;--ok:#1f9d55;--bad:#d64533;--night:#0c2a1b;--grass:#1e7c3f}
+body{font-size:17px;background:radial-gradient(1200px 400px at 70% -100px,#dcefe0,transparent),var(--bg)}
+header{background:linear-gradient(90deg,#0b2617,#124d2c 60%,#0b2617);padding:12px 28px;border-bottom:3px solid var(--amber)}
+header .in,.prog{max-width:1240px}header .in{flex-wrap:nowrap}
+header b{font-size:20px;letter-spacing:.01em}header .in>b:before{content:'';display:inline-block;width:18px;height:18px;margin-right:8px;vertical-align:-3px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#111 0 22%,#fff 23%);box-shadow:inset 0 0 0 2px #fff}
+.gchip{background:rgba(255,255,255,.1);border-color:rgba(242,169,0,.6)}.gchip b{color:#ffd35a}
+.prog{height:10px;background:rgba(255,255,255,.18);position:relative;overflow:visible}.prog i{background:linear-gradient(90deg,#f2a900,#ffd35a);border-radius:9px;position:relative}.prog i:after{content:'';position:absolute;right:-8px;top:-4px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#111 0 22%,#fff 24%);box-shadow:0 1px 3px rgba(0,0,0,.4)}
+main{max-width:1240px;padding:24px 28px 80px}
+h1{font-size:34px}.hug{margin-top:0}.lead{font-size:19px;margin:4px 0 14px}
+.card{border-radius:16px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 6px 18px rgba(20,60,35,.06)}
+.btn{border-radius:12px;transition:transform .08s,box-shadow .15s}.btn:hover:not(:disabled){box-shadow:0 3px 10px rgba(0,0,0,.12);transform:translateY(-1px)}
+.btn.pri{background:var(--teal);border-color:var(--teal)}.btn.gold{background:linear-gradient(180deg,#ffcf3f,#f2a900);border-color:#d99700;color:#2a1d00;font-weight:800}.btn.xl{font-size:20px;min-height:62px;padding:12px 26px;width:100%}.btn.wide{width:100%;margin-top:10px}.btn.sm{min-height:36px;padding:4px 14px;font-size:15px}
+.sec{font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+/* trang chính */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;padding:26px 30px;border-radius:20px;color:#fff;margin-bottom:18px;background:linear-gradient(120deg,rgba(9,40,22,.92),rgba(19,117,63,.85)),repeating-linear-gradient(90deg,#1c7a3c 0 70px,#1a7037 70px 140px);box-shadow:0 10px 30px rgba(12,42,27,.25);position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;right:-60px;top:-60px;width:220px;height:220px;border:3px solid rgba(255,255,255,.15);border-radius:50%}
+.hero .lead{color:#dff3e6}.hero .small{color:#cfe8d8}.cta{position:relative;z-index:1}
+.pills{display:flex;gap:10px;flex-wrap:wrap}.pills span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:6px 14px;font-size:15px}.pills b{color:#ffd35a;font-size:18px}
+.dash{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}.dash .card{margin:0 0 18px}
+.ct{display:flex;align-items:center;gap:10px;margin-bottom:6px}.ic{width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.lock{opacity:.7;background:repeating-linear-gradient(135deg,#fff 0 14px,#f6f8f6 14px 28px)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.tile{font:inherit;text-align:left;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:#fbfdfb;cursor:pointer;color:var(--ink);transition:.12s}.tile:hover{border-color:var(--teal);box-shadow:0 4px 14px rgba(19,117,63,.15);transform:translateY(-1px)}.tile .ti{width:44px;height:44px;border-radius:12px;background:var(--tealbg);color:var(--teal);font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:0 0 auto}.tile.done{border-color:var(--ok);background:#f1faf4}.tile.done .ti{background:var(--ok);color:#fff}
+.field{position:relative;height:16px;border-radius:10px;margin:10px 4px;background:repeating-linear-gradient(90deg,#2a8a45 0 24px,#24803f 24px 48px);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}.field.big{height:22px}.field i{position:absolute;left:0;top:0;bottom:0;background:rgba(255,211,90,.55);border-radius:10px}.field b{position:absolute;top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:radial-gradient(circle,#111 0 22%,#fff 24%);box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.teamc .ct b{font-size:18px}.mpitch{position:relative;aspect-ratio:4/3;border-radius:12px;margin:8px 0;background:repeating-linear-gradient(0deg,#2f8a3e 0 12.5%,#2a7e38 12.5% 25%);border:2px solid #e9f5e9}.mpitch:after{content:'';position:absolute;left:35%;right:35%;top:42%;aspect-ratio:1;border:2px solid rgba(255,255,255,.5);border-radius:50%}
+.mpitch span{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:1;box-shadow:0 1px 4px rgba(0,0,0,.35)}.mpitch span.e{border:2px dashed rgba(255,255,255,.8);background:rgba(0,0,0,.12);box-shadow:none}
+.news{margin:0;padding-left:18px}.news li{margin:6px 0}.foot{margin-top:6px}.demo{background:#fff4d6;border:1px solid #f2c75c;border-radius:12px;padding:8px 14px;margin-bottom:12px;font-size:15px}
+.welcome{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;min-height:60vh}.fan{display:flex;justify-content:center;padding:10px}.fan .pc{width:170px;margin:0 -18px;transition:.2s}.fan .pc:nth-child(1){transform:rotate(-9deg) translateY(10px)}.fan .pc:nth-child(3){transform:rotate(9deg) translateY(10px)}.fan .pc:nth-child(2){z-index:2;transform:translateY(-8px)}.fan .pc:hover{transform:translateY(-14px) rotate(0)}
+/* làm bài: cột câu hỏi + bảng điện tử */
+.stage.has-side{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}.stmain{max-width:860px}.stage:not(.has-side) .stmain{margin:0 auto}
+.qcard{padding:22px 26px;border-top:4px solid var(--teal)}.q{font-size:21px}
+.side{position:sticky;top:14px;display:flex;flex-direction:column;gap:12px}.sb{background:linear-gradient(180deg,#0c2a1b,#11402a);color:#fff;border-radius:16px;padding:14px 16px;text-align:center;border:2px solid #1f5a3a;box-shadow:0 8px 20px rgba(12,42,27,.25)}
+.sbt{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#ffd35a}.clock{font:800 44px/1.1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.04em;color:#fff;text-shadow:0 0 12px rgba(255,211,90,.35)}.clock.small2{font-size:36px}.sbm{color:#bfe0cb;margin-bottom:8px}.sb .btn{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.sidec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.nudge{margin:6px 0 2px;font-weight:600;color:#7a5200}
+.balls{display:inline-flex;gap:6px;margin-top:6px}.balls i{width:22px;height:22px;border-radius:50%;border:2px dashed #c6d2ca;background:#fff}.balls i.on{border:none;background:radial-gradient(circle at 50% 50%,#111 0 22%,#fff 24%);box-shadow:0 1px 3px rgba(0,0,0,.35)}.sb .balls i{border-color:rgba(255,255,255,.4);background:transparent}.sb .balls i.on{background:radial-gradient(circle,#111 0 22%,#fff 24%)}
+/* đội hình */
+.sqhead{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;margin-bottom:12px}.sqhead h1{margin:0;white-space:nowrap}.rating{display:flex;flex-direction:column;align-items:center;background:var(--night);color:#fff;border-radius:14px;padding:8px 18px}.rating b{font-size:36px;line-height:1;color:#ffd35a}.rating .small{color:#cfe8d8}
+.sqgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}.sqgrid .pitch{max-width:none;margin:0;max-height:78vh;aspect-ratio:4/5;width:100%}.sqgrid .card{margin-top:0}
+.slot{min-width:84px;min-height:104px}.slot.empty{width:80px;height:100px}
+.pc.mini{width:84px;padding:4px 4px 5px}.pc.mini .av{margin-top:12px}.pc.mini .nm{max-width:80px;font-size:11px}
+.pc{width:168px}.pc .av{margin:2px 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
+.benchl{flex-wrap:wrap;overflow:visible;max-height:none}.giftl{list-style:none;padding:0;margin:8px 0 12px;display:grid;grid-template-columns:1fr 1fr;gap:6px}.giftl li{display:flex;gap:8px;align-items:center;background:var(--tealbg);border-radius:10px;padding:6px 10px;font-size:15px}
+.ovc{max-width:760px;padding:22px 26px}.spin .flip{max-width:190px}
+@media (max-width:980px){.dash,.hero,.welcome,.sqgrid,.stage.has-side{grid-template-columns:1fr}.sqhead{grid-template-columns:1fr}.side{position:static}.tiles,.giftl{grid-template-columns:1fr}main{padding:16px}}
+.sdot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-left:8px;background:#7c8f86}.sdot.ok{background:#3ddc84}.sdot.wait{background:#f2a900}.sdot.err{background:#ff6b5b}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Toán 7 · Ôn học kỳ I</b><button class="gchip hide" id="gchip" title="Mở đội hình"></button><span class="who" id="who"></span><span class="sdot off" id="sdot" title="Chỉ lưu trên máy này"></span></div><div class="prog hide" id="progwrap"><i id="prog" style="width:0"></i></div></header>
+<main id="app"></main>
+<script>
+{
+// ================= toán học =================
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1};
+class F{
+ constructor(n,d=1){if(d<0){n=-n;d=-d}const g=gcd(n,d);this.n=n/g;this.d=d/g}
+ static of(x){if(x instanceof F)return x;if(Number.isInteger(x))return new F(x,1);const s=String(x),k=(s.split('.')[1]||'').length;return new F(Math.round(x*10**k),10**k)}
+ add(o){o=F.of(o);return new F(this.n*o.d+o.n*this.d,this.d*o.d)}
+ sub(o){return this.add(F.of(o).neg())}
+ mul(o){o=F.of(o);return new F(this.n*o.n,this.d*o.d)}
+ div(o){o=F.of(o);return new F(this.n*o.d,this.d*o.n)}
+ neg(){return new F(-this.n,this.d)}
+ abs(){return new F(Math.abs(this.n),this.d)}
+ sqr(){return this.mul(this)}
+ sqrt(){const a=Math.round(Math.sqrt(this.n)),b=Math.round(Math.sqrt(this.d));return (a*a===this.n&&b*b===this.d)?new F(a,b):null}
+ eq(o){o=F.of(o);return !!o&&this.n===o.n&&this.d===o.d}
+ val(){return this.n/this.d}
+ txt(){return this.d===1?String(this.n):this.n+'/'+this.d}
+}
+const fr=(a,b)=>`<span class="fr"><span class="n">${a}</span><span class="d">${b}</span></span>`;
+const sq=x=>`<span class="sq">√<span class="rad">${x}</span></span>`;
+const ds=x=>String(+(+x).toFixed(4)).replace('.',',');
+const isDec=f=>{let d=f.d;while(d%2===0)d/=2;while(d%5===0)d/=5;return d===1};
+const fh=(f,pref)=>{f=F.of(f);if(f.d===1)return String(f.n).replace('-','−');if(pref==='dec'&&isDec(f))return ds(f.val()).replace('-','−');return (f.n<0?'−':'')+fr(Math.abs(f.n),f.d)};
+const mixed=(w,f)=>`${w}${fr(f.n,f.d)}`;
+function parse(s){
+ if(s==null)return null;s=String(s).replace(/\s+/g,'').replace(/[−–]/g,'-').replace(/,/g,'.');
+ if(!s)return null;const m=s.match(/^(-?)(\d+(?:\.\d+)?)(?:\/(-?\d+(?:\.\d+)?))?$/);if(!m)return undefined;
+ const toF=t=>{const k=(t.split('.')[1]||'').length;return new F(Math.round(parseFloat(t)*10**k),10**k)};
+ let f=toF(m[2]);if(m[3]!==undefined){const d=toF(m[3].replace('-',''));if(d.n===0)return undefined;f=f.div(d);if(m[3][0]==='-')f=f.neg()}
+ return m[1]?f.neg():f;
+}
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const cop=(a,b)=>gcd(a,b)===1;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const setEq=(a,b)=>a.length===b.length&&a.every(x=>b.some(y=>y.eq(x)))&&b.every(y=>a.some(x=>x.eq(y)));
+
+// ================= ô nhập: gõ số bằng bàn phím, có nút √, mũ 2, phân số =================
+// entry: {a, b (null nếu không phải phân số), sq (căn), p2 (mũ 2)}
+function Keypad(host,{multi=true,lab='',onEnter}={}){
+ let E=[{a:'',b:null,sq:false,p2:false}],k=0;
+ const inp=(i,w,v)=>`<input type="text" class="mi ${w}" data-i="${i}" data-w="${w}" value="${esc(v)}" autocomplete="off" spellcheck="false" aria-label="${w==='b'?'Mẫu số':w==='a'&&E[i].b!==null?'Tử số':'Số'}">`;
+ const ent=(e,i)=>`<span class="ent ${i===k?'on':''}" data-e="${i}">${e.sq?'<span class="sym">√</span>':''}${e.b===null?inp(i,'a',e.a):`<span class="fr fin"><span class="n">${inp(i,'a',e.a)}</span><span class="d">${inp(i,'b',e.b)}</span></span>`}${e.p2?'<sup class="sym">2</sup>':''}${i>0?`<button class="x" data-del="${i}" aria-label="Xoá giá trị này">✕</button>`:''}</span>`;
+ function draw(focus){host.innerHTML=`<div class="kp"><div class="kd">${lab?`<span class="lab">${lab}</span>`:''}${E.map((e,i)=>(i?'<span class="or">hoặc</span>':'')+ent(e,i)).join('')}</div>
+  <div class="tools"><button class="key fn" data-t="fr">${fr('a','b')} phân số</button><button class="key fn" data-t="sq">√ căn</button><button class="key fn" data-t="p2">x² mũ 2</button>${multi?'<button class="key fn" data-add="1">+ thêm giá trị</button>':''}</div>
+  <p class="small mut" style="margin:6px 0 0">Gõ số bằng bàn phím. Số âm gõ dấu −, số thập phân dùng dấu phẩy.</p></div>`;
+  const f=host.querySelector(`[data-i="${k}"][data-w="${focus||'a'}"]`)||host.querySelector(`[data-i="${k}"]`);if(f){f.focus();const v=f.value;f.setSelectionRange(v.length,v.length)}}
+ host.oninput=ev=>{const t=ev.target;if(!t.dataset.w)return;const i=+t.dataset.i;E[i][t.dataset.w]=t.value.replace(/[^0-9,.\-−]/g,'');if(t.value!==E[i][t.dataset.w])t.value=E[i][t.dataset.w]};
+ host.onfocusin=ev=>{const t=ev.target;if(t.dataset&&t.dataset.i!=null){k=+t.dataset.i;host.querySelectorAll('.ent').forEach((x,j)=>x.classList.toggle('on',j===k))}};
+ host.onkeydown=ev=>{const t=ev.target;if(!t.dataset||!t.dataset.w)return;
+  if(ev.key==='Enter'){ev.preventDefault();onEnter&&onEnter();return}
+  if(ev.key==='/'&&t.dataset.w==='a'){ev.preventDefault();const e=E[+t.dataset.i];if(e.b===null){e.b='';draw('b')}return}
+  if((ev.key==='ArrowDown'&&t.dataset.w==='a'&&E[+t.dataset.i].b!==null)){ev.preventDefault();draw('b')}
+  if((ev.key==='ArrowUp'&&t.dataset.w==='b')){ev.preventDefault();draw('a')}
+  if(ev.key==='Backspace'&&t.dataset.w==='b'&&!t.value){ev.preventDefault();E[+t.dataset.i].b=null;draw('a')}};
+ host.onclick=ev=>{const t=ev.target.closest('[data-t],[data-add],[data-del]');if(!t)return;const e=E[k];
+  if(t.dataset.t==='fr'){if(e.b===null){e.b='';draw(e.a?'b':'a')}else{e.b=null;draw('a')}return}
+  if(t.dataset.t==='sq'){e.sq=!e.sq;draw();return}
+  if(t.dataset.t==='p2'){e.p2=!e.p2;draw();return}
+  if(t.dataset.add){E.push({a:'',b:null,sq:false,p2:false});k=E.length-1;draw();return}
+  if(t.dataset.del){E.splice(+t.dataset.del,1);k=Math.min(k,E.length-1);draw()}};
+ draw();
+ const val=e=>{if(!e.a&&(e.b===null||!e.b))return null;if(e.b!==null&&(!e.a||!e.b))return undefined;let f=parse(e.a+(e.b!==null?'/'+e.b:''));if(!f)return undefined;
+  if(e.sq){if(f.n<0)return undefined;const r=f.sqrt();if(!r)return {irr:true};f=r}if(e.p2)f=f.sqr();return f};
+ return {
+  values(){const out=[];for(const e of E){const v=val(e);if(v===null)continue;if(v===undefined)return undefined;if(v.irr){out.push(new F(1e9+7,1));continue}out.push(v)}return out},
+  raw(){return E.map(e=>{if(!e.a&&!e.b)return '';let t=e.b!==null?`${e.a}/${e.b}`:e.a;if(e.sq)t='√('+t+')';if(e.p2)t='('+t+')²';return t}).filter(Boolean).join(' ; ')}
+ }}
+
+// ================= Phần 1: từng mảnh kiến thức =================
+// Mỗi KC: tên, gen() → {q, ans, errs:[[F,code,note]], hint, sol}
+const KC={
+ SQ_INT:{name:'Bình phương số nguyên',w:.5,gen(){const n=ri(6,15);return {q:`${n}<sup>2</sup> = ?`,ans:new F(n*n),errs:[[new F(2*n),'K','Bình phương là nhân số đó với chính nó, không phải nhân 2']],hint:`${n}<sup>2</sup> = ${n} · ${n}`,sol:`${n}<sup>2</sup> = ${n} · ${n} = ${n*n}`}}},
+ SQ_NEG:{name:'Bình phương số âm',w:.75,gen(){let a,b;do{a=ri(1,5);b=pick([1,2,3,4,5])}while(!cop(a,b));const f=new F(-a,b);return {q:`(${fh(f)})<sup>2</sup> = ?`,ans:f.sqr(),errs:[[f.sqr().neg(),'K','Âm nhân âm ra dương']],hint:'Âm nhân âm ra dương.',sol:`(${fh(f)})<sup>2</sup> = (${fh(f)}) · (${fh(f)}) = ${fh(f.sqr())}`}}},
+ SQ_FRAC:{name:'Bình phương phân số',w:.5,gen(){let a,b;do{a=ri(2,9);b=ri(2,9)}while(!cop(a,b));return {q:`(${fr(a,b)})<sup>2</sup> = ?`,ans:new F(a*a,b*b),errs:[[new F(a*a,b),'K','Phải bình phương cả tử và mẫu'],[new F(a,b*b),'K','Phải bình phương cả tử và mẫu'],[new F(2*a,b),'K','Bình phương không phải nhân 2']],hint:'Bình phương cả tử lẫn mẫu.',sol:`(${fr(a,b)})<sup>2</sup> = ${fr(a*a,b*b)}`}}},
+ SQ_DEC:{name:'Bình phương số thập phân',w:.5,gen(){const k=pick([2,3,4,5,6,7,8,9]);return {q:`(${ds(k/10)})<sup>2</sup> = ?`,ans:new F(k*k,100),errs:[[new F(k*k,10),'K','(0,3)² = 0,09, không phải 0,9'],[new F(2*k,10),'K','Bình phương không phải nhân 2']],hint:`${ds(k/10)} = ${fr(k,10)}`,sol:`(${ds(k/10)})<sup>2</sup> = ${fr(k*k,100)} = ${ds(k*k/100)}`}}},
+ RT_INT:{name:'Căn bậc hai số nguyên',w:1,gen(i){const n=i===0?8:pick([6,7,9,11,12,13,15]);return {q:`${sq(n*n)} = ?`,ans:new F(n),errs:[[new F(n*n/2),'HALF','Căn không phải chia đôi: tìm số nhân với chính nó'],[new F(n*n*n*n),'K','Căn là phép ngược của bình phương']],hint:`Số nào nhân với chính nó bằng ${n*n}?`,sol:`${sq(n*n)} = ${n} vì ${n} · ${n} = ${n*n}`}}},
+ RT_FRAC:{name:'Căn bậc hai phân số',w:.75,gen(){let a,b;do{a=ri(1,9);b=ri(2,9)}while(!cop(a,b));return {q:`${sq(fr(a*a,b*b))} = ?`,ans:new F(a,b),errs:[[new F(a*a,b*b*2),'HALF','Căn không phải chia đôi'],[new F(a*a,b),'K','Lấy căn cả tử và mẫu'],[new F(a,b*b),'K','Lấy căn cả tử và mẫu']],hint:'Lấy căn của tử và căn của mẫu.',sol:`${sq(fr(a*a,b*b))} = ${fr(a,b)}`}}},
+ RT_DEC:{name:'Căn bậc hai số thập phân',w:.5,gen(){const k=pick([2,3,4,5,6,7,8,9,11]);return {q:`${sq(ds(k*k/100))} = ?`,ans:new F(k,10),errs:[[new F(k,100),'K','Thử lại: bình phương kết quả phải ra số trong căn'],[new F(k*k,200),'HALF','Căn không phải chia đôi']],hint:`${ds(k*k/100)} = ${fr(k*k,100)}`,sol:`${sq(ds(k*k/100))} = ${sq(fr(k*k,100))} = ${fr(k,10)} = ${ds(k/10)}`}}},
+ ABS:{name:'Giá trị tuyệt đối',w:.75,gen(){let a,b;do{a=ri(1,9);b=pick([1,2,3,4,5])}while(!cop(a,b));const f=new F(-a,b);return {q:`|${fh(f)}| = ?`,ans:f.abs(),errs:[[f,'K','Giá trị tuyệt đối luôn không âm']],hint:'Giá trị tuyệt đối là khoảng cách đến 0, không bao giờ âm.',sol:`|${fh(f)}| = ${fh(f.abs())}`}}},
+ POW0:{name:'Lũy thừa bậc 0',w:.5,gen(){const b=pick(['(−2024)','2025','(−'+fr(3,5)+')','(' + fr(7,9)+')']);return {q:`${b}<sup>0</sup> = ?`,ans:new F(1),errs:[[new F(0),'T0','Mọi số khác 0 mũ 0 đều bằng 1'],[new F(-1),'T0','Mũ 0 luôn bằng 1, kể cả số âm']],hint:'Mọi số khác 0 mũ 0 đều bằng 1.',sol:`${b}<sup>0</sup> = 1`}}},
+ MIXED:{name:'Đổi hỗn số ra phân số',w:.75,gen(){let w,n,r;do{r=pick([2,3,4,5,7]);n=ri(1,r-1);w=ri(1,9)}while(!cop(n,r));return {q:`Viết hỗn số ${mixed(w,new F(n,r))} thành phân số.`,ans:new F(w*r+n,r),errs:[[new F(w*n,r),'K','Hỗn số = phần nguyên + phân số: lấy phần nguyên nhân mẫu rồi cộng tử'],[new F(w+n,r),'K','Phải nhân phần nguyên với mẫu trước khi cộng']],hint:`${mixed(w,new F(n,r))} = ${w} + ${fr(n,r)}`,sol:`${mixed(w,new F(n,r))} = ${fr(`${w}·${r} + ${n}`,r)} = ${fr(w*r+n,r)}`}}},
+ DIV:{name:'Chia phân số, số thập phân',w:.75,gen(){const [x,y]=pick([[0.5,new F(5,2)],[0.125,new F(3,8)],[0.25,new F(3,4)],[new F(3,4),new F(3,8)],[new F(2,5),new F(4,15)]]);const X=F.of(x);const ans=X.div(y);const xs=typeof x==='number'?ds(x):fh(x);return {q:`${xs} : ${fh(y)} = ?`,ans,errs:[[X.mul(y),'K','Chia cho một phân số là nhân với phân số đảo ngược']],hint:`Chia cho ${fh(y)} là nhân với ${fh(new F(y.d,y.n))}.`,sol:`${xs} : ${fh(y)} = ${fh(X)} · ${fh(new F(y.d,y.n))} = ${fh(ans)}`}}},
+ SUBNEG:{name:'Trừ một số âm',w:.5,gen(){const u=ri(1,8)+ri(11,89)/100,v=+(10-u).toFixed(2);return {q:`${ds(u)} − (−${ds(v)}) = ?`,ans:new F(10),errs:[[F.of(u).sub(F.of(v)),'K','Trừ số âm là cộng: a − (−b) = a + b']],hint:'a − (−b) = a + b',sol:`${ds(u)} − (−${ds(v)}) = ${ds(u)} + ${ds(v)} = 10`}}},
+ VAL_KX2:{name:'Hiểu 3x² (lũy thừa trước, nhân sau)',w:1,gen(){const k=pick([2,3,5]),x=pick([2,3]);return {q:`Khi x = ${x}, tính ${k}x<sup>2</sup>.`,ans:new F(k*x*x),errs:[[new F(k*k*x*x),'H1',`${k}x² = ${k} · x · x: bình phương x trước rồi mới nhân ${k}`]],hint:`${k}x² nghĩa là ${k} · x · x.`,sol:`${k}x<sup>2</sup> = ${k} · ${x} · ${x} = ${k*x*x}`}}},
+ VAL_KXSQ:{name:'Hiểu (3x)²',w:.5,gen(){const k=pick([2,3,5]),x=pick([2,3]);return {q:`Khi x = ${x}, tính (${k}x)<sup>2</sup>.`,ans:new F(k*k*x*x),errs:[[new F(k*x*x),'H1',`(${k}x)² = ${k}x · ${k}x`]],hint:`(${k}x)² = ${k}x · ${k}x.`,sol:`(${k}x)<sup>2</sup> = ${k*x} · ${k*x} = ${k*k*x*x}`}}}
+};
+const ORDER_ITEMS=[
+ {parts:['2','+','3','·','4','²'],ops:[1,3,5],ans:5,err:{1:'K',3:'K'},hint:'Lũy thừa làm trước, rồi nhân chia, rồi cộng trừ.'},
+ {parts:['5','−','2','·','3'],ops:[1,3],ans:3,err:{1:'K'},hint:'Nhân chia làm trước cộng trừ.'},
+ {parts:['3','·','(−1/3)','²','+','8'],ops:[1,3,4],ans:3,err:{1:'K',4:'K'},hint:'Lũy thừa làm trước phép nhân.'},
+ {parts:['12',':','(2','+','4)'],ops:[1,3],ans:3,err:{1:'K'},hint:'Trong ngoặc làm trước.'}];
+KC.ORDER={name:'Thứ tự thực hiện phép tính',w:1,order:true};
+
+// ================= Phần 2: tìm x từng bước =================
+// Vế trái = x được "bọc" bởi các lớp, từ trong ra ngoài: {t:'pow'} | {t:'mul',k} | {t:'neg'} | {t:'add',c:[F...],pre}
+function showL(L){let e='x',simple=true;
+ for(const l of L){
+  if(l.t==='pow'){e=simple?'x<sup>2</sup>':`(${e})<sup>2</sup>`;simple=true}
+  else if(l.t==='mul'){const ks=isDec(l.k)&&l.k.d!==1?ds(l.k.val()):fh(l.k);e=simple?`${ks}${e}`:`${ks}(${e})`;if(l.dot)e=simple?`${ks} · ${e.slice(ks.length)}`:e;simple=false}
+  else if(l.t==='neg'){e=`−${e}`;simple=false}
+  else if(l.t==='add'){const terms=l.c.map((c,i)=>{const s=l.decs&&l.decs[i]?ds(Math.abs(c.val())):fh(c.abs());return {neg:c.n<0,s}});
+   if(l.pre){const t=terms[0];e=`${t.neg?'−':''}${t.s} + ${e}`}else e=e+terms.map(t=>` ${t.neg?'−':'+'} ${t.s}`).join('');simple=false}}
+ return e}
+const showV=vals=>vals.map(v=>fh(v,[10,100,1000].includes(v.d)?'dec':'')).join(' <span class="or">hoặc</span> ');
+function genEQ(kind){
+ kind=kind||pick(['E1','E2','E3','E4','E5','E6']);let L,R;
+ if(kind==='E1'){let a,b,c,d,k;do{b=pick([2,3,4,5]);a=ri(1,b-1);d=pick([3,4,6,9]);c=ri(1,d+3);k=pick([2,3,4,5])}while(!cop(a,b)||!cop(c,d)||new F(c,d).eq(new F(a,b)));L=[{t:'mul',k:new F(k)},{t:'add',c:[new F(a,b)],pre:true}];R=[new F(c,d)]}
+ if(kind==='E2'){const k=pick([0.2,0.3,0.4,0.6]);let a,b,f,g;do{b=pick([3,4,6]);a=ri(1,b-1);g=pick([2,4,5]);f=ri(1,g-1)}while(!cop(a,b)||!cop(f,g));const e=pick([0.5,0.25,1.5]);L=[{t:'mul',k:F.of(k),dot:true},{t:'add',c:[new F(-a,b),F.of(-e)],decs:[false,true]}];R=[new F(f,g)]}
+ if(kind==='E3'){let a,b,c,d;do{b=pick([2,3,4]);a=ri(1,7);d=pick([4,6,8]);c=ri(1,7)}while(!cop(a,b)||!cop(c,d)||new F(c,d).eq(new F(a,b)));L=[{t:'neg'},{t:'add',c:[new F(-a,b)]}];R=[new F(-c,d)]}
+ if(kind==='E4'||kind==='E5'){let a,b,k;do{a=ri(1,6);b=pick([1,1,2,3]);k=pick(kind==='E4'?[4,9,3]:[2,3,5])}while(!cop(a,b));const r=new F(a,b),m=r.sqr().mul(k);L=[{t:'pow'},{t:'mul',k:new F(k)}];R=[m];if(kind==='E5'){L.push({t:'add',c:[m.neg()]});R=[new F(0)]}}
+ if(kind==='E6'){let k,b,c;do{k=pick([1,2,3]);b=new F(ri(1,3),pick([2,3,4]));c=new F(ri(1,5),pick([2,3,4,6]))}while(c.eq(b));L=k===1?[{t:'add',c:[b]},{t:'pow'}]:[{t:'mul',k:new F(k)},{t:'add',c:[b]},{t:'pow'}];R=[c.sqr()]}
+ // đáp án cuối
+ let V=R.slice();for(let i=L.length-1;i>=0;i--)V=undo(L[i],V);
+ return {d:'EQ',id:'EQ-'+kind,kind:'solve',L,R,ans:V}}
+function undo(l,V){if(l.t==='add')return V.map(v=>l.c.reduce((s,c)=>s.sub(c),v));if(l.t==='mul')return V.map(v=>v.div(l.k));if(l.t==='neg')return V.map(v=>v.neg());if(l.t==='pow'){const o=[];V.forEach(v=>{const r=v.sqrt();if(r){o.push(r);if(r.n!==0)o.push(r.neg())}});return o}}
+const ACTS=[['move','Chuyển một số hạng sang vế phải'],['div','Chia hai vế cho một số'],['mul','Nhân hai vế với một số'],['sqrt','Lấy căn hai vế'],['neg','Đổi dấu hai vế']];
+// kiểm tra thao tác so với lớp ngoài cùng
+function judgeAct(L,act,num,term){const o=L[L.length-1],inner=L[L.length-2];
+ if(o.t==='add'){if(act==='move'){if(term==null)return {need:'term'};return {ok:true}}if(act==='div'||act==='mul')return {ok:false,err:'ORD',note:'Bước này chỉ đúng nếu chia (nhân) cả từng số hạng. Ở đây nên chuyển số hạng sang vế phải trước.'};return {ok:false,err:'C',note:'Còn số hạng cộng trừ bên ngoài, cần chuyển nó sang vế phải trước.'}}
+ if(o.t==='mul'){if(act==='div'||act==='mul'){if(num==null)return {need:'num'};const ok=act==='div'?num.eq(o.k):num.eq(new F(o.k.d,o.k.n));return ok?{ok:true}:{ok:false,err:'C',note:act==='div'?`Hệ số của x là ${fh(o.k,'dec')}, hãy chia cho số đó.`:`Muốn bỏ hệ số ${fh(o.k,'dec')} thì nhân với số đảo ngược của nó.`}}
+  if(act==='sqrt')return {ok:false,err:inner&&inner.t==='pow'?'H2':'C',note:'Lớp ngoài cùng là phép nhân với hệ số: chia cho hệ số trước, rồi mới lấy căn.'};
+  if(act==='move')return {ok:false,err:'C',note:`${fh(o.k,'dec')} là hệ số nhân với x, không phải số hạng cộng trừ, nên không chuyển vế được.`};return {ok:false,err:'C',note:'Chưa đúng bước.'}}
+ if(o.t==='neg'){if(act==='neg')return {ok:true};if((act==='div'||act==='mul')){if(num==null)return {need:'num'};return num.eq(new F(-1))?{ok:true}:{ok:false,err:'C',note:'Để bỏ dấu trừ trước x, đổi dấu hai vế (hoặc nhân với −1).'}}return {ok:false,err:'C',note:'Lớp ngoài cùng là dấu trừ trước x.'}}
+ if(o.t==='pow'){if(act==='sqrt')return {ok:true};return {ok:false,err:'C',note:'Lớp ngoài cùng là bình phương: lấy căn hai vế.'}}
+}
+function applyAct(L,V,term){const o=L[L.length-1];
+ if(o.t==='add'){const c=o.c[term];const rest=o.c.filter((x,i)=>i!==term);const L2=L.slice(0,-1);if(rest.length)L2.push({...o,c:rest,decs:o.decs?o.decs.filter((x,i)=>i!==term):undefined});return {L:L2,V:V.map(v=>v.sub(c)),moved:c}}
+ return {L:L.slice(0,-1),V:undo(o,V)}}
+function judgeVals(o,V,got,want,moved){
+ if(got===undefined)return {bad:'Chưa đọc được số.'};if(!got.length)return {bad:'Em chưa điền kết quả.'};
+ if(setEq(got,want))return {ok:true};
+ if(o.t==='pow'&&want.length===2&&got.length===1&&want.some(w=>w.eq(got[0])))return {ok:false,err:'PM',note:'Còn thiếu một giá trị: số bình phương lên ra kết quả có thể âm hoặc dương.'};
+ if(o.t==='add'&&setEq(got,V.map(v=>v.add(moved))))return {ok:false,err:'SIGN',note:'Chuyển vế phải đổi dấu.'};
+ if(o.t==='mul'&&setEq(got,V.map(v=>v.mul(o.k))))return {ok:false,err:'DIV',note:'Bỏ hệ số nhân thì phải chia, không phải nhân.'};
+ if(o.t==='pow'&&got.some(g=>V.some(v=>v.div(2).eq(g))))return {ok:false,err:'HALF',note:'Căn không phải chia đôi.'};
+ if(o.t==='pow')return {ok:false,err:'SQRT',note:'Kiểm tra lại: bình phương kết quả phải bằng vế phải.'};
+ return {ok:false,err:'X',note:''}}
+
+// ================= Phần 3: thống kê (giữ từ bản trước) =================
+const TOPICS=[{t:'môn thể thao yêu thích',h:'Môn thể thao',c:['Cầu lông','Bơi','Cờ vua','Nhảy dây'],u:'học sinh'},{t:'màu sắc yêu thích',h:'Màu',c:['Xanh','Đỏ','Tím','Trắng'],u:'học sinh'},{t:'đồ uống yêu thích',h:'Đồ uống',c:['Trà sữa','Nước cam','Sữa','Nước lọc'],u:'học sinh'},{t:'môn học yêu thích',h:'Môn học',c:['Toán','Văn','Anh','Khoa học'],u:'học sinh'}];
+function genPie(){for(;;){const a=pick([20,25,30,35,40,45,50]),b=pick([10,15,20,25,30]),c=pick([5,10,12.5,15,20]);const d=100-a-b-c;if(d>=5&&d!==a&&Number.isInteger(d*2)){const tp=pick(TOPICS);return {tp,v:shuffle([a,b,c,d])}}}}
+function pieSVG(tp,v,hide){const S=200,cx=100,cy=100,r=92,fills=['#d9eceb','#9fc9c6','#5a9e9a','#ffffff'];let a0=-90,o=`<svg viewBox="0 0 ${S} ${S}" width="230" height="230" role="img" aria-label="Biểu đồ hình quạt tròn">`;
+ v.forEach((x,i)=>{const a1=a0+x*3.6,rad=t=>t*Math.PI/180,x0=cx+r*Math.cos(rad(a0)),y0=cy+r*Math.sin(rad(a0)),x1=cx+r*Math.cos(rad(a1)),y1=cy+r*Math.sin(rad(a1));
+  o+=`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${r},${r} 0 ${x>50?1:0} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${fills[i]}" stroke="#1b2b3a" stroke-width="1.3"/>`;
+  const am=rad((a0+a1)/2),tx=cx+r*.6*Math.cos(am),ty=cy+r*.6*Math.sin(am);
+  o+=`<text x="${tx.toFixed(1)}" y="${(ty-2).toFixed(1)}" font-size="11" text-anchor="middle" fill="#1b2b3a" font-weight="600">${esc(tp.c[i])}</text><text x="${tx.toFixed(1)}" y="${(ty+11).toFixed(1)}" font-size="11" text-anchor="middle" fill="#1b2b3a">${i===hide?'?':ds(x)+'%'}</text>`;a0=a1});
+ return o+'</svg>'}
+function genTK(kind){
+ kind=kind||pick(['Q1','Q2','Q3','Q3','Q4']);const {tp,v}=genPie();
+ const intro=`Biểu đồ biểu diễn tỉ lệ phần trăm ${tp.u} chọn ${tp.t}. Mỗi bạn chỉ chọn một.`;
+ if(kind==='Q1'){const h=ri(0,3);const ans=F.of(v[h]);return {d:'TK',id:'TK-Q1',kind:'num',ctx:`${intro}${pieSVG(tp,v,h)}`,q:`${esc(tp.c[h])} chiếm bao nhiêu phần trăm? (chỉ ghi số)`,ans,errs:[],hint:'Các phần của biểu đồ cộng lại bằng 100%.',sol:`100 − ${v.filter((x,i)=>i!==h).map(ds).join(' − ')} = ${ds(v[h])} (%)`,ex:()=>ans.txt()}}
+ if(kind==='Q2'){return {d:'TK',id:'TK-Q2',kind:'table',ctx:`${intro}${pieSVG(tp,v,-1)}`,q:'Lập bảng thống kê: chọn tên ô đầu dòng 1 và điền tỉ lệ.',heads:shuffle([tp.h,'Tỉ lệ (%)','Số học sinh']),head:tp.h,cats:tp.c,vals:v,hint:'Dòng 1 ghi tên tiêu chí và tên các nhóm. Dòng 2 ghi "Tỉ lệ (%)" và số liệu.',sol:`<table><tr><th>${esc(tp.h)}</th>${tp.c.map(c=>`<th>${esc(c)}</th>`).join('')}</tr><tr><td>Tỉ lệ (%)</td>${v.map(x=>`<td>${ds(x)}</td>`).join('')}</tr></table>`,ex:()=>({head:tp.h,vals:v.map(String)})}}
+ const i=ri(0,3);let N;const Ns=[120,160,200,240,320,400,800,1200,1600];do{N=pick(Ns)}while((N*v[i])%100!==0);const R=N*v[i]/100;
+ if(kind==='Q3'){const ans=new F(R);return {d:'TK',id:'TK-Q3',kind:'num',ctx:`${intro}${pieSVG(tp,v,-1)}`,q:`Có tất cả ${N} ${tp.u}. Có bao nhiêu ${tp.u} chọn ${esc(tp.c[i])}?`,ans,errs:[[new F(N),'K','Không phải ai cũng chọn '+tp.c[i]+': nhân với '+ds(v[i])+'%, không phải 100%'],[new F(N*v[i]),'K','% nghĩa là chia 100: '+ds(v[i])+'% = '+ds(v[i])+'/100']],hint:`Số lượng = Tổng số × tỉ lệ = ${N} · ${ds(v[i])}%.`,sol:`Số ${tp.u} chọn ${esc(tp.c[i])} là: ${N} · ${ds(v[i])}% = ${N} · ${fr(ds(v[i]),100)} = ${R} (${tp.u}). Vậy có ${R} ${tp.u} chọn ${esc(tp.c[i])}.`,ex:()=>String(R)}}
+ const c=esc(tp.c[i]);
+ return {d:'TK',id:'TK-Q4',kind:'mcq',ctx:`${intro}${pieSVG(tp,v,-1)}<p>Có ${N} ${tp.u}. Hỏi có bao nhiêu ${tp.u} chọn ${c}?</p>`,q:'Cách trình bày nào được <b>đủ điểm</b>?',opts:[{t:`Số ${tp.u} chọn ${c} là: ${N} · ${ds(v[i])}% = ${N} · ${fr(ds(v[i]),100)} = ${R} (${tp.u}). Vậy có ${R} ${tp.u} chọn ${c}.`,ok:1},{t:`${N} · ${ds(v[i])}% = ${R}`,err:'P'},{t:`Số ${tp.u} chọn ${c} là: ${N} · ${ds(v[i])} = ${N*v[i]} (${tp.u}).`,err:'K'},{t:`Có ${R} ${tp.u} chọn ${c}.`,err:'P'}],hint:'Bài tự luận cần: câu mở đầu, phép tính, đơn vị, câu kết luận.',sol:'Đủ điểm phải có: câu mở đầu → phép tính có đổi % → đơn vị trong ngoặc → câu "Vậy …".'};
+}
+
+
+
+// ================= Phần 4: hình (các câu founder đánh giá tốt) =================
+function fig(P,segs,labs,opt={}){const xs=Object.values(P).map(p=>p[0]),ys=Object.values(P).map(p=>p[1]);const minx=Math.min(...xs),maxx=Math.max(...xs),miny=Math.min(...ys),maxy=Math.max(...ys);
+ const s=opt.s||48,pad=28,W=(maxx-minx)*s+pad*2,H=(maxy-miny)*s+pad*2;const X=k=>[pad+(P[k][0]-minx)*s,pad+(maxy-P[k][1])*s];
+ let o=`<svg viewBox="0 0 ${W.toFixed(0)} ${H.toFixed(0)}" width="${Math.min(W,420).toFixed(0)}">`;
+ segs.forEach(([a,b])=>{const p=X(a),q=X(b);o+=`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="currentColor" stroke-width="1.7"/>`});
+ (opt.ang||[]).forEach(([k,t,dx,dy])=>{const p=X(k);o+=`<text x="${p[0]+dx}" y="${p[1]+dy}" font-size="13" fill="currentColor" font-weight="600">${t}</text>`});
+ Object.keys(P).forEach(k=>{const p=X(k),[dx,dy]=labs[k]||[6,-6];o+=`<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="currentColor"/><text x="${p[0]+dx}" y="${p[1]+dy}" font-size="15" font-weight="700" fill="currentColor">${k}</text>`});
+ return o+'</svg>'}
+const FIG_GA=fig({A:[3,4.2],B:[0,0],C:[6,0],M:[3,0],D:[1.013,1.419],E:[4.987,1.419]},[['A','B'],['A','C'],['B','C'],['A','M'],['M','D'],['M','E']],{A:[-5,-8],B:[-16,14],C:[6,14],M:[-5,18],D:[-18,0],E:[8,0]});
+const FIG_GB=fig({A:[0,0],B:[0,3],C:[4,0],D:[1.5,0],E:[2.4,1.2]},[['A','B'],['A','C'],['B','C'],['B','D'],['D','E']],{A:[-16,14],B:[-16,-4],C:[8,14],D:[-4,18],E:[8,-6]},{s:56});
+const FIG_P1=fig({A:[0,0],B:[1.3,2.2],C:[1.3,-2.2],D:[8,0]},[['A','B'],['B','D'],['D','C'],['C','A'],['A','D']],{A:[-18,5],B:[-4,-8],C:[-4,20],D:[8,5]},{s:34,ang:[['A','60°',22,24]]});
+const FIG_P2=fig({A:[0,0],B:[5,0],C:[2.1,3.6],E:[6.5,0],D:[11,0],F:[8.9,3.6]},[['A','B'],['B','C'],['C','A'],['E','D'],['D','F'],['F','E']],{A:[-14,16],B:[4,16],C:[-4,-8],E:[-8,16],D:[4,16],F:[-4,-8]},{s:30,ang:[['A','60°',12,-6],['B','45°',-34,-6],['D','60°',-34,-6]]});
+const FIG_P3=fig({A:[0,0],B:[5,0],C:[3.6,3.9],E:[6.3,0],D:[11.3,0],F:[7.7,3.9]},[['A','B'],['B','C'],['C','A'],['E','D'],['D','F'],['F','E']],{A:[-14,16],B:[4,16],C:[-4,-8],E:[-8,16],D:[4,16],F:[-4,-8]},{s:30,ang:[['A','48°',12,-6],['B','67°',-34,-6],['E','67°',12,-6],['D','48°',-34,-6]]});
+
+const GA=`<b>Đề:</b> Cho tam giác ABC có AB = AC. Gọi M là trung điểm của BC. Kẻ MD ⊥ AB (D ∈ AB), ME ⊥ AC (E ∈ AC). a) Chứng minh △ABM = △ACM. b) Chứng minh AD = AE.${FIG_GA}`;
+const GB=`<b>Đề 1 – Bài 4:</b> Cho △ABC vuông tại A. BD là tia phân giác của góc ABC (D ∈ AC). Trên cạnh BC lấy E sao cho BE = BA. a) Chứng minh △ABD = △EBD. b) Chứng minh DE = AD và DE ⊥ BC. c) Chứng minh BD là đường trung trực của AE.${FIG_GB}`;
+const FIG_GA_A=fig({A:[3,4.2],B:[0,0],C:[6,0],M:[3,0]},[['A','B'],['A','C'],['B','C'],['A','M']],{A:[-5,-8],B:[-16,14],C:[6,14],M:[-5,18]});
+const GA_A=`<b>Đề:</b> Cho tam giác ABC có AB = AC. Gọi M là trung điểm của BC. a) Chứng minh △ABM = △ACM.${FIG_GA_A}`;
+const GB_A=`<b>Đề 1 – Bài 4:</b> Cho △ABC vuông tại A. BD là tia phân giác của góc ABC (D ∈ AC). Trên cạnh BC lấy E sao cho BE = BA. a) Chứng minh △ABD = △EBD.${FIG_GB}`;
+const GB_B=`<b>Đề 1 – Bài 4:</b> Cho △ABC vuông tại A. BD là tia phân giác của góc ABC (D ∈ AC). Trên cạnh BC lấy E sao cho BE = BA. a) Chứng minh △ABD = △EBD. b) Chứng minh DE = AD và DE ⊥ BC.${FIG_GB}`;
+const mc=(id,d,ctx,q,opts,sol,extra={})=>Object.assign({d,id,kind:'mcq',ctx,q,opts,sol,reveal:d==='HSL'},extra);
+const CH=['Có','Chưa đủ dữ kiện','Không dùng'];
+const HLT=[
+ mc('LT1','HLT','','Trường hợp cạnh – góc – cạnh (c.g.c) cần những gì?',[{t:'Hai cặp cạnh bằng nhau và cặp góc <b>xen giữa</b> hai cạnh đó bằng nhau',ok:1},{t:'Hai cặp cạnh bằng nhau và một cặp góc bất kì bằng nhau',err:'K'},{t:'Một cặp cạnh bằng nhau và hai cặp góc bằng nhau',err:'K'}],'Góc phải nằm giữa hai cạnh đã biết.'),
+ mc('LT2','HLT','','Trong △ABC, góc xen giữa hai cạnh AB và AC là góc nào?',[{t:'∠A',ok:1},{t:'∠B',err:'K'},{t:'∠C',err:'K'}],'Góc xen giữa hai cạnh là góc ở đỉnh chung của hai cạnh: AB và AC chung đỉnh A.'),
+ mc('LT3','HLT','','BD là tia phân giác của góc ABC. Từ đó suy ra:',[{t:'∠ABD = ∠DBC',ok:1},{t:'AD = DC',err:'K'},{t:'BD ⊥ AC',err:'K'}],'Tia phân giác chia góc thành hai góc bằng nhau.'),
+ mc('LT4','HLT','','M là trung điểm của BC. Từ đó suy ra:',[{t:'MB = MC',ok:1},{t:'AM ⊥ BC',err:'K'},{t:'∠AMB = ∠AMC',err:'K'}],'Trung điểm chỉ cho biết hai đoạn bằng nhau. AM ⊥ BC phải chứng minh.'),
+ mc('LT5','HLT','','Trường hợp nào <b>không</b> dùng để chứng minh hai tam giác bằng nhau?',[{t:'Góc – góc – góc',ok:1},{t:'Cạnh – cạnh – cạnh',err:'K'},{t:'Góc – cạnh – góc',err:'K'}],'Hai tam giác có ba góc bằng nhau có thể to nhỏ khác nhau.'),
+ mc('LT6','HLT','','Nếu △ABD = △EBD thì:',[{t:'AD = ED và ∠BAD = ∠BED (cạnh, góc tương ứng)',ok:1},{t:'AD = BD',err:'K'},{t:'∠BAD = ∠BDE',err:'K'}],'Viết đúng thứ tự đỉnh: A↔E, B↔B, D↔D.'),
+ mc('LT7','HLT','','Hai tam giác vuông bằng nhau theo trường hợp cạnh huyền – góc nhọn khi:',[{t:'Cạnh huyền và một góc nhọn tương ứng bằng nhau',ok:1},{t:'Hai góc nhọn tương ứng bằng nhau',err:'K'},{t:'Một cạnh góc vuông và một góc nhọn bất kì',err:'K'}],'Cần đúng cạnh huyền.'),
+ mc('LT8','HLT','','Điểm cách đều hai đầu mút của đoạn thẳng AE thì:',[{t:'Nằm trên đường trung trực của AE',ok:1},{t:'Là trung điểm của AE',err:'K'},{t:'Nằm trên đoạn AE',err:'K'}],'Đường trung trực gồm mọi điểm cách đều A và E.'),
+ mc('LT9','HLT','','Đường trung trực của đoạn AE là:',[{t:'Đường thẳng vuông góc với AE tại trung điểm của AE',ok:1},{t:'Đường thẳng đi qua trung điểm của AE',err:'K'},{t:'Đường thẳng vuông góc với AE',err:'K'}],'Cần cả hai: vuông góc và đi qua trung điểm.')
+];
+HLT.forEach(x=>x.reveal=false);
+const HSL=[
+ {d:'HSL',id:'GA-a',kind:'thm',ctx:GA_A,q:'Câu a: để chứng minh △ABM = △ACM, mỗi trường hợp dưới đây dùng được không?',rows:[['c.c.c',['Có']],['c.g.c',['Có','Chưa đủ dữ kiện']],['g.c.g',['Chưa đủ dữ kiện']]],sol:'c.c.c dùng được ngay: AB = AC (gt), MB = MC (M là trung điểm), AM chung. c.g.c cũng dùng được nhưng phải suy ra trước ∠B = ∠C (△ABC cân tại A vì AB = AC), rồi dùng AB = AC, ∠B = ∠C, BM = CM. g.c.g chưa đủ: chưa có cặp góc thứ hai kề cạnh BM, CM.',reveal:true},
+ mc('GA-a2','HSL',GA_A,'Câu a: "MB = MC" lấy từ đâu?',[{t:'M là trung điểm của BC',ok:1},{t:'Giả thiết AB = AC',err:'S'},{t:'Vì AM ⊥ BC',err:'V'}],'Trung điểm ⇒ hai đoạn bằng nhau. AM ⊥ BC chưa được chứng minh.'),
+ mc('GA-b1','HSL',GA,'Câu b: cần chứng minh AD = AE. Bước ngay trước đó có thể là gì?',[{t:'Chứng minh △ADM = △AEM',ok:1},{t:'Vì △ABM = △ACM nên AD = AE',err:'L'},{t:'Vì AD = AE nên △ADM = △AEM',err:'V'},{t:'Chứng minh AD ⊥ AE',err:'L'}],'AD, AE là cạnh của △ADM và △AEM. Câu a chỉ cho các cạnh, góc của △ABM, △ACM, không có AD, AE. Cách khác cũng đúng: △BDM = △CEM ⇒ BD = CE ⇒ AD = AE.'),
+ mc('GA-b2','HSL',GA,'△ADM và △AEM là hai tam giác vuông. Em dùng trường hợp nào?',[{t:'Cạnh huyền – góc nhọn',ok:1},{t:'Cạnh – góc – cạnh',err:'K'},{t:'Hai cạnh góc vuông',err:'L'},{t:'Góc – góc – góc',err:'K'}],'Biết cạnh huyền AM chung và góc nhọn ∠DAM = ∠EAM. Chưa biết MD = ME nên không dùng hai cạnh góc vuông được.'),
+ {d:'HSL',id:'GA-b3',kind:'multi',ctx:GA,q:'Chọn <b>tất cả</b> các điều cần có (và đã có) để △ADM = △AEM:',opts:[{t:'AM là cạnh chung (cạnh huyền)',ok:1},{t:'∠DAM = ∠EAM',ok:1},{t:'∠ADM = ∠AEM = 90°',ok:1},{t:'MD = ME',err:'V'},{t:'AD = AE',err:'V'}],sol:'Cần: cạnh huyền AM chung, góc nhọn ∠DAM = ∠EAM, hai góc vuông. MD = ME và AD = AE chưa có, đó là thứ suy ra sau.',reveal:true},
+ mc('GA-b4','HSL',GA,'"∠DAM = ∠EAM" lấy từ đâu?',[{t:'Từ câu a: △ABM = △ACM nên hai góc tương ứng bằng nhau',ok:1},{t:'Đề cho AM là tia phân giác',err:'S'},{t:'Vì AD = AE',err:'V'},{t:'Nhìn hình thấy bằng nhau',err:'S'}],'Câu a đã chứng minh xong thì được dùng cho câu b. Đề không cho AM là phân giác.'),
+ mc('GA-b5','HSL',GA,'Từ △ADM = △AEM, vì sao suy ra AD = AE?',[{t:'Hai cạnh tương ứng',ok:1},{t:'Hai góc tương ứng',err:'K'},{t:'Giả thiết',err:'S'}],'AD và AE là hai cạnh tương ứng.'),
+ {d:'HSL',id:'GB-a',kind:'thm',ctx:GB_A,q:'Câu a: để chứng minh △ABD = △EBD, mỗi trường hợp dưới đây dùng được không?',rows:[['c.g.c',['Có']],['c.c.c',['Chưa đủ dữ kiện']],['g.c.g',['Chưa đủ dữ kiện']]],sol:'BA = BE (gt), ∠ABD = ∠EBD (BD phân giác), BD chung ⇒ c.g.c. Chưa biết AD = ED nên chưa dùng c.c.c.',reveal:true},
+ mc('GB-minh','HSL',GB_A+`<div class="proof">Bài làm của bạn Minh (câu a):<br>(1) BA = BE (gt)<br>(2) BD là cạnh chung<br>(3) AD = ED (vì △ABD = △EBD)<br>Vậy △ABD = △EBD (c.c.c).</div>`,'Bài làm sai ở dòng nào?',[{t:'Dòng (3): dùng chính điều đang cần chứng minh làm lí do',ok:1},{t:'Dòng (1)',err:'V'},{t:'Dòng (2)',err:'V'},{t:'Không sai',err:'V'}],'Đang cần chứng minh △ABD = △EBD thì không được dùng nó làm lí do. Đó là lập luận vòng.',{noShuffle:true}),
+ mc('GB-lan','HSL',GB_A+`<div class="proof">Bài làm của bạn Lan (câu a):<br>BA = BE (gt); BD là cạnh chung; ∠BAD = ∠BED.<br>Vậy △ABD = △EBD (c.g.c).</div>`,'Lỗi của bạn Lan là gì?',[{t:'∠BAD không phải góc xen giữa BA và BD, và ∠BAD = ∠BED chưa được chứng minh',ok:1},{t:'BD không phải cạnh chung',err:'K'},{t:'Phải ghi c.c.c',err:'K'},{t:'Không có lỗi',err:'K'}],'Góc xen giữa BA và BD là ∠ABD. ∠BED = 90° là điều câu b mới chứng minh.'),
+ mc('GB-b1','HSL',GB_B,'Câu b: "DE ⊥ BC" nghĩa là phải chứng minh góc nào bằng 90°?',[{t:'∠DEB',ok:1},{t:'∠EDB',err:'K'},{t:'∠ABD',err:'K'},{t:'∠ADB',err:'K'}],'DE ⊥ BC tại E nên góc tạo bởi ED và EB là góc vuông.'),
+ mc('GB-b2','HSL',GB_B,'Vì sao ∠DEB = ∠DAB?',[{t:'Hai góc tương ứng của △ABD = △EBD (câu a)',ok:1},{t:'Vì DE ⊥ BC',err:'V'},{t:'Hai góc đối đỉnh',err:'K'}],'Dùng kết quả câu a. "Vì DE ⊥ BC" là dùng điều đang cần chứng minh.'),
+ mc('GB-c1','HSL',GB,'Câu c: cách nào đủ để kết luận BD là đường trung trực của AE?',[{t:'B và D đều cách đều A và E',ok:1},{t:'BD ⊥ AE',err:'L'},{t:'BD đi qua trung điểm của AE',err:'L'},{t:'△ABD = △EBD',err:'L'}],'Hai điểm cùng cách đều A và E thì đường thẳng qua hai điểm đó là trung trực. Chỉ vuông góc, hoặc chỉ qua trung điểm, là chưa đủ.'),
+ mc('GB-c2','HSL',GB,'"DA = DE" lấy từ đâu?',[{t:'Câu b đã chứng minh',ok:1},{t:'Giả thiết',err:'S'},{t:'Vì BD là trung trực',err:'V'}],'Câu trước chứng minh xong thì dùng được ở câu sau.'),
+ {d:'HSL',id:'P1',kind:'thm',ctx:`<b>Phiếu 01:</b> Cho tứ giác ABDC có AB = AC và DB = DC. Biết ∠DAC = 60°. Tính ∠DAB.${FIG_P1}`,q:'Cần dùng tính chất nào để giải bài? Rồi điền ∠DAB.',rows:[['Tổng ba góc trong tam giác',['Không dùng','Chưa đủ dữ kiện']],['c.g.c',['Chưa đủ dữ kiện']],['c.c.c',['Có']],['g.c.g',['Chưa đủ dữ kiện']]],num:{lab:'∠DAB =',ans:new F(60),unit:'°'},sol:'AB = AC, DB = DC, AD chung ⇒ △ABD = △ACD (c.c.c) ⇒ ∠DAB = ∠DAC = 60°.',reveal:true},
+ {d:'HSL',id:'P2',kind:'thm',ctx:`<b>Phiếu 02:</b> Cho △ABC và △DEF có AB = DE, AC = DF, ∠BAC = ∠EDF = 60° và ∠ABC = 45°. Tính ∠EFD.${FIG_P2}`,q:'Cần dùng tính chất nào để giải bài? Rồi điền ∠EFD.',rows:[['c.c.c',['Chưa đủ dữ kiện']],['Tổng ba góc trong tam giác',['Có']],['g.c.g',['Chưa đủ dữ kiện']],['c.g.c',['Có']]],num:{lab:'∠EFD =',ans:new F(75),unit:'°'},sol:'AB = DE, ∠A = ∠D, AC = DF ⇒ △ABC = △DEF (c.g.c) ⇒ ∠EFD = ∠ACB = 180° − 60° − 45° = 75°.',reveal:true},
+ {d:'HSL',id:'P3',kind:'thm',ctx:`<b>Phiếu 03:</b> Cho △ABC và △DEF có AB = DE, ∠BAC = ∠EDF = 48° và ∠ABC = ∠DEF = 67°. Biết AC = 5 cm. Tính DF.${FIG_P3}`,q:'Cần dùng tính chất nào để giải bài? Rồi điền DF.',rows:[['c.g.c',['Chưa đủ dữ kiện']],['g.c.g',['Có']],['Tổng ba góc trong tam giác',['Không dùng','Có']],['c.c.c',['Chưa đủ dữ kiện']]],num:{lab:'DF =',ans:new F(5),unit:'cm'},sol:'∠A = ∠D, AB = DE, ∠B = ∠E ⇒ △ABC = △DEF (g.c.g) ⇒ DF = AC = 5 cm.',reveal:true}
+];
+
+
+// ================= Phần 4: hình — bản đồ kiến thức × độ sâu =================
+const NODE={G1:'Góc đối đỉnh, kề bù',G2:'Tia phân giác',G3:'Tính chất hai đường thẳng song song',G4:'Dấu hiệu hai đường thẳng song song',G5:'Tổng ba góc, tam giác vuông',G6:'Suy ra cạnh, góc tương ứng',G7:'Trường hợp c.c.c',G8:'Trường hợp c.g.c',G9:'Trường hợp g.c.g',G10:'Tam giác vuông: cạnh huyền – góc nhọn',G11:'Tam giác cân',G12:'Đường trung trực',G13:'Trung điểm',G14:'Vuông góc từ hai góc kề bù bằng nhau'};
+const DEPTH={0:'Nhận trường hợp trên hình',1:'Chứng minh 1 bước (đủ dữ kiện)',2:'2 bước (phải suy ra 1 dữ kiện trước)',3:'3 bước trở lên (đi vòng, dùng câu trước)'};
+// --- hình hai tam giác có đánh dấu (toạ độ màn hình) ---
+function pairFig(m){const T=m.pts||{A:[46,24],B:[14,150],C:[176,150]};const off=225,sx=18;const names=[['A','B','C'],['D','E','F']];
+ let o=`<svg viewBox="0 0 440 185" width="420">`;const P=(t,k)=>{const p=T[names[0][names[t].indexOf(k)]];return [p[0]+t*off+sx,p[1]+4]};
+ const ln=(a,b)=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="currentColor" stroke-width="1.7"/>`;
+ for(let t=0;t<2;t++){const [a,b,c]=names[t].map(k=>P(t,k));o+=ln(a,b)+ln(b,c)+ln(c,a);
+  const map={};names[t].forEach((k,i)=>map[names[0][i]]=P(t,k));
+  Object.entries(m.sides||{}).forEach(([s,n])=>{const p=map[s[0]],q=map[s[1]];const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2;const L=Math.hypot(q[0]-p[0],q[1]-p[1]);const ux=(q[0]-p[0])/L,uy=(q[1]-p[1])/L,vx=-uy,vy=ux;
+   for(let k=0;k<n;k++){const d=(k-(n-1)/2)*5;o+=`<line x1="${mx+ux*d-vx*7}" y1="${my+uy*d-vy*7}" x2="${mx+ux*d+vx*7}" y2="${my+uy*d+vy*7}" stroke="var(--teal)" stroke-width="2"/>`}});
+  Object.entries(m.ang||{}).forEach(([v,n])=>{const V=map[v];const oth=names[0].filter(x=>x!==v).map(x=>map[x]);const a1=Math.atan2(oth[0][1]-V[1],oth[0][0]-V[0]),a2=Math.atan2(oth[1][1]-V[1],oth[1][0]-V[0]);let s=a1,e=a2;let d=e-s;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+   for(let k=0;k<n;k++){const r=16+k*5;const x1=V[0]+r*Math.cos(s),y1=V[1]+r*Math.sin(s),x2=V[0]+r*Math.cos(s+d),y2=V[1]+r*Math.sin(s+d);o+=`<path d="M${x1.toFixed(1)},${y1.toFixed(1)} A${r},${r} 0 0 ${d>0?1:0} ${x2.toFixed(1)},${y2.toFixed(1)}" fill="none" stroke="var(--teal)" stroke-width="2"/>`}});
+  if(m.right){const V=map[m.right];const oth=names[0].filter(x=>x!==m.right).map(x=>map[x]);const u=oth.map(q=>{const L=Math.hypot(q[0]-V[0],q[1]-V[1]);return [(q[0]-V[0])/L*11,(q[1]-V[1])/L*11]});o+=`<path d="M${V[0]+u[0][0]},${V[1]+u[0][1]} L${V[0]+u[0][0]+u[1][0]},${V[1]+u[0][1]+u[1][1]} L${V[0]+u[1][0]},${V[1]+u[1][1]}" fill="none" stroke="currentColor" stroke-width="1.4"/>`}
+  names[t].forEach((k,i)=>{const p=P(t,k),c=[(T.A[0]+T.B[0]+T.C[0])/3+t*off+sx,(T.A[1]+T.B[1]+T.C[1])/3+4];const dx=p[0]-c[0],dy=p[1]-c[1],L=Math.hypot(dx,dy);o+=`<text x="${(p[0]+dx/L*14-5).toFixed(0)}" y="${(p[1]+dy/L*14+5).toFixed(0)}" font-size="15" font-weight="700" fill="currentColor">${k}</text>`})}
+ return o+'</svg>'}
+const RIGHT={A:[20,30],B:[20,150],C:[180,150]};
+const CASEOPTS=['c.c.c','c.g.c','g.c.g','Cạnh huyền – góc nhọn','Chưa đủ để kết luận'];
+const rec=(id,marks,ans,node,sol)=>({d:'HINH',id,kind:'mcq',noShuffle:true,node,depth:0,ctx:`Hai tam giác có các cạnh, góc được đánh dấu bằng nhau (cùng số gạch hoặc cùng số cung là bằng nhau).${pairFig(marks)}`,q:'Hai tam giác này bằng nhau theo trường hợp nào?',opts:CASEOPTS.map((t,i)=>ans.includes(i)?{t,ok:1}:{t,err:'K'}),sol,reveal:true});
+const GEO_REC=[
+ rec('R1',{sides:{AB:1,BC:2,CA:3}},[0],['G7'],'Ba cặp cạnh bằng nhau ⇒ c.c.c.'),
+ rec('R2',{sides:{AB:1,CA:2},ang:{A:1}},[1],['G8'],'Góc A nằm giữa hai cạnh AB và AC ⇒ c.g.c.'),
+ rec('R3',{sides:{AB:1,BC:2},ang:{A:1}},[4],['G8'],'Góc A không nằm giữa hai cạnh AB và BC (góc xen giữa là góc B), nên chưa kết luận được.'),
+ rec('R4',{sides:{BC:1},ang:{B:1,C:2}},[2],['G9'],'Cạnh BC nằm giữa hai góc B và C ⇒ g.c.g.'),
+ rec('R5',{ang:{A:1,B:2,C:3}},[4],['G9'],'Ba góc bằng nhau chưa đủ: hai tam giác có thể to nhỏ khác nhau.'),
+ rec('R6',{pts:RIGHT,sides:{AC:1},ang:{C:1},right:'B'},[3,2],['G10'],'Hai tam giác vuông có cạnh huyền AC và một góc nhọn bằng nhau ⇒ cạnh huyền – góc nhọn.'),
+ rec('R7',{sides:{AB:1,BC:2},ang:{B:1}},[1],['G8'],'Góc B nằm giữa hai cạnh AB và BC ⇒ c.g.c.'),
+ rec('R8',{sides:{CA:1,BC:2},ang:{A:1}},[4],['G8'],'Góc A không nằm giữa CA và BC (góc xen giữa là góc C), nên chưa kết luận được.')];
+// --- hai đường thẳng song song ---
+const FIG_PAR=(()=>{const A=[120,70],B=[120+92,70+160],ux=1,L=(x1,y1,x2,y2,c='currentColor')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="1.7"/>`;
+ let o=`<svg viewBox="0 0 380 290" width="380">`+L(20,70,360,70)+L(20,230,360,230)+L(120-29,70-50,212+29,230+50);
+ o+=`<text x="345" y="62" font-size="15" font-style="italic" fill="currentColor">a</text><text x="345" y="222" font-size="15" font-style="italic" fill="currentColor">b</text><text x="248" y="284" font-size="15" font-style="italic" fill="currentColor">c</text>`;
+ o+=`<circle cx="${A[0]}" cy="${A[1]}" r="3" fill="currentColor"/><text x="${A[0]-22}" y="${A[1]-8}" font-size="15" font-weight="700" fill="currentColor">A</text><circle cx="${B[0]}" cy="${B[1]}" r="3" fill="currentColor"/><text x="${B[0]-24}" y="${B[1]+20}" font-size="15" font-weight="700" fill="currentColor">B</text>`;
+ const lab=(p,ang,r,t)=>`<text x="${(p[0]+r*Math.cos(ang)).toFixed(1)}" y="${(p[1]+r*Math.sin(ang)).toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="600" fill="var(--teal)">${t}</text>`;
+ const cd=Math.atan2(160,92),cu=cd+Math.PI;const mid=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return a+d/2};
+ const b1=mid(0,cd),b2=mid(0,cu),b3=mid(Math.PI,cu);
+ o+=lab(A,b1,22,'1')+lab(A,b1,46,'60°')+lab(B,b1,22,'1')+lab(B,b2,22,'2')+lab(B,b3,22,'3');
+ return o+'</svg>'})();
+const PARCTX=`Cho a // b. Đường thẳng c cắt a tại A, cắt b tại B (hình).${FIG_PAR}`;
+const tm=(id,node,depth,ctx,q,rows,num,sol)=>({d:'HINH',id,kind:'thm',node,depth,ctx,q,rows,num,sol,reveal:true});
+const mq=(id,node,depth,ctx,q,opts,sol,extra={})=>Object.assign({d:'HINH',id,kind:'mcq',node,depth,ctx,q,opts,sol,reveal:true},extra);
+const mu=(id,node,depth,ctx,q,opts,sol)=>({d:'HINH',id,kind:'multi',node,depth,ctx,q,opts,sol,reveal:true});
+const GEO_PAR=[
+ tm('PAR1',['G3','G1'],1,PARCTX,'Biết ∠A₁ = 60°. Tính ∠B₃. Cần dùng tính chất nào để giải bài?',[['Hai góc so le trong',['Có']],['Hai góc đối đỉnh',['Không dùng','Có']],['Hai góc kề bù',['Không dùng','Có']],['Tổng ba góc trong tam giác',['Không dùng']]],{lab:'∠B₃ =',ans:new F(60),unit:'°'},'∠B₃ và ∠A₁ là hai góc so le trong, a // b nên ∠B₃ = ∠A₁ = 60°.'),
+ tm('PAR2',['G3','G1'],1,PARCTX,'Biết ∠A₁ = 60°. Tính ∠B₂. Cần dùng tính chất nào để giải bài?',[['Hai góc đồng vị',['Có','Không dùng']],['Hai góc kề bù',['Có']],['Hai góc so le trong',['Không dùng','Có']],['Tổng ba góc trong tam giác',['Không dùng']]],{lab:'∠B₂ =',ans:new F(120),unit:'°'},'∠B₁ = ∠A₁ = 60° (đồng vị); ∠B₂ kề bù với ∠B₁ nên ∠B₂ = 180° − 60° = 120°.'),
+ mq('PAR3',['G4'],1,`Đường thẳng c cắt hai đường thẳng a và b tại A và B (hình giống trên, nhưng chưa biết a // b).${FIG_PAR}`,'Biết ∠A₁ = 60° và ∠B₃ = 60°. Kết luận nào đúng?',[{t:'a // b vì có hai góc so le trong bằng nhau',ok:1},{t:'a // b vì có hai góc đối đỉnh bằng nhau',err:'K'},{t:'Chưa kết luận được a và b có song song không',err:'K'},{t:'a ⊥ b',err:'K'}],'∠A₁ và ∠B₃ ở vị trí so le trong và bằng nhau ⇒ a // b.'),
+ mq('PAR4',['G4'],1,'','Đường thẳng a ⊥ c và đường thẳng b ⊥ c. Kết luận nào đúng?',[{t:'a // b',ok:1},{t:'a ⊥ b',err:'K'},{t:'a và b cắt nhau',err:'K'},{t:'Chưa kết luận được',err:'K'}],'Hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì song song với nhau.')];
+// --- các bài từ đề cương ---
+const FIG_A0=fig({A:[3,4.2],B:[0,0],C:[6,0],M:[3,0]},[['A','B'],['A','C'],['B','C'],['A','M']],{A:[-5,-8],B:[-16,14],C:[6,14],M:[-5,18]});
+const CTX_A0=`<b>Đề 2 – Bài 4:</b> Cho △ABC có AB = AC. Gọi M là trung điểm của BC. a) Chứng minh △ABM = △ACM. b) Chứng minh AM ⊥ BC.${FIG_A0}`;
+const GEO_A=[
+ mq('PA-b1',['G14'],2,CTX_A0,'Câu b: muốn chứng minh AM ⊥ BC, cần chứng minh điều gì?',[{t:'∠AMB = 90°',ok:1},{t:'AB = AC',err:'L'},{t:'MB = MC',err:'L'},{t:'AM là cạnh chung',err:'L'}],'AM ⊥ BC nghĩa là góc tạo bởi AM và BC bằng 90°, ví dụ ∠AMB = 90°. Các điều kia đã có, nhưng không trực tiếp cho góc vuông.'),
+ mq('PA-b2',['G6'],2,CTX_A0,'Từ câu a (△ABM = △ACM) suy ra được điều gì giúp chứng minh câu b?',[{t:'∠AMB = ∠AMC (hai góc tương ứng)',ok:1},{t:'∠BAM = ∠ACM',err:'K'},{t:'∠AMB = ∠ABM',err:'K'},{t:'AM = BC',err:'K'}],'Đỉnh tương ứng: A↔A, B↔C, M↔M, nên ∠AMB = ∠AMC.'),
+ mq('PA-b3',['G1','G14'],2,CTX_A0,'Biết ∠AMB = ∠AMC và hai góc này kề bù. Suy ra:',[{t:'∠AMB = ∠AMC = 90°',ok:1},{t:'∠AMB = ∠AMC = 180°',err:'K'},{t:'∠AMB = ∠AMC = 45°',err:'K'},{t:'Chưa suy ra được gì',err:'K'}],'Hai góc kề bù có tổng 180°, lại bằng nhau, nên mỗi góc bằng 90° ⇒ AM ⊥ BC.')];
+const FIG_GB2=fig({A:[0,0],B:[0,3],C:[4,0],D:[1.5,0],E:[2.4,1.2],F:[0,-2]},[['B','F'],['A','C'],['B','C'],['B','D'],['E','F']],{A:[-16,8],B:[-16,-4],C:[8,14],D:[2,18],E:[8,-6],F:[-16,10]},{s:48});
+const CTX_B2=`<b>Đề 4 – Bài 4:</b> Cho △ABC vuông tại A. Tia phân giác của góc B cắt AC tại D. Trên cạnh BC lấy E sao cho BE = BA (đã chứng minh: △ABD = △EBD, DE = DA, DE ⊥ BC). Gọi F là giao điểm của tia BA và tia ED. Chứng minh DF = DC.${FIG_GB2}`;
+const GEO_B=[
+ mq('GB-d1',['G6'],3,CTX_B2,'DF và DC là cạnh của hai tam giác nào cần chứng minh bằng nhau?',[{t:'△ADF và △EDC',ok:1},{t:'△ABD và △EBD',err:'L'},{t:'△BDF và △BDC',err:'L'},{t:'△ADE và △FDC',err:'L'}],'Cần hai tam giác mà DF và DC là hai cạnh tương ứng: △ADF (chứa DF) và △EDC (chứa DC).'),
+ mu('GB-d2',['G9','G1'],3,CTX_B2,'Chọn <b>tất cả</b> các điều cần có (và đã có) để △ADF = △EDC:',[{t:'∠DAF = ∠DEC = 90°',ok:1},{t:'DA = DE',ok:1},{t:'∠ADF = ∠EDC',ok:1},{t:'DF = DC',err:'V'},{t:'AF = EC',err:'V'}],'Có: hai góc vuông tại A và E, DA = DE (đã chứng minh), ∠ADF = ∠EDC (đối đỉnh). DF = DC là điều cần chứng minh; AF = EC chưa có.'),
+ mq('GB-d3',['G1'],3,CTX_B2,'Vì sao ∠ADF = ∠EDC?',[{t:'Hai góc đối đỉnh',ok:1},{t:'Hai góc kề bù',err:'K'},{t:'Vì DF = DC',err:'V'},{t:'Nhìn hình thấy bằng nhau',err:'S'}],'F, D, E thẳng hàng và A, D, C thẳng hàng nên ∠ADF và ∠EDC đối đỉnh.')];
+const FIG_PC=fig({A:[3,4],B:[0,0],C:[6,0],D:[3,0],M:[3,-4]},[['A','B'],['A','C'],['B','C'],['A','M'],['B','M']],{A:[-5,-8],B:[-16,6],C:[6,6],D:[6,16],M:[-5,18]},{s:40});
+const CTX_PC=`<b>Đề 3 – Bài 4:</b> Cho △ABC cân tại A. D là trung điểm của BC. Trên tia đối của tia DA lấy M sao cho DM = DA. Chứng minh AC // BM.${FIG_PC}`;
+const GEO_C=[
+ mq('PC1',['G4'],3,CTX_PC,'Để chứng minh AC // BM, em cần cặp góc nào bằng nhau?',[{t:'∠DAC = ∠DMB',ok:1},{t:'∠ACD = ∠MBD',ok:1},{t:'∠BAC = ∠ABM',err:'L'},{t:'∠ADC = ∠MDB',err:'L'}],'∠DAC và ∠DMB (hoặc ∠ACD và ∠MBD) là cặp góc so le trong. ∠ADC = ∠MDB là hai góc đối đỉnh, luôn bằng nhau, không cho biết AC // BM.'),
+ mq('PC2',['G6'],3,CTX_PC,'Muốn có cặp góc so le trong đó bằng nhau, em chứng minh hai tam giác nào bằng nhau?',[{t:'△ADC và △MDB',ok:1},{t:'△ABD và △ACD',err:'L'},{t:'△ABM và △ACM',err:'L'},{t:'△ABC và △MBC',err:'L'}],'∠DAC thuộc △ADC, ∠DMB thuộc △MDB.'),
+ mu('PC3',['G8','G13'],3,CTX_PC,'Chọn <b>tất cả</b> các điều cần có (và đã có) để △ADC = △MDB:',[{t:'DA = DM',ok:1},{t:'DC = DB',ok:1},{t:'∠ADC = ∠MDB',ok:1},{t:'AC = MB',err:'V'},{t:'∠DAC = ∠DMB',err:'V'}],'DA = DM (giả thiết), DC = DB (D là trung điểm), ∠ADC = ∠MDB (đối đỉnh) ⇒ c.g.c. AC = MB và ∠DAC = ∠DMB là thứ suy ra sau.'),
+ mq('PC4',['G1'],3,CTX_PC,'Vì sao ∠ADC = ∠MDB?',[{t:'Hai góc đối đỉnh',ok:1},{t:'Hai góc kề bù',err:'K'},{t:'Vì AC // BM',err:'V'},{t:'Nhìn hình thấy bằng nhau',err:'S'}],'A, D, M thẳng hàng và B, D, C thẳng hàng ⇒ ∠ADC và ∠MDB đối đỉnh.')];
+const FIG_PD=fig({A:[3,5],B:[0,0],C:[6,0],D:[4.412,2.647],E:[1.588,2.647]},[['A','B'],['A','C'],['B','C'],['B','D'],['C','E'],['D','E']],{A:[-5,-8],B:[-16,14],C:[6,14],D:[8,0],E:[-18,0]},{s:42});
+const CTX_PD=`<b>Đề 6 – Bài 3:</b> Cho △ABC cân tại A (∠A < 90°). Kẻ BD ⊥ AC (D ∈ AC), CE ⊥ AB (E ∈ AB). a) Chứng minh △ADE cân. b) Chứng minh DE // BC.${FIG_PD}`;
+const GEO_D=[
+ mq('PD1',['G11'],2,CTX_PD,'Câu a: muốn chứng minh △ADE cân tại A, cần chứng minh điều gì?',[{t:'AD = AE',ok:1},{t:'DE = BC',err:'L'},{t:'∠ADE = 90°',err:'L'},{t:'BD = CE',err:'L'}],'Tam giác cân tại A khi hai cạnh bên AD và AE bằng nhau.'),
+ mq('PD2',['G6'],2,CTX_PD,'AD = AE suy ra từ hai tam giác nào bằng nhau?',[{t:'△ABD và △ACE',ok:1},{t:'△BDC và △CEB',ok:1},{t:'△ADE và △ABC',err:'L'},{t:'△ABD và △BDC',err:'L'}],'Cách 1: △ABD = △ACE ⇒ AD = AE. Cách 2: △BDC = △CEB ⇒ CD = BE ⇒ AD = AE.'),
+ mq('PD3',['G10','G11'],2,CTX_PD,'△ABD và △ACE (vuông tại D và E) bằng nhau theo trường hợp nào, dựa trên những gì?',[{t:'Cạnh huyền – góc nhọn: AB = AC, ∠A chung',ok:1},{t:'Cạnh huyền – góc nhọn: AB = AC, ∠ABD = ∠ACE',err:'V'},{t:'c.g.c: AB = AC, ∠A chung, AD = AE',err:'V'},{t:'c.c.c',err:'K'}],'AB = AC (△ABC cân), ∠A là góc chung ⇒ cạnh huyền – góc nhọn. ∠ABD = ∠ACE và AD = AE là thứ suy ra sau.'),
+ mq('PD4',['G4'],3,CTX_PD,'Câu b: muốn có DE // BC, em dùng cặp góc nào bằng nhau?',[{t:'∠ADE = ∠ACB',ok:1},{t:'∠AED = ∠ABC',ok:1},{t:'∠ADE = ∠AED',err:'L'},{t:'∠DBC = ∠ECB',err:'L'}],'∠ADE và ∠ACB (hoặc ∠AED và ∠ABC) ở vị trí đồng vị.'),
+ mq('PD5',['G11','G5'],3,CTX_PD,'Vì sao ∠ADE = ∠ACB?',[{t:'Cả hai đều bằng (180° − ∠A) : 2, vì △ADE và △ABC cùng cân tại A',ok:1},{t:'Vì DE // BC',err:'V'},{t:'Hai góc đối đỉnh',err:'K'},{t:'Hai góc so le trong',err:'K'}],'Tam giác cân có hai góc đáy bằng nhau, mỗi góc bằng (180° − góc ở đỉnh) : 2.')];
+const FIG_PE=fig({A:[1,3],B:[0,0],C:[4,0],M:[2,0],D:[3,-3]},[['A','B'],['A','C'],['B','C'],['A','D'],['C','D']],{A:[-6,-8],B:[-16,6],C:[6,6],M:[-14,18],D:[6,10]},{s:42});
+const CTX_PE=`<b>Đề 14 – Bài 4:</b> Cho △ABC, M là trung điểm của BC. Trên tia đối của tia MA lấy D sao cho MD = MA. a) Chứng minh △AMB = △DMC. b) Chứng minh AB // CD.${FIG_PE}`;
+const GEO_E=[
+ mu('PE1',['G8','G13','G1'],1,CTX_PE,'Chọn <b>tất cả</b> các điều cần có (và đã có) để △AMB = △DMC:',[{t:'MA = MD',ok:1},{t:'MB = MC',ok:1},{t:'∠AMB = ∠DMC',ok:1},{t:'AB = DC',err:'V'},{t:'∠MAB = ∠MDC',err:'V'}],'MA = MD (giả thiết), MB = MC (M là trung điểm), ∠AMB = ∠DMC (đối đỉnh) ⇒ c.g.c.'),
+ mq('PE2',['G4','G6'],2,CTX_PE,'Câu b: vì sao AB // CD?',[{t:'∠MAB = ∠MDC (hai góc tương ứng), là cặp góc so le trong',ok:1},{t:'Vì AB = CD',err:'L'},{t:'Vì ∠AMB = ∠DMC',err:'L'},{t:'Vì M là trung điểm BC',err:'L'}],'Từ câu a, ∠MAB = ∠MDC; hai góc này ở vị trí so le trong ⇒ AB // CD.')];
+
+// --- câu thẳng 1 bước cho các mảnh chỉ xuất hiện trong bài dài: để tách "không biết" với "biết mà không nối được" ---
+const GEO_S=[
+ mq('S6',['G6'],1,'','Biết △ABC = △MNP. Cạnh nào bằng cạnh BC?',[{t:'NP',ok:1},{t:'MN',err:'K'},{t:'MP',err:'K'},{t:'Chưa biết được',err:'K'}],'Viết theo thứ tự đỉnh tương ứng: A↔M, B↔N, C↔P, nên BC = NP.'),
+ mq('S6b',['G6'],1,'','Biết △ABC = △MNP. Góc nào bằng ∠ACB?',[{t:'∠MPN',ok:1},{t:'∠MNP',err:'K'},{t:'∠NMP',err:'K'},{t:'Chưa biết được',err:'K'}],'C↔P nên ∠ACB = ∠MPN.'),
+ mq('S5',['G5'],1,'','△ABC vuông tại A, ∠B = 35°. Tính ∠C.',[{t:'55°',ok:1},{t:'145°',err:'K'},{t:'35°',err:'K'},{t:'65°',err:'K'}],'Trong tam giác vuông, hai góc nhọn có tổng 90°: ∠C = 90° − 35° = 55°.'),
+ mq('S11',['G11'],1,'','△ABC cân tại A, ∠B = 70°. Tính ∠A.',[{t:'40°',ok:1},{t:'70°',err:'K'},{t:'55°',err:'K'},{t:'110°',err:'K'}],'Tam giác cân tại A thì ∠C = ∠B = 70°, nên ∠A = 180° − 70° − 70° = 40°.'),
+ mq('S12',['G12'],1,'','Điểm M nằm trên đường trung trực của đoạn thẳng AB. Kết luận nào chắc chắn đúng?',[{t:'MA = MB',ok:1},{t:'M là trung điểm của AB',err:'K'},{t:'MA ⊥ AB',err:'K'},{t:'Chưa kết luận được',err:'K'}],'Điểm nằm trên đường trung trực thì cách đều hai đầu mút: MA = MB. M chưa chắc nằm trên AB.'),
+ mq('S14',['G14'],1,'','Ba điểm B, H, C thẳng hàng (H nằm giữa B và C). Biết ∠AHB = ∠AHC. Kết luận nào đúng?',[{t:'AH ⊥ BC',ok:1},{t:'H là trung điểm của BC',err:'L'},{t:'AH là tia phân giác của ∠BAC',err:'L'},{t:'Chưa kết luận được',err:'K'}],'∠AHB và ∠AHC kề bù và bằng nhau nên mỗi góc bằng 90°, vậy AH ⊥ BC.')];
+// --- gắn nhãn cho các câu cũ founder đánh giá tốt ---
+const TAG={'GA-b1':[['G6'],2],'GA-b2':[['G10'],2],'GA-a':[['G7','G13'],1],'GA-a2':[['G13'],1],'GA-b3':[['G10'],2],'GA-b4':[['G6'],2],'GA-b5':[['G6'],2],'GB-a':[['G8','G2'],1],'GB-minh':[['G7'],1],'GB-lan':[['G8'],1],'GB-b1':[['G14'],2],'GB-b2':[['G6'],2],'GB-c1':[['G12'],3],'GB-c2':[['G12'],3],'P1':[['G7'],1],'P2':[['G8','G5'],1],'P3':[['G9'],1]};
+const GEO_OLD=Object.entries(TAG).map(([id,[node,depth]])=>Object.assign({},HSL.find(x=>x.id===id),{d:'HINH',node,depth,reveal:true}));
+const GEO=[...GEO_REC,...GEO_PAR,...GEO_S,...GEO_OLD,...GEO_A,...GEO_B,...GEO_C,...GEO_D,...GEO_E];
+const geoById=id=>GEO.find(x=>x.id===id);
+const HINH_DIAG=['R1','R2','R3','R4','R6','PAR1','PAR3','GA-a','GB-a','GB-minh','GB-lan','S6','S5','S11','S12','S14','GA-b3','GA-b4','GA-b5','PD3','PD5','GB-c1'];
+
+const HINT={G1:'Hai góc đối đỉnh thì bằng nhau; hai góc kề bù có tổng 180°.',G2:'Tia phân giác chia góc thành hai góc bằng nhau.',G3:'Hai đường thẳng song song: các góc so le trong bằng nhau, đồng vị bằng nhau.',G4:'Muốn chứng minh song song: tìm một cặp góc so le trong (hoặc đồng vị) bằng nhau.',G5:'Tổng ba góc của tam giác bằng 180°.',G6:'Hai tam giác bằng nhau thì các cạnh, góc tương ứng bằng nhau. Xác định đỉnh tương ứng trước.',G7:'c.c.c: ba cặp cạnh bằng nhau.',G8:'c.g.c: góc phải nằm giữa hai cạnh.',G9:'g.c.g: cạnh phải nằm giữa hai góc.',G10:'Tam giác vuông: cạnh huyền là cạnh đối diện góc vuông.',G11:'Tam giác cân: hai cạnh bên bằng nhau, hai góc đáy bằng nhau.',G12:'Đường trung trực của đoạn thẳng: vuông góc tại trung điểm; điểm trên đó cách đều hai đầu mút.',G13:'Trung điểm chia đoạn thẳng thành hai đoạn bằng nhau.',G14:'Hai góc kề bù mà bằng nhau thì mỗi góc bằng 90°.'};
+GEO.forEach(it=>{if(!it.hint)it.hint=HINT[it.node[0]]+' Đọc lại đề và chọn lại.'});
+// chuỗi bước của một bài nhiều bước, làm theo thứ tự
+const CHAINS=[['PA-b1','PA-b2','PA-b3'],['GA-b1','GA-b2','GA-b3','GA-b4','GA-b5'],['GB-d1','GB-d2','GB-d3'],['PC1','PC2','PC3','PC4'],['PD1','PD2','PD3','PD4','PD5'],['PE1','PE2']];
+// phân loại: mảnh hổng kiến thức (sai ở bậc 0–1 hoặc sai lỗi K) vs chỉ vướng khi nằm trong bài nhiều bước
+function geoStats(logs){const node={},depth={};logs.forEach(l=>{const deep=l.dp>=2;const kerr=!l.ok&&(l.e||[]).includes('K');
+ (l.n||[]).forEach(k=>{const o=node[k]||(node[k]={n:0,ok:0,sn:0,sok:0,dn:0,dok:0,k:0});o.n++;if(l.ok)o.ok++;if(deep){o.dn++;if(l.ok)o.dok++}else{o.sn++;if(l.ok)o.sok++}if(kerr)o.k++});
+ if(l.dp!=null){const o=depth[l.dp]||(depth[l.dp]={n:0,ok:0});o.n++;if(l.ok)o.ok++}});
+ Object.values(node).forEach(o=>{o.st=(o.sok<o.sn||o.k>0)?'help':o.dok<o.dn?'self':'ok'});return {node,depth}}
+function pickGeo(){const L=S.logs.filter(l=>l.d==='HINH');if(S.geoQ&&S.geoQ.length){const id=S.geoQ.shift();save();return geoById(id)}
+ const st=geoStats(L.slice(-60));const kw=Object.keys(st.node).filter(k=>st.node[k].st==='help');const dw=Object.keys(st.node).filter(k=>st.node[k].st==='self');
+ const last=L.slice(-4).map(l=>l.id);let pool=GEO.filter(it=>!last.includes(it.id));
+ if(kw.length&&Math.random()<0.6){const w=pool.filter(it=>it.depth<2&&it.node.some(k=>kw.includes(k)));if(w.length)return pick(w)}
+ if((dw.length||!kw.length)&&Math.random()<0.6){const c=pick(CHAINS);S.geoQ=c.slice(1);save();return geoById(c[0])}
+ return pick(pool)}
+window.__geo={geoById,HINH_DIAG,GEO};
+
+// ================= Bài hình dẫn từng bước (D-017, bản tuyến tính) =================
+// Mỗi bài là chuỗi bước như lời chị dẫn. Hướng làm: chọn từ Hộp đồ nghề cố định (giống nhau cho mọi bài).
+// Tên góc, tên tam giác, các cặp bằng nhau: em tự gõ, máy chấm bằng mô hình hình.
+const TOOLBOX=['Góc so le trong','Góc đồng vị','Góc trong cùng phía','Cùng vuông góc với một đường thẳng thứ ba','Cùng song song với một đường thẳng thứ ba','Hai góc đối đỉnh','Hai góc kề bù','Hai tam giác bằng nhau','Tam giác cân','Tia phân giác','Trung điểm','Đường trung trực','Tổng ba góc trong tam giác','Cùng bằng một góc (hoặc đoạn) thứ ba'];
+const SOURCES=['Giả thiết (đề cho)','Trung điểm','Tia phân giác','Hai góc đối đỉnh','Cạnh chung hoặc góc chung','Tam giác cân','Câu trước đã chứng minh','Hai tam giác bằng nhau','Hai đường thẳng song song','Nhìn hình thấy bằng nhau'];
+const STEPT={nho:'Nhớ hướng chứng minh',loc:'Lọc hướng theo đề',ten:'Gọi tên góc, cạnh trên hình',nguoc:'Truy ngược một bậc',tamgiac:'Chọn hai tam giác, đỉnh tương ứng',rap:'Ráp dữ kiện từ đề',tinh:'Tính ra kết luận',xuoi:'Trình bày xuôi'};
+const LVL=['Tự làm','Cần gợi ý hướng nhìn','Cần gợi ý cụ thể','Phải xem đáp án'];
+// --- mô hình hình: các đường thẳng là dãy điểm thẳng hàng theo thứ tự ---
+const nm=s=>String(s||'').toUpperCase().replace(/GÓC|∠|△|TAM GIÁC|\s/g,'').replace(/[^A-Z]/g,'');
+function rayKey(M,V,P){for(let i=0;i<M.lines.length;i++){const L=M.lines[i],a=L.indexOf(V),b=L.indexOf(P);if(a>=0&&b>=0&&a!==b)return i+(b>a?'+':'-')}return null}
+function angKey(M,s){s=nm(s);if(s.length!==3)return null;const [P,V,Q]=s;const r1=rayKey(M,V,P),r2=rayKey(M,V,Q);if(!r1||!r2||r1===r2)return null;if(r1.slice(0,-1)===r2.slice(0,-1))return null;return V+':'+[r1,r2].sort().join('|')}
+const segKey=s=>{s=nm(s);return s.length===2&&s[0]!==s[1]?'S:'+[...s].sort().join(''):null};
+const elKey=(M,s)=>{const t=nm(s);return t.length===2?segKey(t):t.length===3?angKey(M,t):null};
+const factKey=(M,s)=>{const p=String(s).split('=');if(p.length!==2)return null;const a=elKey(M,p[0]),b=elKey(M,p[1]);if(!a||!b||a===b)return null;if(a.startsWith('S:')!==b.startsWith('S:'))return null;return [a,b].sort().join('=')};
+const collinear=(M,t)=>M.lines.some(L=>[...t].every(x=>L.includes(x)));
+// --- hai bài đầu ---
+const GUIDES={
+ D3:{name:'Đề 3 – Bài 4: chứng minh AC // BM',ctx:CTX_PC,model:{lines:[['A','D','M'],['B','D','C'],['A','B'],['A','C'],['B','M']]},steps:[
+  {t:'nho',kind:'tools',q:'Muốn chứng minh <b>AC // BM</b>, em có thể dùng những cách nào? Chọn <b>tất cả</b> các cách em biết.',need:[0,1,3],okx:[2,4],h1:'Nghĩ tới các góc tạo thành khi một đường thẳng cắt cả AC và BM. Và một cách không cần góc nào cả.',h2:'Có 3 cách chính: hai cặp góc (so le trong, đồng vị) và một cách dùng một đường thẳng thứ ba.',sol:'Góc so le trong bằng nhau, góc đồng vị bằng nhau, hoặc cùng vuông góc với một đường thẳng thứ ba. (Góc trong cùng phía bù nhau, cùng song song với đường thứ ba cũng đúng.)'},
+  {t:'loc',kind:'filter',q:'Với bài này, mỗi cách đáng thử hay nên loại?',rows:[['Góc so le trong','Thử'],['Góc đồng vị','Thử'],['Cùng vuông góc với một đường thẳng thứ ba','Loại']],h1:'Đề có cho góc vuông hay đường vuông góc nào không?',h2:'Đề không có vuông góc nào nên loại cách thứ ba. Hai cách về góc vẫn thử được.',sol:'Đề không có vuông góc → loại "cùng vuông góc". Thử góc so le trong hoặc đồng vị.'},
+  {t:'ten',kind:'angles',q:'Viết một cặp <b>góc so le trong</b> của hai đường thẳng AC và BM trên hình.',accept:[['DAC','DMB'],['ACD','MBD']],h1:'Tìm một đường thẳng cắt cả AC và BM (ví dụ AM). Một góc có đỉnh trên AC, một góc có đỉnh trên BM, nằm ở hai phía của đường cắt và ở giữa AC, BM.',h2:'Góc đỉnh A là ∠DAC. Góc đỉnh M nằm giữa MD và MB.',sol:'∠DAC và ∠DMB (đường cắt AM), hoặc ∠ACD và ∠MBD (đường cắt BC). Dưới đây dùng cặp ∠DAC, ∠DMB.'},
+  {t:'nguoc',kind:'tool1',q:'Trong bài này, dùng cách nào để chứng minh <b>∠DAC = ∠DMB</b>?',need:[7],h1:'Hai góc này không đối đỉnh, không kề nhau. Mỗi góc nằm trong một tam giác.',h2:'Nếu hai tam giác chứa hai góc này bằng nhau thì hai góc là hai góc tương ứng.',sol:'Chứng minh hai tam giác bằng nhau, rồi suy ra hai góc tương ứng bằng nhau.'},
+  {t:'tamgiac',kind:'tri',q:'Viết hai tam giác cần chứng minh bằng nhau, <b>đúng thứ tự đỉnh tương ứng</b>. (∠DAC phải ứng với ∠DMB.)',map:[{A:'M',D:'D',C:'B'}],h1:'Một tam giác chứa ∠DAC, tam giác kia chứa ∠DMB. Cả hai tam giác đều có đỉnh D.',h2:'△ADC và △MDB. Giờ xếp đỉnh: A ứng với M, D ứng với D.',sol:'△ADC = △MDB (A ↔ M, D ↔ D, C ↔ B).'},
+  {t:'rap',kind:'facts',q:'Để △ADC = △MDB, đã có những cặp nào bằng nhau, lấy từ đâu? Rồi chọn trường hợp.',need:[['DA=DM',[0]],['DC=DB',[1]],['ADC=MDB',[3]]],forbid:['AC=MB','DAC=DMB','ACD=MBD'],extra:['AB=AC'],kase:1,h1:'Đọc lại đề: DM = DA, D là trung điểm BC. Hai góc ở đỉnh D thì sao?',h2:'Cần 2 cặp cạnh có chung đỉnh D và góc xen giữa ở đỉnh D.',sol:'DA = DM (giả thiết), DC = DB (D là trung điểm BC), ∠ADC = ∠MDB (đối đỉnh) ⇒ △ADC = △MDB (c.g.c).'},
+  {t:'xuoi',kind:'order',q:'Giờ trình bày lời giải. Bấm các dòng theo đúng thứ tự viết vào vở.',lines:[['a','DA = DM (giả thiết)',[]],['b','DC = DB (D là trung điểm của BC)',[]],['c','∠ADC = ∠MDB (hai góc đối đỉnh)',[]],['d','△ADC = △MDB (c.g.c)',['a','b','c']],['e','∠DAC = ∠DMB (hai góc tương ứng)',['d']],['f','AC // BM (hai góc so le trong bằng nhau)',['e']]],h1:'Viết những gì đã có trước, kết luận sau cùng.',h2:'Ba dòng dữ kiện → hai tam giác bằng nhau → hai góc bằng nhau → song song.',sol:'a, b, c (thứ tự tuỳ ý) → d → e → f.'}]},
+ D2:{name:'Đề 2 – Bài 4b: chứng minh AM ⊥ BC',ctx:CTX_A0+'<p class="small">Câu a đã chứng minh xong: △ABM = △ACM.</p>',model:{lines:[['B','M','C'],['A','M'],['A','B'],['A','C']]},steps:[
+  {t:'nho',kind:'tools',q:'Muốn chứng minh <b>AM ⊥ BC</b>, em có thể dùng những cách nào? Chọn <b>tất cả</b> các cách em biết.',need:[6],okx:[11,12],h1:'AM và BC tạo ra hai góc ở M. Khi nào hai góc đó là góc vuông?',h2:'Hai góc ở M có tổng 180°. Nếu chúng bằng nhau thì sao?',sol:'Hai góc kề bù bằng nhau thì mỗi góc bằng 90°. (Đường trung trực, tổng ba góc cũng có thể dùng.)'},
+  {t:'ten',kind:'angles',q:'Viết hai góc kề bù ở đỉnh M cần chứng minh bằng nhau.',accept:[['AMB','AMC']],h1:'Cả hai góc có đỉnh M và có cạnh MA.',h2:'Một góc có cạnh MB, góc kia có cạnh MC.',sol:'∠AMB và ∠AMC.'},
+  {t:'nguoc',kind:'tool1',q:'Trong bài này, dùng cách nào để có <b>∠AMB = ∠AMC</b>?',need:[7],h1:'Câu a đã chứng minh được gì?',h2:'△ABM = △ACM, nên các góc tương ứng bằng nhau.',sol:'Từ △ABM = △ACM (câu a) suy ra hai góc tương ứng bằng nhau.'},
+  {t:'tamgiac',kind:'tri',q:'Viết hai tam giác bằng nhau đã có, <b>đúng thứ tự đỉnh tương ứng</b>, sao cho ∠AMB ứng với ∠AMC.',map:[{A:'A',B:'C',M:'M'}],h1:'Đó là hai tam giác ở câu a.',h2:'A ứng với A, M ứng với M.',sol:'△ABM = △ACM (A ↔ A, B ↔ C, M ↔ M).'},
+  {t:'tinh',kind:'num',q:'∠AMB = ∠AMC và hai góc này kề bù. Mỗi góc bằng bao nhiêu độ?',ans:90,unit:'°',h1:'Hai góc kề bù có tổng bao nhiêu độ?',h2:'Tổng 180°, hai góc bằng nhau.',sol:'∠AMB = ∠AMC = 180° : 2 = 90°, nên AM ⊥ BC.'},
+  {t:'xuoi',kind:'order',q:'Trình bày lời giải câu b. Bấm các dòng theo đúng thứ tự.',lines:[['a','△ABM = △ACM (câu a)',[]],['b','∠AMB = ∠AMC (hai góc tương ứng)',['a']],['c','∠AMB + ∠AMC = 180° (hai góc kề bù)',[]],['d','∠AMB = ∠AMC = 90°',['b','c']],['e','AM ⊥ BC',['d']]],h1:'Kết luận cuối cùng là AM ⊥ BC.',h2:'Phải có hai góc bằng nhau và tổng 180° trước, rồi mới ra 90°.',sol:'a → b, c → d → e (c có thể đứng trước a).'}]}
+};
+const GUIDE_IDS=Object.keys(GUIDES);
+// --- chấm từng loại bước ---
+function judgeStep(M,st,r){
+ if(st.kind==='tools'){const miss=st.need.filter(i=>!r.includes(i)),bad=r.filter(i=>!st.need.includes(i)&&!(st.okx||[]).includes(i));return {ok:!miss.length&&!bad.length,err:[...(miss.length?['K']:[]),...(bad.length?['K']:[])],msg:(miss.length?'Còn thiếu cách. ':'')+(bad.length?'Có cách không dùng được cho kết luận này.':'')}}
+ if(st.kind==='tool1'){const ok=st.need.includes(r);return {ok,err:ok?[]:['L'],msg:''}}
+ if(st.kind==='filter'){const ok=st.rows.every((x,i)=>r[i]===x[1]);return {ok,err:ok?[]:['L'],msg:''}}
+ if(st.kind==='num'){const f=parse(r);if(!f)return null;const ok=f.eq(new F(st.ans));return {ok,err:ok?[]:['C'],msg:''}}
+ if(st.kind==='angles'){const k=r.map(x=>angKey(M,x));if(k.some(x=>!x))return {ok:false,err:['K'],msg:'Có tên góc không đọc được trên hình (góc viết 3 chữ, đỉnh ở giữa).'};
+  const ok=st.accept.some(([a,b])=>{const A=angKey(M,a),B=angKey(M,b);return (k[0]===A&&k[1]===B)||(k[0]===B&&k[1]===A)});return {ok,err:ok?[]:['K'],msg:''}}
+ if(st.kind==='tri'){const t=r.map(nm);if(t.some(x=>x.length!==3||new Set(x).size!==3))return {ok:false,err:['K'],msg:'Mỗi tam giác viết đúng 3 chữ cái.'};if(t.some(x=>collinear(M,x)))return {ok:false,err:['K'],msg:'Có 3 điểm thẳng hàng, không phải tam giác.'};
+  const mp={};[...t[0]].forEach((c,i)=>mp[c]=t[1][i]);const same=m=>Object.keys(m).every(k=>mp[k]===m[k]);if(st.map.some(same))return {ok:true,err:[],msg:''};
+  const inv={};Object.entries(mp).forEach(([a,b])=>inv[b]=a);if(st.map.some(m=>Object.keys(m).every(k=>inv[k]===m[k])))return {ok:true,err:[],msg:''};
+  const setOk=st.map.some(m=>{const L=Object.keys(m).sort().join(''),R=Object.values(m).sort().join('');const a=[...t[0]].sort().join(''),b=[...t[1]].sort().join('');return (a===L&&b===R)||(a===R&&b===L)});
+  return setOk?{ok:false,err:['K'],msg:'Đúng hai tam giác, nhưng thứ tự đỉnh chưa tương ứng.'}:{ok:false,err:['L'],msg:''}}
+ if(st.kind==='facts'){const rows=r.rows.filter(x=>x.f.trim());if(!rows.length)return null;const need=st.need.map(([f,s])=>[factKey(M,f),s]);const forb=st.forbid.map(f=>factKey(M,f)),ext=(st.extra||[]).map(f=>factKey(M,f));
+  const err=new Set();const msgs=[];const got=new Set();
+  for(const x of rows){const k=factKey(M,x.f);if(!k){err.add('K');msgs.push(`"${esc(x.f)}" chưa viết đúng dạng (ví dụ DA = DM hoặc ∠ADC = ∠MDB).`);continue}
+   if(forb.includes(k)){err.add('V');msgs.push(`"${esc(x.f)}" là điều suy ra sau, chưa có.`);continue}
+   const n=need.find(([nk])=>nk===k);if(n){if(x.s==null||!n[1].includes(x.s)){err.add('S');msgs.push(`"${esc(x.f)}": lí do chưa đúng.`)}else got.add(k);continue}
+   if(ext.includes(k))continue;err.add('S');msgs.push(`"${esc(x.f)}" chưa có căn cứ.`)}
+  if(got.size<need.length&&!err.size){err.add('L');msgs.push('Còn thiếu dữ kiện.')}else if(got.size<need.length)err.add('L');
+  if(r.kase!==st.kase){err.add('K');msgs.push('Trường hợp chưa đúng.')}
+  return {ok:!err.size,err:[...err],msg:msgs.slice(0,3).join(' ')}}
+ if(st.kind==='order'){if(r.length!==st.lines.length)return null;const pos={};r.forEach((id,i)=>pos[id]=i);const ok=st.lines.every(([id,,deps])=>deps.every(d=>pos[d]<pos[id]));return {ok,err:ok?[]:['L'],msg:ok?'':'Có dòng dùng điều chưa có ở các dòng phía trên.'}}
+}
+// --- chạy một bài ---
+function runGuide(pid,{mode,done,title}){ev('guide_start',{pid,mode});const G=GUIDES[pid],M=G.model;const run=S.guide&&S.guide.pid===pid&&S.guide.mode===mode?S.guide:(S.guide={pid,mode,i:0,lv:[],fx:[],at:Date.now()});save();
+ const nbook=()=>G.steps[run.i]&&G.steps[run.i].t==='xuoi'?'':G.steps.slice(0,run.i).map((s,i)=>`<div class="nb"><span class="small mut">${esc(STEPT[s.t])}</span> ${run.lv[i]?`<span class="lv lv${run.lv[i]}">${LVL[run.lv[i]]}</span>`:(run.fx||[])[i]?'<span class="lv lv1">Tự sửa sau khi xem lại</span>':''}<br>${s.sol}</div>`).join('');
+ const step=()=>{if(run.i>=G.steps.length){const lv=run.lv.slice(),fx=(run.fx||[]).slice();S.guide=null;save();return done({lv,fx,pid})}
+  const st=G.steps[run.i];let lv=0,tries=0,resp=st.kind==='tools'?[]:st.kind==='filter'?st.rows.map(()=>null):st.kind==='order'?[]:st.kind==='facts'?{rows:[{f:'',s:null}],kase:null}:null;const t0=Date.now();
+  let ans='';
+  if(st.kind==='tools'||st.kind==='tool1')ans=`<p class="small mut">Hộp đồ nghề (giống nhau ở mọi bài)${st.kind==='tools'?' · chọn được nhiều ô':' · chọn 1 ô'}</p><div class="opts tb">${TOOLBOX.map((t,i)=>`<button class="opt" data-i="${i}" aria-pressed="false">${t}</button>`).join('')}</div>`;
+  if(st.kind==='filter')ans=st.rows.map((r,i)=>`<div class="thm"><b>${esc(r[0])}</b><div class="ch">${['Thử','Loại'].map(c=>`<button class="opt" aria-pressed="false" data-r="${i}" data-c="${c}">${c}</button>`).join('')}</div></div>`).join('');
+  if(st.kind==='angles')ans=`<div class="row nmrow"><span class="sym">∠</span><input type="text" class="nmi" id="g0" maxlength="5" autocomplete="off" autocapitalize="characters"><span>và</span><span class="sym">∠</span><input type="text" class="nmi" id="g1" maxlength="5" autocomplete="off" autocapitalize="characters"></div><p class="small mut">Gõ 3 chữ cái, đỉnh của góc ở giữa. Ví dụ: ABC.</p>`;
+  if(st.kind==='tri')ans=`<div class="row nmrow"><span class="sym">△</span><input type="text" class="nmi" id="g0" maxlength="5" autocomplete="off" autocapitalize="characters"><span>=</span><span class="sym">△</span><input type="text" class="nmi" id="g1" maxlength="5" autocomplete="off" autocapitalize="characters"></div>`;
+  if(st.kind==='num')ans=`<div class="row"><input type="text" id="g0" style="width:110px" autocomplete="off"> ${st.unit||''}</div>`;
+  if(st.kind==='facts')ans=`<div id="frows"></div><button class="btn" id="fadd">+ thêm dòng</button><p class="small mut">Mỗi dòng một cặp bằng nhau, ví dụ: DA = DM hoặc ∠ADC = ∠MDB (bấm nút ∠ để thêm kí hiệu góc).</p><p class="small"><b>Trường hợp:</b></p><div class="opts" id="kase">${CASEOPTS.map((c,i)=>`<button class="opt" data-k="${i}" aria-pressed="false">${c}</button>`).join('')}</div>`;
+  if(st.kind==='order'){const sh=shuffle(st.lines.map(l=>l[0]));ans=`<div id="ordout" class="ordout"></div><div class="opts" id="ordin">${sh.map(id=>`<button class="opt" data-o="${id}">${esc(st.lines.find(l=>l[0]===id)[1])}</button>`).join('')}</div><button class="btn" id="ordclr">Xếp lại</button>`}
+  shell(title||G.name,`<div class="ctx">${G.ctx}${DRAW({ctx:G.ctx,guide:1})}</div>${nbook()}<div class="sec small" style="margin-top:10px">Bước ${run.i+1}/${G.steps.length} · ${esc(STEPT[st.t])}</div><div class="q">${st.q}</div>${ans}<div id="fb"></div><div class="row" id="acts" style="margin-top:12px"><button class="btn pri" id="chk">Kiểm tra</button><button class="btn" id="hn">Gợi ý</button><button class="btn" id="out">Về trang chính</button></div>`);
+  $('out').onclick=home;setProg(run.i/G.steps.length);
+  app.querySelectorAll('.opt[data-i]').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(st.kind==='tools'){const k=resp.indexOf(i);if(k>=0)resp.splice(k,1);else resp.push(i);b.setAttribute('aria-pressed',k<0)}else{resp=i;app.querySelectorAll('.opt[data-i]').forEach(x=>x.setAttribute('aria-pressed',x===b))}});
+  app.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const r=+b.dataset.r;resp[r]=b.dataset.c;app.querySelectorAll(`[data-r="${r}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  if(st.kind==='facts'){const draw=()=>{$('frows').innerHTML=resp.rows.map((x,i)=>`<div class="frow"><div class="row"><button class="btn sm" data-ang="${i}">∠</button><input type="text" class="fin2" data-f="${i}" value="${esc(x.f)}" autocomplete="off" autocapitalize="characters"></div><select data-s="${i}"><option value="">Lấy từ đâu?</option>${SOURCES.map((s,j)=>`<option value="${j}"${x.s===j?' selected':''}>${s}</option>`).join('')}</select></div>`).join('');
+    app.querySelectorAll('[data-f]').forEach(el=>el.oninput=()=>resp.rows[+el.dataset.f].f=el.value);
+    app.querySelectorAll('[data-s]').forEach(el=>el.onchange=()=>resp.rows[+el.dataset.s].s=el.value===''?null:+el.value);
+    app.querySelectorAll('[data-ang]').forEach(b=>b.onclick=()=>{const i=+b.dataset.ang;const el=app.querySelector(`[data-f="${i}"]`);const p=el.selectionStart??el.value.length;el.value=el.value.slice(0,p)+'∠'+el.value.slice(p);resp.rows[i].f=el.value;el.focus();el.setSelectionRange(p+1,p+1)})};
+   draw();$('fadd').onclick=()=>{if(resp.rows.length<6){resp.rows.push({f:'',s:null});draw()}};
+   app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{resp.kase=+b.dataset.k;app.querySelectorAll('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b))})}
+  if(st.kind==='order'){const drawO=()=>{$('ordout').innerHTML=resp.map((id,i)=>`<div class="ordl">${i+1}. ${esc(st.lines.find(l=>l[0]===id)[1])}</div>`).join('')||'<span class="small mut">Bấm các dòng bên dưới theo thứ tự.</span>';app.querySelectorAll('[data-o]').forEach(b=>b.disabled=resp.includes(b.dataset.o))};
+   app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{resp.push(b.dataset.o);drawO()});$('ordclr').onclick=()=>{resp=[];drawO()};drawO()}
+  const gv=()=>st.kind==='angles'||st.kind==='tri'?[$('g0').value,$('g1').value]:st.kind==='num'?$('g0').value:resp;
+  const finish=(res)=>{run.lv[run.i]=lv;(run.fx=run.fx||[])[run.i]=lv===0&&tries>1;run.i++;save();step()};
+  const reveal=()=>{lv=3;$('fb').innerHTML=fbHTML('sol','<b>Đáp án bước này:</b> '+st.sol);$('acts').innerHTML='<button class="btn pri" id="nx">Đi tiếp</button>';$('nx').onclick=finish};
+  const hintAt=l=>{if(l===1)$('fb').innerHTML=fbHTML('hint','<b>Gợi ý:</b> '+st.h1);else if(l===2)$('fb').innerHTML=fbHTML('hint','<b>Gợi ý thêm:</b> '+st.h2)};
+  $('hn').onclick=()=>{lv=Math.min(lv+1,3);log({m:mode,d:'GUIDE',id:pid+'-'+(run.i+1),st:st.t,q:strip(st.q),a:'(bấm gợi ý)',ok:false,f:false,e:['H'],lv,ms:Date.now()-t0});if(lv>=3)reveal();else hintAt(lv)};
+  $('chk').onclick=()=>{const r=gv();if(st.kind==='angles'||st.kind==='tri'){if(r.some(x=>!nm(x))){$('fb').innerHTML=fbHTML('hint','Em gõ đủ hai ô.');return}}
+   if((st.kind==='tools'&&!r.length)||(st.kind==='tool1'&&r==null)||(st.kind==='filter'&&r.some(x=>x==null))){$('fb').innerHTML=fbHTML('hint','Hãy chọn đủ đáp án.');return}
+   if(st.kind==='facts'&&r.kase==null){$('fb').innerHTML=fbHTML('hint','Em chọn trường hợp.');return}
+   const res=judgeStep(M,st,r);if(!res){$('fb').innerHTML=fbHTML('hint',st.kind==='order'?'Em xếp hết các dòng.':'Em điền cho đủ.');return}
+   tries++;log({m:mode,d:'GUIDE',id:pid+'-'+(run.i+1),st:st.t,q:strip(st.q),a:JSON.stringify(r),ok:res.ok,f:tries===1,e:res.err,lv,ms:Date.now()-t0});
+   if(res.ok){$('fb').innerHTML=fbHTML('ok','<b>Đúng rồi.</b> '+st.sol);$('acts').innerHTML='<button class="btn pri" id="nx">Bước tiếp</button>';$('nx').onclick=finish;return}
+   // sai lần 1: chỉ bảo xem lại (vẫn tính là tự làm nếu sửa được); sau đó lên dần mức gợi ý
+   if(tries===1&&lv===0){$('fb').innerHTML=fbHTML('hint','<b>Chưa đúng, em xem lại.</b> '+(res.msg||''));return}
+   lv=Math.min(lv+1,3);if(lv>=3)return reveal();$('fb').innerHTML=fbHTML('hint',(res.msg?res.msg+' ':'')+'<b>Gợi ý:</b> '+(lv===1?st.h1:st.h2))};
+ };step()}
+// --- tổng hợp ---
+function guideSummary(mode){const runs={};S.logs.filter(l=>l.d==='GUIDE'&&(!mode||l.m===mode)).forEach(l=>{const [pid,si]=l.id.split('-');const r=runs[pid]||(runs[pid]={});const k=+si;r[k]=Math.max(r[k]||0,l.lv||0)});
+ const fxs={};(S.gdone||[]).filter(g=>!mode||g.mode===mode).forEach(g=>{runs[g.pid]=Object.fromEntries(g.lv.map((v,i)=>[i+1,v]));fxs[g.pid]=g.fx||[]});
+ const byT={};Object.entries(runs).forEach(([pid,r])=>{const G=GUIDES[pid];if(!G)return;Object.entries(r).forEach(([i,v])=>{const t=G.steps[i-1].t;(byT[t]=byT[t]||[]).push(v)})});return {runs,byT,fxs}}
+function guideVerdict(byT){const avg=t=>byT[t]&&byT[t].length?byT[t].reduce((a,b)=>a+b,0)/byT[t].length:null;const out=[];
+ const weak=Object.keys(STEPT).filter(t=>avg(t)!=null&&avg(t)>=1.5),ok=Object.keys(STEPT).filter(t=>avg(t)!=null&&avg(t)<0.5);
+ if(!Object.keys(byT).length)return ['Chưa làm bài dẫn nào.'];
+ if(weak.length)out.push('Gãy ở: <b>'+weak.map(t=>STEPT[t]).join(', ')+'</b>.');
+ if(ok.length)out.push('Tự làm được: '+ok.map(t=>STEPT[t]).join(', ')+'.');
+ if(avg('nho')!=null&&avg('nho')<0.5&&((avg('nguoc')||0)>=1.5||(avg('rap')||0)>=1.5))out.push('Em nhớ được hướng chính, nhưng không tự truy ngược và nối với dữ kiện của đề: đúng kiểu yếu ở bài nhiều bước.');
+ if((avg('nho')||0)>=1.5)out.push('Chưa nhớ ra hướng chứng minh: luyện lại "muốn chứng minh … thì dùng gì" trước.');
+ return out}
+function guideCard(){const {runs,byT,fxs}=guideSummary();if(!Object.keys(runs).length)return '';
+ const cell=(v,f)=>v==null?'<td>–</td>':`<td><span class="lv lv${v||(f?1:0)}">${v}${f&&!v?'*':''}</span></td>`;
+ return `<div class="card"><b>Bài hình dẫn từng bước</b><p class="small mut">Số = mức trợ giúp em cần: 0 tự làm · 0* sai rồi tự sửa khi được bảo xem lại · 1 gợi ý hướng nhìn · 2 gợi ý cụ thể · 3 xem đáp án.</p><div class="scroll"><table><tr><th>Bước</th>${Object.keys(runs).map(p=>`<th>${p}</th>`).join('')}</tr>${Object.keys(STEPT).filter(t=>byT[t]).map(t=>`<tr><td>${STEPT[t]}</td>${Object.keys(runs).map(p=>{const G=GUIDES[p];const idx=G.steps.map((s,i)=>s.t===t?i+1:0).filter(Boolean);if(!idx.length)return '<td></td>';const vs=idx.map(i=>runs[p][i]).filter(x=>x!=null);return vs.length?cell(Math.max(...vs),idx.some(i=>(fxs[p]||[])[i-1])):'<td>–</td>'}).join('')}</tr>`).join('')}</table></div><p class="small" style="margin-top:8px">${guideVerdict(byT).join('<br>')}</p></div>`}
+function guideText(){const {runs,byT,fxs}=guideSummary();if(!Object.keys(runs).length)return '';return '\nBài dẫn (mức trợ giúp 0–3, * = tự sửa): '+Object.entries(runs).map(([p,r])=>p+' ['+Object.entries(r).map(([i,v])=>GUIDES[p].steps[i-1].t+':'+v+((fxs[p]||[])[i-1]?'*':'')).join(' ')+']').join(' · ')+'\n'+guideVerdict(byT).join(' ').replace(/<[^>]+>/g,'')}
+function guideMenu(){setProg(null);const {runs}=guideSummary('prac');
+ app.innerHTML=`<h1>Bài hình dẫn từng bước</h1><div class="card"><p class="small mut">Mỗi bài đi từng bước như chị dẫn. Gợi ý có sẵn nhưng hãy tự nghĩ trước. Làm lại sau 2–3 ngày để thấy mình cần ít gợi ý hơn.</p>${GUIDE_IDS.map(p=>`<button class="btn big" data-g="${p}">${esc(GUIDES[p].name)}${runs[p]?` · lần trước: ${Object.values(runs[p]).filter(v=>v===0).length}/${GUIDES[p].steps.length} bước tự làm`:''}</button>`).join('')}</div><button class="btn" id="h">Về trang chính</button>`;
+ $('h').onclick=home;app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>(CURPRAC=true,runGuide)(b.dataset.g,{mode:'prac',title:'Luyện · '+GUIDES[b.dataset.g].name,done:r=>{(S.gdone=S.gdone||[]).push({pid:r.pid,mode:'prac',lv:r.lv,fx:r.fx,t:Date.now()});save();award(1,'Xong bài dẫn '+r.pid,{prac:true});if(r.lv.reduce((a,b)=>a+b,0)<=2)award(1,'Bài dẫn dùng ít gợi ý',{prac:true});hwCheck();guideMenu()}}))}
+window.__guide={GUIDES,angKey,factKey,judgeStep};
+
+
+// ================= dữ liệu =================
+const ERR={K:'Thiếu hoặc sai kiến thức',HALF:'Nghĩ căn là chia đôi',T0:'Lũy thừa bậc 0',H1:'Hiểu 3x² thành (3x)²',H2:'Lấy căn trước khi chia hệ số',ORD:'Làm sai thứ tự bước',C:'Chọn sai bước hoặc chưa biết cách làm',SIGN:'Chuyển vế không đổi dấu',DIV:'Nhân thay vì chia',PM:'Thiếu giá trị âm (±)',SQRT:'Lấy căn sai',X:'Sai, chưa rõ lí do (cần người đọc)',P:'Trình bày thiếu',A:'Ẩu, tính sai',L:'Hình: chọn hướng hoặc suy ra sai',V:'Hình: lập luận vòng',S:'Hình: không rõ lí do lấy từ đâu'};
+const DEMO=false;const KEY=DEMO?'toan7-hk1-demo':'toan7-hk1-v2';
+const blank=()=>({v:2,name:'',created:Date.now(),logs:[],mast:{},diag:{u:0,att:0,plan:null,done:false},flags:[]});
+let S;try{S=JSON.parse(localStorage.getItem(KEY))||blank();if(S.v!==2)S=blank()}catch(e){S=blank()}
+let DIRTY=true;const save=()=>{DIRTY=true;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let tabs=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)tabs++});
+const strip=h=>String(h||'').replace(/<sup>2<\/sup>/g,'²').replace(/<sup>0<\/sup>/g,'⁰').replace(/<span class="fr"><span class="n">([^<]*)<\/span><span class="d">([^<]*)<\/span><\/span>/g,'$1/$2').replace(/<span class="sq">√<span class="rad">([^<]*)<\/span><\/span>/g,'√$1').replace(/<svg[\s\S]*?<\/svg>/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim().slice(0,160);
+const PZ={total:0,mark:0,on:false,at:0};let CURDIAG=false,CURPRAC=false;
+const log=o=>{if(o.ms!=null)o.ms=Math.max(0,o.ms-(PZ.total-PZ.mark));const e=Object.assign({t:Date.now(),tab:tabs},o);S.logs.push(e);save();ev('log',e);if(o.m&&typeof markDay==='function')markDay()};
+// ================= Trò chơi: Đội hình trong mơ =================
+// Lượt quay nhận được từ việc làm bài. Mỗi lượt mở 3 thẻ cầu thủ: chọn 1 hoặc bỏ qua.
+// Đội đủ 11 người và chỉ số đội đạt GOAL thì em được chọn 1 món quà bóng đá thật (chị trao).
+// Chỉ số trong game do mình tự đặt, không phải chỉ số chính thức. Không dùng ảnh thật của cầu thủ.
+const GAME={GOAL:90,DIAG_PER:6,PRAC_STREAK:5,PRAC_DAILY_CAP:6,MIN_MS:4000,
+ ODDS:[['B',0.50],['S',0.32],['G',0.16],['L',0.02]],
+ GIFTS:['Bộ quần áo bóng đá đội em thích','Quả bóng đá','Găng tay thủ môn','Tất và bọc ống đồng','Băng đội trưởng','Bình nước thể thao'],DAYS_BONUS:3};
+const TIER={B:'Đồng',S:'Bạc',G:'Vàng',L:'Huyền thoại'};
+const tierOf=o=>o>=87?'L':o>=78?'G':o>=70?'S':'B';
+const P_RAW=`GK|Alisson|BRA|88;GK|Courtois|BEL|88;GK|Donnarumma|ITA|87;GK|Ter Stegen|GER|86;GK|Maignan|FRA|86;GK|Oblak|SVN|86;GK|Ederson|BRA|85;GK|E. Martínez|ARG|85;GK|Diogo Costa|POR|83;GK|Sommer|SUI|82;GK|Onana|CMR|80;GK|Maarten Paes|IDN|75;GK|Kawin|THA|72;GK|Đặng Văn Lâm|VIE|71;GK|Nguyễn Filip|VIE|70;GK|Trần Nguyên Mạnh|VIE|67;GK|Bùi Tiến Dũng|VIE|65;GK|Buffon|ITA|92;GK|Yashin|URS|93;GK|Casillas|ESP|91;
+CB|Van Dijk|NED|89;CB|Rúben Dias|POR|88;CB|Saliba|FRA|87;CB|Marquinhos|BRA|86;CB|Bastoni|ITA|86;CB|Rüdiger|GER|86;CB|Militão|BRA|85;CB|Gvardiol|CRO|85;CB|Kim Min-jae|KOR|84;CB|Araujo|URU|84;CB|Koundé|FRA|84;CB|Stones|ENG|83;CB|Jay Idzes|IDN|75;CB|Justin Hubner|IDN|72;CB|Bùi Hoàng Việt Anh|VIE|69;CB|Quế Ngọc Hải|VIE|68;CB|Đỗ Duy Mạnh|VIE|68;CB|Nguyễn Thành Chung|VIE|67;CB|Maldini|ITA|94;CB|Beckenbauer|GER|94;CB|Cannavaro|ITA|92;CB|Puyol|ESP|91;
+LB|Theo Hernández|FRA|85;LB|A. Davies|CAN|84;LB|Grimaldo|ESP|84;LB|Robertson|SCO|83;LB|Nuno Mendes|POR|85;LB|Theerathon|THA|72;LB|Pratama Arhan|IDN|70;LB|Đoàn Văn Hậu|VIE|69;LB|Nguyễn Phong Hồng Duy|VIE|66;LB|Roberto Carlos|BRA|92;LB|Marcelo|BRA|89;
+RB|Hakimi|MAR|86;RB|Alexander-Arnold|ENG|86;RB|Carvajal|ESP|85;RB|Cancelo|POR|84;RB|Frimpong|NED|83;RB|Kevin Diks|IDN|74;RB|Vũ Văn Thanh|VIE|68;RB|Hồ Tấn Tài|VIE|67;RB|Cafu|BRA|93;RB|Lahm|GER|91;
+CDM|Rodri|ESP|90;CDM|Kimmich|GER|87;CDM|Rice|ENG|87;CDM|Zubimendi|ESP|84;CDM|Tchouaméni|FRA|84;CDM|Casemiro|BRA|82;CDM|Wataru Endo|JPN|79;CDM|Đỗ Hùng Dũng|VIE|69;CDM|Vieira|FRA|91;CDM|Makélélé|FRA|89;
+CM|Bellingham|ENG|90;CM|De Bruyne|BEL|88;CM|Pedri|ESP|88;CM|Valverde|URU|88;CM|Vitinha|POR|87;CM|Modrić|CRO|85;CM|Barella|ITA|86;CM|Mac Allister|ARG|86;CM|Thom Haye|IDN|74;CM|Nguyễn Hoàng Đức|VIE|71;CM|Lương Xuân Trường|VIE|67;CM|Nguyễn Tuấn Anh|VIE|66;CM|Zidane|FRA|96;CM|Iniesta|ESP|94;CM|Xavi|ESP|93;CM|Gerrard|ENG|92;CM|Pirlo|ITA|92;CM|Lampard|ENG|91;
+CAM|Musiala|GER|88;CAM|Wirtz|GER|88;CAM|Ødegaard|NOR|87;CAM|Bruno Fernandes|POR|86;CAM|Palmer|ENG|86;CAM|Lee Kang-in|KOR|82;CAM|Kubo|JPN|82;CAM|Chanathip|THA|74;CAM|Marselino|IDN|71;CAM|Nguyễn Quang Hải|VIE|72;CAM|Ronaldinho|BRA|94;CAM|Kaká|BRA|92;CAM|Maradona|ARG|97;
+LW|Vinícius Jr|BRA|90;LW|Kvaratskhelia|GEO|87;LW|Rafael Leão|POR|85;LW|Son Heung-min|KOR|85;LW|Neymar|BRA|84;LW|Mitoma|JPN|81;LW|Doku|BEL|82;LW|Supachok|THA|73;LW|Nguyễn Văn Toàn|VIE|66;LW|Nguyễn Đình Bắc|VIE|69;LW|Henry|FRA|93;LW|Giggs|WAL|88;
+RW|Salah|EGY|89;RW|Lamine Yamal|ESP|89;RW|Dembélé|FRA|89;RW|Saka|ENG|88;RW|Olise|FRA|86;RW|Messi|ARG|88;RW|Foden|ENG|86;RW|Doan Ritsu|JPN|80;RW|Hwang Hee-chan|KOR|78;RW|Nguyễn Công Phượng|VIE|68;RW|Figo|POR|91;RW|Robben|NED|91;RW|Beckham|ENG|89;
+ST|Haaland|NOR|91;ST|Mbappé|FRA|91;ST|Kane|ENG|90;ST|Lautaro|ARG|88;ST|Osimhen|NGA|86;ST|Isak|SWE|86;ST|C. Ronaldo|POR|86;ST|Lewandowski|POL|86;ST|Gyökeres|SWE|85;ST|Ole Romeny|IDN|73;ST|Teerasil|THA|71;ST|Nguyễn Xuân Son|VIE|73;ST|Nguyễn Tiến Linh|VIE|70;ST|Phạm Tuấn Hải|VIE|68;ST|Lê Công Vinh|VIE|71;ST|Pelé|BRA|98;ST|Ronaldo Nazário|BRA|96;ST|Cruyff|NED|95;ST|Van Basten|NED|94;ST|Eusébio|POR|93;ST|Ibrahimović|SWE|90`;
+const PLAYERS=P_RAW.split(';').map(s=>s.trim()).filter(Boolean).map(s=>{const [pos,name,nat,o]=s.split('|');return {pos,name,nat,ovr:+o,tier:tierOf(+o)}});
+const PBY=Object.fromEntries(PLAYERS.map(p=>[p.name,p]));
+const GROUP={GK:'GK',CB:'DEF',LB:'DEF',RB:'DEF',CDM:'MID',CM:'MID',CAM:'MID',LW:'ATT',RW:'ATT',ST:'ATT'};
+const GROUPN={GK:'thủ môn',DEF:'hậu vệ',MID:'tiền vệ',ATT:'tiền đạo'};
+const SLOTS=[['GK','GK',50,88],['LB','DEF',13,67],['LCB','DEF',37,71],['RCB','DEF',63,71],['RB','DEF',87,67],['LCM','MID',22,46],['CM','MID',50,50],['RCM','MID',78,46],['LW','ATT',16,20],['ST','ATT',50,14],['RW','ATT',84,20]];
+const NATC={VIE:['#da251d','#ffcd00'],BRA:['#ffdf00','#009c3b'],ARG:['#74acdf','#fff'],FRA:['#1d2b5c','#fff'],ESP:['#c60b1e','#ffc400'],ENG:['#fff','#cf142b'],GER:['#fff','#111'],POR:['#a50021','#046a38'],ITA:['#0055a4','#fff'],NED:['#ff6a00','#fff'],BEL:['#c8102e','#fdda24'],NOR:['#ba0c2f','#fff'],KOR:['#c60c30','#fff'],JPN:['#000555','#fff'],THA:['#2d2a4a','#fff'],IDN:['#ce1126','#fff'],EGY:['#c8102e','#fff'],URU:['#5cbfeb','#fff'],CRO:['#fff','#d00'],MAR:['#c1272d','#006233'],SWE:['#fecc02','#006aa7'],POL:['#fff','#dc143c'],NGA:['#008751','#fff'],GEO:['#fff','#e00'],CMR:['#007a5e','#fcd116'],SUI:['#d52b1e','#fff'],SVN:['#fff','#005ce6'],CAN:['#d80621','#fff'],SCO:['#0065bf','#fff'],WAL:['#c8102e','#fff'],URS:['#cc0000','#ffd700']};
+// --- chỉ số phụ, sinh cố định theo tên ---
+const hsh=s=>{let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
+function stats(p){const r=hsh(p.name);const j=k=>((r>>(k*4))&15)-7;const o=p.ovr;const base={GK:[o-30,o-40,o-25,o-30,o-45,o-20],DEF:[o-12,o-35,o-18,o-14,o+1,o-2],MID:[o-8,o-8,o+1,o,o-25,o-12],ATT:[o+2,o+1,o-8,o,o-50,o-15]}[GROUP[p.pos]];
+ const lab=GROUP[p.pos]==='GK'?['BẮT','PHÁ','CHUYỀN','PHẢN XẠ','TỐC ĐỘ','VỊ TRÍ']:['TỐC ĐỘ','SÚT','CHUYỀN','RÊ BÓNG','PHÒNG NGỰ','THỂ LỰC'];
+ return lab.map((l,i)=>[l,Math.max(25,Math.min(99,base[i]+j(i)))])}
+function jersey(p,sz=54){const [a,b]=NATC[p.nat]||['#2b6cb0','#fff'];const num=(hsh(p.name)%23)+1;
+ return `<svg viewBox="0 0 60 60" width="${sz}" height="${sz}" aria-hidden="true"><path d="M18 6 L24 4 Q30 9 36 4 L42 6 L56 16 L49 27 L44 24 L44 56 L16 56 L16 24 L11 27 L4 16 Z" fill="${a}" stroke="rgba(0,0,0,.35)" stroke-width="1.2"/><text x="30" y="42" text-anchor="middle" font-size="18" font-weight="800" fill="${b}" stroke="rgba(0,0,0,.25)" stroke-width=".6">${num}</text></svg>`}
+// minh hoạ cách điệu, sinh theo tên: không phải chân dung thật của cầu thủ
+const ASIA=['VIE','JPN','KOR','THA','IDN'],AFR=['CMR','NGA'];
+const SKINS=['#f6d5b5','#eac09a','#d9a477','#b97d55','#8d5a3a','#5e3a25'];
+// màu da, kiểu tóc gần đúng cho một số cầu thủ (để tranh minh hoạ không lệch quá xa); còn lại sinh theo tên
+const SKN={'Vinícius Jr':4,'Pelé':5,'Ronaldinho':4,'Cafu':4,'Roberto Carlos':4,'Marcelo':3,'Militão':3,'Ederson':2,'Marquinhos':2,'Neymar':2,'Ronaldo Nazário':3,'Casemiro':2,'Mbappé':4,'Saliba':5,'Koundé':4,'Tchouaméni':4,'Dembélé':5,'Olise':4,'Vieira':5,'Makélélé':5,'Henry':4,'Maignan':4,'Nuno Mendes':4,'Rafael Leão':4,'Eusébio':5,'Saka':5,'Bellingham':3,'A. Davies':5,'Frimpong':4,'Van Dijk':3,'Doku':5,'Hakimi':3,'Salah':3,'Lamine Yamal':3,'Araujo':3,'Rüdiger':5,'Musiala':3,'Isak':4,'Alexander-Arnold':2,'Kevin Diks':3,'Ole Romeny':2,'Ibrahimović':2,'Zidane':2,'Cancelo':2,'Lautaro':2,'Valverde':2,'Maradona':2,'Osimhen':5,'Onana':5};
+const HAIR={'Mbappé':3,'Zidane':3,'Saliba':3,'Rüdiger':3,'Henry':3,'Vieira':3,'Makélélé':3,'Ronaldo Nazário':3,'Roberto Carlos':3,'Cafu':3,'Pelé':3,'Casemiro':3,'A. Davies':3,'Ronaldinho':4,'Marcelo':2,'Vinícius Jr':2,'Dembélé':2,'Saka':2,'Doku':2,'Salah':2,'Puyol':2,'Osimhen':5,'Pirlo':4,'Maldini':4,'Haaland':4,'Kvaratskhelia':4,'Modrić':4,'Ibrahimović':4,'Messi':0,'C. Ronaldo':1,'Beckham':1,'Neymar':1,'Van Dijk':0,'Buffon':0};
+function avatar(p,sz=64){const r=hsh(p.name+'#');const pk=(a,k)=>a[(r>>>k)%a.length];const [ca,cb]=NATC[p.nat]||['#2b6cb0','#fff'];
+ const si=SKN[p.name]!=null?SKN[p.name]:AFR.includes(p.nat)?5:ASIA.includes(p.nat)?pk([0,1,1,2],3):pk([0,0,1],3);const skin=SKINS[si];
+ const HCO={'Haaland':'#d6b36a','De Bruyne':'#c9773a','Modrić':'#a77b3e','Beckham':'#c9a35a','Kimmich':'#6b4a2e','Ødegaard':'#6b4a2e','Wirtz':'#6b4a2e','Foden':'#a77b3e','Palmer':'#a77b3e','Gvardiol':'#6b4a2e'};
+ const hc=HCO[p.name]||(si>=3||ASIA.includes(p.nat)?pk(['#1d1a19','#2b211c'],6):pk(['#1d1a19','#3a2a20','#6b4a2e','#a77b3e','#d6b36a'],6));
+ const hs=HAIR[p.name]!=null?HAIR[p.name]:(r>>>9)%6,beard=(r>>>13)%4===0,brow=(r>>>15)%2;
+ const hair=[`<path d="M16 25 Q16 11 30 10 Q44 11 44 25 Q42 18 30 17 Q19 18 16 25Z" fill="${hc}"/>`,
+  `<path d="M16 26 Q15 10 30 9 Q45 10 44 26 L42 22 Q40 15 30 15 Q20 15 18 22Z" fill="${hc}"/><path d="M22 12 Q30 6 38 12" stroke="${hc}" stroke-width="5" fill="none"/>`,
+  `<g fill="${hc}"><circle cx="20.5" cy="15" r="4"/><circle cx="25.5" cy="11.5" r="4.2"/><circle cx="30.5" cy="10.5" r="4.2"/><circle cx="35.5" cy="11.5" r="4.2"/><circle cx="40" cy="15" r="4"/><circle cx="17.5" cy="20" r="3"/><circle cx="42.5" cy="20" r="3"/></g>`,
+  `<path d="M17 24 Q18 13 30 13 Q42 13 43 24 Q41 19 30 19 Q19 19 17 24Z" fill="${hc}" opacity=".55"/>`,
+  `<path d="M15 32 Q13 10 30 9 Q47 10 45 32 L42 32 Q43 18 30 17 Q17 18 18 32Z" fill="${hc}"/>`,
+  `<path d="M26 8 Q30 5 34 8 L34 20 L26 20Z" fill="${hc}"/><path d="M17 24 Q18 15 26 14 L26 19 Q20 20 17 24Z M43 24 Q42 15 34 14 L34 19 Q40 20 43 24Z" fill="${hc}" opacity=".5"/>`][hs];
+ return `<svg viewBox="0 0 60 60" width="${sz}" height="${sz}" aria-hidden="true" class="av"><circle cx="30" cy="30" r="29" fill="rgba(255,255,255,.35)"/>
+ <path d="M8 60 Q9 44 22 41 L38 41 Q51 44 52 60Z" fill="${ca}"/><path d="M24 41 L30 48 L36 41" fill="none" stroke="${cb}" stroke-width="2.4"/>
+ <rect x="26" y="34" width="8" height="8" rx="3" fill="${skin}"/><ellipse cx="16" cy="27" rx="2.6" ry="3.6" fill="${skin}"/><ellipse cx="44" cy="27" rx="2.6" ry="3.6" fill="${skin}"/>
+ <ellipse cx="30" cy="25" rx="13.5" ry="15" fill="${skin}"/>${beard?`<path d="M18 28 Q19 41 30 42 Q41 41 42 28 Q40 36 30 37 Q20 36 18 28Z" fill="${hc}" opacity=".85"/>`:''}${hair}
+ <path d="M${brow?'21 21 L27 20':'21 20 L27 21'} M${brow?'33 20 L39 21':'33 21 L39 20'}" stroke="${hc}" stroke-width="1.6" stroke-linecap="round"/>
+ <circle cx="24.5" cy="25" r="1.7" fill="#1b1b1b"/><circle cx="35.5" cy="25" r="1.7" fill="#1b1b1b"/><path d="M27 32 Q30 34.5 33 32" stroke="#7a3b2b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>`}
+function cardHTML(p,{mini=false,attrs=''}={}){if(!p)return '';const st=stats(p);
+ if(mini)return `<div class="pc mini t${p.tier}" ${attrs} title="${esc(p.name)} · ${p.pos} · ${p.nat} · ${p.ovr}"><b class="ovr">${p.ovr}</b><span class="pos">${p.pos}</span>${avatar(p,40)}<span class="nm">${esc(p.name)}</span></div>`;
+ return `<div class="pc t${p.tier}" ${attrs}><div class="top"><b class="ovr">${p.ovr}</b><span class="pos">${p.pos}</span><span class="nat">${p.nat}</span></div>${avatar(p,78)}<div class="nm">${esc(p.name)}</div><div class="tiern">${TIER[p.tier]}</div><div class="st">${st.map(([l,v])=>`<span>${v} <i>${l}</i></span>`).join('')}</div></div>`}
+// --- trạng thái ---
+const G0=()=>({wish:'',days:[],dayBonus:'',spins:0,got:0,used:0,coll:[],xi:{},pending:null,gift:null,introSeen:false,diagCnt:0,streak:0,daily:{d:'',n:0},hist:[]});
+const GS=()=>S.game||(S.game=G0());
+const today=()=>new Date().toLocaleDateString('vi-VN');
+function teamRating(){const g=GS();const ps=SLOTS.map(s=>PBY[g.xi[s[0]]]).filter(Boolean);if(!ps.length)return {n:0,r:0,bonus:0};const avg=ps.reduce((a,p)=>a+p.ovr,0)/ps.length;
+ const nat={};ps.forEach(p=>nat[p.nat]=(nat[p.nat]||0)+1);const bonus=Math.min(2,Object.values(nat).filter(c=>c>=3).length);return {n:ps.length,r:Math.round(avg)+bonus,bonus}}
+// trao lượt quay; trả về số lượt thật sự trao (luyện tập có giới hạn mỗi ngày)
+function award(n,why,{prac=false}={}){const g=GS();if(prac){if(g.daily.d!==today())g.daily={d:today(),n:0};const room=Math.max(0,GAME.PRAC_DAILY_CAP-g.daily.n);n=Math.min(n,room);g.daily.n+=n}
+ if(n<=0){save();return 0}g.spins+=n;g.got+=n;g.hist.push({t:Date.now(),n,why});save();if(typeof ev==='function')ev('award',{n,why});updChip();toast(`+${n} lượt quay · ${why}`);return n}
+function toast(msg){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=msg;t.className='show';clearTimeout(toast._t);toast._t=setTimeout(()=>t.className='',2600)}
+function updChip(){const c=document.getElementById('gchip');if(!c||!S.name)return;const g=GS(),tr=teamRating();c.innerHTML=`<span>Lượt quay <b>${g.spins}</b></span><span>Đội <b>${tr.n}/11</b> · <b>${tr.r||'–'}</b></span>`;c.classList.remove('hide')}
+// --- chuỗi ngày ra sân: ngày nào có làm bài là một ngày; đủ 3 ngày liên tiếp được +1 lượt ---
+const dkey=d=>d.toISOString().slice(0,10);
+function dayStreak(){const g=GS();const set=new Set(g.days||[]);let n=0,d=new Date();if(!set.has(dkey(d)))d.setDate(d.getDate()-1);while(set.has(dkey(d))){n++;d.setDate(d.getDate()-1)}return n}
+function markDay(){const g=GS();g.days=g.days||[];const k=dkey(new Date());if(g.days.includes(k))return;g.days.push(k);if(g.days.length>60)g.days.shift();const n=dayStreak();if(n>0&&n%GAME.DAYS_BONUS===0&&g.dayBonus!==k){g.dayBonus=k;award(1,`Chuỗi ${n} ngày ra sân`)}save()}
+function missingText(){const g=GS();const miss={};SLOTS.forEach(s=>{if(!g.xi[s[0]])miss[s[1]]=(miss[s[1]]||0)+1});return Object.entries(miss).map(([k,n])=>`${n} ${GROUPN[k]}`).join(', ')}
+function wishBox(){const g=GS();return `<div class="card gifts"><b>Phần thưởng khi đội đạt chuẩn</b><p class="small mut">Đủ 11 cầu thủ và chỉ số ${GAME.GOAL}: em chọn 1 món, chị trao trên lớp.</p><ul class="giftl">${GAME.GIFTS.map(x=>`<li>${giftIcon(x)}<span>${esc(x)}</span></li>`).join('')}</ul><label class="small" for="wish"><b>Em muốn quà khác?</b> Ghi vào đây:</label><div class="row"><input type="text" id="wish" maxlength="80" value="${esc(g.wish||'')}" placeholder="Ví dụ: áo đấu có tên cầu thủ em thích" style="flex:1;width:auto;font-size:16px;min-height:44px"><button class="btn" id="wsave">Lưu</button></div><p class="small mut" id="wmsg">${g.wish?'Chị đã nhận mong muốn của em.':''}</p></div>`}
+function bindWish(){const b=document.getElementById('wsave');if(!b)return;b.onclick=()=>{const v=document.getElementById('wish').value.trim().slice(0,80);GS().wish=v;save();if(typeof ev==='function')ev('wish',{text:v});document.getElementById('wmsg').textContent=v?'Đã lưu. Chị sẽ xem mong muốn của em.':'Đã xoá.'}}
+function giftIcon(x){const c='#13753f';if(/bóng đá$|Quả bóng/.test(x))return `<svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="#fff" stroke="#222" stroke-width="1.4"/><path d="M12 7 L16 10 L14.5 15 L9.5 15 L8 10Z" fill="#222"/></svg>`;
+ if(/Găng/.test(x))return `<svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 22 V11 Q6 9 8 9 V5 Q8 3.5 9.5 3.5 Q11 3.5 11 5 V4 Q11 2.5 12.5 2.5 Q14 2.5 14 4 V5 Q14 3.8 15.3 3.8 Q16.6 3.8 16.6 5.2 V9 L18 8 Q19.5 7.6 20 9 L17 16 V22Z" fill="${c}"/></svg>`;
+ if(/quần áo|Áo/.test(x))return `<svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 3 L10 2 Q12 4 14 2 L17 3 L22 7 L19 11 L17 10 V22 H7 V10 L5 11 L2 7Z" fill="${c}"/></svg>`;
+ if(/Băng/.test(x))return `<svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="8" width="18" height="8" rx="2" fill="#f2a900"/><text x="12" y="14.5" font-size="7" text-anchor="middle" font-weight="800" fill="#222">C</text></svg>`;
+ return `<svg viewBox="0 0 24 24" width="22" height="22"><rect x="7" y="4" width="10" height="17" rx="3" fill="${c}"/><rect x="9" y="2" width="6" height="3" rx="1" fill="#555"/></svg>`}
+// --- quay ---
+function drawCard(exclude){const r=Math.random();let acc=0,tier='B';for(const [t,p] of GAME.ODDS){acc+=p;if(r<acc){tier=t;break}}
+ const pool=PLAYERS.filter(p=>p.tier===tier&&!exclude.includes(p.name));return pick(pool.length?pool:PLAYERS.filter(p=>!exclude.includes(p.name))).name}
+function spinOverlay(onClose){const g=GS();
+ if(!g.pending){if(g.spins<=0){toast('Em chưa có lượt quay. Làm bài để nhận thêm nhé.');return onClose&&onClose()}g.spins--;g.used++;const ex=[...g.coll];const a=[];for(let i=0;i<3;i++)a.push(drawCard([...ex,...a]));g.pending=a;save();if(typeof ev==='function')ev('spin',{cards:a})}
+ const ov=document.createElement('div');ov.className='ovl';document.body.appendChild(ov);
+ const close=()=>{ov.remove();updChip();onClose&&onClose()};
+ ov.innerHTML=`<div class="ovc"><h2>Lượt quay</h2><p class="small">Chọn 1 cầu thủ cho đội của em, hoặc bỏ qua lượt này.</p><div class="spin">${g.pending.map((n,i)=>`<div class="flip" style="animation-delay:${i*0.25}s">${cardHTML(PBY[n])}<button class="btn pri" data-pick="${i}">Chọn</button></div>`).join('')}</div><div class="row" style="justify-content:center;margin-top:10px"><button class="btn" id="skip">Bỏ qua lượt này</button></div></div>`;
+ ov.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{const name=g.pending[+b.dataset.pick];g.pending=null;g.coll.push(name);const slot=autoPlace(name);save();if(typeof ev==='function')ev('pick',{name,slot});
+  const p=PBY[name];ov.querySelector('.ovc').innerHTML=`<h2>Đã chọn ${esc(p.name)}</h2><div class="spin one">${cardHTML(p)}</div><p class="small">${slot?'Đã xếp vào vị trí trống trong đội hình.':'Cầu thủ đang ở ghế dự bị. Mở đội hình để kéo vào sân.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="ok2">Tiếp tục</button>${g.spins>0?'<button class="btn" id="again">Quay tiếp ('+g.spins+')</button>':''}</div>`;
+  ov.querySelector('#ok2').onclick=()=>{close();checkGoal()};const ag=ov.querySelector('#again');if(ag)ag.onclick=()=>{ov.remove();spinOverlay(onClose)}});
+ ov.querySelector('#skip').onclick=()=>{if(typeof ev==='function')ev('skip',{cards:g.pending});g.pending=null;save();close()}}
+function autoPlace(name){const g=GS(),p=PBY[name];const s=SLOTS.find(s=>s[1]===GROUP[p.pos]&&!g.xi[s[0]]);if(s){g.xi[s[0]]=name;return s[0]}return null}
+function checkGoal(){const g=GS(),tr=teamRating();if(tr.n===11&&tr.r>=GAME.GOAL&&!g.gift)giftOverlay()}
+function giftOverlay(){const g=GS();const ov=document.createElement('div');ov.className='ovl';document.body.appendChild(ov);
+ ov.innerHTML=`<div class="ovc"><h2>Đội hình đạt chuẩn!</h2><p>Đội của em đủ 11 người và chỉ số đạt ${GAME.GOAL}. Em chọn 1 món quà, chị sẽ trao trên lớp.</p><div class="opts">${GAME.GIFTS.map((x,i)=>`<button class="opt" data-g="${i}">${esc(x)}</button>`).join('')}${g.wish?`<button class="opt" data-g="w">Quà em ghi: ${esc(g.wish)}</button>`:''}</div></div>`;
+ ov.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{g.gift={name:b.dataset.g==='w'?g.wish:GAME.GIFTS[+b.dataset.g],t:Date.now()};S.flags.push({t:Date.now(),d:'GAME',why:'Em đạt đội hình chuẩn, chọn quà: '+g.gift.name});save();if(typeof ev==='function')ev('gift',g.gift);ov.querySelector('.ovc').innerHTML=`<h2>Tuyệt vời!</h2><p>Em đã chọn: <b>${esc(g.gift.name)}</b>. Nhớ bấm "Gửi kết quả cho chị" nhé.</p><button class="btn pri" id="ok3">Đóng</button>`;ov.querySelector('#ok3').onclick=()=>ov.remove()})}
+// --- màn hình đội hình (kéo thả, hoặc chạm chọn rồi chạm vị trí) ---
+function squad(back){setProg(null);if(typeof ev==='function')ev('view',{s:'squad'});const g=GS();let sel=null;
+ const draw=()=>{updChip();const tr=teamRating();const bench=g.coll.filter(n=>!Object.values(g.xi).includes(n));
+  app.innerHTML=`<div class="sqhead"><div><h1>Đội hình của em</h1><p class="small mut">Sơ đồ 4-3-3 · ${tr.n<11?'Còn thiếu: '+missingText():'Đã đủ 11 người'}</p></div><div class="rating"><span class="small">Chỉ số đội</span><b>${tr.r||'–'}</b><span class="small">mục tiêu ${GAME.GOAL}${tr.bonus?` · có +${tr.bonus} cùng quốc gia`:''}</span></div><div class="row"><button class="btn gold" id="sp"${g.spins||g.pending?'':' disabled'}>Quay thẻ · ${g.spins} lượt</button>${DEMO?'<button class="btn" id="dm">+10 lượt (dùng thử)</button>':''}<button class="btn" id="rule">Luật chơi</button><button class="btn" id="bk">Quay lại</button></div></div>
+   <div class="sqgrid"><div class="pitch" id="pitch">${SLOTS.map(([id,grp,x,y])=>{const p=PBY[g.xi[id]];return `<div class="slot${p?'':' empty'}${sel&&GROUP[PBY[sel].pos]===grp?' can':''}" data-slot="${id}" style="left:${x}%;top:${y}%">${p?cardHTML(p,{mini:true,attrs:`data-card="${esc(p.name)}" data-from="${id}"`}):`<span>${GROUPN[grp]}</span>`}</div>`}).join('')}</div>
+   <div><div class="card benchc"><b>Ghế dự bị</b> <span class="small mut">Kéo thẻ vào sân, hoặc bấm thẻ rồi bấm vị trí sáng màu. Kéo cầu thủ trên sân về đây để cho ngồi dự bị.</span><div class="benchl" id="bench" data-bench="1">${bench.map(n=>cardHTML(PBY[n],{mini:true,attrs:`data-card="${esc(n)}"`})).join('')||'<span class="small mut">Chưa có ai.</span>'}</div></div>${wishBox()}<p class="small mut">Hình cầu thủ là tranh minh hoạ, không phải ảnh thật. Chỉ số do trò chơi tự đặt.</p></div></div>`;
+  bindWish();const dm=document.getElementById('dm');if(dm)dm.onclick=()=>{award(10,'Dùng thử');draw()};
+  $('bk').onclick=back||home;$('rule').onclick=()=>intro(3,()=>squad(back));$('sp').onclick=()=>spinOverlay(()=>squad(back));
+  app.querySelectorAll('[data-card]').forEach(el=>dragable(el));
+  app.querySelectorAll('[data-slot]').forEach(el=>el.addEventListener('click',()=>{if(sel){place(sel,el.dataset.slot);sel=null;draw()}}))};
+ const place=(name,slot)=>{const p=PBY[name];const s=SLOTS.find(x=>x[0]===slot);if(GROUP[p.pos]!==s[1]){toast(`${p.name} là ${GROUPN[GROUP[p.pos]]}, không đứng vị trí ${GROUPN[s[1]]} được.`);return}
+  const from=Object.keys(g.xi).find(k=>g.xi[k]===name);const cur=g.xi[slot];if(from){if(cur&&GROUP[PBY[cur].pos]===SLOTS.find(x=>x[0]===from)[1])g.xi[from]=cur;else delete g.xi[from]}g.xi[slot]=name;save();if(typeof ev==='function')ev('place',{name,slot});checkGoal()};
+ const toBench=name=>{const k=Object.keys(g.xi).find(k=>g.xi[k]===name);if(k){delete g.xi[k];save()}};
+ function dragable(el){let gh=null,sx=0,sy=0,moved=false;const name=el.dataset.card;
+  el.addEventListener('pointerdown',e=>{e.preventDefault();sx=e.clientX;sy=e.clientY;moved=false;el.setPointerCapture(e.pointerId);
+   const mv=e2=>{if(!moved&&Math.hypot(e2.clientX-sx,e2.clientY-sy)<8)return;if(!moved){moved=true;gh=el.cloneNode(true);gh.classList.add('ghost');document.body.appendChild(gh)}gh.style.left=e2.clientX+'px';gh.style.top=e2.clientY+'px';
+    app.querySelectorAll('.slot').forEach(s=>s.classList.remove('over'));const t=document.elementFromPoint(e2.clientX,e2.clientY);const sl=t&&t.closest&&t.closest('[data-slot]');if(sl)sl.classList.add('over')};
+   const up=e2=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);el.removeEventListener('pointercancel',up);if(gh){gh.remove();gh=null}
+    if(!moved){const slotEl=el.closest('[data-slot]');if(sel&&sel!==name&&slotEl){place(sel,slotEl.dataset.slot);sel=null;draw();return}sel=sel===name?null:name;draw();if(sel){const c=app.querySelector(`[data-card="${CSS.escape(name)}"]`);if(c)c.classList.add('sel')}return}
+    const t=document.elementFromPoint(e2.clientX,e2.clientY);const sl=t&&t.closest&&t.closest('[data-slot]');const bn=t&&t.closest&&t.closest('[data-bench]');if(sl)place(name,sl.dataset.slot);else if(bn)toBench(name);sel=null;draw()};
+   el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)})}
+ draw()}
+// --- giới thiệu: chào, cách làm bài, luật chơi ---
+function intro(start=0,after){setProg(null);const N=S.name||'em';
+ const pages=[
+  `<h1>Chào ${esc(N)}!</h1><div class="card"><p>Đây là trang để em <b>tự ôn Toán 7</b> cho kỳ thi học kỳ I, thay cho làm phiếu trên giấy. Máy chấm ngay, chỉ chỗ sai, và ghi lại để chị biết em cần gì.</p><p>Có 2 việc chính:</p><ol><li><b>Bài kiểm tra kiến thức.</b> Không tính điểm. Mục đích là tìm ra những phần em cần ôn lại để thi được điểm cao.</li><li><b>Tự luyện</b> đúng những phần đó, cộng với bài về nhà chị giao.</li></ol></div>`,
+  `<h1>Trước khi làm bài kiểm tra</h1><div class="card"><ul class="rules"><li><b>Không dùng máy tính cầm tay.</b></li><li><b>Không mở vở, sách, không hỏi người khác, không dùng app giải bài.</b> Em làm hoàn toàn bằng những gì em đang nhớ, thì kết quả mới đúng là của em.</li><li>Có giấy nháp và bút. Bài hình thì em vẽ hình ra vở trước.</li><li>Không biết thì cứ làm theo cách em nghĩ. Sai cũng không sao, sai giúp chị biết cần dạy lại gì.</li><li>Bài dài khoảng 40 phút. Có <b>đồng hồ</b> và nút <b>Tạm dừng</b>: mệt thì bấm dừng, nghỉ rồi làm tiếp. Bài được lưu, tắt máy vẫn không mất.</li></ul></div>`,
+  `<h1>Trò chơi: Đội hình trong mơ</h1><div class="card"><p>Em xây một đội bóng 11 người theo sơ đồ 4-3-3.</p><ul class="rules"><li><b>Lượt quay:</b> mỗi lượt mở 3 thẻ cầu thủ. Em chọn 1 người cho đội, hoặc bỏ qua lượt đó.</li><li><b>Đội hình:</b> kéo thẻ vào đúng vị trí trên sân (thủ môn, hậu vệ, tiền vệ, tiền đạo). Có cầu thủ tốt hơn thì thay vào.</li><li><b>Chỉ số đội</b> là trung bình chỉ số 11 người, cộng thêm khi có 3 cầu thủ cùng quốc gia.</li><li><b>Phần thưởng thật:</b> đội đủ 11 người và chỉ số đạt <b>${GAME.GOAL}</b> thì em được chọn 1 món quà bóng đá, chị trao trên lớp: ${GAME.GIFTS.map(x=>x.toLowerCase()).join(', ')}, hoặc quà khác em ghi vào ô mong muốn.</li></ul><div class="fan">${['Nguyễn Quang Hải','Lamine Yamal','Van Dijk'].map(n=>cardHTML(PBY[n])).join('')}</div><p class="small mut">Hình cầu thủ là tranh minh hoạ, không phải ảnh thật.</p></div>`,
+  `<h1>Cách nhận lượt quay</h1><div class="card"><table class="rw"><tr><td>Bài kiểm tra: mỗi ${GAME.DIAG_PER} câu làm nghiêm túc</td><td><b>+1</b></td></tr><tr><td>Làm xong bài kiểm tra</td><td><b>+1</b></td></tr><tr><td>Tự luyện: ${GAME.PRAC_STREAK} câu đúng ngay liên tiếp</td><td><b>+1</b></td></tr><tr><td>Thạo một phần (đúng ngay 3 câu liên tiếp)</td><td><b>+2</b> (mỗi mảnh Kiến thức tính: +1)</td></tr><tr><td>Xong một bài hình dẫn từng bước</td><td><b>+1</b>, thêm +1 nếu dùng tối đa 2 gợi ý</td></tr><tr><td>Hoàn thành mỗi phần bài về nhà chị giao</td><td><b>+2</b></td></tr><tr><td>Làm bài ${GAME.DAYS_BONUS} ngày liên tiếp</td><td><b>+1</b></td></tr></table><p class="small mut">Tự luyện được tối đa ${GAME.PRAC_DAILY_CAP} lượt mỗi ngày, nên ngày nào cũng luyện một chút là tốt nhất. Câu làm quá nhanh (dưới 4 giây) không được tính.</p></div>`];
+ let i=start;const draw=()=>{app.innerHTML=pages[i]+`<div class="row"><button class="btn pri" id="nx">${i<pages.length-1?'Tiếp':'Bắt đầu'}</button>${i>0?'<button class="btn" id="pv">Quay lại</button>':''}<span class="small mut" style="margin-left:auto">${i+1}/${pages.length}</span></div>`;
+  $('nx').onclick=()=>{if(i<pages.length-1){i++;draw()}else{GS().introSeen=true;save();if(typeof ev==='function')ev('intro_done',{});(after||home)()}};const pv=$('pv');if(pv)pv.onclick=()=>{i--;draw()}};draw()}
+window.__game={PLAYERS,teamRating,award,GS,drawCard};
+window.__card=n=>cardHTML(PBY[n]);
+
+// ================= Đồng bộ dữ liệu về máy chủ (Supabase) =================
+// Điền CONFIG sau khi tạo project Supabase (xem DEPLOY.md). Để trống thì web chạy như cũ, chỉ lưu trên máy.
+// Mỗi em có link riêng: https://<web>/?t=<mã bí mật của em>. Mã này nằm trong bảng students.
+const CONFIG={SUPA_URL:'',SUPA_KEY:''};
+const APPV='toan7-2026-12-07c';
+const SID=Date.now().toString(36)+Math.random().toString(36).slice(2,7);let SEQ=0;
+const SYNC={on:()=>!DEMO&&!!(CONFIG.SUPA_URL&&CONFIG.SUPA_KEY&&S.token),busy:false,last:null,err:null,fails:0,timer:null};
+// mọi sự kiện đều có mã riêng (cid): gửi lại khi mất mạng cũng chỉ lưu 1 lần trên máy chủ
+function ev(k,payload){if(!S.outbox)S.outbox=[];S.outbox.push(Object.assign({k,t:Date.now(),cid:SID+'-'+(++SEQ),sid:SID,v:APPV},payload));if(S.outbox.length>3000)S.outbox.splice(0,S.outbox.length-3000);save();
+ if(SYNC.on()&&!SYNC.timer)SYNC.timer=setTimeout(()=>{SYNC.timer=null;flush()},2000)}
+async function rpc(fn,body,keep){const r=await fetch(CONFIG.SUPA_URL.replace(/\/$/,'')+'/rest/v1/rpc/'+fn,{method:'POST',keepalive:!!keep,headers:{'Content-Type':'application/json',apikey:CONFIG.SUPA_KEY,Authorization:'Bearer '+CONFIG.SUPA_KEY},body:JSON.stringify(body)});if(!r.ok)throw new Error(fn+' '+r.status+' '+(await r.text()).slice(0,200));const t=await r.text();return t?JSON.parse(t):null}
+const snapshot=()=>({v:S.v,app:APPV,name:S.name,mast:S.mast,diag:S.diag,flags:S.flags,game:S.game,hw:S.hw,gdone:S.gdone,nlogs:S.logs.length,at:Date.now()});
+async function flush(final){if(!SYNC.on()||SYNC.busy)return;SYNC.busy=true;
+ try{while(S.outbox&&S.outbox.length){const n=final?30:200;const batch=S.outbox.slice(0,n);await rpc('log_events',{p_token:S.token,p_events:batch},final);S.outbox.splice(0,batch.length);save();if(final)break}
+  if(DIRTY&&!final){DIRTY=false;await rpc('save_state',{p_token:S.token,p_state:snapshot()})}SYNC.last=Date.now();SYNC.err=null;SYNC.fails=0}
+ catch(e){SYNC.err=String(e.message||e);SYNC.fails++}finally{SYNC.busy=false;syncDot()}}
+function syncDot(){const d=document.getElementById('sdot');if(!d)return;if(!SYNC.on()){d.className='sdot off';d.title='Chỉ lưu trên máy này';return}
+ const q=(S.outbox||[]).length;d.className='sdot '+(SYNC.err?'err':q?'wait':'ok');d.title=SYNC.err?'Chưa gửi được, sẽ thử lại':q?`Đang chờ gửi ${q} mục`:'Đã lưu lên máy chủ'}
+async function restore(){if(!SYNC.on())return false;try{const st=await rpc('load_state',{p_token:S.token});if(st&&st.at&&(!S.logs.length&&!S.name)){Object.assign(S,{name:st.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[]});save();ev('restore',{from:st.at});return true}}catch(e){SYNC.err=String(e.message||e)}return false}
+function syncInit(){const q=new URLSearchParams(location.search);const t=q.get('t');if(t&&/^[A-Za-z0-9_-]{6,64}$/.test(t))S.token=t;
+ const bt=q.get('bt');if(bt){const sets=bt.split(',').filter(x=>['KC','EQ','TK','HINH','GUIDE'].includes(x));if(sets.length&&(!S.hw||S.hw.key!==bt)){S.hw={key:bt,sets,given:Date.now(),done:{}};ev('homework',{sets})}}
+ ev('open',{ua:navigator.userAgent.slice(0,160),w:screen.width,h:screen.height,vw:innerWidth,lang:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,hw:bt||null,demo:DEMO,logs:S.logs.length});
+ // từng cú bấm (nút, thẻ, vị trí trên sân): biết em đã chọn gì, đổi ý mấy lần trước khi bấm Kiểm tra
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('button,a,[data-card],[data-slot],.opt,.tile');if(!b)return;const d=Object.assign({},b.dataset);ev('click',{el:b.id||null,d:Object.keys(d).length?d:null,txt:(b.textContent||'').replace(/\s+/g,' ').trim().slice(0,50),on:b.getAttribute('aria-pressed')})},true);
+ // ngồi im quá 60 giây (không chạm chuột, phím) trong lúc làm bài
+ let last=Date.now(),idle=false;const act=()=>{if(idle){idle=false;ev('idle_end',{ms:Date.now()-last})}last=Date.now()};['pointerdown','keydown','wheel'].forEach(k=>document.addEventListener(k,act,{passive:true,capture:true}));
+ setInterval(()=>{if(!idle&&!document.hidden&&Date.now()-last>60000){idle=true;ev('idle_start',{after:60000})}},5000);
+ let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();ev('vis',{s:'hidden'});flush(true)}else{ev('vis',{s:'visible',away:hidAt?Date.now()-hidAt:0})}});
+ window.addEventListener('pagehide',()=>{ev('close',{});flush(true)});
+ // gửi đều: 15 giây một lần; lỗi thì thử lại thưa dần
+ setInterval(()=>{if(SYNC.fails<3||Date.now()%(60000)<15000)flush()},15000);save()}
+
+
+// ================= kế hoạch chẩn đoán =================
+const KC_ORDER=['RT_INT','SQ_INT','SQ_NEG','SQ_FRAC','SQ_DEC','RT_FRAC','RT_DEC','ABS','POW0','MIXED','DIV','SUBNEG','ORDER','VAL_KX2','VAL_KXSQ'];
+const diagPlan=()=>[...KC_ORDER.map(k=>({t:'kc',k})),...['E1','E2','E3','E4','E5','E6'].map(k=>({t:'eq',k})),...['Q1','Q2','Q3','Q4'].map(k=>({t:'tk',k})),...HINH_DIAG.map(id=>({t:'hinh',id})),{t:'guide',id:'D2'},{t:'guide',id:'D3'}];
+const SECT={kc:'Phần 1 · Kiến thức tính',eq:'Phần 2 · Tìm x từng bước',tk:'Phần 3 · Thống kê',hinh:'Phần 4 · Hình',guide:'Phần 4 · Hình · bài dẫn'};
+
+// ================= giao diện =================
+const app=$('app');
+function setProg(p){if(p==null){CURDIAG=false;CURPRAC=false}$('progwrap').classList.toggle('hide',p==null);if(p!=null)$('prog').style.width=Math.round(p*100)+'%'}
+function shell(title,body,extra=''){PZ.mark=PZ.total;ev('screen',{title,diag:CURDIAG,prac:CURPRAC});const side=CURDIAG?diagSide():CURPRAC?pracSide():'';app.innerHTML=`<div class="stage${side?' has-side':''}"><div class="stmain"><div class="row" style="justify-content:space-between"><span class="sec">${esc(title)}</span>${extra}</div><div class="card qcard">${body}</div></div>${side?`<aside class="side">${side}</aside>`:''}</div>`;const pz=$('pz');if(pz)pz.onclick=pauseDiag;const ss=$('sideSq');if(ss)ss.onclick=()=>squad(home)}
+const mmss=ms=>{const t=Math.floor(ms/1000);return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
+function balls(n,on){return `<span class="balls">${Array.from({length:n},(_,i)=>`<i class="${i<on?'on':''}"></i>`).join('')}</span>`}
+function diagSide(){const g=GS(),tr=teamRating();const k=GAME.DIAG_PER-(g.diagCnt%GAME.DIAG_PER);const N=S.diag.plan?S.diag.plan.length:1;const u=S.diag.u||0;
+ const msg=k===1?'Câu này xong là có lượt quay!':k<=2?`Cố lên! Thêm ${k} câu nữa là có lượt quay`:`Còn ${k} câu nữa là có lượt quay`;
+ return `<div class="sb"><div class="sbt">Bài kiểm tra</div><div class="clock" id="tmr">${mmss(S.diag.active||0)}</div><div class="small sbm">thời gian làm bài</div><button class="btn sm wide" id="pz">Tạm dừng</button></div>
+ <div class="sidec"><div class="small mut">Tiến độ · câu ${Math.min(u+1,N)}/${N}</div><div class="field"><i style="width:${Math.round(u/N*100)}%"></i><b style="left:${Math.round(u/N*100)}%"></b></div></div>
+ <div class="sidec"><div class="small mut">Lượt quay tiếp theo</div>${balls(GAME.DIAG_PER,GAME.DIAG_PER-k)}<p class="small nudge">${msg}</p></div>
+ <div class="sidec"><div class="small mut">Đội của em</div><b>${tr.n}/11</b> cầu thủ · chỉ số <b>${tr.r||'–'}</b><br><span class="small mut">Lượt quay đang có: ${g.spins}</span></div>
+ <div class="sidec small mut">Không máy tính cầm tay · không mở vở · nháp ra giấy</div>`}
+function pracSide(){const g=GS(),ds=dayStreak();const room=g.daily&&g.daily.d===today()?Math.max(0,GAME.PRAC_DAILY_CAP-g.daily.n):GAME.PRAC_DAILY_CAP;const st=(g.streak||0);
+ return `<div class="sb"><div class="sbt">Tự luyện</div><div class="clock small2">${st}/${GAME.PRAC_STREAK}</div><div class="small sbm">câu đúng ngay liên tiếp</div>${balls(GAME.PRAC_STREAK,st)}</div>
+ <div class="sidec"><p class="small nudge">${st>=GAME.PRAC_STREAK-1?'Câu tới đúng ngay là có lượt quay!':`Thêm ${GAME.PRAC_STREAK-st} câu đúng ngay liên tiếp là có lượt quay.`}</p><span class="small mut">Hôm nay còn nhận được ${room} lượt từ tự luyện.</span></div>
+ <div class="sidec"><div class="small mut">Chuỗi ngày ra sân</div><b>${ds} ngày</b><br><span class="small mut">${ds%GAME.DAYS_BONUS===0&&ds?'Giữ chuỗi nhé!':`Thêm ${GAME.DAYS_BONUS-ds%GAME.DAYS_BONUS} ngày nữa là +1 lượt quay`}</span></div>
+ ${S.hw?`<div class="sidec"><div class="small mut">Bài về nhà</div>${S.hw.sets.map(k=>`<div class="small">${S.hw.done[k]?'✓':'○'} ${HWN[k]}</div>`).join('')}</div>`:''}
+ <div class="sidec"><div class="small mut">Lượt quay đang có</div><b>${g.spins}</b> <button class="btn sm" id="sideSq">Mở đội hình</button></div>`}
+function pauseDiag(){if(PZ.on)return;PZ.on=true;PZ.at=Date.now();ev('pause',{u:S.diag.u});const ov=document.createElement('div');ov.className='ovl';ov.innerHTML=`<div class="ovc"><h2>Đang tạm dừng</h2><p>Em đã làm ${S.diag.u}/${S.diag.plan.length} câu, trong ${mmss(S.diag.active||0)}. Nghỉ một chút rồi quay lại nhé. Bài đã được lưu.</p><button class="btn pri" id="rs">Làm tiếp</button></div>`;document.body.appendChild(ov);ov.querySelector('#rs').onclick=()=>{const ms=Date.now()-PZ.at;PZ.total+=ms;PZ.on=false;ev('resume',{ms});ov.remove()}}
+setInterval(()=>{if(!CURDIAG||PZ.on||document.hidden)return;S.diag.active=(S.diag.active||0)+1000;const t=$('tmr');if(t)t.textContent=mmss(S.diag.active);if(S.diag.active%10000===0)save()},1000);
+function rewardModal(next){const g=GS();const ov=document.createElement('div');ov.className='ovl';ov.innerHTML=`<div class="ovc"><h2>Em nhận 1 lượt quay!</h2><p>Em đang có <b>${g.spins}</b> lượt. Quay ngay để thêm cầu thủ vào đội, hoặc để dành sau.</p><div class="row" style="justify-content:center"><button class="btn pri" id="qn">Quay ngay</button><button class="btn" id="ds">Để sau, làm tiếp</button></div></div>`;document.body.appendChild(ov);ov.querySelector('#qn').onclick=()=>{ov.remove();spinOverlay(next)};ov.querySelector('#ds').onclick=()=>{ov.remove();next()}}
+const fbHTML=(c,h)=>`<div class="fb ${c}">${h}</div>`;
+const DRAW=it=>it&&/<svg/.test(it.ctx||'')&&(it.d==='HINH'||it.d==='HSL'||it.guide)?'<p class="small draw">Em tự vẽ hình ra vở, đánh dấu các cạnh, góc bằng nhau rồi hãy làm.</p>':'';
+
+// ---- một câu số (Phần 1 và thống kê dạng số) ----
+function askNum(it,{title,mode,done,extra}){
+ shell(title,`${it.ctx?`<div class="ctx">${it.ctx}</div>`:''}<div class="q">${it.q}</div><div id="kp"></div><div id="fb"></div><div class="row" id="acts" style="margin-top:12px"><button class="btn pri" id="chk">Kiểm tra</button>${mode==='prac'?'<button class="btn" id="idk">Em không hiểu</button>':''}<button class="btn" id="out">Về trang chính</button></div>`,extra);
+ const kp=Keypad($('kp'),{multi:true,onEnter:()=>$('chk')&&$('chk').click()});
+ const t0=Date.now();tabs=0;let tries=0,first=null;$('out').onclick=home;
+ const fin=(res,self)=>done({ok:first.ok,first:tries===1&&first.ok,err:first.err||[],ms:Date.now()-t0,self});
+ const showSol=(res)=>{$('fb').innerHTML=fbHTML('sol',`<b>Lời giải:</b> ${it.sol}${res.note?'<br><span class="small">'+esc(res.note)+'</span>':''}${mode==='prac'?'<br><br><b>Em sai vì sao?</b><div class="chips">'+[['A','Ẩu, tính nhầm'],['K','Quên kiến thức'],['C','Chưa biết cách làm'],['B','Hiểu sai đề']].map(([c,t])=>`<button class="btn" data-se="${c}">${t}</button>`).join('')+'</div>':''}`);
+  if(mode==='prac'){$('acts').innerHTML='';app.querySelectorAll('[data-se]').forEach(b=>b.onclick=()=>fin(res,b.dataset.se))}else{$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=()=>fin(res)}};
+ const ik=$('idk');if(ik)ik.onclick=()=>{S.flags.push({t:Date.now(),d:it.d,id:it.id,why:'Em bấm "em không hiểu"'});tries=Math.max(1,tries);first=first||{ok:false,err:[]};log({m:mode,d:it.d,id:it.id,q:strip(it.q),a:kp.raw(),ok:false,f:false,e:['?'],ms:Date.now()-t0});showSol({})};
+ $('chk').onclick=()=>{const got=kp.values();if(got===undefined){$('fb').innerHTML=fbHTML('hint','Chưa đọc được số: kiểm tra ô tử và ô mẫu.');return}if(!got.length){$('fb').innerHTML=fbHTML('hint','Em chưa điền.');return}
+  tries++;let res;const want=it.sols||[it.ans];
+  if(setEq(got,want))res={ok:true,err:[]};else{const e=(it.errs||[]).find(x=>got.length===1&&x[0].eq(got[0]));res={ok:false,err:e?[e[1]]:['X'],note:e?e[2]:''}}
+  if(!first)first=res;
+  log({m:mode,d:it.d,id:it.id,q:strip(it.q),a:kp.raw(),ok:res.ok,f:tries===1,e:res.err,ms:Date.now()-t0});
+  if(mode==='diag'){fin(res);return}
+  if(res.ok){$('fb').innerHTML=fbHTML('ok',`<b>Vào! Đúng rồi.</b><br><span class="small">${it.sol}</span>`);$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=()=>fin(res);return}
+  if(tries===1){$('fb').innerHTML=fbHTML('hint',`<b>Chưa đúng.</b> ${res.note?esc(res.note)+'<br>':''}Gợi ý: ${it.hint}`);return}
+  showSol(res)};
+}
+
+// ---- câu thứ tự phép tính ----
+function askOrder(oi,{title,mode,done,extra}){const it=ORDER_ITEMS[oi];let sel=null;
+ shell(title,`<div class="q">Trong biểu thức dưới đây, phép tính nào phải làm <b>đầu tiên</b>? Bấm vào phép tính đó.</div><div class="expr">${it.parts.map((p,i)=>it.ops.includes(i)?`<button class="op" data-i="${i}" aria-pressed="false">${esc(p)}</button>`:`<span>${esc(p)}</span>`).join('')}</div><div id="fb"></div><div class="row" id="acts"><button class="btn pri" id="chk">Kiểm tra</button><button class="btn" id="out">Về trang chính</button></div>`,extra);
+ app.querySelectorAll('.op').forEach(b=>b.onclick=()=>{sel=+b.dataset.i;app.querySelectorAll('.op').forEach(x=>x.setAttribute('aria-pressed',x===b))});$('out').onclick=home;const t0=Date.now();let tries=0,first=null;
+ $('chk').onclick=()=>{if(sel==null){$('fb').innerHTML=fbHTML('hint','Bấm chọn một phép tính.');return}tries++;const ok=sel===it.ans;const res={ok,err:ok?[]:[it.err[sel]||'K']};if(!first)first=res;
+  log({m:mode,d:'ORDER',id:'ORDER-'+oi,q:it.parts.join(' '),a:it.parts[sel],ok,f:tries===1,e:res.err,ms:Date.now()-t0});
+  const fin=()=>done({ok:first.ok,first:tries===1&&first.ok,err:first.err});
+  if(mode==='diag'){fin();return}
+  if(ok){$('fb').innerHTML=fbHTML('ok','<b>Vào! Đúng rồi.</b> '+it.hint);$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=fin;return}
+  if(tries===1){$('fb').innerHTML=fbHTML('hint','<b>Chưa đúng.</b> Gợi ý: '+it.hint);return}
+  $('fb').innerHTML=fbHTML('sol','Phép làm đầu tiên là <b>'+esc(it.parts[it.ans])+'</b>. '+it.hint);$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=fin};
+}
+
+// ---- tìm x từng bước ----
+function askSolve(it,{title,mode,done,extra}){
+ let L=it.L.slice(),V=it.R.slice();const lines=[`${showL(L)} = ${showV(V)}`];const t0=Date.now();tabs=0;const errs=[];let steps=0,stepOK=0,firstAll=true;
+ function stage(){
+  if(!L.length){finish();return}
+  shell(title,`<div class="q">Tìm x. Mỗi bước: chọn việc cần làm, rồi viết kết quả.</div><div class="eqs">${lines.map(l=>`<div>${l}</div>`).join('')}</div><div id="st"></div><div id="fb"></div><div class="row" style="margin-top:12px"><button class="btn" id="out">Về trang chính</button></div>`,extra);
+  $('out').onclick=home;pickAct()}
+ function pickAct(tries=0,note){
+  $('st').innerHTML=`<p class="small mut">${note?esc(note):'Bước tiếp theo em làm gì?'}</p><div class="acts">${ACTS.map(([k,t])=>`<button class="opt" data-a="${k}">${t}</button>`).join('')}</div>`;
+  app.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>chooseAct(b.dataset.a,tries))}
+ function chooseAct(act,tries){
+  const o=L[L.length-1];
+  if(act==='move'&&o.t==='add'){ // chọn số hạng
+   $('st').innerHTML=`<p class="small mut">Chuyển số hạng nào?</p><div class="acts">${o.c.map((c,i)=>`<button class="opt" data-t="${i}">${o.decs&&o.decs[i]?(c.n<0?'−':'+')+' '+ds(Math.abs(c.val())):(c.n<0?'−':'+')+' '+fh(c.abs())}</button>`).join('')}</div>`;
+   app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>actDone(act,null,+b.dataset.t,tries));return}
+  if(act==='div'||act==='mul'){const r=judgeAct(L,act,null,null);if(r&&r.need==='num'){
+   $('st').innerHTML=`<p class="small mut">${act==='div'?'Chia hai vế cho số nào?':'Nhân hai vế với số nào?'}</p><div id="kpn"></div><button class="btn pri" id="okn" style="margin-top:8px">Tiếp</button>`;
+   const kp=Keypad($('kpn'),{multi:false,onEnter:()=>$('okn').click()});$('okn').onclick=()=>{const v=kp.values();if(!v||v.length!==1){$('fb').innerHTML=fbHTML('hint','Nhập một số.');return}$('fb').innerHTML='';actDone(act,v[0],null,tries)};return}}
+  actDone(act,null,null,tries)}
+ function actDone(act,num,term,tries){
+  const r=judgeAct(L,act,num,term);steps++;
+  log({m:mode,d:'EQ',id:it.id+'-act',q:strip(lines[lines.length-1]),a:act+(num?':'+num.txt():'')+(term!=null?':t'+term:''),ok:!!r.ok,f:tries===0,e:r.ok?[]:[r.err],ms:Date.now()-t0});
+  if(!r.ok){if(tries===0){errs.push(r.err);firstAll=false}
+   if(mode==='diag'||tries>=1){const o=L[L.length-1];const right=o.t==='add'?'Chuyển số hạng sang vế phải':o.t==='mul'?`Chia hai vế cho ${fh(o.k,'dec')}`:o.t==='neg'?'Đổi dấu hai vế':'Lấy căn hai vế';
+    $('fb').innerHTML=fbHTML('sol',`<b>Chưa đúng bước.</b> ${esc(r.note||'')}<br>Bước đúng: <b>${right}</b>.`);
+    $('st').innerHTML='<button class="btn pri" id="go">Làm bước đúng</button>';$('go').onclick=()=>{$('fb').innerHTML='';const tm=o.t==='add'?0:null;writeResult(o.t==='add'?'move':o.t==='mul'?'div':o.t==='neg'?'neg':'sqrt',tm)};return}
+   $('fb').innerHTML=fbHTML('hint',`<b>Chưa đúng.</b> ${esc(r.note||'')}`);pickAct(1,'Chọn lại bước tiếp theo.');return}
+  stepOK++;$('fb').innerHTML='';writeResult(act,term)}
+ function writeResult(act,term){
+  const o=L[L.length-1];const nx=applyAct(L,V,term??0);const L2=nx.L;const want=nx.V;
+  const lhs=L2.length?showL(L2):'x';
+  const how=o.t==='add'?`Chuyển ${(nx.moved.n<0?'−':'+')+' '+fh(nx.moved.abs(),o.decs&&o.decs[term??0]?'dec':'')} sang vế phải`:o.t==='mul'?`Chia hai vế cho ${fh(o.k,'dec')}`:o.t==='neg'?'Đổi dấu hai vế':'Lấy căn hai vế';
+  $('st').innerHTML=`<p class="small mut">${how}. Viết kết quả:</p><div id="kpr"></div><button class="btn pri" id="okr" style="margin-top:8px">Kiểm tra</button>`;
+  const kp=Keypad($('kpr'),{multi:true,lab:`${lhs} =`,onEnter:()=>$('okr').click()});let tries=0;
+  $('okr').onclick=()=>{const got=kp.values();const r=judgeVals(o,V,got,want,nx.moved);if(r.bad){$('fb').innerHTML=fbHTML('hint',esc(r.bad));return}tries++;
+   log({m:mode,d:'EQ',id:it.id+'-val',q:`${how}: ${strip(lhs)} = ?`,a:kp.raw(),ok:!!r.ok,f:tries===1,e:r.ok?[]:[r.err],ms:Date.now()-t0});
+   const accept=(show)=>{L=L2;V=want;lines.push(`${lhs} = ${showV(V)}<span class="why">(${how.toLowerCase()})</span>`);if(show)return;stage()};
+   if(r.ok){accept();return}
+   if(tries===1){errs.push(r.err);firstAll=false}
+   if(mode==='diag'||tries>=2){$('fb').innerHTML=fbHTML('sol',`<b>Chưa đúng.</b> ${esc(r.note||'')} Kết quả đúng: ${lhs} = ${showV(want)}`);$('st').innerHTML='<button class="btn pri" id="go">Bước tiếp</button>';$('go').onclick=()=>{$('fb').innerHTML='';accept()};return}
+   $('fb').innerHTML=fbHTML('hint',`<b>Chưa đúng.</b> ${esc(r.note||'Tính lại một lần.')}`)}}
+ function finish(){const ok=firstAll;log({m:mode,d:'EQ',id:it.id,q:strip(lines[0]),a:'kết thúc',ok,f:true,e:[...new Set(errs)],ms:Date.now()-t0});
+  shell(title,`<div class="eqs">${lines.map(l=>`<div>${l}</div>`).join('')}</div>${mode==='prac'?fbHTML(ok?'ok':'hint',ok?'<b>Xong, đúng hết các bước!</b>':'Xong. Lần sau cố đúng ngay từ bước đầu nhé.'):''}<div class="row"><button class="btn pri" id="nx">${mode==='diag'?'Câu tiếp':'Bài tiếp'}</button><button class="btn" id="out">Về trang chính</button></div>`,extra);
+  $('out').onclick=home;$('nx').onclick=()=>done({ok,first:ok,err:[...new Set(errs)]})}
+ stage()}
+
+// ---- thống kê dạng bảng / trắc nghiệm ----
+function askOther(it,{title,mode,done,extra}){let resp=it.kind==='table'?{head:null}:it.kind==='multi'?[]:it.kind==='thm'?{rows:it.rows.map(()=>null)}:null;const CHS=['Có','Chưa đủ dữ kiện','Không dùng'];
+ let ans='';const order=it.opts?shuffle(it.opts.map((o,i)=>i)):null;
+ const ord2=it.noShuffle&&it.opts?it.opts.map((o,i)=>i):order;
+ if(it.kind==='mcq'||it.kind==='multi')ans=`<div class="opts">${ord2.map(i=>`<button class="opt" data-i="${i}" aria-pressed="false">${it.opts[i].t}</button>`).join('')}</div>${it.kind==='multi'?'<p class="small mut">Có thể chọn nhiều ô.</p>':''}`;
+ if(it.kind==='thm')ans='<p class="small mut legend"><b>Có</b>: dùng được ngay với những gì đã có · <b>Chưa đủ dữ kiện</b>: dùng được, nhưng phải chứng minh thêm một điều khác trước · <b>Không dùng</b>: không liên quan, hoặc thiếu quá nhiều.</p>'+it.rows.map((r,i)=>`<div class="thm"><b>${esc(r[0])}</b><div class="ch">${CHS.map(c=>`<button class="opt" aria-pressed="false" data-r="${i}" data-c="${esc(c)}">${c}</button>`).join('')}</div></div>`).join('')+(it.num?`<div class="row" style="margin-top:10px"><b>${it.num.lab}</b><input type="text" id="tn" autocomplete="off" style="width:110px"> ${it.num.unit}</div>`:'');
+ if(it.kind==='table')ans=`<div class="scroll"><table><tr><th><div class="opts">${it.heads.map(h=>`<button class="opt" style="min-height:40px;padding:4px 8px;font-size:14px" aria-pressed="false" data-h="${esc(h)}">${esc(h)}</button>`).join('')}</div></th>${it.cats.map(c=>`<th>${esc(c)}</th>`).join('')}</tr><tr><td>Tỉ lệ (%)</td>${it.cats.map((c,i)=>`<td><input type="text" inputmode="decimal" data-v="${i}" autocomplete="off"></td>`).join('')}</tr></table></div>`;
+ shell(title,`<div class="ctx">${it.ctx}${DRAW(it)}</div><div class="q">${it.q}</div>${ans}<div id="fb"></div><div class="row" id="acts" style="margin-top:12px"><button class="btn pri" id="chk">Kiểm tra</button><button class="btn" id="out">Về trang chính</button></div>`,extra);
+ $('out').onclick=home;
+ app.querySelectorAll('.opt[data-i]').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(it.kind==='multi'){const k=resp.indexOf(i);if(k>=0)resp.splice(k,1);else resp.push(i);b.setAttribute('aria-pressed',k<0)}else{resp=i;app.querySelectorAll('.opt[data-i]').forEach(x=>x.setAttribute('aria-pressed',x===b))}});
+ app.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const r=+b.dataset.r;resp.rows[r]=b.dataset.c;app.querySelectorAll(`[data-r="${r}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ const mark=()=>app.querySelectorAll('.opt[data-i]').forEach(b=>{const o=it.opts[+b.dataset.i];if(o.ok)b.classList.add('right');else if(b.getAttribute('aria-pressed')==='true')b.classList.add('wrong')});
+ app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{resp.head=b.dataset.h;app.querySelectorAll('[data-h]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ const t0=Date.now();let tries=0,first=null;
+ $('chk').onclick=()=>{let res;
+  if(it.kind==='mcq'){if(resp==null){$('fb').innerHTML=fbHTML('hint','Hãy chọn đáp án.');return}const o=it.opts[resp];res={ok:!!o.ok,err:o.ok?[]:[o.err||'X']}}
+  else if(it.kind==='multi'){if(!resp.length){$('fb').innerHTML=fbHTML('hint','Hãy chọn đáp án.');return}const ok=it.opts.every((o,i)=>!!o.ok===resp.includes(i));const err=[...new Set(resp.map(i=>it.opts[i].err).filter(Boolean))];if(!ok&&!err.length)err.push('L');res={ok,err}}
+  else if(it.kind==='thm'){if(resp.rows.some(x=>x==null)){$('fb').innerHTML=fbHTML('hint','Hãy chọn đủ đáp án.');return}const err=[];it.rows.forEach((r,i)=>{if(!r[1].includes(resp.rows[i]))err.push('K')});if(it.num){const f=parse($('tn').value);if(!f){$('fb').innerHTML=fbHTML('hint','Điền kết quả.');return}if(!f.eq(it.num.ans))err.push('C')}res={ok:!err.length,err:[...new Set(err)]}}
+  else{const vals=[...app.querySelectorAll('[data-v]')].map(x=>parse(x.value));if(!resp.head||vals.some(v=>!v)){$('fb').innerHTML=fbHTML('hint','Chọn tên ô đầu và điền đủ 4 ô.');return}const err=[];if(resp.head!==it.head)err.push('P');if(!vals.every((v,i)=>v.eq(F.of(it.vals[i]))))err.push('A');res={ok:!err.length,err}}
+  tries++;if(!first)first=res;log(Object.assign({m:mode,d:it.d||'TK',id:it.id,q:strip(it.q),a:JSON.stringify(resp),ok:res.ok,f:tries===1,e:res.err,ms:Date.now()-t0},it.node?{n:it.node,dp:it.depth}:{}));
+  const fin=()=>done({ok:first.ok,first:tries===1&&first.ok,err:first.err});
+  if(mode==='diag'){if(it.reveal&&!res.ok){mark();$('fb').innerHTML=fbHTML('sol','<b>Chưa đúng.</b> '+it.sol);$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=fin;return}fin();return}
+  if(res.ok){mark();$('fb').innerHTML=fbHTML('ok','<b>Vào! Đúng rồi.</b> '+(it.d==='HINH'?it.sol:''));$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=fin;return}
+  if(tries===1){$('fb').innerHTML=fbHTML('hint','<b>Chưa đúng.</b> Gợi ý: '+it.hint);return}
+  mark();$('fb').innerHTML=fbHTML('sol','<b>Lời giải:</b> '+it.sol);$('acts').innerHTML='<button class="btn pri" id="nx">Câu tiếp</button>';$('nx').onclick=fin};
+}
+
+// ---- điều phối một câu ----
+function runUnit(u,att,opts){
+ if(u.t==='kc'){if(u.k==='ORDER')return askOrder(att===0?0:ri(1,3),opts);const g=KC[u.k].gen(att);g.errs=(g.errs||[]).filter(e=>!e[0].eq(g.ans));return askNum(Object.assign({d:u.k,id:u.k+'-'+att},g),opts)}
+ if(u.t==='eq')return askSolve(genEQ(u.k),opts);
+ if(u.t==='tk'){const it=genTK(u.k);return it.kind==='num'?askNum(it,opts):askOther(it,opts)}
+ if(u.t==='hinh')return askOther(u.id?geoById(u.id):pickGeo(),opts);
+ if(u.t==='guide')return runGuide(u.id,{mode:opts.mode,title:opts.title,done:r=>{(S.gdone=S.gdone||[]).push({pid:r.pid,mode:opts.mode,lv:r.lv,fx:r.fx,t:Date.now()});save();opts.done({ok:r.lv.every(v=>v===0),first:false,err:[]})}});
+}
+
+// ---- chẩn đoán ----
+function startDiag(){ev('diag_start',{resume:!!S.diag.plan,u:S.diag.u||0});if(!S.diag.plan){S.diag.plan=diagPlan();S.diag.u=0;S.diag.att=0;save()}stepDiag()}
+function stepDiag(){const P=S.diag.plan;if(S.diag.u>=P.length){CURDIAG=false;S.diag.done=true;S.diag.at=Date.now();save();ev('diag_done',{active:S.diag.active});award(1,'Làm xong bài kiểm tra');showResult(true);return}
+ const u=P[S.diag.u];CURDIAG=true;setProg(S.diag.u/P.length);const t0=Date.now(),pz0=PZ.total;
+ runUnit(u,S.diag.att,{title:`${SECT[u.t]} · ${S.diag.u+1}/${P.length}`,mode:'diag',done:r=>{
+  // Phần 1: đúng ngay thì đi tiếp; sai thì hỏi thêm 1 câu để xác nhận
+  if(u.t==='kc'&&!r.ok&&S.diag.att===0){S.diag.att=1}else{S.diag.u++;S.diag.att=0}
+  // trò chơi: tính câu làm nghiêm túc (không quá nhanh), đủ số câu thì tặng lượt quay
+  const g=GS();let gave=0;if(Date.now()-t0-(PZ.total-pz0)>=GAME.MIN_MS){g.diagCnt++;if(g.diagCnt%GAME.DIAG_PER===0)gave=award(1,GAME.DIAG_PER+' câu bài kiểm tra')}
+  save();if(gave&&S.diag.u<P.length)rewardModal(stepDiag);else stepDiag()}})}
+
+// ---- đánh giá ----
+function summary(){
+ const D=S.logs.filter(l=>l.m==='diag');const kc={};
+ KC_ORDER.forEach(k=>{const L=D.filter(l=>l.d===k);const st=!L.length?'unk':L[0].ok?'ok':(L[1]&&L[1].ok?'self':'help');kc[k]={st,errs:[...new Set(L.flatMap(l=>l.e))].filter(e=>e!=='X'||!L.some(l=>l.ok))}});
+ const eqs=D.filter(l=>l.d==='EQ'&&!/-act$|-val$/.test(l.id));const acts=D.filter(l=>l.d==='EQ'&&/-act$/.test(l.id)&&!l.ok);const vals=D.filter(l=>l.d==='EQ'&&/-val$/.test(l.id)&&!l.ok);
+ const cnt=(arr)=>arr.reduce((m,l)=>{l.e.forEach(e=>m[e]=(m[e]||0)+1);return m},{});
+ const tk=D.filter(l=>l.d==='TK');const hn=D.filter(l=>l.d==='HINH');
+ const gs=geoStats(hn);const errD={};hn.filter(l=>!l.ok).forEach(l=>{const m=errD[l.dp]||(errD[l.dp]={});l.e.forEach(e=>m[e]=(m[e]||0)+1)});
+ return {hinh:{n:hn.length,ok:hn.filter(l=>l.ok).length,err:cnt(hn.filter(l=>!l.ok)),node:gs.node,depth:gs.depth,errD},kc,eq:{n:eqs.length,ok:eqs.filter(l=>l.ok).length,acts:cnt(acts),vals:cnt(vals)},tk:{n:tk.length,ok:tk.filter(l=>l.ok).length,err:cnt(tk.filter(l=>!l.ok))}};
+}
+const KSL={ok:'Đúng ngay',self:'Chưa chắc (sai 1, đúng 1)',help:'Hổng (sai cả 2)',unk:'Chưa làm'};
+const cntTxt=m=>Object.entries(m).map(([e,n])=>`${ERR[e]||e}: ${n}`).join(' · ')||'không có';
+function showResult(fresh){setProg(null);ev('view',{s:'result'});const R=summary();const weakSets=[];if(KC_ORDER.some(k=>R.kc[k].st==='help'||R.kc[k].st==='self'))weakSets.push(['KC','Kiến thức tính']);if(R.eq.n&&R.eq.ok<R.eq.n)weakSets.push(['EQ','Tìm x từng bước']);if(R.tk.n&&R.tk.ok<R.tk.n)weakSets.push(['TK','Thống kê']);if(R.hinh.n&&R.hinh.ok<R.hinh.n)weakSets.push(['HINH','Hình: câu lẻ']);const gs0=guideSummary('diag');if(Object.values(gs0.runs).some(r=>Object.values(r).some(v=>v>=1)))weakSets.push(['GUIDE','Hình: bài dẫn từng bước']);
+ const order=KC_ORDER.slice().sort((a,b)=>({help:0,self:1,unk:2,ok:3}[R.kc[a].st]-{help:0,self:1,unk:2,ok:3}[R.kc[b].st]));
+ app.innerHTML=`${fresh?`<h1>Em đã làm xong bài kiểm tra!</h1><div class="card hero"><p>Thời gian làm bài: <b>${mmss(S.diag.active||0)}</b>. Em được thêm <b>1 lượt quay</b> vì đã làm đến cuối.</p><button class="btn pri" id="sq2">Mở đội hình (${GS().spins} lượt quay)</button></div>`:'<h1>Kết quả bài kiểm tra</h1>'}<div class="card"><b>Những phần em nên luyện tiếp</b>${weakSets.length?`<p class="small mut">Bấm để luyện ngay. Thạo mỗi phần được +2 lượt quay.</p>${weakSets.map(([k,n])=>`<button class="btn big" data-wp="${k}">${n}</button>`).join('')}`:'<p>Em làm tốt cả 4 phần. Vào Tự luyện để giữ phong độ.</p>'}</div><h2 class="small mut" style="margin-top:18px">Chi tiết cho em và chị</h2>
+ <div class="card"><b>Phần 1 · Kiến thức tính</b><p class="small mut">Mỗi mảnh hỏi 1 câu; sai thì hỏi thêm 1 câu để xác nhận.</p>${order.map(k=>{const r=R.kc[k];return `<div class="skill"><span class="dot st-${r.st}"></span><div><b>${esc(KC[k].name)}</b><br><span class="small">${KSL[r.st]}${r.errs.length&&r.st!=='ok'?' · '+r.errs.map(e=>ERR[e]||e).join('; '):''}</span></div></div>`}).join('')}</div>
+ <div class="card"><b>Phần 2 · Tìm x từng bước</b><p class="small">Bài đúng hết các bước: ${R.eq.ok}/${R.eq.n}</p><p class="small"><b>Chọn bước</b> (hiểu thứ tự giải): ${cntTxt(R.eq.acts)}</p><p class="small"><b>Làm từng bước</b> (tính kết quả mỗi bước): ${cntTxt(R.eq.vals)}</p></div>
+ <div class="card"><b>Phần 3 · Thống kê</b><p class="small">Đúng ${R.tk.ok}/${R.tk.n}. Lỗi: ${cntTxt(R.tk.err)}</p></div>
+ ${hinhCard(R.hinh)}${guideCard()}
+ <div class="row"><button class="btn pri" id="h">Về trang chính để tự luyện</button><button class="btn" id="sd">Gửi kết quả cho chị</button></div>`;
+ $('h').onclick=home;$('sd').onclick=sendView;const q2=$('sq2');if(q2)q2.onclick=()=>squad(()=>showResult());app.querySelectorAll('[data-wp]').forEach(b=>b.onclick=()=>b.dataset.wp==='GUIDE'?guideMenu():practice(b.dataset.wp))}
+
+function geoVerdict(H){const p=d=>{const o=H.depth[d];return o&&o.n?o.ok/o.n:null};const lo=[p(0),p(1)].filter(x=>x!=null),hi=[p(2),p(3)].filter(x=>x!=null);const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;const A=avg(lo),B=avg(hi);
+ const e=H.err;const kn=(e.K||0),lg=(e.L||0)+(e.V||0)+(e.S||0);const out=[];
+ if(A==null)return ['Chưa làm phần hình.'];
+ if(A>=0.75&&B!=null&&B<0.6)out.push('Bài thẳng (bậc 0–1) làm được, bài nhiều bước (bậc 2–3) vướng: chỗ yếu là <b>tự tìm dữ kiện trung gian và nối các bước</b>, không phải thiếu định lý.');
+ else if(A<0.6)out.push('Sai ngay ở bậc 0–1: <b>kiến thức nền chưa chắc</b>. Cần vá các mảnh đỏ trước khi luyện bài nhiều bước.');
+ else if(B!=null&&B>=0.75)out.push('Làm tốt cả bài nhiều bước.');
+ else out.push('Bậc 0–1 và 2–3 đều chưa chắc: vá mảnh đỏ, rồi luyện bài 2 bước.');
+ if(lg>kn&&lg>=2)out.push(`Lỗi suy luận (đi ngược, lập luận vòng, không có nguồn) nhiều hơn lỗi kiến thức (${lg} so với ${kn}).`);
+ else if(kn>=2)out.push(`Lỗi kiến thức nhiều hơn lỗi suy luận (${kn} so với ${lg}).`);
+ return out}
+function hinhCard(H){const RK={help:0,self:1,ok:2};const nodes=Object.keys(NODE).map(k=>({k,o:H.node[k]})).sort((a,b)=>(a.o?RK[a.o.st]:3)-(b.o?RK[b.o.st]:3));
+ const st=o=>!o?'unk':o.st;const ST={help:'Hổng kiến thức',self:'Biết, nhưng vướng khi nằm trong bài nhiều bước',ok:'Chắc',unk:'Chưa dò'};
+ const bar=d=>{const o=H.depth[d];const r=o&&o.n?o.ok/o.n:0;const ed=H.errD[d]?Object.entries(H.errD[d]).map(([e,n])=>e+'×'+n).join(' '):'';return `<div class="dep"><span class="small">Bậc ${d} · ${DEPTH[d]}</span><div class="bar"><i style="width:${(r*100).toFixed(0)}%"></i></div><span class="small"><b>${o?o.ok+'/'+o.n:'–'}</b>${ed?' · lỗi '+ed:''}</span></div>`};
+ return `<div class="card"><b>Phần 4 · Hình</b><p class="small">Đúng ${H.ok}/${H.n}.</p>
+ <p class="small mut" style="margin-top:8px">Theo độ sâu của bài</p>${[0,1,2,3].map(bar).join('')}
+ <p class="small" style="margin-top:8px">${geoVerdict(H).join('<br>')}</p>
+ <p class="small mut" style="margin-top:8px">Theo mảnh kiến thức (một câu có thể chạm 2 mảnh)</p>${nodes.map(({k,o})=>`<div class="skill"><span class="dot st-${st(o)}"></span><div><b>${esc(NODE[k])}</b><br><span class="small">${ST[st(o)]}${o?` · bài thẳng ${o.sn?o.sok+'/'+o.sn:'–'} · bài nhiều bước ${o.dn?o.dok+'/'+o.dn:'–'}`:''}</span></div></div>`).join('')}
+ <p class="small mut">Mã lỗi: ${cntTxt(H.err)}</p></div>`}
+// ---- luyện tập ----
+function weakKCs(){const R=summary();return KC_ORDER.filter(k=>R.kc[k].st==='help'||R.kc[k].st==='self'||(S.mast[k]&&!S.mast[k].mastered&&S.mast[k].s>0))}
+function streakHTML(id){const m=S.mast[id]||{s:0};const n=Math.min(m.s||0,3);return `<span class="streak" title="Đúng ngay liên tiếp">${[0,1,2].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')}</span>`}
+function practice(set){ev('prac_start',{set});
+ const pickUnit=()=>{if(set==='KC'){const w=weakKCs();const k=w.length?pick(w):pick(KC_ORDER);return {u:{t:'kc',k},id:k}}if(set==='EQ')return {u:{t:'eq',k:null},id:'EQ'};if(set==='HINH')return {u:{t:'hinh',id:null},id:'HINH'};return {u:{t:'tk',k:null},id:'TK'}};
+ const go=()=>{const {u,id}=pickUnit();setProg(null);CURPRAC=true;const t0=Date.now();
+  runUnit(u,1,{title:'Luyện · '+(set==='KC'?KC[u.k].name:set==='EQ'?'Tìm x từng bước':set==='HINH'?'Hình':'Thống kê'),mode:'prac',extra:streakHTML(id),done:r=>{
+   const m=S.mast[id]||(S.mast[id]={s:0,mastered:false});m.s=r.first?(m.s||0)+1:0;const g=GS();if(r.first&&Date.now()-t0>=GAME.MIN_MS){g.streak=(g.streak||0)+1;if(g.streak>=GAME.PRAC_STREAK){g.streak=0;award(1,GAME.PRAC_STREAK+' câu đúng ngay liên tiếp',{prac:true})}}else if(!r.first)g.streak=0;
+   if(!r.first&&r.err&&r.err.length){m.miss=(m.miss||0)+1;if(m.miss>=2){S.flags.push({t:Date.now(),d:id,why:'Sai 2 câu liên tiếp khi tự luyện'});m.miss=0}}else m.miss=0;
+   if(!m.mastered&&m.s>=3){m.mastered=true;m.at=Date.now();ev('mastered',{id});const nm0=set==='KC'?KC[u.k].name:set==='EQ'?'Tìm x':set==='HINH'?'Hình':'Thống kê';const got=award(set==='KC'?1:2,'Thạo '+nm0,{prac:true});save();hwCheck();app.innerHTML=`<h1>Tuyệt vời!</h1><div class="card"><p>Em đã đúng ngay 3 câu liên tiếp phần <b>${esc(set==='KC'?KC[u.k].name:set==='EQ'?'Tìm x':set==='HINH'?'Hình':'Thống kê')}</b>. Chị sẽ hỏi lại 1 câu trên lớp để xác nhận.</p>${got?`<p>Em được <b>+${got} lượt quay</b>.</p>`:''}<div class="row"><button class="btn pri" id="h">Về trang chính</button><button class="btn" id="m">Luyện tiếp</button></div></div>`;$('h').onclick=home;$('m').onclick=()=>practice(set);return}
+   save();go()}})};go()}
+
+// ---- bài về nhà ----
+const HWN={KC:'Kiến thức tính',EQ:'Tìm x từng bước',TK:'Thống kê',HINH:'Hình: câu lẻ',GUIDE:'Hình: bài dẫn từng bước'};
+function hwDone(k){const h=S.hw;if(!h)return false;if(h.done[k])return true;const g=h.given;
+ if(k==='KC')return KC_ORDER.filter(x=>S.mast[x]&&S.mast[x].mastered&&S.mast[x].at>g).length>=2;
+ if(k==='GUIDE')return (S.gdone||[]).some(x=>x.mode==='prac'&&x.t>g);
+ return !!(S.mast[k]&&S.mast[k].mastered&&S.mast[k].at>g)}
+function hwCheck(){const h=S.hw;if(!h)return;h.sets.forEach(k=>{if(!h.done[k]&&hwDone(k)){h.done[k]=Date.now();ev('hw_done',{k});award(2,'Bài về nhà: '+HWN[k])}});save()}
+// ---- trang chính ----
+function leaveNudge(){const g=GS();const k=GAME.DIAG_PER-(g.diagCnt%GAME.DIAG_PER);const ov=document.createElement('div');ov.className='ovl';ov.innerHTML=`<div class="ovc"><h2>Khoan đã!</h2><p>Còn <b>${k} câu</b> nữa là em có thêm 1 lượt quay. Làm nốt rồi nghỉ nhé?</p><p class="small mut">Nếu về bây giờ, bài vẫn được lưu, lần sau làm tiếp.</p><div class="row" style="justify-content:center"><button class="btn pri" id="lt">Làm tiếp</button><button class="btn" id="lv">Về trang chính</button></div></div>`;document.body.appendChild(ov);ev('leave_nudge',{k});
+ ov.querySelector('#lt').onclick=()=>{ov.remove();ev('leave_nudge_stay',{})};ov.querySelector('#lv').onclick=()=>{ov.remove();home(true)}}
+function miniPitch(){const g=GS();return `<div class="mpitch">${SLOTS.map(([id,grp,x,y])=>{const p=PBY[g.xi[id]];return `<span style="left:${x}%;top:${y}%" class="${p?'t'+p.tier:'e'}" title="${p?esc(p.name):GROUPN[grp]}">${p?avatar(p,30):''}</span>`}).join('')}</div>`}
+const TILE={KC:['√','Kiến thức tính'],EQ:['x','Tìm x từng bước'],TK:['%','Thống kê, biểu đồ quạt'],HINH:['△','Hình: câu lẻ'],GUIDE:['∠','Hình: bài dẫn từng bước']};
+function home(force){if(CURDIAG&&force!==true&&S.diag&&S.diag.plan&&!S.diag.done)return leaveNudge();
+ setProg(null);$('who').textContent=S.name?('Em: '+S.name):'';updChip();
+ if(!S.name){app.innerHTML=`<div class="welcome"><div><h1 class="hug">Chào em!</h1><p class="lead">Đây là trang để em tự ôn Toán 7 cho kỳ thi học kỳ I. Làm bài, máy chấm ngay, và mỗi lần chăm chỉ em được quay thẻ cầu thủ để xây <b>đội hình trong mơ</b>.</p><label for="nm" class="small mut">Tên hoặc mã chị đặt cho em</label><div class="row"><input type="text" id="nm" autocomplete="off"><button class="btn pri" id="go">Bắt đầu</button></div></div><div class="fan">${['Nguyễn Quang Hải','Messi','Mbappé'].map(n=>cardHTML(PBY[n])).join('')}</div></div>`;
+  $('go').onclick=()=>{const v=$('nm').value.trim();if(v){S.name=v.slice(0,40);save();ev('start',{name:S.name});$('who').textContent='Em: '+S.name;intro(0,home)}};$('nm').onkeydown=e=>{if(e.key==='Enter')$('go').click()};$('nm').focus();return}
+ if(!GS().introSeen)return intro(0,home);
+ const g=GS(),tr=teamRating(),ds=dayStreak();const room=g.daily&&g.daily.d===today()?Math.max(0,GAME.PRAC_DAILY_CAP-g.daily.n):GAME.PRAC_DAILY_CAP;
+ const N=S.diag.plan?S.diag.plan.length:diagPlan().length;const k=GAME.DIAG_PER-(g.diagCnt%GAME.DIAG_PER);
+ if(S.diag.done&&S.hw)hwCheck();
+ const hwLeft=S.hw?S.hw.sets.filter(x=>!S.hw.done[x]):[];
+ const nudges=[];if(g.spins)nudges.push(`Em đang có <b>${g.spins} lượt quay</b> chưa dùng.`);if(!S.diag.done&&S.diag.plan)nudges.push(`Còn <b>${k} câu</b> nữa là có lượt quay tiếp theo.`);
+ if(tr.n<11)nudges.push(`Đội còn thiếu <b>${missingText()}</b>.`);else if(tr.r<GAME.GOAL)nudges.push(`Còn cách mục tiêu <b>${GAME.GOAL-tr.r} điểm</b>.`);
+ if(S.diag.done&&hwLeft.length)nudges.push(`Bài về nhà còn <b>${hwLeft.length} phần</b>, mỗi phần +2 lượt.`);if(S.diag.done&&room)nudges.push(`Hôm nay còn nhận được <b>${room} lượt</b> từ tự luyện.`);
+ nudges.push(ds?`Chuỗi <b>${ds} ngày</b> ra sân. ${ds%GAME.DAYS_BONUS?`Thêm ${GAME.DAYS_BONUS-ds%GAME.DAYS_BONUS} ngày nữa là +1 lượt.`:'Giữ chuỗi nhé!'}`:`Làm bài ${GAME.DAYS_BONUS} ngày liên tiếp được +1 lượt quay.`);
+ let cta;if(!S.diag.done)cta=`<button class="btn gold xl" id="dg">${S.diag.plan?`Vào sân tiếp · câu ${S.diag.u+1}/${N}`:'Vào sân: bài kiểm tra kiến thức'}</button><p class="small">${S.diag.plan?`Đã làm ${mmss(S.diag.active||0)}. `:''}Khoảng 40 phút, có nút tạm dừng. Mỗi ${GAME.DIAG_PER} câu +1 lượt quay.</p>`;
+ else if(hwLeft.length)cta=`<button class="btn gold xl" data-hw="${hwLeft[0]}">Làm bài về nhà: ${HWN[hwLeft[0]]}</button><p class="small">Xong mỗi phần +2 lượt quay.</p>`;
+ else cta=`<button class="btn gold xl" data-p="${weakKCs().length?'KC':'EQ'}">Tự luyện ngay</button><p class="small">${GAME.PRAC_STREAK} câu đúng ngay liên tiếp: +1 lượt quay.</p>`;
+ let h=`${DEMO?'<div class="demo">Bản dùng thử: dữ liệu chỉ lưu trên máy này, không gửi đi.</div>':''}<section class="hero"><div><h1 class="hug">Chào ${esc(S.name)}!</h1><p class="lead">${S.diag.done?'Hôm nay mình luyện tiếp nhé.':'Hôm nay mình ra sân nhé.'}</p><div class="pills"><span><b>${g.spins}</b> lượt quay</span><span><b>${ds}</b> ngày liên tiếp</span><span>chỉ số đội <b>${tr.r||'–'}</b>/${GAME.GOAL}</span></div></div><div class="cta">${cta}</div></section><div class="dash"><div>`;
+ if(!S.diag.done){h+=`<div class="card"><div class="ct"><span class="ic">1</span><b>Bài kiểm tra kiến thức</b></div><p class="small">Không tính điểm, chỉ để tìm phần em cần ôn trước khi thi.</p><div class="field big"><i style="width:${Math.round((S.diag.u||0)/N*100)}%"></i><b style="left:${Math.round((S.diag.u||0)/N*100)}%"></b></div><p class="small mut">${S.diag.u||0}/${N} câu · 4 phần: kiến thức tính, tìm x, thống kê, hình. <a href="#" id="rl">Xem lại lưu ý</a></p></div>
+  <div class="card lock"><div class="ct"><span class="ic">2</span><b>Tự luyện và bài về nhà</b></div><p class="small mut">Mở sau khi em làm xong bài kiểm tra.</p></div>`}
+ else{if(S.hw)h+=`<div class="card"><div class="ct"><span class="ic">!</span><b>Bài về nhà chị giao</b></div><p class="small mut">Mỗi phần xong được +2 lượt quay.${S.hw.sets.includes('KC')?' Kiến thức tính: thạo 2 mảnh.':''}${S.hw.sets.includes('GUIDE')?' Bài dẫn: làm xong 1 bài.':''} Phần khác: đúng ngay 3 câu liên tiếp.</p><div class="tiles">${S.hw.sets.map(x=>`<button class="tile${S.hw.done[x]?' done':''}" data-hw="${x}"><span class="ti">${TILE[x][0]}</span><span><b>${TILE[x][1]}</b><br><span class="small">${S.hw.done[x]?'Đã xong':'+2 lượt khi xong'}</span></span></button>`).join('')}</div></div>`;
+  const w=weakKCs();const stt=k=>k==='KC'?(w.length?`còn ${w.length} mảnh cần luyện`:'ôn lại'):k==='GUIDE'?'2 bài, làm lại để cần ít gợi ý hơn':(S.mast[k]&&S.mast[k].mastered?'đã thạo':(S.mast[k]&&S.mast[k].s?`chuỗi ${S.mast[k].s}/3`:'chưa thạo'));
+  h+=`<div class="card"><div class="ct"><span class="ic">2</span><b>Tự luyện</b></div><p class="small mut">Thạo một phần (đúng ngay 3 câu liên tiếp): +2 lượt. ${GAME.PRAC_STREAK} câu đúng ngay liên tiếp: +1 lượt. Tối đa ${GAME.PRAC_DAILY_CAP} lượt mỗi ngày.</p><div class="tiles">${['KC','EQ','TK','HINH','GUIDE'].map(x=>`<button class="tile" ${x==='GUIDE'?'id="gd"':`data-p="${x}"`}><span class="ti">${TILE[x][0]}</span><span><b>${TILE[x][1]}</b><br><span class="small">${stt(x)}</span></span></button>`).join('')}</div></div>`}
+ h+=`</div><div><div class="card teamc"><div class="ct"><b>Đội hình trong mơ</b><span class="small mut" style="margin-left:auto">${tr.n}/11</span></div>${miniPitch()}<button class="btn pri wide" id="sq">${g.spins?`Quay thẻ · ${g.spins} lượt`:'Mở đội hình'}</button>${g.gift?`<p class="small">Quà em đã chọn: <b>${esc(g.gift.name)}</b></p>`:''}</div><div class="card"><div class="ct"><b>Bảng tin</b></div><ul class="news">${nudges.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>
+ <div class="row foot">${S.diag.done?'<button class="btn" id="res">Xem lại kết quả bài kiểm tra</button>':''}<button class="btn" id="send">Gửi kết quả cho chị</button><button class="btn" id="rule">Luật chơi</button><button class="btn" id="tch">Chị xem</button></div>`;
+ app.innerHTML=h;const dg=$('dg');if(dg)dg.onclick=startDiag;const rs=$('res');if(rs)rs.onclick=()=>showResult();const gd=$('gd');if(gd)gd.onclick=guideMenu;$('send').onclick=sendView;$('tch').onclick=teacher;
+ app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>practice(b.dataset.p));app.querySelectorAll('[data-hw]').forEach(b=>b.onclick=()=>b.dataset.hw==='GUIDE'?guideMenu():practice(b.dataset.hw));$('sq').onclick=()=>squad(home);$('rule').onclick=()=>intro(2,home);const rl=$('rl');if(rl)rl.onclick=e=>{e.preventDefault();intro(1,home)}}
+
+// ---- gửi cho chị ----
+const exportData=()=>JSON.stringify({app:'toan7-hk1',v:2,name:S.name,exported:new Date().toLocaleString('vi-VN'),diagDone:S.diag.done,mast:S.mast,flags:S.flags,logs:S.logs});
+function sendView(){setProg(null);ev('view',{s:'send'});const R=summary();
+ const txt=`${S.name} · Toán 7 · ${new Date().toLocaleDateString('vi-VN')}\nKiến thức hổng: ${KC_ORDER.filter(k=>R.kc[k].st==='help').map(k=>KC[k].name).join(', ')||'không'}\nChưa chắc: ${KC_ORDER.filter(k=>R.kc[k].st==='self').map(k=>KC[k].name).join(', ')||'không'}\nTìm x: đúng hết ${R.eq.ok}/${R.eq.n} bài · chọn bước sai: ${cntTxt(R.eq.acts)} · làm bước sai: ${cntTxt(R.eq.vals)}\nThống kê: ${R.tk.ok}/${R.tk.n}\nHình: ${R.hinh.ok}/${R.hinh.n} · theo bậc: ${[0,1,2,3].map(d=>{const o=R.hinh.depth[d];return 'b'+d+' '+(o?o.ok+'/'+o.n:'–')}).join(', ')} · hổng kiến thức: ${Object.keys(NODE).filter(k=>R.hinh.node[k]&&R.hinh.node[k].st==='help').map(k=>NODE[k]).join(', ')||'không'} · biết nhưng vướng trong bài nhiều bước: ${Object.keys(NODE).filter(k=>R.hinh.node[k]&&R.hinh.node[k].st==='self').map(k=>NODE[k]).join(', ')||'không'} · lỗi: ${cntTxt(R.hinh.err)}\n${geoVerdict(R.hinh).join(' ').replace(/<[^>]+>/g,'')}${guideText()}\nThời gian bài kiểm tra: ${mmss(S.diag.active||0)}${S.hw?`\nBài về nhà: ${S.hw.sets.map(k=>HWN[k]+(S.hw.done[k]?' (xong)':' (chưa)')).join(', ')}`:''}\nTrò chơi: đã nhận ${GS().got} lượt quay, còn ${GS().spins}; đội ${teamRating().n}/11, chỉ số ${teamRating().r}${GS().gift?'; chọn quà: '+GS().gift.name:''}\nSố câu đã làm: ${S.logs.length}. Cờ: ${S.flags.length}.`;
+ app.innerHTML=`<h1>Gửi kết quả cho chị</h1><div class="card"><p>Bấm nút để copy, rồi dán vào tin nhắn Zalo gửi chị.</p><div class="row"><button class="btn pri" id="c1">Copy bản tóm tắt</button><button class="btn" id="c2">Copy dữ liệu đầy đủ</button></div><p class="small mut" id="cm"></p><textarea id="ta" readonly>${esc(txt)}</textarea></div><button class="btn" id="h">Về trang chính</button>`;
+ const cp=async t=>{ev('copy',{kind:t.length>2000?'full':'summary'});$('ta').value=t;try{await navigator.clipboard.writeText(t);$('cm').textContent='Đã copy. Mở Zalo và dán vào tin nhắn.'}catch(e){$('ta').select();$('cm').textContent='Máy không cho copy tự động: chọn hết chữ trong ô rồi copy.'}};
+ $('c1').onclick=()=>cp(txt);$('c2').onclick=()=>cp(exportData());$('h').onclick=home}
+
+// ---- chị xem ----
+function teacher(){setProg(null);ev('view',{s:'teacher'});
+ const rows=S.logs.slice(-250).reverse().map(l=>`<tr><td>${new Date(l.t).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</td><td>${l.m==='diag'?'Chẩn đoán':'Luyện'}</td><td>${esc(l.id)}</td><td>${esc(l.q)}</td><td>${esc(l.a)}</td><td>${l.ok?'Đúng':'Sai'}${l.f?'':' (lần sau)'}</td><td>${esc((l.e||[]).map(e=>ERR[e]||e).join('; '))}${l.self?' · em tự nhận: '+esc(l.self):''}</td><td>${Math.round((l.ms||0)/1000)}s${l.tab?' · rời tab '+l.tab:''}</td></tr>`).join('');
+ app.innerHTML=`<h1>Chị xem</h1><div class="card"><b>Cờ (${S.flags.length})</b>${S.flags.length?'<ul>'+S.flags.slice(-20).reverse().map(f=>`<li class="small">${new Date(f.t).toLocaleString('vi-VN')}: ${esc(f.d)} ${esc(f.id||'')} · ${esc(f.why)}</li>`).join('')+'</ul>':'<p class="small mut">Chưa có.</p>'}</div>
+ <div class="card"><b>Nhật ký (250 dòng gần nhất)</b><div class="scroll"><table class="log"><tr><th>Lúc</th><th>Chế độ</th><th>Mã</th><th>Câu / bước</th><th>Em trả lời</th><th>Kết quả</th><th>Lỗi</th><th>Thời gian</th></tr>${rows}</table></div></div>
+ <div class="card"><b>Bài về nhà</b><p class="small mut">Chọn phần cần giao rồi copy link gửi em. Link mở trên máy em sẽ hiện bài về nhà.</p><div class="row">${Object.entries(HWN).map(([k,n])=>`<label class="small"><input type="checkbox" data-hwk="${k}"${S.hw&&S.hw.sets.includes(k)?' checked':''}> ${n}</label>`).join('')}</div><input type="text" id="hwl" readonly style="width:100%;margin-top:6px"><p class="small mut">Giao ngay trên máy này: <button class="btn sm" id="hwset">Giao</button> · Thưởng cho em: <button class="btn sm" id="gsp">+1 lượt quay</button></p></div><div class="card"><b>Đồng bộ dữ liệu</b><p class="small">${SYNC.on()?`Đang bật. Lần cuối: ${SYNC.last?new Date(SYNC.last).toLocaleTimeString('vi-VN'):'chưa'} · hàng chờ: ${(S.outbox||[]).length}${SYNC.err?' · lỗi: '+esc(SYNC.err):''}`:'Chưa bật (chưa có link riêng của em, hoặc chưa cấu hình máy chủ). Dữ liệu vẫn lưu trên máy này.'}</p></div><div class="card"><b>Mở dữ liệu em gửi qua Zalo</b><textarea id="imp"></textarea><div class="row"><button class="btn" id="ld">Mở dữ liệu</button><button class="btn" id="rs">Làm lại chẩn đoán</button><button class="btn" id="cl">Xoá toàn bộ dữ liệu máy này</button></div><p class="small" id="msg"></p></div><button class="btn" id="h">Về trang chính</button>`;
+ $('h').onclick=home;
+ const hwSel=()=>[...app.querySelectorAll('[data-hwk]')].filter(x=>x.checked).map(x=>x.dataset.hwk);const hwUpd=()=>{const u=new URL(location.href);u.search='';const p=new URLSearchParams();if(S.token)p.set('t',S.token);const k=hwSel();if(k.length)p.set('bt',k.join(','));$('hwl').value=u.toString()+(p.toString()?'?'+p.toString():'')};app.querySelectorAll('[data-hwk]').forEach(x=>x.onchange=hwUpd);hwUpd();
+ $('hwset').onclick=()=>{const k=hwSel();if(!k.length)return;S.hw={key:k.join(','),sets:k,given:Date.now(),done:{}};ev('homework',{sets:k});save();$('msg').textContent='Đã giao bài về nhà trên máy này.'};$('gsp').onclick=()=>{award(1,'Chị thưởng');$('msg').textContent='Đã cộng 1 lượt quay.'};
+ $('ld').onclick=()=>{try{const d=JSON.parse($('imp').value);if(d.app!=='toan7-hk1'||d.v!==2)throw 0;S={v:2,name:String(d.name||''),created:Date.now(),logs:Array.isArray(d.logs)?d.logs:[],mast:d.mast||{},diag:{u:0,att:0,plan:null,done:!!d.diagDone},flags:Array.isArray(d.flags)?d.flags:[]};save();teacher()}catch(e){$('msg').textContent='Dữ liệu không đúng định dạng (cần bản mới).'}};
+ let a1=false;$('rs').onclick=()=>{if(!a1){a1=true;$('rs').textContent='Bấm lần nữa để làm lại';return}S.diag={u:0,att:0,plan:null,done:false};S.logs=S.logs.filter(l=>l.m!=='diag');save();home()};
+ let a2=false;$('cl').onclick=()=>{if(!a2){a2=true;$('cl').textContent='Bấm lần nữa để xoá hết';return}S=blank();save();home()};
+}
+
+window.__t={F,parse,KC,genEQ,judgeAct,applyAct,judgeVals,undo,showL,genTK,summary,getS:()=>S};
+// móc cho kiểm thử: chỉ để harness golden đọc logic (không dùng trong giao diện)
+window.__legacy={F,parse,setEq,KC,KC_ORDER,ORDER_ITEMS,genEQ,ACTS,judgeAct,applyAct,judgeVals,genTK,HSL,GEO,HINH_DIAG,GUIDES,judgeStep,angKey,factKey,PLAYERS,teamRating,drawCard,diagPlan,summary,GAME};
+$('gchip').onclick=()=>{if(S.name)squad(home)};
+if(DEMO&&!S.game){GS().spins=20;GS().got=20}syncInit();syncDot();home();restore().then(ok=>{if(ok)home()});setTimeout(flush,3000);
+}
+</script>
+</body>
+</html>

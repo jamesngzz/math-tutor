@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chị xem · Toán 7</title>
+<style>
+:root{--bg:#eef3ee;--card:#fff;--ink:#14261d;--mut:#5d6d66;--line:#d6e1d9;--g:#13753f;--gold:#f2a900;--bad:#d64533;--ok:#1f9d55}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(90deg,#0b2617,#124d2c);color:#fff;padding:12px 24px;display:flex;align-items:center;gap:16px;border-bottom:3px solid var(--gold)}header b{font-size:18px}header .sp{margin-left:auto;display:flex;gap:10px;align-items:center;font-size:13px}
+main{max-width:1360px;margin:0 auto;padding:18px 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px;box-shadow:0 4px 14px rgba(20,60,35,.05)}
+h2{font-size:16px;margin:0 0 10px}.mut{color:var(--mut)}.small{font-size:13px}
+.btn{font:inherit;font-weight:600;padding:7px 14px;border-radius:9px;border:1.5px solid var(--line);background:#fff;cursor:pointer}.btn.pri{background:var(--g);color:#fff;border-color:var(--g)}.btn:disabled{opacity:.5}
+input,select{font:inherit;padding:7px 10px;border:1.5px solid var(--line);border-radius:9px}
+.grid{display:grid;grid-template-columns:330px minmax(0,1fr) 380px;gap:16px;align-items:start}
+.st{display:flex;gap:10px;align-items:center;padding:9px 10px;border-radius:10px;cursor:pointer;border:1.5px solid transparent}.st:hover{background:#f4f8f5}.st.sel{border-color:var(--g);background:#eef7f1}
+.dot{width:10px;height:10px;border-radius:50%;background:#c3cec7;flex:0 0 auto}.dot.on{background:#3ddc84;box-shadow:0 0 0 3px rgba(61,220,132,.25)}.dot.today{background:var(--gold)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:600;position:sticky;top:0;background:#fff}
+.scroll{max-height:62vh;overflow:auto}.ok{color:var(--ok);font-weight:700}.no{color:var(--bad);font-weight:700}
+.feed div{padding:6px 0;border-bottom:1px dashed var(--line);font-size:13px}.feed b{font-weight:600}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{font:inherit;padding:6px 12px;border-radius:20px;border:1.5px solid var(--line);background:#fff;cursor:pointer}.tabs button.on{background:var(--g);color:#fff;border-color:var(--g)}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}.kpi div{background:#f4f8f5;border-radius:10px;padding:8px 10px}.kpi b{font-size:20px;display:block}
+.link{width:100%;font-size:12px}.err{color:var(--bad)}
+@media(max-width:1100px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><b>Chị xem · Toán 7</b><span class="small" id="who"></span><span class="sp"><label><input type="checkbox" id="auto" checked> Tự cập nhật 10 giây</label><span id="upd" class="small"></span><button class="btn" id="out" hidden>Đăng xuất</button></span></header>
+<main id="app"></main>
+<script>
+{
+const CONFIG={SUPA_URL:'',SUPA_KEY:''};
+const $=id=>document.getElementById(id),app=$('app');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const U=()=>CONFIG.SUPA_URL.replace(/\/$/,'');
+let A=null;try{A=JSON.parse(localStorage.getItem('chi-auth')||'null')}catch(e){}
+const saveA=()=>{try{localStorage.setItem('chi-auth',JSON.stringify(A))}catch(e){}};
+async function auth(body,grant){const r=await fetch(U()+'/auth/v1/token?grant_type='+grant,{method:'POST',headers:{'Content-Type':'application/json',apikey:CONFIG.SUPA_KEY},body:JSON.stringify(body)});const j=await r.json();if(!r.ok)throw new Error(j.error_description||j.msg||'Đăng nhập không được');A={at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000,email:(j.user&&j.user.email)||body.email};saveA()}
+async function tok(){if(!A)throw new Error('Chưa đăng nhập');if(Date.now()>A.exp-60000)await auth({refresh_token:A.rt},'refresh_token');return A.at}
+async function q(path,opt={}){const t=await tok();const r=await fetch(U()+'/rest/v1/'+path,Object.assign({headers:{apikey:CONFIG.SUPA_KEY,Authorization:'Bearer '+t,'Content-Type':'application/json'}},opt));const x=await r.text();if(!r.ok)throw new Error(x.slice(0,200));return x?JSON.parse(x):null}
+const fmt=ts=>new Date(ts).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+const ago=ts=>{const s=(Date.now()-new Date(ts))/1000;return s<60?'vừa xong':s<3600?Math.round(s/60)+' phút trước':s<86400?Math.round(s/3600)+' giờ trước':Math.round(s/86400)+' ngày trước'};
+const KN={log:'trả lời',open:'mở web',close:'đóng web',vis:'chuyển tab',pause:'tạm dừng',resume:'làm tiếp',spin:'quay thẻ',pick:'chọn cầu thủ',skip:'bỏ qua lượt',place:'xếp đội hình',award:'nhận lượt quay',gift:'chọn quà',wish:'ghi mong muốn quà',homework:'được giao bài',hw_done:'xong bài về nhà',diag_start:'vào bài kiểm tra',diag_done:'xong bài kiểm tra',prac_start:'tự luyện',guide_start:'bài dẫn hình',mastered:'thạo một phần',leave_nudge:'định rời bài',leave_nudge_stay:'ở lại làm tiếp',view:'mở màn hình',copy:'copy kết quả',start:'bắt đầu',intro_done:'xem xong giới thiệu',restore:'lấy lại dữ liệu'};
+const evText=e=>{const p=e.payload||{};if(e.kind==='log')return `${esc(p.d)} · ${esc(p.id)} · trả lời <b>${esc(String(p.a||'').slice(0,40))}</b> · ${p.ok?'<span class="ok">đúng</span>':'<span class="no">sai</span>'}${p.e&&p.e.length&&!p.ok?' ('+esc(p.e.join(','))+')':''} · ${Math.round((p.ms||0)/1000)}s${p.lv!=null?' · gợi ý '+p.lv:''}`;
+ if(e.kind==='award')return `+${p.n} · ${esc(p.why)}`;if(e.kind==='pick')return esc(p.name);if(e.kind==='prac_start')return esc(p.set);if(e.kind==='vis')return p.s==='visible'?`quay lại sau ${Math.round((p.away||0)/1000)}s`:'rời tab';if(e.kind==='wish')return esc(p.text);if(e.kind==='gift')return esc(p.name);if(e.kind==='view')return esc(p.s);if(e.kind==='resume')return `nghỉ ${Math.round((p.ms||0)/1000)}s`;return ''};
+let ST={students:[],act:[],snaps:[],feed:[],sel:null,tab:'ans',ans:[]};
+function login(msg){$('out').hidden=true;$('who').textContent='';
+ if(!CONFIG.SUPA_URL){app.innerHTML=`<div class="card"><h2>Chưa cấu hình</h2><p>Mở file <code>chi.html</code>, điền <code>SUPA_URL</code> và <code>SUPA_KEY</code> giống trong <code>index.html</code> (xem DEPLOY.md).</p></div>`;return}
+ app.innerHTML=`<div class="card" style="max-width:420px;margin:60px auto"><h2>Đăng nhập</h2><p class="small mut">Tài khoản tạo trong Supabase → Authentication. Email phải có trong bảng teachers.</p><p><input id="em" type="email" placeholder="Email" style="width:100%"></p><p><input id="pw" type="password" placeholder="Mật khẩu" style="width:100%"></p><button class="btn pri" id="li">Đăng nhập</button><p class="err small" id="lm">${esc(msg||'')}</p></div>`;
+ $('li').onclick=async()=>{try{await auth({email:$('em').value.trim(),password:$('pw').value},'password');load()}catch(e){$('lm').textContent=e.message}};$('pw').onkeydown=e=>{if(e.key==='Enter')$('li').click()}}
+async function load(){try{const [s,a,sn,f]=await Promise.all([q('students?select=code,token,class,active,created_at&order=code'),q('v_activity?select=*&order=ngay.desc&limit=500'),q('snapshots?select=student_code,state,updated_at'),q('events?select=student_code,kind,ts,payload,received_at&order=received_at.desc&limit=80')]);
+  Object.assign(ST,{students:s,act:a,snaps:sn,feed:f});if(!ST.sel&&s.length)ST.sel=s[0].code;if(ST.sel)ST.ans=await q(`v_answers?student_code=eq.${encodeURIComponent(ST.sel)}&select=*&order=luc.desc&limit=400`);$('upd').textContent='Cập nhật '+new Date().toLocaleTimeString('vi-VN');draw()}
+ catch(e){if(/JWT|401|Chưa đăng nhập|token/i.test(e.message)){A=null;saveA();return login('Phiên đăng nhập hết hạn, đăng nhập lại.')}$('upd').textContent='Lỗi: '+e.message.slice(0,80)}}
+function draw(){$('out').hidden=false;$('who').textContent=A&&A.email||'';const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Ho_Chi_Minh'});
+ const last=c=>{const r=ST.act.filter(x=>x.student_code===c).sort((a,b)=>new Date(b.lan_cuoi)-new Date(a.lan_cuoi))[0];return r?r.lan_cuoi:null};
+ const tod=c=>ST.act.find(x=>x.student_code===c&&String(x.ngay).slice(0,10)===today);
+ const site=location.origin+location.pathname.replace(/chi\.html$/,'');
+ const sel=ST.students.find(x=>x.code===ST.sel);const snap=(ST.snaps.find(x=>x.student_code===ST.sel)||{}).state||{};const g=snap.game||{};const diag=snap.diag||{};
+ const days=ST.act.filter(x=>x.student_code===ST.sel);const tot=k=>days.reduce((a,b)=>a+(+b[k]||0),0);
+ app.innerHTML=`<div class="grid">
+ <div><div class="card"><h2>Học sinh</h2>${ST.students.map(s=>{const l=last(s.code),t=tod(s.code);const on=l&&Date.now()-new Date(l)<3*60000;return `<div class="st${s.code===ST.sel?' sel':''}" data-s="${esc(s.code)}"><span class="dot ${on?'on':t?'today':''}"></span><div><b>${esc(s.code)}</b>${s.active?'':' <span class="small mut">(tắt)</span>'}<br><span class="small mut">${l?ago(l):'chưa vào'}${t?` · hôm nay ${t.so_cau} câu, ${t.phut} phút`:''}</span></div></div>`}).join('')||'<p class="small mut">Chưa có học sinh.</p>'}
+  <hr style="border:none;border-top:1px solid var(--line)"><div class="small"><b>Thêm học sinh</b> (dùng mã, không dùng tên thật)</div><p><input id="nc" placeholder="Ví dụ T7-02" style="width:60%"> <button class="btn" id="add">Tạo</button></p><p class="small" id="am"></p></div></div>
+ <div>${sel?`<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h2>${esc(sel.code)}</h2><span class="small mut">trạng thái lưu lúc ${snap.at?fmt(snap.at):'–'}</span></div>
+  <div class="kpi"><div><span class="small mut">Bài kiểm tra</span><b>${diag.done?'Xong':diag.plan?`${diag.u||0}/${diag.plan.length}`:'Chưa làm'}</b><span class="small">${diag.active?Math.round(diag.active/60000)+' phút':''}</span></div><div><span class="small mut">Tổng câu đã trả lời</span><b>${tot('so_cau')}</b><span class="small">đúng ${tot('so_dung')}</span></div><div><span class="small mut">Thời gian làm bài</span><b>${tot('phut')} phút</b><span class="small">${days.length} ngày có làm</span></div><div><span class="small mut">Trò chơi</span><b>${(g.coll||[]).length?Object.keys(g.xi||{}).length+'/11':'–'}</b><span class="small">lượt còn ${g.spins??'–'} · đã nhận ${g.got??'–'}</span></div></div>
+  ${g.wish||g.gift?`<p class="small">${g.wish?'Mong muốn quà: <b>'+esc(g.wish)+'</b>. ':''}${g.gift?'Đã chọn quà: <b>'+esc(g.gift.name)+'</b>':''}</p>`:''}
+  <div class="small"><b>Link của em</b> · giao bài về nhà: ${['KC','EQ','TK','HINH','GUIDE'].map(k=>`<label><input type="checkbox" data-hw="${k}"> ${k}</label>`).join(' ')}</div><input class="link" id="lk" readonly value="${esc(site+'?t='+sel.token)}"><p class="small mut">KC kiến thức tính · EQ tìm x · TK thống kê · HINH hình câu lẻ · GUIDE bài dẫn. Gửi link này qua Zalo; đừng đăng công khai.</p></div>
+  <div class="card"><div class="tabs"><button data-t="ans" class="${ST.tab==='ans'?'on':''}">Từng câu</button><button data-t="day" class="${ST.tab==='day'?'on':''}">Theo ngày</button><button data-t="hw" class="${ST.tab==='hw'?'on':''}">Bài về nhà, cờ</button><button class="btn" id="csv" style="margin-left:auto">Tải CSV từng câu</button></div>
+  <div class="scroll">${ST.tab==='ans'?`<table><tr><th>Lúc</th><th>Chế độ</th><th>Phần · câu</th><th>Đề</th><th>Em trả lời</th><th>KQ</th><th>Lỗi</th><th>Giây</th></tr>${ST.ans.map(r=>`<tr><td>${esc(String(r.luc).slice(5,16).replace('T',' '))}</td><td>${r.che_do==='diag'?'Kiểm tra':'Luyện'}</td><td>${esc(r.phan)} · ${esc(r.cau)}</td><td>${esc(String(r.de||'').slice(0,60))}</td><td>${esc(String(r.em_tra_loi||'').slice(0,50))}</td><td>${r.dung?'<span class="ok">Đúng</span>':'<span class="no">Sai</span>'}</td><td>${esc((r.loi||[]).join(', '))}</td><td>${r.giay??''}</td></tr>`).join('')}</table>`
+   :ST.tab==='day'?`<table><tr><th>Ngày</th><th>Số câu</th><th>Đúng</th><th>Phút</th><th>Tạm dừng</th><th>Lượt quay nhận</th><th>Lần mở web</th></tr>${days.map(d=>`<tr><td>${esc(String(d.ngay).slice(0,10))}</td><td>${d.so_cau}</td><td>${d.so_dung}</td><td>${d.phut}</td><td>${d.lan_tam_dung}</td><td>${d.luot_quay_nhan}</td><td>${d.so_lan_mo_web}</td></tr>`).join('')}</table>`
+   :`<p class="small">${snap.hw?'Bài về nhà: '+snap.hw.sets.map(k=>k+(snap.hw.done&&snap.hw.done[k]?' (xong)':' (chưa)')).join(', '):'Chưa giao bài về nhà.'}</p><p class="small"><b>Cờ</b></p>${(snap.flags||[]).slice(-30).reverse().map(f=>`<div class="small">${fmt(f.t)} · ${esc(f.d||'')} ${esc(f.id||'')} · ${esc(f.why)}</div>`).join('')||'<p class="small mut">Chưa có.</p>'}`}</div></div>`:'<div class="card">Chọn một học sinh.</div>'}</div>
+ <div><div class="card"><h2>Đang diễn ra</h2><div class="feed scroll">${ST.feed.map(e=>`<div><span class="mut">${fmt(e.ts)}</span> · <b>${esc(e.student_code)}</b> ${KN[e.kind]||esc(e.kind)} ${evText(e)}</div>`).join('')||'<p class="small mut">Chưa có dữ liệu.</p>'}</div></div></div></div>`;
+ app.querySelectorAll('[data-s]').forEach(x=>x.onclick=async()=>{ST.sel=x.dataset.s;ST.ans=await q(`v_answers?student_code=eq.${encodeURIComponent(ST.sel)}&select=*&order=luc.desc&limit=400`);draw()});
+ app.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>{ST.tab=x.dataset.t;draw()});
+ const upLink=()=>{const k=[...app.querySelectorAll('[data-hw]')].filter(x=>x.checked).map(x=>x.dataset.hw);$('lk').value=site+'?t='+sel.token+(k.length?'&bt='+k.join(','):'')};app.querySelectorAll('[data-hw]').forEach(x=>x.onchange=upLink);
+ const lk=$('lk');if(lk)lk.onclick=()=>{lk.select();navigator.clipboard&&navigator.clipboard.writeText(lk.value)};
+ $('add').onclick=async()=>{const c=$('nc').value.trim();if(!c)return;try{await q('rpc/create_student',{method:'POST',body:JSON.stringify({p_code:c})});ST.sel=c;await load();$('am').textContent='Đã tạo '+c+'. Link của em ở khung giữa.'}catch(e){$('am').textContent='Lỗi: '+e.message.slice(0,100)}};
+ const cv=$('csv');if(cv)cv.onclick=()=>{const head=['luc','che_do','phan','cau','de','em_tra_loi','dung','loi','giay','muc_goi_y'];const rows=[head.join(',')].concat(ST.ans.slice().reverse().map(r=>head.map(h=>'"'+String(Array.isArray(r[h])?r[h].join(' '):r[h]??'').replace(/"/g,'""')+'"').join(',')));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+rows.join('\n')],{type:'text/csv'}));a.download=`${ST.sel}-cau-tra-loi.csv`;a.click()}}
+$('out').onclick=()=>{A=null;saveA();login()};
+setInterval(()=>{if(A&&$('auto').checked&&!document.hidden)load()},10000);
+if(A)load();else login();
+}
+</script>
+</body>
+</html>
