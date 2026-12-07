@@ -15,3 +15,13 @@ export const PatchStudent = z.object({ active: z.boolean() });
 export const HW_SETS = ['KC', 'EQ', 'TK', 'HINH', 'GUIDE'] as const;
 
 export type ApiError = { error: { code: string; message: string } };
+
+export const Login = z.object({
+  code: StudentCode,
+  password: z.string().min(1).max(64),
+});
+
+/** Để trống = máy sinh 6 số. */
+export const SetPassword = z.object({
+  password: z.string().min(4, 'Mật khẩu ít nhất 4 ký tự').max(64).optional(),
+});

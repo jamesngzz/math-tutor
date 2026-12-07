@@ -1,45 +1,69 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
-const TOKEN = 'test-token-local-0001'; // supabase/seed.sql
+async function loginChi(page: Page) {
+  await page.goto('/chi');
+  await page.locator('#em').fill('chi@test.local');
+  await page.locator('#pw').fill('matkhau-local');
+  await page.locator('#li').click();
+  await expect(page.locator('#nc')).toBeVisible();
+}
 
-test('em mở link riêng → làm bài → dữ liệu về máy chủ; chị thấy trên /chi', async ({ page, browser }) => {
+test('chị tạo em → em đăng nhập bằng mã + mật khẩu → làm bài → chị thấy dữ liệu', async ({
+  page,
+  browser,
+}) => {
+  const code = `E2E${Date.now() % 100000}`;
+  // Chị tạo em, lấy mật khẩu hiện một lần
+  const chi = await browser.newPage();
+  await loginChi(chi);
+  await chi.locator('#nc').fill(code);
+  await chi.locator('#add').click();
+  const pwBox = chi.locator('b[style*="letter-spacing"]');
+  await expect(pwBox).toHaveText(/^\d{6}$/);
+  const password = (await pwBox.textContent())!.trim();
+
+  // Em: không có lối vào khu chị; đăng nhập bằng form
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
-
-  await page.goto(`/s/${TOKEN}`);
-  await expect(page).toHaveURL(/\/$/);
-  // Màn chào của legacy
+  await page.goto('/');
+  await page.locator('#code').fill(code.toLowerCase()); // gõ thường vẫn vào
+  await page.locator('#pw').fill('000000');
+  await page.locator('#go').click();
+  await expect(page.locator('#err')).toHaveText('Mã hoặc mật khẩu chưa đúng');
+  await page.locator('#pw').fill(password);
+  await page.locator('#go').click();
   await page.locator('#nm').fill('Em test');
   await page.locator('#go').click();
-  // Không có lối vào khu chị trên giao diện học sinh
-  await expect(page.locator('#tch')).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Chị xem' })).toHaveCount(0);
-  // Chấm xanh = đã lưu lên máy chủ
   await expect(page.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
   expect(errors, errors.join('\n')).toEqual([]);
 
-  // Máy thứ hai (trình duyệt khác, cùng link) lấy lại được tiến độ
+  // Máy thứ hai đăng nhập cùng tài khoản → lấy lại tiến độ
   const ctx2 = await browser.newContext();
   const p2 = await ctx2.newPage();
-  await p2.goto(`/s/${TOKEN}`);
+  await p2.goto('/');
+  await p2.locator('#code').fill(code);
+  await p2.locator('#pw').fill(password);
+  await p2.locator('#go').click();
   await expect(p2.locator('#who')).toContainText('Em test', { timeout: 15_000 });
   await ctx2.close();
 
-  // Trang chị: chỉ vào bằng URL, phải đăng nhập
-  const chi = await browser.newPage();
-  await chi.goto('/chi');
-  await chi.locator('#em').fill('chi@test.local');
-  await chi.locator('#pw').fill('matkhau-local');
-  await chi.locator('#li').click();
-  await expect(chi.locator('[data-s="TEST"]')).toBeVisible();
+  // Chị thấy hoạt động của em
+  await chi.reload();
+  await chi.locator(`[data-s="${code}"]`).click();
   await expect(chi.locator('.feed')).toContainText('mở web');
 });
 
-test('không có link thì không vào được trang em và API', async ({ page, request }) => {
+test('link vào thẳng (dự phòng) vẫn chạy', async ({ page }) => {
+  await page.goto('/s/test-token-local-0001'); // supabase/seed.sql
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
+});
+
+test('chưa đăng nhập thì thấy form, API bị chặn', async ({ page, request }) => {
   const r = await page.goto('/');
   expect(r?.status()).toBe(401);
-  await expect(page.getByText('Mở bằng link riêng của em')).toBeVisible();
+  await expect(page.locator('#code')).toBeVisible();
   const api = await request.post('/api/events', { data: { events: [{ k: 'open', t: 1, cid: 'x' }] } });
   expect(api.status()).toBe(401);
 });

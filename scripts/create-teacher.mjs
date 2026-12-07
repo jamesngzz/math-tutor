@@ -1,6 +1,6 @@
 // Tạo (hoặc cập nhật) tài khoản giáo viên bằng CLI, không cần vào dashboard Supabase.
 // Dùng: pnpm teacher:create <email> [mật-khẩu]   (đọc biến từ apps/web/.env.local)
-// Production: node --env-file=apps/web/.env.production.local scripts/create-teacher.mjs <email>
+// Production: node --env-file=.env.production.vercel scripts/create-teacher.mjs <email>
 import { randomBytes } from 'node:crypto';
 import { createClient } from '@supabase/supabase-js';
 

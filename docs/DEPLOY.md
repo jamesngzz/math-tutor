@@ -8,7 +8,7 @@ vercel login
 Bí mật nằm ở file không commit:
 - `.env.local` (gốc): `SUPABASE_PROJECT_REF`, `SUPABASE_DB_PASSWORD`.
 - `apps/web/.env.local`: local (khoá của `supabase start`).
-- `apps/web/.env.production.local`: production (lấy bằng `supabase projects api-keys --reveal`). **`TOKEN_PEPPER` không được đổi** sau khi đã gửi link cho em.
+- `.env.production.vercel` (gốc repo, **không** để trong `apps/web`: Next.js sẽ tự nạp `.env.production.local` khi `next start` ở máy và nối nhầm vào database thật): production (lấy bằng `supabase projects api-keys --reveal`). **`TOKEN_PEPPER` không được đổi** sau khi đã gửi link cho em.
 
 ## Database
 ```
@@ -25,7 +25,7 @@ bash scripts/deploy-vercel.sh  # link project, Root Directory = apps/web, đẩy
 
 ## Giáo viên và học sinh
 ```
-node --env-file=apps/web/.env.production.local scripts/create-teacher.mjs <email>   # in mật khẩu một lần
+node --env-file=.env.production.vercel scripts/create-teacher.mjs <email>   # in mật khẩu một lần
 ```
 Chị đăng nhập `<domain>/chi` → "Thêm học sinh" (mã T7-01, không tên thật) → copy link hiện ngay lúc đó → gửi Zalo. Mất link: "Tạo link mới" (link cũ và phiên cũ hết hiệu lực). Lộ link: "Khoá em này".
 Trang học sinh **không có lối vào** trang chị; trang chị chỉ ở URL `/chi`.

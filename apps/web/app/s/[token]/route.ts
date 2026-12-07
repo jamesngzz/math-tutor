@@ -3,7 +3,7 @@ import { db } from '@/lib/db';
 import { env } from '@/lib/env';
 import { clientIp, HttpError, rateLimit } from '@/lib/http';
 import { notice } from '@/lib/pages';
-import { cookieOptions, SESSION_COOKIE, signSession } from '@/lib/session';
+import { startStudentSession } from '@/lib/student-session';
 import { hashToken, TOKEN_RE } from '@/lib/token';
 
 export const dynamic = 'force-dynamic';
@@ -35,19 +35,10 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ token: stri
   if (error) throw error;
   if (!st || !st.active) return bad();
 
-  const { data: ses, error: e2 } = await db()
-    .from('sessions')
-    .insert({ student_id: st.id, user_agent: req.headers.get('user-agent')?.slice(0, 200) ?? null })
-    .select('id')
-    .single();
-  if (e2) throw e2;
-
-  const jwt = await signSession({ studentId: st.id, sessionId: ses.id, code: st.code }, e.SESSION_SECRET);
   const to = new URL('/', req.url);
   const bt = req.nextUrl.searchParams.get('bt');
   if (bt) to.searchParams.set('bt', bt);
   const res = NextResponse.redirect(to, 303);
-  res.cookies.set(SESSION_COOKIE, jwt, cookieOptions);
-  res.headers.set('Cache-Control', 'no-store');
+  await startStudentSession(req, res, st, 'link');
   return res;
 }

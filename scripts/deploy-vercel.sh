@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Deploy production lên Vercel hoàn toàn bằng CLI (cần `vercel login` một lần).
 #   bash scripts/deploy-vercel.sh            # link (lần đầu) + đẩy biến môi trường + deploy --prod
-# Biến lấy từ apps/web/.env.production.local (không commit).
+# Biến lấy từ .env.production.vercel (không commit).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-ENV_FILE=apps/web/.env.production.local
+ENV_FILE=.env.production.vercel
 [ -f "$ENV_FILE" ] || { echo "Thiếu $ENV_FILE"; exit 1; }
 
 # Monorepo: deploy từ gốc repo (cần legacy/ và packages/), Root Directory của project = apps/web

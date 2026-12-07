@@ -1,6 +1,6 @@
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(14);
+select plan(16);
 
 -- Hai giáo viên, mỗi người một em
 insert into auth.users (id, email) values
@@ -11,7 +11,7 @@ insert into public.teachers (id, email) values
   ('00000000-0000-0000-0000-00000000000b', 'b@test.local');
 insert into public.students (id, teacher_id, code, token_hash) values
   ('10000000-0000-0000-0000-00000000000a', '00000000-0000-0000-0000-00000000000a', 'T7-01', 'hash-a'),
-  ('10000000-0000-0000-0000-00000000000b', '00000000-0000-0000-0000-00000000000b', 'T7-01', 'hash-b');
+  ('10000000-0000-0000-0000-00000000000b', '00000000-0000-0000-0000-00000000000b', 'T7-02', 'hash-b');
 insert into public.events (student_id, cid, kind, payload) values
   ('10000000-0000-0000-0000-00000000000a', 'c1', 'log', '{"ok":true,"ms":5000}'),
   ('10000000-0000-0000-0000-00000000000b', 'c1', 'log', '{"ok":false,"ms":3000}');
@@ -25,6 +25,10 @@ select throws_ok(
 select throws_ok(
   $$insert into public.students (teacher_id, code) values ('00000000-0000-0000-0000-00000000000a', 'Nguyễn Văn A')$$,
   '23514', null, 'mã em không được chứa tên thật có dấu/khoảng trắng');
+
+select throws_ok(
+  $$insert into public.students (teacher_id, code) values ('00000000-0000-0000-0000-00000000000b', 't7-01')$$,
+  '23505', null, 'mã em là duy nhất toàn hệ thống (để đăng nhập bằng mã)');
 
 -- anon: không đọc được gì
 set local role anon;
@@ -42,6 +46,7 @@ select is((select count(*)::int from public.events), 1, 'A chỉ thấy event c�
 select is((select count(*)::int from public.v_answers), 1, 'A thấy câu trả lời qua view');
 select is((select count(*)::int from public.v_activity where so_cau = 1 and so_dung = 1), 1, 'v_activity tính đúng');
 select throws_ok($$select token_hash from public.students$$, '42501', null, 'giáo viên không đọc được token_hash');
+select throws_ok($$select password_hash from public.students$$, '42501', null, 'giáo viên không đọc được password_hash');
 select throws_ok(
   $$insert into public.events (student_id, cid, kind, payload) values ('10000000-0000-0000-0000-00000000000a', 'c9', 'x', '{}')$$,
   '42501', null, 'giáo viên không ghi thẳng vào events');
