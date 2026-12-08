@@ -86,7 +86,12 @@ export function route<C>(fn: (req: NextRequest, ctx: C) => Promise<Response>) {
       return await fn(req, ctx);
     } catch (e) {
       if (e instanceof HttpError) return fail(e.status, e.code, e.message);
-      const msg = e instanceof Error ? e.message : String(e);
+      const msg =
+        e instanceof Error
+          ? e.message
+          : e && typeof e === 'object' && 'message' in e
+            ? String((e as { message: unknown }).message)
+            : String(e);
       console.error(JSON.stringify({ at: 'route', path: req.nextUrl.pathname, error: msg.slice(0, 300) }));
       return fail(500, 'internal', 'Máy chủ lỗi, thử lại sau');
     }

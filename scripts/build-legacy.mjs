@@ -39,6 +39,13 @@ html = mustReplace(
 html = mustReplace(html, '<button class="btn" id="tch">Chị xem</button>', '', 'nút Chị xem');
 html = mustReplace(html, "$('tch').onclick=teacher;", '', 'gắn nút Chị xem');
 html = mustReplace(html, 'function teacher(){', 'function teacher(){return home();', 'function teacher');
+// Nút Đăng xuất ở thanh trên cùng (em đổi tài khoản / dùng máy chung). Xử lý ở sync-p1.js (logoutNow).
+html = mustReplace(
+  html,
+  '<span class="sdot off" id="sdot" title="Chỉ lưu trên máy này"></span></div>',
+  '<span class="sdot off" id="sdot" title="Chỉ lưu trên máy này"></span><button id="logout" type="button" style="font:inherit;font-size:13px;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.6);border-radius:8px;padding:3px 10px;cursor:pointer">Đăng xuất</button></div>',
+  'header sdot',
+);
 // Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
 html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
 

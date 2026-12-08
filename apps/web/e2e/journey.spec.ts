@@ -67,3 +67,12 @@ test('chưa đăng nhập thì thấy form, API bị chặn', async ({ page, req
   const api = await request.post('/api/events', { data: { events: [{ k: 'open', t: 1, cid: 'x' }] } });
   expect(api.status()).toBe(401);
 });
+
+test('em đăng xuất được, rồi đăng nhập tài khoản khác', async ({ page }) => {
+  await page.goto('/s/test-token-local-0001');
+  await expect(page.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
+  await page.getByRole('button', { name: 'Đăng xuất' }).click();
+  await expect(page.locator('#code')).toBeVisible();
+  const me = await page.request.get('/api/me');
+  expect(me.status()).toBe(401);
+});

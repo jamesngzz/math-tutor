@@ -20,7 +20,7 @@ function syncDot(){const d=document.getElementById('sdot');if(!d)return;if(!SYNC
  const q=(S.outbox||[]).length;d.className='sdot '+(SYNC.err?'err':q?'wait':'ok');d.title=SYNC.err?(SYNC.auth?'Chưa gửi được, sẽ thử lại':SYNC.err):q?`Đang chờ gửi ${q} mục`:'Đã lưu lên máy chủ'}
 // Máy mới (chưa có gì trên máy) thì lấy lại tiến độ từ máy chủ
 async function restore(){if(!SYNC.on())return false;try{const me=await api('GET','/api/me');const st=me&&me.state;if(st&&st.at&&(!S.logs.length&&!S.name)){Object.assign(S,{name:st.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[]});save();ev('restore',{from:st.at});return true}}catch(e){SYNC.err=String(e.message||e)}return false}
-function syncInit(){const q=new URLSearchParams(location.search);
+function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=!SYNC.on();lo.onclick=logoutNow}const q=new URLSearchParams(location.search);
  const bt=q.get('bt');if(bt){const sets=bt.split(',').filter(x=>['KC','EQ','TK','HINH','GUIDE'].includes(x));if(sets.length&&(!S.hw||S.hw.key!==bt)){S.hw={key:bt,sets,given:Date.now(),done:{}};ev('homework',{sets})}}
  ev('open',{ua:navigator.userAgent.slice(0,160),w:screen.width,h:screen.height,vw:innerWidth,vh:innerHeight,lang:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,hw:bt||null,demo:DEMO,logs:S.logs.length});
  // từng cú bấm (nút, thẻ, vị trí trên sân): biết em đã chọn gì, đổi ý mấy lần trước khi bấm Kiểm tra
@@ -33,3 +33,6 @@ function syncInit(){const q=new URLSearchParams(location.search);
  window.addEventListener('online',()=>{SYNC.fails=0;flush()});
  // gửi đều: 15 giây một lần; lỗi thì thử lại thưa dần
  setInterval(()=>{if(SYNC.fails<3||Date.now()%(60000)<15000)flush()},15000);save()}
+// Đăng xuất: gửi nốt hàng chờ, xoá phiên trên máy chủ, về màn đăng nhập. Phần chưa gửi kịp vẫn nằm trong máy, lần sau gửi tiếp.
+async function logoutNow(){const b=document.getElementById('logout');if(b)b.disabled=true;ev('logout',{});try{await flush(true)}catch(e){}
+ try{await fetch('/api/logout',{method:'POST',credentials:'same-origin'})}catch(e){}location.replace('/')}
