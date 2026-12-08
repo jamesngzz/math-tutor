@@ -1,6 +1,6 @@
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(16);
+select plan(18);
 
 -- Hai giáo viên, mỗi người một em
 insert into auth.users (id, email) values
@@ -15,6 +15,8 @@ insert into public.students (id, teacher_id, code, token_hash) values
 insert into public.events (student_id, cid, kind, payload) values
   ('10000000-0000-0000-0000-00000000000a', 'c1', 'log', '{"ok":true,"ms":5000}'),
   ('10000000-0000-0000-0000-00000000000b', 'c1', 'log', '{"ok":false,"ms":3000}');
+insert into public.spin_grants (student_id, n, reason) values
+  ('10000000-0000-0000-0000-00000000000a', 5, 'test');
 insert into public.attempts (student_id, cid, mode, part, item_key, correct) values
   ('10000000-0000-0000-0000-00000000000a', 'c1', 'diag', 'KC', 'RT_INT', true);
 
@@ -36,6 +38,7 @@ select throws_ok($$select count(*) from public.students$$, '42501', null, 'anon 
 select throws_ok($$select count(*) from public.events$$, '42501', null, 'anon không đọc events');
 select throws_ok($$select count(*) from public.v_answers$$, '42501', null, 'anon không đọc v_answers');
 select throws_ok($$select public.rate_hit('x', 1, 60)$$, '42501', null, 'anon không gọi rate_hit');
+select throws_ok($$select count(*) from public.spin_grants$$, '42501', null, 'anon không đọc spin_grants');
 reset role;
 
 -- giáo viên A
@@ -54,6 +57,7 @@ select throws_ok(
 -- giáo viên B
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-00000000000b","role":"authenticated"}';
 select is((select count(*)::int from public.attempts), 0, 'B không thấy attempt của em thuộc A');
+select is((select count(*)::int from public.spin_grants), 0, 'B không thấy lượt thưởng của em thuộc A');
 reset role;
 
 -- rate_hit

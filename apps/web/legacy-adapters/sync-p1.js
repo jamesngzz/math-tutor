@@ -4,22 +4,44 @@
 // Trình duyệt không giữ token, không giữ khoá database nào.
 const APPV='toan7-p1-2026-12-07';
 const SID=Date.now().toString(36)+Math.random().toString(36).slice(2,7);let SEQ=0;
-const SYNC={on:()=>!DEMO&&!!(window.__STU&&window.__STU.code),busy:false,last:null,err:null,fails:0,timer:null,auth:true};
+const SYNC={on:()=>!DEMO&&!!(window.__STU&&window.__STU.code),busy:false,last:null,err:null,fails:0,timer:null,auth:true,ready:false};
 // mọi sự kiện đều có mã riêng (cid): gửi lại khi mất mạng cũng chỉ lưu 1 lần trên máy chủ
 function ev(k,payload){if(!S.outbox)S.outbox=[];S.outbox.push(Object.assign({k,t:Date.now(),cid:SID+'-'+(++SEQ),sid:SID,v:APPV},payload));if(S.outbox.length>3000)S.outbox.splice(0,S.outbox.length-3000);save();
  if(SYNC.on()&&!SYNC.timer)SYNC.timer=setTimeout(()=>{SYNC.timer=null;flush()},2000)}
 async function api(method,path,body,keep){const r=await fetch(path,{method,keepalive:!!keep,credentials:'same-origin',headers:{'Content-Type':'application/json','x-app-version':APPV},body:body===undefined?undefined:JSON.stringify(body)});
- if(r.status===401){SYNC.auth=false;throw new Error('Phiên đăng nhập hết hạn: nhờ chị gửi lại link')}
- const t=await r.text();if(!r.ok){let m=r.status+'';try{m=JSON.parse(t).error.message}catch(e){}throw new Error(m)}return t?JSON.parse(t):null}
+ if(r.status===401){SYNC.auth=false;throw new Error('Phiên đăng nhập hết hạn: em đăng nhập lại nhé')}
+ const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch(e){}
+ if(!r.ok){const er=new Error((j&&j.error&&j.error.message)||String(r.status));er.status=r.status;er.body=j;throw er}return j}
+// Gộp lịch sử từng câu (S.logs) theo (t, id): không trùng, không mất câu nào
+function mergeLogs(logs){if(!Array.isArray(logs)||!logs.length)return false;const k=l=>l.t+'|'+l.id;const seen=new Set(S.logs.map(k));let n=0;
+ for(const l of logs)if(l&&l.id&&!seen.has(k(l))){S.logs.push(l);seen.add(k(l));n++}if(n)S.logs.sort((a,b)=>a.t-b.t);return n>0}
+// Nhận bản trạng thái của máy chủ (mới hơn bản trên máy này)
+function adopt(st,rev,logs){Object.assign(S,{name:st.name||S.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[],guide:st.guide||null});
+ mergeLogs(logs);S.srev=rev;save();DIRTY=false}
 const snapshot=()=>({v:S.v,app:APPV,name:S.name,mast:S.mast,diag:S.diag,flags:S.flags,game:S.game,hw:S.hw,gdone:S.gdone,guide:S.guide||null,nlogs:S.logs.length,at:Date.now()});
 async function flush(final){if(!SYNC.on()||SYNC.busy||!SYNC.auth)return;SYNC.busy=true;
  try{while(S.outbox&&S.outbox.length){const n=final?30:200;const batch=S.outbox.slice(0,n);await api('POST','/api/events',{events:batch},final);S.outbox.splice(0,batch.length);save();if(final)break}
-  if(DIRTY&&!final){DIRTY=false;await api('PUT','/api/state',{state:snapshot()})}SYNC.last=Date.now();SYNC.err=null;SYNC.fails=0}
+  if(DIRTY&&!final&&SYNC.ready){DIRTY=false;
+   try{const r=await api('PUT','/api/state',{state:snapshot(),baseRev:S.srev||0});S.srev=r.rev;save();DIRTY=false}
+   catch(e){if(e.status===409&&e.body&&e.body.state){adopt(e.body.state,e.body.rev,null);ev('sync_conflict',{rev:e.body.rev});toast('Tiến độ vừa được cập nhật từ máy khác');if(!CURDIAG&&!CURPRAC)home()}else{DIRTY=true;throw e}}}
+  SYNC.last=Date.now();SYNC.err=null;SYNC.fails=0}
  catch(e){SYNC.err=String(e.message||e);SYNC.fails++}finally{SYNC.busy=false;syncDot()}}
 function syncDot(){const d=document.getElementById('sdot');if(!d)return;if(!SYNC.on()){d.className='sdot off';d.title='Chỉ lưu trên máy này';return}
  const q=(S.outbox||[]).length;d.className='sdot '+(SYNC.err?'err':q?'wait':'ok');d.title=SYNC.err?(SYNC.auth?'Chưa gửi được, sẽ thử lại':SYNC.err):q?`Đang chờ gửi ${q} mục`:'Đã lưu lên máy chủ'}
-// Máy mới (chưa có gì trên máy) thì lấy lại tiến độ từ máy chủ
-async function restore(){if(!SYNC.on())return false;try{const me=await api('GET','/api/me');const st=me&&me.state;if(st&&st.at&&(!S.logs.length&&!S.name)){Object.assign(S,{name:st.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[]});save();ev('restore',{from:st.at});return true}}catch(e){SYNC.err=String(e.message||e)}return false}
+// Mở trang: máy chủ có bản mới hơn (máy mới, hoặc em vừa làm ở máy khác) thì tải về, kể cả lịch sử từng câu.
+// Chỉ sau bước này mới bắt đầu lưu trạng thái lên (tránh máy cũ ghi đè bản mới).
+async function restore(){if(!SYNC.on()){SYNC.ready=true;return false}let changed=false;
+ try{const me=await api('GET','/api/me');const st=me&&me.state;const rev=(me&&me.rev)||0;
+  if(st&&st.at&&((!S.logs.length&&!S.name)||rev>(S.srev||0))){adopt(st,rev,me.logs);ev('restore',{from:st.at,rev});changed=true}
+  else if(me&&mergeLogs(me.logs)){save();changed=true}}
+ catch(e){SYNC.err=String(e.message||e)}
+ SYNC.ready=true;setTimeout(pullGrants,800);return changed}
+// Chị thưởng lượt quay trên trang chị → máy chủ giữ "lệnh thưởng" → trang em nhận ở đây.
+// Mã từng lần thưởng lưu trong S.game.grantIds (đồng bộ lên máy chủ) nên không cộng 2 lần, kể cả khi đổi máy.
+async function pullGrants(){if(!SYNC.on()||!SYNC.ready||!SYNC.auth)return;
+ try{const r=await api('GET','/api/grants');const gs=(r&&r.grants)||[];if(!gs.length)return;const g=GS();if(!g.grantIds)g.grantIds=[];
+  for(const x of gs)if(!g.grantIds.includes(x.id)){award(x.n,'Chị thưởng: '+x.reason);g.grantIds.push(x.id)}
+  save();await flush();await api('POST','/api/grants/ack',{ids:gs.map(x=>x.id)})}catch(e){}}
 function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=!SYNC.on();lo.onclick=logoutNow}const q=new URLSearchParams(location.search);
  const bt=q.get('bt');if(bt){const sets=bt.split(',').filter(x=>['KC','EQ','TK','HINH','GUIDE'].includes(x));if(sets.length&&(!S.hw||S.hw.key!==bt)){S.hw={key:bt,sets,given:Date.now(),done:{}};ev('homework',{sets})}}
  ev('open',{ua:navigator.userAgent.slice(0,160),w:screen.width,h:screen.height,vw:innerWidth,vh:innerHeight,lang:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,hw:bt||null,demo:DEMO,logs:S.logs.length});
@@ -32,7 +54,8 @@ function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=
  window.addEventListener('pagehide',()=>{ev('close',{});flush(true)});
  window.addEventListener('online',()=>{SYNC.fails=0;flush()});
  // gửi đều: 15 giây một lần; lỗi thì thử lại thưa dần
- setInterval(()=>{if(SYNC.fails<3||Date.now()%(60000)<15000)flush()},15000);save()}
+ setInterval(()=>{if(SYNC.fails<3||Date.now()%(60000)<15000)flush()},15000);
+ setInterval(()=>{if(!document.hidden)pullGrants()},60000);save()}
 // Đăng xuất: gửi nốt hàng chờ, xoá phiên trên máy chủ, về màn đăng nhập. Phần chưa gửi kịp vẫn nằm trong máy, lần sau gửi tiếp.
 async function logoutNow(){const b=document.getElementById('logout');if(b)b.disabled=true;ev('logout',{});try{await flush(true)}catch(e){}
  try{await fetch('/api/logout',{method:'POST',credentials:'same-origin'})}catch(e){}location.replace('/')}
