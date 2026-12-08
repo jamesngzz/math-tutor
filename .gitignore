@@ -16,3 +16,4 @@ apps/web/generated/
 next-env.d.ts
 .vercel/
 backups/
+*.tsbuildinfo
