@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { computeTracking, HB_MS, vnDay, type RawEvent } from '@/lib/tracking';
+import { computeTracking, HB_MS, unionMs, vnDay, type RawEvent } from '@/lib/tracking';
 
 const T0 = Date.UTC(2026, 11, 8, 9, 50); // 16:50 giờ VN
 const e = (kind: string, dt: number, p: Record<string, unknown> = {}, sid = 'a'): RawEvent => ({
@@ -54,5 +54,32 @@ describe('computeTracking', () => {
     expect(r.byDay[0]!.spins).toBe(2);
     expect(r.game.awarded).toBe(2);
     expect(r.hours[16]).toBeGreaterThanOrEqual(0);
+  });
+});
+
+describe('unionMs', () => {
+  it('rời tab và ngồi im chồng nhau thì chỉ trừ một lần', () => {
+    expect(
+      unionMs(
+        [
+          [0, 100],
+          [50, 150],
+          [200, 250],
+        ],
+        0,
+        1000,
+      ),
+    ).toBe(200);
+    expect(unionMs([[-50, 30]], 0, 1000)).toBe(30);
+  });
+  it('ngồi im 90 giây trong lúc rời tab 60 giây: không học 90 giây', () => {
+    const T = Date.UTC(2026, 11, 8, 10);
+    const r = computeTracking([
+      { kind: 'open', sid: 's', t: T, p: {} },
+      { kind: 'vis', sid: 's', t: T + 150_000, p: { s: 'visible', away: 60_000 } },
+      { kind: 'idle_end', sid: 's', t: T + 160_000, p: { ms: 90_000 } },
+      { kind: 'log', sid: 's', t: T + 300_000, p: { ok: true } },
+    ]);
+    expect(r.sessions[0]!.activeMs).toBe(300_000 - 90_000);
   });
 });

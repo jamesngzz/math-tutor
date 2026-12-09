@@ -52,6 +52,26 @@ export type Tracking = ReturnType<typeof computeTracking>;
 const TIMELINE_SKIP = new Set(['click', 'hb', 'screen']);
 const MAX_TIMELINE = 400;
 
+/** Tổng độ dài phần hợp của các khoảng, cắt trong [lo, hi] (rời tab và ngồi im có thể chồng nhau: không trừ 2 lần). */
+export function unionMs(gaps: [number, number][], lo: number, hi: number): number {
+  const xs = gaps
+    .map(([a, b]) => [Math.max(a, lo), Math.min(b, hi)] as [number, number])
+    .filter(([a, b]) => b > a)
+    .sort((p, q) => p[0] - q[0]);
+  let total = 0,
+    cs = -Infinity,
+    ce = -Infinity;
+  for (const [a, b] of xs) {
+    if (a > ce) {
+      if (ce > cs) total += ce - cs;
+      cs = a;
+      ce = b;
+    } else ce = Math.max(ce, b);
+  }
+  if (ce > cs) total += ce - cs;
+  return total;
+}
+
 export function computeTracking(events: RawEvent[]) {
   const ev = [...events].sort((a, b) => a.t - b.t);
   const bySid = new Map<string, RawEvent[]>();
@@ -74,11 +94,15 @@ export function computeTracking(events: RawEvent[]) {
       hb = 0;
     let device: SessionStat['device'] = null;
     const timeline: SessionStat['timeline'] = [];
-    let screensSinceLast = 0;
+    const gaps: [number, number][] = []; // khoảng không học: rời tab, ngồi im (có thể chồng nhau)
     for (const e of list) {
-      if (e.kind === 'idle_end') idleMs += num(e.p.ms);
-      else if (e.kind === 'vis' && e.p.s === 'visible') awayMs += num(e.p.away);
-      else if (e.kind === 'log') {
+      if (e.kind === 'idle_end') {
+        idleMs += num(e.p.ms);
+        gaps.push([e.t - num(e.p.ms), e.t]);
+      } else if (e.kind === 'vis' && e.p.s === 'visible') {
+        awayMs += num(e.p.away);
+        gaps.push([e.t - num(e.p.away), e.t]);
+      } else if (e.kind === 'log') {
         answers++;
         if (e.p.ok === true) correct++;
       } else if (e.kind === 'click') clicks++;
@@ -91,13 +115,12 @@ export function computeTracking(events: RawEvent[]) {
           lang: typeof e.p.lang === 'string' ? e.p.lang : undefined,
           ua: typeof e.p.ua === 'string' ? e.p.ua : undefined,
         };
-      if (e.kind === 'screen') screensSinceLast++;
       if (!TIMELINE_SKIP.has(e.kind) && timeline.length < MAX_TIMELINE)
         timeline.push({ t: e.t, kind: e.kind, p: e.p });
     }
-    void screensSinceLast;
     const wallMs = Math.max(0, end - start);
-    const activeMs = hb > 0 ? Math.min(wallMs + HB_MS, hb * HB_MS) : Math.max(0, wallMs - awayMs - idleMs);
+    const activeMs =
+      hb > 0 ? Math.min(wallMs + HB_MS, hb * HB_MS) : Math.max(0, wallMs - unionMs(gaps, start, end));
     sessions.push({
       sid,
       start,
