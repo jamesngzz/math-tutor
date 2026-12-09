@@ -1,0 +1,110 @@
+// ================= Làm đề: 15 đề ôn HKI (đề cương của lớp) =================
+// Mỗi ý trong đề chuyển sang đúng các dạng câu web đã có (ô số, tìm x từng bước, bảng thống kê, câu hình).
+// Bài tính / bài nâng cao: em làm thẳng ra đáp án trước; chưa đúng ngay thì máy dẫn từng bước
+// (vừa đo "tự làm được", vừa thấy vướng ở bước nào). Log ghi m:'de', d:'DE' hoặc 'EQ'/'HINH'.
+// Nội dung lấy từ docs/de-cuong/de-01-05.md (bản nháp, chờ chị duyệt).
+
+const DE_N=15;
+const deFr=(n,d)=>fr(n,d);
+const deMix=(w,n,d)=>mixed(w,new F(n,d));
+const deSq=x=>`<span class="sq">√<span class="rad">${x}</span></span>`;
+const deP=s=>{const f=parse(String(s));if(!f)throw new Error('đáp án hỏng: '+s);return f};
+const deEq=(id,bai,y,L,R,rshow)=>{let V=R.slice();for(let i=L.length-1;i>=0;i--)V=undo(L[i],V);return {k:'eq',id,bai,y,L,R,ans:V,rshow}};
+const DE_TK1_INTRO='Biểu đồ hình quạt tròn ở hình bên biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn môn thể thao yêu thích trong bốn môn: Cầu lông, Bơi, Cờ vua, Nhảy dây của học sinh ở trường A. Mỗi học sinh chỉ được chọn một môn thể thao khi được hỏi ý kiến.';
+const DE_TK1={t:'môn thể thao yêu thích',h:'Môn thể thao',c:['Cầu lông','Bơi','Cờ vua','Nhảy dây'],u:'học sinh'};
+const DE_TK1_V=[25,12.5,12.5,50];
+
+let DE_SETS_C=null;
+const deSetsGet=()=>DE_SETS_C||(DE_SETS_C=deBuild());
+function deBuild(){return {
+ 1:{title:'Đề 1',items:[
+  {k:'num',id:'DE1-1a',bai:1,y:'a',q:`${deFr(7,8)} − ${deMix(2,3,4)} = ?`,ans:'-15/8',
+   hint:'Đổi hỗn số ra phân số trước, rồi quy đồng mẫu.',sol:`${deMix(2,3,4)} = ${deFr(11,4)} = ${deFr(22,8)}. Vậy ${deFr(7,8)} − ${deFr(22,8)} = −${deFr(15,8)}.`,
+   steps:[{q:`Viết hỗn số ${deMix(2,3,4)} thành phân số.`,ans:'11/4'},{q:`${deFr(11,4)} = <b>?</b> (viết với mẫu 8)`,ans:'22/8',eq:true},{q:`${deFr(7,8)} − ${deFr(22,8)} = ?`,ans:'-15/8'}]},
+  {k:'num',id:'DE1-1b',bai:1,y:'b',q:`4,33 − ${deFr(18,13)} − (−5,67) + ${deFr(5,13)} = ?`,ans:'9',
+   hint:'Tính hợp lý: nhóm các số thập phân với nhau, các phân số cùng mẫu với nhau.',sol:`= [4,33 − (−5,67)] + [−${deFr(18,13)} + ${deFr(5,13)}] = 10 + (−1) = 9.`,
+   steps:[{q:'4,33 − (−5,67) = ?',ans:'10'},{q:`−${deFr(18,13)} + ${deFr(5,13)} = ?`,ans:'-1'},{q:'10 + (−1) = ?',ans:'9'}]},
+  {k:'num',id:'DE1-1c',bai:1,y:'c',q:`3 · (−${deFr(1,3)})<sup>2</sup> + ${deSq(64)} + 2 · |−${deFr(1,3)}| = ?`,ans:'9',
+   hint:'Lũy thừa, căn, giá trị tuyệt đối trước; rồi nhân; cộng sau cùng.',sol:`= 3 · ${deFr(1,9)} + 8 + 2 · ${deFr(1,3)} = ${deFr(1,3)} + 8 + ${deFr(2,3)} = 9.`,
+   steps:[{q:`(−${deFr(1,3)})<sup>2</sup> = ?`,ans:'1/9'},{q:`3 · ${deFr(1,9)} = ?`,ans:'1/3'},{q:`${deSq(64)} = ?`,ans:'8'},{q:`|−${deFr(1,3)}| = ?`,ans:'1/3'},{q:`2 · ${deFr(1,3)} = ?`,ans:'2/3'},{q:`${deFr(1,3)} + 8 + ${deFr(2,3)} = ?`,ans:'9'}]},
+  {k:'num',id:'DE1-1d',bai:1,y:'d',q:`${deMix(16,1,7)} · (−${deFr(2,5)}) − ${deMix(14,1,7)} · (−${deFr(2,5)}) = ?`,ans:'-4/5',
+   hint:'Hai tích có chung một thừa số: tính nhanh được.',sol:`= (−${deFr(2,5)}) · (${deMix(16,1,7)} − ${deMix(14,1,7)}) = (−${deFr(2,5)}) · 2 = −${deFr(4,5)}.`,
+   steps:[{q:`Hai tích có chung thừa số (−${deFr(2,5)}). Tính ${deMix(16,1,7)} − ${deMix(14,1,7)} = ?`,ans:'2'},{q:`(−${deFr(2,5)}) · 2 = ?`,ans:'-4/5'}]},
+  deEq('DE1-2a',2,'a',[{t:'add',c:[new F(3,2)]}],[F.of(2.5)],'2,5'),
+  deEq('DE1-2b',2,'b',[{t:'mul',k:new F(3)},{t:'add',c:[new F(2,3)],pre:true}],[new F(5,9)]),
+  deEq('DE1-2c',2,'c',[{t:'pow'},{t:'mul',k:new F(3)},{t:'add',c:[new F(-25,3)]}],[new F(0)]),
+  deEq('DE1-2d',2,'d',[{t:'mul',k:F.of(0.3),dot:true},{t:'add',c:[new F(-1,3),F.of(-0.5)],decs:[false,true]}],[new F(1,2)]),
+  {k:'table',id:'DE1-3a',bai:3,y:'a',q:'a) Lập bảng thống kê biểu diễn tỉ lệ học sinh yêu thích mỗi môn thể thao của trường A: chọn tên ô đầu dòng 1 và điền tỉ lệ.'},
+  {k:'num',id:'DE1-3b',bai:3,y:'b',tk:true,q:'b) Biết tổng số học sinh của trường A là 1600 học sinh. Hỏi có bao nhiêu học sinh yêu thích môn cầu lông?',ans:'400',
+   errs:[['1600','K','Không phải ai cũng chọn cầu lông: nhân với 25%, không phải 100%'],['40000','K','% nghĩa là chia 100: 25% = 25/100']],
+   hint:'Số lượng = Tổng số × tỉ lệ.',sol:`Số học sinh thích cầu lông là: 1600 · 25% = 1600 · ${deFr(25,100)} = 400 (học sinh).`},
+  {k:'mcq',id:'DE1-3b-tb',bai:3,y:'b',tk:true,q:'Câu b viết vào vở thế nào thì được <b>đủ điểm</b>?',opts:[
+   {t:`Số học sinh thích cầu lông là: 1600 · 25% = 1600 · ${deFr(25,100)} = 400 (học sinh). Vậy có 400 học sinh thích cầu lông.`,ok:1},
+   {t:'1600 · 25% = 400',err:'P'},{t:'Số học sinh thích cầu lông là: 1600 · 25 = 40000 (học sinh).',err:'K'},{t:'Có 400 học sinh thích cầu lông.',err:'P'}],
+   hint:'Bài tự luận cần: câu mở đầu, phép tính, đơn vị, câu kết luận.',sol:'Đủ điểm phải có: câu mở đầu → phép tính có đổi % → đơn vị trong ngoặc → câu "Vậy …".'},
+  {k:'geo',id:'GB-a',bai:4,y:'a'},{k:'geo',id:'GB-minh',bai:4,y:'a'},{k:'geo',id:'GB-lan',bai:4,y:'a'},
+  {k:'geo',id:'GB-b1',bai:4,y:'b'},{k:'geo',id:'GB-b2',bai:4,y:'b'},
+  {k:'geo',id:'GB-c1',bai:4,y:'c'},{k:'geo',id:'GB-c2',bai:4,y:'c'},
+  {k:'num',id:'DE1-6',bai:6,y:'',q:'Tìm x biết |x + 1| + |x + 2| + |x + 3| = 4x.',ans:'6',
+   hint:'Vế trái là tổng các giá trị tuyệt đối: nó luôn mang dấu gì? Từ đó suy ra x.',sol:'Vế trái ≥ 0 nên 4x ≥ 0, tức x ≥ 0. Khi đó x + 1, x + 2, x + 3 đều dương: (x + 1) + (x + 2) + (x + 3) = 4x ⇒ 3x + 6 = 4x ⇒ x = 6 (thoả mãn).',
+   steps:[{q:'Vế trái |x + 1| + |x + 2| + |x + 3| luôn ≥ 0, nên 4x ≥ 0. Vậy x ≥ ?',ans:'0'},
+    {k:'mcq',q:'Với x ≥ 0, bỏ dấu giá trị tuyệt đối thì phương trình trở thành:',opts:[{t:'3x + 6 = 4x',ok:1},{t:'3x − 6 = 4x',err:'K'},{t:'−3x − 6 = 4x',err:'K'},{t:'x + 6 = 4x',err:'K'}],hint:'Với x ≥ 0 thì x + 1, x + 2, x + 3 đều dương.',sol:'(x + 1) + (x + 2) + (x + 3) = 3x + 6.'},
+    {q:'3x + 6 = 4x. Vậy x = ?',ans:'6'}]},
+ ]},
+}}
+const deBaiTitle={1:'Thực hiện phép tính',2:'Tìm x',3:'Thống kê',4:'Hình học',5:'Bài 5',6:'Nâng cao'};
+
+function deState(n){S.de=S.de||{};return S.de[n]||(S.de[n]={pos:0,res:{},queue:null,started:Date.now(),finished:null})}
+function deMenu(){setProg(null);CURDIAG=false;CURPRAC=false;ev('view',{s:'de_menu'});
+ const rows=[];for(let n=1;n<=DE_N;n++){const set=deSetsGet()[n];const D=(S.de||{})[n];
+  if(!set){rows.push(`<div class="tile" style="opacity:.55"><b>Đề ${n}</b><br><span class="small mut">Sắp có</span></div>`);continue}
+  const N=set.items.length,res=D?D.res:{},done=Object.keys(res).length,okf=Object.values(res).filter(r=>r.first).length;
+  rows.push(`<button class="tile opt" data-de="${n}" style="text-align:left"><b>Đề ${n}</b><br><span class="small">${D&&D.finished?`Đã xong · đúng ngay ${okf}/${N}`:done?`Đang làm ${done}/${N} ý`:`${N} ý · chưa làm`}</span></button>`)}
+ app.innerHTML=`<h1>Làm đề ôn thi học kỳ I</h1><div class="card"><p>15 đề trong đề cương của lớp. Mỗi ý làm trên web như bài kiểm tra: gõ số, tìm x từng bước, lập bảng, chọn lập luận hình.</p><p class="small mut">Bài tính và bài nâng cao: em làm thẳng ra đáp án. Chưa đúng ngay thì máy dẫn em làm từng bước. Hình: em vẽ hình ra vở trước rồi hãy làm.</p><div class="dash" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px">${rows.join('')}</div></div><button class="btn" id="h">Về trang chính</button>`;
+ $('h').onclick=home;app.querySelectorAll('[data-de]').forEach(b=>b.onclick=()=>deOpen(+b.dataset.de))}
+function deOpen(n){const D=deState(n),set=deSetsGet()[n],N=set.items.length;
+ if(D.finished&&!D.queue)return deResult(n);
+ ev('de_start',{de:n,pos:D.pos,queue:D.queue?D.queue.length:0});deStep(n)}
+function deStep(n){const set=deSetsGet()[n],D=deState(n),items=set.items;
+ let it;if(D.queue){if(!D.queue.length){D.queue=null;save();return deResult(n)}it=items.find(x=>x.id===D.queue[0])}
+ else{if(D.pos>=items.length){if(!D.finished){D.finished=Date.now();save();ev('de_done',{de:n});award(2,'Xong '+set.title)}return deResult(n)}it=items[D.pos]}
+ const k=D.queue?`làm lại ${items.length-D.queue.length+1}`:`${D.pos+1}/${items.length}`;
+ const title=`${set.title} · Bài ${it.bai}${it.y?' '+it.y:''} · ${deBaiTitle[it.bai]||''} · ${k}`;
+ setProg(D.queue?null:D.pos/items.length);
+ deRun(it,title,r=>{D.res[it.id]=Object.assign({t:Date.now(),retry:!!D.queue},r);if(D.queue)D.queue.shift();else D.pos++;save();deStep(n)})}
+function deNumItem(x,id){const it={d:'DE',id,q:x.q,ctx:x.ctx,ans:Array.isArray(x.ans)?deP(x.ans[0]):deP(x.ans),hint:x.hint||'Đọc lại đề, làm cẩn thận từng phép tính.',sol:x.sol||('Đáp án: '+x.ans),errs:(x.errs||[]).map(e=>[deP(e[0]),e[1],e[2]])};
+ if(Array.isArray(x.ans))it.sols=x.ans.map(deP);if(x.tk)it.ctx=DE_TK1_INTRO+pieSVG(DE_TK1,DE_TK1_V,-1);return it}
+function deMcqItem(x,id){const it={d:'DE',id,kind:'mcq',q:x.q,opts:x.opts,hint:x.hint||'Đọc lại đề.',sol:x.sol||'',reveal:true,ctx:x.ctx||''};if(x.tk)it.ctx=DE_TK1_INTRO+pieSVG(DE_TK1,DE_TK1_V,-1);return it}
+function deRun(it,title,cb){const opts={title,mode:'de'};
+ if(it.k==='num')return askNum(deNumItem(it,it.id),Object.assign(opts,{done:r=>{if(r.first||!it.steps)return cb(r);deSteps(it,title,0,[],()=>cb(Object.assign({},r,{steps:true})))}}));
+ if(it.k==='mcq')return askOther(deMcqItem(it,it.id),Object.assign(opts,{done:cb}));
+ if(it.k==='eq'){deFix(it);return askSolve({d:'EQ',id:it.id,kind:'solve',L:it.L.slice(),R:it.R.slice(),ans:it.ans},Object.assign(opts,{done:r=>{deFix(null);cb(r)}}))}
+ if(it.k==='table')return askOther({d:'DE',id:it.id,kind:'table',ctx:DE_TK1_INTRO+pieSVG(DE_TK1,DE_TK1_V,-1),q:it.q,heads:shuffle([DE_TK1.h,'Tỉ lệ (%)','Số học sinh']),head:DE_TK1.h,cats:DE_TK1.c,vals:DE_TK1_V,
+  hint:'Dòng 1 ghi tên tiêu chí và tên các nhóm. Dòng 2 ghi "Tỉ lệ (%)" và số liệu.',sol:`<table><tr><th>${DE_TK1.h}</th>${DE_TK1.c.map(c=>`<th>${c}</th>`).join('')}</tr><tr><td>Tỉ lệ (%)</td>${DE_TK1_V.map(v=>`<td>${ds(v)}</td>`).join('')}</tr></table>`},Object.assign(opts,{done:cb}));
+ if(it.k==='geo')return askOther(geoById(it.id),Object.assign(opts,{done:cb}))}
+// Dẫn từng bước sau khi em chưa đúng ngay
+function deSteps(it,title,i,acc,fin){if(i>=it.steps.length)return fin(acc);const s=it.steps[i],sid=`${it.id}-b${i+1}`,t=`${title} · làm từng bước ${i+1}/${it.steps.length}`;
+ const next=r=>{acc.push(r);deSteps(it,title,i+1,acc,fin)};const ctx=`<b>Đề:</b> ${it.q}`;
+ if(s.k==='mcq')return askOther(deMcqItem(Object.assign({ctx},s),sid),{title:t,mode:'de',done:next});
+ askNum(deNumItem({ctx,q:s.q,ans:s.ans,hint:s.hint||'Làm lại phép tính của bước này.',sol:s.sol||('Kết quả bước này: '+s.ans)},sid),{title:t,mode:'de',done:next})}
+// Giữ đúng cách viết số của đề ở dòng phương trình (máy tự rút gọn 2,5 thành 5/2)
+let DE_FIX=null,DE_OBS=null;
+function deFix(it){DE_FIX=it&&it.rshow?it:null;if(DE_OBS){DE_OBS.disconnect();DE_OBS=null}if(!DE_FIX)return;
+ const patch=()=>{const d=app.querySelector('.eqs div');if(d&&!d.dataset.fx){const want=' = '+DE_FIX.rshow;const i=d.innerHTML.lastIndexOf(' = ');if(i>0){d.innerHTML=d.innerHTML.slice(0,i)+want;d.dataset.fx='1'}}};
+ DE_OBS=new MutationObserver(patch);DE_OBS.observe(app,{childList:true,subtree:true});patch()}
+// Nhãn dễ hiểu cho từng ý ở màn kết quả (không hiện mã nội bộ)
+function deLabel(it){const cut=h=>{const t=String(h).replace(/<svg[\s\S]*?<\/svg>/g,'');return t.length>220?t.slice(0,220)+'…':t};
+ if(it.k==='eq')return `Tìm x: ${showL(it.L)} = ${it.rshow||showV(it.R)}`;
+ if(it.k==='table')return 'Lập bảng thống kê';
+ if(it.k==='geo'){const g=geoById(it.id);return 'Hình: '+(g?cut(g.q):it.id)}
+ if(it.id.endsWith('-tb'))return 'Trình bày câu b cho đủ điểm';
+ return String(it.q).replace(/^[a-d]\)\s*/,'')}
+function deResult(n){setProg(null);CURPRAC=false;const set=deSetsGet()[n],D=deState(n),items=set.items;ev('view',{s:'de_result',de:n});
+ const st=r=>!r?'<span class="mut">chưa làm</span>':r.first?'<span class="ok">Đúng ngay</span>':r.steps?'<span class="no">Phải làm từng bước</span>':r.ok?'<span>Đúng sau gợi ý</span>':'<span class="no">Chưa đúng</span>';
+ const byBai={};items.forEach(it=>{(byBai[it.bai]=byBai[it.bai]||[]).push(it)});
+ const wrong=items.filter(it=>{const r=D.res[it.id];return !r||!r.first}).map(it=>it.id);
+ const okf=items.filter(it=>(D.res[it.id]||{}).first).length;
+ app.innerHTML=`<h1>${set.title} · kết quả</h1><div class="card"><p><b>Đúng ngay ${okf}/${items.length} ý.</b> ${wrong.length?`Còn ${wrong.length} ý nên làm lại.`:'Em làm đúng ngay tất cả!'}</p>
+ ${Object.entries(byBai).map(([b,its])=>`<p style="margin:12px 0 4px"><b>Bài ${b} · ${deBaiTitle[b]||''}</b></p><table class="log">${its.map(it=>`<tr><td>${it.y?it.y+')':''} ${deLabel(it)}</td><td>${st(D.res[it.id])}</td></tr>`).join('')}</table>`).join('')}</div>
+ <div class="row">${wrong.length?'<button class="btn pri" id="redo">Làm lại các ý chưa đúng ngay</button>':''}<button class="btn" id="m">Chọn đề khác</button><button class="btn" id="h">Về trang chính</button></div>`;
+ $('h').onclick=home;$('m').onclick=deMenu;const r=$('redo');if(r)r.onclick=()=>{D.queue=wrong.slice();save();ev('de_redo',{de:n,n:wrong.length});deStep(n)}}

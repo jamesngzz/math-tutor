@@ -25,6 +25,7 @@ const PART: Record<string, string> = {
   TK: 'Thống kê',
   HINH: 'Hình: câu lẻ',
   GUIDE: 'Hình: bài dẫn',
+  DE: 'Làm đề (tính, thống kê, nâng cao)',
 };
 export const partOf = (d: unknown) => (typeof d === 'string' && PART[d] ? d : 'KC');
 export const PART_NAME: Record<string, string> = { KC: 'Kiến thức tính', ...PART };
@@ -229,7 +230,7 @@ export function computeTracking(events: RawEvent[]) {
       if (e.p.ok === true) r.firstTryOk++;
     }
     r.ms += num(e.p.ms);
-    if (e.p.m === 'prac') r.prac++;
+    if (e.p.m === 'prac' || e.p.m === 'de') r.prac++;
     else r.diag++;
     if (Array.isArray(e.p.e))
       for (const c of e.p.e) {
@@ -239,7 +240,7 @@ export function computeTracking(events: RawEvent[]) {
       }
     partMap.set(part, r);
   }
-  const order = ['KC', 'EQ', 'TK', 'HINH', 'GUIDE'];
+  const order = ['KC', 'EQ', 'TK', 'HINH', 'GUIDE', 'DE'];
   const byPart = [...partMap.values()].sort((a, b) => order.indexOf(a.part) - order.indexOf(b.part));
 
   // Trò chơi

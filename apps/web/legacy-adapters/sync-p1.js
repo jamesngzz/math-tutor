@@ -19,9 +19,9 @@ function mergeLogs(logs){if(!Array.isArray(logs)||!logs.length)return false;cons
 const progOf=x=>({got:(x.game&&x.game.got)||0,coll:(x.game&&x.game.coll&&x.game.coll.length)||0,done:x.diag&&x.diag.done?1:0,u:(x.diag&&x.diag.u)||0,nlogs:x.logs?x.logs.length:(x.nlogs||0)});
 const progBetter=(a,b)=>Object.keys(a).every(k=>a[k]>=b[k])&&Object.keys(a).some(k=>a[k]>b[k]);
 // Nhận bản trạng thái của máy chủ (mới hơn bản trên máy này)
-function adopt(st,rev,logs){Object.assign(S,{name:st.name||S.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[],guide:st.guide||null});
+function adopt(st,rev,logs){Object.assign(S,{name:st.name||S.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[],guide:st.guide||null,de:st.de||S.de||null});
  mergeLogs(logs);S.srev=rev;save();DIRTY=false}
-const snapshot=()=>({v:S.v,app:APPV,name:S.name,mast:S.mast,diag:S.diag,flags:S.flags,game:S.game,hw:S.hw,gdone:S.gdone,guide:S.guide||null,nlogs:S.logs.length,at:Date.now()});
+const snapshot=()=>({v:S.v,app:APPV,name:S.name,mast:S.mast,diag:S.diag,flags:S.flags,game:S.game,hw:S.hw,gdone:S.gdone,guide:S.guide||null,de:S.de||null,nlogs:S.logs.length,at:Date.now()});
 async function flush(final){if(!SYNC.on()||SYNC.busy||!SYNC.auth)return;SYNC.busy=true;
  try{while(S.outbox&&S.outbox.length){const n=final?30:200;const batch=S.outbox.slice(0,n);await api('POST','/api/events',{events:batch},final);S.outbox.splice(0,batch.length);save();if(final)break}
   if(DIRTY&&!final&&SYNC.ready){DIRTY=false;
@@ -29,6 +29,11 @@ async function flush(final){if(!SYNC.on()||SYNC.busy||!SYNC.auth)return;SYNC.bus
    catch(e){if(e.status===409&&e.body&&e.body.state){adopt(e.body.state,e.body.rev,null);ev('sync_conflict',{rev:e.body.rev});toast('Tiến độ vừa được cập nhật từ máy khác');if(!CURDIAG&&!CURPRAC)home()}else{DIRTY=true;throw e}}}
   SYNC.last=Date.now();SYNC.err=null;SYNC.fails=0}
  catch(e){SYNC.err=String(e.message||e);SYNC.fails++}finally{SYNC.busy=false;syncDot()}}
+// Đóng tab / chuyển tab: gửi ngay (keepalive), không phụ thuộc lần gửi định kỳ đang chạy dở.
+// Gửi trùng sự kiện không sao (máy chủ bỏ qua theo cid); hàng chờ giữ nguyên, lần sau gửi lại cho chắc.
+function flushFinal(){if(!SYNC.on()||!SYNC.auth)return;const H={'Content-Type':'application/json','x-app-version':APPV};
+ if(DIRTY&&SYNC.ready){const body=JSON.stringify({state:snapshot(),baseRev:S.srev||0});if(body.length<50000){try{fetch('/api/state',{method:'PUT',keepalive:true,credentials:'same-origin',headers:H,body})}catch(e){}}}
+ const ob=(S.outbox||[]).slice(0,30);if(ob.length){try{fetch('/api/events',{method:'POST',keepalive:true,credentials:'same-origin',headers:H,body:JSON.stringify({events:ob})})}catch(e){}}}
 function syncDot(){const d=document.getElementById('sdot');if(!d)return;if(!SYNC.on()){d.className='sdot off';d.title='Chỉ lưu trên máy này';return}
  const q=(S.outbox||[]).length;d.className='sdot '+(SYNC.err?'err':q?'wait':'ok');d.title=SYNC.err?(SYNC.auth?'Chưa gửi được, sẽ thử lại':SYNC.err):q?`Đang chờ gửi ${q} mục`:'Đã lưu lên máy chủ'}
 // Mở trang: máy chủ có bản mới hơn (máy mới, hoặc em vừa làm ở máy khác) thì tải về, kể cả lịch sử từng câu.
@@ -58,12 +63,12 @@ function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=
  setInterval(()=>{if(!idle&&!document.hidden&&Date.now()-last>60000){idle=true;ev('idle_start',{after:60000})}},5000);
  // tín hiệu "đang học": 30 giây/lần khi tab đang mở và em không ngồi im → đo thời gian học tích cực chính xác
  setInterval(()=>{if(SYNC.on()&&!idle&&!document.hidden)ev('hb',{})},30000);
- let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();ev('vis',{s:'hidden'});flush(true)}else{ev('vis',{s:'visible',away:hidAt?Date.now()-hidAt:0})}});
- window.addEventListener('pagehide',()=>{ev('close',{});flush(true)});
+ let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();ev('vis',{s:'hidden'});flushFinal()}else{ev('vis',{s:'visible',away:hidAt?Date.now()-hidAt:0})}});
+ window.addEventListener('pagehide',()=>{ev('close',{});flushFinal()});
  window.addEventListener('online',()=>{SYNC.fails=0;flush()});
  // gửi đều: 15 giây một lần; lỗi thì thử lại thưa dần
  setInterval(()=>{if(SYNC.fails<3||Date.now()%(60000)<15000)flush()},15000);
  setInterval(()=>{if(!document.hidden)pullGrants()},60000);save()}
 // Đăng xuất: gửi nốt hàng chờ, xoá phiên trên máy chủ, về màn đăng nhập. Phần chưa gửi kịp vẫn nằm trong máy, lần sau gửi tiếp.
-async function logoutNow(){const b=document.getElementById('logout');if(b)b.disabled=true;ev('logout',{});try{await flush(true)}catch(e){}
+async function logoutNow(){const b=document.getElementById('logout');if(b)b.disabled=true;ev('logout',{});try{if(SYNC.busy)await new Promise(r=>setTimeout(r,1500));await flush()}catch(e){}
  try{await fetch('/api/logout',{method:'POST',credentials:'same-origin'})}catch(e){}location.replace('/')}

@@ -26,7 +26,7 @@ for (const [tag, file] of [
 ]) {
   html = mustReplace(html, `/*${tag}*/`, src(file), tag);
 }
-html = mustReplace(html, '/*SYNCBLOCK*/', adapter('sync-p1.js'), 'SYNCBLOCK');
+html = mustReplace(html, '/*SYNCBLOCK*/', adapter('sync-p1.js') + '\n' + adapter('de.js'), 'SYNCBLOCK');
 html = mustReplace(
   html,
   "const KEY=DEMO?'toan7-hk1-demo':'toan7-hk1-v2';",
@@ -45,6 +45,19 @@ html = mustReplace(
   '<span class="sdot off" id="sdot" title="Chỉ lưu trên máy này"></span></div>',
   '<span class="sdot off" id="sdot" title="Chỉ lưu trên máy này"></span><button id="logout" type="button" style="font:inherit;font-size:13px;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.6);border-radius:8px;padding:3px 10px;cursor:pointer">Đăng xuất</button></div>',
   'header sdot',
+);
+// Làm đề (đề cương 15 đề): nút ở trang chính, xử lý ở legacy-adapters/de.js
+html = mustReplace(
+  html,
+  '<button class="btn" id="send">Gửi kết quả cho chị</button>',
+  '<button class="btn gold" id="lamde">Làm đề ôn thi</button><button class="btn" id="send">Gửi kết quả cho chị</button>',
+  'nút Gửi kết quả',
+);
+html = mustReplace(
+  html,
+  "$('send').onclick=sendView;",
+  "$('send').onclick=sendView;$('lamde').onclick=deMenu;",
+  'gắn nút Gửi kết quả',
 );
 // Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
 html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
