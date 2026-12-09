@@ -16,6 +16,7 @@ export const GET = route(async (req: NextRequest) => {
     c
       .from('events')
       .select('student_id, kind, ts_client, ts_server, payload')
+      .not('kind', 'in', '(hb,click,screen)')
       .order('ts_server', { ascending: false })
       .limit(80),
   ]);

@@ -127,3 +127,24 @@ test('chị thưởng lượt quay; em đổi máy rồi quay lại máy cũ kh�
   await ctxA.close();
   await ctxB.close();
 });
+
+test('trang theo dõi: chị thấy thời gian, lần mở web, diễn biến từng lần', async ({ browser }) => {
+  const ctx = await browser.newContext();
+  const em = await ctx.newPage();
+  await em.goto('/s/test-token-local-0001');
+  await expect(em.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
+  await ctx.close();
+
+  const chi = await browser.newPage();
+  await loginChi(chi);
+  await chi.getByRole('link', { name: 'Theo dõi chi tiết →' }).click();
+  await expect(chi).toHaveURL(/\/chi\/theo-doi/);
+  await expect(chi.locator('.kpi')).toContainText('Số ngày có học');
+  await chi.locator('#em').selectOption({ label: 'TEST' });
+  const row = chi.locator('tr.ses').first();
+  await expect(row).toBeVisible();
+  await row.click();
+  await expect(chi.locator('.tlist')).toContainText('mở web');
+  const [dl] = await Promise.all([chi.waitForEvent('download'), chi.locator('#csv').click()]);
+  expect(dl.suggestedFilename()).toBe('TEST-su-kien.csv');
+});

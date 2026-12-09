@@ -58,4 +58,5 @@ const write = (name, s) =>
   );
 write('student-html.ts', html);
 write('chi-html.ts', adapter('chi.html'));
+write('theo-doi-html.ts', adapter('theo-doi.html'));
 console.log(`build-legacy: student ${(html.length / 1024).toFixed(0)} KB → apps/web/generated/`);

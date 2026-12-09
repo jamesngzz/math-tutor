@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Theo dõi học sinh · Toán 7</title>
+<style>
+:root{--bg:#eef3ee;--card:#fff;--ink:#14261d;--mut:#5d6d66;--line:#d6e1d9;--g:#13753f;--gold:#f2a900;--bad:#d64533;--ok:#1f9d55;--grid:#e6ece8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(90deg,#0b2617,#124d2c);color:#fff;padding:12px 24px;display:flex;align-items:center;gap:16px;border-bottom:3px solid var(--gold)}header b{font-size:18px}header a{color:#fff;opacity:.9}header .sp{margin-left:auto;font-size:13px;opacity:.9}
+main{max-width:1360px;margin:0 auto;padding:18px 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px;box-shadow:0 4px 14px rgba(20,60,35,.05)}
+h2{font-size:16px;margin:0 0 4px}.sub{color:var(--mut);font-size:13px;margin:0 0 10px}.mut{color:var(--mut)}.small{font-size:13px}
+.ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}select,.btn{font:inherit;padding:7px 12px;border:1.5px solid var(--line);border-radius:9px;background:#fff}.btn{font-weight:600;cursor:pointer}.btn.pri{background:var(--g);color:#fff;border-color:var(--g)}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.kpi div{background:#f4f8f5;border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:600;background:#fff;position:sticky;top:0}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{max-height:420px;overflow:auto}tr.ses{cursor:pointer}tr.ses:hover{background:#f4f8f5}tr.tl td{background:#fafcfa}
+.tlist div{padding:3px 0;border-bottom:1px dashed var(--line)}.tlist .t{color:var(--mut);display:inline-block;width:62px;font-variant-numeric:tabular-nums}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--bad);font-weight:600}
+#tip{position:fixed;pointer-events:none;background:#14261d;color:#fff;font-size:12px;line-height:1.45;padding:6px 9px;border-radius:8px;opacity:0;transition:opacity .08s;z-index:9;max-width:260px}
+svg text{font:11px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--mut)}
+.heat{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:2px}.heat div{height:34px;border-radius:4px}.heatx{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));font-size:11px;color:var(--mut);text-align:center;margin-top:3px}
+.chips span{display:inline-block;background:#f4f8f5;border-radius:20px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px}
+.err{color:var(--bad)}
+@media(max-width:1000px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><b>Theo dõi học sinh · Toán 7</b><a href="/chi">← Chị xem</a><span class="sp" id="who"></span></header>
+<main id="app"><div class="card">Đang tải…</div></main>
+<div id="tip" role="tooltip"></div>
+<script>
+{
+const CONFIG=/*CHI_CONFIG*/{SUPA_URL:'',SUPA_KEY:''};
+const $=id=>document.getElementById(id),app=$('app');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Dùng chung phiên đăng nhập với trang /chi (localStorage 'chi-auth')
+let A=null;try{A=JSON.parse(localStorage.getItem('chi-auth')||'null')}catch(e){}
+const saveA=()=>{try{localStorage.setItem('chi-auth',JSON.stringify(A))}catch(e){}};
+async function refresh(){const r=await fetch(CONFIG.SUPA_URL.replace(/\/$/,'')+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{'Content-Type':'application/json',apikey:CONFIG.SUPA_KEY},body:JSON.stringify({refresh_token:A.rt})});const j=await r.json();if(!r.ok)throw new Error('401');A={at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000,email:A.email};saveA()}
+async function tok(){if(!A)throw new Error('401');if(Date.now()>A.exp-60000)await refresh();return A.at}
+async function q(path){const r=await fetch('/api/chi/'+path,{headers:{Authorization:'Bearer '+await tok()}});const x=await r.text();if(r.status===401||r.status===403)throw new Error('401');if(!r.ok){let m=x.slice(0,200);try{m=JSON.parse(x).error.message}catch(e){}throw new Error(m)}return JSON.parse(x)}
+const VN=t=>new Date(t+7*3600e3);
+const fdt=t=>{const d=VN(t);return `${String(d.getUTCDate()).padStart(2,'0')}/${String(d.getUTCMonth()+1).padStart(2,'0')} ${String(d.getUTCHours()).padStart(2,'0')}:${String(d.getUTCMinutes()).padStart(2,'0')}`};
+const fhm=t=>{const d=VN(t);return `${String(d.getUTCHours()).padStart(2,'0')}:${String(d.getUTCMinutes()).padStart(2,'0')}:${String(d.getUTCSeconds()).padStart(2,'0')}`};
+const fday=s=>{const [y,m,d]=s.split('-');return `${d}/${m}`};
+const mins=ms=>Math.round(ms/60000);
+const dur=ms=>{const m=Math.round(ms/60000);return m<60?m+' phút':Math.floor(m/60)+' giờ '+(m%60)+' phút'};
+const pct=(a,b)=>b?Math.round(100*a/b)+'%':'–';
+const ERR={K:'Thiếu/sai kiến thức',HALF:'Nghĩ căn là chia đôi',T0:'Lũy thừa bậc 0',H1:'Hiểu 3x² thành (3x)²',H2:'Lấy căn trước khi chia hệ số',ORD:'Sai thứ tự bước',C:'Chọn sai bước',SIGN:'Chuyển vế không đổi dấu',DIV:'Nhân thay vì chia',PM:'Thiếu nghiệm âm (±)',SQRT:'Lấy căn sai',X:'Chưa rõ lí do',P:'Trình bày thiếu',A:'Ẩu, tính sai',L:'Hình: chọn hướng/suy ra sai',V:'Hình: lập luận vòng',S:'Hình: không rõ lấy từ đâu',H:'Bấm gợi ý','?':'Em không hiểu'};
+const KN={open:'mở web',close:'đóng web',vis:'',idle_start:'ngồi im quá 60 giây',idle_end:'hoạt động lại',log:'trả lời',pause:'tạm dừng',resume:'làm tiếp',spin:'quay thẻ',pick:'chọn cầu thủ',skip:'bỏ qua lượt',place:'xếp đội hình',award:'nhận lượt quay',gift:'chọn quà',wish:'ghi mong muốn quà',homework:'được giao bài',hw_done:'xong bài về nhà',diag_start:'vào bài kiểm tra',diag_done:'xong bài kiểm tra',prac_start:'tự luyện',guide_start:'bài dẫn hình',mastered:'thạo một phần',leave_nudge:'định rời bài',leave_nudge_stay:'ở lại làm tiếp',view:'mở màn',copy:'copy kết quả',start:'bắt đầu',intro_done:'xem xong giới thiệu',restore:'lấy lại tiến độ từ máy chủ',logout:'đăng xuất',sync_conflict:'nhận tiến độ mới từ máy khác'};
+const evText=e=>{const p=e.p||{};
+ if(e.kind==='log')return `${esc(p.d)} · ${esc(p.id)} · <b>${esc(String(p.a??'').slice(0,40))}</b> · ${p.ok?'<span class="ok">đúng</span>':'<span class="no">sai</span>'}${p.e&&p.e.length&&!p.ok?' ('+esc(p.e.join(','))+')':''} · ${Math.round((p.ms||0)/1000)} giây${p.lv?' · gợi ý '+p.lv:''}`;
+ if(e.kind==='vis')return p.s==='visible'?`quay lại tab sau ${Math.round((p.away||0)/1000)} giây`:'rời tab';
+ if(e.kind==='idle_end')return `hoạt động lại (đã ngồi im ${Math.round((p.ms||0)/1000)} giây)`;
+ if(e.kind==='award')return `+${p.n} lượt quay · ${esc(p.why)}`;
+ if(e.kind==='resume')return `làm tiếp (nghỉ ${Math.round((p.ms||0)/1000)} giây)`;
+ if(e.kind==='view')return 'mở màn '+esc(p.s);
+ if(e.kind==='prac_start')return 'tự luyện '+esc(p.set);
+ if(e.kind==='guide_start')return 'bài dẫn '+esc(p.pid);
+ if(e.kind==='wish')return 'ghi mong muốn quà: '+esc(p.text||'(trống)');
+ if(e.kind==='pick'||e.kind==='gift')return (KN[e.kind])+': '+esc(p.name||'');
+ if(e.kind==='mastered')return 'thạo '+esc(p.id||'');
+ return KN[e.kind]??esc(e.kind)};
+const device=d=>{if(!d)return '';const ua=d.ua||'';const os=/iPhone|iPad/.test(ua)?'iPhone/iPad':/Android/.test(ua)?'Android':/Mac OS X/.test(ua)?'Mac':/Windows/.test(ua)?'Windows':'';const br=/Edg\//.test(ua)?'Edge':/Chrome\//.test(ua)?'Chrome':/Firefox\//.test(ua)?'Firefox':/Safari\//.test(ua)?'Safari':'';return [os,br,d.w?d.w+'px':''].filter(Boolean).join(' · ')};
+const uaShort=ua=>device({ua:ua||''})||'–';
+
+// --- tooltip dùng chung
+const tip=$('tip');
+function bindTips(root){root.querySelectorAll('[data-tip]').forEach(el=>{el.addEventListener('mousemove',ev=>{tip.innerHTML=el.dataset.tip;tip.style.opacity=1;const x=Math.min(ev.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(ev.clientY+14)+'px'});el.addEventListener('mouseleave',()=>tip.style.opacity=0)})}
+
+// --- biểu đồ cột: phút học tích cực theo ngày (1 dãy số, không cần chú thích màu)
+function dayChart(rows){if(!rows.length)return '<p class="small mut">Chưa có dữ liệu.</p>';
+ const W=760,H=220,P={l:34,r:8,t:10,b:28},iw=W-P.l-P.r,ih=H-P.t-P.b;const vals=rows.map(r=>mins(r.activeMs));const mx=Math.max(10,...vals);const step=mx<=30?10:mx<=60?15:mx<=120?30:60;const top=Math.ceil(mx/step)*step;
+ const bw=Math.min(36,iw/rows.length-6),gap=iw/rows.length;let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Phút học tích cực theo ngày">`;
+ for(let v=0;v<=top;v+=step){const y=P.t+ih-ih*v/top;s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y}" y2="${y}" stroke="var(--grid)" stroke-width="1"/><text x="${P.l-6}" y="${y+4}" text-anchor="end">${v}</text>`}
+ const every=Math.ceil(rows.length/14);
+ rows.forEach((r,i)=>{const v=vals[i],h=ih*v/top,x=P.l+gap*i+(gap-bw)/2,y=P.t+ih-h,rr=Math.min(4,h/2,bw/2);
+  const d=h>0?`M${x},${P.t+ih} V${y+rr} Q${x},${y} ${x+rr},${y} H${x+bw-rr} Q${x+bw},${y} ${x+bw},${y+rr} V${P.t+ih} Z`:'';
+  const t=`<b>${fday(r.day)}</b><br>Học tích cực: ${v} phút (mở web ${mins(r.wallMs)} phút)<br>${r.answers} lần bấm Kiểm tra, đúng ${pct(r.correct,r.answers)}<br>${r.sessions} lần mở web · ${fhm(r.firstAt).slice(0,5)}–${fhm(r.lastAt).slice(0,5)}${r.spins?'<br>+'+r.spins+' lượt quay':''}`;
+  s+=`<g data-tip="${esc(t)}"><rect x="${P.l+gap*i}" y="${P.t}" width="${gap}" height="${ih}" fill="transparent"/>${d?`<path d="${d}" fill="var(--g)"/>`:''}</g>`;
+  if(i%every===0)s+=`<text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${fday(r.day)}</text>`});
+ return s+`<text x="${P.l}" y="${P.t-1}" style="display:none">phút</text></svg>`}
+
+// --- dải 24 giờ: màu đậm dần theo số phút học (một sắc xanh, nhạt → đậm)
+function hourStrip(h){const mx=Math.max(1,...h);const mix=a=>{const c1=[238,247,241],c2=[19,117,63];return `rgb(${c1.map((v,i)=>Math.round(v+(c2[i]-v)*a)).join(',')})`};
+ return `<div class="heat">${h.map((ms,i)=>`<div data-tip="${esc(`<b>${i}:00–${i+1}:00</b><br>${mins(ms)} phút học tích cực`)}" style="background:${ms?mix(.15+.85*ms/mx):'#f4f8f5'}"></div>`).join('')}</div><div class="heatx">${h.map((_,i)=>`<span>${i%3===0?i+'h':''}</span>`).join('')}</div>`}
+
+let ST={students:[],sel:null,days:30,data:null,open:null};
+function login(){app.innerHTML=`<div class="card">Phiên đăng nhập hết hạn hoặc chưa đăng nhập. <a href="/chi">Đăng nhập ở trang Chị xem</a> rồi quay lại đây.</div>`}
+async function boot(){try{const o=await q('overview');ST.students=o.students||[];$('who').textContent=o.teacher||'';const u=new URLSearchParams(location.search).get('em');ST.sel=(ST.students.find(s=>s.code===u)||ST.students[0]||{}).id||null;await load()}catch(e){if(/401/.test(e.message))return login();app.innerHTML=`<div class="card err">Lỗi: ${esc(e.message)}</div>`}}
+async function load(){if(!ST.sel){app.innerHTML='<div class="card">Chưa có học sinh.</div>';return}app.style.opacity=.6;try{ST.data=await q(`students/${ST.sel}/tracking?days=${ST.days}`);draw()}catch(e){if(/401/.test(e.message))return login();app.innerHTML=`<div class="card err">Lỗi: ${esc(e.message)}</div>`}finally{app.style.opacity=1}}
+function draw(){const D=ST.data,T=D.totals,G=D.gameState||{},g=D.game||{};
+ const sel=`<select id="em">${ST.students.map(s=>`<option value="${s.id}"${s.id===ST.sel?' selected':''}>${esc(s.code)}${s.active?'':' (khoá)'}</option>`).join('')}</select>`;
+ const rng=`<select id="rg">${[[7,'7 ngày qua'],[30,'30 ngày qua'],[90,'90 ngày qua'],[0,'Toàn bộ']].map(([v,l])=>`<option value="${v}"${+v===+ST.days?' selected':''}>${l}</option>`).join('')}</select>`;
+ const errs=Object.entries(D.errors||{}).sort((a,b)=>b[1]-a[1]);
+ app.innerHTML=`<div class="card ctl"><b>Học sinh</b> ${sel} ${rng}<button class="btn" id="csv">Tải CSV toàn bộ sự kiện</button><button class="btn" id="rl">Cập nhật</button><span class="small mut">${T.first?'Dữ liệu từ '+fdt(T.first)+' đến '+fdt(T.last):'Chưa có dữ liệu'} · ${T.events} sự kiện</span></div>
+ <div class="card kpi">
+  <div><span>Số ngày có học</span><b>${T.days}</b><span>${T.sessions} lần mở web</span></div>
+  <div><span>Thời gian học tích cực</span><b>${dur(T.activeMs)}</b><span>mở web ${dur(T.wallMs)}</span></div>
+  <div><span>Lần bấm Kiểm tra</span><b>${T.answers}</b><span>đúng ${pct(T.correct,T.answers)}</span></div>
+  <div><span>Click</span><b>${T.clicks}</b><span>${T.pauses} lần tạm dừng</span></div>
+  <div><span>Rời tab</span><b>${T.tabLeaves} lần</b><span>tổng ${dur(T.awayMs)}</span></div>
+  <div><span>Ngồi im > 60 giây</span><b>${T.idles} lần</b><span>tổng ${dur(T.idleMs)}</span></div>
+  <div><span>Lượt quay</span><b>${G.spins??0}</b><span>đã nhận ${G.got??0}, đã dùng ${G.used??0}</span></div>
+  <div><span>Đội hình</span><b>${G.xi??0}/11</b><span>${G.coll??0} cầu thủ đã có</span></div>
+ </div>
+ <div class="two"><div class="card"><h2>Phút học tích cực theo ngày</h2><p class="sub">Di chuột lên cột để xem chi tiết. Học tích cực = tab đang mở và em có thao tác (không tính lúc rời tab, ngồi im).</p>${dayChart(D.byDay)}</div>
+  <div class="card"><h2>Học vào giờ nào trong ngày</h2><p class="sub">Màu càng đậm = càng nhiều phút học (giờ Việt Nam).</p>${hourStrip(D.hours)}
+  <h2 style="margin-top:16px">Mã lỗi</h2><p class="sub">Đếm trên mọi lần bấm Kiểm tra.</p><div class="chips">${errs.map(([k,n])=>`<span><b>${n}</b> · ${esc(k)} ${esc(ERR[k]||'')}</span>`).join('')||'<span class="mut">Chưa có lỗi nào.</span>'}</div></div></div>
+ <div class="card"><h2>Theo phần</h2><p class="sub">Mỗi dòng gồm cả bài kiểm tra và tự luyện.</p><table><tr><th>Phần</th><th class="n">Lần bấm Kiểm tra</th><th class="n">Đúng</th><th class="n">Đúng ngay lần đầu</th><th class="n">TB giây / lần</th><th class="n">Kiểm tra / Tự luyện</th><th>Lỗi hay gặp</th></tr>
+  ${D.byPart.map(p=>`<tr><td>${esc(p.name)}</td><td class="n">${p.answers}</td><td class="n">${pct(p.correct,p.answers)}</td><td class="n">${pct(p.firstTryOk,p.firstTry)}</td><td class="n">${Math.round(p.ms/Math.max(1,p.answers)/1000)}</td><td class="n">${p.diag} / ${p.prac}</td><td>${Object.entries(p.errors).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,n])=>`${esc(k)}×${n}`).join(', ')}</td></tr>`).join('')||'<tr><td colspan="7" class="mut">Chưa có.</td></tr>'}</table></div>
+ <div class="card"><h2>Theo ngày</h2><div class="scroll"><table><tr><th>Ngày</th><th class="n">Lần mở web</th><th>Giờ</th><th class="n">Học tích cực</th><th class="n">Mở web</th><th class="n">Lần bấm Kiểm tra</th><th class="n">Đúng</th><th class="n">Click</th><th class="n">Lượt quay nhận</th></tr>
+  ${D.byDay.slice().reverse().map(r=>`<tr><td>${fday(r.day)}</td><td class="n">${r.sessions}</td><td>${fhm(r.firstAt).slice(0,5)}–${fhm(r.lastAt).slice(0,5)}</td><td class="n">${mins(r.activeMs)} phút</td><td class="n">${mins(r.wallMs)} phút</td><td class="n">${r.answers}</td><td class="n">${pct(r.correct,r.answers)}</td><td class="n">${r.clicks}</td><td class="n">${r.spins}</td></tr>`).join('')}</table></div></div>
+ <div class="card"><h2>Từng lần mở web</h2><p class="sub">Bấm vào một dòng để xem diễn biến từng phút.</p><div class="scroll" style="max-height:620px"><table><tr><th>Bắt đầu</th><th>Kết thúc</th><th class="n">Học tích cực</th><th class="n">Mở web</th><th class="n">Kiểm tra</th><th class="n">Đúng</th><th class="n">Click</th><th class="n">Rời tab</th><th class="n">Ngồi im</th><th>Thiết bị</th></tr>
+  ${D.sessions.map((s,i)=>`<tr class="ses" data-i="${i}"><td>${fdt(s.start)}</td><td>${fhm(s.end).slice(0,5)}</td><td class="n">${mins(s.activeMs)} phút</td><td class="n">${mins(s.wallMs)} phút</td><td class="n">${s.answers}</td><td class="n">${pct(s.correct,s.answers)}</td><td class="n">${s.clicks}</td><td class="n">${Math.round(s.awayMs/1000)} giây</td><td class="n">${Math.round(s.idleMs/1000)} giây</td><td class="small">${esc(device(s.device))}</td></tr>${ST.open===i?`<tr class="tl"><td colspan="10"><div class="tlist">${s.timeline.map(e=>`<div><span class="t">${fhm(e.t)}</span> ${evText(e)}</div>`).join('')}</div></td></tr>`:''}`).join('')}</table></div></div>
+ <div class="two"><div class="card"><h2>Đăng nhập</h2><div class="scroll"><table><tr><th>Lúc</th><th>Cách vào</th><th>Lần cuối hoạt động</th><th>Trình duyệt</th></tr>${(D.logins||[]).map(l=>`<tr><td>${fdt(Date.parse(l.started_at))}</td><td>${l.app_version==='password'?'Mã + mật khẩu':l.app_version==='link'?'Link riêng':'–'}</td><td>${fdt(Date.parse(l.last_seen_at))}</td><td class="small">${esc(uaShort(l.user_agent))}</td></tr>`).join('')||'<tr><td colspan="4" class="mut">Chưa có (hoặc đã đăng xuất / tạo link mới).</td></tr>'}</table></div></div>
+  <div class="card"><h2>Trò chơi</h2><table><tr><td>Lượt quay đã nhận (theo sự kiện)</td><td class="n">${g.awarded}</td></tr><tr><td>Lần quay thẻ</td><td class="n">${g.spins}</td></tr><tr><td>Chọn cầu thủ / bỏ qua</td><td class="n">${g.picks} / ${g.skips}</td></tr><tr><td>Lần xếp đội hình</td><td class="n">${g.places}</td></tr><tr><td>Mong muốn quà hiện tại</td><td>${esc(G.wish||'(trống)')}</td></tr><tr><td>Quà đã chọn</td><td>${esc(G.gift&&G.gift.name||'–')}</td></tr></table></div></div>`;
+ bindTips(app);
+ $('em').onchange=e=>{ST.sel=e.target.value;ST.open=null;const c=(ST.students.find(s=>s.id===ST.sel)||{}).code;history.replaceState(null,'','?em='+encodeURIComponent(c||''));load()};
+ $('rg').onchange=e=>{ST.days=+e.target.value;ST.open=null;load()};
+ $('rl').onclick=load;
+ app.querySelectorAll('tr.ses').forEach(r=>r.onclick=()=>{const i=+r.dataset.i;ST.open=ST.open===i?null:i;draw();const el=app.querySelector('tr.tl');if(el)el.scrollIntoView({block:'nearest'})});
+ $('csv').onclick=async()=>{try{const r=await fetch(`/api/chi/students/${ST.sel}/events.csv`,{headers:{Authorization:'Bearer '+await tok()}});if(!r.ok)throw new Error(r.status);const b=await r.blob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=(ST.students.find(s=>s.id===ST.sel)||{}).code+'-su-kien.csv';a.click()}catch(e){alert('Không tải được: '+e.message)}};
+}
+if(A)boot();else login();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+/**
+ * Tính số liệu theo dõi từ dòng sự kiện thô của một em (bảng events).
+ * Thuần TS, không gọi DB, để test được.
+ *
+ * Thời gian học tích cực của một lần mở web:
+ *  - có sự kiện 'hb' (trang gửi 30 giây/lần khi tab đang mở và em không ngồi im): số hb × 30 giây;
+ *  - dữ liệu cũ chưa có hb: (lúc cuối − lúc đầu) − thời gian rời tab − thời gian ngồi im.
+ */
+
+export type RawEvent = {
+  kind: string;
+  sid: string | null; // client_sid: mỗi lần mở trang một mã
+  t: number; // epoch ms (giờ máy em, nếu lệch quá thì giờ máy chủ)
+  p: Record<string, unknown>;
+};
+
+export const HB_MS = 30_000;
+const VN_OFFSET_MS = 7 * 3600_000;
+
+export const vnDay = (t: number) => new Date(t + VN_OFFSET_MS).toISOString().slice(0, 10);
+export const vnHour = (t: number) => new Date(t + VN_OFFSET_MS).getUTCHours();
+
+const PART: Record<string, string> = {
+  EQ: 'Tìm x từng bước',
+  TK: 'Thống kê',
+  HINH: 'Hình: câu lẻ',
+  GUIDE: 'Hình: bài dẫn',
+};
+export const partOf = (d: unknown) => (typeof d === 'string' && PART[d] ? d : 'KC');
+export const PART_NAME: Record<string, string> = { KC: 'Kiến thức tính', ...PART };
+
+const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : 0);
+
+export type SessionStat = {
+  sid: string;
+  start: number;
+  end: number;
+  wallMs: number;
+  activeMs: number;
+  idleMs: number;
+  awayMs: number;
+  answers: number;
+  correct: number;
+  clicks: number;
+  hb: number;
+  device: { w?: number; h?: number; vw?: number; lang?: string; ua?: string } | null;
+  timeline: { t: number; kind: string; p: Record<string, unknown> }[];
+};
+
+export type Tracking = ReturnType<typeof computeTracking>;
+
+const TIMELINE_SKIP = new Set(['click', 'hb', 'screen']);
+const MAX_TIMELINE = 400;
+
+export function computeTracking(events: RawEvent[]) {
+  const ev = [...events].sort((a, b) => a.t - b.t);
+  const bySid = new Map<string, RawEvent[]>();
+  for (const e of ev) {
+    if (e.kind.startsWith('admin_')) continue;
+    const k = e.sid ?? `no-sid:${vnDay(e.t)}`;
+    if (!bySid.has(k)) bySid.set(k, []);
+    bySid.get(k)!.push(e);
+  }
+
+  const sessions: SessionStat[] = [];
+  for (const [sid, list] of bySid) {
+    const start = list[0]!.t;
+    const end = list[list.length - 1]!.t;
+    let idleMs = 0,
+      awayMs = 0,
+      answers = 0,
+      correct = 0,
+      clicks = 0,
+      hb = 0;
+    let device: SessionStat['device'] = null;
+    const timeline: SessionStat['timeline'] = [];
+    let screensSinceLast = 0;
+    for (const e of list) {
+      if (e.kind === 'idle_end') idleMs += num(e.p.ms);
+      else if (e.kind === 'vis' && e.p.s === 'visible') awayMs += num(e.p.away);
+      else if (e.kind === 'log') {
+        answers++;
+        if (e.p.ok === true) correct++;
+      } else if (e.kind === 'click') clicks++;
+      else if (e.kind === 'hb') hb++;
+      else if (e.kind === 'open' && !device)
+        device = {
+          w: num(e.p.w) || undefined,
+          h: num(e.p.h) || undefined,
+          vw: num(e.p.vw) || undefined,
+          lang: typeof e.p.lang === 'string' ? e.p.lang : undefined,
+          ua: typeof e.p.ua === 'string' ? e.p.ua : undefined,
+        };
+      if (e.kind === 'screen') screensSinceLast++;
+      if (!TIMELINE_SKIP.has(e.kind) && timeline.length < MAX_TIMELINE)
+        timeline.push({ t: e.t, kind: e.kind, p: e.p });
+    }
+    void screensSinceLast;
+    const wallMs = Math.max(0, end - start);
+    const activeMs = hb > 0 ? Math.min(wallMs + HB_MS, hb * HB_MS) : Math.max(0, wallMs - awayMs - idleMs);
+    sessions.push({
+      sid,
+      start,
+      end,
+      wallMs,
+      activeMs,
+      idleMs: Math.min(idleMs, wallMs),
+      awayMs: Math.min(awayMs, wallMs),
+      answers,
+      correct,
+      clicks,
+      hb,
+      device,
+      timeline,
+    });
+  }
+  sessions.sort((a, b) => b.start - a.start);
+
+  // Theo ngày (giờ Việt Nam), gán theo lúc bắt đầu lần mở web
+  const dayMap = new Map<
+    string,
+    {
+      day: string;
+      sessions: number;
+      firstAt: number;
+      lastAt: number;
+      wallMs: number;
+      activeMs: number;
+      answers: number;
+      correct: number;
+      clicks: number;
+      spins: number;
+    }
+  >();
+  for (const s of sessions) {
+    const d = vnDay(s.start);
+    const r = dayMap.get(d) ?? {
+      day: d,
+      sessions: 0,
+      firstAt: s.start,
+      lastAt: s.end,
+      wallMs: 0,
+      activeMs: 0,
+      answers: 0,
+      correct: 0,
+      clicks: 0,
+      spins: 0,
+    };
+    r.sessions++;
+    r.firstAt = Math.min(r.firstAt, s.start);
+    r.lastAt = Math.max(r.lastAt, s.end);
+    r.wallMs += s.wallMs;
+    r.activeMs += s.activeMs;
+    r.answers += s.answers;
+    r.correct += s.correct;
+    r.clicks += s.clicks;
+    dayMap.set(d, r);
+  }
+  for (const e of ev)
+    if (e.kind === 'award') {
+      const r = dayMap.get(vnDay(e.t));
+      if (r) r.spins += num(e.p.n);
+    }
+  const byDay = [...dayMap.values()].sort((a, b) => (a.day < b.day ? -1 : 1));
+
+  // Giờ trong ngày: phút tích cực, phân bổ theo lúc bắt đầu lần mở web
+  const hours = Array.from({ length: 24 }, () => 0);
+  for (const s of sessions) hours[vnHour(s.start)]! += s.activeMs;
+
+  // Theo phần + mã lỗi (mỗi lần bấm Kiểm tra là một dòng 'log')
+  const partMap = new Map<
+    string,
+    {
+      part: string;
+      name: string;
+      answers: number;
+      correct: number;
+      firstTry: number;
+      firstTryOk: number;
+      ms: number;
+      diag: number;
+      prac: number;
+      errors: Record<string, number>;
+    }
+  >();
+  const errors: Record<string, number> = {};
+  for (const e of ev) {
+    if (e.kind !== 'log') continue;
+    const part = partOf(e.p.d);
+    const r = partMap.get(part) ?? {
+      part,
+      name: PART_NAME[part]!,
+      answers: 0,
+      correct: 0,
+      firstTry: 0,
+      firstTryOk: 0,
+      ms: 0,
+      diag: 0,
+      prac: 0,
+      errors: {},
+    };
+    r.answers++;
+    if (e.p.ok === true) r.correct++;
+    if (e.p.f === true) {
+      r.firstTry++;
+      if (e.p.ok === true) r.firstTryOk++;
+    }
+    r.ms += num(e.p.ms);
+    if (e.p.m === 'prac') r.prac++;
+    else r.diag++;
+    if (Array.isArray(e.p.e))
+      for (const c of e.p.e) {
+        const k = String(c);
+        r.errors[k] = (r.errors[k] ?? 0) + 1;
+        errors[k] = (errors[k] ?? 0) + 1;
+      }
+    partMap.set(part, r);
+  }
+  const order = ['KC', 'EQ', 'TK', 'HINH', 'GUIDE'];
+  const byPart = [...partMap.values()].sort((a, b) => order.indexOf(a.part) - order.indexOf(b.part));
+
+  // Trò chơi
+  const game = {
+    awarded: 0,
+    spins: 0,
+    picks: 0,
+    skips: 0,
+    places: 0,
+    wishes: [] as string[],
+    gifts: [] as string[],
+  };
+  for (const e of ev) {
+    if (e.kind === 'award') game.awarded += num(e.p.n);
+    else if (e.kind === 'spin') game.spins++;
+    else if (e.kind === 'pick') game.picks++;
+    else if (e.kind === 'skip') game.skips++;
+    else if (e.kind === 'place') game.places++;
+    else if (e.kind === 'wish' && typeof e.p.text === 'string' && e.p.text) game.wishes.push(e.p.text);
+    else if (e.kind === 'gift' && typeof e.p.name === 'string') game.gifts.push(e.p.name);
+  }
+
+  const sum = <K extends keyof SessionStat>(k: K) => sessions.reduce((a, s) => a + (s[k] as number), 0);
+  const kinds: Record<string, number> = {};
+  for (const e of ev) kinds[e.kind] = (kinds[e.kind] ?? 0) + 1;
+  const totals = {
+    events: ev.length,
+    sessions: sessions.length,
+    days: byDay.length,
+    wallMs: sum('wallMs'),
+    activeMs: sum('activeMs'),
+    idleMs: sum('idleMs'),
+    awayMs: sum('awayMs'),
+    answers: sum('answers'),
+    correct: sum('correct'),
+    clicks: sum('clicks'),
+    tabLeaves: ev.filter((e) => e.kind === 'vis' && e.p.s === 'hidden').length,
+    idles: ev.filter((e) => e.kind === 'idle_start').length,
+    pauses: ev.filter((e) => e.kind === 'pause').length,
+    first: ev[0]?.t ?? null,
+    last: ev[ev.length - 1]?.t ?? null,
+  };
+  return { totals, byDay, hours, byPart, errors, sessions, game, kinds };
+}

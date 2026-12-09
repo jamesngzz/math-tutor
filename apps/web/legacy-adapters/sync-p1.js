@@ -50,6 +50,8 @@ function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=
  // ngồi im quá 60 giây (không chạm chuột, phím) trong lúc làm bài
  let last=Date.now(),idle=false;const act=()=>{if(idle){idle=false;ev('idle_end',{ms:Date.now()-last})}last=Date.now()};['pointerdown','keydown','wheel'].forEach(k=>document.addEventListener(k,act,{passive:true,capture:true}));
  setInterval(()=>{if(!idle&&!document.hidden&&Date.now()-last>60000){idle=true;ev('idle_start',{after:60000})}},5000);
+ // tín hiệu "đang học": 30 giây/lần khi tab đang mở và em không ngồi im → đo thời gian học tích cực chính xác
+ setInterval(()=>{if(SYNC.on()&&!idle&&!document.hidden)ev('hb',{})},30000);
  let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();ev('vis',{s:'hidden'});flush(true)}else{ev('vis',{s:'visible',away:hidAt?Date.now()-hidAt:0})}});
  window.addEventListener('pagehide',()=>{ev('close',{});flush(true)});
  window.addEventListener('online',()=>{SYNC.fails=0;flush()});
