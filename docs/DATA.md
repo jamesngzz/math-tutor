@@ -72,7 +72,7 @@ Cập nhật 09/12/2026. Database: Supabase project `math-tutor` (Postgres 17, S
 | Dung lượng DB | 13 MB (bảng events 576 KB) |
 
 ## 7. Còn thiếu / việc nên làm
-1. **Sao lưu tự động:** gói Free không có backup. Đề xuất: lệnh `supabase db dump` chạy hằng đêm trên máy hoặc GitHub Action (cần cất mật khẩu DB vào GitHub Secrets).
+1. ~~Sao lưu tự động~~: **đã có** (09/12): sao lưu mỗi đêm 23:30 về máy Nam, giữ 30 bản, đã thử khôi phục. Xem `docs/BACKUP.md`.
 2. **Thời hạn lưu (24 tháng) và xoá dữ liệu một em** khi phụ huynh yêu cầu: chưa có script.
 3. **Máy chủ chưa chấm lại** (đúng/sai do trình duyệt em quyết, `graded_by='client'`). Cần engine TypeScript (mốc M1).
 4. **Tên em gõ ở màn chào** có thể là tên thật: nên đổi màn chào thành tự điền mã.
