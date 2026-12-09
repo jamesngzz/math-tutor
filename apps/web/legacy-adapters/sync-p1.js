@@ -15,6 +15,9 @@ async function api(method,path,body,keep){const r=await fetch(path,{method,keepa
 // Gộp lịch sử từng câu (S.logs) theo (t, id): không trùng, không mất câu nào
 function mergeLogs(logs){if(!Array.isArray(logs)||!logs.length)return false;const k=l=>l.t+'|'+l.id;const seen=new Set(S.logs.map(k));let n=0;
  for(const l of logs)if(l&&l.id&&!seen.has(k(l))){S.logs.push(l);seen.add(k(l));n++}if(n)S.logs.sort((a,b)=>a.t-b.t);return n>0}
+// Tiến độ: những thứ chỉ tăng khi học bình thường (giống apps/web/lib/progress.ts phía máy chủ)
+const progOf=x=>({got:(x.game&&x.game.got)||0,coll:(x.game&&x.game.coll&&x.game.coll.length)||0,done:x.diag&&x.diag.done?1:0,u:(x.diag&&x.diag.u)||0,nlogs:x.logs?x.logs.length:(x.nlogs||0)});
+const progBetter=(a,b)=>Object.keys(a).every(k=>a[k]>=b[k])&&Object.keys(a).some(k=>a[k]>b[k]);
 // Nhận bản trạng thái của máy chủ (mới hơn bản trên máy này)
 function adopt(st,rev,logs){Object.assign(S,{name:st.name||S.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[],guide:st.guide||null});
  mergeLogs(logs);S.srev=rev;save();DIRTY=false}
@@ -32,8 +35,11 @@ function syncDot(){const d=document.getElementById('sdot');if(!d)return;if(!SYNC
 // Chỉ sau bước này mới bắt đầu lưu trạng thái lên (tránh máy cũ ghi đè bản mới).
 async function restore(){if(!SYNC.on()){SYNC.ready=true;return false}let changed=false;
  try{const me=await api('GET','/api/me');const st=me&&me.state;const rev=(me&&me.rev)||0;
-  if(st&&st.at&&((!S.logs.length&&!S.name)||rev>(S.srev||0))){adopt(st,rev,me.logs);ev('restore',{from:st.at,rev});changed=true}
-  else if(me&&mergeLogs(me.logs)){save();changed=true}}
+  const fresh=!S.logs.length&&!S.name;
+  // Lần đầu chạy bản có đồng bộ phiên bản (S.srev chưa có): nếu máy này tiến độ hơn máy chủ thì giữ máy này rồi đẩy lên.
+  const keepLocal=!fresh&&S.srev==null&&st&&progBetter(progOf(S),progOf(st));
+  if(st&&st.at&&!keepLocal&&(fresh||rev>(S.srev||0))){adopt(st,rev,me.logs);ev('restore',{from:st.at,rev});changed=true}
+  else{if(keepLocal){S.srev=rev;ev('restore_keep_local',{rev})}if(me&&mergeLogs(me.logs))changed=true;save()}}
  catch(e){SYNC.err=String(e.message||e)}
  SYNC.ready=true;setTimeout(pullGrants,800);return changed}
 // Chị thưởng lượt quay trên trang chị → máy chủ giữ "lệnh thưởng" → trang em nhận ở đây.

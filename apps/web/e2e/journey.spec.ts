@@ -78,6 +78,7 @@ test('em đăng xuất được, rồi đăng nhập tài khoản khác', async 
 });
 
 test('chị thưởng lượt quay; em đổi máy rồi quay lại máy cũ không bị ghi đè', async ({ browser }) => {
+  test.setTimeout(60_000);
   const LINK = '/s/test-token-local-0001';
   const chip = (p: Page) => p.locator('#gchip');
 
@@ -124,6 +125,16 @@ test('chị thưởng lượt quay; em đổi máy rồi quay lại máy cũ kh�
   const body = await stale.json();
   expect(body.rev).toBeGreaterThan(0);
   expect(body.state.game.grantIds).toHaveLength(1);
+  // Sự cố 08/12: máy cũ gửi bản trống (đúng baseRev) → bị từ chối, máy chủ giữ nguyên tiến độ
+  const wipe = await a.request.put('/api/state', {
+    data: { state: { at: 2, game: { got: 0, coll: [] }, nlogs: 0 }, baseRev: body.rev },
+  });
+  expect(wipe.status()).toBe(409);
+  const keep = await (await a.request.get('/api/me')).json();
+  expect(keep.state.game.got).toBe(body.state.game.got);
+  // Tab chạy code cũ (không gửi baseRev) cũng không ghi được
+  const old = await a.request.put('/api/state', { data: { state: { at: 3 } } });
+  expect(old.status()).toBe(409);
   await ctxA.close();
   await ctxB.close();
 });

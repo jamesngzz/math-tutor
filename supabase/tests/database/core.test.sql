@@ -1,6 +1,6 @@
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(18);
+select plan(20);
 
 -- Hai giáo viên, mỗi người một em
 insert into auth.users (id, email) values
@@ -59,6 +59,13 @@ set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-00000000000b","r
 select is((select count(*)::int from public.attempts), 0, 'B không thấy attempt của em thuộc A');
 select is((select count(*)::int from public.spin_grants), 0, 'B không thấy lượt thưởng của em thuộc A');
 reset role;
+
+-- lịch sử trạng thái: lần sửa đầu lưu bản cũ, lần sửa thứ hai trong 10 phút thì không
+insert into public.student_state (student_id, state, rev) values ('10000000-0000-0000-0000-00000000000a', '{"v":1}', 1);
+update public.student_state set state = '{"v":2}', rev = 2 where student_id = '10000000-0000-0000-0000-00000000000a';
+update public.student_state set state = '{"v":3}', rev = 3 where student_id = '10000000-0000-0000-0000-00000000000a';
+select is((select count(*)::int from public.student_state_history where student_id = '10000000-0000-0000-0000-00000000000a'), 1, 'lưu 1 bản lịch sử / 10 phút');
+select is((select (state->>'v')::int from public.student_state_history where student_id = '10000000-0000-0000-0000-00000000000a'), 1, 'bản lịch sử là bản trước khi sửa');
 
 -- rate_hit
 select is(
