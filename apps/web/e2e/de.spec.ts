@@ -5,7 +5,7 @@ const LINK = '/s/test-token-local-0001'; // supabase/seed.sql
 async function toHome(p: Page) {
   await p.goto(LINK);
   if (await p.locator('#nm').isVisible()) {
-    await p.locator('#nm').fill('Em test');
+    await expect(p.locator('#nm')).toHaveValue('TEST'); // ô tên điền sẵn mã, khoá lại
     await p.locator('#go').click();
   }
   for (let i = 0; i < 20 && !(await p.locator('#lamde').isVisible()); i++) {

@@ -55,7 +55,12 @@ async function pullGrants(){if(!SYNC.on()||!SYNC.ready||!SYNC.auth)return;
   save();await flush();await api('POST','/api/grants/ack',{ids:gs.map(x=>x.id)})}catch(e){}}
 let TYPING={t0:Date.now(),first:0,edits:0,dels:0,pastes:0,checks:0};
 function typingReset(){TYPING={t0:Date.now(),first:0,edits:0,dels:0,pastes:0,checks:0}}
-function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=!SYNC.on();lo.onclick=logoutNow}const q=new URLSearchParams(location.search);
+// Chỉ dùng MÃ của em (luật dữ liệu trẻ em): ô "Tên hoặc mã" ở màn chào điền sẵn mã và khoá lại;
+// tên đã lưu khác mã thì đổi về mã.
+function lockNameToCode(){if(!SYNC.on())return;const code=window.__STU.code;if(S.name&&S.name!==code){S.name=code;save()}
+ const fill=()=>{const nm=document.getElementById('nm');if(nm&&!nm.readOnly){nm.value=code;nm.readOnly=true;nm.style.background='#f4f8f5'}};
+ new MutationObserver(fill).observe(document.getElementById('app'),{childList:true,subtree:true});fill()}
+function syncInit(){lockNameToCode();const lo=document.getElementById('logout');if(lo){lo.hidden=!SYNC.on();lo.onclick=logoutNow}const q=new URLSearchParams(location.search);
  const bt=q.get('bt');if(bt){const sets=bt.split(',').filter(x=>['KC','EQ','TK','HINH','GUIDE'].includes(x));if(sets.length&&(!S.hw||S.hw.key!==bt)){S.hw={key:bt,sets,given:Date.now(),done:{}};ev('homework',{sets})}}
  ev('open',{ua:navigator.userAgent.slice(0,160),w:screen.width,h:screen.height,vw:innerWidth,vh:innerHeight,lang:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,hw:bt||null,demo:DEMO,logs:S.logs.length});
  // từng cú bấm (nút, thẻ, vị trí trên sân): biết em đã chọn gì, đổi ý mấy lần trước khi bấm Kiểm tra

@@ -1,6 +1,6 @@
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(20);
+select plan(21);
 
 -- Hai giáo viên, mỗi người một em
 insert into auth.users (id, email) values
@@ -71,6 +71,16 @@ select is((select (state->>'v')::int from public.student_state_history where stu
 select is(
   (select array_agg(public.rate_hit('t:k', 2, 60)) from generate_series(1, 3)),
   array[true, true, false], 'rate_hit chặn lần thứ 3 trong cùng cửa sổ');
+
+-- xoá một em (phụ huynh yêu cầu): mọi dữ liệu liên quan đi theo
+delete from public.students where id = '10000000-0000-0000-0000-00000000000a';
+select is(
+  (select (select count(*) from public.events where student_id = '10000000-0000-0000-0000-00000000000a')
+        + (select count(*) from public.attempts where student_id = '10000000-0000-0000-0000-00000000000a')
+        + (select count(*) from public.student_state where student_id = '10000000-0000-0000-0000-00000000000a')
+        + (select count(*) from public.student_state_history where student_id = '10000000-0000-0000-0000-00000000000a')
+        + (select count(*) from public.spin_grants where student_id = '10000000-0000-0000-0000-00000000000a'))::int,
+  0, 'xoá em thì xoá hết sự kiện, câu trả lời, trạng thái, lịch sử, lượt thưởng');
 
 select * from finish();
 rollback;

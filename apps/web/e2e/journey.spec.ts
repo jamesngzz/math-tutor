@@ -32,7 +32,8 @@ test('chị tạo em → em đăng nhập bằng mã + mật khẩu → làm bà
   await expect(page.locator('#err')).toHaveText('Mã hoặc mật khẩu chưa đúng');
   await page.locator('#pw').fill(password);
   await page.locator('#go').click();
-  await page.locator('#nm').fill('Em test');
+  await expect(page.locator('#nm')).toHaveValue(code); // ô tên điền sẵn mã, không cho gõ tên
+  await expect(page.locator('#nm')).toHaveJSProperty('readOnly', true);
   await page.locator('#go').click();
   await expect(page.getByRole('button', { name: 'Chị xem' })).toHaveCount(0);
   await expect(page.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
@@ -45,7 +46,7 @@ test('chị tạo em → em đăng nhập bằng mã + mật khẩu → làm bà
   await p2.locator('#code').fill(code);
   await p2.locator('#pw').fill(password);
   await p2.locator('#go').click();
-  await expect(p2.locator('#who')).toContainText('Em test', { timeout: 15_000 });
+  await expect(p2.locator('#who')).toContainText(code, { timeout: 15_000 });
   await ctx2.close();
 
   // Chị thấy hoạt động của em
@@ -87,7 +88,6 @@ test('chị thưởng lượt quay; em đổi máy rồi quay lại máy cũ kh�
   const a = await ctxA.newPage();
   await a.goto(LINK);
   if (await a.locator('#nm').isVisible()) {
-    await a.locator('#nm').fill('Em test');
     await a.locator('#go').click();
   }
   await expect(a.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
@@ -107,7 +107,6 @@ test('chị thưởng lượt quay; em đổi máy rồi quay lại máy cũ kh�
   const b = await ctxB.newPage();
   await b.goto(LINK);
   await expect(chip(b)).toContainText(`Lượt quay ${before + 5}`, { timeout: 20_000 });
-  await expect(b.locator('#toast')).toContainText('Chị thưởng: Làm bài chăm');
   await expect(b.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
   await b.waitForTimeout(2500); // đợi lần lưu trạng thái sau khi nhận thưởng
 

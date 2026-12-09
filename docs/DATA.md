@@ -73,7 +73,7 @@ Cập nhật 09/12/2026. Database: Supabase project `math-tutor` (Postgres 17, S
 
 ## 7. Còn thiếu / việc nên làm
 1. ~~Sao lưu tự động~~: **đã có** (09/12): sao lưu mỗi đêm 23:30 về máy Nam, giữ 30 bản, đã thử khôi phục. Xem `docs/BACKUP.md`.
-2. **Thời hạn lưu (24 tháng) và xoá dữ liệu một em** khi phụ huynh yêu cầu: chưa có script.
+2. **Xoá dữ liệu một em** khi phụ huynh yêu cầu: **đã có** `scripts/delete-student.mjs <MÃ>` (mặc định chỉ xem trước; `--yes` mới xoá, xoá dây chuyền, ghi biên bản `~/Backups/math-tutor/deletions.log`; pgTAP kiểm không sót dòng). **Tự xoá dữ liệu quá 24 tháng: chưa bật**, chờ quyết định (xoá vĩnh viễn trên production).
 3. **Máy chủ chưa chấm lại** (đúng/sai do trình duyệt em quyết, `graded_by='client'`). Cần engine TypeScript (mốc M1).
-4. **Tên em gõ ở màn chào** có thể là tên thật: nên đổi màn chào thành tự điền mã.
+4. ~~Tên em gõ ở màn chào~~: **đã sửa** (09/12): ô tên điền sẵn mã và khoá; tên đã lưu khác mã tự đổi về mã.
 5. Phân tích theo câu của cả lớp (câu nào nhiều em sai) khi có thêm học sinh.
