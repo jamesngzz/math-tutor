@@ -83,3 +83,22 @@ describe('unionMs', () => {
     expect(r.sessions[0]!.activeMs).toBe(300_000 - 90_000);
   });
 });
+
+describe('dữ liệu mới: chuyển ứng dụng, gõ', () => {
+  it('đếm chuyển ứng dụng, trừ khỏi thời gian học, thống kê gõ', () => {
+    const T = Date.UTC(2026, 11, 9, 10);
+    const r = computeTracking([
+      { kind: 'open', sid: 's', t: T, p: {} },
+      { kind: 'blur', sid: 's', t: T + 10_000, p: {} },
+      { kind: 'focus', sid: 's', t: T + 70_000, p: { away: 60_000 } },
+      { kind: 'check', sid: 's', t: T + 80_000, p: { checks: 1, first_ms: 4000, edits: 3, pastes: 0 } },
+      { kind: 'check', sid: 's', t: T + 90_000, p: { checks: 2, first_ms: 4000, edits: 5, pastes: 0 } },
+      { kind: 'check', sid: 's', t: T + 100_000, p: { checks: 1, first_ms: 8000, edits: 1, pastes: 1 } },
+      { kind: 'paste', sid: 's', t: T + 99_000, p: { len: 3 } },
+      { kind: 'log', sid: 's', t: T + 120_000, p: { ok: true } },
+    ]);
+    expect(r.totals).toMatchObject({ appSwitches: 1, appMs: 60_000, pastes: 1 });
+    expect(r.sessions[0]!.activeMs).toBe(120_000 - 60_000);
+    expect(r.totals.typing).toEqual({ questions: 2, medianFirstMs: 8000, avgEdits: 2, withPaste: 1 });
+  });
+});

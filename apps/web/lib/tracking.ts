@@ -40,6 +40,7 @@ export type SessionStat = {
   activeMs: number;
   idleMs: number;
   awayMs: number;
+  appMs: number;
   answers: number;
   correct: number;
   clicks: number;
@@ -50,7 +51,7 @@ export type SessionStat = {
 
 export type Tracking = ReturnType<typeof computeTracking>;
 
-const TIMELINE_SKIP = new Set(['click', 'hb', 'screen']);
+const TIMELINE_SKIP = new Set(['click', 'hb', 'screen', 'check']);
 const MAX_TIMELINE = 400;
 
 /** Tổng độ dài phần hợp của các khoảng, cắt trong [lo, hi] (rời tab và ngồi im có thể chồng nhau: không trừ 2 lần). */
@@ -73,6 +74,24 @@ export function unionMs(gaps: [number, number][], lo: number, hi: number): numbe
   return total;
 }
 
+/** Từ các sự kiện 'check' (mỗi lần bấm Kiểm tra): bao lâu mới bắt đầu gõ, sửa bao nhiêu lần. */
+export function typingStats(ev: RawEvent[]) {
+  const cs = ev.filter((e) => e.kind === 'check' && num(e.p.checks) === 1);
+  const firsts = cs
+    .map((e) => e.p.first_ms)
+    .filter((v): v is number => typeof v === 'number' && v >= 0)
+    .sort((a, b) => a - b);
+  const median = firsts.length ? firsts[Math.floor(firsts.length / 2)]! : null;
+  return {
+    questions: cs.length,
+    medianFirstMs: median,
+    avgEdits: cs.length
+      ? Math.round((cs.reduce((a, e) => a + num(e.p.edits), 0) / cs.length) * 10) / 10
+      : null,
+    withPaste: cs.filter((e) => num(e.p.pastes) > 0).length,
+  };
+}
+
 export function computeTracking(events: RawEvent[]) {
   const ev = [...events].sort((a, b) => a.t - b.t);
   const bySid = new Map<string, RawEvent[]>();
@@ -93,6 +112,7 @@ export function computeTracking(events: RawEvent[]) {
       correct = 0,
       clicks = 0,
       hb = 0;
+    let appMs = 0;
     let device: SessionStat['device'] = null;
     const timeline: SessionStat['timeline'] = [];
     const gaps: [number, number][] = []; // khoảng không học: rời tab, ngồi im (có thể chồng nhau)
@@ -102,6 +122,9 @@ export function computeTracking(events: RawEvent[]) {
         gaps.push([e.t - num(e.p.ms), e.t]);
       } else if (e.kind === 'vis' && e.p.s === 'visible') {
         awayMs += num(e.p.away);
+        gaps.push([e.t - num(e.p.away), e.t]);
+      } else if (e.kind === 'focus') {
+        appMs += num(e.p.away);
         gaps.push([e.t - num(e.p.away), e.t]);
       } else if (e.kind === 'log') {
         answers++;
@@ -129,6 +152,7 @@ export function computeTracking(events: RawEvent[]) {
       wallMs,
       activeMs,
       idleMs: Math.min(idleMs, wallMs),
+      appMs: Math.min(appMs, wallMs),
       awayMs: Math.min(awayMs, wallMs),
       answers,
       correct,
@@ -278,6 +302,10 @@ export function computeTracking(events: RawEvent[]) {
     correct: sum('correct'),
     clicks: sum('clicks'),
     tabLeaves: ev.filter((e) => e.kind === 'vis' && e.p.s === 'hidden').length,
+    appSwitches: ev.filter((e) => e.kind === 'blur').length,
+    appMs: sum('appMs'),
+    pastes: ev.filter((e) => e.kind === 'paste').length,
+    typing: typingStats(ev),
     idles: ev.filter((e) => e.kind === 'idle_start').length,
     pauses: ev.filter((e) => e.kind === 'pause').length,
     first: ev[0]?.t ?? null,

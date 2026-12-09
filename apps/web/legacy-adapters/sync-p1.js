@@ -6,7 +6,7 @@ const APPV='toan7-p1-2026-12-07';
 const SID=Date.now().toString(36)+Math.random().toString(36).slice(2,7);let SEQ=0;
 const SYNC={on:()=>!DEMO&&!!(window.__STU&&window.__STU.code),busy:false,last:null,err:null,fails:0,timer:null,auth:true,ready:false};
 // mọi sự kiện đều có mã riêng (cid): gửi lại khi mất mạng cũng chỉ lưu 1 lần trên máy chủ
-function ev(k,payload){if(!S.outbox)S.outbox=[];S.outbox.push(Object.assign({k,t:Date.now(),cid:SID+'-'+(++SEQ),sid:SID,v:APPV},payload));if(S.outbox.length>3000)S.outbox.splice(0,S.outbox.length-3000);save();
+function ev(k,payload){if(k==='screen')typingReset();if(!S.outbox)S.outbox=[];S.outbox.push(Object.assign({k,t:Date.now(),cid:SID+'-'+(++SEQ),sid:SID,v:APPV},payload));if(S.outbox.length>3000)S.outbox.splice(0,S.outbox.length-3000);save();
  if(SYNC.on()&&!SYNC.timer)SYNC.timer=setTimeout(()=>{SYNC.timer=null;flush()},2000)}
 async function api(method,path,body,keep){const r=await fetch(path,{method,keepalive:!!keep,credentials:'same-origin',headers:{'Content-Type':'application/json','x-app-version':APPV},body:body===undefined?undefined:JSON.stringify(body)});
  if(r.status===401){SYNC.auth=false;throw new Error('Phiên đăng nhập hết hạn: em đăng nhập lại nhé')}
@@ -53,6 +53,8 @@ async function pullGrants(){if(!SYNC.on()||!SYNC.ready||!SYNC.auth)return;
  try{const r=await api('GET','/api/grants');const gs=(r&&r.grants)||[];if(!gs.length)return;const g=GS();if(!g.grantIds)g.grantIds=[];
   for(const x of gs)if(!g.grantIds.includes(x.id)){award(x.n,'Chị thưởng: '+x.reason);g.grantIds.push(x.id)}
   save();await flush();await api('POST','/api/grants/ack',{ids:gs.map(x=>x.id)})}catch(e){}}
+let TYPING={t0:Date.now(),first:0,edits:0,dels:0,pastes:0,checks:0};
+function typingReset(){TYPING={t0:Date.now(),first:0,edits:0,dels:0,pastes:0,checks:0}}
 function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=!SYNC.on();lo.onclick=logoutNow}const q=new URLSearchParams(location.search);
  const bt=q.get('bt');if(bt){const sets=bt.split(',').filter(x=>['KC','EQ','TK','HINH','GUIDE'].includes(x));if(sets.length&&(!S.hw||S.hw.key!==bt)){S.hw={key:bt,sets,given:Date.now(),done:{}};ev('homework',{sets})}}
  ev('open',{ua:navigator.userAgent.slice(0,160),w:screen.width,h:screen.height,vw:innerWidth,vh:innerHeight,lang:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,hw:bt||null,demo:DEMO,logs:S.logs.length});
@@ -62,10 +64,20 @@ function syncInit(){const lo=document.getElementById('logout');if(lo){lo.hidden=
  let last=Date.now(),idle=false;const act=()=>{if(idle){idle=false;ev('idle_end',{ms:Date.now()-last})}last=Date.now()};['pointerdown','keydown','wheel'].forEach(k=>document.addEventListener(k,act,{passive:true,capture:true}));
  setInterval(()=>{if(!idle&&!document.hidden&&Date.now()-last>60000){idle=true;ev('idle_start',{after:60000})}},5000);
  // tín hiệu "đang học": 30 giây/lần khi tab đang mở và em không ngồi im → đo thời gian học tích cực chính xác
- setInterval(()=>{if(SYNC.on()&&!idle&&!document.hidden)ev('hb',{})},30000);
+ setInterval(()=>{if(SYNC.on()&&!idle&&!document.hidden&&document.hasFocus())ev('hb',{})},30000);
  let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();ev('vis',{s:'hidden'});flushFinal()}else{ev('vis',{s:'visible',away:hidAt?Date.now()-hidAt:0})}});
  window.addEventListener('pagehide',()=>{ev('close',{});flushFinal()});
  window.addEventListener('online',()=>{SYNC.fails=0;flush()});
+ // chuyển sang ứng dụng khác (máy tính, chat…) trong khi tab vẫn hiện: khác với rời tab
+ let blurAt=0;window.addEventListener('blur',()=>{if(!document.hidden){blurAt=Date.now();ev('blur',{})}});
+ window.addEventListener('focus',()=>{if(blurAt){ev('focus',{away:Date.now()-blurAt});blurAt=0}});
+ // quá trình gõ của từng câu: bao lâu mới gõ, sửa bao nhiêu lần, có dán không
+ document.addEventListener('input',e=>{const t=e.target;if(!t||t.tagName!=='INPUT')return;const q=TYPING;const now=Date.now();if(!q.first)q.first=now;q.edits++;if(e.inputType&&e.inputType.startsWith('delete'))q.dels++},true);
+ document.addEventListener('paste',e=>{const t=e.target;if(!t||t.tagName!=='INPUT')return;TYPING.pastes++;ev('paste',{len:((e.clipboardData&&e.clipboardData.getData('text'))||'').length})},true);
+ // bấm Kiểm tra: ghi kèm giá trị mọi ô em đã điền (bảng thống kê, ô số đo góc, tên góc…) và số liệu gõ
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#chk,#okr');if(!b)return;
+  const vals=[...app.querySelectorAll('input')].filter(x=>!x.closest('.kp')).map(x=>(x.dataset.v!=null?'v'+x.dataset.v:x.id||x.className||'in')+'='+String(x.value).slice(0,40));
+  const q=TYPING,now=Date.now();ev('check',{btn:b.id,since_ms:now-q.t0,first_ms:q.first?q.first-q.t0:null,edits:q.edits,dels:q.dels,pastes:q.pastes,checks:++q.checks,inputs:vals.length?vals:null})},true);
  // gửi đều: 15 giây một lần; lỗi thì thử lại thưa dần
  setInterval(()=>{if(SYNC.fails<3||Date.now()%(60000)<15000)flush()},15000);
  setInterval(()=>{if(!document.hidden)pullGrants()},60000);save()}

@@ -8,8 +8,10 @@ async function toHome(p: Page) {
     await p.locator('#nm').fill('Em test');
     await p.locator('#go').click();
   }
-  for (let i = 0; i < 8 && !(await p.locator('#lamde').isVisible()); i++) {
-    await p.locator('#app .btn.pri').first().click();
+  for (let i = 0; i < 20 && !(await p.locator('#lamde').isVisible()); i++) {
+    const next = p.locator('#app .btn.pri').first();
+    if (await next.isVisible()) await next.click({ timeout: 3000 }).catch(() => {});
+    else await p.waitForTimeout(300);
   }
   await expect(p.locator('#lamde')).toBeVisible();
 }
