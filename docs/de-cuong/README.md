@@ -1,4 +1,4 @@
-# Đề cương 15 đề ôn HKI Toán 7 · ngân hàng câu hỏi (BẢN NHÁP, chờ chị duyệt)
+# Đề cương 15 đề ôn HKI Toán 7 · ngân hàng câu hỏi (chị đã chốt các chỗ nghi ngờ ngày 10/12)
 
 ## Có gì
 | File | Nội dung |
@@ -20,8 +20,30 @@ Tổng **192 ý**. File `.md` để giáo viên đọc duyệt (đầu file có 
 - **Đề 1: đã lên web** (chế độ "Làm đề"): `apps/web/legacy-adapters/de.js`. Bài 4 đang dùng 7 câu GB-* có sẵn; bản bài dẫn D1a/b/c trong `de-01-05.json` chưa dùng.
 - Đề 2–15: chưa lên. Cần làm thêm các dạng web mới (xem cuối mỗi file `.md`): biểu đồ đoạn thẳng, thao tác tìm x mới (trị tuyệt đối, tích bằng 0, cùng cơ số, tỉ lệ thức, phá ngoặc…), ~40 bài dẫn hình mới, chuỗi ô số cho bài nâng cao.
 
-## Chỗ chị cần chốt (tóm tắt, chi tiết trong từng file)
-Đề 8 Bài 2b (nghiệm vô tỉ, có thể đề gõ sai) · Đề 7 Bài 3 (đề không có câu hỏi) · Đề 8 Bài 3d (mâu thuẫn AB < AC) · Đề 9 Bài 5 (cần tính 1,015⁸, không được dùng máy tính?) · Đề 10 Bài 5b (cần trực tâm, kiến thức HK2) · Đề 11 Bài 3 (2237 hay 2236 bước) · Đề 15 Bài 3 (667 hay 680 viên gạch) · Đề 4 Bài 3 (đọc 41% gạo thơm) · nhãn D2 trong web ghi "Đề 2 – Bài 4b" nhưng thực ra là Đề 3 Bài 4b.
+## Chị đã chốt (10/12/2026)
+Áp bằng `tools/quyet-dinh-2026-12-10.py`. Từ nay **file `.json` là bản gốc**: các script `gen_*` cũ chạy lại sẽ mất các sửa này.
+
+| Ý | Quyết định |
+| --- | --- |
+| Đề 8 Bài 2b | Sửa vế phải thành **7/12** (đề gõ thừa dấu trừ) → x = −1/10 hoặc x = −31/10 |
+| Đề 7 Bài 3 | **Bỏ** (đề không có câu hỏi) |
+| Đề 8 Bài 3 | Sửa "điểm M" thành **"trung điểm M"**; ý d chấm "△ABC cân tại A" |
+| Đề 9 Bài 5 | Giữ. Câu nâng cao: em tự nhân 50 000 000 với 1,015 tám lần, không dùng máy tính |
+| Đề 10 Bài 5b | **Bỏ** (cần trực tâm, kiến thức học kỳ II) |
+| Đề 11 Bài 3, Đề 15 Bài 3 | Chỉ chấm **2237** và **667**. Luật chung: bài thực tế hỏi "ít nhất" để đủ/hết thì **làm tròn lên** |
+| Đề 4 Bài 3a | Đúng là **41%** gạo thơm, 16% gạo nếp |
+| Đề 3 Bài 3a | Đồng ý đổi "vẽ biểu đồ" thành **chọn biểu đồ đúng** |
+| Nhãn bài dẫn D2 | Sửa thành **"Đề 3 – Bài 4b"** trên web (`scripts/build-legacy.mjs`) |
+
+### Câu nâng cao là chủ đề riêng
+Bài cuối của mỗi đề (thường 0,5 điểm) là câu nâng cao, cần kỹ năng khác hẳn các câu còn lại. Các ý này có `nhom: "NANG_CAO"` (17 ý) và **không trộn vào luyện tập theo đề hay theo dạng**: web gom chúng vào một chủ đề "Nâng cao" riêng.
+
+### Trường mới trong `.json`
+- `nhom`: `"NANG_CAO"` hoặc `null`.
+- `bo_khoi_web`: lý do bỏ (2 ý) hoặc `null`. Web bỏ qua các ý này.
+- `chi_chot`: ghi chú quyết định của chị, hoặc `null`.
+
+Sau khi chốt: 192 ý = 173 ý luyện theo đề + 17 ý nâng cao + 2 ý bỏ.
 
 ## Chạy lại script trên máy khác
 Script được viết khi làm việc trên máy của Nam, có **đường dẫn cố định**: sửa các chỗ `/Users/admin/data teencare/...` (nơi ghi file ra) và `/tmp/de610s/` (thư mục làm việc của bộ Đề 6–10) cho đúng máy mới, rồi `python3 tools/gen_de01-05.py`, `python3 tools/de06-10/main.py`, `python3 tools/gen_de11-15.py`. Script dừng ngay nếu có đáp án nào kiểm sai.

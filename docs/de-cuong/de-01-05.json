@@ -26,7 +26,10 @@
   "verified": "python3 (fractions.Fraction): F(7,8)-(2+F(3,4)) == F(-15,8) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -55,7 +58,10 @@
   "verified": "python3 (fractions.Fraction): F('4.33')-F(18,13)-F('-5.67')+F(5,13) == 9 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -96,7 +102,10 @@
   "verified": "python3 (fractions.Fraction): 3*F(-1,3)**2 + 8 + 2*abs(F(-1,3)) == 9 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -121,7 +130,10 @@
   "verified": "python3 (fractions.Fraction): (16+F(1,7))*F(-2,5)-(14+F(1,7))*F(-2,5) == F(-4,5) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "[không chắc: dấu trừ giữa hai tích bị nét bút đỏ đè lên; đọc là \"−\"]"
+  "doubts": "[không chắc: dấu trừ giữa hai tích bị nét bút đỏ đè lên; đọc là \"−\"]",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -143,7 +155,10 @@
   "verified": "python3 (fractions.Fraction): thay x=1: 1+F(3,2) == F('2.5') → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -170,7 +185,10 @@
   "verified": "python3 (fractions.Fraction): thay x=-1/27: F(2,3)+3*F(-1,27) == F(5,9) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -204,7 +222,10 @@
   "verified": "python3 (fractions.Fraction): thay x=±5/3: 3*x**2-F(25,3) == 0 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -231,7 +252,10 @@
   "verified": "python3 (fractions.Fraction): thay x=40/9: F(3,10)*x - F(1,3) - F('0.5') == F(1,2) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -286,7 +310,10 @@
   "verified": "python3 (fractions.Fraction): tổng các phần = 100% → OK",
   "existing": "genTK Q2 (tk_v1.js) đúng khuôn, chủ đề 'môn thể thao yêu thích' đã có đúng 4 môn này",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -330,7 +357,10 @@
   "verified": "python3 (fractions.Fraction): 1600*F(25,100) == 400 → OK",
   "existing": "genTK Q3/Q4 (tk_v1.js)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -499,7 +529,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ hình gợi ý: BA = BE = 3, BD chia đôi ∠ABC (tích có hướng đối nhau) → OK",
   "existing": "hinh_v1.js HSL: GB-a, GB-minh, GB-lan (trắc nghiệm, đã gắn TAG vào GEO). Bổ sung: bài dẫn GEO_GUIDE (chưa có trong GUIDES)",
   "new_format_needed": "GUIDE mới D1a (dùng kind tri, facts, order có sẵn)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -677,7 +710,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: DE = DA = 1,5 và vectơ ED · vectơ BC = 0 → OK",
   "existing": "hinh_v1.js HSL: GB-b1, GB-b2 (trắc nghiệm). Bổ sung: bài dẫn GEO_GUIDE",
   "new_format_needed": "GUIDE mới D1b",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -842,7 +878,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: BD ⊥ AE (tích vô hướng = 0) → OK",
   "existing": "hinh_v1.js HSL: GB-c1, GB-c2 (trắc nghiệm). Bổ sung: bài dẫn GEO_GUIDE",
   "new_format_needed": "GUIDE mới D1c; bước rap cần cho phép không chọn 'trường hợp' (không có hai tam giác)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 1,
@@ -875,7 +914,10 @@
   "verified": "python3 (fractions.Fraction): thay x=6: |7|+|8|+|9| == 24 → OK",
   "existing": null,
   "new_format_needed": "Thao tác tìm x mới: 'Bỏ dấu giá trị tuyệt đối khi biết dấu', 'Chuyển hạng tử chứa x sang một vế'; bước điều kiện x ≥ 0 (ô số)",
-  "doubts": "Đề 1 không có Bài 5 (đánh số nhảy từ Bài 4 sang Bài 6) — giữ nguyên số bài của đề"
+  "doubts": "Đề 1 không có Bài 5 (đánh số nhảy từ Bài 4 sang Bài 6) — giữ nguyên số bài của đề",
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -896,7 +938,10 @@
   "verified": "python3 (fractions.Fraction): F(1,5)+F(-4,5) == F(-3,5) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -925,7 +970,10 @@
   "verified": "python3 (fractions.Fraction): F(8,13)*F(1,4)+F(8,13)*F(3,4)+F(5,13) == 1 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -958,7 +1006,10 @@
   "verified": "python3 (fractions.Fraction): (F(5,2))**2==F(25,4); F(6,5)*F(5,2)-3 == 0 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -999,7 +1050,10 @@
   "verified": "python3 (fractions.Fraction): abs(F(-3,2))*8 - F('0.125')/F(3,8) + 1 == F(38,3) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1021,7 +1075,10 @@
   "verified": "python3 (fractions.Fraction): thay x=3/2: x-F(7,6) == F(1,3) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1048,7 +1105,10 @@
   "verified": "python3 (fractions.Fraction): thay x=11/16: F(1,5)+F(4,5)*x == F(3,4) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1082,7 +1142,10 @@
   "verified": "python3 (fractions.Fraction): thay x∈{-1/18,-5/18}: (3x+1/2)**2 == F(1,9) → OK",
   "existing": "genEQ E6 (cùng khuôn (kx + b)² = c²)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1112,7 +1175,10 @@
   "verified": "python3 (fractions.Fraction): F(6,7)**2==F(36,49); thay x=-4/5: F('0.2')-x-F(1,7) == F(6,7) → OK",
   "existing": null,
   "new_format_needed": "Thao tác mới 'Tính gọn vế phải' (vế phải là biểu thức √(36/49)); genEQ hiện cần số hạng hằng đứng TRƯỚC −x (pre:true) và có 2 hằng số",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1168,7 +1234,10 @@
   "verified": "python3 (fractions.Fraction): tổng = 100% → OK",
   "existing": "genTK Q2 (chủ đề 'màu sắc yêu thích' đã có đúng 4 màu)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1209,7 +1278,10 @@
   "verified": "python3 (fractions.Fraction): 120*F(40,100) == 48 → OK",
   "existing": "genTK Q3/Q4",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1390,7 +1462,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: AB = AC → OK",
   "existing": "hinh_v1.js HSL: GA-a, GA-a2; geo.js CTX_A0 (ghi nhãn 'Đề 2 – Bài 4'). Bổ sung: bài dẫn",
   "new_format_needed": "GUIDE mới D2a",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1586,7 +1661,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: AD = AE → OK",
   "existing": "hinh_v1.js HSL: GA-b1…GA-b5 (đề ghi 'Đề:' không số; nội dung khớp Đề 2 Bài 4b). Bổ sung: bài dẫn",
   "new_format_needed": "GUIDE mới D2b; danh sách trường hợp của bước rap phải có 'cạnh huyền – góc nhọn'",
-  "doubts": "guide.js D2 và geo.js CTX_A0 ghi 'Đề 2 – Bài 4b: chứng minh AM ⊥ BC', nhưng trong PDF câu b của Đề 2 Bài 4 là 'chứng minh AD = AE'. AM ⊥ BC thực ra khớp Đề 3 Bài 4b (AD ⊥ BC). Cần sửa nhãn nguồn ở web cũ."
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Nhãn bài dẫn D2 trên web đã sửa thành \"Đề 3 – Bài 4b\" (scripts/build-legacy.mjs)."
  },
  {
   "de": 2,
@@ -1802,7 +1880,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: DE và BC cùng phương → OK",
   "existing": "geo.js PD4, PD5 (Đề 6 Bài 3b) cùng ý tưởng ∠ADE = ∠ACB qua tam giác cân",
   "new_format_needed": "GUIDE mới D2c",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 2,
@@ -1843,7 +1924,10 @@
   "verified": "python3 (fractions.Fraction): thay x=5/2, y=3/2: A == 2024 (và mỗi số hạng trừ ≤ 0) → OK",
   "existing": null,
   "new_format_needed": "Dạng GTLN/GTNN: chuỗi ô số có nhãn (dùng kind num sẵn có, chỉ cần khuôn câu mới)",
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -1872,7 +1956,10 @@
   "verified": "python3 (fractions.Fraction): 0.6²=0.36, 0.9²=0.81, 0.6+0.9 == 3/2 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -1901,7 +1988,10 @@
   "verified": "python3 (fractions.Fraction): F('0.5')+F(5,9)-F(1,2)+F(3,8)-F(5,9) == F(3,8) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -1934,7 +2024,10 @@
   "verified": "python3 (fractions.Fraction): F(-1,3)**2 + 6/F(-1,2) + 5 - 1 == F(-71,9) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -1979,7 +2072,10 @@
   "verified": "python3 (fractions.Fraction): biểu thức == 0 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2005,7 +2101,10 @@
   "verified": "python3 (fractions.Fraction): thay x=-1/4: -x-F(3,2) == F(-5,4) → OK",
   "existing": "genEQ E3 (cùng khuôn −x − a/b = −c/d)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2039,7 +2138,10 @@
   "verified": "python3 (fractions.Fraction): thay x=5: 2**4 == 19 - 1/2*6 (=16) → OK",
   "existing": null,
   "new_format_needed": "Thao tác mới: 'Tính gọn vế phải', 'Đưa hai vế về cùng cơ số', 'Cho hai số mũ bằng nhau'; ô nhập cần gõ được lũy thừa 2⁴ (hiện chỉ có nút mũ 2)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2074,7 +2176,10 @@
   "verified": "python3 (fractions.Fraction): thay x=4/3: (x²+1)(3x−4) == 0 → OK",
   "existing": null,
   "new_format_needed": "Thao tác mới 'Tích bằng 0' (tách thành hai nhánh) + câu chọn loại nhánh vô nghiệm",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2101,7 +2206,10 @@
   "verified": "python3 (fractions.Fraction): thay x=40: 0.4*40-5-4 == 7 → OK",
   "existing": "genEQ E2 (khuôn kx + hằng + hằng = c)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2149,7 +2257,10 @@
   "verified": "python3 (fractions.Fraction): tổng = 100%; kiểm phương án C sai: 25/15 ≠ 3 → OK",
   "existing": null,
   "new_format_needed": "STAT_MCQ có lựa chọn là hình (3 biểu đồ quạt SVG); hiện web chưa có câu 'vẽ biểu đồ'. Vẽ tay không chấm máy được nên đổi thành chọn hình đúng.",
-  "doubts": "Đề yêu cầu VẼ biểu đồ: web không chấm được vẽ tay, đã đổi thành chọn biểu đồ đúng (đo nhận ra, không đo làm) — cần chị duyệt"
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Đồng ý đổi thành chọn biểu đồ đúng."
  },
  {
   "de": 3,
@@ -2190,7 +2301,10 @@
   "verified": "python3 (fractions.Fraction): 320*F(15,100) == 48 → OK",
   "existing": "genTK Q3 (nhưng số liệu cho bằng bảng, không phải biểu đồ)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2388,7 +2502,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ hình: H = (3,84; 2,88), K = (2,16; −2,88) tính bằng Fraction → OK",
   "existing": "geo.js CTX_A0 / GA-a (cùng khuôn, tên điểm M thay D)",
   "new_format_needed": "GUIDE mới D3a (cùng khuôn D2a)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2601,7 +2718,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: vectơ AD · vectơ BC = 0 → OK",
   "existing": "guide.js D2 (đang ghi nhãn 'Đề 2 – Bài 4b: AM ⊥ BC') có đúng các bước này với M thay D; geo.js PA-b1…PA-b3. Chỉ cần đổi tên điểm/nhãn",
   "new_format_needed": null,
-  "doubts": "Bài dẫn D2 trong web thực chất là bài này (Đề 3 Bài 4b), không phải Đề 2 Bài 4b"
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Bài dẫn D2 trên web chính là ý này; nhãn đã sửa thành \"Đề 3 – Bài 4b\"."
  },
  {
   "de": 3,
@@ -2912,7 +3032,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ (Fraction): AC // BM (tích có hướng = 0) và trung điểm HK = D = (3; 0) → OK",
   "existing": "Ý 'AC // BM': guide.js GUIDES.D3 + geo.js PC1…PC4 (đủ). Ý 'D là trung điểm KH': chưa có",
   "new_format_needed": "GUIDE mới D3c2; câu chọn nhiều 'trung điểm cần gì'; rap cho phép 'còn thiếu một cặp' rồi truy ngược tiếp (bài dẫn hiện tuyến tính, 1 cặp tam giác); thêm nguồn 'Hai đường thẳng song song' đã có trong SOURCES",
-  "doubts": "Đề yêu cầu hai kết luận trong một ý c; đã tách c1 (AC // BM) và c2 (D trung điểm KH) trong steps (trường 'phan')"
+  "doubts": "Đề yêu cầu hai kết luận trong một ý c; đã tách c1 (AC // BM) và c2 (D trung điểm KH) trong steps (trường 'phan')",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -2953,7 +3076,10 @@
   "verified": "python3 (fractions.Fraction): thay x=-5, y=-4: P == 2023 → OK",
   "existing": null,
   "new_format_needed": "Dạng GTLN/GTNN (như Đề 2 Bài 5)",
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 3,
@@ -3009,7 +3135,10 @@
   "verified": "python3 (fractions.Fraction): kiểm hình: chọn A(1;3), B(4;2), đường y = 0 ⇒ trung trực AB: 3x − y = 5 cắt đường tại T(5/3; 0), TA² = TB² = 85/9 → OK",
   "existing": "geo.js S12 (câu 1 bước về trung trực) cùng kiến thức",
   "new_format_needed": "Câu trắc nghiệm hình (mq trong geo.js) là đủ; nếu muốn em bấm chọn điểm trên hình thì cần dạng mới 'chọn điểm trên hình'",
-  "doubts": "Dòng '(Cán bộ coi thi không giải thích gì thêm, HS không được sử dụng máy tính cầm' bị cắt ở cuối trang 2, là lời dặn đề thi, không thuộc bài — đã bỏ khỏi text"
+  "doubts": "Dòng '(Cán bộ coi thi không giải thích gì thêm, HS không được sử dụng máy tính cầm' bị cắt ở cuối trang 2, là lời dặn đề thi, không thuộc bài — đã bỏ khỏi text",
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3030,7 +3159,10 @@
   "verified": "python3 (fractions.Fraction): F(1,5)+F(-4,5) == F(-3,5) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Trùng Đề 2 Bài 1a và Đề 5 Bài 1b"
+  "doubts": "Trùng Đề 2 Bài 1a và Đề 5 Bài 1b",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3063,7 +3195,10 @@
   "verified": "python3 (fractions.Fraction): 11 - 9 + |−3| == 5 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3088,7 +3223,10 @@
   "verified": "python3 (fractions.Fraction): (17+F(1,5))*F(-3,4)-(11+F(1,5))*F(-3,4) == F(-9,2) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3121,7 +3259,10 @@
   "verified": "python3 (fractions.Fraction): 2**2 - F(-5,7)**0 + F(1,3)**4*3**6 == 12 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3143,7 +3284,10 @@
   "verified": "python3 (fractions.Fraction): thay x=5/6 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3170,7 +3314,10 @@
   "verified": "python3 (fractions.Fraction): thay x=11/16 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Trùng Đề 2 Bài 2b"
+  "doubts": "Trùng Đề 2 Bài 2b",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3201,7 +3348,10 @@
   "verified": "python3 (fractions.Fraction): thay x=30: 0.2*30-2-3.75 == (-0.5)**2 → OK",
   "existing": null,
   "new_format_needed": "Thao tác mới 'Tính gọn vế phải'",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3234,7 +3384,10 @@
   "verified": "python3 (fractions.Fraction): thay x=-35: (−32)/(−4) = 8 = 40/5 → OK",
   "existing": null,
   "new_format_needed": "Thao tác mới: 'Nhân chéo (tỉ lệ thức)', 'Phá ngoặc', 'Chuyển hạng tử chứa x sang một vế', 'Thu gọn'. Ô kết quả phải nhận biểu thức chứa x (không chỉ số)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3278,7 +3431,10 @@
   "verified": "python3 (fractions.Fraction): tổng: 41 + 16 + 6 + 37 = 100 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "[không chắc lúc đầu: ảnh 150dpi đọc 'Gạo thơm 43%'; phóng ảnh 300dpi đọc rõ 41%]. Câu a chỉ là đọc số trên biểu đồ."
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Đúng là 41% (gạo thơm) và 16% (gạo nếp)."
  },
  {
   "de": 4,
@@ -3319,7 +3475,10 @@
   "verified": "python3 (fractions.Fraction): F('6.2')*F(37,100) == F('2.294') → OK",
   "existing": "genTK Q1 (ẩn một phần) + Q3; khác: tổng là số thập phân 6,2 và đơn vị triệu tấn",
   "new_format_needed": "genTK Q3 hiện chỉ dùng tổng số nguyên (N ∈ 120…1600) và đơn vị 'học sinh' → cần cho tổng thập phân + đơn vị tuỳ ý",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3524,7 +3683,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: vectơ EB · vectơ ED = 0 → OK",
   "existing": "Như Đề 1 Bài 4a,b (hinh_v1.js GB-a, GB-b1, GB-b2)",
   "new_format_needed": "Dùng lại GUIDE D1a + D1b",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -3752,7 +3914,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ (F = (0; −2)): DF = DC = 2,5; E, D, F thẳng hàng; B, A, F thẳng hàng → OK",
   "existing": "geo.js GB-d1, GB-d2, GB-d3 (CTX_B2, ghi 'Đề 4 – Bài 4'). Bổ sung: bài dẫn",
   "new_format_needed": "GUIDE mới D4b; thêm nguồn 'Hai góc kề bù' vào SOURCES",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -4052,7 +4217,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ (Fraction): N = (24/25; −18/25), M = (12/5; 0), I = (12/5; −9/5); AN ⊥ DF, EM ⊥ DC, A–N–I, E–M–I thẳng hàng và B, D, I thẳng hàng (tích có hướng = 0) → OK",
   "existing": null,
   "new_format_needed": "GUIDE mới D4c (dài, 2 nhánh: △AND = △EMD và △DAE cân); bước rap có 'còn thiếu'; Hộp đồ nghề thiếu mục 'ba điểm thẳng hàng'",
-  "doubts": "Cách giải khác: DI là phân giác của ∠NDM (từ DN = DM) và là tia đối của tia DB — cũng đúng; máy chấm chỉ theo một đường"
+  "doubts": "Cách giải khác: DI là phân giác của ∠NDM (từ DN = DM) và là tia đối của tia DB — cũng đúng; máy chấm chỉ theo một đường",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 4,
@@ -4088,7 +4256,10 @@
   "verified": "python3 (fractions.Fraction): thay x=3, y=-3: 0+5 == 10/2 → OK",
   "existing": null,
   "new_format_needed": "Dạng 'đánh giá hai vế' (chuỗi ô số có nhãn)",
-  "doubts": "Đề 4 không có Bài 5 (nhảy từ Bài 4 sang Bài 6)"
+  "doubts": "Đề 4 không có Bài 5 (nhảy từ Bài 4 sang Bài 6)",
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4117,7 +4288,10 @@
   "verified": "python3 (fractions.Fraction): 12 - 3**2 + F('2.5')/5 == F(7,2) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4138,7 +4312,10 @@
   "verified": "python3 (fractions.Fraction): F(1,5)+F(-4,5) == F(-3,5) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4171,7 +4348,10 @@
   "verified": "python3 (fractions.Fraction): 11-9+3 == 5 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Trùng Đề 4 Bài 1b"
+  "doubts": "Trùng Đề 4 Bài 1b",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4196,7 +4376,10 @@
   "verified": "python3 (fractions.Fraction): == F(-9,2) → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Trùng Đề 4 Bài 1c"
+  "doubts": "Trùng Đề 4 Bài 1c",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4218,7 +4401,10 @@
   "verified": "python3 (fractions.Fraction): thay x=5/6 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Trùng Đề 4 Bài 2a"
+  "doubts": "Trùng Đề 4 Bài 2a",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4245,7 +4431,10 @@
   "verified": "python3 (fractions.Fraction): thay x=11/16 → OK",
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Trùng Đề 2 Bài 2b, Đề 4 Bài 2b"
+  "doubts": "Trùng Đề 2 Bài 2b, Đề 4 Bài 2b",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4274,7 +4463,10 @@
   "verified": "python3 (fractions.Fraction): thay x∈{3,-1}: (x-1)**2 == 4 → OK",
   "existing": "genEQ E6 (k = 1)",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4303,7 +4495,10 @@
   "verified": "python3 (fractions.Fraction): thay x∈{4,-6}: |x+1| == 5 → OK",
   "existing": null,
   "new_format_needed": "Thao tác mới 'Bỏ dấu giá trị tuyệt đối' (|A| = b, b > 0 ⇒ A = b hoặc A = −b)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4358,7 +4553,10 @@
   "verified": "python3 (fractions.Fraction): tổng = 100% → OK",
   "existing": "genTK Q2 (cần thêm bộ môn Bóng đá/Cầu lông/Bóng bàn/Bóng chuyền vào TOPICS)",
   "new_format_needed": null,
-  "doubts": "Đề gốc lỗi đánh máy 'môn thể th ý kiến' (thiếu 'thao khi được hỏi'), giữ nguyên văn"
+  "doubts": "Đề gốc lỗi đánh máy 'môn thể th ý kiến' (thiếu 'thao khi được hỏi'), giữ nguyên văn",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4398,7 +4596,10 @@
   "verified": "python3 (fractions.Fraction): 1200*F(15,100) == 180 → OK",
   "existing": "genTK Q3/Q4",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4520,7 +4721,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: AB = AC → OK",
   "existing": "hinh_v1.js GA-a, GA-a2; trùng Đề 2 Bài 4a",
   "new_format_needed": null,
-  "doubts": "Đề gốc đánh nhãn ý là d), e), f) thay vì a), b), c) — giữ nguyên"
+  "doubts": "Đề gốc đánh nhãn ý là d), e), f) thay vì a), b), c) — giữ nguyên",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4642,7 +4846,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: AD = AE → OK",
   "existing": "hinh_v1.js GA-b1…GA-b5; trùng Đề 2 Bài 4b",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4828,7 +5035,10 @@
   "verified": "python3 (fractions.Fraction): toạ độ: MD = ME và AM ⊥ DE → OK",
   "existing": "geo.js S12 (1 bước về trung trực)",
   "new_format_needed": "GUIDE mới D5f (cùng khuôn D1c)",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 5,
@@ -4860,6 +5070,9 @@
   "verified": "python3 (fractions.Fraction): thay x=-2, y=3: 0**2024 + 0**2023 == 0 → OK",
   "existing": null,
   "new_format_needed": "Dạng 'tổng các số không âm bằng 0' (trắc nghiệm + ô số)",
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  }
 ]
