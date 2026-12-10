@@ -26,7 +26,12 @@ for (const [tag, file] of [
 ]) {
   html = mustReplace(html, `/*${tag}*/`, src(file), tag);
 }
-html = mustReplace(html, '/*SYNCBLOCK*/', adapter('sync-p1.js') + '\n' + adapter('de.js'), 'SYNCBLOCK');
+html = mustReplace(
+  html,
+  '/*SYNCBLOCK*/',
+  adapter('sync-p1.js') + '\n' + adapter('de-items.js') + '\n' + adapter('de.js'),
+  'SYNCBLOCK',
+);
 html = mustReplace(
   html,
   "const KEY=DEMO?'toan7-hk1-demo':'toan7-hk1-v2';",

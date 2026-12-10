@@ -31,7 +31,7 @@ test('Làm đề 1: làm đúng ngay, sai thì được dẫn từng bước, t�
   await toHome(page);
   await page.locator('#lamde').click();
   await expect(page.locator('h1')).toHaveText('Làm đề ôn thi học kỳ I');
-  await expect(page.locator('[data-de]')).toHaveCount(1);
+  await expect(page.locator('[data-de]')).toHaveCount(16); // 15 đề + bộ câu nâng cao
   await page.locator('[data-de="1"]').click();
 
   // 1a: đúng ngay
@@ -90,5 +90,58 @@ test('Làm đề 1: làm đúng ngay, sai thì được dẫn từng bước, t�
   expect(me.state.de['1'].pos).toBe(5);
   expect(me.state.de['1'].res['DE1-1a'].first).toBe(true);
   expect(me.state.de['1'].res['DE1-1b'].steps).toBe(true);
+  expect(errors, errors.join('\n')).toEqual([]);
+});
+
+type DeItem = { id: string; k: string; ans: string | string[] };
+async function deItems(p: Page, n: number): Promise<DeItem[]> {
+  return p.evaluate((n) => {
+    const w = window as unknown as { __de: { sets: () => Record<string, { items: DeItem[] }> } };
+    return w.__de.sets()[n].items.map((x) => ({ id: x.id, k: x.k, ans: x.ans }));
+  }, n);
+}
+async function numRight(p: Page, ans: string | string[]) {
+  await typeAnswer(p, String(Array.isArray(ans) ? ans[0] : ans));
+  await p.locator('#nx').click();
+}
+async function eqStep(p: Page, act: string, extra: string | null, val: string) {
+  await p.locator(`[data-a="${act}"]`).click();
+  if (act === 'move') await p.locator('[data-t="0"]').click();
+  if (extra) {
+    await p.locator('input.mi').first().click();
+    await p.keyboard.type(extra);
+    await p.locator('#okn').click();
+  }
+  await typeAnswer(p, val, '#okr');
+}
+
+test('Làm đề 2–15: câu sinh từ đề cương chạy được, câu trùng ở đề sau không hỏi lại', async ({ page }) => {
+  test.setTimeout(120_000);
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await toHome(page);
+  await expect(page.locator('#lamde')).toContainText('Mới');
+  await page.locator('#lamde').click();
+  await expect(page.locator('[data-de="nc"]')).toContainText('Câu nâng cao');
+
+  // Đề 2: 1a–1d gõ đáp án; 2a x − 7/6 = 1/3; 2b 1/5 + 4/5 · x = 3/4
+  await page.locator('[data-de="2"]').click();
+  for (const it of (await deItems(page, 2)).slice(0, 4)) await numRight(page, it.ans);
+  await expect(page.locator('.eqs div').first()).toContainText('x − 7');
+  await eqStep(page, 'move', null, '3/2');
+  await page.locator('#nx').click();
+  await eqStep(page, 'move', null, '11/20');
+  await eqStep(page, 'div', '4/5', '11/16');
+  await page.locator('#nx').click();
+  await expect(page.locator('.sec')).toContainText('Bài 2 c');
+
+  // Đề 4: 2b chép lại Đề 2 Bài 2b → làm xong 2a là sang thẳng 2c
+  await page.locator('#out').click();
+  await page.locator('#lamde').click();
+  await page.locator('[data-de="4"]').click();
+  for (const it of (await deItems(page, 4)).slice(0, 4)) await numRight(page, it.ans);
+  await eqStep(page, 'move', null, '5/6');
+  await page.locator('#nx').click();
+  await expect(page.locator('.sec')).toContainText('Bài 2 c');
   expect(errors, errors.join('\n')).toEqual([]);
 });
