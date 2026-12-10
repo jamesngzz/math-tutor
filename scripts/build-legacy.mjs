@@ -78,6 +78,30 @@ html = mustReplace(
   'const CTX_A0=`<b>Đề 2 – Bài 4a, Đề 3 – Bài 4b:</b>',
   'nhãn CTX_A0',
 );
+// Founder (10/12): bộ giải tìm x có thêm 2 thao tác mới cho đề cương (lớp {t:'abs'} "Bỏ dấu giá trị
+// tuyệt đối", lớp {t:'exp'} "Đưa hai vế về cùng cơ số"; logic ở legacy-adapters/de.js). Ba chỗ dưới chọn chữ và
+// thao tác đúng theo lớp ngoài cùng; trước đây lớp nào lạ cũng bị coi là "lấy căn".
+const LAYER_TXT =
+  "o.t==='neg'?'Đổi dấu hai vế':o.t==='abs'?'Bỏ dấu giá trị tuyệt đối':o.t==='exp'?'Đưa hai vế về cùng cơ số':'Lấy căn hai vế';";
+html = mustReplace(
+  html,
+  "const right=o.t==='add'?'Chuyển số hạng sang vế phải':o.t==='mul'?`Chia hai vế cho ${fh(o.k,'dec')}`:o.t==='neg'?'Đổi dấu hai vế':'Lấy căn hai vế';",
+  "const right=o.t==='add'?'Chuyển số hạng sang vế phải':o.t==='mul'?`Chia hai vế cho ${fh(o.k,'dec')}`:" +
+    LAYER_TXT,
+  'bước đúng (right)',
+);
+html = mustReplace(
+  html,
+  "writeResult(o.t==='add'?'move':o.t==='mul'?'div':o.t==='neg'?'neg':'sqrt',tm)",
+  "writeResult(o.t==='add'?'move':o.t==='mul'?'div':o.t==='neg'?'neg':o.t==='abs'?'abs':o.t==='exp'?'base':'sqrt',tm)",
+  'làm bước đúng',
+);
+html = mustReplace(
+  html,
+  "?`Chia hai vế cho ${fh(o.k,'dec')}`:o.t==='neg'?'Đổi dấu hai vế':'Lấy căn hai vế';\n",
+  "?`Chia hai vế cho ${fh(o.k,'dec')}`:" + LAYER_TXT + '\n',
+  'chữ bước (how)',
+);
 // Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
 html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
 
