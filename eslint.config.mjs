@@ -20,4 +20,20 @@ export default tseslint.config(
     files: ['scripts/**/*.mjs', '**/*.config.{js,mjs,ts}'],
     languageOptions: { globals: { process: 'readonly', console: 'readonly', URL: 'readonly' } },
   },
+  {
+    files: ['toan9/**/*.mjs'],
+    languageOptions: { globals: { process: 'readonly', console: 'readonly', URL: 'readonly' } },
+  },
+  {
+    files: ['toan9/web/src/**/*.js'],
+    languageOptions: {
+      globals: {
+        window: 'readonly',
+        document: 'readonly',
+        localStorage: 'readonly',
+        navigator: 'readonly',
+        btoa: 'readonly',
+      },
+    },
+  },
 );
