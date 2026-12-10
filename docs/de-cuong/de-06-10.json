@@ -1,0 +1,5433 @@
+[
+ {
+  "de": 6,
+  "bai": 1,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tính giá trị biểu thức (tính hợp lí nếu có thể): 1/4 + 2/5 · (−3)/2",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−7/20",
+  "solution": "1/4 + 2/5 · (−3)/2 = 1/4 + (−3)/5 = 5/20 − 12/20 = −7/20.",
+  "steps": [
+   {
+    "lam": "Nhân trước: 2/5 · (−3)/2",
+    "ket_qua": "−3/5"
+   },
+   {
+    "lam": "Quy đồng 1/4 và −3/5 (mẫu 20)",
+    "ket_qua": "5/20 − 12/20"
+   },
+   {
+    "lam": "Cộng",
+    "ket_qua": "−7/20"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Fraction(1,4)+Fraction(2,5)*Fraction(-3,2) == Fraction(-7,20)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 1,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tính: |0,5| · √100 − √(1/4)",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "9/2",
+  "solution": "|0,5| · √100 − √(1/4) = 0,5 · 10 − 1/2 = 5 − 1/2 = 9/2.",
+  "steps": [
+   {
+    "lam": "|0,5|",
+    "ket_qua": "1/2"
+   },
+   {
+    "lam": "√100",
+    "ket_qua": "10"
+   },
+   {
+    "lam": "√(1/4)",
+    "ket_qua": "1/2"
+   },
+   {
+    "lam": "Nhân: 1/2 · 10",
+    "ket_qua": "5"
+   },
+   {
+    "lam": "Trừ: 5 − 1/2",
+    "ket_qua": "9/2"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Fraction(1,2)*10-Fraction(1,2) == Fraction(9,2)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 1,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tính: (2⁴ · √0,04 · 8) / (√0,01 · 4)",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "64",
+  "solution": "(2⁴ · √0,04 · 8)/(√0,01 · 4) = (16 · 0,2 · 8)/(0,1 · 4) = 25,6 / 0,4 = 64.",
+  "steps": [
+   {
+    "lam": "2⁴",
+    "ket_qua": "16"
+   },
+   {
+    "lam": "√0,04",
+    "ket_qua": "0,2"
+   },
+   {
+    "lam": "√0,01",
+    "ket_qua": "0,1"
+   },
+   {
+    "lam": "Tử: 16 · 0,2 · 8",
+    "ket_qua": "25,6"
+   },
+   {
+    "lam": "Mẫu: 0,1 · 4",
+    "ket_qua": "0,4"
+   },
+   {
+    "lam": "Chia tử cho mẫu",
+    "ket_qua": "64"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "(16*Fraction(2,10)*8)/(Fraction(1,10)*4) == 64"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 2,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tìm x, biết: −x − 3/2 = (−5)/4",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = −1/4",
+  "solution": "−x = −5/4 + 3/2 = 1/4 ⇒ x = −1/4.",
+  "steps": [
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải (−3/2)",
+    "sau_buoc": "−x = 1/4"
+   },
+   {
+    "thao_tac": "Đổi dấu hai vế",
+    "sau_buoc": "x = −1/4"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=Fraction(-1,4): -x-Fraction(3,2) == Fraction(-5,4)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 2,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tìm x, biết: 2^(x−1) = 19 − 1/2 · √36",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 5",
+  "solution": "Vế phải: 19 − 1/2 · 6 = 19 − 3 = 16 = 2⁴. Vậy 2^(x−1) = 2⁴ ⇒ x − 1 = 4 ⇒ x = 5.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tính gọn vế phải",
+    "sau_buoc": "2^(x−1) = 16"
+   },
+   {
+    "thao_tac": "[mới] Đưa hai vế về lũy thừa cùng cơ số",
+    "sau_buoc": "2^(x−1) = 2⁴"
+   },
+   {
+    "thao_tac": "[mới] Cùng cơ số thì số mũ bằng nhau",
+    "sau_buoc": "x − 1 = 4"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "x = 5"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=5: 2**(x-1) == 19-Fraction(1,2)*6 (16 == 16)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
+   "Thao tác mới \"Đưa về lũy thừa cùng cơ số\" + \"Cùng cơ số ⇒ số mũ bằng nhau\"; ô nhập cần gõ được số mũ chứa x (2^(x−1))"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 2,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tìm x, biết: (x² + 1)(3x − 4) = 0",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 4/3",
+  "solution": "Vì x² ≥ 0 nên x² + 1 ≥ 1 > 0, do đó 3x − 4 = 0 ⇒ 3x = 4 ⇒ x = 4/3.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tích bằng 0 thì một thừa số bằng 0",
+    "sau_buoc": "x² + 1 = 0 hoặc 3x − 4 = 0"
+   },
+   {
+    "thao_tac": "[mới] Xét nhánh x² + 1 = 0: chọn \"vô nghiệm\"",
+    "sau_buoc": "vô nghiệm (x² + 1 ≥ 1)"
+   },
+   {
+    "thao_tac": "Nhánh 3x − 4 = 0: Chuyển một số hạng sang vế phải",
+    "sau_buoc": "3x = 4"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (3)",
+    "sau_buoc": "x = 4/3"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=Fraction(4,3): (x*x+1)*(3*x-4) == 0; x²+1>0 với mọi x"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tích bằng 0\" (tách thành 2 nhánh, giải từng nhánh)",
+   "Nút/đáp án \"vô nghiệm\" cho một nhánh"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 3,
+  "y": "a",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Kẻ BD vuông góc với AC tại D, kẻ CE vuông góc với AB tại E. a) Chứng minh tam giác ADE cân.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, góc A nhọn. D là chân đường vuông góc từ B xuống AC, E là chân đường vuông góc từ C xuống AB. I = BD ∩ CE. Kí hiệu góc vuông tại D và E.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1.5,
+     0
+    ],
+    "C": [
+     1.5,
+     0
+    ],
+    "D": [
+     1.13,
+     0.986
+    ],
+    "E": [
+     -1.13,
+     0.986
+    ],
+    "I": [
+     0,
+     0.5625
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ]
+   ],
+   "vuong_goc": [
+    "BD ⊥ AC tại D",
+    "CE ⊥ AB tại E"
+   ],
+   "doan_ve": [
+    "AB",
+    "AC",
+    "BC",
+    "BD",
+    "CE",
+    "DE",
+    "AI (câu d)"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "A",
+     "I"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "△ADE cân tại A (AD = AE)",
+  "solution": "Xét △ABD và △ACE có: ∠ADB = ∠AEC = 90° (gt); AB = AC (△ABC cân tại A); ∠A chung. ⇒ △ABD = △ACE (cạnh huyền – góc nhọn) ⇒ AD = AE (hai cạnh tương ứng) ⇒ △ADE cân tại A.",
+  "steps": [
+   {
+    "t": "nho",
+    "q": "Muốn chứng minh △ADE cân tại A, cần chứng minh hai đoạn nào bằng nhau? Dùng cách nào?",
+    "ten": "AD = AE",
+    "need": [
+     "Hai tam giác bằng nhau"
+    ]
+   },
+   {
+    "t": "tamgiac",
+    "q": "Hai tam giác chứa AD và AE, đúng thứ tự đỉnh",
+    "dap_an": "△ABD = △ACE (A↔A, B↔C, D↔E)",
+    "chap_nhan_them": "△DBC = △ECB rồi CD = BE ⇒ AD = AE"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "AB = AC",
+      "Tam giác cân"
+     ],
+     [
+      "∠BAD = ∠CAE (∠A chung)",
+      "Cạnh chung hoặc góc chung"
+     ],
+     [
+      "∠ADB = ∠AEC = 90°",
+      "Giả thiết (đề cho)"
+     ]
+    ],
+    "forbid": [
+     "AD = AE",
+     "∠ABD = ∠ACE",
+     "BD = CE"
+    ],
+    "kase": "Cạnh huyền – góc nhọn"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "∠ADB = ∠AEC = 90° (gt)",
+      []
+     ],
+     [
+      "b",
+      "AB = AC (△ABC cân tại A)",
+      []
+     ],
+     [
+      "c",
+      "∠A chung",
+      []
+     ],
+     [
+      "d",
+      "△ABD = △ACE (cạnh huyền – góc nhọn)",
+      [
+       "a",
+       "b",
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "AD = AE (hai cạnh tương ứng)",
+      [
+       "d"
+      ]
+     ],
+     [
+      "f",
+      "△ADE cân tại A",
+      [
+       "e"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình; toạ độ hình mẫu cho AD = AE ≈ 3.10 (kiểm bằng Python)"
+  },
+  "existing": "PD1, PD2, PD3 (geo.js, dạng trắc nghiệm) — bổ sung bản bài dẫn GEO_GUIDE",
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 3,
+  "y": "b",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Kẻ BD vuông góc với AC tại D, kẻ CE vuông góc với AB tại E. b) Chứng minh DE // BC.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, góc A nhọn. D là chân đường vuông góc từ B xuống AC, E là chân đường vuông góc từ C xuống AB. I = BD ∩ CE. Kí hiệu góc vuông tại D và E.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1.5,
+     0
+    ],
+    "C": [
+     1.5,
+     0
+    ],
+    "D": [
+     1.13,
+     0.986
+    ],
+    "E": [
+     -1.13,
+     0.986
+    ],
+    "I": [
+     0,
+     0.5625
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ]
+   ],
+   "vuong_goc": [
+    "BD ⊥ AC tại D",
+    "CE ⊥ AB tại E"
+   ],
+   "doan_ve": [
+    "AB",
+    "AC",
+    "BC",
+    "BD",
+    "CE",
+    "DE",
+    "AI (câu d)"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "A",
+     "I"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "DE // BC",
+  "solution": "△ADE cân tại A ⇒ ∠ADE = (180° − ∠A) : 2. △ABC cân tại A ⇒ ∠ACB = (180° − ∠A) : 2. ⇒ ∠ADE = ∠ACB, hai góc ở vị trí đồng vị ⇒ DE // BC.",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Góc đồng vị",
+     "Góc so le trong"
+    ],
+    "okx": [
+     "Góc trong cùng phía"
+    ]
+   },
+   {
+    "t": "loc",
+    "rows": [
+     [
+      "Góc đồng vị",
+      "Thử"
+     ],
+     [
+      "Góc so le trong",
+      "Thử"
+     ],
+     [
+      "Cùng vuông góc với một đường thẳng thứ ba",
+      "Loại"
+     ]
+    ]
+   },
+   {
+    "t": "ten",
+    "q": "Viết một cặp góc đồng vị của DE và BC (cát tuyến AC hoặc AB)",
+    "accept": [
+     [
+      "ADE",
+      "ACB"
+     ],
+     [
+      "AED",
+      "ABC"
+     ]
+    ]
+   },
+   {
+    "t": "nguoc",
+    "q": "Dùng cách nào để có ∠ADE = ∠ACB?",
+    "need": [
+     "Tam giác cân"
+    ],
+    "ghi_chu": "cả △ADE và △ABC cân tại A, góc đáy = (180° − ∠A) : 2"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "△ADE cân tại A (câu a) ⇒ ∠ADE = (180° − ∠A) : 2",
+      []
+     ],
+     [
+      "b",
+      "△ABC cân tại A ⇒ ∠ACB = (180° − ∠A) : 2",
+      []
+     ],
+     [
+      "c",
+      "∠ADE = ∠ACB",
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      "d",
+      "DE // BC (hai góc đồng vị bằng nhau)",
+      [
+       "c"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình; toạ độ: D, E cùng tung độ 0.986 ⇒ DE nằm ngang // BC"
+  },
+  "existing": "PD4, PD5 (geo.js, trắc nghiệm) — bổ sung bản GEO_GUIDE",
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 3,
+  "y": "c",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Kẻ BD vuông góc với AC tại D, kẻ CE vuông góc với AB tại E. c) Gọi I là giao điểm của BD và CE. Chứng minh IB = IC.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, góc A nhọn. D là chân đường vuông góc từ B xuống AC, E là chân đường vuông góc từ C xuống AB. I = BD ∩ CE. Kí hiệu góc vuông tại D và E.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1.5,
+     0
+    ],
+    "C": [
+     1.5,
+     0
+    ],
+    "D": [
+     1.13,
+     0.986
+    ],
+    "E": [
+     -1.13,
+     0.986
+    ],
+    "I": [
+     0,
+     0.5625
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ]
+   ],
+   "vuong_goc": [
+    "BD ⊥ AC tại D",
+    "CE ⊥ AB tại E"
+   ],
+   "doan_ve": [
+    "AB",
+    "AC",
+    "BC",
+    "BD",
+    "CE",
+    "DE",
+    "AI (câu d)"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "A",
+     "I"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "IB = IC",
+  "solution": "Xét △EBC và △DCB có: ∠BEC = ∠CDB = 90° (gt); BC chung; ∠EBC = ∠DCB (△ABC cân tại A) ⇒ △EBC = △DCB (cạnh huyền – góc nhọn) ⇒ ∠ECB = ∠DBC (hai góc tương ứng) hay ∠ICB = ∠IBC ⇒ △IBC cân tại I ⇒ IB = IC.",
+  "steps": [
+   {
+    "t": "nho",
+    "q": "Muốn có IB = IC em dùng cách nào?",
+    "need": [
+     "Tam giác cân"
+    ],
+    "okx": [
+     "Hai tam giác bằng nhau"
+    ]
+   },
+   {
+    "t": "ten",
+    "q": "Hai góc nào của △IBC cần bằng nhau?",
+    "accept": [
+     [
+      "IBC",
+      "ICB"
+     ]
+    ]
+   },
+   {
+    "t": "nguoc",
+    "q": "Dùng cách nào để có ∠IBC = ∠ICB?",
+    "need": [
+     "Hai tam giác bằng nhau"
+    ]
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△EBC = △DCB (E↔D, B↔C, C↔B)",
+    "chap_nhan_them": "△ABD = △ACE ⇒ ∠ABD = ∠ACE, rồi lấy ∠ABC − ∠ABD = ∠ACB − ∠ACE"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "BC = CB (cạnh chung)",
+      "Cạnh chung hoặc góc chung"
+     ],
+     [
+      "∠EBC = ∠DCB",
+      "Tam giác cân"
+     ],
+     [
+      "∠BEC = ∠CDB = 90°",
+      "Giả thiết (đề cho)"
+     ]
+    ],
+    "forbid": [
+     "IB = IC",
+     "∠IBC = ∠ICB",
+     "BD = CE"
+    ],
+    "kase": "Cạnh huyền – góc nhọn"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "∠BEC = ∠CDB = 90° (gt)",
+      []
+     ],
+     [
+      "b",
+      "BC chung",
+      []
+     ],
+     [
+      "c",
+      "∠EBC = ∠DCB (△ABC cân tại A)",
+      []
+     ],
+     [
+      "d",
+      "△EBC = △DCB (cạnh huyền – góc nhọn)",
+      [
+       "a",
+       "b",
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "∠ICB = ∠IBC (hai góc tương ứng)",
+      [
+       "d"
+      ]
+     ],
+     [
+      "f",
+      "△IBC cân tại I ⇒ IB = IC",
+      [
+       "e"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình; toạ độ: I = (0; 0,5625) cách đều B, C"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 3,
+  "y": "d",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Kẻ BD vuông góc với AC tại D, kẻ CE vuông góc với AB tại E. d) Chứng minh AI ⊥ BC.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, góc A nhọn. D là chân đường vuông góc từ B xuống AC, E là chân đường vuông góc từ C xuống AB. I = BD ∩ CE. Kí hiệu góc vuông tại D và E.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1.5,
+     0
+    ],
+    "C": [
+     1.5,
+     0
+    ],
+    "D": [
+     1.13,
+     0.986
+    ],
+    "E": [
+     -1.13,
+     0.986
+    ],
+    "I": [
+     0,
+     0.5625
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ]
+   ],
+   "vuong_goc": [
+    "BD ⊥ AC tại D",
+    "CE ⊥ AB tại E"
+   ],
+   "doan_ve": [
+    "AB",
+    "AC",
+    "BC",
+    "BD",
+    "CE",
+    "DE",
+    "AI (câu d)"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "D",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "I",
+     "D"
+    ],
+    [
+     "C",
+     "I",
+     "E"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "A",
+     "I"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "AI ⊥ BC",
+  "solution": "AB = AC (gt) nên A thuộc đường trung trực của BC. IB = IC (câu c) nên I thuộc đường trung trực của BC. ⇒ AI là đường trung trực của BC ⇒ AI ⊥ BC. (Cách khác: △ABI = △ACI (c.c.c) ⇒ ∠BAI = ∠CAI; gọi H = AI ∩ BC, △ABH = △ACH (c.g.c) ⇒ ∠AHB = ∠AHC = 90°.)",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Đường trung trực"
+    ],
+    "okx": [
+     "Hai góc kề bù",
+     "Hai tam giác bằng nhau"
+    ]
+   },
+   {
+    "t": "loc",
+    "rows": [
+     [
+      "Đường trung trực",
+      "Thử"
+     ],
+     [
+      "Cùng vuông góc với một đường thẳng thứ ba",
+      "Loại"
+     ]
+    ]
+   },
+   {
+    "t": "ten",
+    "q": "Hai điểm nào cùng cách đều B và C? Gõ hai cặp đoạn bằng nhau.",
+    "accept": [
+     [
+      "AB = AC"
+     ],
+     [
+      "IB = IC"
+     ]
+    ]
+   },
+   {
+    "t": "nguoc",
+    "q": "IB = IC lấy từ đâu?",
+    "need": [
+     "Câu trước đã chứng minh (nguồn)"
+    ]
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "AB = AC (△ABC cân tại A) ⇒ A thuộc đường trung trực của BC",
+      []
+     ],
+     [
+      "b",
+      "IB = IC (câu c) ⇒ I thuộc đường trung trực của BC",
+      []
+     ],
+     [
+      "c",
+      "AI là đường trung trực của BC",
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      "d",
+      "AI ⊥ BC",
+      [
+       "c"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình; toạ độ: A(0;4), I(0;0,5625) ⇒ AI thẳng đứng ⊥ BC nằm ngang"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Bước \"nguoc\" ở đây chọn nguồn (SOURCES: Câu trước đã chứng minh), không phải mục Hộp đồ nghề — cần cho phép bước nguoc chọn từ SOURCES, hoặc gộp vào bước rap"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 4,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Quan sát biểu đồ đoạn thẳng sau: a) Biểu đồ trên cho biết thông tin gi?",
+  "figure": {
+   "loai": "biểu đồ đoạn thẳng (1 đường)",
+   "tieu_de": "Doanh thu trong 12 tháng của cửa hàng A",
+   "truc_ngang": "Năm [không chắc: nhãn trục in là \"Năm\", thực chất là tháng 1–12]",
+   "truc_dung": "Doanh thu (triệu đồng), 0–90, vạch 10",
+   "diem": [
+    [
+     1,
+     52
+    ],
+    [
+     2,
+     54
+    ],
+    [
+     3,
+     56
+    ],
+    [
+     4,
+     68
+    ],
+    [
+     5,
+     50
+    ],
+    [
+     6,
+     64
+    ],
+    [
+     7,
+     60
+    ],
+    [
+     8,
+     70
+    ],
+    [
+     9,
+     62
+    ],
+    [
+     10,
+     52
+    ],
+    [
+     11,
+     70
+    ],
+    [
+     12,
+     85
+    ]
+   ]
+  },
+  "type": "STAT_MCQ",
+  "answer": "Doanh thu từng tháng trong 12 tháng của cửa hàng A (đơn vị triệu đồng)",
+  "solution": "Biểu đồ cho biết doanh thu (triệu đồng) của cửa hàng A trong từng tháng của 12 tháng.",
+  "steps": [
+   {
+    "q": "Biểu đồ trên cho biết thông tin gì?",
+    "options": [
+     "Doanh thu từng tháng trong 12 tháng của cửa hàng A (đúng)",
+     "Số khách đến cửa hàng A trong từng tháng",
+     "Tổng doanh thu của 12 cửa hàng trong một năm",
+     "Lợi nhuận cửa hàng A thu được trong 12 năm"
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Đọc biểu đồ, không có phép tính"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Vẽ SVG biểu đồ đoạn thẳng (web hiện chỉ có biểu đồ quạt pieSVG)"
+  ],
+  "doubts": [
+   "[không chắc: đề in \"thông tin gi\" (thiếu dấu), trục ngang ghi \"Năm\" nhưng giá trị là tháng 1–12]"
+  ]
+ },
+ {
+  "de": 6,
+  "bai": 4,
+  "y": "b",
+  "diem": 0.5,
+  "text": "b) Tháng nào cửa hàng có doanh thu cao nhất? Tháng nào cửa hàng có doanh thu thấp nhất?",
+  "figure": {
+   "loai": "biểu đồ đoạn thẳng (1 đường)",
+   "tieu_de": "Doanh thu trong 12 tháng của cửa hàng A",
+   "truc_ngang": "Năm [không chắc: nhãn trục in là \"Năm\", thực chất là tháng 1–12]",
+   "truc_dung": "Doanh thu (triệu đồng), 0–90, vạch 10",
+   "diem": [
+    [
+     1,
+     52
+    ],
+    [
+     2,
+     54
+    ],
+    [
+     3,
+     56
+    ],
+    [
+     4,
+     68
+    ],
+    [
+     5,
+     50
+    ],
+    [
+     6,
+     64
+    ],
+    [
+     7,
+     60
+    ],
+    [
+     8,
+     70
+    ],
+    [
+     9,
+     62
+    ],
+    [
+     10,
+     52
+    ],
+    [
+     11,
+     70
+    ],
+    [
+     12,
+     85
+    ]
+   ]
+  },
+  "type": "STAT_NUM",
+  "answer": "Cao nhất: tháng 12 (85 triệu đồng); thấp nhất: tháng 5 (50 triệu đồng)",
+  "solution": "Điểm cao nhất của đường là tháng 12 (85 triệu đồng). Điểm thấp nhất là tháng 5 (50 triệu đồng).",
+  "steps": [
+   {
+    "q": "Tháng có doanh thu cao nhất là tháng mấy?",
+    "ans": 12
+   },
+   {
+    "q": "Tháng có doanh thu thấp nhất là tháng mấy?",
+    "ans": 5
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "v=[52,54,56,68,50,64,60,70,62,52,70,85]; v.index(max(v))+1 == 12; v.index(min(v))+1 == 5"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Biểu đồ đoạn thẳng SVG"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 6,
+  "bai": 5,
+  "y": "",
+  "diem": 1.0,
+  "text": "Một cửa hàng pizza niêm yết giá tiền như sau: Bạn Peter muốn mua 2 cái bánh cỡ to, 3 cái bánh cỡ vừa và 2 cái bánh cỡ nhỏ. Bạn Peter được giảm giá 10% tổng số tiền của hóa đơn và bạn đưa cho người bán hàng 100 đô la. Hỏi người bán hàng phải trả lại cho Peter bao nhiêu tiền? (Bảng: Cỡ to 11,5; Cỡ vừa 9,5; Cỡ nhỏ 6,75 đôla)",
+  "figure": {
+   "loai": "bảng",
+   "cot": [
+    "Bánh pizza",
+    "Giá tiền (đôla)"
+   ],
+   "dong": [
+    [
+     "Cỡ to",
+     "11,5"
+    ],
+    [
+     "Cỡ vừa",
+     "9,5"
+    ],
+    [
+     "Cỡ nhỏ",
+     "6,75"
+    ]
+   ]
+  },
+  "type": "WORD_NUM",
+  "answer": "41,5 đô la",
+  "solution": "Tổng tiền: 2 · 11,5 + 3 · 9,5 + 2 · 6,75 = 23 + 28,5 + 13,5 = 65 (đô la). Sau khi giảm 10%: 65 · (100% − 10%) = 65 · 0,9 = 58,5 (đô la). Tiền trả lại: 100 − 58,5 = 41,5 (đô la).",
+  "steps": [
+   {
+    "q": "Tổng tiền hóa đơn chưa giảm (đô la)",
+    "ans": "65"
+   },
+   {
+    "q": "Số tiền phải trả sau khi giảm 10%",
+    "ans": "58,5"
+   },
+   {
+    "q": "Người bán trả lại Peter",
+    "ans": "41,5"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "t=2*11.5+3*9.5+2*6.75=65; 100-t*Fraction(9,10) == Fraction(83,2) = 41,5"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 1,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tính giá trị biểu thức (tính hợp lí nếu có thể): (−5)/9 + (−7)/11 + 14/9 − 3/11",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "1/11",
+  "solution": "= [(−5)/9 + 14/9] + [(−7)/11 − 3/11] = 9/9 + (−10)/11 = 1 − 10/11 = 1/11.",
+  "steps": [
+   {
+    "lam": "Nhóm các phân số cùng mẫu 9: (−5)/9 + 14/9",
+    "ket_qua": "1"
+   },
+   {
+    "lam": "Nhóm cùng mẫu 11: (−7)/11 − 3/11",
+    "ket_qua": "−10/11"
+   },
+   {
+    "lam": "Cộng: 1 + (−10/11)",
+    "ket_qua": "1/11"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(-5,9)+F(-7,11)+F(14,9)-F(3,11) == F(1,11)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 1,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tính: √(4/25) + 2 · (1/3)²",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "28/45",
+  "solution": "= 2/5 + 2 · 1/9 = 2/5 + 2/9 = 18/45 + 10/45 = 28/45.",
+  "steps": [
+   {
+    "lam": "√(4/25)",
+    "ket_qua": "2/5"
+   },
+   {
+    "lam": "(1/3)²",
+    "ket_qua": "1/9"
+   },
+   {
+    "lam": "Nhân: 2 · 1/9",
+    "ket_qua": "2/9"
+   },
+   {
+    "lam": "Cộng: 2/5 + 2/9",
+    "ket_qua": "28/45"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(2,5)+2*F(1,3)**2 == F(28,45)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 1,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tính: 3/4 : (√25/8 · 4 + 3/2) − |−5/4|",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−17/16",
+  "solution": "= 3/4 : (5/8 · 4 + 3/2) − 5/4 = 3/4 : (5/2 + 3/2) − 5/4 = 3/4 : 4 − 5/4 = 3/16 − 20/16 = −17/16.",
+  "steps": [
+   {
+    "lam": "√25",
+    "ket_qua": "5"
+   },
+   {
+    "lam": "Trong ngoặc, nhân trước: 5/8 · 4",
+    "ket_qua": "5/2"
+   },
+   {
+    "lam": "Trong ngoặc: 5/2 + 3/2",
+    "ket_qua": "4"
+   },
+   {
+    "lam": "|−5/4|",
+    "ket_qua": "5/4"
+   },
+   {
+    "lam": "Chia: 3/4 : 4",
+    "ket_qua": "3/16"
+   },
+   {
+    "lam": "Trừ: 3/16 − 5/4",
+    "ket_qua": "−17/16"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(3,4)/(F(5,8)*4+F(3,2))-F(5,4) == F(-17,16)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: √25/8 đọc là (√25)/8, tức căn chỉ phủ 25 — theo ảnh thì đúng vậy]"
+  ]
+ },
+ {
+  "de": 7,
+  "bai": 2,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tìm x, biết: 3/2 x + 2 1/4 = 8",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 23/6",
+  "solution": "3/2 x = 8 − 9/4 = 23/4 ⇒ x = 23/4 : 3/2 = 23/6.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Đổi hỗn số 2 1/4 (hoặc để nguyên, ô nhập nhận hỗn số)",
+    "sau_buoc": "3/2 x + 9/4 = 8"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "3/2 x = 23/4"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (3/2)",
+    "sau_buoc": "x = 23/6"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=F(23,6): F(3,2)*x+F(9,4) == 8"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 2,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tìm x, biết: 2/5 x + (3/4)² = x − 1/5",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 61/48",
+  "solution": "2/5 x + 9/16 = x − 1/5 ⇒ 9/16 + 1/5 = x − 2/5 x ⇒ 61/80 = 3/5 x ⇒ x = 61/80 : 3/5 = 61/48.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tính gọn vế trái: (3/4)²",
+    "sau_buoc": "2/5 x + 9/16 = x − 1/5"
+   },
+   {
+    "thao_tac": "[mới] Chuyển các hạng tử chứa x về một vế, số về vế kia",
+    "sau_buoc": "9/16 + 1/5 = x − 2/5 x"
+   },
+   {
+    "thao_tac": "[mới] Thu gọn hai vế",
+    "sau_buoc": "61/80 = 3/5 x"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (3/5)",
+    "sau_buoc": "x = 61/48"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=F(61,48): F(2,5)*x+F(9,16) == x-F(1,5) (cả hai = 257/240)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
+   "Thao tác mới \"Chuyển hạng tử chứa x sang một vế\" (x có ở cả hai vế) + \"Thu gọn\""
+  ],
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 2,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tìm x, biết: 3 · (x − 1/8)² − √(81/4) = (−45)/64",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 5/4; x = −1",
+  "solution": "√(81/4) = 9/2. 3(x − 1/8)² = −45/64 + 9/2 = 243/64 ⇒ (x − 1/8)² = 81/64 ⇒ x − 1/8 = 9/8 hoặc x − 1/8 = −9/8 ⇒ x = 5/4 hoặc x = −1.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tính gọn: √(81/4)",
+    "sau_buoc": "3(x − 1/8)² − 9/2 = −45/64"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "3(x − 1/8)² = 243/64"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (3)",
+    "sau_buoc": "(x − 1/8)² = 81/64"
+   },
+   {
+    "thao_tac": "Lấy căn hai vế",
+    "sau_buoc": "x − 1/8 = 9/8 hoặc x − 1/8 = −9/8"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "x = 5/4; x = −1"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x∈{5/4,−1}: 3*(x-F(1,8))**2-F(9,2) == F(-45,64)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 3,
+  "y": "",
+  "diem": 1.0,
+  "text": "Cho đường thẳng z cắt hai lượt tại hai điểm A và B như hình vẽ. Biết hai đường thẳng x, y song song với nhau. [không chắc: đề không ghi câu hỏi; ngầm hiểu: tính số đo ∠B1, ∠B2]",
+  "figure": {
+   "mo_ta": "Hai đường thẳng nằm ngang x (trên) và y (dưới) song song. Đường thẳng z chéo, đi lên sang phải, cắt x tại A, cắt y tại B. Tại A: góc A1 = 60° ở phía dưới x, bên trái z (giữa tia A về phía x-trái và tia AB). Tại B: góc B1 ở phía dưới y, bên trái z (giữa tia y-trái và tia z đi xuống); góc B2 (hai cung) ở phía dưới y, bên phải z, ghi 120°.",
+   "toa_do": {
+    "A": [
+     3,
+     3
+    ],
+    "B": [
+     1.27,
+     0
+    ],
+    "x_trai": [
+     -2,
+     3
+    ],
+    "x_phai": [
+     6,
+     3
+    ],
+    "y_trai": [
+     -2,
+     0
+    ],
+    "y_phai": [
+     6,
+     0
+    ],
+    "z_tren": [
+     4,
+     4.73
+    ],
+    "z_duoi": [
+     0.4,
+     -1.5
+    ]
+   }
+  },
+  "type": "GEO_NUM",
+  "answer": "∠B1 = 60°; ∠B2 = 120°",
+  "solution": "Vì x // y nên ∠B1 = ∠A1 = 60° (hai góc đồng vị). ∠B1 + ∠B2 = 180° (hai góc kề bù) ⇒ ∠B2 = 180° − 60° = 120°.",
+  "steps": [
+   {
+    "t": "nguoc",
+    "q": "∠A1 và ∠B1 là cặp góc gì? (chọn 1 mục Hộp đồ nghề)",
+    "need": [
+     "Góc đồng vị"
+    ]
+   },
+   {
+    "t": "tinh",
+    "q": "∠B1 = ? (độ)",
+    "ans": 60
+   },
+   {
+    "t": "nguoc",
+    "q": "∠B1 và ∠B2 là cặp góc gì?",
+    "need": [
+     "Hai góc kề bù"
+    ]
+   },
+   {
+    "t": "tinh",
+    "q": "∠B2 = ? (độ)",
+    "ans": 120
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "180-60 == 120"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: đề thiếu câu hỏi (\"cắt hai lượt\" có lẽ là \"cắt hai đường thẳng x, y lần lượt\"); hình đã ghi sẵn 120° ở góc B2 nên có thể đề gốc chỉ hỏi ∠B1, hoặc hỏi giải thích. Cần giáo viên chốt câu hỏi]"
+  ]
+ },
+ {
+  "de": 7,
+  "bai": 4,
+  "y": "a",
+  "diem": 0.75,
+  "text": "Cho △ABC cân tại A. Gọi AD là tia phân giác của ∠BAC (D ∈ BC). Kẻ DE ⊥ AB tại E, DF ⊥ AC tại F. a) Chứng minh △ABD = △ACD.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, AD là tia phân giác góc A (D ∈ BC, D là trung điểm BC). E là chân vuông góc từ D xuống AB, F là chân vuông góc từ D xuống AC. Nối EF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -2,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     -1.6,
+     0.8
+    ],
+    "F": [
+     1.6,
+     0.8
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "F",
+     "C"
+    ],
+    [
+     "B",
+     "D",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "DE ⊥ AB tại E",
+    "DF ⊥ AC tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "F",
+     "C"
+    ],
+    [
+     "B",
+     "D",
+     "C"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "D",
+     "F"
+    ],
+    [
+     "E",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "△ABD = △ACD (c.g.c)",
+  "solution": "Xét △ABD và △ACD có: AB = AC (△ABC cân tại A); ∠BAD = ∠CAD (AD là tia phân giác); AD chung ⇒ △ABD = △ACD (c.g.c).",
+  "steps": [
+   {
+    "t": "tamgiac",
+    "dap_an": "△ABD = △ACD (A↔A, B↔C, D↔D)"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "AB = AC",
+      "Tam giác cân"
+     ],
+     [
+      "∠BAD = ∠CAD",
+      "Tia phân giác"
+     ],
+     [
+      "AD = AD",
+      "Cạnh chung hoặc góc chung"
+     ]
+    ],
+    "forbid": [
+     "BD = CD",
+     "∠ABD = ∠ACD",
+     "∠ADB = ∠ADC"
+    ],
+    "kase": "c.g.c"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "AB = AC (△ABC cân tại A)",
+      []
+     ],
+     [
+      "b",
+      "∠BAD = ∠CAD (AD là tia phân giác)",
+      []
+     ],
+     [
+      "c",
+      "AD chung",
+      []
+     ],
+     [
+      "d",
+      "△ABD = △ACD (c.g.c)",
+      [
+       "a",
+       "b",
+       "c"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 4,
+  "y": "b",
+  "diem": 0.75,
+  "text": "Cho △ABC cân tại A. Gọi AD là tia phân giác của ∠BAC (D ∈ BC). Kẻ DE ⊥ AB tại E, DF ⊥ AC tại F. b) Chứng minh DE = DF.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, AD là tia phân giác góc A (D ∈ BC, D là trung điểm BC). E là chân vuông góc từ D xuống AB, F là chân vuông góc từ D xuống AC. Nối EF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -2,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     -1.6,
+     0.8
+    ],
+    "F": [
+     1.6,
+     0.8
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "F",
+     "C"
+    ],
+    [
+     "B",
+     "D",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "DE ⊥ AB tại E",
+    "DF ⊥ AC tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "F",
+     "C"
+    ],
+    [
+     "B",
+     "D",
+     "C"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "D",
+     "F"
+    ],
+    [
+     "E",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "DE = DF",
+  "solution": "Xét △AED và △AFD (vuông tại E, F) có: AD chung (cạnh huyền); ∠EAD = ∠FAD (AD là tia phân giác) ⇒ △AED = △AFD (cạnh huyền – góc nhọn) ⇒ DE = DF (hai cạnh tương ứng).",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Hai tam giác bằng nhau"
+    ]
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△AED = △AFD (A↔A, E↔F, D↔D)",
+    "chap_nhan_them": "△BED = △CFD (BD = CD từ câu a, ∠B = ∠C) cũng đúng"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "AD = AD",
+      "Cạnh chung hoặc góc chung"
+     ],
+     [
+      "∠EAD = ∠FAD",
+      "Tia phân giác"
+     ],
+     [
+      "∠AED = ∠AFD = 90°",
+      "Giả thiết (đề cho)"
+     ]
+    ],
+    "forbid": [
+     "DE = DF",
+     "AE = AF"
+    ],
+    "kase": "Cạnh huyền – góc nhọn"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "∠AED = ∠AFD = 90° (gt)",
+      []
+     ],
+     [
+      "b",
+      "AD chung",
+      []
+     ],
+     [
+      "c",
+      "∠EAD = ∠FAD (AD là tia phân giác)",
+      []
+     ],
+     [
+      "d",
+      "△AED = △AFD (cạnh huyền – góc nhọn)",
+      [
+       "a",
+       "b",
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "DE = DF (hai cạnh tương ứng)",
+      [
+       "d"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình; toạ độ: DE = DF = 1.789"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 4,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Cho △ABC cân tại A. Gọi AD là tia phân giác của ∠BAC (D ∈ BC). Kẻ DE ⊥ AB tại E, DF ⊥ AC tại F. c) Chứng minh EF // BC.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A, AD là tia phân giác góc A (D ∈ BC, D là trung điểm BC). E là chân vuông góc từ D xuống AB, F là chân vuông góc từ D xuống AC. Nối EF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -2,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     -1.6,
+     0.8
+    ],
+    "F": [
+     1.6,
+     0.8
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "F",
+     "C"
+    ],
+    [
+     "B",
+     "D",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "DE ⊥ AB tại E",
+    "DF ⊥ AC tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "B"
+    ],
+    [
+     "A",
+     "F",
+     "C"
+    ],
+    [
+     "B",
+     "D",
+     "C"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "D",
+     "F"
+    ],
+    [
+     "E",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "EF // BC",
+  "solution": "Từ △AED = △AFD (câu b) ⇒ AE = AF ⇒ △AEF cân tại A ⇒ ∠AEF = (180° − ∠A) : 2. △ABC cân tại A ⇒ ∠ABC = (180° − ∠A) : 2. ⇒ ∠AEF = ∠ABC, hai góc đồng vị ⇒ EF // BC.",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Góc đồng vị",
+     "Góc so le trong"
+    ],
+    "okx": [
+     "Cùng vuông góc với một đường thẳng thứ ba"
+    ]
+   },
+   {
+    "t": "ten",
+    "accept": [
+     [
+      "AEF",
+      "ABC"
+     ],
+     [
+      "AFE",
+      "ACB"
+     ]
+    ]
+   },
+   {
+    "t": "nguoc",
+    "q": "Dùng cách nào để có ∠AEF = ∠ABC?",
+    "need": [
+     "Tam giác cân"
+    ]
+   },
+   {
+    "t": "rap",
+    "q": "AE = AF lấy từ đâu?",
+    "need": [
+     [
+      "AE = AF",
+      "Hai tam giác bằng nhau"
+     ]
+    ]
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "△AED = △AFD (câu b) ⇒ AE = AF",
+      []
+     ],
+     [
+      "b",
+      "△AEF cân tại A ⇒ ∠AEF = (180° − ∠A) : 2",
+      [
+       "a"
+      ]
+     ],
+     [
+      "c",
+      "△ABC cân tại A ⇒ ∠ABC = (180° − ∠A) : 2",
+      []
+     ],
+     [
+      "d",
+      "∠AEF = ∠ABC",
+      [
+       "b",
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "EF // BC (hai góc đồng vị bằng nhau)",
+      [
+       "d"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình; toạ độ: E, F cùng tung độ 0.8"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 5,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Cho biểu đồ sau: Hãy cho biết: a) Biểu đồ trên cho biết thông tin gì?",
+  "figure": {
+   "loai": "biểu đồ quạt tròn",
+   "tieu_de": "Tỉ lệ phần trăm các vị kem bán được trong một ngày tại cửa hàng A",
+   "phan": [
+    [
+     "Kem vani",
+     45
+    ],
+    [
+     "Kem cốm",
+     25
+    ],
+    [
+     "Kem sầu riêng",
+     20
+    ],
+    [
+     "Kem socola",
+     10
+    ]
+   ]
+  },
+  "type": "STAT_MCQ",
+  "answer": "Tỉ lệ phần trăm các vị kem bán được trong một ngày tại cửa hàng A",
+  "solution": "Biểu đồ cho biết tỉ lệ phần trăm số kem bán được của từng vị (vani, cốm, sầu riêng, socola) trong một ngày tại cửa hàng A.",
+  "steps": [
+   {
+    "q": "Biểu đồ trên cho biết thông tin gì?",
+    "options": [
+     "Tỉ lệ phần trăm các vị kem bán được trong một ngày tại cửa hàng A (đúng)",
+     "Số que kem mỗi vị bán được trong một tháng",
+     "Giá tiền của từng vị kem tại cửa hàng A",
+     "Tỉ lệ khách hàng thích từng vị kem ở các cửa hàng"
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Đọc biểu đồ"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: số % trên quạt in rất nhỏ (45%, 25%, 20%, 10%); đã kiểm tổng = 100%]"
+  ]
+ },
+ {
+  "de": 7,
+  "bai": 5,
+  "y": "b",
+  "diem": 0.5,
+  "text": "b) Trong một ngày, loại kem nào bán được nhiều nhất, loại kem nào được bán ít nhất?",
+  "figure": {
+   "loai": "biểu đồ quạt tròn",
+   "tieu_de": "Tỉ lệ phần trăm các vị kem bán được trong một ngày tại cửa hàng A",
+   "phan": [
+    [
+     "Kem vani",
+     45
+    ],
+    [
+     "Kem cốm",
+     25
+    ],
+    [
+     "Kem sầu riêng",
+     20
+    ],
+    [
+     "Kem socola",
+     10
+    ]
+   ]
+  },
+  "type": "STAT_MCQ",
+  "answer": "Nhiều nhất: kem vani (45%); ít nhất: kem socola (10%)",
+  "solution": "So sánh các tỉ lệ: 45% > 25% > 20% > 10%. Kem vani bán nhiều nhất, kem socola bán ít nhất.",
+  "steps": [
+   {
+    "q": "Loại kem bán được nhiều nhất",
+    "options": [
+     "Kem vani",
+     "Kem cốm",
+     "Kem sầu riêng",
+     "Kem socola"
+    ],
+    "ans": "Kem vani"
+   },
+   {
+    "q": "Loại kem bán được ít nhất",
+    "options": [
+     "Kem vani",
+     "Kem cốm",
+     "Kem sầu riêng",
+     "Kem socola"
+    ],
+    "ans": "Kem socola"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "max/min của [45,25,20,10]; sum == 100"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 7,
+  "bai": 6,
+  "y": "",
+  "diem": 1.0,
+  "text": "Một siêu thị điện máy, nhân dịp sinh nhật siêu thị, đã giảm giá 8% cho tất cả các mặt hàng. Một chiếc tủ lạnh có giá niêm yết là 15000000 đồng. Nếu khách hàng thanh toán một lần bằng hình thức chuyển khoản thì sẽ được giảm giá thêm. Bác Thu đã chuyển khoản một lần để mua chiếc tủ lạnh trên với giá 13500000 đồng. Hỏi người mua hàng được giảm giá thêm bao nhiêu phần trăm so với giá niêm yết của sản phẩm khi thanh toán bằng hình thức trên?",
+  "figure": null,
+  "type": "WORD_NUM",
+  "answer": "2%",
+  "solution": "Giá sau khi giảm 8%: 15 000 000 · (100% − 8%) = 13 800 000 (đồng). Số tiền được giảm thêm: 13 800 000 − 13 500 000 = 300 000 (đồng). Tỉ lệ giảm thêm so với giá niêm yết: 300 000 : 15 000 000 · 100% = 2%.",
+  "steps": [
+   {
+    "q": "Giá tủ lạnh sau khi giảm 8% (đồng)",
+    "ans": "13800000"
+   },
+   {
+    "q": "Số tiền được giảm thêm (đồng)",
+    "ans": "300000"
+   },
+   {
+    "q": "Giảm thêm bao nhiêu % so với giá niêm yết",
+    "ans": "2"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "(15000000*F(92,100)-13500000)/15000000*100 == 2"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "Cách hiểu khác: giảm thêm 8% + x% đều tính trên giá niêm yết (đáp án vẫn 2%). Nếu hiểu \"giảm thêm x% trên giá đã giảm\" thì x = 300000/13800000 ≈ 2,17% — đề ghi rõ \"so với giá niêm yết\" nên chốt 2%"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 1,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tính giá trị biểu thức (tính hợp lí nếu có thể): (−3)/4 + 2/3 : 5/4",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−13/60",
+  "solution": "= −3/4 + 2/3 · 4/5 = −3/4 + 8/15 = −45/60 + 32/60 = −13/60.",
+  "steps": [
+   {
+    "lam": "Chia trước: 2/3 : 5/4",
+    "ket_qua": "8/15"
+   },
+   {
+    "lam": "Cộng: −3/4 + 8/15",
+    "ket_qua": "−13/60"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(-3,4)+F(2,3)/F(5,4) == F(-13,60)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 8,
+  "bai": 1,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tính: ((−1)/8 + 4/7 − 5/3) − (2/7 + 4/3 − 3/8)",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−69/28",
+  "solution": "Bỏ ngoặc: = −1/8 + 4/7 − 5/3 − 2/7 − 4/3 + 3/8 = (−1/8 + 3/8) + (4/7 − 2/7) − (5/3 + 4/3) = 1/4 + 2/7 − 3 = 7/28 + 8/28 − 84/28 = −69/28.",
+  "steps": [
+   {
+    "lam": "Bỏ ngoặc (đổi dấu các số trong ngoặc sau)",
+    "ket_qua": "−1/8 + 4/7 − 5/3 − 2/7 − 4/3 + 3/8"
+   },
+   {
+    "lam": "Nhóm mẫu 8: −1/8 + 3/8",
+    "ket_qua": "1/4"
+   },
+   {
+    "lam": "Nhóm mẫu 7: 4/7 − 2/7",
+    "ket_qua": "2/7"
+   },
+   {
+    "lam": "Nhóm mẫu 3: −5/3 − 4/3",
+    "ket_qua": "−3"
+   },
+   {
+    "lam": "Cộng: 1/4 + 2/7 − 3",
+    "ket_qua": "−69/28"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "(F(-1,8)+F(4,7)-F(5,3))-(F(2,7)+F(4,3)-F(3,8)) == F(-69,28)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 8,
+  "bai": 1,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tính: ((−5)/4)² · 3/5 + √(9/16) : 2/9 − 2,25",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "33/16",
+  "solution": "= 25/16 · 3/5 + 3/4 · 9/2 − 9/4 = 15/16 + 27/8 − 9/4 = 15/16 + 54/16 − 36/16 = 33/16.",
+  "steps": [
+   {
+    "lam": "((−5)/4)²",
+    "ket_qua": "25/16"
+   },
+   {
+    "lam": "√(9/16)",
+    "ket_qua": "3/4"
+   },
+   {
+    "lam": "Nhân: 25/16 · 3/5",
+    "ket_qua": "15/16"
+   },
+   {
+    "lam": "Chia: 3/4 : 2/9",
+    "ket_qua": "27/8"
+   },
+   {
+    "lam": "2,25 viết thành phân số",
+    "ket_qua": "9/4"
+   },
+   {
+    "lam": "Cộng trừ: 15/16 + 27/8 − 9/4",
+    "ket_qua": "33/16"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(25,16)*F(3,5)+F(3,4)/F(2,9)-F(9,4) == F(33,16)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 8,
+  "bai": 2,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tìm x, biết: −1 2/5 x = 3/5 − 8/3",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 31/21",
+  "solution": "−7/5 x = 9/15 − 40/15 = −31/15 ⇒ x = −31/15 : (−7/5) = 31/21.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tính gọn vế phải",
+    "sau_buoc": "−7/5 x = −31/15"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (−7/5)",
+    "sau_buoc": "x = 31/21"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=F(31,21): -F(7,5)*x == F(3,5)-F(8,3)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)"
+  ],
+  "doubts": [
+   "Lưu ý: −1 2/5 là −(1 2/5) = −7/5 (lỗi hay gặp: −1 + 2/5)"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 2,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tìm x, biết: (√(64/25) + x)² − 1 2/3 = −7/12",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = −8/5 + √39/6; x = −8/5 − √39/6 (≈ −0,559 và ≈ −2,641)",
+  "solution": "(8/5 + x)² = −7/12 + 5/3 = 13/12 ⇒ 8/5 + x = √(13/12) hoặc 8/5 + x = −√(13/12) ⇒ x = −8/5 + √(13/12) hoặc x = −8/5 − √(13/12) (√(13/12) = √39/6).",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tính gọn: √(64/25)",
+    "sau_buoc": "(8/5 + x)² − 5/3 = −7/12"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "(8/5 + x)² = 13/12"
+   },
+   {
+    "thao_tac": "Lấy căn hai vế",
+    "sau_buoc": "8/5 + x = √(13/12) hoặc 8/5 + x = −√(13/12)"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "x = −8/5 ± √(13/12)"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(5,3)-F(7,12) == F(13,12) (không chính phương); thay số thực x=-1.6±sqrt(13/12) vào vế trái được -0.58333 = -7/12"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
+   "Ô nhập/chấm đáp án vô tỉ dạng a + √b (máy chấm cần so sánh biểu thức căn, không chỉ phân số)"
+  ],
+  "doubts": [
+   "[không chắc: vế phải 13/12 không phải số chính phương ⇒ nghiệm vô tỉ, khác hẳn các câu khác — rất có thể đề gõ sai (ví dụ −1 2/3 hoặc −7/12 sai số). Đề nghị giáo viên kiểm/sửa trước khi đưa lên web]"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 2,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tìm x, biết: 2 · 5^(x+1) + 4 · 5^(x+2) = 22 · 5³",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 2",
+  "solution": "2 · 5^(x+1) + 4 · 5 · 5^(x+1) = 22 · 5³ ⇒ 5^(x+1) · (2 + 20) = 22 · 5³ ⇒ 5^(x+1) = 5³ ⇒ x + 1 = 3 ⇒ x = 2.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Đặt nhân tử chung 5^(x+1) (viết 5^(x+2) = 5 · 5^(x+1))",
+    "sau_buoc": "5^(x+1) · 22 = 22 · 5³"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (22)",
+    "sau_buoc": "5^(x+1) = 5³"
+   },
+   {
+    "thao_tac": "[mới] Cùng cơ số thì số mũ bằng nhau",
+    "sau_buoc": "x + 1 = 3"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "x = 2"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=2: 2*5**3+4*5**4 == 22*5**3 (2750)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Đặt nhân tử chung (lũy thừa)\"",
+   "Thao tác mới \"Cùng cơ số ⇒ số mũ bằng nhau\"; ô nhập số mũ chứa x"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 8,
+  "bai": 3,
+  "y": "a",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). a) Chứng minh BE // CF.",
+  "figure": {
+   "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     1.5,
+     0
+    ],
+    "E": [
+     1.192,
+     0.822
+    ],
+    "F": [
+     1.808,
+     -0.822
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "BE ⊥ Ax tại E",
+    "CF ⊥ Ax tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "B",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "BE // CF",
+  "solution": "BE ⊥ Ax, CF ⊥ Ax (gt) ⇒ BE // CF (cùng vuông góc với Ax).",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Cùng vuông góc với một đường thẳng thứ ba"
+    ],
+    "okx": [
+     "Góc so le trong",
+     "Góc đồng vị",
+     "Góc trong cùng phía"
+    ]
+   },
+   {
+    "t": "loc",
+    "rows": [
+     [
+      "Cùng vuông góc với một đường thẳng thứ ba",
+      "Thử"
+     ],
+     [
+      "Góc so le trong",
+      "Loại"
+     ]
+    ]
+   },
+   {
+    "t": "ten",
+    "q": "Đường thẳng thứ ba là đường nào?",
+    "accept": [
+     [
+      "Ax"
+     ],
+     [
+      "AM"
+     ],
+     [
+      "EF"
+     ]
+    ]
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "BE ⊥ Ax (gt)",
+      []
+     ],
+     [
+      "b",
+      "CF ⊥ Ax (gt)",
+      []
+     ],
+     [
+      "c",
+      "BE // CF (cùng vuông góc với Ax)",
+      [
+       "a",
+       "b"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Bước ten chấp nhận tên đường thẳng (Ax/AM/EF), không phải tên góc — cần kiểu chấm \"tên đường thẳng\""
+  ],
+  "doubts": [
+   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 3,
+  "y": "b",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). b) So sánh BE và FC; CE và BF.",
+  "figure": {
+   "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     1.5,
+     0
+    ],
+    "E": [
+     1.192,
+     0.822
+    ],
+    "F": [
+     1.808,
+     -0.822
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "BE ⊥ Ax tại E",
+    "CF ⊥ Ax tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "B",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "BE = CF; CE = BF",
+  "solution": "Xét △BEM và △CFM (vuông tại E, F): BM = CM (M là trung điểm BC); ∠BME = ∠CMF (đối đỉnh) ⇒ △BEM = △CFM (cạnh huyền – góc nhọn) ⇒ BE = CF, EM = FM. Xét △BMF và △CME: BM = CM; ∠BMF = ∠CME (đối đỉnh); MF = ME ⇒ △BMF = △CME (c.g.c) ⇒ BF = CE.",
+  "steps": [
+   {
+    "t": "so_sanh",
+    "q": "BE ? CF và CE ? BF (chọn <, =, >)",
+    "ans": [
+     "=",
+     "="
+    ]
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△BEM = △CFM (B↔C, E↔F, M↔M)"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "BM = CM",
+      "Trung điểm"
+     ],
+     [
+      "∠BME = ∠CMF",
+      "Hai góc đối đỉnh"
+     ],
+     [
+      "∠BEM = ∠CFM = 90°",
+      "Giả thiết (đề cho)"
+     ]
+    ],
+    "forbid": [
+     "BE = CF",
+     "EM = FM"
+    ],
+    "kase": "Cạnh huyền – góc nhọn"
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△BMF = △CME (B↔C, M↔M, F↔E)"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "BM = CM",
+      "Trung điểm"
+     ],
+     [
+      "∠BMF = ∠CME",
+      "Hai góc đối đỉnh"
+     ],
+     [
+      "MF = ME",
+      "Hai tam giác bằng nhau"
+     ]
+    ],
+    "forbid": [
+     "BF = CE"
+    ],
+    "kase": "c.g.c"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "BM = CM (M là trung điểm BC)",
+      []
+     ],
+     [
+      "b",
+      "∠BME = ∠CMF (đối đỉnh)",
+      []
+     ],
+     [
+      "c",
+      "△BEM = △CFM (cạnh huyền – góc nhọn)",
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      "d",
+      "BE = CF; EM = FM (cạnh tương ứng)",
+      [
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "∠BMF = ∠CME (đối đỉnh)",
+      []
+     ],
+     [
+      "f",
+      "△BMF = △CME (c.g.c)",
+      [
+       "a",
+       "d",
+       "e"
+      ]
+     ],
+     [
+      "g",
+      "BF = CE (cạnh tương ứng)",
+      [
+       "f"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Toạ độ (Python): BE = CF = 2.3411; CE = BF = 2.9258"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Bước \"so_sanh\" chọn <, =, > (chưa có trong GUIDES)"
+  ],
+  "doubts": [
+   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 3,
+  "y": "c",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). c) Giả sử BE = CE. Chứng minh △BEM = △CEM.",
+  "figure": {
+   "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     1.5,
+     0
+    ],
+    "E": [
+     1.192,
+     0.822
+    ],
+    "F": [
+     1.808,
+     -0.822
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "BE ⊥ Ax tại E",
+    "CF ⊥ Ax tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "B",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "△BEM = △CEM (c.c.c)",
+  "solution": "Xét △BEM và △CEM có: BE = CE (giả sử); BM = CM (M là trung điểm BC); EM chung ⇒ △BEM = △CEM (c.c.c).",
+  "steps": [
+   {
+    "t": "tamgiac",
+    "dap_an": "△BEM = △CEM (B↔C, E↔E, M↔M)"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "BE = CE",
+      "Giả thiết (đề cho)"
+     ],
+     [
+      "BM = CM",
+      "Trung điểm"
+     ],
+     [
+      "EM = EM",
+      "Cạnh chung hoặc góc chung"
+     ]
+    ],
+    "kase": "c.c.c"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "BE = CE (giả sử)",
+      []
+     ],
+     [
+      "b",
+      "BM = CM (M là trung điểm BC)",
+      []
+     ],
+     [
+      "c",
+      "EM chung",
+      []
+     ],
+     [
+      "d",
+      "△BEM = △CEM (c.c.c)",
+      [
+       "a",
+       "b",
+       "c"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Chứng minh hình"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]",
+   "[không chắc: với AB < AC thì BE = CE không thể xảy ra (xem ý d); câu này chỉ là \"giả sử\", vẫn làm được theo khuôn c.c.c]"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 3,
+  "y": "d",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). d) Tìm điều kiện về tam giác ABC để có BE = CE.",
+  "figure": {
+   "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     1.5,
+     0
+    ],
+    "E": [
+     1.192,
+     0.822
+    ],
+    "F": [
+     1.808,
+     -0.822
+    ]
+   },
+   "thang_hang": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ]
+   ],
+   "vuong_goc": [
+    "BE ⊥ Ax tại E",
+    "CF ⊥ Ax tại F"
+   ],
+   "model_lines": [
+    [
+     "A",
+     "E",
+     "M",
+     "F"
+    ],
+    [
+     "B",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "B",
+     "F"
+    ]
+   ]
+  },
+  "type": "ADV",
+  "answer": "△ABC cân tại A (khi đó E ≡ M); với giả thiết AB < AC thì không có tam giác nào thỏa",
+  "solution": "Nếu BE = CE thì △BEM = △CEM (câu c) ⇒ ∠BME = ∠CME, mà hai góc kề bù ⇒ ∠BME = 90° ⇒ AM ⊥ BC. Khi đó △ABM = △ACM (c.g.c: BM = CM, ∠AMB = ∠AMC = 90°, AM chung) ⇒ AB = AC, tức △ABC cân tại A (lúc này E, F trùng M). Điều này trái với AB < AC, nên với đề đã cho không có tam giác nào thỏa.",
+  "steps": [
+   {
+    "t": "nguoc",
+    "q": "Từ △BEM = △CEM, hai góc ∠BME, ∠CME là cặp góc gì?",
+    "need": [
+     "Hai góc kề bù"
+    ]
+   },
+   {
+    "t": "tinh",
+    "q": "∠BME = ? (độ)",
+    "ans": 90
+   },
+   {
+    "t": "chon",
+    "q": "Khi AM ⊥ BC (M trung điểm BC) thì △ABC là tam giác gì?",
+    "options": [
+     "Tam giác cân tại A",
+     "Tam giác vuông tại A",
+     "Tam giác đều",
+     "Tam giác vuông tại B"
+    ],
+    "ans": "Tam giác cân tại A"
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Lập luận; toạ độ: với AB < AC, CE ≠ BE (2.93 ≠ 2.34)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Bước \"chon\" (trắc nghiệm kết luận loại tam giác) trong bài dẫn"
+  ],
+  "doubts": [
+   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]",
+   "[không chắc: kết luận \"cân tại A\" mâu thuẫn AB < AC; đáp án thường thấy ghi \"△ABC cân tại A\". Cần giáo viên chốt cách chấm; tạm tách được 3 bước như trên]"
+  ]
+ },
+ {
+  "de": 8,
+  "bai": 4,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Cho biểu đồ sau: Tuổi thọ trung bình của nam và nữ ở Việt Nam từ năm 1989 đến năm 2019. a) Biểu đồ trên cho biết thông tin gi?",
+  "figure": {
+   "loai": "biểu đồ đoạn thẳng (2 đường)",
+   "tieu_de": "Tuổi thọ trung bình của nam và nữ ở Việt Nam từ năm 1989 đến năm 2019",
+   "truc_ngang": "Năm",
+   "truc_dung": "Tuổi thọ trung bình, 60–80, vạch 5",
+   "duong": {
+    "Nam": [
+     [
+      1989,
+      63
+     ],
+     [
+      1999,
+      66.5
+     ],
+     [
+      2009,
+      70.2
+     ],
+     [
+      2019,
+      71
+     ]
+    ],
+    "Nữ": [
+     [
+      1989,
+      67.5
+     ],
+     [
+      1999,
+      70.1
+     ],
+     [
+      2009,
+      75.6
+     ],
+     [
+      2019,
+      76.3
+     ]
+    ]
+   }
+  },
+  "type": "STAT_MCQ",
+  "answer": "Tuổi thọ trung bình của nam và nữ ở Việt Nam các năm 1989, 1999, 2009, 2019",
+  "solution": "Biểu đồ cho biết tuổi thọ trung bình của nam và của nữ ở Việt Nam trong các năm 1989, 1999, 2009, 2019.",
+  "steps": [
+   {
+    "q": "Biểu đồ trên cho biết thông tin gì?",
+    "options": [
+     "Tuổi thọ trung bình của nam và nữ ở Việt Nam các năm 1989, 1999, 2009, 2019 (đúng)",
+     "Số dân nam và nữ của Việt Nam từ 1989 đến 2019",
+     "Độ tuổi kết hôn trung bình của nam và nữ",
+     "Tuổi thọ trung bình của người Việt Nam trong từng năm từ 1989 đến 2019"
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Đọc biểu đồ"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Biểu đồ đoạn thẳng 2 đường (có chú giải) SVG"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 8,
+  "bai": 4,
+  "y": "b",
+  "diem": 0.5,
+  "text": "b) Em hãy cho biết xu hướng tăng, giảm về tuổi thọ trung bình của nam và nữ trong giai đoạn từ năm 1989 đên năm 2019 .",
+  "figure": {
+   "loai": "biểu đồ đoạn thẳng (2 đường)",
+   "tieu_de": "Tuổi thọ trung bình của nam và nữ ở Việt Nam từ năm 1989 đến năm 2019",
+   "truc_ngang": "Năm",
+   "truc_dung": "Tuổi thọ trung bình, 60–80, vạch 5",
+   "duong": {
+    "Nam": [
+     [
+      1989,
+      63
+     ],
+     [
+      1999,
+      66.5
+     ],
+     [
+      2009,
+      70.2
+     ],
+     [
+      2019,
+      71
+     ]
+    ],
+    "Nữ": [
+     [
+      1989,
+      67.5
+     ],
+     [
+      1999,
+      70.1
+     ],
+     [
+      2009,
+      75.6
+     ],
+     [
+      2019,
+      76.3
+     ]
+    ]
+   }
+  },
+  "type": "STAT_MCQ",
+  "answer": "Tuổi thọ trung bình của cả nam và nữ đều tăng liên tục; tuổi thọ của nữ luôn cao hơn nam",
+  "solution": "Nam: 63 → 66,5 → 70,2 → 71 (tăng). Nữ: 67,5 → 70,1 → 75,6 → 76,3 (tăng). Cả hai đều có xu hướng tăng; nữ luôn cao hơn nam.",
+  "steps": [
+   {
+    "q": "Nhận xét nào đúng về xu hướng?",
+    "options": [
+     "Cả nam và nữ đều tăng liên tục, nữ luôn cao hơn nam (đúng)",
+     "Nam tăng, nữ giảm",
+     "Cả hai tăng đến năm 2009 rồi giảm",
+     "Cả hai đều tăng, nam luôn cao hơn nữ"
+    ]
+   },
+   {
+    "q": "(tuỳ chọn, STAT_NUM) Từ 1989 đến 2019 tuổi thọ của nữ tăng thêm bao nhiêu năm?",
+    "ans": "8,8"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "nam=[63,66.5,70.2,71], nu=[67.5,70.1,75.6,76.3] đều tăng ngặt; nu[i]>nam[i]; 76.3-67.5=8.8"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Biểu đồ đoạn thẳng 2 đường SVG"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 8,
+  "bai": 5,
+  "y": "",
+  "diem": 1.0,
+  "text": "Bác Minh là chủ cửa một cửa hàng điện thoại, bác Minh đã nhập 50 chiếc điện thoại với 8 triệu đồng mỗi chiếc. Đợt thứ nhất, bác đã bán 30 chiếc đầu tiên với giá 9,8 triệu đồng/chiếc. Đợt thứ hai, bác đã bán 10 chiếc điện thoại tiếp theo bác bán với giá 9,5 triệu/chiếc. Hỏi bác Minh phải bán mỗi chiếc điện thoại còn lại với giá bao nhiêu để lợi nhuận đạt tỉ lệ 20% ?",
+  "figure": null,
+  "type": "WORD_NUM",
+  "answer": "9,1 triệu đồng/chiếc",
+  "solution": "Tiền vốn: 50 · 8 = 400 (triệu đồng). Để lãi 20% thì tổng tiền bán phải là 400 · 120% = 480 (triệu đồng). Hai đợt đầu thu: 30 · 9,8 + 10 · 9,5 = 294 + 95 = 389 (triệu đồng). Còn lại 50 − 30 − 10 = 10 chiếc phải thu 480 − 389 = 91 (triệu đồng). Giá mỗi chiếc: 91 : 10 = 9,1 (triệu đồng).",
+  "steps": [
+   {
+    "q": "Tổng tiền vốn (triệu đồng)",
+    "ans": "400"
+   },
+   {
+    "q": "Tổng tiền cần thu để lãi 20%",
+    "ans": "480"
+   },
+   {
+    "q": "Tiền thu được ở hai đợt đầu",
+    "ans": "389"
+   },
+   {
+    "q": "Số chiếc còn lại",
+    "ans": "10"
+   },
+   {
+    "q": "Giá bán mỗi chiếc còn lại (triệu đồng)",
+    "ans": "9,1"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "(480-30*9.8-10*9.5)/10 == 9.1; lợi nhuận (294+95+91-400)/400 == 1/5"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "Hiểu \"tỉ lệ lợi nhuận 20%\" là lãi 20% trên vốn (cách hiểu lớp 7 thông dụng)"
+  ]
+ },
+ {
+  "de": 9,
+  "bai": 1,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Thực hiện phép tính (tính hợp lí nếu có thể): 2/9 − 5/7 · 14/3",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−28/9",
+  "solution": "= 2/9 − 10/3 = 2/9 − 30/9 = −28/9.",
+  "steps": [
+   {
+    "lam": "Nhân trước: 5/7 · 14/3",
+    "ket_qua": "10/3"
+   },
+   {
+    "lam": "Trừ: 2/9 − 10/3",
+    "ket_qua": "−28/9"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(2,9)-F(5,7)*F(14,3) == F(-28,9)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 9,
+  "bai": 1,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tính: 3/2 · 1/5 + 3/2 · 4/5 − 7/4 [đề in \"3/2, 1/5 + 3/2, 4/5 − 7/4\"]",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−1/4",
+  "solution": "= 3/2 · (1/5 + 4/5) − 7/4 = 3/2 · 1 − 7/4 = 6/4 − 7/4 = −1/4.",
+  "steps": [
+   {
+    "lam": "Đặt thừa số chung 3/2: tính 1/5 + 4/5",
+    "ket_qua": "1"
+   },
+   {
+    "lam": "Nhân: 3/2 · 1",
+    "ket_qua": "3/2"
+   },
+   {
+    "lam": "Trừ: 3/2 − 7/4",
+    "ket_qua": "−1/4"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(3,2)*F(1,5)+F(3,2)*F(4,5)-F(7,4) == F(-1,4)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: đề in dấu phẩy giữa 3/2 và 1/5, 3/2 và 4/5; hiểu là dấu nhân \"·\" (tính hợp lí bằng đặt thừa số chung)]"
+  ]
+ },
+ {
+  "de": 9,
+  "bai": 1,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tính: ((−4)/7)² : ((−2)/7)² + 6 · ((−1)/6) − √(4/25)",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "13/5",
+  "solution": "= 16/49 : 4/49 + (−1) − 2/5 = 4 − 1 − 2/5 = 13/5.",
+  "steps": [
+   {
+    "lam": "((−4)/7)²",
+    "ket_qua": "16/49"
+   },
+   {
+    "lam": "((−2)/7)²",
+    "ket_qua": "4/49"
+   },
+   {
+    "lam": "Chia: 16/49 : 4/49",
+    "ket_qua": "4"
+   },
+   {
+    "lam": "Nhân: 6 · (−1/6)",
+    "ket_qua": "−1"
+   },
+   {
+    "lam": "√(4/25)",
+    "ket_qua": "2/5"
+   },
+   {
+    "lam": "Cộng trừ: 4 − 1 − 2/5",
+    "ket_qua": "13/5"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(16,49)/F(4,49)+6*F(-1,6)-F(2,5) == F(13,5)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 9,
+  "bai": 1,
+  "y": "d",
+  "diem": 0.5,
+  "text": "Tính: √(1/25) · (−2)² − √(1/81) : ((−2)/3)³",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "47/40",
+  "solution": "= 1/5 · 4 − 1/9 : (−8/27) = 4/5 + 1/9 · 27/8 = 4/5 + 3/8 = 32/40 + 15/40 = 47/40.",
+  "steps": [
+   {
+    "lam": "√(1/25)",
+    "ket_qua": "1/5"
+   },
+   {
+    "lam": "(−2)²",
+    "ket_qua": "4"
+   },
+   {
+    "lam": "√(1/81)",
+    "ket_qua": "1/9"
+   },
+   {
+    "lam": "((−2)/3)³",
+    "ket_qua": "−8/27"
+   },
+   {
+    "lam": "Nhân: 1/5 · 4",
+    "ket_qua": "4/5"
+   },
+   {
+    "lam": "Chia: 1/9 : (−8/27)",
+    "ket_qua": "−3/8"
+   },
+   {
+    "lam": "Trừ: 4/5 − (−3/8)",
+    "ket_qua": "47/40"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(1,5)*4-F(1,9)/F(-2,3)**3 == F(47,40)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 9,
+  "bai": 2,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tính giá trị của biểu thức: A = 2x³ − 1/2 x² − 3|x| với x = (−7)/4",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "A = −35/2",
+  "solution": "x³ = −343/64; x² = 49/16; |x| = 7/4. A = 2 · (−343/64) − 1/2 · 49/16 − 3 · 7/4 = −343/32 − 49/32 − 168/32 = −560/32 = −35/2.",
+  "steps": [
+   {
+    "lam": "x³ = (−7/4)³",
+    "ket_qua": "−343/64"
+   },
+   {
+    "lam": "x² = (−7/4)²",
+    "ket_qua": "49/16"
+   },
+   {
+    "lam": "|x|",
+    "ket_qua": "7/4"
+   },
+   {
+    "lam": "2x³",
+    "ket_qua": "−343/32"
+   },
+   {
+    "lam": "1/2 x²",
+    "ket_qua": "49/32"
+   },
+   {
+    "lam": "3|x|",
+    "ket_qua": "21/4"
+   },
+   {
+    "lam": "A = −343/32 − 49/32 − 21/4",
+    "ket_qua": "−35/2"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=F(-7,4): 2*x**3-F(1,2)*x**2-3*abs(x) == F(-35,2)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Dạng \"thay số vào biểu thức\" — có thể dùng EXPR_STEPS, cần hiện giá trị x ở đầu"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 9,
+  "bai": 2,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tính giá trị của biểu thức: B = 2x² + 5|x| − √y với x = (−1)/2; y = 36/25",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "B = 9/5",
+  "solution": "B = 2 · 1/4 + 5 · 1/2 − 6/5 = 1/2 + 5/2 − 6/5 = 3 − 6/5 = 9/5.",
+  "steps": [
+   {
+    "lam": "x²",
+    "ket_qua": "1/4"
+   },
+   {
+    "lam": "|x|",
+    "ket_qua": "1/2"
+   },
+   {
+    "lam": "√y = √(36/25)",
+    "ket_qua": "6/5"
+   },
+   {
+    "lam": "2x² + 5|x|",
+    "ket_qua": "3"
+   },
+   {
+    "lam": "B = 3 − 6/5",
+    "ket_qua": "9/5"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=F(-1,2): 2*x**2+5*abs(x)-F(6,5) == F(9,5)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 9,
+  "bai": 3,
+  "y": "",
+  "diem": 1.0,
+  "text": "Cho hình vẽ, biết M1 = 60°; N1 = 50° thì hai đường thẳng a và b trong hình vẽ bên có song song với nhau không? Muốn a // b thì M1 hay N1 phải thay đổi như thế nào?",
+  "figure": {
+   "mo_ta": "Đường thẳng c chéo (đi lên sang phải) cắt đường thẳng a tại M và đường thẳng b tại N (M ở trên). a hơi dốc xuống sang phải, b nằm ngang. Tại M: góc M1 = 60° nằm phía trên a, bên phải c (giữa tia Mc hướng lên và tia M theo a sang phải). Tại N: góc N1 = 50° nằm phía trên b, bên phải c (giữa tia NM và tia N theo b sang phải). M1, N1 ở vị trí đồng vị.",
+   "toa_do": {
+    "M": [
+     3.8,
+     2.2
+    ],
+    "N": [
+     1.7,
+     0
+    ],
+    "a_trai": [
+     0,
+     2.7
+    ],
+    "a_phai": [
+     6.5,
+     1.7
+    ],
+    "b_trai": [
+     0,
+     0
+    ],
+    "b_phai": [
+     6.5,
+     0
+    ],
+    "c_tren": [
+     5,
+     3.6
+    ],
+    "c_duoi": [
+     0.6,
+     -1.2
+    ]
+   }
+  },
+  "type": "GEO_NUM",
+  "answer": "a không song song với b; muốn a // b thì ∠M1 = 50° (giảm 10°) hoặc ∠N1 = 60° (tăng 10°)",
+  "solution": "∠M1 và ∠N1 ở vị trí đồng vị, mà ∠M1 = 60° ≠ ∠N1 = 50° nên a không song song với b. Muốn a // b thì cặp góc đồng vị phải bằng nhau: hoặc giữ N1, giảm M1 còn 50° (giảm 10°); hoặc giữ M1, tăng N1 lên 60° (tăng 10°).",
+  "steps": [
+   {
+    "t": "nguoc",
+    "q": "∠M1 và ∠N1 là cặp góc gì?",
+    "need": [
+     "Góc đồng vị"
+    ]
+   },
+   {
+    "t": "chon",
+    "q": "a và b có song song không?",
+    "options": [
+     "Có",
+     "Không"
+    ],
+    "ans": "Không"
+   },
+   {
+    "t": "tinh",
+    "q": "Giữ nguyên N1, thì M1 phải bằng bao nhiêu độ?",
+    "ans": 50
+   },
+   {
+    "t": "tinh",
+    "q": "Giữ nguyên M1, thì N1 phải bằng bao nhiêu độ?",
+    "ans": 60
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "60 != 50; 60-10 == 50; 50+10 == 60"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Bước chọn Có/Không trong GEO_NUM"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 9,
+  "bai": 4,
+  "y": "a",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Đường trung trực của cạnh AC cắt tia CB tại điểm D. Trên tia đối của tia AD lấy điểm E sao cho AE = BD. a) Chứng minh tam giác ADC cân;",
+  "figure": {
+   "mo_ta": "△ABC cân tại A với góc A khá nhọn (< 60°, để D nằm ngoài đoạn BC). Đường trung trực của AC cắt tia CB tại D (D nằm trên tia đối của tia BC). E thuộc tia đối của tia AD với AE = BD. F là trung điểm DE. Nối CE, CF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     -7.5,
+     0
+    ],
+    "E": [
+     5.735,
+     7.059
+    ],
+    "F": [
+     -0.883,
+     3.529
+    ]
+   },
+   "thang_hang": [
+    [
+     "D",
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "F",
+     "A",
+     "E"
+    ]
+   ],
+   "bang_nhau": [
+    "DA = DC = 8,5",
+    "AE = BD = 6,5",
+    "CD = CE = 8,5"
+   ],
+   "model_lines": [
+    [
+     "D",
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "F",
+     "A",
+     "E"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "△ADC cân tại D",
+  "solution": "D thuộc đường trung trực của AC ⇒ DA = DC ⇒ △ADC cân tại D.",
+  "steps": [
+   {
+    "t": "nho",
+    "q": "Muốn △ADC cân cần hai cạnh nào bằng nhau?",
+    "ten": "DA = DC"
+   },
+   {
+    "t": "nguoc",
+    "q": "DA = DC có được nhờ đâu?",
+    "need": [
+     "Đường trung trực"
+    ]
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "D thuộc đường trung trực của AC (gt)",
+      []
+     ],
+     [
+      "b",
+      "DA = DC",
+      [
+       "a"
+      ]
+     ],
+     [
+      "c",
+      "△ADC cân tại D",
+      [
+       "b"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Toạ độ: DA = DC = 8.5"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: chỉ khi ∠A < 60° thì D nằm ngoài đoạn BC (trên tia đối của BC) và ý b đúng; nếu 60° < ∠A < 90° thì D nằm giữa B và C, ý b sai. Đề không có hình. Hình mẫu chọn ∠A ≈ 28°]"
+  ]
+ },
+ {
+  "de": 9,
+  "bai": 4,
+  "y": "b",
+  "diem": 0.75,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Đường trung trực của cạnh AC cắt tia CB tại điểm D. Trên tia đối của tia AD lấy điểm E sao cho AE = BD. b) Chứng minh EAC = ABD; [ngầm hiểu ∠EAC = ∠ABD]",
+  "figure": {
+   "mo_ta": "△ABC cân tại A với góc A khá nhọn (< 60°, để D nằm ngoài đoạn BC). Đường trung trực của AC cắt tia CB tại D (D nằm trên tia đối của tia BC). E thuộc tia đối của tia AD với AE = BD. F là trung điểm DE. Nối CE, CF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     -7.5,
+     0
+    ],
+    "E": [
+     5.735,
+     7.059
+    ],
+    "F": [
+     -0.883,
+     3.529
+    ]
+   },
+   "thang_hang": [
+    [
+     "D",
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "F",
+     "A",
+     "E"
+    ]
+   ],
+   "bang_nhau": [
+    "DA = DC = 8,5",
+    "AE = BD = 6,5",
+    "CD = CE = 8,5"
+   ],
+   "model_lines": [
+    [
+     "D",
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "F",
+     "A",
+     "E"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "∠EAC = ∠ABD",
+  "solution": "△ADC cân tại D (câu a) ⇒ ∠DAC = ∠DCA. △ABC cân tại A ⇒ ∠ABC = ∠ACB. Mà ∠DCA = ∠ACB (D thuộc tia CB) ⇒ ∠DAC = ∠ABC. ∠EAC = 180° − ∠DAC (kề bù); ∠ABD = 180° − ∠ABC (kề bù) ⇒ ∠EAC = ∠ABD.",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Hai góc kề bù",
+     "Cùng bằng một góc (hoặc đoạn) thứ ba"
+    ]
+   },
+   {
+    "t": "ten",
+    "q": "Góc kề bù với ∠EAC và góc kề bù với ∠ABD",
+    "accept": [
+     [
+      "DAC"
+     ],
+     [
+      "ABC"
+     ]
+    ]
+   },
+   {
+    "t": "nguoc",
+    "q": "Dùng cách nào để có ∠DAC = ∠ABC?",
+    "need": [
+     "Cùng bằng một góc (hoặc đoạn) thứ ba"
+    ],
+    "ghi_chu": "cùng bằng ∠ACB (∠DCA)"
+   },
+   {
+    "t": "rap",
+    "q": "Ráp: ∠DAC = ∠DCA lấy từ đâu; ∠ABC = ∠ACB lấy từ đâu",
+    "need": [
+     [
+      "∠DAC = ∠DCA",
+      "Câu trước đã chứng minh (△ADC cân)"
+     ],
+     [
+      "∠ABC = ∠ACB",
+      "Tam giác cân"
+     ]
+    ]
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "∠DAC = ∠DCA (△ADC cân tại D)",
+      []
+     ],
+     [
+      "b",
+      "∠ABC = ∠ACB (△ABC cân tại A)",
+      []
+     ],
+     [
+      "c",
+      "∠DAC = ∠ABC",
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      "d",
+      "∠EAC = 180° − ∠DAC; ∠ABD = 180° − ∠ABC (kề bù)",
+      []
+     ],
+     [
+      "e",
+      "∠EAC = ∠ABD",
+      [
+       "c",
+       "d"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Toạ độ: ∠EAC = 104.039°, ∠ABD = 104.036° (sai số làm tròn toạ độ)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: chỉ khi ∠A < 60° thì D nằm ngoài đoạn BC (trên tia đối của BC) và ý b đúng; nếu 60° < ∠A < 90° thì D nằm giữa B và C, ý b sai. Đề không có hình. Hình mẫu chọn ∠A ≈ 28°]",
+   "[không chắc: đề in \"EAC = ABD\" không có kí hiệu; hiểu là ∠EAC = ∠ABD (khớp với câu c cần △EAC = △DBA)]"
+  ]
+ },
+ {
+  "de": 9,
+  "bai": 4,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Cho tam giác ABC cân tại A (A < 90°). Đường trung trực của cạnh AC cắt tia CB tại điểm D. Trên tia đối của tia AD lấy điểm E sao cho AE = BD. c) Lấy F là trung điểm của DE. Chứng minh CF là đường trung trực của DE.",
+  "figure": {
+   "mo_ta": "△ABC cân tại A với góc A khá nhọn (< 60°, để D nằm ngoài đoạn BC). Đường trung trực của AC cắt tia CB tại D (D nằm trên tia đối của tia BC). E thuộc tia đối của tia AD với AE = BD. F là trung điểm DE. Nối CE, CF.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     -7.5,
+     0
+    ],
+    "E": [
+     5.735,
+     7.059
+    ],
+    "F": [
+     -0.883,
+     3.529
+    ]
+   },
+   "thang_hang": [
+    [
+     "D",
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "F",
+     "A",
+     "E"
+    ]
+   ],
+   "bang_nhau": [
+    "DA = DC = 8,5",
+    "AE = BD = 6,5",
+    "CD = CE = 8,5"
+   ],
+   "model_lines": [
+    [
+     "D",
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "F",
+     "A",
+     "E"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "E"
+    ],
+    [
+     "C",
+     "F"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "CF là đường trung trực của DE",
+  "solution": "Xét △EAC và △DBA: AE = BD (gt); ∠EAC = ∠DBA (câu b); AC = BA (△ABC cân) ⇒ △EAC = △DBA (c.g.c) ⇒ CE = AD. Mà AD = CD (câu a) ⇒ CE = CD ⇒ C thuộc đường trung trực của DE. F là trung điểm DE ⇒ F thuộc đường trung trực của DE. ⇒ CF là đường trung trực của DE.",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Đường trung trực"
+    ]
+   },
+   {
+    "t": "ten",
+    "q": "Cần C cách đều hai điểm nào? Gõ cặp đoạn bằng nhau.",
+    "accept": [
+     [
+      "CD = CE"
+     ]
+    ]
+   },
+   {
+    "t": "nguoc",
+    "q": "Dùng cách nào để có CE = CD?",
+    "need": [
+     "Cùng bằng một góc (hoặc đoạn) thứ ba"
+    ],
+    "ghi_chu": "CE = AD (hai tam giác bằng nhau) và CD = AD (câu a)"
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△EAC = △DBA (E↔D, A↔B, C↔A)"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "AE = BD",
+      "Giả thiết (đề cho)"
+     ],
+     [
+      "∠EAC = ∠DBA",
+      "Câu trước đã chứng minh"
+     ],
+     [
+      "AC = BA",
+      "Tam giác cân"
+     ]
+    ],
+    "forbid": [
+     "CE = AD"
+    ],
+    "kase": "c.g.c"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "△EAC = △DBA (c.g.c)",
+      []
+     ],
+     [
+      "b",
+      "CE = AD (cạnh tương ứng)",
+      [
+       "a"
+      ]
+     ],
+     [
+      "c",
+      "AD = CD (câu a)",
+      []
+     ],
+     [
+      "d",
+      "CE = CD ⇒ C thuộc đường trung trực của DE",
+      [
+       "b",
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "FD = FE ⇒ F thuộc đường trung trực của DE",
+      []
+     ],
+     [
+      "f",
+      "CF là đường trung trực của DE",
+      [
+       "d",
+       "e"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Toạ độ: CD = 8.5, CE = 8.49998"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: chỉ khi ∠A < 60° thì D nằm ngoài đoạn BC (trên tia đối của BC) và ý b đúng; nếu 60° < ∠A < 90° thì D nằm giữa B và C, ý b sai. Đề không có hình. Hình mẫu chọn ∠A ≈ 28°]"
+  ]
+ },
+ {
+  "de": 9,
+  "bai": "4(2)",
+  "y": "a",
+  "diem": 0.5,
+  "text": "Quan sát biểu đồ dưới đây và các trả lời câu hỏi sau: a) Biểu đồ trên cho biết thông tin gi?",
+  "figure": {
+   "loai": "biểu đồ quạt tròn",
+   "tieu_de": "Tỉ lệ phần trăm các thị trường xuất khẩu gạo của Việt Nam trong 8 tháng đầu năm 2022",
+   "phan": [
+    [
+     "Philipin",
+     46
+    ],
+    [
+     "Trung Quốc",
+     12
+    ],
+    [
+     "Bờ Biển Ngà",
+     9
+    ],
+    [
+     "Khác",
+     33
+    ]
+   ]
+  },
+  "type": "STAT_MCQ",
+  "answer": "Tỉ lệ phần trăm các thị trường xuất khẩu gạo của Việt Nam trong 8 tháng đầu năm 2022",
+  "solution": "Biểu đồ cho biết tỉ lệ phần trăm lượng gạo Việt Nam xuất khẩu sang từng thị trường (Philipin, Trung Quốc, Bờ Biển Ngà, khác) trong 8 tháng đầu năm 2022.",
+  "steps": [
+   {
+    "q": "Biểu đồ trên cho biết thông tin gì?",
+    "options": [
+     "Tỉ lệ phần trăm các thị trường xuất khẩu gạo của Việt Nam trong 8 tháng đầu năm 2022 (đúng)",
+     "Lượng gạo Việt Nam nhập khẩu từ các nước năm 2022",
+     "Tỉ lệ phần trăm gạo Việt Nam xuất khẩu trong từng tháng của năm 2022",
+     "Số tấn gạo mỗi nước sản xuất được trong 8 tháng"
+    ]
+   }
+  ],
+  "verified": {
+   "python": false,
+   "how": "Đọc biểu đồ"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "Đề in nhầm số bài: có hai \"Bài 4\" (hình học và biểu đồ). Ở đây ghi bài \"4(2)\" cho bài biểu đồ."
+  ]
+ },
+ {
+  "de": 9,
+  "bai": "4(2)",
+  "y": "b",
+  "diem": 0.5,
+  "text": "b) Trong 8 tháng đầu năm 2022, ti lệ phần trăm xuất khẩu gạo của Việt Nam ở thị trường nước nào là lớn nhất, thị trường nước nào nhỏ nhất?",
+  "figure": {
+   "loai": "biểu đồ quạt tròn",
+   "tieu_de": "Tỉ lệ phần trăm các thị trường xuất khẩu gạo của Việt Nam trong 8 tháng đầu năm 2022",
+   "phan": [
+    [
+     "Philipin",
+     46
+    ],
+    [
+     "Trung Quốc",
+     12
+    ],
+    [
+     "Bờ Biển Ngà",
+     9
+    ],
+    [
+     "Khác",
+     33
+    ]
+   ]
+  },
+  "type": "STAT_MCQ",
+  "answer": "Lớn nhất: Philipin (46%); nhỏ nhất: Bờ Biển Ngà (9%)",
+  "solution": "So sánh: 46% > 33% > 12% > 9%. \"Khác\" không phải một nước. Thị trường lớn nhất là Philipin, nhỏ nhất là Bờ Biển Ngà.",
+  "steps": [
+   {
+    "q": "Thị trường lớn nhất",
+    "options": [
+     "Philipin",
+     "Trung Quốc",
+     "Bờ Biển Ngà",
+     "Khác"
+    ],
+    "ans": "Philipin"
+   },
+   {
+    "q": "Thị trường nước nhỏ nhất",
+    "options": [
+     "Philipin",
+     "Trung Quốc",
+     "Bờ Biển Ngà",
+     "Khác"
+    ],
+    "ans": "Bờ Biển Ngà"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "[46,12,9,33] tổng 100; max Philipin, min Bờ Biển Ngà"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "Đề in nhầm số bài: có hai \"Bài 4\" (hình học và biểu đồ). Ở đây ghi bài \"4(2)\" cho bài biểu đồ."
+  ]
+ },
+ {
+  "de": 9,
+  "bai": 5,
+  "y": "",
+  "diem": 1.0,
+  "text": "Cô Liên gửi tiết kiệm 50000000 đồng theo kì hạn 3 tháng với lãi suất 1,5%/kì hạn. Biết từ khi gửi cô Liên không rút lãi (lãi nhập gốc). Tính số tiền cô Liên rút được sau 2 năm (làm tròn đến chữ số hàng nghìn).",
+  "figure": null,
+  "type": "WORD_NUM",
+  "answer": "56 325 000 đồng",
+  "solution": "2 năm = 24 tháng = 8 kì hạn. Sau mỗi kì, số tiền được nhân với 101,5% = 1,015. Sau 8 kì: 50 000 000 · 1,015⁸ ≈ 56 324 629 (đồng) ≈ 56 325 000 đồng (làm tròn đến hàng nghìn).",
+  "steps": [
+   {
+    "q": "Số kì hạn trong 2 năm",
+    "ans": "8"
+   },
+   {
+    "q": "Số tiền sau kì thứ nhất (đồng)",
+    "ans": "50750000"
+   },
+   {
+    "q": "Số tiền sau kì thứ hai (đồng)",
+    "ans": "51511250"
+   },
+   {
+    "q": "Số tiền sau 2 năm, làm tròn đến hàng nghìn (đồng)",
+    "ans": "56325000"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "50000000*F(1015,1000)**8 = 56324629.33 → làm tròn hàng nghìn 56325000"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Câu có lũy thừa 1,015⁸ — không được dùng máy tính cầm tay (luật làm bài) thì rất khó tính tay; cần cho máy tính hoặc chia 8 bước nhân"
+  ],
+  "doubts": [
+   "Đề lớp 7 không cho dùng máy tính trong web (luật làm bài); cần quyết định có cho máy tính ở câu này"
+  ]
+ },
+ {
+  "de": 10,
+  "bai": 1,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Thực hiện phép tính (tính nhanh nếu có thể): 1/4 − 3/8 : ((−3)/5)",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "7/8",
+  "solution": "= 1/4 − 3/8 · (−5/3) = 1/4 + 5/8 = 2/8 + 5/8 = 7/8.",
+  "steps": [
+   {
+    "lam": "Chia trước: 3/8 : (−3/5)",
+    "ket_qua": "−5/8"
+   },
+   {
+    "lam": "Trừ: 1/4 − (−5/8)",
+    "ket_qua": "7/8"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(1,4)-F(3,8)/F(-3,5) == F(7,8)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 1,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tính: 2/(−5) + (−3)/10 + 1/5 + 1/2",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "0",
+  "solution": "= −2/5 + 1/5 + (−3/10 + 5/10) = −1/5 + 1/5 = 0.",
+  "steps": [
+   {
+    "lam": "Viết 2/(−5)",
+    "ket_qua": "−2/5"
+   },
+   {
+    "lam": "Nhóm: −2/5 + 1/5",
+    "ket_qua": "−1/5"
+   },
+   {
+    "lam": "Nhóm: −3/10 + 1/2",
+    "ket_qua": "1/5"
+   },
+   {
+    "lam": "Cộng: −1/5 + 1/5",
+    "ket_qua": "0"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(2,-5)+F(-3,10)+F(1,5)+F(1,2) == 0"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 1,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Tính: (−25,2) : [1 1/5 · 3 − 1/15 + 8/9 · 0,75]",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "−6",
+  "solution": "1 1/5 · 3 = 6/5 · 3 = 18/5; 8/9 · 0,75 = 8/9 · 3/4 = 2/3. Ngoặc: 18/5 − 1/15 + 2/3 = 54/15 − 1/15 + 10/15 = 63/15 = 21/5. (−25,2) : 21/5 = −126/5 · 5/21 = −6.",
+  "steps": [
+   {
+    "lam": "1 1/5 · 3",
+    "ket_qua": "18/5"
+   },
+   {
+    "lam": "8/9 · 0,75",
+    "ket_qua": "2/3"
+   },
+   {
+    "lam": "Trong ngoặc: 18/5 − 1/15 + 2/3",
+    "ket_qua": "21/5"
+   },
+   {
+    "lam": "(−25,2) : 21/5",
+    "ket_qua": "−6"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(\"-25.2\")/(F(6,5)*3-F(1,15)+F(8,9)*F(3,4)) == -6"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 1,
+  "y": "d",
+  "diem": 0.5,
+  "text": "Tính: (−3/2)² · 4 + √(1 5/4) : 2 1/2 − |(−3)/4|",
+  "figure": null,
+  "type": "EXPR_STEPS",
+  "answer": "177/20",
+  "solution": "1 5/4 = 9/4 ⇒ √(9/4) = 3/2. = 9/4 · 4 + 3/2 : 5/2 − 3/4 = 9 + 3/5 − 3/4 = 180/20 + 12/20 − 15/20 = 177/20.",
+  "steps": [
+   {
+    "lam": "(−3/2)²",
+    "ket_qua": "9/4"
+   },
+   {
+    "lam": "Nhân: 9/4 · 4",
+    "ket_qua": "9"
+   },
+   {
+    "lam": "√(1 5/4) = √(9/4)",
+    "ket_qua": "3/2"
+   },
+   {
+    "lam": "Chia: 3/2 : 2 1/2",
+    "ket_qua": "3/5"
+   },
+   {
+    "lam": "|−3/4|",
+    "ket_qua": "3/4"
+   },
+   {
+    "lam": "Cộng trừ: 9 + 3/5 − 3/4",
+    "ket_qua": "177/20"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(9,4)*4+F(3,2)/F(5,2)-F(3,4) == F(177,20)"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": [
+   "[không chắc: dấu căn chỉ phủ \"1 5/4\" (theo ảnh); hỗn số \"1 5/4\" có phần phân số lớn hơn 1, hiểu = 1 + 5/4 = 9/4]"
+  ]
+ },
+ {
+  "de": 10,
+  "bai": 2,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Tìm x, biết: 2 · [(2/5 − x) + 3x] = −16/5",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = −1",
+  "solution": "(2/5 − x) + 3x = −16/5 : 2 = −8/5 ⇒ 2/5 + 2x = −8/5 ⇒ 2x = −8/5 − 2/5 = −2 ⇒ x = −1.",
+  "steps": [
+   {
+    "thao_tac": "Chia hai vế cho một số (2)",
+    "sau_buoc": "(2/5 − x) + 3x = −8/5"
+   },
+   {
+    "thao_tac": "[mới] Phá ngoặc, thu gọn các hạng tử chứa x",
+    "sau_buoc": "2/5 + 2x = −8/5"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "2x = −2"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (2)",
+    "sau_buoc": "x = −1"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x=-1: 2*((F(2,5)-x)+3*x) == F(-16,5)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Phá ngoặc / thu gọn các hạng tử chứa x\""
+  ],
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 2,
+  "y": "b",
+  "diem": 0.5,
+  "text": "Tìm x, biết: |x − 1/2| · √(4 9/4) − 2 1/4 = (−1/2)²",
+  "figure": null,
+  "type": "EQ_STEPS",
+  "answer": "x = 3/2; x = −1/2",
+  "solution": "√(4 9/4) = √(25/4) = 5/2; (−1/2)² = 1/4. |x − 1/2| · 5/2 − 9/4 = 1/4 ⇒ |x − 1/2| · 5/2 = 5/2 ⇒ |x − 1/2| = 1 ⇒ x − 1/2 = 1 hoặc x − 1/2 = −1 ⇒ x = 3/2 hoặc x = −1/2.",
+  "steps": [
+   {
+    "thao_tac": "[mới] Tính gọn: √(4 9/4) và (−1/2)²",
+    "sau_buoc": "|x − 1/2| · 5/2 − 9/4 = 1/4"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "|x − 1/2| · 5/2 = 5/2"
+   },
+   {
+    "thao_tac": "Chia hai vế cho một số (5/2)",
+    "sau_buoc": "|x − 1/2| = 1"
+   },
+   {
+    "thao_tac": "[mới] Bỏ dấu giá trị tuyệt đối",
+    "sau_buoc": "x − 1/2 = 1 hoặc x − 1/2 = −1"
+   },
+   {
+    "thao_tac": "Chuyển một số hạng sang vế phải",
+    "sau_buoc": "x = 3/2; x = −1/2"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "x∈{3/2,−1/2}: abs(x-F(1,2))*F(5,2)-F(9,4) == F(1,4)"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
+   "Thao tác mới \"Bỏ dấu giá trị tuyệt đối\" (|A| = k, k > 0 ⇒ A = k hoặc A = −k)"
+  ],
+  "doubts": [
+   "[không chắc: \"√(4 9/4)\" hiểu là căn của hỗn số 4 9/4 = 25/4]"
+  ]
+ },
+ {
+  "de": 10,
+  "bai": 3,
+  "y": "",
+  "diem": 1.0,
+  "text": "Có ba kho thóc. Sau khi chuyển đi 1/5 số thóc ở kho I, 1/6 số thóc ở kho II và 1/11 số thóc ở kho III thì tổng số thóc ở cả ba kho còn lại là 600 tấn và biết số thóc ở cả ba kho khi đó là như nhau. Tìm tổng số thóc của cả ba kho lúc ban đầu.",
+  "figure": null,
+  "type": "WORD_NUM",
+  "answer": "710 tấn",
+  "solution": "Lúc sau mỗi kho còn 600 : 3 = 200 (tấn). Kho I còn 1 − 1/5 = 4/5 số thóc ⇒ ban đầu 200 : 4/5 = 250 (tấn). Kho II còn 5/6 ⇒ 200 : 5/6 = 240 (tấn). Kho III còn 10/11 ⇒ 200 : 10/11 = 220 (tấn). Tổng ban đầu: 250 + 240 + 220 = 710 (tấn).",
+  "steps": [
+   {
+    "q": "Số thóc mỗi kho lúc sau (tấn)",
+    "ans": "200"
+   },
+   {
+    "q": "Kho I còn lại bao nhiêu phần số thóc ban đầu?",
+    "ans": "4/5"
+   },
+   {
+    "q": "Kho I lúc đầu",
+    "ans": "250"
+   },
+   {
+    "q": "Kho II lúc đầu",
+    "ans": "240"
+   },
+   {
+    "q": "Kho III lúc đầu",
+    "ans": "220"
+   },
+   {
+    "q": "Tổng ba kho lúc đầu",
+    "ans": "710"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "250*F(4,5)==240*F(5,6)==220*F(10,11)==200; 250+240+220 == 710"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 4,
+  "y": "",
+  "diem": 1.0,
+  "text": "Cho hình vẽ dưới đây. Biết hai đường thẳng Ax và By song song với nhau. Tính số đo của góc AMB.",
+  "figure": {
+   "mo_ta": "Hai tia song song nằm ngang: Ax (trên, A ở bên trái, tia sang phải) và By (dưới, B ở bên trái, tia sang phải). Điểm M nằm giữa hai đường, bên phải A và B. ∠xAM = 50° (tại A, giữa Ax và AM). ∠yBM = 30° (tại B, giữa By và BM). Đường thẳng tt' qua M song song với Ax (t bên trái, t' bên phải).",
+   "toa_do": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "M": [
+     1.696,
+     0.979
+    ],
+    "x": [
+     5,
+     3
+    ],
+    "y": [
+     5,
+     0
+    ],
+    "t": [
+     -0.5,
+     0.979
+    ],
+    "t'": [
+     5,
+     0.979
+    ]
+   }
+  },
+  "type": "GEO_NUM",
+  "answer": "∠AMB = 80°",
+  "solution": "Qua M kẻ đường thẳng tt' // Ax (như hình). Vì tt' // Ax nên ∠AMt = ∠xAM = 50° (so le trong). Vì Ax // By và tt' // Ax nên tt' // By ⇒ ∠tMB = ∠MBy = 30° (so le trong). ∠AMB = ∠AMt + ∠tMB = 50° + 30° = 80°.",
+  "steps": [
+   {
+    "t": "nguoc",
+    "q": "∠AMt và ∠xAM là cặp góc gì?",
+    "need": [
+     "Góc so le trong"
+    ]
+   },
+   {
+    "t": "tinh",
+    "q": "∠AMt = ? (độ)",
+    "ans": 50
+   },
+   {
+    "t": "nguoc",
+    "q": "Vì sao tt' // By?",
+    "need": [
+     "Cùng song song với một đường thẳng thứ ba"
+    ]
+   },
+   {
+    "t": "tinh",
+    "q": "∠tMB = ? (độ)",
+    "ans": 30
+   },
+   {
+    "t": "tinh",
+    "q": "∠AMB = ? (độ)",
+    "ans": 80
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "50+30 == 80; dựng toạ độ M = A + r(cos(−50°), sin(−50°)) = B + s(cos30°, sin30°) ⇒ góc AMB đo được 80.000°"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 5,
+  "y": "a",
+  "diem": 0.75,
+  "text": "Cho tam giác △ABC vuông cân tại A. Gọi M là trung điểm của cạnh BC. Lấy một điểm D bất kì thuộc cạnh BC. Qua B và C, kẻ hai đường vuông góc với cạnh AD, lần lượt cắt AD tại H và K. Gọi I là giao điểm của AM và CK. Chứng minh rằng: a) BH = AK;",
+  "figure": {
+   "mo_ta": "△ABC vuông cân tại A, M là trung điểm BC (AM ⊥ BC). D thuộc đoạn BM. BH ⊥ AD tại H, CK ⊥ AD tại K. Trên đường thẳng AD thứ tự là A, K, D, H. I = AM ∩ CK. Nối DI, KM, HM.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -4,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     0,
+     0
+    ],
+    "D": [
+     -1.5,
+     0
+    ],
+    "H": [
+     -1.808,
+     -0.822
+    ],
+    "K": [
+     -0.822,
+     1.808
+    ],
+    "I": [
+     0,
+     1.5
+    ]
+   },
+   "thang_hang": [
+    [
+     "B",
+     "D",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "K",
+     "D",
+     "H"
+    ],
+    [
+     "A",
+     "I",
+     "M"
+    ],
+    [
+     "C",
+     "I",
+     "K"
+    ]
+   ],
+   "vuong_goc": [
+    "BH ⊥ AD tại H",
+    "CK ⊥ AD tại K",
+    "AM ⊥ BC tại M",
+    "AB ⊥ AC"
+   ],
+   "model_lines": [
+    [
+     "B",
+     "D",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "K",
+     "D",
+     "H"
+    ],
+    [
+     "A",
+     "I",
+     "M"
+    ],
+    [
+     "C",
+     "I",
+     "K"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "H"
+    ],
+    [
+     "K",
+     "M"
+    ],
+    [
+     "H",
+     "M"
+    ],
+    [
+     "D",
+     "I"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "BH = AK",
+  "solution": "Xét △BHA (vuông tại H) và △AKC (vuông tại K): AB = CA (△ABC vuông cân tại A); ∠ABH = ∠CAK (cùng phụ với ∠BAH, vì ∠ABH + ∠BAH = 90° và ∠CAK + ∠BAH = ∠BAC = 90°) ⇒ △BHA = △AKC (cạnh huyền – góc nhọn) ⇒ BH = AK (hai cạnh tương ứng).",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Hai tam giác bằng nhau"
+    ]
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△BHA = △AKC (B↔A, H↔K, A↔C)"
+   },
+   {
+    "t": "nguoc",
+    "q": "Vì sao ∠ABH = ∠CAK?",
+    "need": [
+     "[mới] Cùng phụ với một góc"
+    ],
+    "tam_thay": "Tổng ba góc trong tam giác",
+    "ghi_chu": "Nếu chưa thêm mục mới: chấp nhận 'Tổng ba góc trong tam giác' (∠ABH = 90° − ∠BAH) + tinh"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "AB = CA",
+      "Tam giác cân"
+     ],
+     [
+      "∠ABH = ∠CAK",
+      "[mới] Cùng phụ với một góc"
+     ],
+     [
+      "∠BHA = ∠AKC = 90°",
+      "Giả thiết (đề cho)"
+     ]
+    ],
+    "forbid": [
+     "BH = AK",
+     "AH = CK"
+    ],
+    "kase": "Cạnh huyền – góc nhọn"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "∠BHA = ∠AKC = 90° (gt)",
+      []
+     ],
+     [
+      "b",
+      "AB = AC (△ABC vuông cân tại A)",
+      []
+     ],
+     [
+      "c",
+      "∠ABH + ∠BAH = 90°; ∠CAK + ∠BAH = 90°",
+      []
+     ],
+     [
+      "d",
+      "∠ABH = ∠CAK (cùng phụ ∠BAH)",
+      [
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "△BHA = △AKC (cạnh huyền – góc nhọn)",
+      [
+       "a",
+       "b",
+       "d"
+      ]
+     ],
+     [
+      "f",
+      "BH = AK (cạnh tương ứng)",
+      [
+       "e"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Toạ độ: BH = AK = 2.3411"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Mục mới cho Hộp đồ nghề/nguồn: \"Cùng phụ với một góc\" (hai góc cùng phụ với một góc thì bằng nhau) — hiện 14 mục cố định chưa có"
+  ],
+  "doubts": null
+ },
+ {
+  "de": 10,
+  "bai": 5,
+  "y": "b",
+  "diem": 0.75,
+  "text": "Cho tam giác △ABC vuông cân tại A. Gọi M là trung điểm của cạnh BC. Lấy một điểm D bất kì thuộc cạnh BC. Qua B và C, kẻ hai đường vuông góc với cạnh AD, lần lượt cắt AD tại H và K. Gọi I là giao điểm của AM và CK. Chứng minh rằng: b) DI ⊥ AC;",
+  "figure": {
+   "mo_ta": "△ABC vuông cân tại A, M là trung điểm BC (AM ⊥ BC). D thuộc đoạn BM. BH ⊥ AD tại H, CK ⊥ AD tại K. Trên đường thẳng AD thứ tự là A, K, D, H. I = AM ∩ CK. Nối DI, KM, HM.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -4,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     0,
+     0
+    ],
+    "D": [
+     -1.5,
+     0
+    ],
+    "H": [
+     -1.808,
+     -0.822
+    ],
+    "K": [
+     -0.822,
+     1.808
+    ],
+    "I": [
+     0,
+     1.5
+    ]
+   },
+   "thang_hang": [
+    [
+     "B",
+     "D",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "K",
+     "D",
+     "H"
+    ],
+    [
+     "A",
+     "I",
+     "M"
+    ],
+    [
+     "C",
+     "I",
+     "K"
+    ]
+   ],
+   "vuong_goc": [
+    "BH ⊥ AD tại H",
+    "CK ⊥ AD tại K",
+    "AM ⊥ BC tại M",
+    "AB ⊥ AC"
+   ],
+   "model_lines": [
+    [
+     "B",
+     "D",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "K",
+     "D",
+     "H"
+    ],
+    [
+     "A",
+     "I",
+     "M"
+    ],
+    [
+     "C",
+     "I",
+     "K"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "H"
+    ],
+    [
+     "K",
+     "M"
+    ],
+    [
+     "H",
+     "M"
+    ],
+    [
+     "D",
+     "I"
+    ]
+   ]
+  },
+  "type": "ADV",
+  "answer": "DI ⊥ AC",
+  "solution": "△ABC vuông cân tại A, M là trung điểm BC ⇒ AM ⊥ BC, hay AM ⊥ DC. Trong △ADC: AM ⊥ DC (AM là đường cao), CK ⊥ AD (CK là đường cao), AM cắt CK tại I ⇒ I là trực tâm của △ADC ⇒ DI là đường cao thứ ba ⇒ DI ⊥ AC.",
+  "steps": [
+   {
+    "t": "chon",
+    "q": "Trong △ADC, AM và CK là những đường gì?",
+    "options": [
+     "Đường cao",
+     "Đường trung tuyến",
+     "Đường phân giác",
+     "Đường trung trực"
+    ],
+    "ans": "Đường cao"
+   },
+   {
+    "t": "chon",
+    "q": "I là giao điểm của hai đường cao của △ADC nên DI là gì của △ADC?",
+    "options": [
+     "Đường cao",
+     "Đường trung tuyến",
+     "Đường phân giác"
+    ],
+    "ans": "Đường cao"
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "AM ⊥ BC (△ABC cân tại A, M trung điểm BC) ⇒ AM ⊥ DC",
+      []
+     ],
+     [
+      "b",
+      "CK ⊥ AD (gt)",
+      []
+     ],
+     [
+      "c",
+      "I là trực tâm △ADC",
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      "d",
+      "DI ⊥ AC",
+      [
+       "c"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Toạ độ: vectơ DI · vectơ AC = 0"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Cần mục mới \"Ba đường cao đồng quy (trực tâm)\" — không có trong Hộp đồ nghề 14 mục"
+  ],
+  "doubts": [
+   "[không chắc: lời giải dùng tính chất ba đường cao đồng quy — thuộc chương \"Quan hệ giữa các yếu tố trong tam giác\" (HK II lớp 7), có thể học sinh chưa học. Chưa tìm được cách chứng minh thuần HK I gọn; tách bước được nếu thêm mục \"trực tâm\"]"
+  ]
+ },
+ {
+  "de": 10,
+  "bai": 5,
+  "y": "c",
+  "diem": 0.5,
+  "text": "Cho tam giác △ABC vuông cân tại A. Gọi M là trung điểm của cạnh BC. Lấy một điểm D bất kì thuộc cạnh BC. Qua B và C, kẻ hai đường vuông góc với cạnh AD, lần lượt cắt AD tại H và K. Gọi I là giao điểm của AM và CK. Chứng minh rằng: c) KM là đường phân giác của HKC.",
+  "figure": {
+   "mo_ta": "△ABC vuông cân tại A, M là trung điểm BC (AM ⊥ BC). D thuộc đoạn BM. BH ⊥ AD tại H, CK ⊥ AD tại K. Trên đường thẳng AD thứ tự là A, K, D, H. I = AM ∩ CK. Nối DI, KM, HM.",
+   "toa_do": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -4,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "M": [
+     0,
+     0
+    ],
+    "D": [
+     -1.5,
+     0
+    ],
+    "H": [
+     -1.808,
+     -0.822
+    ],
+    "K": [
+     -0.822,
+     1.808
+    ],
+    "I": [
+     0,
+     1.5
+    ]
+   },
+   "thang_hang": [
+    [
+     "B",
+     "D",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "K",
+     "D",
+     "H"
+    ],
+    [
+     "A",
+     "I",
+     "M"
+    ],
+    [
+     "C",
+     "I",
+     "K"
+    ]
+   ],
+   "vuong_goc": [
+    "BH ⊥ AD tại H",
+    "CK ⊥ AD tại K",
+    "AM ⊥ BC tại M",
+    "AB ⊥ AC"
+   ],
+   "model_lines": [
+    [
+     "B",
+     "D",
+     "M",
+     "C"
+    ],
+    [
+     "A",
+     "K",
+     "D",
+     "H"
+    ],
+    [
+     "A",
+     "I",
+     "M"
+    ],
+    [
+     "C",
+     "I",
+     "K"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "H"
+    ],
+    [
+     "K",
+     "M"
+    ],
+    [
+     "H",
+     "M"
+    ],
+    [
+     "D",
+     "I"
+    ]
+   ]
+  },
+  "type": "GEO_GUIDE",
+  "answer": "KM là tia phân giác của ∠HKC",
+  "solution": "AM = BM = CM (△ABM vuông cân tại M vì ∠MAB = ∠MBA = 45°). ∠HBM = ∠KAM (cùng phụ với ∠BDH = ∠ADM, hai góc đối đỉnh). Xét △BHM và △AKM: BH = AK (câu a), ∠HBM = ∠KAM, BM = AM ⇒ △BHM = △AKM (c.g.c) ⇒ MH = MK và ∠BMH = ∠AMK ⇒ ∠HMK = ∠HMA + ∠AMK = ∠HMA + ∠BMH = ∠BMA = 90° ⇒ △HMK vuông cân tại M ⇒ ∠MKH = 45°. Mà ∠HKC = 90° ⇒ ∠MKC = 90° − 45° = 45° = ∠MKH ⇒ KM là tia phân giác của ∠HKC.",
+  "steps": [
+   {
+    "t": "nho",
+    "need": [
+     "Tia phân giác"
+    ],
+    "q": "Muốn KM là phân giác ∠HKC (∠HKC = 90°) cần chứng minh ∠MKH bằng bao nhiêu độ?"
+   },
+   {
+    "t": "tinh",
+    "q": "∠MKH cần bằng ? (độ)",
+    "ans": 45
+   },
+   {
+    "t": "tamgiac",
+    "dap_an": "△BHM = △AKM (B↔A, H↔K, M↔M)"
+   },
+   {
+    "t": "rap",
+    "need": [
+     [
+      "BH = AK",
+      "Câu trước đã chứng minh"
+     ],
+     [
+      "∠HBM = ∠KAM",
+      "[mới] Cùng phụ với một góc"
+     ],
+     [
+      "BM = AM",
+      "Tam giác cân"
+     ]
+    ],
+    "forbid": [
+     "MH = MK",
+     "∠BMH = ∠AMK"
+    ],
+    "kase": "c.g.c"
+   },
+   {
+    "t": "tinh",
+    "q": "∠HMK = ∠BMA = ? (độ)",
+    "ans": 90
+   },
+   {
+    "t": "xuoi",
+    "lines": [
+     [
+      "a",
+      "BM = AM (△ABM vuông cân tại M)",
+      []
+     ],
+     [
+      "b",
+      "∠HBM = ∠KAM (cùng phụ hai góc đối đỉnh ở D)",
+      []
+     ],
+     [
+      "c",
+      "△BHM = △AKM (c.g.c)",
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      "d",
+      "MH = MK; ∠BMH = ∠AMK",
+      [
+       "c"
+      ]
+     ],
+     [
+      "e",
+      "∠HMK = ∠BMA = 90° ⇒ △HMK vuông cân tại M ⇒ ∠MKH = 45°",
+      [
+       "d"
+      ]
+     ],
+     [
+      "f",
+      "∠MKC = 90° − 45° = 45° ⇒ KM là phân giác ∠HKC",
+      [
+       "e"
+      ]
+     ]
+    ]
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "Toạ độ: ∠HKM = 45.000°, ∠MKC = 44.998°"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Mục mới cho Hộp đồ nghề/nguồn: \"Cùng phụ với một góc\" (hai góc cùng phụ với một góc thì bằng nhau) — hiện 14 mục cố định chưa có"
+  ],
+  "doubts": [
+   "Bài nhiều bước (bậc 3), tách được nhưng dài; \"BM = AM\" cần lập luận △ABM vuông cân (hoặc trung tuyến ứng với cạnh huyền — HK II)"
+  ]
+ },
+ {
+  "de": 10,
+  "bai": 6,
+  "y": "a",
+  "diem": 0.5,
+  "text": "Một khu vui chơi lập bảng thống kê lượt khách đến tham quan trong một năm (đơn vị: nghìn người) theo từng tháng như dưới đây. Lượt khách đến khu vui chơi trong một năm. a) Hãy tính xem có bao nhiêu lượt khách đến khu vui chơi đấy trong một năm?",
+  "figure": {
+   "loai": "biểu đồ đoạn thẳng (1 đường)",
+   "tieu_de": "Lượt khách đến khu vui chơi trong một năm",
+   "truc_ngang": "Tháng",
+   "truc_dung": "Lượt khách (nghìn người), 0–30, vạch 5",
+   "diem": [
+    [
+     1,
+     7.0
+    ],
+    [
+     2,
+     11.0
+    ],
+    [
+     3,
+     18.0
+    ],
+    [
+     4,
+     21.3
+    ],
+    [
+     5,
+     23.7
+    ],
+    [
+     6,
+     28.0
+    ],
+    [
+     7,
+     26.0
+    ],
+    [
+     8,
+     23.3
+    ],
+    [
+     9,
+     20.0
+    ],
+    [
+     10,
+     18.5
+    ],
+    [
+     11,
+     17.0
+    ],
+    [
+     12,
+     16.4
+    ]
+   ]
+  },
+  "type": "STAT_NUM",
+  "answer": "230,2 nghìn lượt khách (230 200 lượt)",
+  "solution": "Tổng: 7,0 + 11,0 + 18,0 + 21,3 + 23,7 + 28,0 + 26,0 + 23,3 + 20,0 + 18,5 + 17,0 + 16,4 = 230,2 (nghìn người).",
+  "steps": [
+   {
+    "q": "Đọc số lượt khách tháng 6 (nghìn người) (bước đọc biểu đồ, tuỳ chọn)",
+    "ans": "28"
+   },
+   {
+    "q": "Tổng lượt khách cả năm (nghìn người)",
+    "ans": "230,2"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "sum(Fraction(...)) của 12 giá trị == 1151/5 = 230,2"
+  },
+  "existing": null,
+  "new_format_needed": [
+   "Biểu đồ đoạn thẳng SVG"
+  ],
+  "doubts": [
+   "[không chắc: đề nói \"bảng thống kê\" nhưng thực tế là biểu đồ đoạn thẳng]"
+  ]
+ },
+ {
+  "de": 10,
+  "bai": 6,
+  "y": "b",
+  "diem": 0.5,
+  "text": "b) Để trong năm sau, khu vui chơi đấy có lượt khách đến thăm quan tăng 20% thì phải đạt được số lượt khách (nghìn người) là bao nhiêu?",
+  "figure": {
+   "loai": "biểu đồ đoạn thẳng (1 đường)",
+   "tieu_de": "Lượt khách đến khu vui chơi trong một năm",
+   "truc_ngang": "Tháng",
+   "truc_dung": "Lượt khách (nghìn người), 0–30, vạch 5",
+   "diem": [
+    [
+     1,
+     7.0
+    ],
+    [
+     2,
+     11.0
+    ],
+    [
+     3,
+     18.0
+    ],
+    [
+     4,
+     21.3
+    ],
+    [
+     5,
+     23.7
+    ],
+    [
+     6,
+     28.0
+    ],
+    [
+     7,
+     26.0
+    ],
+    [
+     8,
+     23.3
+    ],
+    [
+     9,
+     20.0
+    ],
+    [
+     10,
+     18.5
+    ],
+    [
+     11,
+     17.0
+    ],
+    [
+     12,
+     16.4
+    ]
+   ]
+  },
+  "type": "WORD_NUM",
+  "answer": "276,24 nghìn người",
+  "solution": "230,2 · (100% + 20%) = 230,2 · 1,2 = 276,24 (nghìn người).",
+  "steps": [
+   {
+    "q": "Số lượt khách năm sau (nghìn người)",
+    "ans": "276,24"
+   }
+  ],
+  "verified": {
+   "python": true,
+   "how": "F(\"230.2\")*F(6,5) == F(6906,25) = 276,24"
+  },
+  "existing": null,
+  "new_format_needed": null,
+  "doubts": null
+ }
+]
