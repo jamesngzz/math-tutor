@@ -343,3 +343,79 @@ h1 {
     font-size: 17px;
   }
 }
+/* bản 2: ô trả lời chung, biểu thức, lời giải để tìm lỗi */
+.ansbox {
+  margin: 8px 0;
+}
+.ansbox .fix {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 8px 0 4px;
+}
+.inp.mono {
+  font-family: ui-monospace, Menlo, monospace;
+  width: 320px;
+  max-width: 100%;
+}
+.pv {
+  font-weight: 600;
+  color: var(--ink);
+}
+.warn {
+  color: var(--amb);
+  font-weight: 600;
+}
+.two {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+.two .inp {
+  width: 110px;
+}
+.paper {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 6px 10px;
+  margin: 6px 0 14px;
+  background: #fffef9;
+}
+.paper .ln,
+.paper .gap {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  border: 1px solid transparent;
+  background: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.paper .ln {
+  padding: 4px 8px;
+  font-size: 17px;
+}
+.paper .gap {
+  padding: 0 8px;
+  font-size: 12px;
+  color: #b7c2bb;
+  line-height: 1.6;
+}
+.paper .ln:hover,
+.paper .gap:hover {
+  background: #f1f6f3;
+}
+.paper .on {
+  border-color: var(--g);
+  background: var(--g2);
+  color: var(--ink);
+}
+.dot.sm {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 6px 0 0;
+  vertical-align: middle;
+}

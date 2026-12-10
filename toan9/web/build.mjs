@@ -6,16 +6,13 @@ const mods = [
   ['core', '../generators/core.js'],
   ['gen9', '../generators/gen9.js'],
   ['extra', 'src/extra.js'],
+  ['ans', 'src/ans.js'],
+  ['expr', 'src/expr.js'],
   ['bai', 'src/bai.js'],
+  ['trinhbay', 'src/trinhbay.js'],
   ['app', 'src/app.js'],
 ];
-const byFile = {
-  'core.js': 'core',
-  'gen9.js': 'gen9',
-  'extra.js': 'extra',
-  'bai.js': 'bai',
-  'app.js': 'app',
-};
+const byFile = Object.fromEntries(mods.map(([n, r]) => [path.basename(r), n]));
 let js = '';
 for (const [name, rel] of mods) {
   let src = fs.readFileSync(path.join(here, rel), 'utf8');
