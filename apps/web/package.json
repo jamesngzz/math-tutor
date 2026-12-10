@@ -6,12 +6,12 @@
     "node": "22.x"
   },
   "scripts": {
-    "prebuild": "node ../../scripts/build-legacy.mjs",
-    "predev": "node ../../scripts/build-legacy.mjs",
+    "prebuild": "node ../../scripts/build-legacy.mjs && node ../../scripts/build-toan9.mjs",
+    "predev": "node ../../scripts/build-legacy.mjs && node ../../scripts/build-toan9.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "pretypecheck": "node ../../scripts/build-legacy.mjs",
+    "pretypecheck": "node ../../scripts/build-legacy.mjs && node ../../scripts/build-toan9.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "e2e": "playwright test"
