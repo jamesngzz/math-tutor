@@ -115,6 +115,14 @@ html = mustReplace(
   'Thạo một phần (đúng ngay nhiều câu mới, kể cả câu dễ nhầm, và hôm sau vẫn đúng): +2 lượt. Câu không lặp lại.',
   'luật thạo ở trang chính',
 );
+// Founder (10/12): "Em không hiểu" khi chưa làm chỉ cho gợi ý + thẻ bài học, chưa cho lời giải (giống web Anh 6).
+// Câu đó không còn tính là đúng ngay; nếu em thử mà vẫn sai thì lời giải hiện như cũ. Chỉ ở tự luyện.
+html = mustReplace(
+  html,
+  "log({m:mode,d:it.d,id:it.id,q:strip(it.q),a:kp.raw(),ok:false,f:false,e:['?'],ms:Date.now()-t0});showSol({})};",
+  "log({m:mode,d:it.d,id:it.id,q:strip(it.q),a:kp.raw(),ok:false,f:false,e:['?'],ms:Date.now()-t0});if(mode==='prac'&&typeof window.__idk==='function'){$('fb').innerHTML=fbHTML('hint',window.__idk(it));return}showSol({})};",
+  'nút Em không hiểu',
+);
 // Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
 html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
 

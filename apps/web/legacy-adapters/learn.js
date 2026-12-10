@@ -64,6 +64,85 @@ const LEARN_SETS = {
   EQ: () => ['E1', 'E2', 'E3', 'E4', 'E5', 'E6'].map((f) => ({ k: 'EQ:' + f, name: 'Tìm x · dạng ' + f.slice(1) })),
   TK: () => ['Q1', 'Q2', 'Q3', 'Q4'].map((q) => ({ k: 'TK:' + q, name: 'Thống kê · câu ' + q.slice(1) })),
 };
+
+// ---- Thiết kế 10/12 chiều: "chính xác mà không nản" (xem tài liệu "Luyện tập Toán 7: chính xác mà không nản") ----
+const STOP = {
+  RUN: 2, // số bài liền chưa đúng ngay thì dừng (Tiếng Anh dùng 3: bài Toán dài hơn)
+  WIN_MS: 12 * 60e3, // 12 phút trong một mảnh mà độ chắc không lên thì dừng mức 1
+  LOW_N: 6, // đã làm từ 6 câu mà độ chắc vẫn dưới LOW_P: mức 2
+  LOW_P: 0.3,
+  WAIT_S: 10, // nút làm tiếp ở màn dừng khoá 10 giây
+  IDLE_MS: 3 * 60e3, // 3 phút không gõ gì: mời gợi ý
+  BREAK_MS: 20 * 60e3, // 20 phút học thật trong ngày: gợi ý nghỉ, cho xem tiến bộ
+};
+// Mảnh nền của từng dạng tìm x: rối ở tìm x mà mảnh nền còn yếu thì luyện mảnh nền trước.
+const LEARN_PREREQ = {
+  'EQ:E1': ['DIV', 'SUBNEG', 'MIXED'],
+  'EQ:E2': ['DIV', 'SUBNEG'],
+  'EQ:E3': ['SUBNEG'],
+  'EQ:E4': ['RT_INT', 'RT_FRAC'],
+  'EQ:E5': ['RT_INT', 'RT_FRAC'],
+  'EQ:E6': ['RT_FRAC', 'SUBNEG'],
+};
+// Gợi ý sau lần sai đầu theo đúng lỗi, dạng câu hỏi, không chứa đáp án.
+// (Ghi chú lỗi gốc của mảnh này có câu "(0,3)² = 0,09": đúng câu đang hỏi thì lộ đáp án.)
+const LEARN_NOTE = {
+  SQ_DEC: { K: 'Kết quả của em cần có mấy chữ số sau dấu phẩy? Đếm lại nhé.' },
+  RT_DEC: { K: 'Thử bình phương kết quả của em xem có ra đúng số trong căn không.', HALF: 'Căn không phải chia đôi: tìm số nhân với chính nó.' },
+};
+// Thẻ bài học (BẢN NHÁP, chờ chị duyệt chữ). seen = các câu dùng làm ví dụ trên thẻ: không bao giờ ra lại làm câu hỏi.
+const LEARN_CARD = {
+  SQ_DEC: {
+    t: 'Bình phương số thập phân',
+    rule: 'Bình phương phần chữ số (bỏ dấu phẩy), rồi đặt dấu phẩy sao cho số chữ số sau dấu phẩy gấp đôi số ban đầu.',
+    steps: ['Bỏ dấu phẩy: 0,6 → 6, rồi 6² = 36.', '0,6 có 1 chữ số sau dấu phẩy, nên kết quả có 2 chữ số sau dấu phẩy: 0,36.'],
+    ok: '(0,2)² = 0,04', bad: '(0,2)² = 0,4',
+    trap: 'Khi bình phương ra số có 1 chữ số (2² = 4) thì phải thêm số 0: 0,04.',
+    seen: ['(0,6)² = ?', '(0,2)² = ?'],
+  },
+  RT_DEC: {
+    t: 'Căn bậc hai số thập phân',
+    rule: 'Căn bậc hai của a là số không âm mà bình phương lên bằng a.',
+    steps: ['√0,49: số nào bình phương bằng 0,49? 0,7² = 0,49, nên √0,49 = 0,7.', 'Luôn thử lại bằng cách bình phương kết quả.'],
+    ok: '√0,04 = 0,2 (vì 0,2² = 0,04)', bad: '√0,04 = 0,02 (vì 0,02² = 0,0004, không phải 0,04)',
+    trap: 'Số chữ số sau dấu phẩy của căn bằng một nửa số chữ số trong căn.',
+    seen: ['√0,49 = ?', '√0,04 = ?'],
+  },
+  'EQ:E4': 'PM', 'EQ:E5': 'PM', 'EQ:E6': 'PM',
+  'EQ:E1': 'MOVE', 'EQ:E2': 'MOVE', 'EQ:E3': 'MOVE',
+  PM: {
+    t: 'Tìm x khi có bình phương',
+    rule: 'Nếu A² = c với c > 0 thì A = √c hoặc A = −√c. Có hai giá trị.',
+    steps: ['x² = 25 → x = 5 hoặc x = −5.', '(x + 1)² = 9 → x + 1 = 3 hoặc x + 1 = −3, rồi giải tiếp từng trường hợp.'],
+    ok: 'x² = 25 ⇒ x = 5 hoặc x = −5', bad: 'x² = 25 ⇒ x = 5',
+    trap: '(−5)² cũng bằng 25: đừng quên giá trị âm. Gõ thêm giá trị bằng nút "+ thêm giá trị".',
+    seen: [],
+  },
+  MOVE: {
+    t: 'Tìm x: chuyển vế',
+    rule: 'Chuyển một số hạng từ vế này sang vế kia thì đổi dấu số hạng đó.',
+    steps: ['x + 3/4 = 2 → x = 2 − 3/4 = 5/4.', 'Có hệ số nhân với x thì chuyển số hạng trước, chia cho hệ số sau.'],
+    ok: '2x + 1 = 7 ⇒ 2x = 7 − 1', bad: '2x + 1 = 7 ⇒ 2x = 7 + 1',
+    trap: 'Vế phải có hai giá trị (… hoặc …) thì trừ ở cả hai giá trị.',
+    seen: [],
+  },
+};
+const lCard = (k) => { let c = LEARN_CARD[k]; if (typeof c === 'string') c = LEARN_CARD[c]; return c || null; };
+function lCardHTML(c) {
+  return `<h2>${esc(c.t)}</h2><div style="text-align:left"><p><b>Quy tắc:</b> ${esc(c.rule)}</p><p><b>Cách làm:</b></p><ol>${c.steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><div class="row" style="gap:10px;flex-wrap:wrap"><div class="card" style="flex:1;min-width:200px;border-left:4px solid #13753f"><b>Đúng</b><br>${esc(c.ok)}</div><div class="card" style="flex:1;min-width:200px;border-left:4px solid #d64533"><b>Sai</b><br>${esc(c.bad)}</div></div><p><b>Bẫy hay gặp:</b> ${esc(c.trap)}</p></div>`;
+}
+function lCardOverlay(k, cb) {
+  const c = lCard(k);
+  if (!c) return cb && cb();
+  const ov = document.createElement('div');
+  ov.className = 'ovl';
+  ov.innerHTML = `<div class="ovc">${lCardHTML(c)}<button class="btn pri" id="lc-ok">Em hiểu rồi, làm bài</button></div>`;
+  document.body.appendChild(ov);
+  ev('learn_card', { sk: k });
+  ov.querySelector('#lc-ok').onclick = () => { ov.remove(); cb && cb(); };
+}
+window.__showCard = (k) => lCardOverlay(k);
+
 const vnDay = (t) => new Date(t + 7 * 3600e3).toISOString().slice(0, 10);
 
 // Reset một lần cho mỗi phiên bản luật. Giữ bản cũ trong S.learnOld để khôi phục được.
@@ -97,6 +176,8 @@ function lSkill(k) {
 }
 function lSeen(d) {
   const s = new Set();
+  const c = lCard(d);
+  if (c) c.seen.forEach((q) => s.add(q.replace(/\s+/g, '')));
   S.logs.forEach((l) => {
     if (l.d === d && l.q) s.add(String(l.q).replace(/\s+/g, ''));
   });
@@ -113,7 +194,7 @@ function lItem(k) {
     for (let i = 0; i < 80; i++) {
       const g = LEARN_MORE[k] && i % 2 ? LEARN_MORE[k]() : KC[k].gen(1);
       if (D(strip(g.q)) && fresh(k, g.q)) {
-        g.errs = (g.errs || []).filter((e) => !e[0].eq(g.ans));
+        g.errs = (g.errs || []).filter((e) => !e[0].eq(g.ans)).map((e) => (LEARN_NOTE[k] && LEARN_NOTE[k][e[1]] ? [e[0], e[1], LEARN_NOTE[k][e[1]]] : e));
         return { k, kind: 'num', it: Object.assign({ d: k, id: k + '-p' }, g), q: strip(g.q), repeat: false };
       }
     }
@@ -138,7 +219,7 @@ function lItem(k) {
       continue;
     }
     const g = LEARN_MORE[k] && (i >= 15 || Math.random() < 0.4) ? LEARN_MORE[k]() : KC[k].gen(1);
-    g.errs = (g.errs || []).filter((e) => !e[0].eq(g.ans));
+    g.errs = (g.errs || []).filter((e) => !e[0].eq(g.ans)).map((e) => (LEARN_NOTE[k] && LEARN_NOTE[k][e[1]] ? [e[0], e[1], LEARN_NOTE[k][e[1]]] : e));
     if (fresh(k, g.q) || i > 55) return { k, kind: 'num', it: Object.assign({ d: k, id: k + '-p' }, g), q: strip(g.q), repeat: i > 55 };
   }
 }
@@ -147,21 +228,52 @@ function lLabel(s) {
   if (s.pending) return ['Chờ kiểm tra lại ngày mai', 'mid'];
   return s.p < 0.4 ? ['Còn hổng', 'no'] : s.p < 0.7 ? ['Chưa chắc', 'mid'] : ['Khá chắc', 'mid'];
 }
-function lBar(k, name) {
+// "Còn khoảng N câu": nếu từ giờ em đúng ngay liên tiếp thì cần bao nhiêu câu để gần thạo.
+function lNeed(k, kind) {
+  const s = lSkill(k);
+  if (s.mastered || s.pending) return 0;
+  let q = s.p, n = 0, needDisc = !!LEARN_DISC[k] && !s.disc;
+  while ((q < LEARN.MASTER || needDisc || s.ok + n < LEARN.MIN_NEW_OK) && n < 30) {
+    const g = needDisc ? LEARN.GUESS_DISC : LEARN_DISC[k] ? LEARN.GUESS_EASY : LEARN.GUESS[kind] || 0.2;
+    const post = (q * (1 - LEARN.SLIP)) / (q * (1 - LEARN.SLIP) + (1 - q) * g);
+    q = post + (1 - post) * LEARN.T;
+    needDisc = false;
+    n++;
+  }
+  return n;
+}
+function lBar(k, name, kind) {
   const s = lSkill(k),
     [t] = lLabel(s),
-    pc = Math.round(s.p * 100);
-  return `<div class="small" style="margin-top:6px"><b>${esc(name)}</b> · mức nắm <b>${s.mastered ? 100 : pc}%</b> · ${t}<div style="height:8px;background:#e3ece6;border-radius:6px;margin-top:4px"><div style="height:8px;width:${s.mastered ? 100 : pc}%;background:#13753f;border-radius:6px"></div></div></div>`;
+    pc = Math.round(s.p * 100),
+    n = lNeed(k, kind);
+  const L = lState();
+  const d = L.delta;
+  const dl = d ? `<div class="small" style="margin-top:4px;color:${d.v >= 0 ? '#13753f' : '#8a5a00'}">Câu trước${d.k !== k ? ' (' + esc(d.name) + ')' : ''}: <b>${d.v >= 0 ? '+' : '−'}${Math.abs(d.v)}%</b> · ${esc(d.why)}</div>` : '';
+  const next = s.mastered ? 'đã thạo' : s.pending ? 'mai làm đúng 1 câu mới là thạo' : `còn khoảng ${n} câu đúng ngay`;
+  const card = lCard(k) ? ` · <a href="#" onclick="window.__showCard('${k}');return false">Xem lý thuyết</a>` : '';
+  return `<div class="small" style="margin-top:6px"><b>${esc(name)}</b> · độ chắc <b>${s.mastered ? 100 : pc}%</b> · ${t} · ${next}${card}<div style="height:8px;background:#e3ece6;border-radius:6px;margin-top:4px"><div style="height:8px;width:${s.mastered ? 100 : pc}%;background:#13753f;border-radius:6px"></div></div>${dl}</div>`;
 }
-// Chọn mảnh tiếp theo: mảnh tới hạn kiểm tra lại trước; sau đó một trong 3 mảnh có mức nắm thấp nhất,
-// không quá 3 câu liền một mảnh (xen kẽ giúp nhớ lâu hơn).
-function lPick(set) {
-  const today = vnDay(Date.now());
-  const all = LEARN_SETS[set]().map((x) => Object.assign(x, { s: lSkill(x.k) }));
+const lLocked = (k) => (lState().lock || {})[k] === vnDay(Date.now());
+// Chọn mảnh tiếp theo: đường vòng về mảnh nền (nếu có) → mảnh tới hạn kiểm tra lại → một trong 3 mảnh
+// yếu nhất, không quá 3 câu liền một mảnh. Bỏ qua mảnh đang khoá hôm nay. "best": mảnh em đang tốt nhất
+// (để kết thúc bằng một lần đúng sau khi dừng).
+function lPick(set, best) {
+  const today = vnDay(Date.now()),
+    L = lState();
+  if (L.detour && L.detour.left > 0 && L.detour.set === set) {
+    const name = (KC[L.detour.k] || {}).name || L.detour.k;
+    return { k: L.detour.k, name, s: lSkill(L.detour.k), detour: true };
+  }
+  const all = LEARN_SETS[set]().map((x) => Object.assign(x, { s: lSkill(x.k) })).filter((x) => !lLocked(x.k));
+  if (!all.length) return null;
+  if (best) {
+    const c = all.filter((x) => !x.s.mastered).sort((a, b) => b.s.p - a.s.p);
+    if (c.length) return c[0];
+  }
   const due = all.find((x) => x.s.pending && x.s.pending < today && !x.s.mastered);
   if (due) return due;
-  const L = lState(),
-    last = L.last || [];
+  const last = L.last || [];
   let cand = all.filter((x) => !x.s.mastered && !x.s.pending);
   if (!cand.length) cand = all.filter((x) => !x.s.mastered);
   if (!cand.length) cand = all;
@@ -206,7 +318,10 @@ function lUpdate(x, r, ms) {
   }
   const L = lState();
   L.last = (L.last || []).concat([x.k]).slice(-5);
-  ev('learn', { k: x.k, p0: +p0.toFixed(3), p: +s.p.toFixed(3), first: right, ok: !!r.ok, disc, rep: !!x.repeat, ms, ev: event });
+  const dv = Math.round((s.p - p0) * 100);
+  const why = right ? (disc ? 'đúng câu dễ nhầm, giỏi lắm' : x.repeat ? 'đúng ngay (câu đã gặp nên tính ít)' : 'đúng ngay') : r.ok ? 'đúng ở lần thử sau: lần tới em tự kiểm tra trước khi bấm nhé' : 'không sao, câu sau sẽ khác';
+  L.delta = { k: x.k, name: x.name || x.k, v: dv, why };
+  ev('learn', { sk: x.k, p0: +p0.toFixed(3), p: +s.p.toFixed(3), first: right, ok: !!r.ok, disc, rep: !!x.repeat, ms, ev: event });
   return event;
 }
 // Mảnh "Tìm x" / "Thống kê" của trang chính và bài về nhà vẫn dùng S.mast['EQ'] / S.mast['TK'].
@@ -221,6 +336,91 @@ function lSyncMast(set, k) {
     if (all && !(S.mast[set] && S.mast[set].mastered)) S.mast[set] = { s: 3, mastered: true, at: Date.now() };
   }
 }
+// Câu em vừa làm (đề, em gõ gì, đáp án): gửi kèm sự kiện dừng để chị thấy em hiểu nhầm ở đâu.
+function lRecent(x, r, t0) {
+  const logs = (S.logs || []).filter((l) => l.t >= t0);
+  const a = logs.length ? logs[logs.length - 1].a : '';
+  const ans = x.kind === 'eq' ? (x.it.ans || []).map((v) => v.txt()).join(' ; ') : x.it && x.it.ans && x.it.ans.txt ? x.it.ans.txt() : '';
+  return { q: x.q, a: String(a || '').slice(0, 80), ans, first: !!r.first, ok: !!r.ok, t: Date.now() };
+}
+// Dừng: trả về màn hình cần hiện (null = làm tiếp bình thường).
+function lStop(set, sk, x, r, ms) {
+  const s = lSkill(sk.k),
+    L = lState();
+  s.recent = (s.recent || []).concat([x.rec]).slice(-4);
+  if (r.first) { s.run = 0; } else s.run = (s.run || 0) + 1;
+  // cửa sổ "không lên": cộng dồn thời gian khi độ chắc chưa lên quá 5 điểm so với đầu cửa sổ
+  if (!s.win || s.p > s.win.p0 + 0.05) s.win = { p0: s.p, ms: 0 };
+  else s.win.ms += ms;
+  if (L.detour && L.detour.k === sk.k) {
+    L.detour.left--;
+    if (r.first) L.detour.ok = (L.detour.ok || 0) + 1;
+    if (L.detour.left <= 0 || L.detour.ok >= 2) L.detour = null;
+    return null; // mảnh nền: không dừng thêm
+  }
+  const sinceN = s.n - (s.nAtStop || 0);
+  const lvl2 = (s.run >= STOP.RUN && s.stop1) || (sinceN >= STOP.LOW_N && s.p < STOP.LOW_P);
+  const lvl1 = !lvl2 && (s.run >= STOP.RUN || s.win.ms >= STOP.WIN_MS);
+  if (!lvl1 && !lvl2) { if (r.first && s.run === 0 && s.stop1 && s.p > (s.pStop || 0) + 0.1) s.stop1 = false; return null; }
+  const why = s.run >= STOP.RUN ? `${s.run} bài liền chưa đúng ngay` : s.win.ms >= STOP.WIN_MS ? '12 phút mà độ chắc chưa lên' : `đã làm ${sinceN} câu, độ chắc dưới 30%`;
+  s.run = 0; s.win = null; s.nAtStop = s.n; s.pStop = s.p;
+  if (lvl2) {
+    L.lock = L.lock || {};
+    L.lock[sk.k] = vnDay(Date.now());
+    s.stop1 = false;
+    S.flags.push({ t: Date.now(), d: sk.k, why: 'Cần chị giảng: ' + sk.name });
+    ev('stuck', { sk: sk.k, lvl: 2, why, p: +s.p.toFixed(3), lock: true, items: s.recent });
+    return 'lvl2';
+  }
+  s.stop1 = true;
+  // Rối ở tìm x mà mảnh nền còn yếu: luyện mảnh nền trước (tối đa 3 câu, xong sớm nếu đúng ngay 2 câu).
+  const weak = (LEARN_PREREQ[sk.k] || []).map((k) => ({ k, p: lSkill(k).p })).filter((o) => o.p < 0.5 && !lLocked(o.k)).sort((a, b) => a.p - b.p)[0];
+  if (weak) L.detour = { set, k: weak.k, from: sk.k, left: 3 };
+  S.flags.push({ t: Date.now(), d: sk.k, why: 'Rối ở ' + sk.name + ' (máy đã bắt đọc lại)' });
+  ev('stuck', { sk: sk.k, lvl: 1, why, p: +s.p.toFixed(3), lock: false, prereq: weak ? weak.k : null, items: s.recent });
+  return weak ? 'lvl1_prereq' : 'lvl1';
+}
+function lStopScreen(kind, sk, go) {
+  const s = lSkill(sk.k), L = lState();
+  const rows = (s.recent || []).slice(-3).map((it) => `<tr><td>${esc(it.q)}</td><td>${esc(it.a)}</td><td><b>${esc(it.ans)}</b></td></tr>`).join('');
+  const tbl = rows ? `<table class="log"><tr><th>Câu</th><th>Em gõ</th><th>Đáp án</th></tr>${rows}</table>` : '';
+  const c = lCard(sk.k);
+  if (kind === 'lvl2') {
+    app.innerHTML = `<h1>Mảnh này chị sẽ giảng cho em</h1><div class="card"><p>Có những bài cần chị giảng trực tiếp mới dễ hiểu. Đây không phải lỗi của em. Chị đã được báo và sẽ giảng phần <b>${esc(sk.name)}</b> cho em.</p><p>Hôm nay mình tạm để mảnh này lại, em sang phần em đang làm tốt nhé.</p></div><div class="row"><button class="btn pri" id="m">Sang phần khác</button><button class="btn" id="h">Về trang chính</button></div>`;
+    $('h').onclick = home;
+    $('m').onclick = () => go(true);
+    return;
+  }
+  const pre = kind === 'lvl1_prereq' ? `<p>Phần này cần chắc <b>${esc((KC[L.detour.k] || {}).name || L.detour.k)}</b> trước. Mình luyện nhanh vài câu phần đó, tìm x sẽ dễ hơn.</p>` : '';
+  app.innerHTML = `<h1>Mảnh này em đang rối</h1><div class="card"><p>Mình xem lại mấy câu vừa làm nhé.</p>${tbl}${pre}</div>${c ? `<div class="card">${lCardHTML(c)}</div>` : ''}<div class="row"><button class="btn pri" id="m" disabled>Làm tiếp (${STOP.WAIT_S})</button><button class="btn" id="h">Về trang chính</button></div>`;
+  $('h').onclick = home;
+  let n = STOP.WAIT_S;
+  const b = $('m');
+  const tick = setInterval(() => { n--; if (!b.isConnected) return clearInterval(tick); if (n <= 0) { clearInterval(tick); b.disabled = false; b.textContent = 'Làm tiếp'; } else b.textContent = `Làm tiếp (${n})`; }, 1000);
+  b.onclick = () => go(true);
+}
+// Bí: 3 phút không gõ/bấm gì khi tab đang mở → mời gợi ý (một lần mỗi câu).
+let L_ACT = Date.now();
+['keydown', 'pointerdown', 'input'].forEach((t) => document.addEventListener(t, () => { L_ACT = Date.now(); }, true));
+function lIdleWatch(id) {
+  const t = setInterval(() => {
+    const fb = document.getElementById('fb');
+    if (!fb || lIdleWatch.cur !== id) return clearInterval(t);
+    if (document.visibilityState !== 'visible' || Date.now() - L_ACT < STOP.IDLE_MS || fb.innerHTML) return;
+    clearInterval(t);
+    fb.innerHTML = fbHTML('hint', 'Bí à? Bấm <b>Em không hiểu</b> để xem gợi ý nhé' + (document.getElementById('idk') ? '' : ', hoặc chọn một bước rồi thử') + '.');
+    ev('learn_idle', { id });
+  }, 15000);
+}
+// "Em không hiểu" khi chưa làm: chỉ gợi ý + thẻ bài học, chưa cho lời giải (scripts/build-legacy.mjs gọi hàm này).
+window.__idk = (it) => {
+  const k = lIdk.k;
+  ev('learn_idk', { sk: k });
+  const s = k ? lSkill(k) : null;
+  if (s) s.idk = (s.idk || 0) + 1;
+  return `<b>Gợi ý:</b> ${it.hint}${k && lCard(k) ? ` <a href="#" onclick="window.__showCard('${k}');return false">Xem lý thuyết</a>` : ''}<br><span class="small">Em thử làm nhé. Sau khi thử, nếu vẫn chưa đúng thì máy sẽ hiện lời giải.</span>`;
+};
+const lIdk = { k: null };
 {
   const _practice = practice;
   practice = function (set) {
@@ -228,45 +428,57 @@ function lSyncMast(set, k) {
     const L = lState();
     if (!L.intro) {
       setProg(null);
-      app.innerHTML = `<h1>Tự luyện kiểu mới</h1><div class="card"><p>Phần tự luyện bắt đầu lại từ đầu, theo cách mới:</p><ul><li><b>Không lặp câu:</b> mỗi câu là câu em chưa gặp.</li><li>Máy theo dõi <b>mức nắm</b> từng phần dựa trên cách em làm. Đúng ngay câu mới thì tăng. Phải bấm "xem lại" mới đúng thì chưa tính là nắm.</li><li><b>Thạo</b> khi em đúng ngay nhiều câu mới, đúng cả những câu dễ nhầm, và <b>hôm sau</b> vẫn làm đúng.</li></ul><p class="small mut">Lượt quay đã nhận vẫn giữ nguyên.</p></div><button class="btn pri" id="go">Bắt đầu</button>`;
-      $('go').onclick = () => {
-        L.intro = true;
-        save();
-        practice(set);
-      };
+      app.innerHTML = `<h1>Tự luyện kiểu mới</h1><div class="card"><p>Phần tự luyện bắt đầu lại từ đầu, theo cách mới:</p><ul><li><b>Không lặp câu:</b> mỗi câu là câu em chưa gặp.</li><li>Máy theo dõi <b>độ chắc</b> từng phần dựa trên cách em làm. Đúng ngay câu mới thì tăng. Phải bấm "xem lại" mới đúng thì chưa tính là nắm.</li><li><b>Thạo</b> khi em đúng ngay nhiều câu mới, đúng cả những câu dễ nhầm, và <b>hôm sau</b> vẫn làm đúng.</li><li>Phần nào em đang rối, máy sẽ dừng lại cho em xem lại bài, hoặc báo chị giảng.</li></ul><p class="small mut">Lượt quay đã nhận vẫn giữ nguyên.</p></div><button class="btn pri" id="go">Bắt đầu</button>`;
+      $('go').onclick = () => { L.intro = true; save(); practice(set); };
       return;
     }
     ev('prac_start', { set, v: LEARN_V });
-    const go = () => {
-      const sk = lPick(set),
-        x = lItem(sk.k);
+    const go = (best) => {
+      const sk = lPick(set, best);
+      if (!sk) {
+        app.innerHTML = `<h1>Hôm nay xong phần này rồi</h1><div class="card"><p>Các mảnh còn lại của phần này chị sẽ giảng cho em. Em sang phần khác hoặc nghỉ nhé.</p></div><button class="btn pri" id="h">Về trang chính</button>`;
+        $('h').onclick = home;
+        return;
+      }
+      // Nghỉ: 20 phút học thật trong ngày → cho xem tiến bộ hôm nay (một lần mỗi ngày).
+      const day = vnDay(Date.now());
+      if (!L.day || L.day.d !== day) L.day = { d: day, ms: 0, shown: false, p0: {} };
+      if (L.day.ms >= STOP.BREAK_MS && !L.day.shown) {
+        L.day.shown = true;
+        save();
+        const up = Object.entries(L.day.p0).map(([k, p0]) => ({ k, p0, p: lSkill(k).p })).filter((o) => o.p - o.p0 >= 0.05);
+        app.innerHTML = `<h1>Em học được 20 phút rồi</h1><div class="card">${up.length ? `<p>Hôm nay em đã tiến lên:</p><ul>${up.map((o) => `<li>${esc((KC[o.k] || {}).name || o.k)}: ${Math.round(o.p0 * 100)}% → <b>${Math.round(o.p * 100)}%</b></li>`).join('')}</ul>` : '<p>Em đã làm đều tay. Nghỉ một chút để đầu óc tỉnh táo rồi làm tiếp nhé.</p>'}</div><div class="row"><button class="btn pri" id="h">Nghỉ thôi</button><button class="btn" id="m">Làm tiếp</button></div>`;
+        $('h').onclick = home;
+        $('m').onclick = () => go();
+        return;
+      }
+      const first = !(lSkill(sk.k).n || lSkill(sk.k).cardSeen);
+      if (first && lCard(sk.k)) { lSkill(sk.k).cardSeen = true; save(); return lCardOverlay(sk.k, () => go()); }
+      const x = lItem(sk.k);
+      x.name = sk.name;
+      if (!(sk.k in L.day.p0)) L.day.p0[sk.k] = lSkill(sk.k).p;
       setProg(null);
       CURPRAC = true;
+      lIdk.k = sk.k;
       const t0 = Date.now();
+      const kind = x.kind === 'eq' ? 'eq' : x.kind;
       const opts = {
-        title: 'Luyện · ' + sk.name,
+        title: 'Luyện · ' + sk.name + (sk.detour ? ' (luyện phần nền trước)' : ''),
         mode: 'prac',
-        extra: lBar(sk.k, sk.name),
+        extra: lBar(sk.k, sk.name, kind),
         done: (r) => {
+          lIdleWatch.cur = null;
           const ms = Date.now() - t0;
+          L.day.ms += Math.min(ms, 10 * 60e3);
           const g = GS();
           if (r.first && ms >= GAME.MIN_MS) {
             g.streak = (g.streak || 0) + 1;
-            if (g.streak >= GAME.PRAC_STREAK) {
-              g.streak = 0;
-              award(1, GAME.PRAC_STREAK + ' câu đúng ngay liên tiếp', { prac: true });
-            }
+            if (g.streak >= GAME.PRAC_STREAK) { g.streak = 0; award(1, GAME.PRAC_STREAK + ' câu đúng ngay liên tiếp', { prac: true }); }
           } else if (!r.first) g.streak = 0;
-          const s = lSkill(sk.k);
-          if (!r.first && r.err && r.err.length) {
-            s.miss = (s.miss || 0) + 1;
-            if (s.miss >= 2) {
-              S.flags.push({ t: Date.now(), d: sk.k, why: 'Sai 2 câu liên tiếp khi tự luyện' });
-              s.miss = 0;
-            }
-          } else s.miss = 0;
+          x.rec = lRecent(x, r, t0);
           const e = lUpdate(x, r, ms);
           lSyncMast(set, sk.k);
+          const stop = lStop(set, sk, x, r, ms);
           save();
           if (e === 'mastered') {
             ev('mastered', { id: sk.k, via: 'learn' });
@@ -275,23 +487,26 @@ function lSyncMast(set, k) {
             save();
             app.innerHTML = `<h1>Thạo rồi!</h1><div class="card"><p>Hôm qua em đã gần thạo <b>${esc(sk.name)}</b>, hôm nay vẫn làm đúng câu mới. Em đã <b>thạo</b> phần này.</p>${got ? `<p>Em được <b>+${got} lượt quay</b>.</p>` : ''}<div class="row"><button class="btn pri" id="h">Về trang chính</button><button class="btn" id="m">Luyện tiếp</button></div></div>`;
             $('h').onclick = home;
-            $('m').onclick = go;
+            $('m').onclick = () => go();
             return;
           }
           if (e === 'pending') {
             app.innerHTML = `<h1>Gần thạo!</h1><div class="card"><p>Em đã làm đúng nhiều câu mới phần <b>${esc(sk.name)}</b>, kể cả câu dễ nhầm.</p><p><b>Ngày mai</b> máy hỏi lại 1 câu mới. Đúng ngay là em thạo phần này.</p><div class="row"><button class="btn pri" id="m">Luyện phần khác</button><button class="btn" id="h">Về trang chính</button></div></div>`;
             $('h').onclick = home;
-            $('m').onclick = go;
+            $('m').onclick = () => go();
             return;
           }
+          if (stop) return lStopScreen(stop, sk, go);
           if (e === 'confirm_fail') {
             app.innerHTML = `<h1>Chưa chắc lắm</h1><div class="card"><p>Câu kiểm tra lại phần <b>${esc(sk.name)}</b> chưa đúng ngay. Mình luyện thêm vài câu mới nhé.</p><div class="row"><button class="btn pri" id="m">Luyện tiếp</button></div></div>`;
-            $('m').onclick = go;
+            $('m').onclick = () => go();
             return;
           }
           go();
         },
       };
+      lIdleWatch.cur = x.k + '|' + t0;
+      lIdleWatch(lIdleWatch.cur);
       if (x.kind === 'order') return askOrder(x.oi, opts);
       if (x.kind === 'eq') return askSolve(x.it, opts);
       if (x.k.startsWith('TK:')) return x.it.kind === 'num' ? askNum(x.it, opts) : askOther(x.it, opts);
