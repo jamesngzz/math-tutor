@@ -87,9 +87,10 @@ class P:
     def __init__(self, s):
         s = norm(s)
         s = re.sub(r'(\d),(\d)', r'\1#\2', s)  # dấu phẩy thập phân
-        toks = re.findall(r'\d+#\d+|\d+ \d+/\d+|\d+/\d+|\d+|x|[()+\-·.*²^]|\S', s)
+        toks = re.findall(r'\d+#\d+|\d+ \d+/\d+|\d+/\d+|\d+|x|[()+\-·.*²^√|]|\S', s)
         self.t = [t.replace('#', ',') for t in toks]
         self.i = 0
+        self.pre = []  # các số cần "tính gọn" trước: (chữ, giá trị)
 
     def peek(self):
         return self.t[self.i] if self.i < len(self.t) else None
@@ -103,6 +104,22 @@ class P:
 
     def number(self):
         t = self.take()
+        if t == '√':
+            j = self.i
+            if self.peek() == '(':
+                self.take()
+                e = self.expr()
+                self.take(')')
+            else:
+                e = ('c',) + self.number()
+            if e[0] != 'c' or e[1] < 0:
+                raise ValueError('căn của biểu thức chứa x')
+            v = e[1]
+            r = F(round(v.numerator ** .5), round(v.denominator ** .5))
+            if r * r != v:
+                raise ValueError('căn không tròn')
+            self.pre.append(('√' + ''.join(self.t[j:self.i]), r))
+            return (r, False)
         if t == '(':
             neg = self.peek() == '-'
             if neg:
@@ -130,6 +147,13 @@ class P:
         if t == 'x':
             self.take()
             return ('x', [])
+        if t == '|':
+            self.take()
+            e = self.expr()
+            self.take('|')
+            if e[0] == 'c':
+                return ('c', abs(e[1]), False)
+            return ('x', e[1] + [{'t': 'abs'}])
         if t == '(':
             save = self.i
             self.take()
@@ -142,10 +166,24 @@ class P:
             if self.peek() == '²':
                 self.take()
                 if e[0] == 'c':
+                    self.pre.append((''.join(self.t[save:self.i]), e[1] ** 2))
                     return ('c', e[1] ** 2, False)
                 return ('x', e[1] + [{'t': 'pow'}])
             return e
+        j = self.i
         v, d = self.number()
+        if self.peek() == '^':
+            self.take()
+            self.take('(')
+            e = self.expr()
+            self.take(')')
+            if e[0] == 'c' or v.denominator != 1 or v < 2:
+                raise ValueError('lũy thừa không hỗ trợ')
+            return ('x', e[1] + [{'t': 'exp', 'b': int(v)}])
+        if self.peek() == '²':
+            self.take()
+            self.pre.append((''.join(self.t[j:self.i]), v * v))
+            return ('c', v * v, False)
         return ('c', v, d)
 
     def term(self):
@@ -201,6 +239,19 @@ def undo(layer, V):
         return [v / layer['k'] for v in V]
     if t == 'neg':
         return [-v for v in V]
+    if t == 'abs':
+        return [w for v in V for w in ([v, -v] if v > 0 else [v] if v == 0 else [])]
+    if t == 'exp':
+        out = []
+        for v in V:
+            n, p = 0, 1
+            while p < v and n < 40:
+                p *= layer['b']
+                n += 1
+            if p != v:
+                return None
+            out.append(F(n))
+        return out
     out = []
     for v in V:
         if v < 0:
@@ -223,7 +274,7 @@ def eq_text(text):
 
 def parse_eq(text, answer):
     s = eq_text(text)
-    if '=' not in s or s.count('=') != 1 or any(c in s for c in '|√^[]:'):
+    if '=' not in s or s.count('=') != 1 or any(c in s for c in '[]:³'):
         return None
     lhs, rhs = [p.strip() for p in s.split('=')]
     try:
@@ -234,6 +285,8 @@ def parse_eq(text, answer):
         q = P(rhs)
         rk = q.expr()
         if q.peek() is not None or rk[0] != 'c':
+            return None
+        if p.i != len(p.t):
             return None
     except (ValueError, IndexError, ZeroDivisionError):
         return None
@@ -254,6 +307,8 @@ def parse_eq(text, answer):
                 o['decs'] = layer['decs']
             if layer.get('pre'):
                 o['pre'] = True
+        if layer['t'] == 'exp':
+            o['b'] = layer['b']
         if layer['t'] == 'mul':
             o['k'] = ftxt(layer['k'])
             if layer.get('dot'):
@@ -262,7 +317,16 @@ def parse_eq(text, answer):
     raw = re.sub(r'^.*(?:biết|Tìm x)\s*:?\s*', '', str(text), count=1)
     raw = re.sub(r'^[a-d]\)\s*', '', raw).strip().rstrip('.;').strip()
     rl, rr = [t.strip() for t in raw.split('=')]
-    return {'L': js_layers, 'R': [ftxt(rk[1])], 'lshow': rl, 'rshow': rr}
+    pre = [{'q': txt, 'ans': ftxt(v)} for txt, v in p.pre]
+    rtoks = [t for t in q.t]
+    if len(rtoks) > 1 and not re.fullmatch(r'\(?[−-]?[\d,]+\)?(/\d+)?', norm(rr).replace(' ', '')):
+        pre.append({'q': rr, 'ans': ftxt(rk[1])})  # vế phải là cả một biểu thức: tính gọn cả vế
+    elif q.pre:
+        pre += [{'q': txt, 'ans': ftxt(v)} for txt, v in q.pre]
+    out = {'L': js_layers, 'R': [ftxt(rk[1])], 'lshow': rl, 'rshow': rr}
+    if pre:
+        out['pre'] = pre
+    return out
 
 
 # ---------------------------------------------------------------- hình, biểu đồ
@@ -301,6 +365,93 @@ def pie(fig):
         return None
     return {'c': cats, 'v': out, 'h': hide, 't': fig.get('tieu_de') or fig.get('title') or ''}
 
+
+
+# ---------------------------------------------------------------- biểu đồ đoạn thẳng
+ALL = {}  # (đề, bài, ý) → ý, để tìm hình "xem Đề 11 Bài 5a"
+
+
+def line_fig(x):
+    fig = x.get('figure')
+    if isinstance(fig, str):
+        m = re.search(r'Đề (\d+) Bài (\d+)\s*([a-z]?)', fig)
+        if not m:
+            return None
+        ref = ALL.get((int(m.group(1)), m.group(2), m.group(3)))
+        fig = ref.get('figure') if ref else None
+    if not isinstance(fig, dict):
+        return None
+    if 'đoạn thẳng' not in str(fig.get('loai', '')) and fig.get('chart') != 'line':
+        return None
+    if fig.get('diem'):
+        series = [{'n': '', 'p': fig['diem']}]
+    elif fig.get('duong'):
+        series = [{'n': k, 'p': v} for k, v in fig['duong'].items()]
+    else:
+        series = [{'n': sr.get('name', ''), 'p': sr['points']} for sr in fig.get('series', [])]
+    axis = fig.get('truc_dung') or fig.get('y_axis') or ''
+    m = re.search(r'([\d,]+)\s*%?\s*[–-]\s*([\d,]+)\s*%?,\s*vạch\s*([\d,]+)', axis)
+    if not m or not series:
+        return None
+    lo, hi, st = (float(g.replace(',', '.')) for g in m.groups())
+    yl = fig.get('y_label') or axis.split(',')[0]
+    if re.match(r'^[\d,]', yl.strip()):
+        yl = ''
+    xl = re.sub(r'\s*\[.*?\]', '', str(fig.get('truc_ngang') or fig.get('x_label') or ''))
+    if 'thực chất là tháng' in str(fig.get('truc_ngang', '')):
+        xl = 'Tháng'
+    return {'t': fig.get('tieu_de') or fig.get('title') or '', 'xl': xl, 'yl': yl, 'lo': lo, 'hi': hi, 'st': st, 's': series}
+
+
+def as_line(x, iid):
+    fig = line_fig(x)
+    xs = [pt[0] for pt in fig['s'][0]['p']]
+    names = [sr['n'] for sr in fig['s']]
+    out = []
+    a = x['answer']
+    if isinstance(a, dict) and x['type'] == 'STAT_TABLE' and a.get('header') and a.get('rows'):
+        out.append({'k': 'tbl', 'id': iid, 'q': clean_q(x['text']), 'heads': a['header'],
+                    'cats': [str(r[0]) for r in a['rows']], 'vals': [ftxt(num(str(r[1]))) for r in a['rows']]})
+    elif isinstance(a, dict) and any(isinstance(v, list) for v in a.values()) and not x.get('steps', [{}])[0].get('rows'):
+        # mỗi tháng chọn một nhóm (mùa mưa / mùa khô)
+        groups = list(a.keys())
+        rows = []
+        for v in xs:
+            g = [k for k in groups if v in a[k]]
+            if len(g) != 1:
+                return None
+            rows.append([f'{fig["xl"] or ""} {v}'.strip(), g[0].capitalize()])
+        out.append({'k': 'pick', 'id': iid, 'q': clean_q(x['text']), 'rows': rows, 'choices': [g.capitalize() for g in groups]})
+    else:
+        for n, st in enumerate(x.get('steps') or [], 1):
+            sid = f'{iid}-{n}'
+            q = re.sub(r'\s*\([^)]*tuỳ chọn[^)]*\)\s*', ' ', str(st.get('q') or '')).strip()
+            ans = st.get('ans')
+            if st.get('options'):
+                opts = [{'t': o.replace('(đúng)', '').strip(), 'ok': '(đúng)' in o} for o in st['options']]
+                if sum(o['ok'] for o in opts) != 1:
+                    return None
+                out.append({'k': 'mcq', 'id': sid, 'q': q, 'opts': opts})
+            elif st.get('rows'):
+                out.append({'k': 'pick', 'id': sid, 'q': q.replace('Mỗi dòng chọn', 'Mỗi dòng chọn:').strip(),
+                            'rows': [[r[0], r[1]] for r in st['rows']], 'choices': ['Tăng', 'Giảm', 'Không đổi']})
+            elif isinstance(ans, list) and st.get('kind') != 'STAT_NUM' and all(v in xs for v in ans):
+                out.append({'k': 'multi', 'id': sid, 'q': re.sub(r'\s*\(chọn nhiều[^)]*\)', '', q),
+                            'opts': [{'t': str(v), 'ok': v in ans} for v in xs]})
+            elif isinstance(ans, str) and ans in names:
+                out.append({'k': 'mcq', 'id': sid, 'q': re.sub(r'\s*\([^)]*lựa chọn[^)]*\)', '', q),
+                            'opts': [{'t': nm, 'ok': nm == ans} for nm in names]})
+            else:
+                v = nums(ans if isinstance(ans, list) else str(ans))
+                if not v:
+                    return None
+                out.append({'k': 'num', 'id': sid, 'q': q if '?' in q else q + ' = ?',
+                            'ans': ftxt(v[0]) if len(v) == 1 else [ftxt(t) for t in v]})
+    for o in out:
+        o['line'] = fig
+        o['stem'] = clean_q(x['text'])
+        o.setdefault('sol', x.get('solution') or '')
+    return out or None
 
 # ---------------------------------------------------------------- câu web
 def clean_q(text):
@@ -422,8 +573,13 @@ def convert(x, ok_ids):
     iid = f"DE{x['de']}-{x['bai']}{yy}".replace('(', '_').replace(')', '')
     base = {'bai': str(x['bai']), 'y': yy}
     ctx = pie(x.get('figure'))
-    if x.get('new_format_needed'):
+    e = parse_eq(x['text'], x['answer']) if x['type'] == 'EQ_STEPS' else None
+    if e:
+        res = [dict({'k': 'eq', 'id': iid}, **e)]
+    elif x.get('new_format_needed') and line_fig(x) is None:
         res = [paper(x, iid, 'Dạng này web chưa làm được: em làm vào vở.')]
+    elif line_fig(x) is not None:
+        res = as_line(x, iid) or [paper(x, iid, 'Câu này em làm vào vở.')]
     else:
         t = x['type']
         res = None
@@ -463,6 +619,8 @@ def main():
     items = []
     for f in ['de-01-05', 'de-06-10', 'de-11-15']:
         items += json.loads((SRC / f'{f}.json').read_text(encoding='utf-8'))
+    for x in items:
+        ALL[(x['de'], str(x['bai']), x['y'] or '')] = x
     sets, nc, stat = {}, [], {'eq': 0, 'num': 0, 'mcq': 0, 'table': 0, 'geo': 0, 'paper': 0}
     y_count = {'web': 0, 'paper': 0}
     for x in items:
@@ -473,7 +631,7 @@ def main():
         conv = convert(x, ok_ids)
         y_count['paper' if conv[0]['k'] == 'paper' else 'web'] += 1
         for c in conv:
-            stat[c['k']] += 1
+            stat[c['k']] = stat.get(c['k'], 0) + 1
             c['de'] = x['de']
         if x.get('nhom') == 'NANG_CAO':
             nc += conv
