@@ -19,16 +19,23 @@ test('toan9: chẩn đoán chạy độc lập, không gọi API Toán 7, không
   // làm 3 câu đầu bằng đáp án đúng (đọc từ hook kiểm thử), rồi bỏ qua một câu
   for (let i = 0; i < 3; i++) {
     const cur = await page.evaluate(() => {
-      const c = (
-        window as unknown as {
-          __t9: { cur: { kind: string; it: { ans: { n: number; d: number } | string } } };
-        }
-      ).__t9.cur;
-      const a = c.it.ans;
-      return { kind: c.kind, ans: typeof a === 'string' ? a : a.d === 1 ? String(a.n) : `${a.n}/${a.d}` };
+      type Fr = { n: number; d: number };
+      type Key = { t: string; v?: Fr | Fr[]; s?: string; a?: Fr };
+      const c = (window as unknown as { __t9: { cur: { kind: string; it: { ans: string }; key: Key } } }).__t9
+        .cur;
+      const f = (z: Fr) => (z.d === 1 ? String(z.n) : `${z.n}/${z.d}`);
+      if (c.kind === 'choice') return { choice: c.it.ans };
+      const k = c.key;
+      if (k.t === 'num') return { text: f(k.v as Fr) };
+      if (k.t === 'set')
+        return (k.v as Fr[]).length ? { text: (k.v as Fr[]).map(f).join('; ') } : { btn: 'NONE' };
+      if (k.t === 'ineq') return { text: `x ${k.s} ${f(k.a as Fr)}` };
+      if (k.t === 'pair') return { text: `(${(k.v as Fr[]).map(f).join('; ')})` };
+      return { btn: k.t };
     });
-    if (cur.kind === 'choice') await page.locator('.opt').filter({ hasText: cur.ans }).first().click();
-    else await page.fill('#i0', cur.ans);
+    if ('choice' in cur) await page.locator('.opt').filter({ hasText: cur.choice }).first().click();
+    else if ('btn' in cur) await page.locator(`.tog[data-b="${cur.btn}"]`).click();
+    else await page.fill('#i0', cur.text as string);
     await page.click('#chk');
   }
   await page.click('#skip');
