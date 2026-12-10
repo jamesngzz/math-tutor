@@ -17,3 +17,4 @@ next-env.d.ts
 .vercel/
 backups/
 *.tsbuildinfo
+__pycache__/
