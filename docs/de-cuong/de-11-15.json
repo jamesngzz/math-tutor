@@ -25,7 +25,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -57,7 +60,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước \"đặt thừa số chung\" cần ô gõ biểu thức trong ngoặc (hoặc chọn thừa số chung 1/7 bằng ô số rồi gõ giá trị trong ngoặc −1/6) – nếu web chưa có bước này.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -93,7 +99,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -125,7 +134,10 @@
   },
   "existing": null,
   "new_format_needed": "Thao tác \"Đổi hỗn số ra phân số\" (hoặc cho phép gõ hỗn số và tự đổi).",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -157,7 +169,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -193,7 +208,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Nếu làm tròn thông thường thì ra 2236 bước; đúng nghĩa \"ít nhất để đi hết\" là làm tròn lên 2237. Cần giáo viên chốt (có thể chấp nhận cả hai ở bước 4 hoặc chỉ 2237)."
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Chỉ chấm 2237. \"Ít nhất để đi hết\" thì làm tròn lên: 2236 bước chưa đi hết. Luật chung (chị chốt 10/12): bài thực tế hỏi \"ít nhất\" để đủ/hết (số bước, số viên gạch, số xe…) thì làm tròn LÊN; làm tròn thông thường là sai."
  },
  {
   "de": 11,
@@ -433,7 +451,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước rap cần nhận dòng \"cạnh chung\" (vd BH = BH hoặc gõ BH + nguồn \"Cạnh chung\"): factKey trong guide.js hiện trả null khi hai vế trùng nhau.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -592,7 +613,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -737,7 +761,10 @@
   },
   "existing": null,
   "new_format_needed": "GEO_GUIDE cần bước mới \"chứng minh ba điểm thẳng hàng\": Hộp đồ nghề 14 mục không có mục này; đề xuất kind \"tool1\" với danh sách cách thẳng hàng riêng (tiên đề Euclid / duy nhất một đường vuông góc / hai góc kề bù có tổng 180°). Cần thêm thao tác \"Gọi K là giao điểm\" (điểm phụ) vào mô hình hình.",
-  "doubts": "Cách thường gặp dùng tính chất ba đường cao (D là trực tâm △ACM), phần này học ở HK2; ở đây dùng cách cộng góc chỉ cần kiến thức HKI. Giáo viên chọn một cách."
+  "doubts": "Cách thường gặp dùng tính chất ba đường cao (D là trực tâm △ACM), phần này học ở HK2; ở đây dùng cách cộng góc chỉ cần kiến thức HKI. Giáo viên chọn một cách.",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -852,7 +879,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng (web hiện chỉ có biểu đồ quạt tròn genPie).",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -896,7 +926,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng; câu chọn nhiều năm trên trục hoành.",
-  "doubts": "\"Giải thích\" trong đáp án thường kèm lí do thực tế (đại dịch COVID-19). Không đưa vào máy chấm vì đề không cho thông tin này."
+  "doubts": "\"Giải thích\" trong đáp án thường kèm lí do thực tế (đại dịch COVID-19). Không đưa vào máy chấm vì đề không cho thông tin này.",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 11,
@@ -936,7 +969,10 @@
   },
   "existing": null,
   "new_format_needed": "Ô nhập đoạn giá trị \"a ≤ x ≤ b\" (chưa có). Bước 1 cần ô gõ biểu thức chứa x.",
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -964,7 +1000,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1000,7 +1039,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1024,7 +1066,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1060,7 +1105,10 @@
   },
   "existing": null,
   "new_format_needed": "Thao tác \"Bỏ dấu giá trị tuyệt đối (|A| = b ⇒ A = b hoặc A = −b)\".",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1088,7 +1136,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1113,7 +1164,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước trắc nghiệm trong bài thực tế (dùng lại dạng mcq có sẵn).",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1304,7 +1358,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước rap cần nhận dòng \"cạnh chung\" (vd BH = BH hoặc gõ BH + nguồn \"Cạnh chung\"): factKey trong guide.js hiện trả null khi hai vế trùng nhau.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1454,7 +1511,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước rap cần nhận dòng \"cạnh chung\" (vd BH = BH hoặc gõ BH + nguồn \"Cạnh chung\"): factKey trong guide.js hiện trả null khi hai vế trùng nhau.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1566,7 +1626,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1641,7 +1704,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1679,7 +1745,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Câu \"nên mua những loại nào\" là câu mở; đáp án phổ biến là cả 4 loại. Giáo viên xác nhận."
+  "doubts": "Câu \"nên mua những loại nào\" là câu mở; đáp án phổ biến là cả 4 loại. Giáo viên xác nhận.",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 12,
@@ -1715,7 +1784,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -1743,7 +1815,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -1775,7 +1850,10 @@
   },
   "existing": null,
   "new_format_needed": "Ô nhập hỗn số (nếu chưa có) và bước \"đặt thừa số chung\".",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -1811,7 +1889,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -1843,7 +1924,10 @@
   },
   "existing": null,
   "new_format_needed": "Thao tác \"Tìm số chia (a : x = b ⇒ x = a : b)\" (x nằm ở số chia).",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -1879,7 +1963,10 @@
   },
   "existing": null,
   "new_format_needed": "Thao tác \"Bỏ dấu giá trị tuyệt đối (|A| = b ⇒ A = b hoặc A = −b)\".",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -1907,7 +1994,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -2090,7 +2180,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -2274,7 +2367,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -2418,7 +2514,10 @@
   },
   "existing": null,
   "new_format_needed": "GEO_GUIDE cần bước mới \"chứng minh ba điểm thẳng hàng\": Hộp đồ nghề 14 mục không có mục này; đề xuất kind \"tool1\" với danh sách cách thẳng hàng riêng (tiên đề Euclid / duy nhất một đường vuông góc / hai góc kề bù có tổng 180°). Bước rap không có \"trường hợp\" (kase=null) cần cho phép ẩn ô chọn trường hợp.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -2513,7 +2612,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng hai đường.",
-  "doubts": "Dễ đọc nhầm màu: theo chú giải trong ảnh (đã phóng to), nữ là đường xanh ⇒ chỉ năm 2016. Nếu đảo màu sẽ ra 2017–2021. Giáo viên xác nhận với bản in."
+  "doubts": "Dễ đọc nhầm màu: theo chú giải trong ảnh (đã phóng to), nữ là đường xanh ⇒ chỉ năm 2016. Nếu đảo màu sẽ ra 2017–2021. Giáo viên xác nhận với bản in.",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -2550,7 +2652,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng; bước chọn xu thế theo từng dòng.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 13,
@@ -2586,7 +2691,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2614,7 +2722,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2646,7 +2757,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước \"đặt thừa số chung\".",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2686,7 +2800,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2714,7 +2831,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2750,7 +2870,10 @@
   },
   "existing": null,
   "new_format_needed": "Thao tác \"Bỏ dấu giá trị tuyệt đối (|A| = b ⇒ A = b hoặc A = −b)\".",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2778,7 +2901,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -2955,7 +3081,10 @@
   },
   "existing": "PE1",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -3100,7 +3229,10 @@
   },
   "existing": null,
   "new_format_needed": "Bước gõ \"đoạn = tổng hai đoạn\" (cộng đoạn thẳng) chưa có trong guide.js.",
-  "doubts": "Lời giải giả sử H nằm giữa B và M (△ABC có ∠B, ∠C nhọn). Cách khác: △ABH = △DCK (cạnh huyền – góc nhọn, dùng AB = DC, AB // CD) ⇒ BH = CK ⇒ BK = CH."
+  "doubts": "Lời giải giả sử H nằm giữa B và M (△ABC có ∠B, ∠C nhọn). Cách khác: △ABH = △DCK (cạnh huyền – góc nhọn, dùng AB = DC, AB // CD) ⇒ BH = CK ⇒ BK = CH.",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -3273,7 +3405,10 @@
   },
   "existing": "PE2 (chỉ phần AB // CD)",
   "new_format_needed": "GEO_GUIDE cần bước mới \"chứng minh ba điểm thẳng hàng\": Hộp đồ nghề 14 mục không có mục này; đề xuất kind \"tool1\" với danh sách cách thẳng hàng riêng (tiên đề Euclid / duy nhất một đường vuông góc / hai góc kề bù có tổng 180°).",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -3376,7 +3511,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng; bước phân loại 12 tháng.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 14,
@@ -3409,7 +3547,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3437,7 +3578,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3469,7 +3613,10 @@
   },
   "existing": null,
   "new_format_needed": "Ô nhập hỗn số và bước \"đặt thừa số chung\".",
-  "doubts": "Đề in \"в)\" (chữ Kirin) thay cho \"b)\"."
+  "doubts": "Đề in \"в)\" (chữ Kirin) thay cho \"b)\".",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3505,7 +3652,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3533,7 +3683,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3565,7 +3718,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3601,7 +3757,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Nếu tính theo hàng gạch (12 m : 0,3 = 40 viên; 5 m : 0,3 ≈ 16,67 ⇒ 17 hàng, cắt gạch không tận dụng) thì ra 680 viên. Cách tính theo diện tích (đề nói \"coi mạch ghép không đáng kể\") ra 667. Giáo viên chốt."
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Chỉ chấm 667. \"Ít nhất\" thì làm tròn lên, tính theo diện tích vì đề nói mạch ghép không đáng kể. Luật chung (chị chốt 10/12): bài thực tế hỏi \"ít nhất\" để đủ/hết (số bước, số viên gạch, số xe…) thì làm tròn LÊN; làm tròn thông thường là sai."
  },
  {
   "de": 15,
@@ -3717,7 +3876,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng ba đường.",
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3759,7 +3921,10 @@
   },
   "existing": null,
   "new_format_needed": "Biểu đồ đoạn thẳng; bước chọn xu thế theo từng dòng.",
-  "doubts": "Dịch vụ 2015–2016 giữ nguyên 33,3% rồi tăng; xu thế chung là tăng."
+  "doubts": "Dịch vụ 2015–2016 giữ nguyên 33,3% rồi tăng; xu thế chung là tăng.",
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 15,
@@ -3792,6 +3957,9 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": "Đề không nói làm tròn; tổng chính xác 178 007 995,497… đồng. Lớp 7 chưa học công thức cấp số nhân: có thể cho dùng máy tính cộng dồn. Có thể xếp ADV."
+  "doubts": "Đề không nói làm tròn; tổng chính xác 178 007 995,497… đồng. Lớp 7 chưa học công thức cấp số nhân: có thể cho dùng máy tính cộng dồn. Có thể xếp ADV.",
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  }
 ]

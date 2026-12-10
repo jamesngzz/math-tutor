@@ -59,6 +59,20 @@ html = mustReplace(
   "$('send').onclick=sendView;$('lamde').onclick=deMenu;",
   'gắn nút Gửi kết quả',
 );
+// Founder (10/12): sửa nhãn nguồn bài dẫn D2. Câu "chứng minh AM ⊥ BC" là Đề 3 – Bài 4b (PDF đề cương),
+// không phải Đề 2 – Bài 4b (Đề 2 Bài 4b là "AD = AE"). Phần a (△ABM = △ACM) là Đề 2 – Bài 4a.
+html = mustReplace(
+  html,
+  "D2:{name:'Đề 2 – Bài 4b: chứng minh AM ⊥ BC'",
+  "D2:{name:'Đề 3 – Bài 4b: chứng minh AM ⊥ BC'",
+  'nhãn bài dẫn D2',
+);
+html = mustReplace(
+  html,
+  'const CTX_A0=`<b>Đề 2 – Bài 4:</b>',
+  'const CTX_A0=`<b>Đề 2 – Bài 4a, Đề 3 – Bài 4b:</b>',
+  'nhãn CTX_A0',
+);
 // Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
 html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
 

@@ -29,7 +29,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -69,7 +72,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -113,7 +119,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -141,7 +150,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -180,7 +192,10 @@
    "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
    "Thao tác mới \"Đưa về lũy thừa cùng cơ số\" + \"Cùng cơ số ⇒ số mũ bằng nhau\"; ô nhập cần gõ được số mũ chứa x (2^(x−1))"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -219,7 +234,10 @@
    "Thao tác mới \"Tích bằng 0\" (tách thành 2 nhánh, giải từng nhánh)",
    "Nút/đáp án \"vô nghiệm\" cho một nhánh"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -416,7 +434,10 @@
   },
   "existing": "PD1, PD2, PD3 (geo.js, dạng trắc nghiệm) — bổ sung bản bài dẫn GEO_GUIDE",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -612,7 +633,10 @@
   },
   "existing": "PD4, PD5 (geo.js, trắc nghiệm) — bổ sung bản GEO_GUIDE",
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -827,7 +851,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -1018,7 +1045,10 @@
   "new_format_needed": [
    "Bước \"nguoc\" ở đây chọn nguồn (SOURCES: Câu trước đã chứng minh), không phải mục Hộp đồ nghề — cần cho phép bước nguoc chọn từ SOURCES, hoặc gộp vào bước rap"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -1106,7 +1136,10 @@
   ],
   "doubts": [
    "[không chắc: đề in \"thông tin gi\" (thiếu dấu), trục ngang ghi \"Năm\" nhưng giá trị là tháng 1–12]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -1191,7 +1224,10 @@
   "new_format_needed": [
    "Biểu đồ đoạn thẳng SVG"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 6,
@@ -1243,7 +1279,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1275,7 +1314,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1311,7 +1353,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1357,7 +1402,10 @@
   "new_format_needed": null,
   "doubts": [
    "[không chắc: √25/8 đọc là (√25)/8, tức căn chỉ phủ 25 — theo ảnh thì đúng vậy]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1389,7 +1437,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1428,7 +1479,10 @@
    "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
    "Thao tác mới \"Chuyển hạng tử chứa x sang một vế\" (x có ở cả hai vế) + \"Thu gọn\""
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1470,7 +1524,10 @@
   "new_format_needed": [
    "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1550,9 +1607,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": [
-   "[không chắc: đề thiếu câu hỏi (\"cắt hai lượt\" có lẽ là \"cắt hai đường thẳng x, y lần lượt\"); hình đã ghi sẵn 120° ở góc B2 nên có thể đề gốc chỉ hỏi ∠B1, hoặc hỏi giải thích. Cần giáo viên chốt câu hỏi]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": "Bỏ: đề không có câu hỏi.",
+  "chi_chot": "Bỏ: đề không có câu hỏi."
  },
  {
   "de": 7,
@@ -1710,7 +1768,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -1881,7 +1942,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -2060,7 +2124,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -2112,7 +2179,10 @@
   "new_format_needed": null,
   "doubts": [
    "[không chắc: số % trên quạt in rất nhỏ (45%, 25%, 20%, 10%); đã kiểm tổng = 100%]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -2173,7 +2243,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 7,
@@ -2207,7 +2280,10 @@
   "new_format_needed": null,
   "doubts": [
    "Cách hiểu khác: giảm thêm 8% + x% đều tính trên giá niêm yết (đáp án vẫn 2%). Nếu hiểu \"giảm thêm x% trên giá đã giảm\" thì x = 300000/13800000 ≈ 2,17% — đề ghi rõ \"so với giá niêm yết\" nên chốt 2%"
-  ]
+  ],
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
@@ -2235,7 +2311,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
@@ -2275,7 +2354,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
@@ -2319,7 +2401,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
@@ -2351,48 +2436,51 @@
   ],
   "doubts": [
    "Lưu ý: −1 2/5 là −(1 2/5) = −7/5 (lỗi hay gặp: −1 + 2/5)"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
   "bai": 2,
   "y": "b",
   "diem": 0.5,
-  "text": "Tìm x, biết: (√(64/25) + x)² − 1 2/3 = −7/12",
+  "text": "Tìm x, biết: (√(64/25) + x)² − 1 2/3 = 7/12",
   "figure": null,
   "type": "EQ_STEPS",
-  "answer": "x = −8/5 + √39/6; x = −8/5 − √39/6 (≈ −0,559 và ≈ −2,641)",
-  "solution": "(8/5 + x)² = −7/12 + 5/3 = 13/12 ⇒ 8/5 + x = √(13/12) hoặc 8/5 + x = −√(13/12) ⇒ x = −8/5 + √(13/12) hoặc x = −8/5 − √(13/12) (√(13/12) = √39/6).",
+  "answer": "x = −1/10; x = −31/10",
+  "solution": "√(64/25) = 8/5. (8/5 + x)² = 7/12 + 5/3 = 7/12 + 20/12 = 27/12 = 9/4 ⇒ 8/5 + x = 3/2 hoặc 8/5 + x = −3/2 ⇒ x = −1/10 hoặc x = −31/10.",
   "steps": [
    {
     "thao_tac": "[mới] Tính gọn: √(64/25)",
-    "sau_buoc": "(8/5 + x)² − 5/3 = −7/12"
+    "sau_buoc": "(8/5 + x)² − 5/3 = 7/12"
    },
    {
     "thao_tac": "Chuyển một số hạng sang vế phải",
-    "sau_buoc": "(8/5 + x)² = 13/12"
+    "sau_buoc": "(8/5 + x)² = 9/4"
    },
    {
     "thao_tac": "Lấy căn hai vế",
-    "sau_buoc": "8/5 + x = √(13/12) hoặc 8/5 + x = −√(13/12)"
+    "sau_buoc": "8/5 + x = 3/2 hoặc 8/5 + x = −3/2"
    },
    {
     "thao_tac": "Chuyển một số hạng sang vế phải",
-    "sau_buoc": "x = −8/5 ± √(13/12)"
+    "sau_buoc": "x = −1/10 hoặc x = −31/10"
    }
   ],
   "verified": {
    "python": true,
-   "how": "F(5,3)-F(7,12) == F(13,12) (không chính phương); thay số thực x=-1.6±sqrt(13/12) vào vế trái được -0.58333 = -7/12"
+   "how": "F(7,12)+F(5,3) == F(9,4); thay x = -1/10 và x = -31/10 vào vế trái đều được 7/12"
   },
   "existing": null,
   "new_format_needed": [
-   "Thao tác mới \"Tính gọn một vế\" (tính lũy thừa/căn/số trong một vế trước khi gỡ x)",
-   "Ô nhập/chấm đáp án vô tỉ dạng a + √b (máy chấm cần so sánh biểu thức căn, không chỉ phân số)"
+   "Thao tác mới \"Tính gọn một vế\" (tính căn trong một vế trước khi gỡ x)"
   ],
-  "doubts": [
-   "[không chắc: vế phải 13/12 không phải số chính phương ⇒ nghiệm vô tỉ, khác hẳn các câu khác — rất có thể đề gõ sai (ví dụ −1 2/3 hoặc −7/12 sai số). Đề nghị giáo viên kiểm/sửa trước khi đưa lên web]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Sửa vế phải thành 7/12 (đề gõ thừa dấu trừ) để nghiệm là số hữu tỉ."
  },
  {
   "de": 8,
@@ -2431,14 +2519,17 @@
    "Thao tác mới \"Đặt nhân tử chung (lũy thừa)\"",
    "Thao tác mới \"Cùng cơ số ⇒ số mũ bằng nhau\"; ô nhập số mũ chứa x"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
   "bai": 3,
   "y": "a",
   "diem": 0.75,
-  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). a) Chứng minh BE // CF.",
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua trung điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). a) Chứng minh BE // CF.",
   "figure": {
    "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
    "toa_do": {
@@ -2597,16 +2688,17 @@
   "new_format_needed": [
    "Bước ten chấp nhận tên đường thẳng (Ax/AM/EF), không phải tên góc — cần kiểu chấm \"tên đường thẳng\""
   ],
-  "doubts": [
-   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Sửa \"điểm M\" thành \"trung điểm M\"."
  },
  {
   "de": 8,
   "bai": 3,
   "y": "b",
   "diem": 0.75,
-  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). b) So sánh BE và FC; CE và BF.",
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua trung điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). b) So sánh BE và FC; CE và BF.",
   "figure": {
    "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
    "toa_do": {
@@ -2813,16 +2905,17 @@
   "new_format_needed": [
    "Bước \"so_sanh\" chọn <, =, > (chưa có trong GUIDES)"
   ],
-  "doubts": [
-   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Sửa \"điểm M\" thành \"trung điểm M\"."
  },
  {
   "de": 8,
   "bai": 3,
   "y": "c",
   "diem": 0.75,
-  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). c) Giả sử BE = CE. Chứng minh △BEM = △CEM.",
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua trung điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). c) Giả sử BE = CE. Chứng minh △BEM = △CEM.",
   "figure": {
    "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
    "toa_do": {
@@ -2968,17 +3061,17 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": [
-   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]",
-   "[không chắc: với AB < AC thì BE = CE không thể xảy ra (xem ý d); câu này chỉ là \"giả sử\", vẫn làm được theo khuôn c.c.c]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Sửa \"điểm M\" thành \"trung điểm M\". Ý c là \"giả sử\", làm theo khuôn c.c.c."
  },
  {
   "de": 8,
   "bai": 3,
   "y": "d",
   "diem": 0.75,
-  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). d) Tìm điều kiện về tam giác ABC để có BE = CE.",
+  "text": "Cho tam giác ABC có AB < AC. Tia Ax đi qua trung điểm M của BC. Kẻ BE và CF vuông góc với Ax (E, F ∈ Ax). d) Tìm điều kiện về tam giác ABC để có BE = CE.",
   "figure": {
    "mo_ta": "△ABC có AB < AC. M là trung điểm BC. Tia Ax đi qua M. E, F là chân đường vuông góc từ B và C xuống Ax. Thứ tự trên tia Ax: A, E, M, F (E nằm giữa A và M, F nằm ngoài đoạn AM). Nối CE, BF.",
    "toa_do": {
@@ -3063,8 +3156,8 @@
    ]
   },
   "type": "ADV",
-  "answer": "△ABC cân tại A (khi đó E ≡ M); với giả thiết AB < AC thì không có tam giác nào thỏa",
-  "solution": "Nếu BE = CE thì △BEM = △CEM (câu c) ⇒ ∠BME = ∠CME, mà hai góc kề bù ⇒ ∠BME = 90° ⇒ AM ⊥ BC. Khi đó △ABM = △ACM (c.g.c: BM = CM, ∠AMB = ∠AMC = 90°, AM chung) ⇒ AB = AC, tức △ABC cân tại A (lúc này E, F trùng M). Điều này trái với AB < AC, nên với đề đã cho không có tam giác nào thỏa.",
+  "answer": "△ABC cân tại A",
+  "solution": "Nếu BE = CE thì △BEM = △CEM (câu c) ⇒ ∠BME = ∠CME, mà hai góc kề bù ⇒ ∠BME = 90° ⇒ AM ⊥ BC. Khi đó △ABM = △ACM (c.g.c: BM = CM, ∠AMB = ∠AMC = 90°, AM chung) ⇒ AB = AC. Vậy △ABC cân tại A.",
   "steps": [
    {
     "t": "nguoc",
@@ -3098,10 +3191,10 @@
   "new_format_needed": [
    "Bước \"chon\" (trắc nghiệm kết luận loại tam giác) trong bài dẫn"
   ],
-  "doubts": [
-   "[không chắc: đề in \"điểm M của BC\", gần như chắc là \"trung điểm M của BC\" — câu b, c đều cần MB = MC]",
-   "[không chắc: kết luận \"cân tại A\" mâu thuẫn AB < AC; đáp án thường thấy ghi \"△ABC cân tại A\". Cần giáo viên chốt cách chấm; tạm tách được 3 bước như trên]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": "Sửa \"điểm M\" thành \"trung điểm M\". Chấm đáp án \"△ABC cân tại A\" (đáp án quen thuộc của đề), bỏ phần nói mâu thuẫn với AB < AC."
  },
  {
   "de": 8,
@@ -3175,7 +3268,10 @@
   "new_format_needed": [
    "Biểu đồ đoạn thẳng 2 đường (có chú giải) SVG"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
@@ -3253,7 +3349,10 @@
   "new_format_needed": [
    "Biểu đồ đoạn thẳng 2 đường SVG"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 8,
@@ -3295,7 +3394,10 @@
   "new_format_needed": null,
   "doubts": [
    "Hiểu \"tỉ lệ lợi nhuận 20%\" là lãi 20% trên vốn (cách hiểu lớp 7 thông dụng)"
-  ]
+  ],
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3323,7 +3425,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3357,7 +3462,10 @@
   "new_format_needed": null,
   "doubts": [
    "[không chắc: đề in dấu phẩy giữa 3/2 và 1/5, 3/2 và 4/5; hiểu là dấu nhân \"·\" (tính hợp lí bằng đặt thừa số chung)]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3401,7 +3509,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3449,7 +3560,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3499,7 +3613,10 @@
   "new_format_needed": [
    "Dạng \"thay số vào biểu thức\" — có thể dùng EXPR_STEPS, cần hiện giá trị x ở đầu"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3539,7 +3656,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3623,7 +3743,10 @@
   "new_format_needed": [
    "Bước chọn Có/Không trong GEO_NUM"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3756,7 +3879,10 @@
   "new_format_needed": null,
   "doubts": [
    "[không chắc: chỉ khi ∠A < 60° thì D nằm ngoài đoạn BC (trên tia đối của BC) và ý b đúng; nếu 60° < ∠A < 90° thì D nằm giữa B và C, ý b sai. Đề không có hình. Hình mẫu chọn ∠A ≈ 28°]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -3931,7 +4057,10 @@
   "doubts": [
    "[không chắc: chỉ khi ∠A < 60° thì D nằm ngoài đoạn BC (trên tia đối của BC) và ý b đúng; nếu 60° < ∠A < 90° thì D nằm giữa B và C, ý b sai. Đề không có hình. Hình mẫu chọn ∠A ≈ 28°]",
    "[không chắc: đề in \"EAC = ABD\" không có kí hiệu; hiểu là ∠EAC = ∠ABD (khớp với câu c cần △EAC = △DBA)]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -4119,7 +4248,10 @@
   "new_format_needed": null,
   "doubts": [
    "[không chắc: chỉ khi ∠A < 60° thì D nằm ngoài đoạn BC (trên tia đối của BC) và ý b đúng; nếu 60° < ∠A < 90° thì D nằm giữa B và C, ý b sai. Đề không có hình. Hình mẫu chọn ∠A ≈ 28°]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -4171,7 +4303,10 @@
   "new_format_needed": null,
   "doubts": [
    "Đề in nhầm số bài: có hai \"Bài 4\" (hình học và biểu đồ). Ở đây ghi bài \"4(2)\" cho bài biểu đồ."
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -4234,7 +4369,10 @@
   "new_format_needed": null,
   "doubts": [
    "Đề in nhầm số bài: có hai \"Bài 4\" (hình học và biểu đồ). Ở đây ghi bài \"4(2)\" cho bài biểu đồ."
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 9,
@@ -4272,9 +4410,10 @@
   "new_format_needed": [
    "Câu có lũy thừa 1,015⁸ — không được dùng máy tính cầm tay (luật làm bài) thì rất khó tính tay; cần cho máy tính hoặc chia 8 bước nhân"
   ],
-  "doubts": [
-   "Đề lớp 7 không cho dùng máy tính trong web (luật làm bài); cần quyết định có cho máy tính ở câu này"
-  ]
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": "Giữ. Câu nâng cao: em tự nhân 50 000 000 với 1,015 tám lần, cái khó là nhân đúng. Không dùng máy tính."
  },
  {
   "de": 10,
@@ -4302,7 +4441,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4338,7 +4480,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4374,7 +4519,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4420,7 +4568,10 @@
   "new_format_needed": null,
   "doubts": [
    "[không chắc: dấu căn chỉ phủ \"1 5/4\" (theo ảnh); hỗn số \"1 5/4\" có phần phân số lớn hơn 1, hiểu = 1 + 5/4 = 9/4]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4458,7 +4609,10 @@
   "new_format_needed": [
    "Thao tác mới \"Phá ngoặc / thu gọn các hạng tử chứa x\""
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4503,7 +4657,10 @@
   ],
   "doubts": [
    "[không chắc: \"√(4 9/4)\" hiểu là căn của hỗn số 4 9/4 = 25/4]"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4547,7 +4704,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4628,7 +4788,10 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -4848,7 +5011,10 @@
   "new_format_needed": [
    "Mục mới cho Hộp đồ nghề/nguồn: \"Cùng phụ với một góc\" (hai góc cùng phụ với một góc thì bằng nhau) — hiện 14 mục cố định chưa có"
   ],
-  "doubts": null
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -5035,9 +5201,10 @@
   "new_format_needed": [
    "Cần mục mới \"Ba đường cao đồng quy (trực tâm)\" — không có trong Hộp đồ nghề 14 mục"
   ],
-  "doubts": [
-   "[không chắc: lời giải dùng tính chất ba đường cao đồng quy — thuộc chương \"Quan hệ giữa các yếu tố trong tam giác\" (HK II lớp 7), có thể học sinh chưa học. Chưa tìm được cách chứng minh thuần HK I gọn; tách bước được nếu thêm mục \"trực tâm\"]"
-  ]
+  "doubts": null,
+  "nhom": null,
+  "bo_khoi_web": "Bỏ: cần tính chất trực tâm, kiến thức học kỳ II.",
+  "chi_chot": "Bỏ: cần tính chất trực tâm, kiến thức học kỳ II."
  },
  {
   "de": 10,
@@ -5262,7 +5429,10 @@
   ],
   "doubts": [
    "Bài nhiều bước (bậc 3), tách được nhưng dài; \"BM = AM\" cần lập luận △ABM vuông cân (hoặc trung tuyến ứng với cạnh huyền — HK II)"
-  ]
+  ],
+  "nhom": null,
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -5349,7 +5519,10 @@
   ],
   "doubts": [
    "[không chắc: đề nói \"bảng thống kê\" nhưng thực tế là biểu đồ đoạn thẳng]"
-  ]
+  ],
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  },
  {
   "de": 10,
@@ -5428,6 +5601,9 @@
   },
   "existing": null,
   "new_format_needed": null,
-  "doubts": null
+  "doubts": null,
+  "nhom": "NANG_CAO",
+  "bo_khoi_web": null,
+  "chi_chot": null
  }
 ]
