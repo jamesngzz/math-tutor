@@ -29,7 +29,13 @@ for (const [tag, file] of [
 html = mustReplace(
   html,
   '/*SYNCBLOCK*/',
-  adapter('sync-p1.js') + '\n' + adapter('de-items.js') + '\n' + adapter('de.js'),
+  adapter('sync-p1.js') +
+    '\n' +
+    adapter('de-items.js') +
+    '\n' +
+    adapter('de.js') +
+    '\n' +
+    adapter('learn.js'),
   'SYNCBLOCK',
 );
 html = mustReplace(
@@ -101,6 +107,13 @@ html = mustReplace(
   "?`Chia hai vế cho ${fh(o.k,'dec')}`:o.t==='neg'?'Đổi dấu hai vế':'Lấy căn hai vế';\n",
   "?`Chia hai vế cho ${fh(o.k,'dec')}`:" + LAYER_TXT + '\n',
   'chữ bước (how)',
+);
+// Founder (10/12): tự luyện thích ứng (legacy-adapters/learn.js) thay luật "đúng ngay 3 câu liên tiếp" = thạo.
+html = mustReplace(
+  html,
+  'Thạo một phần (đúng ngay 3 câu liên tiếp): +2 lượt.',
+  'Thạo một phần (đúng ngay nhiều câu mới, kể cả câu dễ nhầm, và hôm sau vẫn đúng): +2 lượt. Câu không lặp lại.',
+  'luật thạo ở trang chính',
 );
 // Chỗ để máy chủ chèn mã em (window.__STU) trước mọi script của trang.
 html = mustReplace(html, '<head>', '<head>\n<!--STU-->', '<head>');
