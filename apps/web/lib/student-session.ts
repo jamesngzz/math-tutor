@@ -2,7 +2,8 @@ import 'server-only';
 import type { NextRequest, NextResponse } from 'next/server';
 import { db } from './db';
 import { env } from './env';
-import { cookieOptions, SESSION_COOKIE, signSession } from './session';
+import { cookieOf, courseOf } from './course';
+import { cookieOptions, signSession } from './session';
 
 /** Tạo dòng sessions + đặt cookie phiên. Dùng chung cho đăng nhập bằng mật khẩu và bằng link. */
 export async function startStudentSession(
@@ -25,6 +26,7 @@ export async function startStudentSession(
     { studentId: st.id, sessionId: data.id, code: st.code },
     env().SESSION_SECRET,
   );
-  res.cookies.set(SESSION_COOKIE, jwt, cookieOptions);
+  // Cookie theo lớp của mã: mã T9- nhận cookie của web Toán 9, mã khác nhận cookie Toán 7.
+  res.cookies.set(cookieOf(courseOf(st.code)), jwt, cookieOptions);
   res.headers.set('Cache-Control', 'no-store');
 }

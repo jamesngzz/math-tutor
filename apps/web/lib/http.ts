@@ -3,7 +3,8 @@ import { NextResponse, type NextRequest } from 'next/server';
 import type { z } from 'zod';
 import { db } from './db';
 import { env } from './env';
-import { SESSION_COOKIE, verifySession, type StudentSession } from './session';
+import { verifySession, type StudentSession } from './session';
+import { cookieOf, courseOf, type Course } from './course';
 
 export const MAX_BODY_BYTES = 256 * 1024;
 
@@ -56,9 +57,11 @@ export async function rateLimit(key: string, limit: number, windowS = 60) {
 }
 
 /** Học sinh: cookie phiên hợp lệ VÀ em vẫn đang mở (chị chưa khoá). */
-export async function requireStudent(req: NextRequest): Promise<StudentSession> {
-  const s = await verifySession(req.cookies.get(SESSION_COOKIE)?.value, env().SESSION_SECRET);
+export async function requireStudent(req: NextRequest, course: Course = 't7'): Promise<StudentSession> {
+  const s = await verifySession(req.cookies.get(cookieOf(course))?.value, env().SESSION_SECRET);
   if (!s) throw new HttpError(401, 'no_session', 'Chưa vào bằng link riêng');
+  // Cookie của web này phải là của học sinh đúng lớp (mã T9- chỉ dùng cho web Toán 9).
+  if (courseOf(s.code) !== course) throw new HttpError(401, 'no_session', 'Chưa vào bằng link riêng');
   // Phiên phải còn trong bảng sessions (tạo link mới thì xoá hết phiên cũ) và em chưa bị khoá.
   const { data, error } = await db()
     .from('sessions')
