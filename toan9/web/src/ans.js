@@ -2,6 +2,7 @@
 // Em gõ: một số, nhiều số cách nhau bởi ";", một bất đẳng thức (x > −7), hoặc một cặp (x; y),
 // hoặc bấm một trong hai nút cố định có ở mọi câu: "Vô nghiệm / không có giá trị nào", "Không xác định".
 import { F, setEq } from '../../generators/core.js';
+import { parseExpr } from './expr.js';
 
 export const NONE = 'NONE';
 export const UNDEF = 'UNDEF';
@@ -61,6 +62,13 @@ export function parseAns(raw, btn) {
     if (!a || !b) return null;
     return { t: 'pair', v: /^y/i.test(s) ? [b, a] : [a, b] };
   }
+  // số có căn (đáp số dạng a√b): đọc như biểu thức không có x, so sánh bằng giá trị
+  if (s.includes('√') || /căn|can|sqrt/i.test(s)) {
+    const P = parseExpr(s.replace(/^x=/i, ''));
+    if (!P || P.nX) return null;
+    const v = P.f(0);
+    return Number.isFinite(v) ? { t: 'real', v, raw: s } : null;
+  }
   // một hoặc nhiều số; nhận cả "x = 3" và "x = 3 hoặc x = −1"
   const parts = s
     .replace(/hoặc/gi, ';')
@@ -75,7 +83,13 @@ export function parseAns(raw, btn) {
 const sameAns = (key, a) => {
   if (!a) return false;
   if (key.t === NONE || key.t === UNDEF) return a.t === key.t;
-  if (key.t === 'num') return a.t === 'nums' && a.v.length === 1 && a.v[0].eq(key.v);
+  if (key.t === 'num')
+    return (
+      (a.t === 'nums' && a.v.length === 1 && a.v[0].eq(key.v)) ||
+      (a.t === 'real' && Math.abs(a.v - key.v.val()) < 1e-9)
+    );
+  // đáp số vô tỉ (ví dụ R√3): key.v là số thực; em gõ 4√3 hay √48 đều được, gõ số thập phân gần đúng thì không
+  if (key.t === 'real') return a.t === 'real' && Math.abs(a.v - key.v) < 1e-9 * Math.max(1, Math.abs(key.v));
   if (key.t === 'set') return (a.t === 'nums' && setEq(a.v, key.v)) || (a.t === NONE && key.v.length === 0);
   if (key.t === 'ineq') return a.t === 'ineq' && a.s === key.s && a.a.eq(key.a);
   if (key.t === 'pair') return a.t === 'pair' && a.v[0].eq(key.v[0]) && a.v[1].eq(key.v[1]);
@@ -145,5 +159,6 @@ export const showAns = (a) => {
   if (a.t === 'nums' || a.t === 'set') return a.v.map(f).join('; ') || 'không có';
   if (a.t === 'ineq') return `x ${a.s} ${f(a.a)}`;
   if (a.t === 'pair') return `(${f(a.v[0])}; ${f(a.v[1])})`;
+  if (a.t === 'real') return a.raw || a.txt || String(+a.v.toFixed(4));
   return String(a);
 };

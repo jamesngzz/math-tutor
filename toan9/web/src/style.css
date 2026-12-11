@@ -419,3 +419,107 @@ h1 {
   margin: 0 6px 0 0;
   vertical-align: middle;
 }
+/* web /toan9 */
+.top h1 {
+  margin: 0;
+}
+.dash {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 12px;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+button.tile {
+  font: inherit;
+  text-align: left;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+}
+.ch {
+  margin: 16px 0 6px;
+  color: var(--g);
+}
+.skrow {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+.skrow:hover {
+  background: #f6faf8;
+}
+.skrow:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.lbar {
+  margin: 8px 0;
+}
+.lcard {
+  background: #f7fbf9;
+  border: 1px solid #cfe3d8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 8px 0;
+}
+.lcard ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+.hint {
+  background: var(--amb2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+.okb {
+  background: var(--g2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+.nob {
+  background: var(--red2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+.ok {
+  color: #1f7a4a;
+  font-weight: 600;
+}
+.no {
+  color: var(--red);
+  font-weight: 600;
+}
+.toast {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  z-index: 9;
+}
+form .inp {
+  width: 220px;
+}
