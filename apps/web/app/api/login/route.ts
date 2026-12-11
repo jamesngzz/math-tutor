@@ -4,6 +4,7 @@ import { db } from '@/lib/db';
 import { clientIp, HttpError, rateLimit, readJson, route } from '@/lib/http';
 import { verifyPassword } from '@/lib/password';
 import { startStudentSession } from '@/lib/student-session';
+import { isT9Code } from '@/lib/course';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,7 +21,8 @@ export const POST = route(async (req: NextRequest) => {
     .maybeSingle();
   if (error) throw error;
   const good = verifyPassword(password, st?.password_hash);
-  if (!st || !good) throw new HttpError(401, 'bad_login', 'Mã hoặc mật khẩu chưa đúng');
+  // Mã lớp 9 không đăng nhập được ở web Toán 7 (báo chung, như sai mật khẩu).
+  if (!st || !good || isT9Code(st.code)) throw new HttpError(401, 'bad_login', 'Mã hoặc mật khẩu chưa đúng');
   if (!st.active) throw new HttpError(403, 'inactive', 'Tài khoản đang khoá, em nhắn chị nhé');
   const res = NextResponse.json({ ok: true, code: st.code });
   await startStudentSession(req, res, st, 'password');

@@ -5,6 +5,7 @@ import { clientIp, HttpError, rateLimit } from '@/lib/http';
 import { notice } from '@/lib/pages';
 import { startStudentSession } from '@/lib/student-session';
 import { hashToken, TOKEN_RE } from '@/lib/token';
+import { isT9Code } from '@/lib/course';
 
 export const dynamic = 'force-dynamic';
 
@@ -35,7 +36,8 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ token: stri
   if (error) throw error;
   if (!st || !st.active) return bad();
 
-  const to = new URL('/', req.url);
+  // Link riêng của em lớp 9 mở web Toán 9; em lớp 7 vẫn về trang chính như cũ.
+  const to = new URL(isT9Code(st.code) ? '/toan9' : '/', req.url);
   const bt = req.nextUrl.searchParams.get('bt');
   if (bt) to.searchParams.set('bt', bt);
   const res = NextResponse.redirect(to, 303);
