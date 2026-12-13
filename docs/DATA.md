@@ -38,13 +38,15 @@ Cập nhật 09/12/2026. Database: Supabase project `math-tutor` (Postgres 17, S
 | Màn hình | `screen` | mỗi màn câu hỏi hiện ra | `title` (vd "Phần 2 · Tìm x · 17/49"), `diag`, `prac` |
 | | `view` | mở màn khác (kết quả, đội hình, gửi kết quả, chọn đề…) | `s`, `de` |
 | | `click` | mọi cú bấm nút / lựa chọn | `el` (id), `d` (data-*: lựa chọn nào, thao tác nào), `txt`, `on` |
-| Trả lời | `log` | **mỗi lần bấm Kiểm tra** | `m` (diag/prac/de), `d` (phần), `id` (câu/bước), `q` (đề), `a` (em trả lời), `ok`, `f` (lần đầu), `e` (mã lỗi), `ms` (thời gian làm, đã trừ tạm dừng), `tab` (số lần rời tab trong câu), `lv` (mức gợi ý, bài dẫn), `st` (bước bài dẫn), `n`,`dp` (mảnh, bậc câu hình) |
+| Trả lời | `log` | **mỗi lần bấm Kiểm tra** | `m` (diag/prac/de/dang), `d` (phần), `id` (câu/bước), `q` (đề), `a` (em trả lời), `ok`, `f` (lần đầu), `e` (mã lỗi), `ms` (thời gian làm, đã trừ tạm dừng), `tab` (số lần rời tab trong câu), `lv` (mức gợi ý, bài dẫn), `st` (bước bài dẫn), `n`,`dp` (mảnh, bậc câu hình) |
 | | `check` | **cùng lúc với log** (từ 09/12) | `first_ms` (từ lúc thấy câu tới lúc bắt đầu gõ), `edits`, `dels` (số lần gõ/xoá), `pastes`, `checks` (lần thử thứ mấy), `since_ms`, `inputs` (giá trị mọi ô đã điền: bảng thống kê, số đo góc, tên góc…) |
 | | `paste` | dán vào ô trả lời | `len` (không lưu nội dung) |
 | Học | `start`, `intro_done` | bắt đầu, xem xong giới thiệu | `name` |
 | | `diag_start`, `diag_done`, `pause`, `resume`, `leave_nudge`, `leave_nudge_stay` | bài kiểm tra | `u`, `active`, `ms`, `k` |
 | | `prac_start`, `mastered`, `hw_done`, `guide_start`, `homework` | tự luyện, thạo, bài về nhà, bài dẫn | `set`, `id`, `pid`, `sets` |
 | | `de_start`, `de_done`, `de_redo` | làm đề | `de`, `pos`, `n` |
+| | `dang_start`, `dang_item` | luyện theo dạng (13/12) | `dang` (TINH, TIMX, TIMX_VO, BD_QUAT, BD_DOAN, THUCTE, HINH, NC), `id`, `ok`, `first`, `paper`, `self` |
+| | `learn`, `learn_card`, `learn_reset`… | tự luyện thích ứng (10/12) | mức nắm từng mảnh trước/sau |
 | Trò chơi | `award` | nhận lượt quay | `n`, `why` |
 | | `spin`, `pick`, `skip`, `place`, `wish`, `gift` | quay thẻ, chọn cầu thủ, xếp đội, mong muốn quà | `cards`, `name`, `slot`, `text` |
 | | `copy` | copy kết quả gửi chị | `kind` |

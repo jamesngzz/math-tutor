@@ -17,8 +17,8 @@ Tổng **192 ý**. File `.md` để giáo viên đọc duyệt (đầu file có 
 `type`: `NUM` · `EXPR_STEPS` (biểu thức nhiều bước) · `EQ_STEPS` (tìm x từng bước: chọn thao tác + gõ kết quả) · `STAT_NUM` / `STAT_TABLE` / `STAT_MCQ` · `GEO_GUIDE` (bài hình dẫn từng bước: nho/loc/ten/nguoc/tamgiac/rap/tinh/xuoi) · `GEO_NUM` · `WORD_NUM` · `ADV`.
 
 ## Trạng thái đưa lên web
-- **Đề 1: đã lên web** (chế độ "Làm đề"): `apps/web/legacy-adapters/de.js`. Bài 4 đang dùng 7 câu GB-* có sẵn; bản bài dẫn D1a/b/c trong `de-01-05.json` chưa dùng.
-- Đề 2–15: chưa lên. Cần làm thêm các dạng web mới (xem cuối mỗi file `.md`): biểu đồ đoạn thẳng, thao tác tìm x mới (trị tuyệt đối, tích bằng 0, cùng cơ số, tỉ lệ thức, phá ngoặc…), ~40 bài dẫn hình mới, chuỗi ô số cho bài nâng cao.
+- **Cả 15 đề đã lên web** (chế độ "Làm đề", `apps/web/legacy-adapters/de.js` + `de-items.js`), kèm bộ "Câu nâng cao". Ý web chưa chấm được thì hiện dạng "làm vào vở" (em tự chấm theo lời giải).
+- **Luyện theo dạng** (13/12, `apps/web/legacy-adapters/dang.js`): cùng các câu đó, gom thành 8 dạng (tính, tìm x, tìm x dạng khác, biểu đồ quạt, biểu đồ đoạn thẳng, toán thực tế, hình học, nâng cao). Câu đã làm ở "Làm đề" không hỏi lại.
 
 ## Chị đã chốt (10/12/2026)
 Áp bằng `tools/quyet-dinh-2026-12-10.py`. Từ nay **file `.json` là bản gốc**: các script `gen_*` cũ chạy lại sẽ mất các sửa này.

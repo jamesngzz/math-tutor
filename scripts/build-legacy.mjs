@@ -35,6 +35,8 @@ html = mustReplace(
     '\n' +
     adapter('de.js') +
     '\n' +
+    adapter('dang.js') +
+    '\n' +
     adapter('learn.js'),
   'SYNCBLOCK',
 );
@@ -61,13 +63,13 @@ html = mustReplace(
 html = mustReplace(
   html,
   '<button class="btn" id="send">Gửi kết quả cho chị</button>',
-  '<button class="btn gold" id="lamde">Làm đề ôn thi</button><button class="btn" id="send">Gửi kết quả cho chị</button>',
+  '<button class="btn gold" id="lamde">Làm đề ôn thi</button><button class="btn gold" id="lamdang">Luyện theo dạng</button><button class="btn" id="send">Gửi kết quả cho chị</button>',
   'nút Gửi kết quả',
 );
 html = mustReplace(
   html,
   "$('send').onclick=sendView;",
-  "$('send').onclick=sendView;$('lamde').onclick=deMenu;",
+  "$('send').onclick=sendView;$('lamde').onclick=deMenu;$('lamdang').onclick=dangMenu;",
   'gắn nút Gửi kết quả',
 );
 // Founder (10/12): sửa nhãn nguồn bài dẫn D2. Câu "chứng minh AM ⊥ BC" là Đề 3 – Bài 4b (PDF đề cương),

@@ -2,11 +2,12 @@
 //   toan9-diag-html.ts : bài chẩn đoán độc lập ở /toan9/chan-doan (không đăng nhập)
 //   toan9-app-html.ts  : web ôn thi ở /toan9 (đăng nhập bằng mã T9-…, chỉ gọi /api/t9/*)
 // Web Toán 9 tách hẳn khỏi web Toán 7: không link qua lại, không gọi API của Toán 7, cookie riêng.
+import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 execFileSync(process.execPath, [path.join(root, 'toan9/web/build.mjs')], { stdio: 'inherit' });
 const out = path.join(root, 'apps/web/generated');
 fs.mkdirSync(out, { recursive: true });

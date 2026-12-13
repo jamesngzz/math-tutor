@@ -254,7 +254,7 @@ export function computeTracking(events: RawEvent[]) {
       if (e.p.ok === true) r.firstTryOk++;
     }
     r.ms += num(e.p.ms);
-    if (e.p.m === 'prac' || e.p.m === 'de') r.prac++;
+    if (e.p.m === 'prac' || e.p.m === 'de' || e.p.m === 'dang') r.prac++;
     else r.diag++;
     if (Array.isArray(e.p.e))
       for (const c of e.p.e) {

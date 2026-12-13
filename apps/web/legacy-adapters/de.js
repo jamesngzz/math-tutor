@@ -126,7 +126,9 @@ function dePaper(it,title,cb){const t0=Date.now();
   $('fb').innerHTML=fbHTML('sol',`<b>Lời giải:</b> ${it.sol}<br><br><b>So với bài em làm:</b>`);
   $('acts').innerHTML=[['dung','Em làm đúng hết'],['mot_phan','Đúng một phần'],['chua','Em chưa làm được']].map(([k,t])=>`<button class="btn${k==='dung'?' pri':''}" data-self="${k}">${t}</button>`).join('');
   app.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{ev('paper',{id:it.id,self:b.dataset.self,ms:Date.now()-t0});cb({paper:true,self:b.dataset.self})})}}
-function deRun(it,title,cb){const opts={title,mode:'de'};
+// Chế độ ghi log: 'de' (Làm đề) hoặc 'dang' (Luyện theo dạng, legacy-adapters/dang.js)
+let DE_MODE='de';
+function deRun(it,title,cb,mode){DE_MODE=mode||'de';const opts={title,mode:DE_MODE};
  if(it.k==='paper')return dePaper(it,title,cb);
  if(it.k==='pick')return dePick(it,title,cb);
  if(it.k==='tbl')return deTbl(it,title,cb);
@@ -145,8 +147,8 @@ function deRun(it,title,cb){const opts={title,mode:'de'};
 // Dẫn từng bước sau khi em chưa đúng ngay
 function deSteps(it,title,i,acc,fin){if(i>=it.steps.length)return fin(acc);const s=it.steps[i],sid=`${it.id}-b${i+1}`,t=`${title} · làm từng bước ${i+1}/${it.steps.length}`;
  const next=r=>{acc.push(r);deSteps(it,title,i+1,acc,fin)};const ctx=`${it.ctx||''}<b>Đề:</b> ${it.q}`;
- if(s.k==='mcq')return askOther(deMcqItem(Object.assign({ctx},s),sid),{title:t,mode:'de',done:next});
- askNum(deNumItem({ctx,q:s.q,ans:s.ans,hint:s.hint||'Làm lại phép tính của bước này.',sol:s.sol||('Kết quả bước này: '+s.ans)},sid),{title:t,mode:'de',done:next})}
+ if(s.k==='mcq')return askOther(deMcqItem(Object.assign({ctx},s),sid),{title:t,mode:DE_MODE,done:next});
+ askNum(deNumItem({ctx,q:s.q,ans:s.ans,hint:s.hint||'Làm lại phép tính của bước này.',sol:s.sol||('Kết quả bước này: '+s.ans)},sid),{title:t,mode:DE_MODE,done:next})}
 // Dòng đầu của phương trình chép đúng như đề (máy tự viết 2,5 thành 5/2, "0,5 − x" thành "0,5 + −x")
 let DE_FIX=null,DE_OBS=null;
 function deFix(it){DE_FIX=it&&(it.rshow||it.lshow||it.ctxline)?it:null;if(DE_OBS){DE_OBS.disconnect();DE_OBS=null}if(!DE_FIX)return;
@@ -241,6 +243,6 @@ const DE_ACTS=[['abs','Bỏ dấu giá trị tuyệt đối'],['base','Đưa hai
 // Bước "tính gọn" trước khi giải: em tính các số như √(36/49), 19 − 1/2 · √36 rồi mới vào bộ giải.
 function deEqPre(it,title,i,acc,fin){if(!it.pre||i>=it.pre.length)return fin(acc);const s=it.pre[i];
  askNum(deNumItem({ctx:`<b>Đề:</b> Tìm x, biết ${it.lshow} = ${it.rshow}`,q:`Tính gọn trước: ${deTx(s.q)} = ?`,ans:s.ans,hint:'Tính căn, lũy thừa trước; rồi nhân chia; cộng trừ sau cùng.',sol:`${deTx(s.q)} = ${deTx(s.ans)}`},`${it.id}-g${i+1}`),
-  {title:`${title} · tính gọn ${i+1}/${it.pre.length}`,mode:'de',done:r=>{acc.push(r);deEqPre(it,title,i+1,acc,fin)}})}
+  {title:`${title} · tính gọn ${i+1}/${it.pre.length}`,mode:DE_MODE,done:r=>{acc.push(r);deEqPre(it,title,i+1,acc,fin)}})}
 // Cho test (Playwright) đọc dữ liệu đề và chạy từng câu.
 window.__de={sets:deSetsGet,run:deRun,menu:deMenu,prev:dePrev};

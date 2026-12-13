@@ -1,10 +1,11 @@
 // Gộp các module thành trang HTML chạy độc lập (không cần thư viện ngoài):
 //   dist/chan-doan-toan9.html : bài chẩn đoán độc lập ở /toan9/chan-doan
 //   dist/toan9.html           : web ôn thi Toán 9 ở /toan9 (đăng nhập, chẩn đoán, tự luyện, luyện đề)
+import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const here = path.dirname(new URL(import.meta.url).pathname);
+const here = path.dirname(fileURLToPath(import.meta.url));
 const M = {
   core: '../generators/core.js',
   gen9: '../generators/gen9.js',

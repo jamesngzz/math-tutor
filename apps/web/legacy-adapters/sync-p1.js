@@ -16,23 +16,24 @@ async function api(method,path,body,keep){const r=await fetch(path,{method,keepa
 function mergeLogs(logs){if(!Array.isArray(logs)||!logs.length)return false;const k=l=>l.t+'|'+l.id;const seen=new Set(S.logs.map(k));let n=0;
  for(const l of logs)if(l&&l.id&&!seen.has(k(l))){S.logs.push(l);seen.add(k(l));n++}if(n)S.logs.sort((a,b)=>a.t-b.t);return n>0}
 // Tiến độ: những thứ chỉ tăng khi học bình thường (giống apps/web/lib/progress.ts phía máy chủ)
-const progOf=x=>({got:(x.game&&x.game.got)||0,coll:(x.game&&x.game.coll&&x.game.coll.length)||0,done:x.diag&&x.diag.done?1:0,u:(x.diag&&x.diag.u)||0,nlogs:x.logs?x.logs.length:(x.nlogs||0)});
+const progOf=x=>({got:(x.game&&x.game.got)||0,coll:(x.game&&x.game.coll&&x.game.coll.length)||0,done:x.diag&&x.diag.done?1:0,u:(x.diag&&x.diag.u)||0,nlogs:x.logs?x.logs.length:(x.nlogs||0),de:Object.values(x.de||{}).reduce((n,D)=>n+Object.keys((D&&D.res)||{}).length,0),dang:Object.keys((x.dang&&x.dang.res)||{}).length,xi:Object.keys((x.game&&x.game.xi)||{}).length});
 const progBetter=(a,b)=>Object.keys(a).every(k=>a[k]>=b[k])&&Object.keys(a).some(k=>a[k]>b[k]);
+const progNotWorse=(a,b)=>Object.keys(a).every(k=>a[k]>=b[k]);
 // Nhận bản trạng thái của máy chủ (mới hơn bản trên máy này)
-function adopt(st,rev,logs){Object.assign(S,{name:st.name||S.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[],guide:st.guide||null,de:st.de||S.de||null});
+function adopt(st,rev,logs){Object.assign(S,{name:st.name||S.name||'',mast:st.mast||{},diag:st.diag||S.diag,flags:st.flags||[],game:st.game||null,hw:st.hw||null,gdone:st.gdone||[],guide:st.guide||null,de:st.de||S.de||null,dang:st.dang||S.dang||null,learn:st.learn||S.learn,learnOld:st.learnOld||S.learnOld});
  mergeLogs(logs);S.srev=rev;save();DIRTY=false}
-const snapshot=()=>({v:S.v,app:APPV,name:S.name,mast:S.mast,diag:S.diag,flags:S.flags,game:S.game,hw:S.hw,gdone:S.gdone,guide:S.guide||null,de:S.de||null,nlogs:S.logs.length,at:Date.now()});
+const snapshot=()=>({v:S.v,app:APPV,name:S.name,mast:S.mast,diag:S.diag,flags:S.flags,game:S.game,hw:S.hw,gdone:S.gdone,guide:S.guide||null,de:S.de||null,dang:S.dang||null,learn:S.learn||null,learnOld:S.learnOld||null,nlogs:S.logs.length,at:Date.now()});
 async function flush(final){if(!SYNC.on()||SYNC.busy||!SYNC.auth)return;SYNC.busy=true;
  try{while(S.outbox&&S.outbox.length){const n=final?30:200;const batch=S.outbox.slice(0,n);await api('POST','/api/events',{events:batch},final);S.outbox.splice(0,batch.length);save();if(final)break}
   if(DIRTY&&!final&&SYNC.ready){DIRTY=false;
    try{const r=await api('PUT','/api/state',{state:snapshot(),baseRev:S.srev||0});S.srev=r.rev;save();DIRTY=false}
-   catch(e){if(e.status===409&&e.body&&e.body.state){adopt(e.body.state,e.body.rev,null);ev('sync_conflict',{rev:e.body.rev});toast('Tiến độ vừa được cập nhật từ máy khác');if(!CURDIAG&&!CURPRAC)home()}else{DIRTY=true;throw e}}}
+   catch(e){if(e.status===409&&e.body&&e.body.state&&progNotWorse(progOf(S),progOf(e.body.state))){S.srev=e.body.rev;DIRTY=true;save()}/* chỉ lệch số phiên bản (vd lần gửi lúc đóng trang trước), máy này không thua tiến độ: nhận số phiên bản mới, gửi lại bản này */else if(e.status===409&&e.body&&e.body.state){adopt(e.body.state,e.body.rev,null);ev('sync_conflict',{rev:e.body.rev});toast('Tiến độ vừa được cập nhật từ máy khác');if(!CURDIAG&&!CURPRAC)home()}else{DIRTY=true;throw e}}}
   SYNC.last=Date.now();SYNC.err=null;SYNC.fails=0}
  catch(e){SYNC.err=String(e.message||e);SYNC.fails++}finally{SYNC.busy=false;syncDot()}}
 // Đóng tab / chuyển tab: gửi ngay (keepalive), không phụ thuộc lần gửi định kỳ đang chạy dở.
 // Gửi trùng sự kiện không sao (máy chủ bỏ qua theo cid); hàng chờ giữ nguyên, lần sau gửi lại cho chắc.
 function flushFinal(){if(!SYNC.on()||!SYNC.auth)return;const H={'Content-Type':'application/json','x-app-version':APPV};
- if(DIRTY&&SYNC.ready){const body=JSON.stringify({state:snapshot(),baseRev:S.srev||0});if(body.length<50000){try{fetch('/api/state',{method:'PUT',keepalive:true,credentials:'same-origin',headers:H,body})}catch(e){}}}
+ if(DIRTY&&SYNC.ready){const base=S.srev||0;const body=JSON.stringify({state:snapshot(),baseRev:base});if(body.length<50000){try{fetch('/api/state',{method:'PUT',keepalive:true,credentials:'same-origin',headers:H,body});}catch(e){}}}
  const ob=(S.outbox||[]).slice(0,30);if(ob.length){try{fetch('/api/events',{method:'POST',keepalive:true,credentials:'same-origin',headers:H,body:JSON.stringify({events:ob})})}catch(e){}}}
 function syncDot(){const d=document.getElementById('sdot');if(!d)return;if(!SYNC.on()){d.className='sdot off';d.title='Chỉ lưu trên máy này';return}
  const q=(S.outbox||[]).length;d.className='sdot '+(SYNC.err?'err':q?'wait':'ok');d.title=SYNC.err?(SYNC.auth?'Chưa gửi được, sẽ thử lại':SYNC.err):q?`Đang chờ gửi ${q} mục`:'Đã lưu lên máy chủ'}
@@ -42,7 +43,9 @@ async function restore(){if(!SYNC.on()){SYNC.ready=true;return false}let changed
  try{const me=await api('GET','/api/me');const st=me&&me.state;const rev=(me&&me.rev)||0;
   const fresh=!S.logs.length&&!S.name;
   // Lần đầu chạy bản có đồng bộ phiên bản (S.srev chưa có): nếu máy này tiến độ hơn máy chủ thì giữ máy này rồi đẩy lên.
-  const keepLocal=!fresh&&S.srev==null&&st&&progBetter(progOf(S),progOf(st));
+  // Giữ bản trong máy khi nó không thua máy chủ về tiến độ: lần đầu chạy bản đồng bộ (chưa có srev), hoặc máy chủ chỉ
+  // hơn số phiên bản do lần gửi lúc đóng trang trước (cùng nội dung). Thua ở bất kỳ chỉ số nào → tải bản máy chủ.
+  const keepLocal=!fresh&&st&&(S.srev==null?progBetter(progOf(S),progOf(st)):(rev>(S.srev||0)&&progNotWorse(progOf(S),progOf(st))));
   if(st&&st.at&&!keepLocal&&(fresh||rev>(S.srev||0))){adopt(st,rev,me.logs);ev('restore',{from:st.at,rev});changed=true}
   else{if(keepLocal){S.srev=rev;ev('restore_keep_local',{rev})}if(me&&mergeLogs(me.logs))changed=true;save()}}
  catch(e){SYNC.err=String(e.message||e)}
