@@ -50,6 +50,10 @@ describe('attemptFromLog', () => {
       item_ref: { kind: 'legacy', id: 'RT_INT' },
     });
   });
+  it('active_ms lấy act (thời gian làm thật) khi có, không thì ms của legacy', () => {
+    const a = attemptFromLog(parseEvents([{ ...log, act: 15000, ms: 532000 }]).ok[0]!, null);
+    expect(a?.active_ms).toBe(15000);
+  });
   it('bỏ qua event không phải log', () => {
     expect(attemptFromLog(parseEvents([{ k: 'open', t: 1, cid: 'o' }]).ok[0]!, null)).toBeNull();
   });

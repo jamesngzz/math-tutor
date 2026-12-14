@@ -6,7 +6,8 @@
 //  2. Không lặp câu: mỗi câu là câu em chưa gặp (so với mọi câu đã làm ở bài kiểm tra và tự luyện).
 //  3. Mức nắm của từng mảnh tính từ cách em làm (Bayesian Knowledge Tracing): đúng ngay câu mới thì tăng,
 //     sai thì giảm, đúng nhờ "xem lại" không được tính là biết, câu "dễ nhầm" (quy tắc sai sẽ ra sai) nặng ký hơn.
-//  4. Thạo = mức nắm ≥ 95%, ít nhất 3 câu mới đúng ngay, đúng câu dễ nhầm, và HÔM SAU đúng ngay 1 câu mới.
+//  4. Thạo = mức nắm ≥ 95%, ít nhất 3 câu đúng ngay LIỀN NHAU (tính từ lần sai gần nhất), trong đó có câu dễ nhầm,
+//     và một ngày khác đúng ngay thêm 1 câu (14/12: sửa đếm dồn và câu lặp kẹt 0,7, xem lUpdate).
 // Bài hình câu lẻ giữ cách cũ (đã có bộ chọn riêng). Mỗi câu ghi sự kiện 'learn' để chị xem trên trang theo dõi.
 const LEARN_V = '2026-12-10';
 const LEARN = {
@@ -232,8 +233,8 @@ function lLabel(s) {
 function lNeed(k, kind) {
   const s = lSkill(k);
   if (s.mastered || s.pending) return 0;
-  let q = s.p, n = 0, needDisc = !!LEARN_DISC[k] && !s.disc;
-  while ((q < LEARN.MASTER || needDisc || s.ok + n < LEARN.MIN_NEW_OK) && n < 30) {
+  let q = s.p, n = 0, needDisc = !!LEARN_DISC[k] && !s.runDisc;
+  while ((q < LEARN.MASTER || needDisc || (s.run || 0) + n < LEARN.MIN_NEW_OK) && n < 30) {
     const g = needDisc ? LEARN.GUESS_DISC : LEARN_DISC[k] ? LEARN.GUESS_EASY : LEARN.GUESS[kind] || 0.2;
     const post = (q * (1 - LEARN.SLIP)) / (q * (1 - LEARN.SLIP) + (1 - q) * g);
     q = post + (1 - post) * LEARN.T;
@@ -286,25 +287,34 @@ function lUpdate(x, r, ms) {
   const s = lSkill(x.k),
     p0 = s.p;
   const disc = !!(LEARN_DISC[x.k] && LEARN_DISC[x.k](x.q));
-  const g = disc ? LEARN.GUESS_DISC : LEARN_DISC[x.k] ? LEARN.GUESS_EASY : LEARN.GUESS[x.kind] || 0.2;
+  // Câu lặp (máy đã hết câu mới của mảnh này, vd ORDER chỉ có 3 câu): đúng thì chỉ tính nhẹ như câu dễ đoán.
+  // Trước 14/12: câu lặp đúng không cập nhật gì, còn ở ngày xác nhận thì bị coi là "xác nhận hỏng" và đặt cứng 0,7 → kẹt mãi.
+  const g = x.repeat ? LEARN.GUESS_EASY : disc ? LEARN.GUESS_DISC : LEARN_DISC[x.k] ? LEARN.GUESS_EASY : LEARN.GUESS[x.kind] || 0.2;
   const right = !!r.first;
-  if (!x.repeat || !right) {
-    const post = right
-      ? (s.p * (1 - LEARN.SLIP)) / (s.p * (1 - LEARN.SLIP) + (1 - s.p) * g)
-      : (s.p * LEARN.SLIP) / (s.p * LEARN.SLIP + (1 - s.p) * (1 - g));
-    s.p = post + (1 - post) * LEARN.T;
-  }
-  s.p = Math.min(0.999, Math.max(0.01, s.p));
+  const post = right
+    ? (s.p * (1 - LEARN.SLIP)) / (s.p * (1 - LEARN.SLIP) + (1 - s.p) * g)
+    : (s.p * LEARN.SLIP) / (s.p * LEARN.SLIP + (1 - s.p) * (1 - g));
+  s.p = Math.min(0.999, Math.max(0.01, post + (1 - post) * LEARN.T));
   s.n++;
   if (right && !x.repeat) {
     s.ok++;
     if (disc) s.disc++;
   }
+  // Chuỗi đúng ngay TÍNH TỪ LẦN SAI GẦN NHẤT (từ 14/12). Trước đây đếm dồn cả những câu đúng trước khi em vừa sai
+  // đúng quy tắc sai, nên SQ_DEC: sai (0,1)² = 0,1 rồi 2 câu đúng là đủ điều kiện.
+  if (right) {
+    s.run = (s.run || 0) + 1;
+    if (disc) s.runDisc = (s.runDisc || 0) + 1;
+  } else {
+    s.run = 0;
+    s.runDisc = 0;
+  }
   if (!r.first && r.ok) s.nudge++; // đúng nhờ "xem lại": biết khi được nhắc, chưa tự làm được
   const day = vnDay(Date.now());
   let event = null;
   if (s.pending && s.pending < day && !s.mastered) {
-    if (right && !x.repeat) {
+    // Ngày xác nhận (sau ngày đạt điều kiện): đúng ngay thì thạo. Câu lặp cũng tính khi mảnh đã hết câu mới.
+    if (right) {
       s.mastered = Date.now();
       event = 'mastered';
     } else {
@@ -312,7 +322,8 @@ function lUpdate(x, r, ms) {
       s.p = Math.min(s.p, 0.7);
       event = 'confirm_fail';
     }
-  } else if (!s.pending && !s.mastered && s.p >= LEARN.MASTER && s.ok >= LEARN.MIN_NEW_OK && (!LEARN_DISC[x.k] || s.disc >= 1)) {
+  } else if (!s.pending && !s.mastered && s.p >= LEARN.MASTER && s.run >= LEARN.MIN_NEW_OK && (!LEARN_DISC[x.k] || (s.runDisc || 0) >= 1)) {
+    // Thạo cần: mức nắm ≥ 95%, ≥ 3 câu đúng ngay liền (không sai câu nào xen giữa), có câu dễ nhầm, rồi một ngày KHÁC đúng ngay thêm 1 câu.
     s.pending = day;
     event = 'pending';
   }
@@ -518,6 +529,8 @@ const lIdk = { k: null };
   const lHome = () => {
     try {
       if (typeof SYNC === 'undefined' || !SYNC.ready || !S || (S.learn && S.learn.v === LEARN_V)) return;
+      // Chỉ reset khi đã tải được bản máy chủ (mất mạng lúc mở trang → chưa biết máy chủ đã có mức nắm hay chưa → không reset).
+      if (SYNC.on() && !SYNC.restored) return;
       if (!(S.diag && S.diag.done)) return; // chưa mở tự luyện thì chưa cần reset
       lState();
       if (document.querySelector('[data-p]')) home();

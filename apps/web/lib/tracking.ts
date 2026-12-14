@@ -92,6 +92,28 @@ export function typingStats(ev: RawEvent[]) {
   };
 }
 
+/**
+ * ms của legacy cộng dồn từ lúc câu hiện ra: các bước (…-act, …-val) của cùng một câu tìm x, các lần thử lại của cùng
+ * một bước bài dẫn, và dòng 'kết thúc'. Cộng thẳng thì một câu bị đếm nhiều lần (v_activity ra 232 phút/ngày).
+ * Hàm này trả về phần thời gian riêng của từng dòng: ms trừ ms của dòng trước cùng câu (cùng lần mở web).
+ */
+export function legacyDeltaMs(logs: RawEvent[]): Map<RawEvent, number> {
+  const out = new Map<RawEvent, number>();
+  const prev = new Map<string, number>();
+  for (const e of logs) {
+    const ms = num(e.p.ms);
+    const base = typeof e.p.id === 'string' ? e.p.id.replace(/-(act|val)$/, '') : '';
+    const key = `${e.sid ?? ''}|${base}`;
+    const p = prev.get(key);
+    out.set(e, p !== undefined && ms >= p ? ms - p : ms);
+    prev.set(key, ms);
+  }
+  return out;
+}
+
+/** Dòng 'kết thúc' của tìm x lặp lại mã lỗi của các bước trước: không đếm lại. */
+export const isSummaryLog = (p: Record<string, unknown>) => p.a === 'kết thúc';
+
 export function computeTracking(events: RawEvent[]) {
   const ev = [...events].sort((a, b) => a.t - b.t);
   const bySid = new Map<string, RawEvent[]>();
@@ -103,6 +125,7 @@ export function computeTracking(events: RawEvent[]) {
   }
 
   const sessions: SessionStat[] = [];
+  const gapsBySid = new Map<string, [number, number][]>();
   for (const [sid, list] of bySid) {
     const start = list[0]!.t;
     const end = list[list.length - 1]!.t;
@@ -116,6 +139,7 @@ export function computeTracking(events: RawEvent[]) {
     let device: SessionStat['device'] = null;
     const timeline: SessionStat['timeline'] = [];
     const gaps: [number, number][] = []; // khoảng không học: rời tab, ngồi im (có thể chồng nhau)
+    gapsBySid.set(sid, gaps);
     for (const e of list) {
       if (e.kind === 'idle_end') {
         idleMs += num(e.p.ms);
@@ -232,6 +256,7 @@ export function computeTracking(events: RawEvent[]) {
     }
   >();
   const errors: Record<string, number> = {};
+  const legacyMs = legacyDeltaMs(ev.filter((e) => e.kind === 'log'));
   for (const e of ev) {
     if (e.kind !== 'log') continue;
     const part = partOf(e.p.d);
@@ -253,10 +278,17 @@ export function computeTracking(events: RawEvent[]) {
       r.firstTry++;
       if (e.p.ok === true) r.firstTryOk++;
     }
-    r.ms += num(e.p.ms);
+    // act (từ 14/12): thời gian làm thật, đã bỏ lúc ẩn tab và ngồi im > 20 giây. Dữ liệu cũ: phần riêng của ms legacy.
+    if (typeof e.p.act === 'number') r.ms += num(e.p.act);
+    else {
+      // dữ liệu cũ: phần riêng của dòng, trừ các khoảng ngồi im > 60 giây / rời tab / ở ứng dụng khác nằm trong đó
+      const d = legacyMs.get(e) ?? 0;
+      const g = gapsBySid.get(e.sid ?? `no-sid:${vnDay(e.t)}`) ?? [];
+      r.ms += Math.max(0, d - unionMs(g, e.t - d, e.t));
+    }
     if (e.p.m === 'prac' || e.p.m === 'de' || e.p.m === 'dang') r.prac++;
     else r.diag++;
-    if (Array.isArray(e.p.e))
+    if (Array.isArray(e.p.e) && !isSummaryLog(e.p))
       for (const c of e.p.e) {
         const k = String(c);
         r.errors[k] = (r.errors[k] ?? 0) + 1;

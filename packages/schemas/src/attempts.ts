@@ -53,7 +53,9 @@ export function attemptFromLog(e: LegacyEvent, tsClient: string | null): Attempt
     error_codes: errs,
     hint_level: int(p.lv),
     self_code: str(p.self, 40),
-    active_ms: int(p.ms),
+    // act (từ 14/12) = thời gian làm câu thật sự: bỏ lúc ẩn tab và khoảng ngồi im > 20 giây.
+    // Bản cũ chỉ có ms của legacy (tính cả lúc ngồi im; bước bài dẫn còn cộng dồn từ đầu bài).
+    active_ms: int(p.act) ?? int(p.ms),
     tab_switches: int(p.tab),
     client_correct: ok,
     graded_by: 'client',

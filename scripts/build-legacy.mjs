@@ -5,10 +5,29 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const src = (f) => fs.readFileSync(path.join(root, 'legacy/toan7/src', f), 'utf8');
 const adapter = (f) => fs.readFileSync(path.join(root, 'apps/web/legacy-adapters', f), 'utf8');
+
+// Mã bản build ghi vào mọi sự kiện (events.app_version): giờ build (UTC) + commit nếu có.
+// Trước 14/12 là hằng số cố định nên không biết sự kiện thuộc bản web nào.
+function buildVersion() {
+  const ts = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 12);
+  let sha = process.env.VERCEL_GIT_COMMIT_SHA || '';
+  if (!sha) {
+    try {
+      sha = execSync('git rev-parse HEAD', { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] })
+        .toString()
+        .trim();
+    } catch {
+      sha = '';
+    }
+  }
+  return `toan7-${ts}${sha ? '-' + sha.slice(0, 7) : ''}`;
+}
+const APPV = process.env.APP_VERSION || buildVersion();
 
 function mustReplace(s, from, to, label) {
   if (!s.includes(from))
@@ -29,7 +48,10 @@ for (const [tag, file] of [
 html = mustReplace(
   html,
   '/*SYNCBLOCK*/',
-  adapter('sync-p1.js') +
+  `const __APPV__=${JSON.stringify(APPV)};\n` +
+    adapter('merge-state.js') +
+    '\n' +
+    adapter('sync-p1.js') +
     '\n' +
     adapter('de-items.js') +
     '\n' +
@@ -138,4 +160,4 @@ const write = (name, s) =>
 write('student-html.ts', html);
 write('chi-html.ts', adapter('chi.html'));
 write('theo-doi-html.ts', adapter('theo-doi.html'));
-console.log(`build-legacy: student ${(html.length / 1024).toFixed(0)} KB → apps/web/generated/`);
+console.log(`build-legacy: student ${(html.length / 1024).toFixed(0)} KB, ${APPV} → apps/web/generated/`);

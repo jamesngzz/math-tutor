@@ -102,3 +102,48 @@ describe('dữ liệu mới: chuyển ứng dụng, gõ', () => {
     expect(r.totals.typing).toEqual({ questions: 2, medianFirstMs: 8000, avgEdits: 2, withPaste: 1 });
   });
 });
+
+describe('thời gian làm câu và mã lỗi (sửa 14/12)', () => {
+  it('ms legacy cộng dồn theo câu: chỉ tính phần riêng mỗi dòng, dòng "kết thúc" không thêm thời gian, không đếm lại mã lỗi', () => {
+    const r = computeTracking([
+      e('log', 10, { d: 'EQ', id: 'EQ-E6-act', ok: true, f: true, ms: 5000, m: 'prac', e: [] }),
+      e('log', 30, { d: 'EQ', id: 'EQ-E6-val', ok: false, f: true, ms: 24000, m: 'prac', e: ['PM'] }),
+      e('log', 40, { d: 'EQ', id: 'EQ-E6-val', ok: true, f: false, ms: 33000, m: 'prac', e: [] }),
+      e('log', 40, {
+        d: 'EQ',
+        id: 'EQ-E6',
+        a: 'kết thúc',
+        ok: false,
+        f: true,
+        ms: 33000,
+        m: 'prac',
+        e: ['PM'],
+      }),
+    ]);
+    const eq = r.byPart.find((p) => p.part === 'EQ')!;
+    expect(eq.ms).toBe(33000);
+    expect(r.errors).toEqual({ PM: 1 });
+  });
+  it('dữ liệu cũ: trừ khoảng ngồi im nằm trong thời gian làm câu', () => {
+    const r = computeTracking([
+      e('idle_end', 500, { ms: 400_000 }),
+      e('log', 532, { d: 'GUIDE', id: 'D3-1', ok: true, f: true, ms: 532_000, m: 'prac', e: [] }),
+    ]);
+    expect(r.byPart[0]!.ms).toBe(132_000);
+  });
+  it('có act (bản mới) thì dùng act', () => {
+    const r = computeTracking([
+      e('log', 600, {
+        d: 'GUIDE',
+        id: 'D3-1',
+        ok: true,
+        f: true,
+        ms: 532_000,
+        act: 41_000,
+        m: 'prac',
+        e: [],
+      }),
+    ]);
+    expect(r.byPart[0]!.ms).toBe(41_000);
+  });
+});

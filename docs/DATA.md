@@ -33,12 +33,12 @@ Cập nhật 09/12/2026. Database: Supabase project `math-tutor` (Postgres 17, S
 | | `blur` / `focus` | **chuyển sang ứng dụng khác** khi tab vẫn hiện (từ 09/12) | `away` (ms) ở `focus` |
 | | `idle_start` / `idle_end` | ngồi im > 60 giây (không chuột, không phím) | `after` / `ms` |
 | | `hb` | **tín hiệu đang học** 30 giây/lần khi tab hiện, cửa sổ đang dùng, không ngồi im (từ 09/12) | |
-| | `restore`, `restore_keep_local`, `sync_conflict`, `state_rejected` | đồng bộ nhiều máy | `rev`, `from`, `why` |
+| | `restore`, `sync_merge`, `tab_merge` (từ 14/12); cũ: `restore_keep_local`, `sync_conflict`, `state_rejected` | đồng bộ nhiều máy / nhiều tab. Từ 14/12 hai bản luôn được **gộp** (`legacy-adapters/merge-state.js`), không bản nào ghi đè bản nào | `rev`, `from`, `merged`, `changed` |
 | | `logout` | bấm Đăng xuất | |
 | Màn hình | `screen` | mỗi màn câu hỏi hiện ra | `title` (vd "Phần 2 · Tìm x · 17/49"), `diag`, `prac` |
 | | `view` | mở màn khác (kết quả, đội hình, gửi kết quả, chọn đề…) | `s`, `de` |
 | | `click` | mọi cú bấm nút / lựa chọn | `el` (id), `d` (data-*: lựa chọn nào, thao tác nào), `txt`, `on` |
-| Trả lời | `log` | **mỗi lần bấm Kiểm tra** | `m` (diag/prac/de/dang), `d` (phần), `id` (câu/bước), `q` (đề), `a` (em trả lời), `ok`, `f` (lần đầu), `e` (mã lỗi), `ms` (thời gian làm, đã trừ tạm dừng), `tab` (số lần rời tab trong câu), `lv` (mức gợi ý, bài dẫn), `st` (bước bài dẫn), `n`,`dp` (mảnh, bậc câu hình) |
+| Trả lời | `log` | **mỗi lần bấm Kiểm tra** | `m` (diag/prac/de/dang), `d` (phần), `id` (câu/bước), `q` (đề), `a` (em trả lời), `ok`, `f` (lần đầu), `e` (mã lỗi), `ms` (của legacy: tính cả lúc ngồi im, **cộng dồn** qua các bước của cùng một câu và các lần thử lại), `act` (từ 14/12: thời gian làm thật, bỏ lúc ẩn tab, mỗi khoảng không thao tác tính tối đa 20 giây; `attempts.active_ms` lấy `act` khi có), `tab` (số lần rời tab trong câu), `lv` (mức gợi ý, bài dẫn), `st` (bước bài dẫn), `n`,`dp` (mảnh, bậc câu hình) |
 | | `check` | **cùng lúc với log** (từ 09/12) | `first_ms` (từ lúc thấy câu tới lúc bắt đầu gõ), `edits`, `dels` (số lần gõ/xoá), `pastes`, `checks` (lần thử thứ mấy), `since_ms`, `inputs` (giá trị mọi ô đã điền: bảng thống kê, số đo góc, tên góc…) |
 | | `paste` | dán vào ô trả lời | `len` (không lưu nội dung) |
 | Học | `start`, `intro_done` | bắt đầu, xem xong giới thiệu | `name` |
@@ -51,6 +51,13 @@ Cập nhật 09/12/2026. Database: Supabase project `math-tutor` (Postgres 17, S
 | | `spin`, `pick`, `skip`, `place`, `wish`, `gift` | quay thẻ, chọn cầu thủ, xếp đội, mong muốn quà | `cards`, `name`, `slot`, `text` |
 | | `copy` | copy kết quả gửi chị | `kind` |
 | Chị | `admin_create`, `admin_lock`, `admin_unlock`, `admin_rotate`, `admin_password`, `admin_spins`, `admin_restore` | thao tác của giáo viên | `by`, `n`, `reason`… |
+
+## 3b. Những điều cần biết khi đọc dữ liệu (sửa 14/12, báo cáo T-025)
+- `events.app_version`: trước 14/12 luôn là `toan7-p1-2026-12-07`, không dùng được. Từ 14/12 là `toan7-<giờ build UTC>-<commit>`, mỗi lần deploy một mã.
+- Dòng log `a = "kết thúc"` của tìm x lặp lại mã lỗi của các bước: **không đếm** khi thống kê mã lỗi.
+- `v_activity.phut` từ 14/12 = số `hb` × 30 giây (trước đây cộng `ms` cộng dồn nên ra 232–239 phút/ngày). Ngày không có `hb` thì lấy tổng `act`, không có cả hai thì để trống. Cột mới `phut_lam_cau` = tổng `act`.
+- Luật thạo của tự luyện thích ứng (từ 14/12): mức nắm ≥ 95% + ≥ 3 câu đúng ngay **liền nhau tính từ lần sai gần nhất** (có câu dễ nhầm) + một ngày khác đúng ngay thêm 1 câu. Câu lặp (mảnh đã hết câu mới) đúng thì tăng nhẹ, không còn bị đặt cứng 0,7.
+- `graded_by = client` cho 100% câu: máy chủ chưa chấm lại (việc của P1).
 
 ## 4. Số liệu tính sẵn (trang `/chi/theo-doi`)
 - **Thời gian học tích cực** của một lần mở web = số `hb` × 30 giây. Dữ liệu trước 09/12 (chưa có `hb`): (lúc cuối − lúc đầu) − phần hợp của [rời tab, ngồi im, ở ứng dụng khác].
