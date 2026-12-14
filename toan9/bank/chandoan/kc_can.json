@@ -1,0 +1,1837 @@
+{
+  "nhom": "kc_can",
+  "soan_ngay": "2026-12-14",
+  "vong": 2,
+  "nguon_da_doc": [
+    {
+      "ten": "THCS Giảng Võ, KSCL tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh trang đề. Bài I.1 (C3), I.2 (C8, C4, C1), Bài II (ĐKXĐ cho sẵn)."
+    },
+    {
+      "ten": "TH&THCS Đông Ngạc, KS lần 2 (28/11/2026)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I.1b: (7√3 − 7)/(√3 − 1) − 2/(√2 − 1) + √((1 − √2)²); I.2b √(x² − 6x + 9)."
+    },
+    {
+      "ten": "THCS Thành Công, KS tháng 11",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1.2: 1/(√2 − 1) + (2√2 + 2)/(√2 + 1) − √((1 − √2)²)."
+    },
+    {
+      "ten": "THCS Ngọc Hà, KS tháng 11",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1a (C3), 1b (C4 + C1 bình phương ẩn), Bài 2 ĐKXĐ cho sẵn x > 0, x ≠ 1, x ≠ 9."
+    },
+    {
+      "ten": "TH&THCS Tây Hồ, KS tháng 11",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1: √18 + √32 − √72; √((1 − √3)²) − √(7 − 4√3) − 2/(2 − √3)."
+    },
+    {
+      "ten": "THCS Ngô Sĩ Liên, KS 16/11/2026 (Đề 2)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu I.1b √(6 − 2√5) − √5; I.2 ĐKXĐ √(3x − 12), 1/√(7 − 2x) (đề duy nhất hỏi thẳng ĐKXĐ của căn)."
+    },
+    {
+      "ten": "Newton – Pascal, KSCL giữa HK1",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I a (chia cho √3), b (đưa ra ngoài), c (√(A²)); Bài II.2 hỏi thẳng ĐKXĐ có phép chia phân thức."
+    },
+    {
+      "ten": "Newton – Pascal, đề HK1",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu I cho sẵn x ≥ 0, x ≠ 9; không có câu căn riêng."
+    },
+    {
+      "ten": "THCS Quang Tân, KS tháng 11",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I.1a √18 − 2√50 + 3√8; I.1b √(18(x − 2)²)/√2, (x < 2)."
+    },
+    {
+      "ten": "THCS Trưng Vương, KS tháng 12",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I.1 √32 + √8 + 3(√2 − 1)²; Bài II ĐKXĐ cho sẵn."
+    },
+    {
+      "ten": "THCS Ngô Gia Tự, KS 28/11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I.1 √45 − 3√20 + 5√15/√3; Bài II cho sẵn x > 0; x ≠ 16."
+    },
+    {
+      "ten": "THCS Nguyễn Trường Tộ, KS 26/11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.1 mẫu x + 2√x, cho sẵn x > 0, x ≠ 4."
+    },
+    {
+      "ten": "THCS Hoài Đức, KSCL lần 1",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-lan-1-nam-2026-2027-truong-thcs-hoai-duc-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.1a √20 + (1/3)√45 − 0,75√80; 1b có 3/(√5 − √2). Đề làm theo format thi vào 10 (có thống kê – xác suất), 90 phút."
+    },
+    {
+      "ten": "THCS Yên Nghĩa, KS tháng 11",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đã xem: Bài II cho sẵn x > 0; x ≠ 9, không có câu căn riêng. Không dùng."
+    },
+    {
+      "ten": "TH&THCS Đông Ngạc giữa HK1; THCS & THPT Lương Thế Vinh giữa HK1; Yên Thường; Trần Phú B",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html (và các trang cùng chuyên mục)",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đã xem trang đề: không có câu tính căn/ĐKXĐ/trục căn riêng (Trần Phú B chỉ có PT √(1 − 6x + 9x²) = 7, đã bỏ khỏi chẩn đoán). Không dùng."
+    }
+  ],
+  "cau": [
+    {
+      "id": "C1-01",
+      "vi_tri": "KC:C1",
+      "dang": "can-binh-phuong-so-am",
+      "nguon": {
+        "de": "THCS Giảng Võ (Hà Nội), Khảo sát chất lượng tháng 11 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "Bài I (1,5 điểm) Rút gọn các biểu thức: … 2) B = √27/√3 + 2/(√3 + 1) − √((√3 − 5)²).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Tách riêng số hạng √((√3 − 5)²) của B (bỏ hai số hạng √27/√3 và 2/(√3 + 1) thuộc mảnh C8, C4) để câu chỉ đo √(A²) = |A| với A < 0.",
+      "de_bai": "Tính giá trị của biểu thức √((√3 − 5)²).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "ans",
+          "dap_an": "5 − √3",
+          "chap_nhan": ["5-√3", "-√3+5", "−√3 + 5"],
+          "loi_giai": ["√((√3 − 5)²) = |√3 − 5|.", "Vì √3 < 5 nên √3 − 5 < 0.", "Do đó |√3 − 5| = 5 − √3."],
+          "dap_an_sai": [
+            {
+              "dap_an": "√3 − 5",
+              "ma": "ABS",
+              "lo_hong": "Bỏ căn và mũ 2 mà giữ nguyên dấu: quên √(A²) = |A|, không xét dấu của √3 − 5."
+            },
+            {
+              "dap_an": "28 − 10√3",
+              "ma": "SQ",
+              "lo_hong": "Khai triển (√3 − 5)² = 28 − 10√3 rồi dừng: không hiểu căn bậc hai và bình phương triệt tiêu nhau thành |A|."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không nói biểu thức trong ngoặc âm hay dương; em phải tự so sánh √3 với 5.",
+        "H2 (còn lại): chấm theo giá trị nên em gõ lại nguyên biểu thức √((√3−5)^2) cũng được tính đúng; đề nghị ô trả lời từ chối đáp án còn dấu mũ hoặc căn lồng căn.",
+        "H6: khác C1-02 (biểu thức trong ngoặc dương), C1-03/04/06/07 (có biến), C1-05 (tổng hai căn).",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C1-02",
+      "vi_tri": "KC:C1",
+      "dang": "can-binh-phuong-so-duong-co-dau-tru",
+      "nguon": {
+        "de": "THCS Thành Công (Hà Nội), Khảo sát tháng 11 (30/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "1.2 Tính giá trị biểu thức (0,5 điểm) A = 1/(√2 − 1) + (2√2 + 2)/(√2 + 1) − √((1 − √2)²)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ dạng √((…)²) như số hạng cuối của đề Thành Công, nhưng đổi biểu thức trong ngoặc thành 2√3 − 3 (DƯƠNG dù có dấu trừ) để bắt lỗi đổi dấu máy móc (\"thấy dấu trừ là đổi\"), lỗi mà câu gốc (1 − √2 < 0) không bắt được.",
+      "de_bai": "Tính giá trị của biểu thức √((2√3 − 3)²).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "ans",
+          "dap_an": "2√3 − 3",
+          "chap_nhan": ["2√3-3", "-3+2√3"],
+          "loi_giai": [
+            "√((2√3 − 3)²) = |2√3 − 3|.",
+            "2√3 = √12 > √9 = 3 nên 2√3 − 3 > 0.",
+            "Do đó |2√3 − 3| = 2√3 − 3."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3 − 2√3",
+              "ma": "DOIDAU",
+              "lo_hong": "Đổi dấu khi không cần: thấy hiệu là đổi dấu, không so sánh 2√3 với 3 (2√3 = √12 > 3)."
+            },
+            {
+              "dap_an": "21 − 12√3",
+              "ma": "SQ",
+              "lo_hong": "Khai triển (2√3 − 3)² = 21 − 12√3 rồi dừng, không khai căn."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: chặn kiểu học thuộc \"√((a − b)²) = b − a\": ở đây biểu thức trong ngoặc dương.",
+        "H6: cặp với C1-01 (trong ngoặc âm): sai C1-01 thì hỏi lại C1-02 và ngược lại cho biết em xét dấu thật hay đoán.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C1-03",
+      "vi_tri": "KC:C1",
+      "dang": "binh-phuong-an-co-bien",
+      "nguon": {
+        "de": "THCS Ngọc Hà (Hà Nội), Khảo sát tháng 11 (30/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+        "nguyen_van": "Bài 1 (1,5 điểm). Rút gọn các biểu thức sau: … b) 1/(2 − √3) − 2/(2 + √3) + √(7 − 4√3).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ kiểu \"bình phương ẩn dưới căn\" của √(7 − 4√3) (cũng có ở Tây Hồ, Ngô Sĩ Liên √(6 − 2√5)) nhưng thay √3 bằng √x và cho điều kiện 0 ≤ x < 4, để máy tính không ra thẳng đáp số và em phải tự xét dấu 2 − √x.",
+      "de_bai": "Rút gọn biểu thức √(x − 4√x + 4) với 0 ≤ x < 4.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "2 − √x",
+          "chap_nhan": ["2-√x", "-√x+2"],
+          "loi_giai": [
+            "x − 4√x + 4 = (√x − 2)².",
+            "√((√x − 2)²) = |√x − 2|.",
+            "0 ≤ x < 4 nên √x < 2, do đó |√x − 2| = 2 − √x."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "√x − 2",
+              "ma": "ABS",
+              "lo_hong": "Nhận ra (√x − 2)² nhưng bỏ căn giữ dấu: quên |A|, không xét √x < 2."
+            },
+            {
+              "dap_an": "√x + 2",
+              "ma": "HDT",
+              "lo_hong": "Nhận nhầm x − 4√x + 4 = (√x + 2)² (sai dấu hằng đẳng thức)."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H3: mã ABS chỉ gán khi em gõ đúng √x − 2, tức là đã nhận ra bình phương.",
+        "H6: khác C1-06 (tam thức theo x) vì biểu thức trong căn là bình phương của √x − 2.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C1-04",
+      "vi_tri": "KC:C1",
+      "dang": "binh-phuong-ro-co-bien-dang-duong",
+      "nguon": {
+        "de": "THCS Ngô Sĩ Liên (Hà Nội), Khảo sát (16/11/2026), Đề 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu II.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "Câu II (1,0 điểm) … 2) Giải phương trình sau: √((4 − x)²) − 6 = 0",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "PT chứa căn đã bỏ khỏi chẩn đoán; giữ biểu thức √((4 − x)²) − 6 của đề và cho x > 4 để đo |A| khi A \"trông như dương\" (4 − x) mà thật ra âm.",
+      "de_bai": "Rút gọn biểu thức √((4 − x)²) − 6 với x > 4.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "x − 10",
+          "chap_nhan": ["x-10", "-10+x"],
+          "loi_giai": [
+            "√((4 − x)²) = |4 − x|.",
+            "x > 4 nên 4 − x < 0, |4 − x| = x − 4.",
+            "Kết quả: x − 4 − 6 = x − 10."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-x - 2",
+              "ma": "ABS",
+              "lo_hong": "Bỏ căn giữ dấu: √((4 − x)²) = 4 − x dù x > 4, được −x − 2."
+            },
+            {
+              "dap_an": "x - 2",
+              "ma": "DAU",
+              "lo_hong": "Đổi dấu sai: viết |4 − x| = x + 4 (bỏ dấu trừ thay vì đổi dấu cả biểu thức)."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không nhắc giá trị tuyệt đối; điều kiện x > 4 viết như đề thật.",
+        "H6: khác C1-06 (x < 3, bình phương ẩn) và C1-07 (hệ số dưới căn).",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C1-05",
+      "vi_tri": "KC:C1",
+      "dang": "tong-hai-can-binh-phuong",
+      "nguon": {
+        "de": "Hệ thống giáo dục Newton – Pascal (Hà Nội), KSCL giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.c",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Bài I. (2,0 điểm) Thực hiện phép tính: … c) √((√3 + 2)²) + √((√3 − 4)²)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên.",
+      "de_bai": "Thực hiện phép tính: √((√3 + 2)²) + √((√3 − 4)²).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "ans",
+          "dap_an": "6",
+          "chap_nhan": [],
+          "loi_giai": [
+            "√((√3 + 2)²) = |√3 + 2| = √3 + 2.",
+            "√((√3 − 4)²) = |√3 − 4| = 4 − √3 (vì √3 < 4).",
+            "Tổng: √3 + 2 + 4 − √3 = 6."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2√3 − 2",
+              "ma": "ABS",
+              "lo_hong": "Bỏ căn ở số hạng thứ hai mà giữ dấu: √((√3 − 4)²) = √3 − 4, quên |A|."
+            },
+            {
+              "dap_an": "26 − 4√3",
+              "ma": "SQ",
+              "lo_hong": "Khai triển hai bình phương (7 + 4√3) + (19 − 8√3) rồi dừng, không khai căn."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: một số hạng dương, một số hạng âm; giữ nguyên dấu cả hai hay đổi dấu cả hai đều sai.",
+        "H5: phép tính ngắn, không cần máy tính.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C1-06",
+      "vi_tri": "KC:C1",
+      "dang": "rut-gon-co-bien-hang-dang-thuc",
+      "nguon": {
+        "de": "TH&THCS Đông Ngạc (Hà Nội), Khảo sát lớp 9 lần 2 (28/11/2026), 120 phút",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.2b",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Bài I: (2,0 điểm) … 2) Giải các phương trình sau: … b) 13 + 2√(x² − 6x + 9) = 25.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Phương trình chứa căn đã bỏ khỏi bài chẩn đoán (chị chốt 14/12). Giữ biểu thức √(x² − 6x + 9) (cũng có ở Trưng Vương Bài I.2a: 11 − 2√(x² − 6x + 9) = 7) và gắn điều kiện dấu kiểu Quang Tân Bài I.1b \"(x < 2)\" để đo √(A²) = |A| khi A có biến.",
+      "de_bai": "Rút gọn biểu thức P = √(x² − 6x + 9) − x với x < 3.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "P =",
+          "kieu": "expr",
+          "dap_an": "3 − 2x",
+          "chap_nhan": ["3-2x", "-2x+3"],
+          "loi_giai": [
+            "x² − 6x + 9 = (x − 3)².",
+            "√((x − 3)²) = |x − 3| = 3 − x vì x < 3.",
+            "P = 3 − x − x = 3 − 2x."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-3",
+              "ma": "ABS",
+              "lo_hong": "Bỏ căn giữ dấu: √((x − 3)²) = x − 3 (âm khi x < 3), nên P = −3."
+            },
+            {
+              "dap_an": "-2x - 3",
+              "ma": "DAU",
+              "lo_hong": "Biết phải đổi dấu nhưng đổi không hết: −(x − 3) viết thành −x − 3."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề cho x < 3 (như đề Quang Tân), em phải tự suy ra x − 3 < 0.",
+        "Chấm expr: hàm đúng là 3 − 2x trên mọi điểm thử; em gõ lại nguyên √(x²−6x+9) − x sẽ lệch ở các điểm thử x > 3 nên không được tính đúng (tốt).",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C1-07",
+      "vi_tri": "KC:C1",
+      "dang": "rut-gon-co-bien-he-so",
+      "nguon": {
+        "de": "THCS Quang Tân (Hà Nội), Khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Bài I. (2,5 điểm) 1) Thu gọn các biểu thức sau: … b) B = √(18(x − 2)²)/√2, (x < 2)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ kiểu \"rút gọn căn của bình phương có biến kèm điều kiện dấu\", bỏ phép chia cho √2 (mảnh C8, câu gốc đã dùng ở C8-07) và đổi sang A = 2x với x < 0, thêm −3x để lỗi |A| và lỗi quên khai căn hệ số ra hai đáp số khác nhau.",
+      "de_bai": "Rút gọn biểu thức Q = √(4x²) − 3x với x < 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Q =",
+          "kieu": "expr",
+          "dap_an": "-5x",
+          "chap_nhan": ["−5x", "-5*x"],
+          "loi_giai": ["√(4x²) = √((2x)²) = |2x|.", "x < 0 nên |2x| = −2x.", "Q = −2x − 3x = −5x."],
+          "dap_an_sai": [
+            {
+              "dap_an": "-x",
+              "ma": "ABS",
+              "lo_hong": "Bỏ căn giữ dấu: √(4x²) = 2x dù x < 0, nên Q = 2x − 3x = −x."
+            },
+            {
+              "dap_an": "x",
+              "ma": "SQ",
+              "lo_hong": "Bỏ căn mà quên khai căn hệ số: √(4x²) = 4x, nên Q = 4x − 3x = x."
+            }
+          ],
+          "manh": "C1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không nhắc \"giá trị tuyệt đối\"; điều kiện x < 0 viết như đề thật.",
+        "H6: khác C1-06 (bình phương ẩn dưới dạng tam thức) và C8-07 (có phép chia hai căn).",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C2D-01",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-so-chia-khac-0",
+      "nguon": {
+        "de": "Hệ thống giáo dục Newton – Pascal (Hà Nội), KSCL giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "2) Tìm điều kiện xác định của biểu thức A = (1/(√x − 2) − 1/(x − 2√x)) : (√x − 1)²/(√x + 2)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Câu gốc gộp ba loại điều kiện (√x ở mẫu ẩn trong x − 2√x, mẫu khác 0, số chia khác 0) và viết phép chia trên một dòng nên khó đọc thứ tự. Giữ đúng một loại chính của câu gốc: SỐ CHIA KHÁC 0. Viết rõ bằng ngoặc vuông: [phân thức] : [phân thức]; hai mẫu còn lại là dạng cơ bản √x − a, √x + a.",
+      "de_bai": "Tìm điều kiện xác định của biểu thức A = [(√x + 1)/(√x − 2)] : [(√x − 3)/(√x + 2)].",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện xác định",
+          "kieu": "ans",
+          "dap_an": "x ≥ 0; x ≠ 4; x ≠ 9",
+          "chap_nhan": ["x>=0; x≠4; x≠9", "x ≥ 0, x ≠ 4, x ≠ 9", "x ≥ 0; x ≠ 9; x ≠ 4"],
+          "loi_giai": [
+            "√x có nghĩa: x ≥ 0; khi đó √x + 2 > 0.",
+            "Mẫu √x − 2 ≠ 0 ⇔ x ≠ 4.",
+            "Số chia (√x − 3)/(√x + 2) ≠ 0 ⇔ √x − 3 ≠ 0 ⇔ x ≠ 9.",
+            "Vậy x ≥ 0; x ≠ 4; x ≠ 9."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 0; x ≠ 4",
+              "ma": "NODIV",
+              "lo_hong": "Chỉ xét các mẫu, quên điều kiện số chia khác 0: (√x − 3)/(√x + 2) ≠ 0 ⇔ x ≠ 9."
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 2; x ≠ 3",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x ≠ 2, √x ≠ 3 ghi x ≠ 2, x ≠ 3: quên bình phương."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không nhắc điều kiện nào.",
+        "H1: viết bằng ngoặc vuông để thứ tự phép tính rõ (cả hai vế của dấu \":\" là phân thức).",
+        "H3: loại điều kiện chính là số chia khác 0 (mã NODIV); bộ tự suy mã của ans.js sẽ ghi NODEN nên PHẢI truyền dap_an_sai khi chấm.",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x ≥ 0; x ≠ 4; x ≠ 9\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-02",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-can-o-mau-don",
+      "nguon": {
+        "de": "THCS Ngô Gia Tự (Hà Nội), Khảo sát (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Bài II. (2,0 điểm) Cho hai biểu thức A = (√x − 1)/√x và B = 2√x/(√x − 4) − (x + 12√x)/(x − 16) với x > 0; x ≠ 16",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy riêng biểu thức A và bỏ điều kiện đề cho. Chỉ một loại điều kiện: √x nằm ở mẫu nên x > 0 (không phải x ≥ 0).",
+      "de_bai": "Tìm điều kiện xác định của biểu thức A = (√x − 1)/√x.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện xác định",
+          "kieu": "ans",
+          "dap_an": "x > 0",
+          "chap_nhan": ["x>0", "0 < x", "x ≥ 0; x ≠ 0"],
+          "loi_giai": ["√x có nghĩa: x ≥ 0.", "√x ở mẫu nên √x ≠ 0 ⇔ x ≠ 0.", "Vậy x > 0."],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 0",
+              "ma": "STRICT",
+              "lo_hong": "√x nằm ở mẫu thì phải khác 0: x > 0, không phải x ≥ 0."
+            },
+            {
+              "dap_an": "x ≠ 0",
+              "ma": "NOROOT",
+              "lo_hong": "Chỉ nhớ mẫu khác 0, quên điều kiện để √x có nghĩa (x ≥ 0)."
+            },
+            {
+              "dap_an": "x ≥ 1",
+              "ma": "TU",
+              "lo_hong": "Đặt thêm điều kiện cho tử (√x − 1 ≥ 0): tử không cần điều kiện gì."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không nhắc x ≥ 0 hay x > 0.",
+        "H6: loại điều kiện duy nhất là √x ở mẫu; khác C2D-07 (√x ẩn trong x + 2√x).",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x > 0\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-03",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-mau-can-tru-so-binh-phuong",
+      "nguon": {
+        "de": "THCS Giảng Võ (Hà Nội), Khảo sát chất lượng tháng 11 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "Bài II (2,0 điểm) Cho biểu thức A = 6/(√x + 3) và B = 5/(√x + 3) − √x/(√x − 3) + (2x − 8√x + 24)/(x − 9) với x ≥ 0, x ≠ 9.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc cho sẵn điều kiện; ở đây bỏ điều kiện và dùng một mẫu √x − 5 để đo đúng lỗi chị nêu: quên x ≥ 0, ra x ≠ 5 thay vì x ≠ 25.",
+      "de_bai": "Tìm điều kiện xác định của biểu thức A = (√x + 2)/(√x − 5).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện xác định",
+          "kieu": "ans",
+          "dap_an": "x ≥ 0; x ≠ 25",
+          "chap_nhan": ["x>=0; x≠25", "x ≥ 0, x ≠ 25", "x≥0 và x≠25"],
+          "loi_giai": ["√x có nghĩa: x ≥ 0.", "√x − 5 ≠ 0 ⇔ √x ≠ 5 ⇔ x ≠ 25.", "Vậy x ≥ 0; x ≠ 25."],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≠ 25",
+              "ma": "NOROOT",
+              "lo_hong": "Nhớ mẫu khác 0 nhưng quên điều kiện để √x có nghĩa (x ≥ 0)."
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 5",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x ≠ 5 ghi x ≠ 5: quên bình phương."
+            },
+            {
+              "dap_an": "x ≥ 0",
+              "ma": "NODEN",
+              "lo_hong": "Quên điều kiện mẫu khác 0."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đây là câu cơ bản nhất, đúng ví dụ chị nêu; không có chữ \"ngoài x ≥ 0\".",
+        "H1: em gõ \"25\" (chỉ số bị loại) thì bộ chấm hiểu là x ≠ 25 và báo thiếu x ≥ 0 (NOROOT), đúng lỗi.",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x ≥ 0; x ≠ 25\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-04",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-mau-x-tru-binh-phuong",
+      "nguon": {
+        "de": "THCS Trưng Vương (Hà Nội), Khảo sát tháng 12 (03/12/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+        "nguyen_van": "Bài II. (2,0 điểm) Cho hai biểu thức A = (√x − 2)/(√x + 1) và B = 2/(√x − 2) + 1/(√x + 2) − (√x + 6)/(4 − x) với x ≥ 0, x ≠ 4.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy hai số hạng của B có mẫu √x + 2 (luôn dương) và 4 − x; bỏ điều kiện đề cho. Đo lỗi: từ 4 − x = (2 − √x)(2 + √x) ghi x ≠ 2, và quên x ≥ 0 khi không có mẫu chứa √x − a.",
+      "de_bai": "Tìm điều kiện xác định của biểu thức A = 1/(√x + 2) + (√x + 6)/(4 − x).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện xác định",
+          "kieu": "ans",
+          "dap_an": "x ≥ 0; x ≠ 4",
+          "chap_nhan": ["x>=0; x≠4", "x ≥ 0, x ≠ 4"],
+          "loi_giai": ["√x có nghĩa: x ≥ 0; khi đó √x + 2 > 0.", "4 − x ≠ 0 ⇔ x ≠ 4.", "Vậy x ≥ 0; x ≠ 4."],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≠ 4",
+              "ma": "NOROOT",
+              "lo_hong": "Chỉ xét mẫu 4 − x, quên điều kiện để √x có nghĩa."
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 2",
+              "ma": "NOSQ",
+              "lo_hong": "Phân tích 4 − x = (2 − √x)(2 + √x) rồi từ √x ≠ 2 ghi x ≠ 2: quên bình phương."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không nhắc điều kiện.",
+        "H6: mẫu dạng a² − x (không phải √x − a) và có mẫu luôn dương.",
+        "H1: em ghi thừa x ≠ −2 (từ √x + 2 ≠ 0) thì tập vẫn đúng nhưng bộ chấm condErrs sẽ báo POS; đề nghị bộ chấm bỏ qua điều kiện ≠ số âm khi đã có x ≥ 0.",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x ≥ 0; x ≠ 4\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-05",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-can-bieu-thuc-bac-nhat",
+      "nguon": {
+        "de": "THCS Ngô Sĩ Liên (Hà Nội), Khảo sát (16/11/2026), Đề 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu I.2a",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "2) Tìm điều kiện của x để các biểu thức sau có nghĩa: a) √(3x − 12)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên ý a.",
+      "de_bai": "Tìm điều kiện của x để biểu thức √(3x − 12) có nghĩa.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện",
+          "kieu": "ans",
+          "dap_an": "x ≥ 4",
+          "chap_nhan": ["x>=4", "4 ≤ x"],
+          "loi_giai": ["√(3x − 12) có nghĩa ⇔ 3x − 12 ≥ 0.", "⇔ 3x ≥ 12 ⇔ x ≥ 4."],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 12",
+              "ma": "CHIA",
+              "lo_hong": "Chuyển vế được 3x ≥ 12 rồi quên chia cho 3."
+            },
+            {
+              "dap_an": "x > 4",
+              "ma": "STRICT",
+              "lo_hong": "Dùng dấu > : căn không nằm ở mẫu nên biểu thức dưới căn được bằng 0."
+            },
+            {
+              "dap_an": "x ≤ 4",
+              "ma": "CHIEU",
+              "lo_hong": "Viết sai chiều bất đẳng thức (3x − 12 ≤ 0 hoặc đổi chiều khi chia số dương)."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số là một bất đẳng thức, không lộ dấu ≥ hay >.",
+        "H6: căn của biểu thức bậc nhất, khác hẳn các câu √x ở mẫu.",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x ≥ 4\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-06",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-can-o-mau-bieu-thuc-bac-nhat",
+      "nguon": {
+        "de": "THCS Ngô Sĩ Liên (Hà Nội), Khảo sát (16/11/2026), Đề 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu I.2b",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "2) Tìm điều kiện của x để các biểu thức sau có nghĩa: … b) 1/√(7 − 2x)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên ý b.",
+      "de_bai": "Tìm điều kiện của x để biểu thức 1/√(7 − 2x) có nghĩa.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện",
+          "kieu": "ans",
+          "dap_an": "x < 7/2",
+          "chap_nhan": ["x<3,5", "x < 3.5", "7/2 > x"],
+          "loi_giai": ["Căn ở mẫu nên 7 − 2x > 0.", "⇔ −2x > −7 ⇔ x < 7/2 (chia cho −2, đổi chiều)."],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≤ 7/2",
+              "ma": "STRICT",
+              "lo_hong": "Dùng ≥ 0 như căn thông thường, quên căn nằm ở mẫu phải khác 0."
+            },
+            {
+              "dap_an": "x > 7/2",
+              "ma": "CHIEU",
+              "lo_hong": "Chia hai vế cho −2 mà không đổi chiều bất đẳng thức."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H1: chấp nhận cả 7/2 và 3,5.",
+        "H2: không nhắc \"mẫu khác 0\".",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x < 7/2\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-07",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-mau-x-cong-2canx",
+      "nguon": {
+        "de": "THCS Nguyễn Trường Tộ (Hà Nội), Khảo sát (26/11/2026), 120 phút",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+        "nguyen_van": "Bài II (1,5 điểm). 1) Cho hai biểu thức: A = 5√x/(x − 4) và B = (x + 3√x − 4)/(x + 2√x) − 3/(√x + 2) với x > 0, x ≠ 4",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Ghép A với một số hạng của B có mẫu x + 2√x; bỏ điều kiện đề cho. Đo lỗi không thấy x + 2√x = √x(√x + 2) bằng 0 tại x = 0.",
+      "de_bai": "Tìm điều kiện xác định của biểu thức A = 5√x/(x − 4) + 3/(x + 2√x).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện xác định",
+          "kieu": "ans",
+          "dap_an": "x > 0; x ≠ 4",
+          "chap_nhan": ["x>0; x≠4", "x > 0, x ≠ 4"],
+          "loi_giai": [
+            "√x có nghĩa: x ≥ 0.",
+            "x − 4 ≠ 0 ⇔ x ≠ 4.",
+            "x + 2√x = √x(√x + 2) ≠ 0 ⇔ √x ≠ 0 ⇔ x ≠ 0.",
+            "Vậy x > 0; x ≠ 4."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 0; x ≠ 4",
+              "ma": "STRICT",
+              "lo_hong": "Không phân tích x + 2√x = √x(√x + 2), bỏ sót mẫu bằng 0 tại x = 0."
+            },
+            {
+              "dap_an": "x > 0",
+              "ma": "NODEN",
+              "lo_hong": "Quên điều kiện mẫu x − 4 ≠ 0."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: dạng \"√x ẩn trong mẫu\" khó thấy hơn C2D-02; không nhắc điều kiện.",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x > 0; x ≠ 4\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C2D-08",
+      "vi_tri": "KC:C2D",
+      "dang": "dkxd-mau-he-so-can",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. 22 đề HN đã đọc đều dùng mẫu √x − a (a nguyên). Câu này giữ lại để đo lỗi chia hệ số khi giải k√x = m (mã K của bộ câu C2 cũ, chị chưa phản đối); nếu chị muốn chỉ dùng dạng đề thật thì bỏ câu này, vị trí vẫn còn 7 câu.",
+      "de_bai": "Tìm điều kiện xác định của biểu thức A = √x/(2√x − 3).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điều kiện xác định",
+          "kieu": "ans",
+          "dap_an": "x ≥ 0; x ≠ 9/4",
+          "chap_nhan": ["x>=0; x≠9/4", "x ≥ 0; x ≠ 2,25", "x ≥ 0, x ≠ 9/4"],
+          "loi_giai": ["√x có nghĩa: x ≥ 0.", "2√x − 3 ≠ 0 ⇔ √x ≠ 3/2 ⇔ x ≠ 9/4.", "Vậy x ≥ 0; x ≠ 9/4."],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 0; x ≠ 3/2",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x ≠ 3/2 ghi x ≠ 3/2: quên bình phương."
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 9/2",
+              "ma": "K",
+              "lo_hong": "Bình phương 3 nhưng quên bình phương hệ số 2 (2√x = 3 ⇒ 2x = 9)."
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 9",
+              "ma": "K",
+              "lo_hong": "Bỏ qua hệ số 2: từ 2√x = 3 ghi √x = 3, x = 9."
+            }
+          ],
+          "manh": "C2"
+        }
+      ],
+      "kieu_hong": [
+        "H6: duy nhất câu có hệ số trước √x ở mẫu, đáp số là phân số.",
+        "MÁY TÍNH: không giải hộ. Đáp án là một danh sách điều kiện, máy không đưa ra được."
+      ],
+      "phut": 1,
+      "kiem_tra": "Dò x từ −10 đến 40 (bước 0,25, thêm 9/4, 16, 25) bằng python: tập x làm biểu thức xác định trùng đúng điều kiện \"x ≥ 0; x ≠ 9/4\"; mỗi đáp án sai cho tập khác. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C3-01",
+      "vi_tri": "KC:C3",
+      "dang": "rut-gon-tong-co-bien",
+      "nguon": {
+        "de": "THCS Giảng Võ (Hà Nội), Khảo sát chất lượng tháng 11 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "Bài I (1,5 điểm) Rút gọn các biểu thức: 1) A = √12 + 2√27 − 3√48.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ nguyên các số 12, 27, 48 và hệ số của đề, thêm biến x dưới mỗi căn để máy tính không rút gọn hộ (fx-580VN X ra thẳng −4√3 cho câu gốc).",
+      "de_bai": "Rút gọn biểu thức A = √(12x) + 2√(27x) − 3√(48x) với x ≥ 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "A =",
+          "kieu": "expr",
+          "dap_an": "-4√(3x)",
+          "chap_nhan": ["−4√(3x)", "-4√3√x", "-4√3*√x"],
+          "loi_giai": [
+            "√(12x) = 2√(3x); 2√(27x) = 2·3√(3x) = 6√(3x); 3√(48x) = 3·4√(3x) = 12√(3x).",
+            "A = (2 + 6 − 12)√(3x) = −4√(3x)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-26√(3x)",
+              "ma": "NOSQ",
+              "lo_hong": "Đưa thừa số ra ngoài mà không khai căn: √(12x) = 4√(3x), √(27x) = 9√(3x), √(48x) = 16√(3x)."
+            },
+            {
+              "dap_an": "√(3x)",
+              "ma": "COEF",
+              "lo_hong": "Đưa ra ngoài đúng nhưng quên nhân với hệ số có sẵn 2 và 3 (2 + 3 − 4 = 1)."
+            }
+          ],
+          "manh": "C3"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không cho dạng kết quả; em gõ biểu thức, chấm bằng thay số.",
+        "H6: hệ số nguyên; C3-05 có hệ số phân số/thập phân.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C3-02",
+      "vi_tri": "KC:C3",
+      "dang": "dua-ra-ngoai-het-thua-so",
+      "nguon": {
+        "de": "Hệ thống giáo dục Newton – Pascal (Hà Nội), KSCL giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.b",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Bài I. (2,0 điểm) Thực hiện phép tính: … b) √200 − √288 + 3√8 − 2√450",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy riêng số hạng √288 (288 = 144·2 có nhiều ước chính phương: 4, 9, 16, 36, 144) để đo lỗi đưa ra chưa hết thừa số.",
+      "de_bai": "Viết √288 dưới dạng a√b, trong đó a, b là số tự nhiên và b nhỏ nhất có thể. Tìm a.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "a =",
+          "kieu": "int",
+          "dap_an": "12",
+          "chap_nhan": [],
+          "loi_giai": ["288 = 144 · 2.", "√288 = √144 · √2 = 12√2.", "a = 12."],
+          "dap_an_sai": [
+            {
+              "dap_an": "6",
+              "ma": "PART",
+              "lo_hong": "Đưa ra chưa hết: √288 = √(36 · 8) = 6√8, trong căn vẫn còn 4."
+            },
+            {
+              "dap_an": "4",
+              "ma": "PART",
+              "lo_hong": "Đưa ra chưa hết: √288 = √(16 · 18) = 4√18, trong căn vẫn còn 9."
+            },
+            {
+              "dap_an": "144",
+              "ma": "NOSQ",
+              "lo_hong": "Đưa 144 ra ngoài mà quên khai căn: √144 = 12."
+            }
+          ],
+          "manh": "C3"
+        }
+      ],
+      "kieu_hong": [
+        "H1: \"b nhỏ nhất có thể\" làm đáp số duy nhất.",
+        "H6: một số hạng, đo riêng việc tách số chính phương lớn nhất.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy. (fx-580VN X hiện √288 = 12√2.)"
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C3-03",
+      "vi_tri": "KC:C3",
+      "dang": "dua-vao-trong-thua-so-am",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Đề HN HK1 tự luận đã đọc không có ý riêng \"đưa thừa số vào trong dấu căn\"; kỹ năng này chỉ dùng ngầm khi so sánh hoặc rút gọn. Giữ một câu vì mảnh C3 trong PHAM-VI gồm cả \"vào trong\" và lỗi −2√3 = √12 là lỗi hay gặp được ghi ở đó. Chị có thể bỏ nếu chỉ muốn dạng đề thật.",
+      "de_bai": "Khẳng định nào sau đây đúng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Chọn một",
+          "kieu": "choice",
+          "dap_an": "−2√3 = −√12",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Đưa thừa số dương 2 vào trong căn, giữ dấu trừ ở ngoài: −2√3 = −(2√3) = −√(4·3) = −√12."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "−2√3 = √12",
+              "ma": "NEGIN",
+              "lo_hong": "Đưa cả dấu trừ vào trong rồi bình phương mất dấu: √12 > 0 còn −2√3 < 0."
+            },
+            {
+              "dap_an": "−2√3 = √(−12)",
+              "ma": "NEGIN2",
+              "lo_hong": "Đưa dấu trừ vào trong căn: √(−12) không xác định."
+            },
+            {
+              "dap_an": "−2√3 = −√6",
+              "ma": "NOSQ",
+              "lo_hong": "Đưa 2 vào trong mà không bình phương: 2√3 = √(4·3), không phải √(2·3)."
+            }
+          ],
+          "manh": "C3",
+          "phuong_an": ["−2√3 = √12", "−2√3 = −√12", "−2√3 = √(−12)", "−2√3 = −√6"]
+        }
+      ],
+      "kieu_hong": [
+        "H2: 4 phương án, mỗi phương án sai là một lỗi thật; chọn một lần.",
+        "H6: câu duy nhất đưa thừa số VÀO trong căn với thừa số âm (lỗi ghi trong PHAM-VI: −2√3 = √12).",
+        "MÁY TÍNH: bấm được nếu em tính giá trị từng vế (−2√3 và −√12 cùng ≈ −3,464); đo đúng khi em làm tay."
+      ],
+      "phut": 1,
+      "kiem_tra": "Kiểm tay: −2√3 = −√12 (cả hai ≈ −3,464); ba phương án còn lại sai (√12 > 0; √(−12) không xác định; √6 ≈ 2,449)."
+    },
+    {
+      "id": "C3-04",
+      "vi_tri": "KC:C3",
+      "dang": "dua-ra-ngoai-co-bien-am",
+      "nguon": {
+        "de": "THCS Quang Tân (Hà Nội), Khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Bài I. (2,5 điểm) 1) Thu gọn các biểu thức sau: … b) B = √(18(x − 2)²)/√2, (x < 2)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ \"đưa thừa số có biến ra ngoài kèm điều kiện dấu\", bỏ phép chia cho √2: √(18x²) với x < 0, đáp số còn √2 nên phải tách 18 = 9·2.",
+      "de_bai": "Đưa thừa số ra ngoài dấu căn: √(18x²) với x < 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "-3x√2",
+          "chap_nhan": ["−3x√2", "-3√2x", "-3*x*√2"],
+          "loi_giai": [
+            "18x² = 9x² · 2.",
+            "√(18x²) = √(9x²) · √2 = |3x|√2.",
+            "x < 0 nên |3x| = −3x; kết quả −3x√2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3x√2",
+              "ma": "ABS",
+              "lo_hong": "Đưa x ra ngoài giữ nguyên dấu dù x < 0: √(x²) = |x| = −x."
+            },
+            {
+              "dap_an": "-9x√2",
+              "ma": "NOSQ",
+              "lo_hong": "Đưa 9 ra ngoài mà quên khai căn: √9 = 3."
+            }
+          ],
+          "manh": "C3"
+        }
+      ],
+      "kieu_hong": [
+        "H3: lỗi ABS là lỗi |A| (mảnh C1) xuất hiện trong thao tác đưa ra ngoài; SGK coi là một phần của C3 (√(A²B) = |A|√B).",
+        "H1: chấp nhận −3x√2, −3√2x; chấm bằng thay số.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C3-05",
+      "vi_tri": "KC:C3",
+      "dang": "rut-gon-tong-he-so-phan-so-thap-phan",
+      "nguon": {
+        "de": "THCS Hoài Đức (Hà Nội), Khảo sát chất lượng lần 1, đề chính thức",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.1a",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-lan-1-nam-2026-2027-truong-thcs-hoai-duc-ha-noi.html",
+        "nguyen_van": "Bài II. (2,0 điểm): 1) Rút gọn mỗi biểu thức sau: a) A = √20 + (1/3)√45 − 0,75√80.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi hệ số 0,75 thành 0,25: câu gốc ra A = 0, mà đề hỏi \"dạng m√5\" thì em làm đúng ra 0 dễ tưởng mình sai (kiểm tra chéo phát hiện). Nay m = 2, ba lỗi vẫn ra ba số khác nhau.",
+      "de_bai": "Rút gọn biểu thức A = √20 + (1/3)√45 − 0,25√80. Kết quả có dạng m√5. Tìm m.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "m =",
+          "kieu": "ans",
+          "dap_an": "2",
+          "chap_nhan": [],
+          "loi_giai": [
+            "√20 = 2√5; (1/3)√45 = (1/3)·3√5 = √5; 0,25√80 = 0,25·4√5 = √5.",
+            "A = 2√5 + √5 − √5 = 2√5.",
+            "m = 2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-1",
+              "ma": "COEF",
+              "lo_hong": "Quên nhân với hệ số 0,25: 2 + 1 − 4."
+            },
+            {
+              "dap_an": "4",
+              "ma": "COEF",
+              "lo_hong": "Quên nhân với hệ số 1/3: 2 + 3 − 1."
+            },
+            {
+              "dap_an": "3",
+              "ma": "NOSQ",
+              "lo_hong": "Đưa thừa số ra ngoài mà không khai căn: √20 = 4√5, √45 = 9√5, √80 = 16√5 (4 + 3 − 4)."
+            }
+          ],
+          "manh": "C3"
+        }
+      ],
+      "kieu_hong": [
+        "H1: m ≠ 0 nên dạng m√5 không gây hoang mang.",
+        "H6: hệ số phân số và thập phân, khác C3-01.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C3-06",
+      "vi_tri": "KC:C3",
+      "dang": "dua-ra-ngoai-luy-thua-bien",
+      "nguon": {
+        "de": "THCS Quang Tân (Hà Nội), Khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1a",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Bài I. (2,5 điểm) 1) Thu gọn các biểu thức sau: a) A = √18 − 2√50 + 3√8",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ số 50 của đề, thêm x³ để đo việc tách cả phần số và phần biến thành bình phương (50x³ = 25x² · 2x); máy tính không giải hộ.",
+      "de_bai": "Đưa thừa số ra ngoài dấu căn: √(50x³) với x ≥ 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "5x√(2x)",
+          "chap_nhan": ["5x√2√x", "5x*√(2x)"],
+          "loi_giai": ["50x³ = 25x² · 2x.", "√(50x³) = √(25x²) · √(2x) = 5x√(2x) (x ≥ 0 nên |5x| = 5x)."],
+          "dap_an_sai": [
+            {
+              "dap_an": "25x√(2x)",
+              "ma": "NOSQ",
+              "lo_hong": "Đưa 25 ra ngoài mà quên khai căn: √25 = 5."
+            },
+            {
+              "dap_an": "5x√2",
+              "ma": "PARTX",
+              "lo_hong": "Đưa cả x³ ra ngoài thành x, bỏ mất thừa số x còn lại trong căn (x³ = x² · x)."
+            }
+          ],
+          "manh": "C3"
+        }
+      ],
+      "kieu_hong": [
+        "H6: duy nhất câu có lũy thừa bậc ba của biến; thay câu \"3√5 = √a\" (bấm máy ra ngay) của vòng 1.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C8-01",
+      "vi_tri": "KC:C8",
+      "dang": "chia-hai-can-co-he-so",
+      "nguon": {
+        "de": "THCS Ngô Gia Tự (Hà Nội), Khảo sát (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Bài I. (1,0 điểm) 1) Thực hiện phép tính sau: √45 − 3√20 + 5√15/√3",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Tách số hạng 5√15/√3 (hai số hạng đầu là mảnh C3).",
+      "de_bai": "Thực hiện phép tính: 5√15/√3.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "ans",
+          "dap_an": "5√5",
+          "chap_nhan": ["5*√5", "√125"],
+          "loi_giai": ["√15/√3 = √(15 : 3) = √5.", "5√15/√3 = 5√5."],
+          "dap_an_sai": [
+            {
+              "dap_an": "25",
+              "ma": "NOSQ",
+              "lo_hong": "Chia trong căn được 15 : 3 = 5 rồi bỏ luôn dấu căn."
+            },
+            {
+              "dap_an": "5√12",
+              "ma": "ADD",
+              "lo_hong": "Trừ thay vì chia các số trong căn: √15 : √3 = √(15 − 3)."
+            },
+            {
+              "dap_an": "15√5",
+              "ma": "MUL",
+              "lo_hong": "Nhân thay vì chia: √15 · √3 = √45 = 3√5."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (còn lại): chấm theo giá trị nên em gõ lại 5√15/√3 cũng đúng; đề nghị ô trả lời từ chối đáp án còn căn ở mẫu.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C8-02",
+      "vi_tri": "KC:C8",
+      "dang": "can-ca-phan-so-co-bien",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Đề HN đã đọc chỉ có thương hai căn (√27/√3, 5√15/√3, √(18(x−2)²)/√2), không có √ của cả một phân số. Câu này làm theo comment của chị (cần thêm căn của cả phân số).",
+      "de_bai": "Rút gọn biểu thức √(18x/50) với x ≥ 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "3√x/5",
+          "chap_nhan": ["(3/5)√x", "3/5√x", "0,6√x"],
+          "loi_giai": ["18x/50 = 9x/25.", "√(9x/25) = √(9x)/√25 = 3√x/5."],
+          "dap_an_sai": [
+            {
+              "dap_an": "9x/25",
+              "ma": "NOSQ",
+              "lo_hong": "Rút gọn trong căn được 9x/25 rồi quên khai căn."
+            },
+            {
+              "dap_an": "3√x/25",
+              "ma": "HALF",
+              "lo_hong": "Khai căn tử mà quên khai căn mẫu."
+            },
+            {
+              "dap_an": "3x/5",
+              "ma": "HALFX",
+              "lo_hong": "Khai căn phần số (9 → 3) nhưng quên khai căn phần biến x."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "Theo comment của chị: căn của cả phân số, phải rút gọn trong căn (18/50 = 9/25) rồi khai căn cả tử lẫn mẫu; khác thương hai căn ở C8-01.",
+        "Vòng 2: thay √(50/72) (bấm máy ra 5/6) bằng câu có biến.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C8-03",
+      "vi_tri": "KC:C8",
+      "dang": "tich-hai-can-co-bien",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Đề HN đã đọc không có ý riêng về tích hai căn; nhân hai căn là quy tắc gốc của mảnh C8 (SGK KNTT Bài 8) và hay dùng khi rút gọn Câu I. Giữ để có tích bên cạnh thương.",
+      "de_bai": "Rút gọn biểu thức √(2x) · √(8x) với x ≥ 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "4x",
+          "chap_nhan": ["4*x"],
+          "loi_giai": ["√(2x) · √(8x) = √(16x²).", "= 4|x| = 4x vì x ≥ 0."],
+          "dap_an_sai": [
+            {
+              "dap_an": "16x^2",
+              "ma": "NOSQ",
+              "lo_hong": "Nhân trong căn được 16x² rồi quên khai căn."
+            },
+            {
+              "dap_an": "4x^2",
+              "ma": "NOSQX",
+              "lo_hong": "Khai căn phần số (16 → 4) nhưng quên khai căn x²."
+            },
+            {
+              "dap_an": "√(10x)",
+              "ma": "ADD",
+              "lo_hong": "Cộng thay vì nhân các biểu thức dưới căn: √(2x + 8x)."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "H1: đáp án sai có x² gõ là x^2 (ô trả lời đọc dấu ^).",
+        "Vòng 2: thay √(0,09·64) (bấm máy ra 2,4) bằng câu có biến.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C8-04",
+      "vi_tri": "KC:C8",
+      "dang": "can-tich-thua-so-am",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Không có trong đề HN đã đọc; giữ vì lỗi \"áp dụng √(ab) = √a·√b khi a, b âm\" được ghi trong PHAM-VI cho mảnh C8. Có thể bỏ.",
+      "de_bai": "Tính √((−4) · (−25)).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "ans",
+          "dap_an": "10",
+          "chap_nhan": [],
+          "loi_giai": ["(−4) · (−25) = 100.", "√100 = 10."],
+          "dap_an_sai": [
+            {
+              "dap_an": "UNDEF",
+              "ma": "NEGSPLIT",
+              "lo_hong": "Tách √(ab) = √a · √b khi a, b âm: √(−4) không xác định nên kết luận \"không xác định\". Quy tắc chỉ dùng khi a, b ≥ 0."
+            },
+            {
+              "dap_an": "-10",
+              "ma": "NEG",
+              "lo_hong": "Đưa dấu trừ ra ngoài căn: √((−4)(−25)) = −√4 · √25."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "H1: em cần nút \"Không xác định\" (đã có ở mọi câu) để gõ được lỗi NEGSPLIT.",
+        "H6: duy nhất câu đo điều kiện a, b ≥ 0 của quy tắc khai căn một tích (lỗi ghi trong PHAM-VI).",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy. Tuy vậy bẫy là khái niệm: em tách √(−4)·√(−25) thì chọn \"Không xác định\" trước khi nghĩ đến bấm máy."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C8-05",
+      "vi_tri": "KC:C8",
+      "dang": "thuong-hai-can-co-bien",
+      "nguon": {
+        "de": "THCS Giảng Võ (Hà Nội), Khảo sát chất lượng tháng 11 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "Bài I (1,5 điểm) Rút gọn các biểu thức: … 2) B = √27/√3 + 2/(√3 + 1) − √((√3 − 5)²).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Từ số hạng √27/√3 của đề, thêm biến (√(27x³)/√(3x)) để máy không giải hộ và đo thêm việc chia phần biến.",
+      "de_bai": "Rút gọn biểu thức √(27x³)/√(3x) với x > 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "expr",
+          "dap_an": "3x",
+          "chap_nhan": ["3*x"],
+          "loi_giai": ["√(27x³)/√(3x) = √(27x³ : 3x) = √(9x²).", "= 3|x| = 3x vì x > 0."],
+          "dap_an_sai": [
+            {
+              "dap_an": "9x^2",
+              "ma": "NOSQ",
+              "lo_hong": "Chia trong căn được 9x² rồi quên khai căn."
+            },
+            {
+              "dap_an": "3x^2",
+              "ma": "NOSQX",
+              "lo_hong": "Khai căn phần số (9 → 3) nhưng quên khai căn x²."
+            },
+            {
+              "dap_an": "3√x",
+              "ma": "POW",
+              "lo_hong": "Chia lũy thừa sai: x³ : x = x (thay vì x²), được √(9x) = 3√x."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "H6: thương có biến không có điều kiện dấu; khác C8-07 (có |A|, x < 2).",
+        "Vòng 2: thay câu hỗn số √(1 9/16) (bấm máy ra 5/4).",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C8-06",
+      "vi_tri": "KC:C8",
+      "dang": "chia-tong-cho-can",
+      "nguon": {
+        "de": "Hệ thống giáo dục Newton – Pascal (Hà Nội), KSCL giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.a",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Bài I. (2,0 điểm) Thực hiện phép tính: a) (4√12 + 2√27 − 5√48) : √3",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên.",
+      "de_bai": "Thực hiện phép tính: (4√12 + 2√27 − 5√48) : √3.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Kết quả",
+          "kieu": "ans",
+          "dap_an": "-6",
+          "chap_nhan": ["−6"],
+          "loi_giai": [
+            "Chia từng số hạng: 4√(12 : 3) + 2√(27 : 3) − 5√(48 : 3) = 4√4 + 2√9 − 5√16.",
+            "= 8 + 6 − 20 = −6."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-46",
+              "ma": "NOSQ",
+              "lo_hong": "Chia trong căn rồi bỏ dấu căn: 4·4 + 2·9 − 5·16 = −46."
+            },
+            {
+              "dap_an": "-6√3",
+              "ma": "NODIV",
+              "lo_hong": "Rút gọn trong ngoặc được −6√3 rồi quên chia cho √3."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "H3: em có thể làm đường C3 (đưa ra ngoài trong ngoặc) rồi chia; lỗi C3 thì ra số khác hai đáp án sai trên và chỉ ghi X.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C8-07",
+      "vi_tri": "KC:C8",
+      "dang": "thuong-hai-can-co-bien",
+      "nguon": {
+        "de": "THCS Quang Tân (Hà Nội), Khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Bài I. (2,5 điểm) 1) Thu gọn các biểu thức sau: … b) B = √(18(x − 2)²)/√2, (x < 2)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên.",
+      "de_bai": "Rút gọn biểu thức B = √(18(x − 2)²)/√2 với x < 2.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "B =",
+          "kieu": "expr",
+          "dap_an": "6 − 3x",
+          "chap_nhan": ["6-3x", "3(2-x)", "-3x+6"],
+          "loi_giai": ["B = √(18(x − 2)²/2) = √(9(x − 2)²).", "= 3|x − 2| = 3(2 − x) vì x < 2.", "= 6 − 3x."],
+          "dap_an_sai": [
+            {
+              "dap_an": "18 - 9x",
+              "ma": "NOSQ",
+              "lo_hong": "Chia trong căn được 9(x − 2)² rồi quên khai căn 9: B = 9|x − 2|."
+            },
+            {
+              "dap_an": "3x - 6",
+              "ma": "ABS",
+              "lo_hong": "Lỗi |A| (mảnh C1): bỏ căn giữ dấu x − 2 dù x < 2. Ghi để không đổ lỗi sai mảnh."
+            }
+          ],
+          "manh": "C8"
+        }
+      ],
+      "kieu_hong": [
+        "H3: câu gốc đo cả C8 và C1. Mã ABS gắn mảnh C1, chỉ NOSQ gắn C8.",
+        "H6: khác C1-07 (không có phép chia).",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả. (Câu gốc Quang Tân.)"
+      ],
+      "phut": 1.5,
+      "kiem_tra": "So biểu thức gốc với đáp án tại các điểm thoả điều kiện (python): khớp; mỗi đáp án sai lệch. parseExpr của expr.js đọc được đáp án, các cách gõ trong chap_nhan cho cùng hàm trên 12 điểm thử PTS, đáp án sai thì khác."
+    },
+    {
+      "id": "C4-01",
+      "vi_tri": "KC:C4",
+      "dang": "truc-can-mau-hieu-hai-can",
+      "nguon": {
+        "de": "THCS Hoài Đức (Hà Nội), Khảo sát chất lượng lần 1, đề chính thức",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-lan-1-nam-2026-2027-truong-thcs-hoai-duc-ha-noi.html",
+        "nguyen_van": "b) B = ((√6 + √2)/(1 + √3) + 3/(√5 − √2)).(√5 − √8).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Tách số hạng 3/(√5 − √2) và đổi thành 6/(√7 − √3): câu gốc ra √5 + √2 (m = 1, dễ đoán); ở đây m = 3/2.",
+      "de_bai": "Trục căn thức ở mẫu của 6/(√7 − √3). Sau khi rút gọn, kết quả có dạng m(√a + √b) hoặc m(√a − √b), trong đó a, b là hai số dưới dấu căn ở mẫu, a > b. Tìm m.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "m =",
+          "kieu": "ans",
+          "dap_an": "3/2",
+          "chap_nhan": ["1,5", "1.5"],
+          "loi_giai": [
+            "Nhân cả tử và mẫu với √7 + √3.",
+            "Mẫu: (√7)² − (√3)² = 7 − 3 = 4.",
+            "6(√7 + √3)/4 = (3/2)(√7 + √3), m = 3/2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3/5",
+              "ma": "CONJ",
+              "lo_hong": "Mẫu sau khi nhân liên hợp tính thành 7 + 3 = 10 thay vì 7 − 3."
+            },
+            {
+              "dap_an": "6",
+              "ma": "NODEN",
+              "lo_hong": "Nhân liên hợp ở tử nhưng bỏ mất mẫu (quên chia cho 7 − 3)."
+            },
+            {
+              "dap_an": "-3/2",
+              "ma": "SIGNDEN",
+              "lo_hong": "Viết mẫu (√3)² − (√7)² = 3 − 7: đảo thứ tự hiệu."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề nói \"m(√a + √b) hoặc m(√a − √b)\", không lộ biểu thức liên hợp; a > b và a, b là số dưới căn ở mẫu nên m duy nhất.",
+        "H6: câu duy nhất \"mẫu hiệu hai căn, tử là số\" ở dạng hỏi m.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy. (Chia giá trị cho √7 + √3 là ra m.)"
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C4-02",
+      "vi_tri": "KC:C4",
+      "dang": "truc-can-mau-co-he-so",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Đề HN đã đọc không có mẫu dạng p√a − √b. Giữ để đo lỗi bình phương thiếu hệ số (3√2)² = 6, lỗi riêng của trục căn mà các câu khác không đo.",
+      "de_bai": "Trục căn thức ở mẫu của 30/(3√2 − √3). Sau khi rút gọn, kết quả có dạng x√2 + y√3 với x, y là số hữu tỉ. Tìm x.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "x =",
+          "kieu": "ans",
+          "dap_an": "6",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Nhân cả tử và mẫu với 3√2 + √3.",
+            "Mẫu: (3√2)² − (√3)² = 18 − 3 = 15.",
+            "30(3√2 + √3)/15 = 6√2 + 2√3, x = 6."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "30",
+              "ma": "HESO",
+              "lo_hong": "Bình phương 3√2 thành 3·2 = 6 (quên bình phương hệ số): mẫu 6 − 3 = 3, x = 90/3."
+            },
+            {
+              "dap_an": "90",
+              "ma": "NODEN",
+              "lo_hong": "Quên chia cho mẫu: 30(3√2 + √3) = 90√2 + 30√3."
+            },
+            {
+              "dap_an": "30/7",
+              "ma": "CONJ",
+              "lo_hong": "Mẫu tính thành 18 + 3 = 21."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H1: √2, √3 độc lập nên x duy nhất; y có thể âm nên dạng x√2 + y√3 không lộ dấu liên hợp.",
+        "Số liệu chọn để ba lỗi ra ba số khác nhau.",
+        "MÁY TÍNH: không giải hộ. Kết quả 6√2 + 2√3 có hai căn khác nhau nên máy chỉ hiện số thập phân ≈ 11,95; không tách được x nếu không tự trục căn."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C4-03",
+      "vi_tri": "KC:C4",
+      "dang": "truc-can-tu-chua-can",
+      "nguon": {
+        "de": "THCS Thành Công (Hà Nội), Khảo sát tháng 11 (30/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "1.2 Tính giá trị biểu thức (0,5 điểm) A = 1/(√2 − 1) + (2√2 + 2)/(√2 + 1) − √((1 − √2)²)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Mẫu \"căn − số\" như 1/(√2 − 1) của đề nhưng tử chứa căn, nên sau khi trục phải nhân phân phối √5(√5 + 2) rồi mới đọc được hệ số; bắt lỗi quên bình phương số 2 ở mẫu.",
+      "de_bai": "Trục căn thức ở mẫu của √5/(√5 − 2). Sau khi rút gọn, kết quả có dạng x + y√5 với x, y là số hữu tỉ. Tìm x.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "x =",
+          "kieu": "ans",
+          "dap_an": "5",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Nhân cả tử và mẫu với √5 + 2.",
+            "Mẫu: (√5)² − 2² = 5 − 4 = 1.",
+            "Tử: √5(√5 + 2) = 5 + 2√5. Kết quả 5 + 2√5, x = 5."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5/3",
+              "ma": "NOSQ",
+              "lo_hong": "Quên bình phương số 2: mẫu tính thành 5 − 2 = 3."
+            },
+            {
+              "dap_an": "5/9",
+              "ma": "CONJ",
+              "lo_hong": "Mẫu tính thành 5 + 4 = 9."
+            },
+            {
+              "dap_an": "-5",
+              "ma": "SIGNDEN",
+              "lo_hong": "Viết mẫu 2² − (√5)² = −1: đảo thứ tự hiệu."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H6: duy nhất câu tử chứa căn (phải nhân phân phối sau khi trục).",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy. (Máy hiện đúng 5 + 2√5.)"
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    },
+    {
+      "id": "C4-04",
+      "vi_tri": "KC:C4",
+      "dang": "truc-can-mau-tong-co-bien",
+      "nguon": {
+        "de": "THCS Giảng Võ (Hà Nội), Khảo sát chất lượng tháng 11 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "Bài I (1,5 điểm) Rút gọn các biểu thức: … 2) B = √27/√3 + 2/(√3 + 1) − √((√3 − 5)²).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Từ số hạng 2/(√3 + 1) (mẫu là tổng), thay √3 bằng √x để máy không giải hộ. Vì chấm bằng giá trị nên không cho gõ cả phân thức (gõ lại đề cũng \"đúng\"), mà hỏi mẫu sau khi trục.",
+      "de_bai": "Trục căn thức ở mẫu của 3/(√x + 2) với x ≥ 0, x ≠ 4. Phân thức nhận được có mẫu không chứa căn, viết dưới dạng x + c (c là số). Mẫu đó là biểu thức nào?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Mẫu =",
+          "kieu": "expr",
+          "dap_an": "x − 4",
+          "chap_nhan": ["x-4", "-4+x"],
+          "loi_giai": [
+            "Nhân cả tử và mẫu với √x − 2.",
+            "Mẫu: (√x)² − 2² = x − 4.",
+            "Kết quả 3(√x − 2)/(x − 4)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x + 4",
+              "ma": "CONJ",
+              "lo_hong": "Mẫu tính thành (√x)² + 2² (cộng thay vì trừ)."
+            },
+            {
+              "dap_an": "x - 2",
+              "ma": "NOSQ",
+              "lo_hong": "Quên bình phương số 2: (√x)² − 2."
+            },
+            {
+              "dap_an": "x + 4√x + 4",
+              "ma": "NHANMAU",
+              "lo_hong": "Nhân với chính mẫu √x + 2 thay vì biểu thức liên hợp: mẫu thành (√x + 2)², vẫn chứa căn."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H2: hỏi mẫu (đại lượng không lộ trong đề), dạng \"x + c\" chỉ cố định cách viết, không lộ liên hợp. Điều kiện x ≠ 4 là của phân thức sau khi trục, ghi như đề thật.",
+        "H6: mẫu tổng có biến; khác C4-05 (mẫu hiệu có hệ số).",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy: nhân mẫu của đề với biểu thức liên hợp, khai triển ra đúng mẫu trong đáp án tại 5 giá trị x; các đáp án sai khác. parseExpr của expr.js đọc được đáp án và chap_nhan (cùng hàm trên 12 điểm PTS), đáp án sai cho hàm khác."
+    },
+    {
+      "id": "C4-05",
+      "vi_tri": "KC:C4",
+      "dang": "truc-can-mau-hieu-he-so-co-bien",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Đề HN đã đọc chỉ có mẫu √x − a trong Câu I (không hỏi trục căn có biến riêng). Giữ để có câu trục căn mà máy tính không giải hộ, đo lỗi bình phương thiếu hệ số.",
+      "de_bai": "Trục căn thức ở mẫu của 1/(2√x − 3) với x ≥ 0, x ≠ 9/4. Phân thức nhận được có mẫu không chứa căn, viết dưới dạng ax + b với a > 0. Mẫu đó là biểu thức nào?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Mẫu =",
+          "kieu": "expr",
+          "dap_an": "4x − 9",
+          "chap_nhan": ["4x-9", "-9+4x"],
+          "loi_giai": ["Nhân cả tử và mẫu với 2√x + 3.", "Mẫu: (2√x)² − 3² = 4x − 9."],
+          "dap_an_sai": [
+            {
+              "dap_an": "2x - 9",
+              "ma": "HESO",
+              "lo_hong": "Bình phương 2√x thành 2x (quên bình phương hệ số 2)."
+            },
+            {
+              "dap_an": "4x + 9",
+              "ma": "CONJ",
+              "lo_hong": "Mẫu tính thành (2√x)² + 3²."
+            },
+            {
+              "dap_an": "4x - 3",
+              "ma": "NOSQ",
+              "lo_hong": "Quên bình phương số 3."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H2: \"a > 0\" chỉ cố định cách viết (4x − 9 chứ không phải 9 − 4x), không lộ liên hợp.",
+        "H6: mẫu hiệu có hệ số trước √x, có biến; lỗi HESO giống C4-02 nhưng ở dạng có biến.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy: nhân mẫu của đề với biểu thức liên hợp, khai triển ra đúng mẫu trong đáp án tại 5 giá trị x; các đáp án sai khác. parseExpr của expr.js đọc được đáp án và chap_nhan (cùng hàm trên 12 điểm PTS), đáp án sai cho hàm khác."
+    },
+    {
+      "id": "C4-06",
+      "vi_tri": "KC:C4",
+      "dang": "khu-mau-mot-can-co-bien",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc trong đề HN đã đọc. Mã C4 trong PHAM-VI gồm \"khử mẫu, trục căn thức ở mẫu\"; đề HN đã đọc chỉ có mẫu hai số hạng. Giữ một câu mẫu một căn cho đủ độ phủ.",
+      "de_bai": "Trục căn thức ở mẫu rồi rút gọn biểu thức 6/√(2x) với x > 0, được một phân thức có mẫu là x. Tử của phân thức đó là biểu thức nào?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Tử =",
+          "kieu": "expr",
+          "dap_an": "3√(2x)",
+          "chap_nhan": ["3√2√x", "3*√(2x)", "√(18x)"],
+          "loi_giai": ["Nhân cả tử và mẫu với √(2x): 6√(2x)/(2x).", "Rút gọn cho 2: 3√(2x)/x. Tử là 3√(2x)."],
+          "dap_an_sai": [
+            {
+              "dap_an": "6√(2x)",
+              "ma": "BINH",
+              "lo_hong": "Tính (√(2x))² thành x, bỏ mất hệ số 2, được 6√(2x)/x."
+            },
+            {
+              "dap_an": "(3/2)√(2x)",
+              "ma": "BINH2",
+              "lo_hong": "Tính (√(2x))² thành 4x (bình phương cả hệ số 2 dưới căn), được 6√(2x)/(4x)."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H6: mẫu một căn có biến (khử mẫu), khác các câu mẫu hai số hạng.",
+        "H2: cho trước mẫu là x để tử duy nhất; vẫn phải tự trục căn và rút gọn. Không cho gõ cả phân thức vì chấm bằng giá trị thì gõ lại đề cũng đúng.",
+        "MÁY TÍNH: không giải hộ. Đáp án là biểu thức theo x (hoặc điều kiện), máy không hiện sẵn; muốn dò bằng CALC phải tự biết dạng kết quả."
+      ],
+      "phut": 1,
+      "kiem_tra": "Sympy: (6/√(2x))·x bằng 3√(2x) tại 4 giá trị x > 0, tức là 6/√(2x) = 3√(2x)/x; các đáp án sai khác. parseExpr đọc được đáp án, chap_nhan (√(18x) = 3√(2x)) và đáp án sai."
+    },
+    {
+      "id": "C4-07",
+      "vi_tri": "KC:C4",
+      "dang": "truc-can-hai-phan-so",
+      "nguon": {
+        "de": "THCS Ngọc Hà (Hà Nội), Khảo sát tháng 11 (30/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+        "nguyen_van": "Bài 1 (1,5 điểm). Rút gọn các biểu thức sau: … b) 1/(2 − √3) − 2/(2 + √3) + √(7 − 4√3).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ hai phân số đầu, bỏ √(7 − 4√3) (mảnh C1, đã dùng ở C1-03).",
+      "de_bai": "Trục căn thức ở mẫu rồi rút gọn biểu thức 1/(2 − √3) − 2/(2 + √3). Kết quả có dạng x + y√3 với x, y là số nguyên. Tìm y.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "y =",
+          "kieu": "ans",
+          "dap_an": "3",
+          "chap_nhan": [],
+          "loi_giai": [
+            "1/(2 − √3) = (2 + √3)/(4 − 3) = 2 + √3.",
+            "2/(2 + √3) = 2(2 − √3)/(4 − 3) = 4 − 2√3.",
+            "Hiệu: 2 + √3 − 4 + 2√3 = −2 + 3√3, y = 3."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-3",
+              "ma": "NOSQ",
+              "lo_hong": "Quên bình phương số 2: mẫu tính thành 2 − 3 = −1 ở cả hai phân số, được 2 − 3√3."
+            },
+            {
+              "dap_an": "-1",
+              "ma": "TRU",
+              "lo_hong": "Trục căn đúng nhưng bỏ ngoặc sai dấu: 2 + √3 − 4 − 2√3 (lỗi tính toán, không phải lỗi trục căn)."
+            },
+            {
+              "dap_an": "3/7",
+              "ma": "CONJ",
+              "lo_hong": "Mẫu tính thành 4 + 3 = 7 ở cả hai phân số."
+            }
+          ],
+          "manh": "C4"
+        }
+      ],
+      "kieu_hong": [
+        "H1: \"x, y là số nguyên\" làm dạng duy nhất. Lỗi CONJ ra y = 3/7 không nguyên, vẫn gõ được.",
+        "H3: mã TRU là lỗi tính toán, ghi riêng để không đổ cho mảnh C4.",
+        "MÁY TÍNH: bấm được. fx-580VN X tính thẳng ra đáp số (hoặc ra số thập phân rồi chia là ra hệ số); câu này chỉ đo đúng khi em không dùng máy. (Máy hiện đúng −2 + 3√3.)"
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Sympy tự rút gọn biểu thức gốc (radsimp/sqrtdenest, không theo lời giải): ra đúng đáp án; không đáp án sai nào bằng đáp án đúng. Node + ans.js: parseAns đọc được đáp án và mọi cách gõ trong chap_nhan (gradeAns ok); mỗi đáp án sai gõ được và bị chấm sai đúng mã khi truyền danh sách errs."
+    }
+  ]
+}

@@ -1,0 +1,1493 @@
+{
+  "nhom": "cau1",
+  "soan_ngay": "2026-12-14",
+  "nguon_da_doc": [
+    {
+      "ten": "THCS Trưng Vương, khảo sát tháng 12 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = AB, tìm x để P ≤ 3 − √x (về (√x − 1)² ≤ 0). Có biểu điểm. → CAU1-12"
+    },
+    {
+      "ten": "THCS Thành Công, khảo sát tháng 11 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2: số tự nhiên x nhỏ nhất để √P < 2/3. → CAU1-10"
+    },
+    {
+      "ten": "Newton-Pascal, khảo sát chất lượng HK1 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu I: GTLN của M = P.Q. → CAU1-05"
+    },
+    {
+      "ten": "THCS Ngọc Hà, khảo sát tháng 11 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2: số nguyên tố x để P < 1/2. → CAU1-09"
+    },
+    {
+      "ten": "THCS Yên Nghĩa, khảo sát tháng 11 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = A.B = −1/2 (x = 1/9). Đề 120 phút, format thi vào 10."
+    },
+    {
+      "ten": "TH&THCS Tây Hồ, khảo sát tháng 11 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2: A.B = 11/2 (phương trình bậc hai theo √x). → CAU1-04"
+    },
+    {
+      "ten": "THCS Quảng Tân, khảo sát tháng 11 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Không có câu A, B chứa căn (chỉ thu gọn biểu thức số, √(18(x − 2)²))."
+    },
+    {
+      "ten": "THCS Hoài Đức, khảo sát lần 1 (2026-2027)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-lan-1-nam-2026-2027-truong-thcs-hoai-duc-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Không có câu A, B chứa căn (rút gọn số, PT chứa căn)."
+    },
+    {
+      "ten": "Phường Giảng Võ, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: |P| = 5/3. → CAU1-11"
+    },
+    {
+      "ten": "Phường Ba Đình, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = A:B, số nguyên x nhỏ nhất để 2P > 1 (x = 10, x ≠ 9)."
+    },
+    {
+      "ten": "THCS Đống Đa, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hk1-toan-9-nam-2025-2026-truong-thcs-dong-da-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = B − A, tìm x để P > 0 (0 ≤ x < 9)."
+    },
+    {
+      "ten": "THCS Hoàng Liệt, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-hoang-liet-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 3.3: số tự nhiên x lớn nhất thoả A − B ≤ 5/2 (x = 100)."
+    },
+    {
+      "ten": "THCS Tạ Quang Bửu, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-truong-ta-quang-buu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III: chứng minh A/B > 2 (không chấm bằng đáp số được)."
+    },
+    {
+      "ten": "THCS Nguyễn Du, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-nguyen-du-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1: số thực x để M = A:B nguyên. → CAU1-07"
+    },
+    {
+      "ten": "Marie Curie, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-truong-marie-curie-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2: giá trị nguyên của x để P < 1/3 (x = 1…8)."
+    },
+    {
+      "ten": "THCS Chu Văn An, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-truong-thcs-chu-van-an-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I: P = B/A, giá trị nguyên của x để P < 1/2 (loại x = 1). → CAU1-01"
+    },
+    {
+      "ten": "THCS Trưng Vương, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-trung-vuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I: P = AB, tìm x để |P| − P = 0 (P ≥ 0: x = 0 hoặc x > 4; khó nhập trên web)."
+    },
+    {
+      "ten": "Phường Hà Đông, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-phuong-ha-dong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2: P = B:A, số nguyên tố x để P ≤ −1/4 (x ∈ {2; 3})."
+    },
+    {
+      "ten": "Cụm chuyên môn số 14, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2: P = B:A, giá trị nguyên của x để P < 1 (loại x = 4)."
+    },
+    {
+      "ten": "THCS Cầu Diễn, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ky-1-toan-9-nam-2025-2026-truong-thcs-cau-dien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 3: x để Q = 2B/A là số nguyên tố (0 ≤ Q < 2 nên không có x)."
+    },
+    {
+      "ten": "THCS Ngọc Lâm, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = A.B = 1/3 (x = 1/4)."
+    },
+    {
+      "ten": "THCS Nguyễn Trường Tộ, HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = A.B = 9/4 (x = 25)."
+    },
+    {
+      "ten": "THCS Nhật Tân, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ky-1-toan-9-nam-2025-2026-truong-thcs-nhat-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = A:B, số nguyên tố x để P < 0 (x ∈ {2; 3})."
+    },
+    {
+      "ten": "THCS Phúc Đồng, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II: P = B:A, tìm mọi x để P < 1/2 (0 ≤ x < 64, x ≠ 4, x ≠ 9). → CAU1-03"
+    },
+    {
+      "ten": "THCS Tân Triều, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-9-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu 2: P = B:A, x nguyên lớn nhất để P < 3 (x = 8)."
+    },
+    {
+      "ten": "THCS Ngô Sĩ Liên, cuối HK1 (2025-2026)",
+      "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 3: I = D/C, số nguyên x nhỏ nhất để I ≤ 0 (x = 10, loại 9). → CAU1-02"
+    },
+    {
+      "ten": "THCS Ái Mộ, THCS Ngọc Thụy, THCS Dịch Vọng (2025-2026)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Trang 1 không có câu A, B chứa căn (Ái Mộ: không có; Ngọc Thụy: chỉ biểu thức số; Dịch Vọng: chưa xem hết trang)."
+    },
+    {
+      "ten": "12 đề giữa HK1 2026-2027 (Lương Thế Vinh, Chu Văn An, Giảng Võ, Nghĩa Tân, Thiên Lộc, Lê Quý Đôn, Sóc Sơn, …)",
+      "url": "https://thcs.toanmath.com/de-thi-giua-hk1-toan-9",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Giữa HK1 chưa học căn thức (chỉ PT, hệ, BPT, lượng giác): không có Câu I dạng này. Đã xem Thiên Lộc, Lê Quý Đôn để chắc."
+    },
+    {
+      "ten": "mathvn.com, Đề tham khảo cuối kì I Toán 9 cấu trúc Sở HN, Đề số 01 (2026-2027)",
+      "url": "https://www.mathvn.com/2026/12/e-tham-khao-kiem-tra-cuoi-ki-1-mon-toan.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề tham khảo (không phải đề trường). Câu I.3: x nguyên để P = A − B nguyên. → CAU1-08"
+    },
+    {
+      "ten": "mathvn.com, Đề tham khảo cuối kì I Toán 9 cấu trúc Sở HN, Đề số 6 (2026-2027)",
+      "url": "https://www.mathvn.com/2026/12/de-so-6-ck1-toan-9-ha-noi-2026-2027.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề tham khảo. Câu I.3: GTLN của P = A·B (đạt ở điểm trong, nhờ bình phương). → CAU1-06"
+    }
+  ],
+  "cau": [
+    {
+      "id": "CAU1-01",
+      "vi_tri": "BAI:CAU1",
+      "dang": "P<a-x-nguyen",
+      "nguon": {
+        "de": "THCS Chu Văn An (Hà Nội), đề kiểm tra học kì 1",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài I",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-truong-thcs-chu-van-an-ha-noi.html",
+        "nguyen_van": "Bài I (2,0 điểm). Cho hai biểu thức: A = (√x + 2)/(√x − 1) và B = (√x + 2)/(√x + 1) − 2/(1 − x) với x ≥ 0; x ≠ 1. 1) Tính giá trị của biểu thức A với x = 4. 2) Chứng minh B = √x/(√x − 1). 3) Cho P = B/A. Tìm giá trị nguyên của x để P < 1/2.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "A đổi tử thành √x + 3; ngưỡng 1/2 → 1/3 để √x < 3/2, x < 9/4: tập nghiệm nguyên {0; 2} vừa có x = 0 (hay bị bỏ sót) vừa phải loại x = 1 theo ĐKXĐ. Ý 2 hỏi 'Rút gọn' thay cho 'Chứng minh B = …' để không lộ kết quả. Ý 1 đổi x = 4 → x = 9.",
+      "de_bai": "Cho hai biểu thức A = (√x + 3)/(√x − 1) và B = (√x + 2)/(√x + 1) − 2/(1 − x) với x ≥ 0, x ≠ 1.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 9.",
+          "kieu": "ans",
+          "dap_an": "3",
+          "chap_nhan": ["x=3"],
+          "loi_giai": ["x = 9 thoả mãn ĐKXĐ, √9 = 3", "A = (3 + 3)/(3 − 1) = 3"],
+          "dap_an_sai": [
+            {
+              "dap_an": "3/2",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 9 vào chỗ √x (được 12/8): chưa phân biệt x và √x"
+            },
+            {
+              "dap_an": "3; 0",
+              "ma": "PM",
+              "lo_hong": "Cho √9 = ±3 rồi tính cả hai: căn bậc hai số học chỉ lấy giá trị không âm"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "√x/(√x-1)",
+          "chap_nhan": ["√x/(√x−1)", "(x+√x)/(x-1)"],
+          "loi_giai": [
+            "1 − x = −(x − 1) nên −2/(1 − x) = 2/(x − 1); mẫu chung (√x + 1)(√x − 1)",
+            "Tử: (√x + 2)(√x − 1) + 2 = x + √x − 2 + 2 = x + √x = √x(√x + 1)",
+            "B = √x(√x + 1)/[(√x + 1)(√x − 1)] = √x/(√x − 1)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(x+√x-4)/(x-1)",
+              "ma": "DOI_DAU_MAU",
+              "lo_hong": "Coi −2/(1 − x) là −2/(x − 1): không đổi dấu khi đổi mẫu 1 − x thành x − 1"
+            },
+            {
+              "dap_an": "√x/(√x+1)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm nhân tử: triệt tiêu √x + 1 ở tử với √x − 1 ở mẫu"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Cho P = B/A. Tìm các giá trị nguyên của x để P < 1/3.",
+          "kieu": "ans",
+          "dap_an": "0; 2",
+          "chap_nhan": ["2; 0", "x=0; x=2", "x = 0 hoặc x = 2", "{0; 2}", "S = {0; 2}"],
+          "loi_giai": [
+            "P = √x/(√x − 1) : (√x + 3)/(√x − 1) = √x/(√x + 3)",
+            "P < 1/3 ⇔ 3√x < √x + 3 (mẫu √x + 3 > 0) ⇔ √x < 3/2 ⇔ 0 ≤ x < 9/4",
+            "x nguyên: x ∈ {0; 1; 2}; đối chiếu ĐKXĐ x ≠ 1 → loại x = 1",
+            "Vậy x ∈ {0; 2}"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "0; 1; 2",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ: x = 1 làm A, B không xác định"
+            },
+            {
+              "dap_an": "0",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x < 3/2 suy ra x < 3/2 (quên bình phương), rồi loại x = 1"
+            },
+            {
+              "dap_an": "2",
+              "ma": "BO_X0",
+              "lo_hong": "Bỏ sót x = 0: ĐKXĐ là x ≥ 0 nên x = 0 vẫn thoả mãn (P = 0 < 1/3)"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: ý 2 hỏi 'Rút gọn', không cho sẵn B = √x/(√x − 1) như đề gốc; ý 3 không nhắc 'kết hợp điều kiện'.",
+        "H2: tập nghiệm {0; 2} không liền nhau, không đoán được; đáp án đúng khác mọi đáp án sai.",
+        "H3: ý 3 tách được 3 lỗi khác nhau (không đối chiếu ĐK / quên bình phương / bỏ x = 0), mỗi lỗi một đáp số.",
+        "H1: không có dấu bất đẳng thức trong đáp án, em gõ danh sách số."
+      ],
+      "phut": 5,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(9) = 3 ; đáp án 3: khớp | rút gọn B = √x/(√x-1): khớp (thay 10 điểm) | ý 3 tự giải: [0, 2] ; đáp án 0; 2: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-02",
+      "vi_tri": "BAI:CAU1",
+      "dang": "P<=a-x-nguyen-nho-nhat",
+      "nguon": {
+        "de": "THCS Ngô Sĩ Liên (Hà Nội), đề cuối học kì 1",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài 3",
+        "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "Bài 3. (2,0 điểm) Cho C = (√x + 2)/(√x − 3) và D = (3 − 2√x)/(√x − 2) + (2x − 4)/(x − 4) với x ≥ 0; x ≠ 9 và x ≠ 4. a) Tính giá trị của biểu thức C khi x = 1. b) Chứng tỏ rằng D = −1/(√x + 2). c) Đặt I = D/C. Tìm số nguyên x nhỏ nhất để I ≤ 0.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ nguyên C, D và ý c (đáp số 10, bẫy x = 9 bị loại). Ý a đổi 'x = 1' thành 'x thoả mãn |x − 2| = 2' (x = 0 hoặc x = 4, phải loại x = 4 theo ĐKXĐ chung). CÁCH HỎI NÀY KHÔNG CÓ TRONG 26 ĐỀ ĐÃ ĐỌC (ý 1 của đề thật luôn cho sẵn x = số thoả ĐK); giữ vì cần một chỗ đo lỗi thay giá trị mà không đối chiếu ĐKXĐ (biểu điểm Trưng Vương chấm riêng 'Thay x = … (TMĐK)'). Đã cân nhắc 'tính C khi x = 4' (x = 4 vi phạm ĐK): bỏ vì C tự nó vẫn xác định tại x = 4 (C = −4), hai cách hiểu (H1); 'tính C khi x = 9' thì em chia cho 0 là thấy ngay, không đo được thói quen đối chiếu. Với x = 1 của đề gốc, thay x hay thay √x đều ra cùng kết quả nên không đo được gì. Ý b hỏi 'Rút gọn'.",
+      "de_bai": "Cho hai biểu thức C = (√x + 2)/(√x − 3) và D = (3 − 2√x)/(√x − 2) + (2x − 4)/(x − 4) với x ≥ 0, x ≠ 9, x ≠ 4.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức C khi x thoả mãn |x − 2| = 2.",
+          "kieu": "ans",
+          "dap_an": "-2/3",
+          "chap_nhan": ["−2/3"],
+          "loi_giai": [
+            "|x − 2| = 2 ⇔ x = 4 hoặc x = 0",
+            "x = 4 không thoả mãn ĐKXĐ (x ≠ 4) → loại; x = 0 thoả mãn",
+            "C = (0 + 2)/(0 − 3) = −2/3"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-2/3; -4",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ: nhận cả x = 4 (C(4) = −4) dù x ≠ 4"
+            },
+            {
+              "dap_an": "-4",
+              "ma": "QUEN_DK_CHON",
+              "lo_hong": "Chỉ lấy x = 4 (không đối chiếu ĐKXĐ) và bỏ sót nghiệm x = 0"
+            }
+          ],
+          "manh": "C2"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức D.",
+          "kieu": "expr",
+          "dap_an": "-1/(√x+2)",
+          "chap_nhan": ["−1/(√x+2)", "(2-√x)/(x-4)"],
+          "loi_giai": [
+            "Mẫu chung x − 4 = (√x − 2)(√x + 2)",
+            "Tử: (3 − 2√x)(√x + 2) + 2x − 4 = 3√x + 6 − 2x − 4√x + 2x − 4 = 2 − √x",
+            "D = −(√x − 2)/[(√x − 2)(√x + 2)] = −1/(√x + 2)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/(√x+2)",
+              "ma": "DAU",
+              "lo_hong": "Mất dấu trừ khi đặt 2 − √x = −(√x − 2)"
+            },
+            {
+              "dap_an": "-1/(√x-2)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm: triệt tiêu √x + 2 thay vì √x − 2"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Đặt I = D/C. Tìm số nguyên x nhỏ nhất để I ≤ 0.",
+          "kieu": "ans",
+          "dap_an": "10",
+          "chap_nhan": ["x=10"],
+          "loi_giai": [
+            "I = −1/(√x + 2) · (√x − 3)/(√x + 2) = −(√x − 3)/(√x + 2)²",
+            "(√x + 2)² > 0 nên I ≤ 0 ⇔ √x − 3 ≥ 0 ⇔ x ≥ 9",
+            "Kết hợp ĐKXĐ x ≠ 9: x > 9. Số nguyên nhỏ nhất là x = 10"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "9",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ: x = 9 làm C không xác định"
+            },
+            {
+              "dap_an": "3",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x ≥ 3 suy ra x ≥ 3 (quên bình phương)"
+            },
+            {
+              "dap_an": "0",
+              "ma": "SAI_CHIEU",
+              "lo_hong": "Quên dấu trừ của I (hoặc đổi chiều sai): giải ra √x ≤ 3 rồi lấy x nhỏ nhất là 0"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: ý 1 không nói 'x = 0', em phải tự giải |x − 2| = 2 rồi đối chiếu x ≠ 4; ý 3 không nhắc ĐK.",
+        "H3: ý 1 có một bước giải trị tuyệt đối (lớp 8, rất nhẹ); sai kiểu '−4' có thể do giải thiếu nghiệm hay do không đối chiếu, nên '−4' xếp chung mã QUEN_DK_CHON, chỉ '−2/3; −4' mới là chẩn đoán sạch.",
+        "H1: ý 1 có một cách hiểu duy nhất vì ĐKXĐ ghi chung cho cả hai biểu thức (x ≠ 4) và đề HN luôn chấm loại giá trị không TMĐK.",
+        "H6: khác CAU1-01 ở dạng 'số nguyên nhỏ nhất' và dấu ≤ với tử có thể đổi dấu."
+      ],
+      "phut": 5,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 C(0) = -2/3 ; đáp án -2/3: khớp | rút gọn D = -1/(√x+2): khớp (thay 10 điểm) | ý 3 tự giải: [10] ; đáp án 10: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-03",
+      "vi_tri": "BAI:CAU1",
+      "dang": "P<a-tap-nghiem-doi-chieu-dk",
+      "nguon": {
+        "de": "THCS Phúc Đồng (Hà Nội), đề cuối học kì 1",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+        "nguyen_van": "Bài II (1,5 điểm). Cho hai biểu thức: A = (√x − 2)/(√x − 3) và B = (−9√x + 10)/(x − 4) + 3/(√x + 2) + √x/(√x − 2) với x ≥ 0; x ≠ 4; x ≠ 9. 1) Tính giá trị của biểu thức A khi x = 16. 2) Chứng minh B = (√x − 2)/(√x + 2). 3) Đặt P = B:A. Tìm tất cả các giá trị của x để P < 1/2.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ A, B. Ngưỡng 1/2 → 1/3 (√x < 11/2, x < 121/4) để tập nghiệm vẫn chứa cả 4 và 9 phải loại, và để em phải bình phương một phân số. Ý 1: x = 16 → x = 36. Ý 2 hỏi 'Rút gọn'.",
+      "de_bai": "Cho hai biểu thức A = (√x − 2)/(√x − 3) và B = (−9√x + 10)/(x − 4) + 3/(√x + 2) + √x/(√x − 2) với x ≥ 0, x ≠ 4, x ≠ 9.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 36.",
+          "kieu": "ans",
+          "dap_an": "4/3",
+          "chap_nhan": ["x=4/3"],
+          "loi_giai": ["x = 36 thoả mãn ĐKXĐ, √36 = 6", "A = (6 − 2)/(6 − 3) = 4/3"],
+          "dap_an_sai": [
+            {
+              "dap_an": "34/33",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 36 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "(√x-2)/(√x+2)",
+          "chap_nhan": ["(√x−2)/(√x+2)", "(x-4√x+4)/(x-4)"],
+          "loi_giai": [
+            "Mẫu chung x − 4 = (√x − 2)(√x + 2)",
+            "Tử: −9√x + 10 + 3(√x − 2) + √x(√x + 2) = x − 4√x + 4 = (√x − 2)²",
+            "B = (√x − 2)²/[(√x − 2)(√x + 2)] = (√x − 2)/(√x + 2)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(x-4√x+8)/(x-4)",
+              "ma": "PHAN_PHOI",
+              "lo_hong": "Nhân phân phối thiếu: 3(√x − 2) viết thành 3√x − 2"
+            },
+            {
+              "dap_an": "(√x+2)/(√x-2)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm, đảo tử và mẫu"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Đặt P = B : A. Tìm tất cả các giá trị của x để P < 1/3.",
+          "kieu": "ans",
+          "dap_an": "x ≥ 0; x < 121/4; x ≠ 4; x ≠ 9",
+          "chap_nhan": [
+            "0 ≤ x < 121/4; x ≠ 4; x ≠ 9",
+            "0 ≤ x < 121/4, x ≠ 4, x ≠ 9",
+            "0 <= x < 121/4; x != 4; x != 9",
+            "0 ≤ x < 30,25; x ≠ 4; x ≠ 9",
+            "x ≥ 0; x < 121/4; x ≠ 4; x ≠ 9",
+            "x>=0; x<121/4; x≠4; x≠9",
+            "x ≥ 0; x < 30,25; x ≠ 4; x ≠ 9",
+            "x ≠ 4; x ≠ 9; 0 ≤ x < 121/4",
+            "x < 121/4; x ≥ 0; x ≠ 9; x ≠ 4",
+            "0 ≤ x < 121/4 và x ≠ 4, x ≠ 9",
+            "0 ≤ x < 121/4; x khác 4; x khác 9"
+          ],
+          "loi_giai": [
+            "P = (√x − 2)/(√x + 2) : (√x − 2)/(√x − 3) = (√x − 3)/(√x + 2)",
+            "P < 1/3 ⇔ 3(√x − 3) < √x + 2 (mẫu dương) ⇔ 2√x < 11 ⇔ √x < 11/2 ⇔ x < 121/4",
+            "Kết hợp ĐKXĐ: 0 ≤ x < 121/4, x ≠ 4, x ≠ 9"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x < 121/4",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không kết hợp điều kiện nào: thiếu x ≥ 0, x ≠ 4, x ≠ 9"
+            },
+            {
+              "dap_an": "x ≥ 0; x < 121/4",
+              "ma": "QUEN_DK_LOAI",
+              "lo_hong": "Có x ≥ 0 nhưng không loại x = 4, x = 9 (hai giá trị nằm trong khoảng nghiệm)"
+            },
+            {
+              "dap_an": "x ≥ 0; x < 11/2; x ≠ 4",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x < 11/2 suy ra x < 11/2 (quên bình phương)"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không nhắc 'kết hợp điều kiện'; cả hai giá trị 4 và 9 nằm trong khoảng nghiệm nên quên một trong hai là lộ ngay.",
+        "H1 (cần web xử lý): em quen viết '0 ≤ x < 121/4; x ≠ 4; x ≠ 9'. parseAns hiện chỉ đọc từng điều kiện dạng x … a, chưa đọc bất đẳng thức kép. Cần (a) sửa parser cho đọc 'a ≤ x < b', hoặc (b) ghi dưới ô: 'Ghi các điều kiện, cách nhau bởi dấu ;'. Chưa sửa thì không nên bật câu này.",
+        "H3: lỗi ĐK tách được thành 'không kết hợp gì' và 'chỉ thiếu loại 4, 9'.",
+        "H6: dạng duy nhất trong bộ có đáp án là khoảng + loại điểm."
+      ],
+      "phut": 5,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(36) = 4/3 ; đáp án 4/3: khớp | rút gọn B = (√x-2)/(√x+2): khớp (thay 10 điểm) | ý 3 tập nghiệm (lưới 347 điểm 0..60, 225 điểm thoả): đáp án x ≥ 0; x < 121/4; x ≠ 4; x ≠ 9: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-04",
+      "vi_tri": "BAI:CAU1",
+      "dang": "P=a-pt-bac-hai-theo-can",
+      "nguon": {
+        "de": "TH&THCS Tây Hồ (Hà Nội), đề khảo sát tháng 11",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài 2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+        "nguyen_van": "Bài 2: (2 điểm) Cho hai biểu thức A = (x + 2)/√x và B = (2√x − 3)/(√x − 1) + (3 − √x)/(x − 1) với x > 0, x ≠ 1. 1) Tính giá trị của biểu thức A khi x = 9. 2) Chứng minh B = 2√x/(√x + 1). 3) Tìm tất cả các giá trị của x để A.B = 11/2.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "A đổi thành (x + 1)/√x, vế phải 11/2 → 5: phương trình 2t² − 5t − 3 = 0 (t = √x) có một nghiệm âm t = −1/2 phải loại. Đề KHÔNG ghi ĐKXĐ, có ý 2a hỏi ĐKXĐ (bẫy: √x ở mẫu của A nên x > 0, không phải x ≥ 0). Ý 1 dùng x = 3 + 2√2 để đo √(3 + 2√2) = √2 + 1, đáp số có căn (dùng nút √).",
+      "de_bai": "Cho hai biểu thức A = (x + 1)/√x và B = (2√x − 3)/(√x − 1) + (3 − √x)/(x − 1).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 3 + 2√2.",
+          "kieu": "ans",
+          "dap_an": "2√2",
+          "chap_nhan": ["√8", "2căn2"],
+          "loi_giai": [
+            "3 + 2√2 = (√2 + 1)² nên √x = √2 + 1 (vì √2 + 1 > 0)",
+            "x + 1 = 4 + 2√2 = 2√2(√2 + 1)",
+            "A = 2√2(√2 + 1)/(√2 + 1) = 2√2"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "4-2√2",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 3 + 2√2 vào chỗ √x (mẫu thành 3 + 2√2)"
+            },
+            {
+              "dap_an": "4√3-4√2+2√6-4",
+              "ma": "CAN_TONG",
+              "lo_hong": "Viết √(3 + 2√2) = √3 + √2 (khai căn từng số hạng) rồi trục căn"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2a",
+          "hoi": "Tìm điều kiện xác định của hai biểu thức A và B (điều kiện để cả A và B cùng xác định).",
+          "kieu": "ans",
+          "dap_an": "x > 0; x ≠ 1",
+          "chap_nhan": ["x>0; x≠1", "x > 0, x khác 1"],
+          "loi_giai": [
+            "A: √x xác định khi x ≥ 0, √x ở mẫu nên √x ≠ 0 → x > 0",
+            "B: x ≥ 0, √x − 1 ≠ 0 và x − 1 ≠ 0 → x ≠ 1",
+            "Chung: x > 0, x ≠ 1"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 0; x ≠ 1",
+              "ma": "STRICT",
+              "lo_hong": "Quên √x nằm ở mẫu của A: phải x > 0"
+            },
+            {
+              "dap_an": "x > 0",
+              "ma": "NODEN",
+              "lo_hong": "Quên mẫu √x − 1, x − 1 của B khác 0 (x ≠ 1)"
+            },
+            {
+              "dap_an": "x ≠ 1",
+              "ma": "NOROOT",
+              "lo_hong": "Chỉ xét mẫu, quên điều kiện để căn có nghĩa"
+            }
+          ],
+          "manh": "C2"
+        },
+        {
+          "nhan": "2b",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "2√x/(√x+1)",
+          "chap_nhan": ["(2x-2√x)/(x-1)"],
+          "loi_giai": [
+            "Mẫu chung (√x − 1)(√x + 1)",
+            "Tử: (2√x − 3)(√x + 1) + 3 − √x = 2x − √x − 3 + 3 − √x = 2x − 2√x = 2√x(√x − 1)",
+            "B = 2√x/(√x + 1)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(2x-√x)/(x-1)",
+              "ma": "THIEU_HANG",
+              "lo_hong": "Bỏ sót số hạng −√x của phân thức thứ hai khi cộng tử (tử thành 2x − √x)"
+            },
+            {
+              "dap_an": "2√x/(√x-1)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm nhân tử √x − 1 thay vì √x + 1"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tìm tất cả các giá trị của x để A.B = 5.",
+          "kieu": "ans",
+          "dap_an": "9",
+          "chap_nhan": ["x=9"],
+          "loi_giai": [
+            "A.B = (x + 1)/√x · 2√x/(√x + 1) = 2(x + 1)/(√x + 1)",
+            "2(x + 1) = 5(√x + 1) ⇔ 2x − 5√x − 3 = 0 ⇔ (√x − 3)(2√x + 1) = 0",
+            "√x = −1/2 < 0 (loại); √x = 3 ⇔ x = 9 (thoả mãn ĐKXĐ)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "9; 1/4",
+              "ma": "SQNEG",
+              "lo_hong": "Nhận cả √x = −1/2 rồi bình phương ra x = 1/4: √x không âm"
+            },
+            {
+              "dap_an": "3",
+              "ma": "NOSQ",
+              "lo_hong": "Dừng ở √x = 3, quên tính x = 9"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không ghi ĐKXĐ nên không lộ 'x > 0'; ý 3 không gợi ý đặt t = √x.",
+        "H3: ý 1 đo đúng một việc (nhận ra 3 + 2√2 = (√2 + 1)²); hai đáp án sai ứng với hai lỗi khác nhau.",
+        "H1: đáp số 2√2 gõ bằng nút √; em gõ √8 cũng được chấm đúng (so giá trị).",
+        "Nguồn: các đề HN đều ghi sẵn ĐKXĐ ở Câu I; ý 2a là phần phát triển theo yêu cầu đo 'quên một vài trường hợp ĐKXĐ'. Có thể tắt ý 2a nếu muốn giữ đúng format đề, khi đó thêm 'với x > 0, x ≠ 1' vào đề."
+      ],
+      "phut": 6,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(2*sqrt(2) + 3) = 2*(sqrt(2) + 2)/sqrt(2*sqrt(2) + 3) ; đáp án 2√2: khớp | ĐKXĐ x > 0; x ≠ 1: khớp (so trên 270 điểm thử 0..40) | rút gọn B = 2√x/(√x+1): khớp (thay 10 điểm) | ý 3 tự giải: [9] ; đáp án 9: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-05",
+      "vi_tri": "BAI:CAU1",
+      "dang": "GTLN-don-dieu",
+      "nguon": {
+        "de": "Hệ thống giáo dục Newton-Pascal (Hà Nội), đề khảo sát chất lượng học kì I",
+        "nam_hoc": "2026-2027",
+        "cau": "Câu I",
+        "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Câu I. (2 điểm) Cho hai biểu thức P = 1/(√x − 3) + (√x + 15)/(x − 9) và Q = (√x − 3)/2 với x ≥ 0, x ≠ 9. a) Tính giá trị của biểu thức Q khi x = 25. b) Rút gọn biểu thức M = P.Q. c) Tìm giá trị lớn nhất của biểu thức M.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Q = (√x − 3)/2 → (√x − 3)/4 để GTLN là 3/2 (đề gốc ra 3, số tròn dễ đoán) và để lỗi quên nhân tử 2 cho kết quả khác. Giữ ĐK x ≥ 0 (GTLN đạt tại x = 0, phải biết x = 0 thuộc ĐKXĐ).",
+      "de_bai": "Cho hai biểu thức P = 1/(√x − 3) + (√x + 15)/(x − 9) và Q = (√x − 3)/4 với x ≥ 0, x ≠ 9.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức Q khi x = 25.",
+          "kieu": "ans",
+          "dap_an": "1/2",
+          "chap_nhan": ["0,5"],
+          "loi_giai": ["x = 25 thoả mãn ĐKXĐ, √25 = 5", "Q = (5 − 3)/4 = 1/2"],
+          "dap_an_sai": [
+            {
+              "dap_an": "11/2",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 25 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức M = P.Q.",
+          "kieu": "expr",
+          "dap_an": "(√x+9)/(2√x+6)",
+          "chap_nhan": ["(√x+9)/(2(√x+3))"],
+          "loi_giai": [
+            "P = [(√x + 3) + √x + 15]/(x − 9) = 2(√x + 9)/[(√x − 3)(√x + 3)]",
+            "M = 2(√x + 9)/[(√x − 3)(√x + 3)] · (√x − 3)/4 = (√x + 9)/[2(√x + 3)]"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(√x+16)/(4√x+12)",
+              "ma": "QUY_DONG",
+              "lo_hong": "Quy đồng mà không nhân 1 với √x + 3: tử của P thành 1 + √x + 15"
+            },
+            {
+              "dap_an": "(√x+9)/(4√x+12)",
+              "ma": "NHAN_TU",
+              "lo_hong": "Quên nhân tử 2 khi đặt 2√x + 18 = 2(√x + 9)"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tìm giá trị lớn nhất của biểu thức M.",
+          "kieu": "ans",
+          "dap_an": "3/2",
+          "chap_nhan": ["1,5"],
+          "loi_giai": [
+            "M = (√x + 9)/[2(√x + 3)] = 1/2 + 3/(√x + 3)",
+            "√x ≥ 0 nên √x + 3 ≥ 3, 3/(√x + 3) ≤ 1, M ≤ 3/2",
+            "Dấu bằng khi x = 0 (thoả mãn ĐKXĐ). GTLN của M là 3/2"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/2",
+              "ma": "GIOI_HAN",
+              "lo_hong": "Lấy giá trị M tiến tới khi x rất lớn (M > 1/2 với mọi x, không đạt được)"
+            },
+            {
+              "dap_an": "NONE",
+              "ma": "BO_X0",
+              "lo_hong": "Cho rằng M không có GTLN (không xét x = 0 thuộc ĐKXĐ)"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: GTLN 3/2 không phải số nguyên tròn; đề không gợi ý tách M = 1/2 + 3/(√x + 3).",
+        "H3: ý 3 chỉ chấm khi ý 2 đúng (need), nên sai ở ý 3 là sai ở bước đánh giá, không phải do rút gọn sai.",
+        "H6: khác CAU1-06 (GTLN đạt ở biên x = 0 do M đơn điệu, so với GTLN đạt ở điểm trong nhờ bình phương)."
+      ],
+      "phut": 5,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 Q(25) = 1/2 ; đáp án 1/2: khớp | rút gọn M = P.Q = (√x+9)/(2√x+6): khớp (thay 10 điểm) | GTLN = 1.5 tại x = 0 (lưới 5000 điểm, max lưới 1.5); đáp án 3/2: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-06",
+      "vi_tri": "BAI:CAU1",
+      "dang": "GTLN-binh-phuong-va-dk-phep-chia",
+      "nguon": {
+        "de": "Đề tham khảo kiểm tra cuối kì I Toán 9 theo cấu trúc Sở GD&ĐT Hà Nội, Đề số 6 (mathvn.com)",
+        "nam_hoc": "2026-2027",
+        "cau": "Câu I",
+        "url": "https://www.mathvn.com/2026/12/de-so-6-ck1-toan-9-ha-noi-2026-2027.html",
+        "nguyen_van": "Câu I. (2,0 điểm) Cho hai biểu thức A = √x/(x + 2) và B = (1/(√x − 1) + 3/(√x + 1)) : 2√x/(x − 1) với x > 0, x ≠ 1. 1) Tính giá trị của biểu thức A khi x = 4. 2) Rút gọn biểu thức B. 3) Cho P = A·B. Tìm giá trị lớn nhất của P.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đổi hệ số (B có 2/(√x + 1), chia cho √x/(x − 1); A = √x/(x + 7)) để P = (3√x − 1)/(x + 7) ≤ 1/2 ⇔ (√x − 3)² ≥ 0, đạt tại x = 9. Đề KHÔNG ghi ĐKXĐ, ý 2a hỏi ĐKXĐ của B: bẫy 'biểu thức chia phải khác 0' (√x/(x − 1) ≠ 0 → x ≠ 0). Ý 3 hỏi cả x đạt GTLN để bắt lỗi quên bình phương. Đây là đề tham khảo của mathvn (không phải đề trường), dùng vì đề trường chỉ có 1 câu GTLN.",
+      "de_bai": "Cho hai biểu thức A = √x/(x + 7) và B = (1/(√x − 1) + 2/(√x + 1)) : √x/(x − 1).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 16.",
+          "kieu": "ans",
+          "dap_an": "4/23",
+          "chap_nhan": ["x=4/23"],
+          "loi_giai": ["x = 16 ≥ 0, √16 = 4", "A = 4/(16 + 7) = 4/23"],
+          "dap_an_sai": [
+            {
+              "dap_an": "16/23",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 16 vào chỗ √x ở tử"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2a",
+          "hoi": "Tìm điều kiện xác định của biểu thức B.",
+          "kieu": "ans",
+          "dap_an": "x > 0; x ≠ 1",
+          "chap_nhan": ["x>0; x≠1", "x > 0, x khác 1"],
+          "loi_giai": [
+            "√x có nghĩa: x ≥ 0; mẫu √x − 1 ≠ 0, x − 1 ≠ 0 → x ≠ 1",
+            "Biểu thức chia √x/(x − 1) phải khác 0 → x ≠ 0",
+            "Vậy x > 0, x ≠ 1"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 0; x ≠ 1",
+              "ma": "QUEN_CHIA",
+              "lo_hong": "Quên điều kiện số chia khác 0: √x/(x − 1) = 0 khi x = 0"
+            },
+            {
+              "dap_an": "x ≠ 1",
+              "ma": "NOROOT",
+              "lo_hong": "Chỉ xét mẫu, quên điều kiện để căn có nghĩa"
+            },
+            {
+              "dap_an": "x ≥ 0",
+              "ma": "NODEN",
+              "lo_hong": "Quên các mẫu √x − 1, x − 1 khác 0"
+            }
+          ],
+          "manh": "C2"
+        },
+        {
+          "nhan": "2b",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "(3√x-1)/√x",
+          "chap_nhan": ["3-1/√x"],
+          "loi_giai": [
+            "1/(√x − 1) + 2/(√x + 1) = (√x + 1 + 2√x − 2)/(x − 1) = (3√x − 1)/(x − 1)",
+            "B = (3√x − 1)/(x − 1) · (x − 1)/√x = (3√x − 1)/√x"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(3√x+3)/√x",
+              "ma": "DAU",
+              "lo_hong": "Bỏ ngoặc sai dấu: 2(√x − 1) viết thành 2√x + 2"
+            },
+            {
+              "dap_an": "(3x-√x)/(x-1)^2",
+              "ma": "CHIA_NHAN",
+              "lo_hong": "Nhân với √x/(x − 1) thay vì nhân với nghịch đảo"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Cho P = A.B. Tìm giá trị lớn nhất của P và giá trị của x tương ứng.",
+          "kieu": "two",
+          "dap_an": "1/2; 9",
+          "chap_nhan": ["0,5; 9"],
+          "loi_giai": [
+            "P = √x/(x + 7) · (3√x − 1)/√x = (3√x − 1)/(x + 7)",
+            "1/2 − P = (x + 7 − 6√x + 2)/[2(x + 7)] = (√x − 3)²/[2(x + 7)] ≥ 0 nên P ≤ 1/2",
+            "Dấu bằng khi √x = 3 ⇔ x = 9 (thoả mãn x > 0, x ≠ 1). GTLN của P là 1/2 tại x = 9"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/2; 3",
+              "ma": "NOSQ",
+              "lo_hong": "Dấu bằng √x = 3 mà ghi x = 3 (quên bình phương)"
+            },
+            {
+              "dap_an": "-1/7; 0",
+              "ma": "BIEN_X0",
+              "lo_hong": "Thay x = 0 như dạng đơn điệu, nhưng x = 0 không thuộc ĐKXĐ (và P không đơn điệu)"
+            }
+          ],
+          "manh": "C7",
+          "nhan_hai": ["Giá trị lớn nhất của P", "x"]
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không ghi ĐKXĐ; ý 3 không gợi ý so sánh với 1/2.",
+        "H3: ý 3 hỏi hai đại lượng để tách lỗi đánh giá (GTLN sai) với lỗi quên bình phương (x sai).",
+        "H1: kiểu 'two' cần hai nhãn: 'Giá trị lớn nhất của P' và 'x'.",
+        "H5: chứng minh P ≤ 1/2 là bước khó (đề gốc là câu phân loại); nếu bài chẩn đoán cần câu nhẹ hơn thì ưu tiên CAU1-05."
+      ],
+      "phut": 7,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(16) = 4/23 ; đáp án 4/23: khớp | ĐKXĐ x > 0; x ≠ 1: khớp (so trên 270 điểm thử 0..40) | rút gọn B = (3√x-1)/√x: khớp (thay 10 điểm) | GTLN = 0.5 tại x = 9 (lưới 5000 điểm, max lưới 0.5); đáp án 1/2; 9: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-07",
+      "vi_tri": "BAI:CAU1",
+      "dang": "x-thuc-de-M-nguyen",
+      "nguon": {
+        "de": "THCS Nguyễn Du (Hà Nội), đề kiểm tra học kì 1",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài 1",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-nguyen-du-ha-noi.html",
+        "nguyen_van": "Bài 1. (2,0 điểm) Cho hai biểu thức: A = 5/(√x − 2) và B = 1/(√x + 2) + √x/(√x − 2) − (√x + 6)/(4 − x) với (x ≥ 0, x ≠ 4). a) Tính giá trị của biểu thức A với x = 25. b) Chứng minh B = (√x + 2)/(√x − 2). c) Cho M = A:B. Tìm số thực x để M nhận giá trị là số nguyên.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "A = 5/(√x − 2) → 7/(√x − 2): M = 7/(√x + 2) ∈ (0; 7/2] nên M ∈ {1; 2; 3}, ra 3 giá trị x (một nguyên, hai phân số). Cách 'lấy ước của 7' (chỉ đúng khi x nguyên) chỉ ra x = 25, nên lỗi này lộ rõ. Ý a: x = 25 → x = 9/16 (√x là phân số). Ý b hỏi 'Rút gọn'.",
+      "de_bai": "Cho hai biểu thức A = 7/(√x − 2) và B = 1/(√x + 2) + √x/(√x − 2) − (√x + 6)/(4 − x) với x ≥ 0, x ≠ 4.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 9/16.",
+          "kieu": "ans",
+          "dap_an": "-28/5",
+          "chap_nhan": ["−28/5", "-5,6"],
+          "loi_giai": ["x = 9/16 thoả mãn ĐKXĐ, √x = 3/4", "A = 7/(3/4 − 2) = 7/(−5/4) = −28/5"],
+          "dap_an_sai": [
+            {
+              "dap_an": "-112/23",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 9/16 vào chỗ √x"
+            },
+            {
+              "dap_an": "28/5",
+              "ma": "DAU",
+              "lo_hong": "Tính 3/4 − 2 = 5/4 (sai dấu)"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "(√x+2)/(√x-2)",
+          "chap_nhan": ["(√x+2)/(√x−2)", "(x+4√x+4)/(x-4)"],
+          "loi_giai": [
+            "−(√x + 6)/(4 − x) = (√x + 6)/(x − 4); mẫu chung x − 4",
+            "Tử: (√x − 2) + √x(√x + 2) + √x + 6 = x + 4√x + 4 = (√x + 2)²",
+            "B = (√x + 2)/(√x − 2)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(√x+4)/(√x+2)",
+              "ma": "DOI_DAU_MAU",
+              "lo_hong": "Giữ dấu trừ khi đổi 4 − x thành x − 4: tử thành x + 2√x − 8"
+            },
+            {
+              "dap_an": "(√x-2)/(√x+2)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm, đảo tử và mẫu"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Cho M = A : B. Tìm các số thực x để M nhận giá trị là số nguyên.",
+          "kieu": "ans",
+          "dap_an": "25; 9/4; 1/9",
+          "chap_nhan": [
+            "1/9; 9/4; 25",
+            "9/4; 25; 1/9",
+            "25; 2,25; 1/9",
+            "x = 25; x = 9/4; x = 1/9",
+            "{1/9; 9/4; 25}"
+          ],
+          "loi_giai": [
+            "M = 7/(√x − 2) : (√x + 2)/(√x − 2) = 7/(√x + 2)",
+            "√x + 2 ≥ 2 nên 0 < M ≤ 7/2; M nguyên → M ∈ {1; 2; 3}",
+            "M = 1 → √x = 5 → x = 25; M = 2 → √x = 3/2 → x = 9/4; M = 3 → √x = 1/3 → x = 1/9",
+            "Cả ba giá trị thoả mãn ĐKXĐ"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "25",
+              "ma": "UOC",
+              "lo_hong": "Dùng '√x + 2 là ước của 7' như khi x nguyên: x là số thực nên phải chặn M rồi xét từng giá trị"
+            },
+            {
+              "dap_an": "5; 3/2; 1/3",
+              "ma": "NOSQ",
+              "lo_hong": "Ghi giá trị √x, quên bình phương"
+            },
+            {
+              "dap_an": "25; 9/4",
+              "ma": "BO_SOT",
+              "lo_hong": "Chặn sai 0 < M < 3 (quên M = 3 khi √x + 2 = 7/3)"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề nói 'số thực x' như đề gốc; không gợi ý chặn M.",
+        "H3: lỗi 'dùng ước' cho đúng một đáp số 25 khác hẳn đáp án đúng.",
+        "H6: khác CAU1-08 (x nguyên để P nguyên): ở đây x thực, cách làm khác hẳn (chặn giá trị)."
+      ],
+      "phut": 5,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(9/16) = -28/5 ; đáp án -28/5: khớp | rút gọn B = (√x+2)/(√x-2): khớp (thay 10 điểm) | ý 3 tự giải: [1/9, 9/4, 25] ; đáp án 25; 9/4; 1/9: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-08",
+      "vi_tri": "BAI:CAU1",
+      "dang": "x-nguyen-de-P-nguyen",
+      "nguon": {
+        "de": "Đề tham khảo kiểm tra cuối kì I Toán 9 theo cấu trúc Sở GD&ĐT Hà Nội, Đề số 01 (mathvn.com)",
+        "nam_hoc": "2026-2027",
+        "cau": "Câu I",
+        "url": "https://www.mathvn.com/2026/12/e-tham-khao-kiem-tra-cuoi-ki-1-mon-toan.html",
+        "nguyen_van": "Câu I. (2,0 điểm) Cho hai biểu thức A = (√x + 1)/(√x − 2) và B = √x/(√x + 2) + 4√x/(x − 4) với x ≥ 0, x ≠ 4. 1) Tính giá trị của biểu thức A khi x = 16. 2) Rút gọn biểu thức B. 3) Cho P = A − B. Tìm tất cả các giá trị nguyên của x để P nhận giá trị nguyên.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ dạng 'x nguyên để P nguyên' (P = k/(√x − 2)) nhưng đổi biểu thức: P = B : A với A = (√x − 3)/(√x + 1) nên ĐK có x ≠ 9 (A ≠ 0), và P = 3/(√x − 2) có ước ±1, ±3 → √x ∈ {1; 3; 5} → loại x = 9. Đề gốc (P = 1/(√x − 2), x ∈ {1; 9}) không có giá trị nào bị loại. Ý a: x = 1/4.",
+      "de_bai": "Cho hai biểu thức A = (√x − 3)/(√x + 1) và B = 4/(√x + 1) − 1/(√x − 2) với x ≥ 0, x ≠ 4, x ≠ 9.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 1/4.",
+          "kieu": "ans",
+          "dap_an": "-5/3",
+          "chap_nhan": ["−5/3"],
+          "loi_giai": ["x = 1/4 thoả mãn ĐKXĐ, √x = 1/2", "A = (1/2 − 3)/(1/2 + 1) = (−5/2)/(3/2) = −5/3"],
+          "dap_an_sai": [
+            {
+              "dap_an": "-11/5",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 1/4 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "(3√x-9)/(x-√x-2)",
+          "chap_nhan": ["3(√x-3)/((√x+1)(√x-2))", "(3√x−9)/(x−√x−2)"],
+          "loi_giai": [
+            "Mẫu chung (√x + 1)(√x − 2) = x − √x − 2",
+            "Tử: 4(√x − 2) − (√x + 1) = 3√x − 9 = 3(√x − 3)",
+            "B = 3(√x − 3)/[(√x + 1)(√x − 2)]"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(3√x-3)/(x-√x-2)",
+              "ma": "PHAN_PHOI",
+              "lo_hong": "Nhân phân phối thiếu: 4(√x − 2) viết thành 4√x − 2"
+            },
+            {
+              "dap_an": "(3√x-7)/(x-√x-2)",
+              "ma": "DAU",
+              "lo_hong": "Bỏ ngoặc sai: −(√x + 1) viết thành −√x + 1"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Cho P = B : A. Tìm tất cả các giá trị nguyên của x để P nhận giá trị nguyên.",
+          "kieu": "ans",
+          "dap_an": "1; 25",
+          "chap_nhan": ["25; 1", "x=1; x=25", "x = 1 hoặc x = 25", "{1; 25}"],
+          "loi_giai": [
+            "P = 3(√x − 3)/[(√x + 1)(√x − 2)] · (√x + 1)/(√x − 3) = 3/(√x − 2)",
+            "x nguyên: nếu x không chính phương thì √x vô tỉ, P vô tỉ (loại). Vậy √x nguyên và √x − 2 ∈ Ư(3) = {±1; ±3}",
+            "√x ∈ {3; 1; 5; −1}; loại √x = −1 → x ∈ {9; 1; 25}",
+            "Đối chiếu ĐKXĐ x ≠ 9 → x ∈ {1; 25}"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1; 9; 25",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ: x = 9 làm A = 0 (không chia được), cũng là ĐK đề cho"
+            },
+            {
+              "dap_an": "25",
+              "ma": "UOC_DUONG",
+              "lo_hong": "Chỉ xét ước dương của 3 (√x − 2 ∈ {1; 3}), rồi loại x = 9: thiếu ước âm −1"
+            },
+            {
+              "dap_an": "1; 3; 5",
+              "ma": "NOSQ",
+              "lo_hong": "Ghi giá trị √x, quên bình phương"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không nhắc 'đối chiếu'; x = 9 xuất hiện tự nhiên trong lời giải nên quên loại là lộ ngay.",
+        "H3: ba lỗi (quên ĐK / thiếu ước âm / quên bình phương) cho ba đáp số khác nhau.",
+        "H1: ý 2 có nhiều dạng viết tương đương; chấm bằng thay số nên dạng nào cũng được."
+      ],
+      "phut": 6,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(1/4) = -5/3 ; đáp án -5/3: khớp | rút gọn B = (3√x-9)/(x-√x-2): khớp (thay 10 điểm) | ý 3 tự giải: [1, 25] ; đáp án 1; 25: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-09",
+      "vi_tri": "BAI:CAU1",
+      "dang": "P<a-x-nguyen-to",
+      "nguon": {
+        "de": "THCS Ngọc Hà (Hà Nội), đề khảo sát chất lượng tháng 11",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài 2",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+        "nguyen_van": "Bài 2 (2 điểm). Cho biểu thức A = (1/(√x + 1) + 1/(√x − 1)).(x − 2√x + 1)/(2√x) và B = (√x + 1)/(√x − 3) với x > 0, x ≠ 1, x ≠ 9. a) Tính giá trị biểu thức B khi x = 4. b) Chứng minh rằng A = (√x − 1)/(√x + 1). c) Cho P = A.B. Tìm các số nguyên tố x để P < 1/2.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "B = (√x + 1)/(√x − 3) → (√x + 1)/(√x − 4), ĐK x ≠ 16: P < 1/2 ⇔ √x < 4 ⇔ x < 16, có 6 số nguyên tố (đề gốc x < 9 có 4). Mẫu √x − 4 đổi dấu nên nhân chéo không xét dấu cho vô nghiệm, lỗi này lộ ngay. Ý a: x = 4 → x = 7 − 4√3 (√(7 − 4√3) = 2 − √3, không phải √3 − 2). Ý b hỏi 'Rút gọn A'.",
+      "de_bai": "Cho hai biểu thức A = (1/(√x + 1) + 1/(√x − 1)) · (x − 2√x + 1)/(2√x) và B = (√x + 1)/(√x − 4) với x > 0, x ≠ 1, x ≠ 16.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức B khi x = 7 − 4√3.",
+          "kieu": "ans",
+          "dap_an": "5√3-9",
+          "chap_nhan": ["−9+5√3", "5√3−9"],
+          "loi_giai": [
+            "7 − 4√3 = (2 − √3)² nên √x = |2 − √3| = 2 − √3",
+            "B = (3 − √3)/(−2 − √3) = −(3 − √3)(2 − √3)/[(2 + √3)(2 − √3)] = −(9 − 5√3) = 5√3 − 9"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(3-5√3)/33",
+              "ma": "TRI_TUYET_DOI",
+              "lo_hong": "Viết √((2 − √3)²) = √3 − 2 (số âm): quên √(A²) = |A|"
+            },
+            {
+              "dap_an": "(24-20√3)/39",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 7 − 4√3 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức A.",
+          "kieu": "expr",
+          "dap_an": "(√x-1)/(√x+1)",
+          "chap_nhan": ["(√x−1)/(√x+1)", "(x-2√x+1)/(x-1)"],
+          "loi_giai": [
+            "1/(√x + 1) + 1/(√x − 1) = 2√x/(x − 1)",
+            "x − 2√x + 1 = (√x − 1)²",
+            "A = 2√x/[(√x − 1)(√x + 1)] · (√x − 1)²/(2√x) = (√x − 1)/(√x + 1)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(√x-1)/(x+√x)",
+              "ma": "QUY_DONG",
+              "lo_hong": "Cộng hai phân thức ra 2/(x − 1) (cộng tử với tử)"
+            },
+            {
+              "dap_an": "(√x+1)/(√x-1)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm, đảo tử và mẫu"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Cho P = A.B. Tìm các số nguyên tố x để P < 1/2.",
+          "kieu": "ans",
+          "dap_an": "2; 3; 5; 7; 11; 13",
+          "chap_nhan": ["2;3;5;7;11;13", "13; 11; 7; 5; 3; 2", "{2; 3; 5; 7; 11; 13}"],
+          "loi_giai": [
+            "P = (√x − 1)/(√x + 1) · (√x + 1)/(√x − 4) = (√x − 1)/(√x − 4)",
+            "P − 1/2 = (2√x − 2 − √x + 4)/[2(√x − 4)] = (√x + 2)/[2(√x − 4)] < 0",
+            "√x + 2 > 0 nên √x − 4 < 0 ⇔ x < 16; kết hợp ĐKXĐ: 0 < x < 16, x ≠ 1",
+            "x nguyên tố: x ∈ {2; 3; 5; 7; 11; 13}"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "NONE",
+              "ma": "NHAN_CHEO",
+              "lo_hong": "Nhân chéo 2(√x − 1) < √x − 4 mà không xét dấu mẫu √x − 4, ra √x < −2 nên kết luận vô nghiệm"
+            },
+            {
+              "dap_an": "2; 3",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x < 4 suy ra x < 4 (quên bình phương)"
+            },
+            {
+              "dap_an": "1; 2; 3; 5; 7; 11; 13",
+              "ma": "DK_NGUYEN_TO",
+              "lo_hong": "Tính cả x = 1 (1 không phải số nguyên tố, cũng bị loại theo ĐKXĐ)"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số ý 3 là 6 số, không đoán được; đề không gợi ý chuyển vế.",
+        "H3: ý 1 đo đúng √(A²) = |A| (mảnh C1); mỗi đáp án sai một lỗi.",
+        "H1: ý 1 đáp số có căn, gõ bằng nút √ (5√3 − 9 hoặc −9 + 5√3 đều được)."
+      ],
+      "phut": 6,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 B(7 - 4*sqrt(3)) = -49/11 - 15*sqrt(7 - 4*sqrt(3))/11 + 20*sqrt(3)*sqrt(7 - 4*sqrt(3))/33 + 80*sqrt(3)/33 ; đáp án 5√3-9: khớp | rút gọn A = (√x-1)/(√x+1): khớp (thay 10 điểm) | ý 3 tự giải: [2, 3, 5, 7, 11, 13] ; đáp án 2; 3; 5; 7; 11; 13: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-10",
+      "vi_tri": "BAI:CAU1",
+      "dang": "can-P<a-x-tu-nhien-nho-nhat",
+      "nguon": {
+        "de": "THCS Thành Công (Hà Nội), đề khảo sát tháng 11",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài 2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "Bài 2. (1,5 điểm) A = (√x − 1)/(√x + 2) và B = 3/(√x + 1) − (√x − 5)/(x − 1) với x ≥ 0; x ≠ 1. a) Tính giá trị của biểu thức A khi x = 16. b) Chứng minh: B = 2/(√x − 1). c) Đặt P = A.B. Tìm số tự nhiên x nhỏ nhất để √P < 2/3.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "A = (√x − 1)/(√x + 2) → (√x − 1)/(√x + 3), ngưỡng 2/3 → 1/2: √P < 1/2 ⇔ P < 1/4 ⇔ √x > 5 ⇔ x > 25, đáp số 26 (bẫy 25 do dấu nghiêm ngặt, 6 do quên bình phương, 2 do quên bình phương hai vế √P). Đề KHÔNG ghi ĐKXĐ, ý 2a hỏi ĐKXĐ của B (đáp số x ≥ 0, x ≠ 1: đối chứng với CAU1-04, CAU1-06 có x > 0). Ý a: x = 16 → x = 49.",
+      "de_bai": "Cho hai biểu thức A = (√x − 1)/(√x + 3) và B = 3/(√x + 1) − (√x − 5)/(x − 1).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 49.",
+          "kieu": "ans",
+          "dap_an": "3/5",
+          "chap_nhan": ["0,6"],
+          "loi_giai": ["√49 = 7", "A = (7 − 1)/(7 + 3) = 6/10 = 3/5"],
+          "dap_an_sai": [
+            {
+              "dap_an": "12/13",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 49 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2a",
+          "hoi": "Tìm điều kiện xác định của biểu thức B.",
+          "kieu": "ans",
+          "dap_an": "x ≥ 0; x ≠ 1",
+          "chap_nhan": ["x>=0; x≠1", "x ≥ 0, x khác 1"],
+          "loi_giai": [
+            "√x có nghĩa: x ≥ 0; √x + 1 > 0 với mọi x ≥ 0",
+            "x − 1 ≠ 0 → x ≠ 1",
+            "Vậy x ≥ 0, x ≠ 1"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≠ 1",
+              "ma": "NOROOT",
+              "lo_hong": "Chỉ xét mẫu, quên điều kiện để căn có nghĩa"
+            },
+            {
+              "dap_an": "x > 0; x ≠ 1",
+              "ma": "THUA_DK",
+              "lo_hong": "Loại thừa x = 0: không có √x ở mẫu, √x + 1 luôn dương"
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 1; x ≠ 5",
+              "ma": "THUA_TU",
+              "lo_hong": "Đặt điều kiện cho tử √x − 5 (tử được bằng 0)"
+            }
+          ],
+          "manh": "C2"
+        },
+        {
+          "nhan": "2b",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "2/(√x-1)",
+          "chap_nhan": ["2/(√x−1)", "(2√x+2)/(x-1)"],
+          "loi_giai": [
+            "Mẫu chung x − 1 = (√x + 1)(√x − 1)",
+            "Tử: 3(√x − 1) − (√x − 5) = 2√x + 2 = 2(√x + 1)",
+            "B = 2/(√x − 1)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(4√x-8)/(x-1)",
+              "ma": "DAU",
+              "lo_hong": "Bỏ ngoặc sai: −(√x − 5) viết thành +√x − 5"
+            },
+            {
+              "dap_an": "(2√x+4)/(x-1)",
+              "ma": "PHAN_PHOI",
+              "lo_hong": "Nhân phân phối thiếu: 3(√x − 1) viết thành 3√x − 1"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Đặt P = A.B. Tìm số tự nhiên x nhỏ nhất để √P < 1/2.",
+          "kieu": "ans",
+          "dap_an": "26",
+          "chap_nhan": ["x=26"],
+          "loi_giai": [
+            "P = (√x − 1)/(√x + 3) · 2/(√x − 1) = 2/(√x + 3) > 0 nên √P xác định",
+            "√P < 1/2 ⇔ P < 1/4 ⇔ √x + 3 > 8 ⇔ √x > 5 ⇔ x > 25",
+            "Số tự nhiên nhỏ nhất (thoả mãn x ≠ 1) là x = 26"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "25",
+              "ma": "STRICT",
+              "lo_hong": "Bất đẳng thức nghiêm ngặt: x > 25 nên không lấy x = 25"
+            },
+            {
+              "dap_an": "6",
+              "ma": "NOSQ",
+              "lo_hong": "Từ √x > 5 suy ra x > 5 (quên bình phương)"
+            },
+            {
+              "dap_an": "2",
+              "ma": "QUEN_BP_CAN",
+              "lo_hong": "Giải P < 1/2 (quên bình phương hai vế của √P < 1/2), ra x > 1"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không ghi ĐKXĐ; ý 3 có √P nên em phải tự thấy P > 0.",
+        "H3: ba đáp án sai 25, 6, 2 ứng với ba bước khác nhau.",
+        "H6: khác CAU1-02 (số nguyên nhỏ nhất, bẫy ĐK) ở chỗ có √P và bẫy dấu nghiêm ngặt.",
+        "Nguồn: ý 2a là phần phát triển (đề HN ghi sẵn ĐKXĐ); có thể tắt, khi đó thêm 'với x ≥ 0, x ≠ 1' vào đề."
+      ],
+      "phut": 6,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(49) = 3/5 ; đáp án 3/5: khớp | ĐKXĐ x ≥ 0; x ≠ 1: khớp (so trên 270 điểm thử 0..40) | rút gọn B = 2/(√x-1): khớp (thay 10 điểm) | ý 3 tự giải: [26] ; đáp án 26: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-11",
+      "vi_tri": "BAI:CAU1",
+      "dang": "tri-tuyet-doi-P=a",
+      "nguon": {
+        "de": "Phường Giảng Võ (Hà Nội), đề kiểm tra học kì 1",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+        "nguyen_van": "Bài II (2,0 điểm) Cho hai biểu thức A = (√x + 7)/√x và B = 1/(√x + 2) − √x/(√x − 2) − (2x − √x + 2)/(4 − x) với x > 0, x ≠ 4. 1) Tính giá trị của biểu thức A khi x = 9. 2) Chứng minh B = √x/(√x + 2). 3) Cho P = A · B. Tìm tất cả các giá trị của x để |P| = 5/3.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đề gốc P = (√x + 7)/(√x + 2) luôn dương nên |P| chỉ là trang trí (bỏ dấu giá trị tuyệt đối vẫn ra đúng). Đổi A = (√x + 7)/√x → (√x − 5)/√x để P = (√x − 5)/(√x + 2) đổi dấu được (−5/2 ≤ P < 1), vế phải 5/3 → 3/2: trường hợp P = 3/2 cho √x = −16 (loại), chỉ trường hợp P = −3/2 cho nghiệm √x = 4/5, x = 16/25. Em bỏ dấu giá trị tuyệt đối (chỉ giải P = 3/2) sẽ kết luận vô nghiệm, nên câu đo đúng kỹ năng xét hai trường hợp. Ý 1: x = 9 → x = 36. Ý 2 hỏi 'Rút gọn'.",
+      "de_bai": "Cho hai biểu thức A = (√x − 5)/√x và B = 1/(√x + 2) − √x/(√x − 2) − (2x − √x + 2)/(4 − x) với x > 0, x ≠ 4.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 36.",
+          "kieu": "ans",
+          "dap_an": "1/6",
+          "chap_nhan": ["x=1/6"],
+          "loi_giai": ["x = 36 thoả mãn ĐKXĐ, √36 = 6", "A = (6 − 5)/6 = 1/6"],
+          "dap_an_sai": [
+            {
+              "dap_an": "31/36",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 36 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "√x/(√x+2)",
+          "chap_nhan": ["(x-2√x)/(x-4)"],
+          "loi_giai": [
+            "−(2x − √x + 2)/(4 − x) = (2x − √x + 2)/(x − 4); mẫu chung x − 4",
+            "Tử: (√x − 2) − √x(√x + 2) + 2x − √x + 2 = x − 2√x = √x(√x − 2)",
+            "B = √x/(√x + 2)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(-3x-4)/(x-4)",
+              "ma": "DOI_DAU_MAU",
+              "lo_hong": "Giữ dấu trừ khi đổi 4 − x thành x − 4"
+            },
+            {
+              "dap_an": "√x/(√x-2)",
+              "ma": "RUT_NHAM",
+              "lo_hong": "Rút gọn nhầm nhân tử √x + 2 thay vì √x − 2"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Cho P = A.B. Tìm tất cả các giá trị của x để |P| = 3/2.",
+          "kieu": "ans",
+          "dap_an": "16/25",
+          "chap_nhan": ["x=16/25", "0,64"],
+          "loi_giai": [
+            "P = (√x − 5)/√x · √x/(√x + 2) = (√x − 5)/(√x + 2)",
+            "|P| = 3/2 ⇔ P = 3/2 hoặc P = −3/2",
+            "P = 3/2 ⇔ 2√x − 10 = 3√x + 6 ⇔ √x = −16 < 0 (loại)",
+            "P = −3/2 ⇔ 2√x − 10 = −3√x − 6 ⇔ 5√x = 4 ⇔ √x = 4/5 ⇔ x = 16/25 (thoả mãn x > 0, x ≠ 4)",
+            "Vậy x = 16/25"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "NONE",
+              "ma": "BO_TRI_TUYET_DOI",
+              "lo_hong": "Bỏ dấu giá trị tuyệt đối, chỉ giải P = 3/2 (ra √x = −16, loại) nên kết luận vô nghiệm: thiếu trường hợp P = −3/2"
+            },
+            {
+              "dap_an": "256; 16/25",
+              "ma": "SQNEG",
+              "lo_hong": "Nhận cả √x = −16 rồi bình phương ra x = 256: √x không âm"
+            },
+            {
+              "dap_an": "4/5",
+              "ma": "NOSQ",
+              "lo_hong": "Dừng ở √x = 4/5, quên tính x"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: P đổi dấu được nên dấu giá trị tuyệt đối có tác dụng thật: bỏ qua nó thì ra 'vô nghiệm', không thể đúng tình cờ (đã sửa so với bản đầu, khi P luôn dương).",
+        "H3: ba đáp án sai ứng với ba lỗi: thiếu trường hợp P = −3/2 / không loại √x âm / quên bình phương.",
+        "H6: khác CAU1-04 (phương trình bậc hai theo √x) ở chỗ có giá trị tuyệt đối, hai trường hợp bậc nhất theo √x."
+      ],
+      "phut": 5,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(36) = 1/6 ; đáp án 1/6: khớp | rút gọn B = √x/(√x+2): khớp (thay 10 điểm) | ý 3 tự giải: [16/25] ; đáp án 16/25: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    },
+    {
+      "id": "CAU1-12",
+      "vi_tri": "BAI:CAU1",
+      "dang": "bdt-ve-binh-phuong-doi-chieu-dk",
+      "nguon": {
+        "de": "THCS Trưng Vương (Hà Nội), đề khảo sát chất lượng tháng 12",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+        "nguyen_van": "Bài II. (2,0 điểm) Cho hai biểu thức A = (√x − 2)/(√x + 1) và B = 2/(√x − 2) + 1/(√x + 2) − (√x + 6)/(4 − x) với x ≥ 0, x ≠ 4. 1) Tính giá trị của biểu thức A khi x = 9. 2) Chứng minh B = 4/(√x − 2). 3) Xét biểu thức P = AB. Tìm x để P ≤ 3 − √x.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đề gốc: P = 4/(√x + 1) ≤ 3 − √x ⇔ (√x − 1)² ≤ 0 ⇔ x = 1. Đổi hệ số B (6, 2, √x + 10) để B = 9/(√x − 2), P = 9/(√x + 1), vế phải 5 − √x: P ≤ 5 − √x ⇔ (√x − 2)² ≤ 0 ⇔ x = 4, nhưng x = 4 bị loại theo ĐKXĐ nên không có giá trị nào (nút 'Vô nghiệm / không có giá trị nào'). Ý 1: x = 9 → x = 9/4. Ý 2 hỏi 'Rút gọn'.",
+      "de_bai": "Cho hai biểu thức A = (√x − 2)/(√x + 1) và B = 6/(√x − 2) + 2/(√x + 2) − (√x + 10)/(4 − x) với x ≥ 0, x ≠ 4.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính giá trị của biểu thức A khi x = 9/4.",
+          "kieu": "ans",
+          "dap_an": "-1/5",
+          "chap_nhan": ["−1/5", "-0,2"],
+          "loi_giai": ["x = 9/4 thoả mãn ĐKXĐ, √x = 3/2", "A = (3/2 − 2)/(3/2 + 1) = (−1/2)/(5/2) = −1/5"],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/13",
+              "ma": "NOSQRT",
+              "lo_hong": "Thay x = 9/4 vào chỗ √x"
+            }
+          ],
+          "manh": "C1"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Rút gọn biểu thức B.",
+          "kieu": "expr",
+          "dap_an": "9/(√x-2)",
+          "chap_nhan": ["9/(√x−2)", "(9√x+18)/(x-4)"],
+          "loi_giai": [
+            "−(√x + 10)/(4 − x) = (√x + 10)/(x − 4); mẫu chung x − 4",
+            "Tử: 6(√x + 2) + 2(√x − 2) + √x + 10 = 9√x + 18 = 9(√x + 2)",
+            "B = 9/(√x − 2)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(7√x-2)/(x-4)",
+              "ma": "DOI_DAU_MAU",
+              "lo_hong": "Giữ dấu trừ khi đổi 4 − x thành x − 4"
+            },
+            {
+              "dap_an": "(9√x+8)/(x-4)",
+              "ma": "PHAN_PHOI",
+              "lo_hong": "Nhân phân phối thiếu: 6(√x + 2) viết thành 6√x + 2"
+            }
+          ],
+          "manh": "C5"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Xét biểu thức P = A.B. Tìm x để P ≤ 5 − √x.",
+          "kieu": "ans",
+          "dap_an": "NONE",
+          "chap_nhan": [],
+          "loi_giai": [
+            "P = (√x − 2)/(√x + 1) · 9/(√x − 2) = 9/(√x + 1)",
+            "P ≤ 5 − √x ⇔ 9 ≤ (5 − √x)(√x + 1) (vì √x + 1 > 0) ⇔ x − 4√x + 4 ≤ 0 ⇔ (√x − 2)² ≤ 0",
+            "⇔ √x = 2 ⇔ x = 4, không thoả mãn ĐKXĐ (x ≠ 4)",
+            "Vậy không có giá trị nào của x thoả mãn"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "4",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ: x = 4 làm A, B không xác định"
+            },
+            {
+              "dap_an": "2",
+              "ma": "NOSQ",
+              "lo_hong": "Dừng ở √x = 2, quên tính x (và quên đối chiếu)"
+            },
+            {
+              "dap_an": "x ≥ 0; x ≠ 4",
+              "ma": "SAI_CHIEU",
+              "lo_hong": "Biến đổi ngược chiều thành (√x − 2)² ≥ 0 (luôn đúng) rồi lấy mọi x thuộc ĐKXĐ"
+            }
+          ],
+          "manh": "C7"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề viết 'Tìm x' như đề gốc, không gợi ý có hay không có nghiệm; nút 'Vô nghiệm' có ở mọi câu nên không lộ.",
+        "H2: đáp án NONE có thể bị đoán; nhưng muốn đoán phải bỏ qua 3 đáp số sai rất 'hợp lý', và CAU1-12 chỉ nên ra cùng các câu có nghiệm.",
+        "H3: lỗi chính được đo là đối chiếu ĐKXĐ; biến đổi về bình phương là bước của đề gốc."
+      ],
+      "phut": 6,
+      "kiem_tra": "Tự giải lại độc lập bằng script trong /tmp (sympy + mpmath 50 chữ số; biểu thức đọc thẳng từ de_bai, không từ lời giải): ý1 A(9/4) = -1/5 ; đáp án -1/5: khớp | rút gọn B = 9/(√x-2): khớp (thay 10 điểm) | ý 3 tập nghiệm (lưới 347 điểm 0..60, 0 điểm thoả): đáp án NONE: khớp | Ý 3 dạng tập số nguyên/nguyên tố/nhỏ nhất/lớn nhất: dò mọi số nguyên 0..5000 (x nguyên để P nguyên: 0..20000); dạng tập nghiệm: so trên lưới 347 điểm hữu tỉ 0..60; GTLN: lưới 5000 điểm. Đáp án sai khác nhau từng đôi và khác đáp án đúng (so bằng giá trị). Mọi chap_nhan được chuẩn hoá (bỏ 'S =', '{ }', 'x =', 'hoặc', tách bất đẳng thức kép) rồi so bằng giá trị với dap_an: khớp hết. Từng đáp án sai được dựng lại tay theo đúng lỗi ghi ở lo_hong."
+    }
+  ]
+}

@@ -1,0 +1,2849 @@
+{
+  "nhom": "kc_hinh",
+  "soan_ngay": "2026-12-14",
+  "nguon_da_doc": [
+    {
+      "ten": "Khảo sát lần 2 tháng 11, THCS Trần Phú B, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có lớp chữ. Bài IV.1 cột cờ (tan 56°), IV.2a tính góc HCA. Đề theo format thi vào 10 (120 phút) nhưng câu hình dùng được."
+    },
+    {
+      "ten": "Giữa kì 1, THCS & THPT Lương Thế Vinh, 2026–2027",
+      "url": "https://thi.tuyensinh247.com/de-thi-giua-hoc-ki-i-mon-toan-lop-9-truong-thcs-thpt-luong-the-vinh-hn-c30a91491.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 4.1 tàu ngầm lặn góc 23°. Đọc nhưng không dùng (trùng dạng a : sin với câu máy bay)."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Quảng Tân, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề là ảnh; tự đọc ảnh trang 1. Bài III đài quan sát 350 m, góc hạ 20°."
+    },
+    {
+      "ten": "Đề cương ôn tập HK1 Toán 9, THCS Giảng Võ 2, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-9-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có lớp chữ nhưng mất dấu =, °, ngoặc; đã đối chiếu ảnh trang 5–6. Bài 24 thang, 25 diều, 27 đĩa CD, 28 logo, 29 OA = 2R, 33 nửa đường tròn + tiếp tuyến, đề minh hoạ Bài III vòi phun, Bài IV chu vi AEF."
+    },
+    {
+      "ten": "Đề kiểm tra cuối kì I, THCS Ngô Gia Tự (Việt Hưng), 2025–2026, có hướng dẫn chấm",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề HK1 thật của năm trước, có ma trận và biểu điểm. Câu IV.1 máy bay góc 20°, độ cao 2000 m (đáp án 5847,6 m; lớp chữ ghi nhầm 'sin10'). Câu IV.2 hai tiếp tuyến, OH.OA = R²."
+    },
+    {
+      "ten": "Giữa kì 1, hệ thống Newton-Pascal, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài IV.1 quạt R = 22 cm, r = 10 cm, 145° (số đọc từ lời giải, hình là ảnh). Bài IV.2 hai tiếp tuyến MA, MB, OH.OM = R²."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Nguyễn Trường Tộ, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài IV: d ⊥ OB, d' ⊥ OC, cắt nhau tại A (hai tiếp tuyến). Chỉ có chứng minh."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Thành Công, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài 4.1 pizza 8 miếng (số đo cung), cạnh hộp từ diện tích 480 cm²."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Ngô Gia Tự (Bạch Mai), 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài IV.1 sân chơi: sân cát r = 3 m, cỏ rộng 1,5 m, lối vào cung COD = 60°."
+    },
+    {
+      "ten": "Khảo sát tháng 11, TH&THCS Tây Hồ, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài 4.1 hình vuông ABCD trong đường tròn R = 3 m, quạt AOB."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Ngô Sĩ Liên (đề 2), 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh trang 1; ý 2 (số nan tre) dựng lại từ lời giải. Câu IV quạt giấy 20 cm, 162°."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Yên Thường, 2026–2027 (và Trần Phú B Bài I.2, cùng câu)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-thuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài I.2 tấm bìa tròn chia 20 hình quạt như nhau (câu xác suất, dùng làm bối cảnh số đo cung)."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Ngọc Hà, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài 4.1 quạt OA = 25 cm, 140°, OD = 10 cm, π ≈ 3,14, làm tròn hàng phần trăm."
+    },
+    {
+      "ten": "Khảo sát tháng 12, THCS Trưng Vương, 2026–2027, có biểu điểm",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài IV.1 hoạ tiết 8 hình quạt, R = 4 dm, OA = 2,5 dm. Biểu điểm: 15,3075 ≈ 15,31 với π ≈ 3,14; phím π cho 15,315… ≈ 15,32, nên đổi yêu cầu làm tròn."
+    },
+    {
+      "ten": "Khảo sát lần 2, TH&THCS Đông Ngạc, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài IV.1 logo quạt OB = 60 cm, 60°, dây LED quanh toàn bộ đường viền."
+    },
+    {
+      "ten": "Khảo sát tháng 11, THCS Giảng Võ, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài IV.1 khăn đường kính 120 cm trên bàn 90 cm, phần rủ xuống, π ≈ 3,14, hàng phần trăm, m²."
+    },
+    {
+      "ten": "Khảo sát HK1, hệ thống Newton-Pascal, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Câu IV.1 khăn bàn đường kính 1,4 m rủ 15 cm. Không dùng (đã có câu khăn Giảng Võ)."
+    }
+  ],
+  "cau": [
+    {
+      "id": "KCH1-01",
+      "vi_tri": "KC:H1",
+      "dang": "ti-so-tu-ba-canh",
+      "nguon": {
+        "de": "Khảo sát lần 2 tháng 11, THCS Trần Phú B",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2a",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+        "nguyen_van": "Cho ∆ABC nhọn (AB < AC), đường cao AH. Gọi M, N lần lượt là chân các đường vuông góc kẻ từ H xuống AB, AC. a) Cho AH = 8 cm, HC = 6 cm. Tính độ dài AC và góc HCA (kết quả góc làm tròn đến độ).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ tam giác AHC vuông tại H với AH = 8, HC = 6; cho sẵn AC = 10 để bỏ bước Pythagore (đã đo ở chỗ khác), hỏi cos của góc HCA thay vì số đo góc: đáp số là tỉ số nên lộ đúng lỗi nhầm cạnh đối/kề, không lẫn lỗi bấm máy.",
+      "de_bai": "Cho tam giác AHC vuông tại H có AH = 8 cm, HC = 6 cm, AC = 10 cm. Tính cos của góc HCA.",
+      "hinh": {
+        "mo_ta": "Tam giác AHC vuông tại H, ba cạnh 8, 6, 10 cm; đánh dấu góc tại C.",
+        "diem": {
+          "H": [0, 0],
+          "C": [6, 0],
+          "A": [0, 8]
+        },
+        "doan": [
+          ["A", "H"],
+          ["H", "C"],
+          ["C", "A"]
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "H"],
+            "text": "8 cm"
+          },
+          {
+            "giua": ["H", "C"],
+            "text": "6 cm"
+          },
+          {
+            "giua": ["A", "C"],
+            "text": "10 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "C",
+            "tu": "H",
+            "den": "A",
+            "text": ""
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "3/5",
+          "chap_nhan": ["0,6", "0.6", "6/10"],
+          "loi_giai": [
+            "Với góc HCA (đỉnh C): cạnh kề là HC = 6, cạnh huyền là AC = 10.",
+            "cos HCA = HC/AC = 6/10 = 3/5."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "4/5",
+              "ma": "NHAM_DOI_KE",
+              "lo_hong": "Lấy cạnh đối AH thay cho cạnh kề (tính ra sin C, hoặc lấy theo góc A)."
+            },
+            {
+              "dap_an": "5/3",
+              "ma": "NGHICH_DAO",
+              "lo_hong": "Đảo ngược tỉ số: cạnh huyền lên tử."
+            },
+            {
+              "dap_an": "3/4",
+              "ma": "NHAM_COS_COT",
+              "lo_hong": "Lấy kề/đối (cot C) thay vì kề/huyền."
+            }
+          ],
+          "manh": "H1"
+        }
+      ],
+      "kieu_hong": [
+        "H1: đáp số phân số nhập được (3/5) và nhận cả 0,6.",
+        "H2: cho đủ ba cạnh để không phải dùng Pythagore; ba lỗi cho ba đáp số khác nhau, không đoán được từ đề.",
+        "H3: không làm tròn, không bấm máy, nên sai chỉ do chọn cạnh."
+      ],
+      "phut": 1,
+      "kiem_tra": "Script /tmp/kch/check.py: cos C = 6/10 = 0,6; sin C = 0,8; cot C = 0,75; 10/6 ≈ 1,667; bốn giá trị khác nhau."
+    },
+    {
+      "id": "KCH1-02",
+      "vi_tri": "KC:H1",
+      "dang": "goc-phu-nhau",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "[Không có câu gốc, chị Nam đã chốt giữ] Không có câu gốc trong 22 đề: đề Hà Nội hiếm hỏi riêng tỉ số của hai góc phụ nhau (THIET-KE mục 1: góc đặc biệt chỉ 2 đề), nhưng đây là mảnh bị dùng ngầm ở mọi bài 'góc hạ', 'góc với phương thẳng đứng' (KCH1-04, KCH1-06). Giữ một câu nhận biết nhanh để tách lỗi này khỏi lỗi chọn tỉ số.",
+      "de_bai": "Cho tam giác MNP vuông tại M. Tỉ số nào sau đây bằng cos N?",
+      "hinh": {
+        "mo_ta": "Tam giác MNP vuông tại M, không ghi số đo.",
+        "diem": {
+          "M": [0, 0],
+          "N": [5, 0],
+          "P": [0, 3.5]
+        },
+        "doan": [
+          ["M", "N"],
+          ["N", "P"],
+          ["P", "M"]
+        ],
+        "vuong": [
+          {
+            "dinh": "M",
+            "tu": "N",
+            "den": "P"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "choice",
+          "dap_an": "sin P",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Góc N và góc P phụ nhau (tổng 90°).",
+            "Hai góc phụ nhau thì sin góc này bằng cos góc kia: cos N = sin P (cùng bằng MN/NP)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "cos P",
+              "ma": "CUNG_TEN",
+              "lo_hong": "Nghĩ hai góc phụ nhau có cos bằng nhau (giữ nguyên tên tỉ số)."
+            },
+            {
+              "dap_an": "sin N",
+              "ma": "NHAM_SIN_COS",
+              "lo_hong": "Nhầm cos với sin của cùng một góc."
+            },
+            {
+              "dap_an": "tan P",
+              "ma": "NHAM_TAN",
+              "lo_hong": "Nhớ sai cặp: tan góc này bằng cot góc kia, không bằng cos."
+            }
+          ],
+          "manh": "H1",
+          "phuong_an": ["sin P", "cos P", "sin N", "tan P"]
+        }
+      ],
+      "kieu_hong": [
+        "H2: chọn một lần, 4 phương án, mỗi phương án sai ứng với một kiểu nhớ sai; không cho số đo góc nên không bấm máy dò được.",
+        "H1: không có hai cách hiểu: N, P là hai góc nhọn của tam giác vuông tại M."
+      ],
+      "phut": 1,
+      "kiem_tra": "Kiểm bằng toạ độ trong script: MN = 5, MP = 3,5, NP = √37,25; cos N = 5/√37,25 = sin P; cos P, sin N, tan P = 5/3,5 đều khác.",
+      "gan_nhan": ["khong-co-cau-goc"]
+    },
+    {
+      "id": "KCH1-03",
+      "vi_tri": "KC:H1",
+      "dang": "bong-cot-co-tan",
+      "nguon": {
+        "de": "Khảo sát lần 2 tháng 11, THCS Trần Phú B",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+        "nguyen_van": "Một cột cờ AB được dựng vuông góc với mặt sân trường nằm ngang tại chân cột cờ A. Vào một thời điểm trong ngày, các tia nắng mặt trời chiếu xuống tạo với mặt đất một góc bằng 56°. Lúc đó, bóng của đỉnh cột cờ B in trên mặt đất tại điểm C, khoảng cách từ chân cột cờ A đến điểm C đo được là 12 m (đoạn thẳng AC nằm hoàn toàn trên mặt đất). Tính chiều cao AB của cột cờ đó (kết quả làm tròn đến hàng đơn vị của mét).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên số liệu và yêu cầu làm tròn; rút gọn lời văn.",
+      "de_bai": "Một cột cờ AB dựng vuông góc với mặt sân nằm ngang tại chân cột A. Tia nắng mặt trời tạo với mặt đất một góc 56°, bóng của đỉnh B in trên mặt đất tại C, với AC = 12 m. Tính chiều cao AB của cột cờ (làm tròn đến hàng đơn vị của mét).",
+      "hinh": {
+        "mo_ta": "Cột cờ AB thẳng đứng, bóng AC nằm ngang 12 m, tia nắng BC tạo góc 56° tại C. Không ghi AB.",
+        "diem": {
+          "A": [0, 0],
+          "C": [12, 0],
+          "B": [0, 17.7907]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "C"],
+          ["B", "C"]
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "C"],
+            "text": "12 m"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "C",
+            "tu": "A",
+            "den": "B",
+            "text": "56°"
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "C"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "18",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Tam giác ABC vuông tại A, góc C = 56°, AB đối diện góc C, AC kề góc C.",
+            "tan C = AB/AC nên AB = 12 · tan 56° ≈ 17,79.",
+            "AB ≈ 18 m."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "8",
+              "ma": "NHAM_DOI_KE",
+              "lo_hong": "Đảo đối/kề: AB = 12 : tan 56° ≈ 8,09."
+            },
+            {
+              "dap_an": "10",
+              "ma": "DUNG_SIN",
+              "lo_hong": "Dùng sin thay tan: 12 · sin 56° ≈ 9,95 (coi AC là cạnh huyền)."
+            },
+            {
+              "dap_an": "7",
+              "ma": "DUNG_COS",
+              "lo_hong": "Dùng cos: 12 · cos 56° ≈ 6,71."
+            },
+            {
+              "dap_an": "21",
+              "ma": "TINH_HUYEN",
+              "lo_hong": "Tính cạnh huyền BC = 12 : cos 56° ≈ 21,46 rồi coi là chiều cao."
+            }
+          ],
+          "manh": "H1",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "m"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ghi rõ làm tròn đến hàng đơn vị, đơn vị m; mọi cách bấm máy ra 17,79… → 18.",
+        "H2: bốn tỉ số sai cho 8, 10, 7, 21, đều khác 18.",
+        "H5: một phép tính."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 12·tan56° = 17,7907 → 18; 12/tan56° = 8,094; 12·sin56° = 9,948; 12·cos56° = 6,710; 12/cos56° = 21,46. Khớp lời giải tham khảo (≈ 18 m). Làm tròn trung gian tan 56° ≈ 1,48 / 1,483 vẫn ra 18."
+    },
+    {
+      "id": "KCH1-04",
+      "vi_tri": "KC:H1",
+      "dang": "goc-ha",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Quảng Tân",
+        "nam_hoc": "2026–2027",
+        "cau": "III",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Từ một đài quan sát cao 350m so với mực nước biển, người ta nhìn thấy một chiếc thuyền bị nạn dưới góc 20° so với phương ngang của mực nước biển. Muốn đến cứu con thuyền thì phải đi quãng đường dài bao nhiêu mét?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ số liệu; nói rõ quãng đường tính từ chân đài (đề gốc để ngầm) và thêm yêu cầu làm tròn đến hàng đơn vị (đề gốc không ghi; vòng sửa 1 đổi từ hàng phần mười sang hàng đơn vị để làm tròn trung gian tan 20° không làm đổi đáp số).",
+      "de_bai": "Từ đỉnh một đài quan sát cao 350 m so với mực nước biển, người ta nhìn thấy một chiếc thuyền với góc hạ 20° (góc giữa tia nhìn và phương nằm ngang). Tính khoảng cách từ chân đài đến chiếc thuyền (làm tròn đến hàng đơn vị, đơn vị mét).",
+      "hinh": {
+        "mo_ta": "Đài AB thẳng đứng 350 m, thuyền C trên mặt nước. Tia ngang Ax từ A (nét đứt), góc hạ 20° giữa Ax và AC. Không ghi góc tại C, không ghi BC.",
+        "diem": {
+          "B": [0, 0],
+          "A": [0, 350],
+          "C": [961.6171, 0],
+          "X": [961.6171, 350]
+        },
+        "an_ten": ["X"],
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["A", "C"]
+        ],
+        "net_dut": [["A", "X"]],
+        "nhan": [
+          {
+            "giua": ["A", "B"],
+            "text": "350 m"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "A",
+            "tu": "X",
+            "den": "C",
+            "text": "20°"
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "B",
+            "tu": "A",
+            "den": "C"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "962",
+          "chap_nhan": ["972"],
+          "loi_giai": [
+            "Ax song song BC nên góc ACB = góc xAC = 20° (so le trong).",
+            "Tam giác ABC vuông tại B: tan ACB = AB/BC nên BC = 350 : tan 20° ≈ 961,6.",
+            "BC ≈ 962 m. (Lấy tan 20° ≈ 0,364 ra 961,5 ≈ 962; lấy tan 20° ≈ 0,36 ra 972, vẫn chấp nhận.)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "127",
+              "ma": "GOC_HA_SAI_CHO",
+              "lo_hong": "Đặt góc 20° ở đỉnh A (góc BAC) thay vì ở C: BC = 350 · tan 20° ≈ 127,4 (nhận cả 126 nếu lấy tan 20° ≈ 0,36)."
+            },
+            {
+              "dap_an": "1023",
+              "ma": "TINH_TIA_NHIN",
+              "lo_hong": "Tính độ dài tia nhìn AC = 350 : sin 20° ≈ 1023,3 thay vì khoảng cách trên mặt nước."
+            },
+            {
+              "dap_an": "120",
+              "ma": "DUNG_SIN",
+              "lo_hong": "Dùng 350 · sin 20° ≈ 119,7."
+            }
+          ],
+          "manh": "H1",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "m"
+        }
+      ],
+      "kieu_hong": [
+        "H1: hỏi rõ 'từ chân đài', làm tròn đến hàng đơn vị; làm tròn trung gian tan 20° (0,364 → 962; 0,36 → 972) đều được nhận.",
+        "H2: hình không ghi góc tại C, em phải tự chuyển góc hạ về góc C; đặt góc sai chỗ cho 127,4.",
+        "H3: chỉ một phép tính."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 350/tan20° = 961,617 → 962; tan20° ≈ 0,364 → 961,54 → 962; ≈ 0,36 → 972,2 → 972 (chap_nhan). Sai: 127,39 → 127; 1023,33 → 1023; 119,71 → 120."
+    },
+    {
+      "id": "KCH1-05",
+      "vi_tri": "KC:H1",
+      "dang": "tim-goc-thang",
+      "nguon": {
+        "de": "Đề cương ôn tập HK1 Toán 9, THCS Giảng Võ 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 24",
+        "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-9-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+        "nguyen_van": "Một cái thang có chiều dài AB = 4 m được đặt dựa vào một bức tường, khoảng cách từ chân thang đến chân tường là BH = 1,5 m. Tính số đo góc tạo bởi thang và phương nằm ngang trên mặt đất (Kết quả tính theo độ và làm tròn đến hàng đơn vị).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên.",
+      "de_bai": "Một cái thang dài AB = 4 m dựa vào bức tường thẳng đứng, chân thang B cách chân tường H một khoảng BH = 1,5 m. Tính số đo góc tạo bởi thang và mặt đất (làm tròn đến độ).",
+      "hinh": {
+        "mo_ta": "Thang AB dựa tường AH, chân thang B cách chân tường H 1,5 m. Đánh dấu góc ABH, không ghi số.",
+        "diem": {
+          "H": [0, 0],
+          "B": [1.5, 0],
+          "A": [0, 3.7081]
+        },
+        "doan": [
+          ["A", "H"],
+          ["H", "B"],
+          ["A", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "B"],
+            "text": "4 m"
+          },
+          {
+            "giua": ["B", "H"],
+            "text": "1,5 m"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "B",
+            "tu": "H",
+            "den": "A",
+            "text": ""
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "68",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Góc cần tìm là góc ABH; BH là cạnh kề, AB là cạnh huyền.",
+            "cos ABH = BH/AB = 1,5/4 = 0,375.",
+            "Góc ABH ≈ 67,98° ≈ 68°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "22",
+              "ma": "NHAM_SIN_COS",
+              "lo_hong": "Dùng sin ABH = 1,5/4 (coi BH là cạnh đối) → 22°, ra góc giữa thang và tường."
+            },
+            {
+              "dap_an": "21",
+              "ma": "DUNG_TAN_HUYEN",
+              "lo_hong": "Dùng tan = 1,5/4, đưa cạnh huyền vào tan → 20,56° ≈ 21°."
+            },
+            {
+              "dap_an": "69",
+              "ma": "DUNG_TAN_HUYEN_2",
+              "lo_hong": "Dùng tan = 4/1,5 → 69,44° ≈ 69°."
+            }
+          ],
+          "manh": "H1",
+          "lam_tron": "đến hàng đơn vị (độ)",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H1: hỏi rõ góc với mặt đất, làm tròn đến độ.",
+        "H2: đáp án sai 22° là góc phụ, bắt đúng lỗi nhầm sin/cos; 69° gần 68° nhưng vẫn khác sau làm tròn.",
+        "H5: một phép bấm máy."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: acos(0,375) = 67,976° → 68; asin(0,375) = 22,02°; atan(0,375) = 20,56°; atan(4/1,5) = 69,44°. cos = 0,375 đúng tuyệt đối, không có làm tròn trung gian."
+    },
+    {
+      "id": "KCH1-06",
+      "vi_tri": "KC:H1",
+      "dang": "dieu-goc-phuong-thang-dung",
+      "nguon": {
+        "de": "Đề cương ôn tập HK1 Toán 9, THCS Giảng Võ 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 25",
+        "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-9-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+        "nguyen_van": "Một chiếc diều với đoạn dây thả diều AB dài 100 m, dây thả diều tạo với phương thẳng đứng một góc 40° (hình bên). Tính chiều cao x của chiếc diều theo đơn vị mét (Kết quả làm tròn đến hàng đơn vị).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên; mô tả hình bằng lời để góc 40° nằm ở đỉnh A (diều), giữa dây và phương thẳng đứng.",
+      "de_bai": "Một chiếc diều ở vị trí A, dây thả diều AB dài 100 m (B là tay người cầm dây, coi như trên mặt đất). Dây tạo với phương thẳng đứng một góc 40°. Gọi H là hình chiếu của A trên mặt đất. Tính chiều cao AH của diều (làm tròn đến hàng đơn vị, đơn vị mét).",
+      "hinh": {
+        "mo_ta": "Diều A, dây AB 100 m, AH thẳng đứng; góc 40° tại A giữa dây và AH.",
+        "diem": {
+          "B": [0, 0],
+          "H": [64.2788, 0],
+          "A": [64.2788, 76.6044]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "H"],
+          ["A", "H"]
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "B"],
+            "text": "100 m"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "H",
+            "text": "40°"
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "77",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Góc 40° là góc BAH (tại A), AH kề góc này, AB là cạnh huyền.",
+            "cos BAH = AH/AB nên AH = 100 · cos 40° ≈ 76,60.",
+            "AH ≈ 77 m."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "64",
+              "ma": "GOC_VOI_MAT_DAT",
+              "lo_hong": "Coi 40° là góc với mặt đất (góc B): AH = 100 · sin 40° ≈ 64,28."
+            },
+            {
+              "dap_an": "84",
+              "ma": "DUNG_TAN",
+              "lo_hong": "Coi AB là cạnh góc vuông: AH = 100 · tan 40° ≈ 83,91."
+            },
+            {
+              "dap_an": "131",
+              "ma": "CHIA_COS",
+              "lo_hong": "AH = 100 : cos 40° ≈ 130,54 (cạnh huyền ở mẫu)."
+            }
+          ],
+          "manh": "H1",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "m"
+        }
+      ],
+      "kieu_hong": [
+        "H2: góc cho với phương thẳng đứng, không phải mặt đất: em quen 'sin = cao/dây' sẽ ra 64, bắt đúng lỗi góc phụ.",
+        "H1: ghi rõ đỉnh A, làm tròn, đơn vị."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 100·cos40° = 76,604 → 77; 100·sin40° = 64,28; 100·tan40° = 83,91; 100/cos40° = 130,54. Làm tròn trung gian cos 40° ≈ 0,77 / 0,766 vẫn ra 77."
+    },
+    {
+      "id": "KCH1-07",
+      "vi_tri": "KC:H1",
+      "dang": "may-bay-cat-canh-sin",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kì I, THCS Ngô Gia Tự (Việt Hưng), mã đề 01",
+        "nam_hoc": "2025–2026",
+        "cau": "IV.1",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Một chiếc máy bay đang cất cánh, đường bay của máy bay tạo với phương nằm ngang một góc 20°. Hỏi khi ở độ cao 2000m thì máy bay đã bay được một đoạn đường dài bao nhiêu mét? (Làm tròn kết quả tới hàng phần mười).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ số liệu; đổi làm tròn từ hàng phần mười (đề gốc, đáp án 5847,6) sang hàng đơn vị: với quãng đường hàng nghìn mét, hàng phần mười quá nhạy với làm tròn trung gian sin 20°.",
+      "de_bai": "Một chiếc máy bay cất cánh theo đường thẳng tạo với phương nằm ngang một góc 20°. Khi máy bay ở độ cao 2000 m thì nó đã bay được một đoạn đường dài bao nhiêu mét (làm tròn đến hàng đơn vị)?",
+      "hinh": {
+        "mo_ta": "Đường bay AB tạo góc 20° với mặt đất AH; độ cao BH 2000 m. Không ghi AB.",
+        "diem": {
+          "A": [0, 0],
+          "H": [5494.9548, 0],
+          "B": [5494.9548, 2000]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "H"],
+          ["B", "H"]
+        ],
+        "nhan": [
+          {
+            "giua": ["B", "H"],
+            "text": "2000 m"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "A",
+            "tu": "H",
+            "den": "B",
+            "text": "20°"
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "5848",
+          "chap_nhan": ["5882"],
+          "loi_giai": [
+            "Tam giác ABH vuông tại H, BH = 2000 đối diện góc A = 20°, AB là cạnh huyền.",
+            "sin A = BH/AB nên AB = 2000 : sin 20° ≈ 5847,6.",
+            "AB ≈ 5848 m. (sin 20° ≈ 0,342 ra 5848; sin 20° ≈ 0,34 ra 5882, vẫn chấp nhận.)"
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5495",
+              "ma": "TINH_HINH_CHIEU",
+              "lo_hong": "Dùng tan, tính quãng đường trên mặt đất AH = 2000 : tan 20° ≈ 5494,95."
+            },
+            {
+              "dap_an": "684",
+              "ma": "NHAN_SIN",
+              "lo_hong": "AB = 2000 · sin 20° (nhân thay vì chia)."
+            },
+            {
+              "dap_an": "2128",
+              "ma": "DUNG_COS",
+              "lo_hong": "Dùng cos: 2000 : cos 20° ≈ 2128,36."
+            }
+          ],
+          "manh": "H1",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "m"
+        }
+      ],
+      "kieu_hong": [
+        "H1: làm tròn hàng đơn vị; làm tròn trung gian sin 20° (0,342 → 5848; 0,34 → 5882) đều được nhận.",
+        "H2: không có đáp số tròn đoán được.",
+        "Đây là câu duy nhất trong nhóm lấy từ đề HK1 thật có biểu điểm."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 2000/sin20° = 5847,609 → 5848 (đề gốc 5847,6); sin20° ≈ 0,342 → 5847,95 → 5848; ≈ 0,34 → 5882 (chap_nhan). Sai: 5494,95 → 5495; 684,04 → 684; 2128,36 → 2128."
+    },
+    {
+      "id": "KCD3-01",
+      "vi_tri": "KC:D3",
+      "dang": "vi-tri-d-va-R-duong-kinh",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "[Không có câu gốc, chị Nam đã chốt giữ] Không có câu gốc: 22 đề Hà Nội chỉ hỏi tiếp tuyến trong bài chứng minh (Câu IV), không hỏi so sánh d với R bằng số. Giữ một câu nhận biết vì đây là mảnh gốc của D3 (SGK KNTT Bài 16) và bẫy cho đường kính thay bán kính rất hay gặp.",
+      "de_bai": "Cho đường tròn tâm O có đường kính 9 cm và đường thẳng a. Khoảng cách từ O đến đường thẳng a bằng 4,5 cm. Đường thẳng a và đường tròn có bao nhiêu điểm chung?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "int",
+          "dap_an": "1",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Bán kính R = 9 : 2 = 4,5 cm.",
+            "d = 4,5 cm = R nên a tiếp xúc với đường tròn: có 1 điểm chung."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2",
+              "ma": "DUONG_KINH",
+              "lo_hong": "So d = 4,5 với đường kính 9 (quên chia đôi) nên kết luận d < R, cắt nhau."
+            },
+            {
+              "dap_an": "0",
+              "ma": "NHAM_CHIEU",
+              "lo_hong": "Nhớ sai quan hệ: nghĩ d = R hoặc d gần R là không giao nhau."
+            }
+          ],
+          "manh": "D3"
+        }
+      ],
+      "kieu_hong": [
+        "H2: chỉ có 3 đáp số khả dĩ nên đoán đúng 1/3; bù bằng bẫy đường kính (đáp 2) và trọng số đoán của câu int.",
+        "H6: chỉ một câu so d với R trong nhóm; các câu còn lại đo tính chất tiếp tuyến."
+      ],
+      "phut": 1,
+      "kiem_tra": "Tay + script: R = 4,5 = d → 1 điểm chung; so với đường kính 9 → 2; hai đáp án sai khác đáp án đúng.",
+      "gan_nhan": ["khong-co-cau-goc"]
+    },
+    {
+      "id": "KCD3-02",
+      "vi_tri": "KC:D3",
+      "dang": "do-dai-tiep-tuyen",
+      "nguon": {
+        "de": "Đề cương ôn tập HK1 Toán 9, THCS Giảng Võ 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 29",
+        "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-9-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O; R) và một điểm A sao cho OA = 2R, vẽ các tiếp tuyến AB, AC với đường tròn (O) (B và C là các tiếp điểm). Vẽ đường kính BOD của đường tròn (O).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đổi OA = 2R thành số cụ thể (R = 5 cm, OA = 9 cm) và hỏi độ dài tiếp tuyến: đo đúng mảnh 'tiếp tuyến vuông góc bán kính tại tiếp điểm' + Pythagore. Chọn số để đáp số có căn (2√14), không đoán được.",
+      "de_bai": "Cho đường tròn (O; 5 cm) và điểm A cách O một khoảng 9 cm. Kẻ tiếp tuyến AB với đường tròn (B là tiếp điểm). Tính độ dài AB (viết kết quả chính xác dưới dạng căn, hoặc làm tròn đến hàng phần trăm).",
+      "hinh": {
+        "mo_ta": "Đường tròn (O; 5), A ngoài đường tròn, OA = 9, tiếp tuyến AB. Không vẽ kí hiệu góc vuông (đó là mảnh cần đo).",
+        "diem": {
+          "O": [0, 0],
+          "A": [9, 0],
+          "B": [2.7778, 4.1574]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 5
+          }
+        ],
+        "doan": [
+          ["O", "B"],
+          ["O", "A"],
+          ["A", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "B"],
+            "text": "5 cm"
+          },
+          {
+            "giua": ["O", "A"],
+            "text": "9 cm"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "2√14",
+          "chap_nhan": ["√56", "2căn14", "7,48", "7.48"],
+          "loi_giai": [
+            "AB là tiếp tuyến tại B nên AB ⊥ OB, tam giác OAB vuông tại B.",
+            "AB² = OA² − OB² = 81 − 25 = 56.",
+            "AB = √56 = 2√14 (cm)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "√106",
+              "ma": "CONG_BINH_PHUONG",
+              "lo_hong": "Coi OA là cạnh góc vuông: AB² = 81 + 25 (không nhận ra vuông tại B, OA là cạnh huyền)."
+            },
+            {
+              "dap_an": "4",
+              "ma": "TRU_THANG",
+              "lo_hong": "Lấy AB = OA − R = 9 − 5 (nghĩ B nằm trên đoạn OA)."
+            },
+            {
+              "dap_an": "√14",
+              "ma": "QUEN_HE_SO",
+              "lo_hong": "Rút gọn căn sai: √56 = √14."
+            }
+          ],
+          "manh": "D3"
+        }
+      ],
+      "kieu_hong": [
+        "H1: đề ghi rõ hai dạng được nhận: căn chính xác (2√14, √56) hoặc làm tròn hàng phần trăm (7,48).",
+        "H2: đáp số không phải số đẹp; ba lỗi cho ba giá trị khác nhau.",
+        "H3: tách khỏi phần chứng minh bốn điểm cùng thuộc đường tròn."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: √(81 − 25) = 7,4833 = 2√14; √106 = 10,30; 9 − 5 = 4; √14 = 3,74. Toạ độ B = (25/9; 5√56/9) thoả OB = 5, OB·BA = 0. √56 = 7,4833 → 7,48."
+    },
+    {
+      "id": "KCD3-03",
+      "vi_tri": "KC:D3",
+      "dang": "hai-tiep-tuyen-goc",
+      "nguon": {
+        "de": "Giữa kì 1, hệ thống Newton-Pascal",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O; R) và điểm M cố định nằm ngoài (O). Từ M kẻ các tiếp tuyến MA, MB tới đường tròn (O), với A, B là các tiếp điểm. a) Chứng minh bốn điểm M, A, O, B cùng thuộc một đường tròn.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình hai tiếp tuyến MA, MB; cho số đo góc AOB, hỏi góc AMB: đo mảnh 'tiếp tuyến ⊥ bán kính' trong tứ giác MAOB (tổng hai góc AOB và AMB bằng 180°).",
+      "de_bai": "Từ điểm M nằm ngoài đường tròn (O), kẻ hai tiếp tuyến MA, MB với đường tròn (A, B là các tiếp điểm). Biết góc AOB = 124°. Tính số đo góc AMB.",
+      "hinh": {
+        "mo_ta": "Hai tiếp tuyến MA, MB; ghi góc AOB = 124°. Không vẽ kí hiệu vuông tại A, B, không ghi góc tại M.",
+        "diem": {
+          "O": [0, 0],
+          "M": [6.3902, 0],
+          "A": [1.4084, 2.6488],
+          "B": [1.4084, -2.6488]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 3
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"],
+          ["M", "A"],
+          ["M", "B"]
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "B",
+            "den": "A",
+            "text": "124°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "56",
+          "chap_nhan": ["56°"],
+          "loi_giai": [
+            "MA ⊥ OA, MB ⊥ OB (tiếp tuyến vuông góc với bán kính tại tiếp điểm), nên góc MAO = góc MBO = 90°.",
+            "Tổng các góc của tứ giác MAOB bằng 360°: góc AMB = 360° − 90° − 90° − 124° = 56°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "124",
+              "ma": "BANG_NHAU",
+              "lo_hong": "Cho rằng góc AMB bằng góc AOB."
+            },
+            {
+              "dap_an": "62",
+              "ma": "CHIA_DOI",
+              "lo_hong": "Lấy một nửa góc AOB (nhầm với góc AOM)."
+            },
+            {
+              "dap_an": "236",
+              "ma": "LAY_PHAN_BU_360",
+              "lo_hong": "Lấy 360° − 124° (quên hai góc vuông tại tiếp điểm)."
+            }
+          ],
+          "manh": "D3",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: hình không ghi góc vuông dưới dạng số; em phải biết tiếp tuyến ⊥ bán kính.",
+        "H6: khác KCD3-05 (một tiếp tuyến, tam giác vuông) ở hình và cách hỏi."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: 360 − 180 − 124 = 56; toạ độ A = (3cos62°; 3sin62°), M = (3/cos62°; 0): góc AMB đo bằng vectơ = 56,0°."
+    },
+    {
+      "id": "KCD3-04",
+      "vi_tri": "KC:D3",
+      "dang": "hai-tiep-tuyen-tam-giac-can",
+      "nguon": {
+        "de": "Giữa kì 1, hệ thống Newton-Pascal",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O; R) và điểm M cố định nằm ngoài (O). Từ M kẻ các tiếp tuyến MA, MB tới đường tròn (O), với A, B là các tiếp điểm. … b) Gọi giao điểm của MO và AB là H. Chứng minh MO ⊥ AB và OH ⋅ OM = R².",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Vòng sửa 1: thay câu chu vi tam giác AEF (trùng ý CAU4-09 ý 3). Nay giữ hình hai tiếp tuyến MA, MB của đề gốc, cho góc AMB = 50°, hỏi góc MAB: đo mảnh 'hai đoạn tiếp tuyến bằng nhau' (MA = MB nên tam giác MAB cân).",
+      "de_bai": "Từ điểm M nằm ngoài đường tròn (O), kẻ hai tiếp tuyến MA, MB với đường tròn (A, B là các tiếp điểm). Biết góc AMB = 50°. Tính số đo góc MAB.",
+      "hinh": {
+        "mo_ta": "Hai tiếp tuyến tại A, B cắt nhau tại M, góc AMB = 50°; nối dây AB; đánh dấu góc MAB (không ghi số).",
+        "diem": {
+          "O": [0, 0],
+          "M": [7.0986, 0],
+          "A": [1.2679, 2.7189],
+          "B": [1.2679, -2.7189]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 3
+          }
+        ],
+        "doan": [
+          ["M", "A"],
+          ["M", "B"],
+          ["A", "B"]
+        ],
+        "net_dut": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "goc": [
+          {
+            "dinh": "M",
+            "tu": "B",
+            "den": "A",
+            "text": "50°"
+          },
+          {
+            "dinh": "A",
+            "tu": "M",
+            "den": "B",
+            "text": ""
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "65",
+          "chap_nhan": ["65°"],
+          "loi_giai": [
+            "MA, MB là hai tiếp tuyến cắt nhau tại M nên MA = MB: tam giác MAB cân tại M.",
+            "Góc MAB = (180° − 50°) : 2 = 65°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "90",
+              "ma": "TIEP_TUYEN_VUONG_DAY",
+              "lo_hong": "Nghĩ tiếp tuyến vuông góc với dây AB (nhầm với vuông góc bán kính OA)."
+            },
+            {
+              "dap_an": "50",
+              "ma": "BANG_GOC_DINH",
+              "lo_hong": "Cho rằng góc MAB bằng góc AMB."
+            },
+            {
+              "dap_an": "25",
+              "ma": "NUA_GOC_DINH",
+              "lo_hong": "Lấy nửa góc AMB (nhầm với góc AMO)."
+            },
+            {
+              "dap_an": "130",
+              "ma": "PHAN_BU",
+              "lo_hong": "Lấy 180° − 50° rồi quên chia đôi."
+            }
+          ],
+          "manh": "D3",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số 65 không lộ từ đề; mỗi lỗi một giá trị.",
+        "H6: khác KCD3-03 (tứ giác MAOB, cần tiếp tuyến ⊥ bán kính) và không trùng Câu 4 (chu vi bằng hai lần tiếp tuyến)."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: (180 − 50)/2 = 65; dựng toạ độ A = (3cos65°; 3sin65°), M = (3/cos65°; 0): góc AMB = 50,0°, góc MAB = 65,0°."
+    },
+    {
+      "id": "KCD3-05",
+      "vi_tri": "KC:D3",
+      "dang": "tiep-tuyen-vuong-goc-ban-kinh-goc",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kì I, THCS Ngô Gia Tự (Việt Hưng)",
+        "nam_hoc": "2025–2026",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O;R). Từ điểm A nằm ngoài đường tròn kẻ các tiếp tuyến AB, AC với đường tròn (B, C là các tiếp điểm). Gọi H là giao điểm của OA và BC. a) Chứng minh các điểm A, B, C, O cùng thuộc một đường tròn.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Rút về một tiếp tuyến MA, cho góc AMO, hỏi góc AOM: đo mảnh 'tiếp tuyến ⊥ bán kính' trong tam giác vuông (biểu điểm câu gốc chấm riêng ý 'tam giác OAB vuông tại B' 0,25).",
+      "de_bai": "Cho đường tròn (O) và điểm M nằm ngoài đường tròn. Kẻ tiếp tuyến MA với đường tròn (A là tiếp điểm). Biết góc AMO = 35°. Tính số đo góc AOM.",
+      "hinh": {
+        "mo_ta": "Tiếp tuyến MA; ghi góc AMO = 35°, đánh dấu góc AOM. Không vẽ kí hiệu vuông tại A.",
+        "diem": {
+          "O": [0, 0],
+          "M": [5.2303, 0],
+          "A": [1.7207, 2.4575]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 3
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["A", "M"],
+          ["O", "M"]
+        ],
+        "goc": [
+          {
+            "dinh": "M",
+            "tu": "A",
+            "den": "O",
+            "text": "35°"
+          },
+          {
+            "dinh": "O",
+            "tu": "M",
+            "den": "A",
+            "text": ""
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "55",
+          "chap_nhan": ["55°"],
+          "loi_giai": ["MA là tiếp tuyến tại A nên MA ⊥ OA, góc OAM = 90°.", "Góc AOM = 90° − 35° = 55°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "145",
+              "ma": "QUEN_GOC_VUONG",
+              "lo_hong": "Không biết góc OAM vuông: lấy 180° − 35°."
+            },
+            {
+              "dap_an": "35",
+              "ma": "BANG_NHAU",
+              "lo_hong": "Cho rằng hai góc nhọn bằng nhau."
+            },
+            {
+              "dap_an": "110",
+              "ma": "GAP_DOI",
+              "lo_hong": "Nhầm với góc AOB của hình hai tiếp tuyến (2 · 55°)."
+            }
+          ],
+          "manh": "D3",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: hình cố ý không vẽ kí hiệu góc vuông tại A, em phải tự biết tiếp tuyến ⊥ bán kính.",
+        "H6: khác KCD3-03 (tứ giác, hai tiếp tuyến)."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: 90 − 35 = 55; toạ độ A = (3cos55°; 3sin55°), M = (3/sin35°; 0): đo lại góc OMA = 35,0°, góc AOM = 55,0°, OA ⊥ AM."
+    },
+    {
+      "id": "KCD3-06",
+      "vi_tri": "KC:D3",
+      "dang": "hai-tiep-tuyen-OH",
+      "nguon": {
+        "de": "Giữa kì 1, hệ thống Newton-Pascal",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2b",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "b) Gọi giao điểm của MO và AB là H. Chứng minh MO ⊥ AB và OH ⋅ OM = R².",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Biến ý chứng minh thành tính số: R = 6 cm, OM = 10 cm, hỏi OH. Đo mảnh 'MO ⊥ AB tại H' (đường nối tâm với giao điểm hai tiếp tuyến) cùng tam giác vuông OAM. Bẫy chính: tưởng H nằm trên đường tròn.",
+      "de_bai": "Từ điểm M nằm ngoài đường tròn (O; 6 cm), kẻ hai tiếp tuyến MA, MB với đường tròn (A, B là các tiếp điểm). Biết OM = 10 cm. Gọi H là giao điểm của OM và AB. Tính độ dài OH.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O; 6), OM = 10, hai tiếp tuyến MA, MB, H = OM ∩ AB. Không kí hiệu vuông góc tại H, không ghi OH.",
+        "diem": {
+          "O": [0, 0],
+          "M": [10, 0],
+          "A": [3.6, 4.8],
+          "B": [3.6, -4.8],
+          "H": [3.6, 0]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 6
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"],
+          ["M", "A"],
+          ["M", "B"],
+          ["A", "B"],
+          ["O", "M"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "A"],
+            "text": "6 cm"
+          },
+          {
+            "diem": "M",
+            "text": "OM = 10 cm"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "3,6",
+          "chap_nhan": ["3.6", "18/5"],
+          "loi_giai": [
+            "MA = MB, OA = OB nên OM là trung trực của AB: OM ⊥ AB tại H.",
+            "Tam giác OAM vuông tại A (tiếp tuyến ⊥ bán kính), AH là đường cao: OA² = OH · OM.",
+            "OH = 36 : 10 = 3,6 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "4",
+              "ma": "H_TREN_DUONG_TRON",
+              "lo_hong": "Lấy OH = OM − R = 10 − 6 (nghĩ H là giao điểm của OM với đường tròn)."
+            },
+            {
+              "dap_an": "6,4",
+              "ma": "NHAM_DOAN_MH",
+              "lo_hong": "Tính MH = MA² : OM = 64 : 10 thay vì OH."
+            },
+            {
+              "dap_an": "8",
+              "ma": "TINH_MA",
+              "lo_hong": "Tính MA = √(100 − 36) rồi dừng."
+            },
+            {
+              "dap_an": "5",
+              "ma": "TRUNG_DIEM",
+              "lo_hong": "Coi H là trung điểm của OM."
+            }
+          ],
+          "manh": "D3",
+          "don_vi": "cm"
+        }
+      ],
+      "kieu_hong": [
+        "H3: câu cần cả tính chất hai tiếp tuyến lẫn hệ thức lượng (b² = ab'); ghi manh D3 vì lỗi hay gặp nhất là H_TREN_DUONG_TRON, không phải hệ thức. Nếu cần đo thuần hệ thức thì xem nhóm H2/H3.",
+        "H2: bốn lỗi cho bốn giá trị khác 3,6."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 6²/10 = 3,6; toạ độ A = (3,6; 4,8) thoả |OA| = 6, OA ⊥ AM; 10 − 6 = 4; 8²/10 = 6,4; √64 = 8; 10/2 = 5."
+    },
+    {
+      "id": "KCD3-07",
+      "vi_tri": "KC:D3",
+      "dang": "nua-duong-tron-tiep-tuyen-tinh-R",
+      "nguon": {
+        "de": "Đề cương ôn tập HK1 Toán 9, THCS Giảng Võ 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 33",
+        "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-9-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+        "nguyen_van": "Cho nửa đường tròn (O; R) đường kính AB. Vẽ hai tiếp tuyến Ax, By với nửa đường tròn đó. Trên tia Ax lấy điểm M sao cho AM > R. Từ điểm M kẻ tiếp tuyến MC với nửa đường tròn (O) (C là tiếp điểm). Tia MC cắt tia By tại D. a) Chứng minh rằng MD = MA + BD và ∆OMD vuông. b) Cho AM = 2R. Tính BD và chu vi tứ giác ABDM.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đảo chiều: cho AM = 9 cm, BD = 4 cm, hỏi bán kính. Đo mảnh 'hai tiếp tuyến cắt nhau' (CM = AM, CD = BD, góc MOD vuông, OC ⊥ MD). Đáp số 6 không lộ từ đề (cần R² = CM · CD).",
+      "de_bai": "Cho nửa đường tròn tâm O đường kính AB. Kẻ các tiếp tuyến Ax, By với nửa đường tròn (Ax, By cùng nằm trên nửa mặt phẳng bờ AB chứa nửa đường tròn). Một tiếp tuyến khác của nửa đường tròn, tiếp xúc tại C, cắt Ax tại M và By tại D. Biết AM = 9 cm, BD = 4 cm. Tính bán kính của nửa đường tròn.",
+      "hinh": {
+        "mo_ta": "Nửa đường tròn đường kính AB, tiếp tuyến Ax, By; tiếp tuyến tại C cắt Ax ở M, By ở D. Chỉ ghi AM = 9 cm, BD = 4 cm; không ghi bán kính. Toạ độ đúng tỉ lệ (không hiện cho em).",
+        "diem": {
+          "A": [-6, 0],
+          "B": [6, 0],
+          "O": [0, 0],
+          "M": [-6, 9],
+          "D": [6, 4],
+          "C": [2.3077, 5.5385],
+          "X": [-6, 11],
+          "Y": [6, 11]
+        },
+        "an_ten": ["X", "Y"],
+        "cung": [
+          {
+            "tam": "O",
+            "r": 6,
+            "tu": 0,
+            "den": 180
+          }
+        ],
+        "doan": [
+          ["A", "B"],
+          ["A", "X"],
+          ["B", "Y"],
+          ["M", "D"]
+        ],
+        "net_dut": [
+          ["O", "M"],
+          ["O", "D"],
+          ["O", "C"]
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "M"],
+            "text": "9 cm"
+          },
+          {
+            "giua": ["B", "D"],
+            "text": "4 cm"
+          },
+          {
+            "diem": "X",
+            "text": "x"
+          },
+          {
+            "diem": "Y",
+            "text": "y"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "6",
+          "chap_nhan": ["6 cm"],
+          "loi_giai": [
+            "Tính chất hai tiếp tuyến cắt nhau: CM = AM = 9, CD = BD = 4; OM, OD là phân giác của góc AOC, COB nên góc MOD = 90°.",
+            "OC ⊥ MD (tiếp tuyến ⊥ bán kính), nên trong tam giác vuông MOD: OC² = CM · CD = 36.",
+            "R = OC = 6 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "6,5",
+              "ma": "NUA_MD",
+              "lo_hong": "Lấy R = MD : 2 = 13 : 2 (nghĩ MD là đường kính)."
+            },
+            {
+              "dap_an": "12",
+              "ma": "DUONG_KINH",
+              "lo_hong": "Tính đúng nhưng ra đường kính AB = 2R thay vì bán kính."
+            },
+            {
+              "dap_an": "13",
+              "ma": "LAY_MD",
+              "lo_hong": "Lấy MD = MA + BD = 13 làm đáp số."
+            },
+            {
+              "dap_an": "5",
+              "ma": "PYTAGO_SAI",
+              "lo_hong": "Lấy hiệu MA − BD = 5 rồi dừng."
+            }
+          ],
+          "manh": "D3",
+          "don_vi": "cm"
+        }
+      ],
+      "kieu_hong": [
+        "H3: cần hai mảnh nhỏ (đoạn tiếp tuyến bằng nhau, góc MOD vuông) đều thuộc D3; lỗi DUONG_KINH, NUA_MD tách được.",
+        "H2: đáp số 6 không đoán được từ 9 và 4 nếu không biết R² = 9 · 4."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: C = M + (9/13)(D − M) = (2,3077; 5,5385), |OC| = 6,0000; OC ⊥ MD; |CM| = 9, |CD| = 4; √(9·4) = 6."
+    },
+    {
+      "id": "KCD4-01",
+      "vi_tri": "KC:D4",
+      "dang": "chia-deu-hinh-quat",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Thành Công",
+        "nam_hoc": "2026–2027",
+        "cau": "4.1a",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "Một chiếc bánh pizza hình tròn được chia thành 8 miếng như nhau bởi 4 nhát cắt qua tâm. a) Mỗi miếng bánh có dạng một hình quạt tròn ứng với cung bao nhiêu độ?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi 8 miếng thành 15 miếng (45° quá quen, đoán được); bỏ chi tiết 'nhát cắt qua tâm' vì 15 là số lẻ, thay bằng 'cắt từ tâm'.",
+      "de_bai": "Một chiếc bánh hình tròn được cắt từ tâm thành 15 miếng hình quạt bằng nhau. Mỗi miếng bánh là hình quạt tròn ứng với cung có số đo bao nhiêu độ?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "24",
+          "chap_nhan": ["24°"],
+          "loi_giai": ["Cả đường tròn có số đo 360°.", "Mỗi miếng ứng với cung 360° : 15 = 24°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "12",
+              "ma": "DUNG_180",
+              "lo_hong": "Lấy cả đường tròn là 180°."
+            },
+            {
+              "dap_an": "48",
+              "ma": "NUA_SO_MIENG",
+              "lo_hong": "Nghĩ mỗi nhát cắt qua tâm tạo 2 miếng nên chia 360° cho 15 : 2."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đổi số miếng để đáp số không phải 45°/60° quen thuộc.",
+        "H6: câu chia đều duy nhất; các câu D4 khác hỏi cung lớn, cộng cung, dây cung."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: 360/15 = 24; 180/15 = 12; 360/7,5 = 48."
+    },
+    {
+      "id": "KCD4-02",
+      "vi_tri": "KC:D4",
+      "dang": "cung-lon-hai-vanh-dong-tam",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Ngô Gia Tự (Bạch Mai)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Người ta làm một sân chơi hình tròn cho trẻ em gồm khu sân cát ở giữa, phần trồng cỏ xung quanh và một lối vào như hình vẽ bên. Phần sân cát là hình tròn có bán kính 3m, phần trồng cỏ có bề rộng là 1,5m; nhưng phần lối vào giới hạn bởi hai cung nhỏ AB, CD và hai đoạn thẳng BC, AD thì không trồng cỏ. Biết sđ cung CD = 60°.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Vòng sửa 1: đổi bối cảnh và số để không trùng KCD5-03 (sân 3 m/4,5 m). Giữ ý của câu gốc: lối vào giới hạn bởi hai cung đồng tâm cùng góc ở tâm. Nay là bánh xe hai vành 20 cm/33 cm, góc 48°. Đo mảnh 'cung lớn = 360° − cung nhỏ' và 'cùng góc ở tâm thì cùng số đo cung dù bán kính khác'.",
+      "de_bai": "Một bánh xe có hai vành tròn đồng tâm O: vành trong bán kính 20 cm, vành ngoài bán kính 33 cm. Trên vành trong lấy hai điểm C, D sao cho số đo cung nhỏ CD bằng 48°. Tia OD, OC cắt vành ngoài lần lượt tại A, B. Tính số đo cung lớn AB của vành ngoài.",
+      "hinh": {
+        "mo_ta": "Hai đường tròn đồng tâm O (vành trong 20 cm, vành ngoài 33 cm). D, C trên vành trong; tia OD, OC cắt vành ngoài tại A, B. Ghi góc COD = 48°. Không ghi cung AB.",
+        "diem": {
+          "O": [0, 0],
+          "D": [20, 0],
+          "C": [13.3826, 14.8629],
+          "A": [33, 0],
+          "B": [22.0813, 24.5238]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 20
+          },
+          {
+            "tam": "O",
+            "r": 33
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "D"],
+            "text": "20 cm"
+          },
+          {
+            "diem": "A",
+            "text": "OA = 33 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "D",
+            "den": "C",
+            "text": "48°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "312",
+          "chap_nhan": ["312°"],
+          "loi_giai": [
+            "A thuộc tia OD, B thuộc tia OC nên góc AOB = góc COD = 48°: cung nhỏ AB = 48°.",
+            "Cung lớn AB = 360° − 48° = 312°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "48",
+              "ma": "CUNG_NHO",
+              "lo_hong": "Trả lời số đo cung nhỏ."
+            },
+            {
+              "dap_an": "79,2",
+              "ma": "TI_LE_BAN_KINH",
+              "lo_hong": "Nghĩ số đo cung tăng theo bán kính: 48° · 33/20."
+            },
+            {
+              "dap_an": "132",
+              "ma": "DUNG_180",
+              "lo_hong": "Lấy 180° − 48° (nửa đường tròn)."
+            },
+            {
+              "dap_an": "280,8",
+              "ma": "TI_LE_BAN_KINH_CUNG_LON",
+              "lo_hong": "Lấy 360° − 79,2° (vừa nhân theo tỉ lệ bán kính vừa lấy cung lớn)."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: phải nhận ra số đo cung không đổi khi đổi bán kính và phải lấy cung lớn; số 48° không phải góc quen.",
+        "H1: nói rõ 'cung lớn AB của vành ngoài'.",
+        "H6: khác bối cảnh và số với KCD5-03."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: 360 − 48 = 312; 48·33/20 = 79,2; 180 − 48 = 132; 360 − 79,2 = 280,8; toạ độ A, B cùng tia với D, C."
+    },
+    {
+      "id": "KCD4-03",
+      "vi_tri": "KC:D4",
+      "dang": "chia-deu-cung-khong-ke",
+      "nguon": {
+        "de": "Khảo sát tháng 11, TH&THCS Tây Hồ",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 4.1a",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+        "nguyen_van": "Trên 1 mảnh đất hình tròn bán kính R=3m, người ta dựng hình vuông ABCD như hình vẽ. a) Tính diện tích quạt AOB (ứng với cung AB nhỏ)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Vòng sửa 1: đáp số 90° (hình vuông) quá dễ đoán. Giữ ý của câu gốc (các đỉnh chia đều đường tròn, góc ở tâm của một phần), đổi thành 5 cọc chia đều đường tròn và hỏi cung nhỏ giữa hai cọc không kề nhau. Không cần kiến thức đa giác đều.",
+      "de_bai": "Trên một mảnh đất hình tròn tâm O, người ta cắm 5 chiếc cọc A, B, C, D, E (theo thứ tự đó) trên đường tròn sao cho chúng chia đường tròn thành 5 cung bằng nhau. Tính số đo cung nhỏ AC.",
+      "hinh": {
+        "mo_ta": "Năm cọc A, B, C, D, E trên đường tròn tâm O, chia đều (theo chiều kim đồng hồ). Không ghi số đo.",
+        "diem": {
+          "O": [0, 0],
+          "A": [0.0, 5.0],
+          "B": [4.7553, 1.5451],
+          "C": [2.9389, -4.0451],
+          "D": [-2.9389, -4.0451],
+          "E": [-4.7553, 1.5451]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 5
+          }
+        ],
+        "net_dut": [
+          ["O", "A"],
+          ["O", "C"]
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "144",
+          "chap_nhan": ["144°"],
+          "loi_giai": [
+            "Mỗi cung giữa hai cọc liên tiếp có số đo 360° : 5 = 72°.",
+            "Cung nhỏ AC gồm hai cung AB và BC: 2 · 72° = 144° (< 180°)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "72",
+              "ma": "MOT_CUNG",
+              "lo_hong": "Chỉ tính một cung giữa hai cọc liên tiếp."
+            },
+            {
+              "dap_an": "216",
+              "ma": "CUNG_LON",
+              "lo_hong": "Lấy cung đi qua D, E (cung lớn AC)."
+            },
+            {
+              "dap_an": "108",
+              "ma": "GOC_DA_GIAC",
+              "lo_hong": "Lấy số đo góc trong của ngũ giác đều (nhầm góc ở tâm với góc ở đỉnh)."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số 144 không phải góc quen; ba lỗi cho ba giá trị khác.",
+        "H6: bối cảnh cọc trên mảnh đất tròn, khác các câu chia quạt."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: toạ độ 5 cọc cách đều; góc AOC = 144,0°; 360/5 = 72; 360 − 144 = 216; góc trong ngũ giác đều = 108."
+    },
+    {
+      "id": "KCD4-04",
+      "vi_tri": "KC:D4",
+      "dang": "cong-cung-diem-khong-nam-giua",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "[Không có câu gốc, chị Nam đã chốt giữ] Không có câu gốc trong 22 đề (đề chỉ dùng cung trong bối cảnh quạt/bánh). Giữ vì PHAM-VI-HK1 ghi đây là lỗi hay gặp nhất của D4 ('cộng số đo cung sai khi điểm không nằm giữa') và câu nhanh, một ô.",
+      "de_bai": "Ba cabin A, B, C nằm trên vành một vòng đu quay hình tròn tâm O. Đi dọc vành đu quay từ A đến C qua B, ta có số đo cung nhỏ AB bằng 80° và số đo cung nhỏ BC bằng 110°. Tính số đo cung nhỏ AC.",
+      "hinh": {
+        "mo_ta": "Ba cabin A, B, C trên đường tròn; ghi cung AB 80°, cung BC 110° (theo hướng A → B → C). Không ghi gì về cung AC.",
+        "diem": {
+          "O": [0, 0],
+          "A": [4, 0],
+          "B": [0.6946, 3.9392],
+          "C": [-3.9392, -0.6946]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 4
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"],
+          ["O", "C"]
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "A",
+            "den": "B",
+            "text": "80°"
+          },
+          {
+            "dinh": "O",
+            "tu": "B",
+            "den": "C",
+            "text": "110°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "170",
+          "chap_nhan": ["170°"],
+          "loi_giai": [
+            "Cung đi từ A qua B đến C có số đo 80° + 110° = 190° > 180°, nên đó là cung lớn AC.",
+            "Cung nhỏ AC = 360° − 190° = 170°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "190",
+              "ma": "CONG_THANG",
+              "lo_hong": "Cộng hai cung mà không kiểm tra tổng vượt 180° (đó là cung lớn)."
+            },
+            {
+              "dap_an": "30",
+              "ma": "TRU_HAI_CUNG",
+              "lo_hong": "Lấy 110° − 80°, nghĩ A nằm giữa B và C."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không nói 'cung lớn/cung nhỏ' của cung ABC, em phải tự nhận ra 190° > 180°.",
+        "H1: nói rõ thứ tự đi từ A qua B đến C, hình có số đo."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: góc A = 0°, B = 80°, C = 190°: cung chứa B = 190°, cung nhỏ AC = min(190, 170) = 170.",
+      "gan_nhan": ["khong-co-cau-goc"]
+    },
+    {
+      "id": "KCD4-05",
+      "vi_tri": "KC:D4",
+      "dang": "quat-nan-chia-cung",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Ngô Sĩ Liên (đề 2)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "Một người thợ thủ công làm một chiếc quạt giấy. Khi xòe ra hết cỡ, phần mặt giấy của chiếc quạt có dạng một hình quạt tròn với bán kính 20 cm và góc ở tâm 162°. (Ý 2, dựng lại từ lời giải: khoảng cách giữa đỉnh hai nan tre liên tiếp đo dọc theo cung là 3,14 cm, hai nan ngoài cùng nằm sát hai mép; hỏi số nan tre, đáp số 19 nan.)",
+        "do_tin_cay": "dung-lai"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ ý quạt nan tre của đề gốc nhưng đổi số (vòng sửa 1: tránh trùng hình quạt 162° với KCD5-02): góc mở 156°, 13 nan. Đảo câu hỏi: số đo cung giữa hai nan liên tiếp. Đo 'số đo cung' + bẫy đếm nan thay vì đếm khoảng.",
+      "de_bai": "Một chiếc quạt giấy khi xoè hết cỡ có góc ở tâm 156°. Quạt có 13 nan tre, hai nan ngoài cùng nằm ở hai mép quạt và các nan chia góc ở tâm thành các phần bằng nhau. Tính số đo cung giữa đầu hai nan tre liên tiếp.",
+      "hinh": {
+        "mo_ta": "Quạt giấy mở 156°, 13 nan chia đều, hai nan ngoài cùng ở hai mép. Chỉ ghi 156° ở tâm; không ghi góc giữa hai nan.",
+        "diem": {
+          "O": [0, 0],
+          "N1": [4.8907, 1.0396],
+          "N2": [4.5315, 2.1131],
+          "N3": [3.9401, 3.0783],
+          "N4": [3.1466, 3.8857],
+          "N5": [2.1919, 4.494],
+          "N6": [1.1248, 4.8719],
+          "N7": [0.0, 5.0],
+          "N8": [-1.1248, 4.8719],
+          "N9": [-2.1919, 4.494],
+          "N10": [-3.1466, 3.8857],
+          "N11": [-3.9401, 3.0783],
+          "N12": [-4.5315, 2.1131],
+          "N13": [-4.8907, 1.0396]
+        },
+        "an_ten": ["N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "N9", "N10", "N11", "N12", "N13"],
+        "cung": [
+          {
+            "tam": "O",
+            "r": 5,
+            "tu": 12,
+            "den": 168,
+            "to": true
+          }
+        ],
+        "doan": [
+          ["O", "N1"],
+          ["O", "N2"],
+          ["O", "N3"],
+          ["O", "N4"],
+          ["O", "N5"],
+          ["O", "N6"],
+          ["O", "N7"],
+          ["O", "N8"],
+          ["O", "N9"],
+          ["O", "N10"],
+          ["O", "N11"],
+          ["O", "N12"],
+          ["O", "N13"]
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "N1",
+            "den": "N13",
+            "text": "156°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "13",
+          "chap_nhan": ["13°"],
+          "loi_giai": [
+            "13 nan chia góc 156° thành 12 phần bằng nhau.",
+            "Mỗi phần là góc ở tâm 156° : 12 = 13°, nên cung giữa hai nan liên tiếp có số đo 13°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "12",
+              "ma": "DEM_NAN",
+              "lo_hong": "Chia cho số nan (13) thay vì số khoảng (12): 156 : 13 = 12."
+            },
+            {
+              "dap_an": "30",
+              "ma": "DUNG_360",
+              "lo_hong": "Lấy 360° : 12 (dùng cả đường tròn thay vì góc mở của quạt)."
+            },
+            {
+              "dap_an": "78",
+              "ma": "NUA_GOC",
+              "lo_hong": "Lấy 156° : 2."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H1: đáp số nguyên; lỗi đếm nan cũng ra số nguyên (12) nên bắt được chính xác.",
+        "H3: không tính độ dài cung, chỉ số đo, tách khỏi D5.",
+        "H6: số liệu khác hẳn KCD5-02 (162°, 20 cm)."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: 156/12 = 13; 156/13 = 12; 360/12 = 30; 156/2 = 78."
+    },
+    {
+      "id": "KCD4-06",
+      "vi_tri": "KC:D4",
+      "dang": "tam-bia-20-hinh-quat",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Yên Thường (cùng câu: Trần Phú B lần 2, Bài I.2)",
+        "nam_hoc": "2026–2027",
+        "cau": "I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-thuong-ha-noi.html",
+        "nguyen_van": "Một tấm bìa cứng hình tròn được chia thành 20 hình quạt như nhau và đánh số 1; 2; 3;...; 20 như hình bên, được gắn vào trục quay có mũi tên cố định ở tâm. Quay tấm bìa xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. Tính xác suất của biến cố A: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy bối cảnh tấm bìa 20 hình quạt (câu xác suất) để hỏi số đo cung nhỏ giữa hai điểm chính giữa của hai hình quạt xa nhau: đo 'mỗi hình quạt 18°' + 'cung nhỏ ≤ 180°' + đếm khoảng.",
+      "de_bai": "Một tấm bìa hình tròn tâm O được chia thành 20 hình quạt bằng nhau, đánh số liên tiếp 1; 2; 3; …; 20 theo chiều kim đồng hồ. Gọi P là điểm chính giữa cung của hình quạt số 2 và Q là điểm chính giữa cung của hình quạt số 15 (P, Q nằm trên vành tấm bìa). Tính số đo cung nhỏ PQ.",
+      "hinh": {
+        "mo_ta": "Tấm bìa chia 20 hình quạt bằng nhau, đánh số 1–20 theo chiều kim đồng hồ (quạt 1 bắt đầu ở đỉnh trên). P, Q là điểm chính giữa cung của quạt 2 và quạt 15. Không ghi số đo.",
+        "diem": {
+          "O": [0, 0],
+          "P": [2.27, 4.455],
+          "Q": [-4.9384, -0.7822],
+          "R0": [0.0, 5.0],
+          "R1": [1.5451, 4.7553],
+          "R2": [2.9389, 4.0451],
+          "R3": [4.0451, 2.9389],
+          "R4": [4.7553, 1.5451],
+          "R5": [5.0, 0.0],
+          "R6": [4.7553, -1.5451],
+          "R7": [4.0451, -2.9389],
+          "R8": [2.9389, -4.0451],
+          "R9": [1.5451, -4.7553],
+          "R10": [0.0, -5.0],
+          "R11": [-1.5451, -4.7553],
+          "R12": [-2.9389, -4.0451],
+          "R13": [-4.0451, -2.9389],
+          "R14": [-4.7553, -1.5451],
+          "R15": [-5.0, -0.0],
+          "R16": [-4.7553, 1.5451],
+          "R17": [-4.0451, 2.9389],
+          "R18": [-2.9389, 4.0451],
+          "R19": [-1.5451, 4.7553],
+          "S1": [0.6257, 3.9508],
+          "S2": [1.816, 3.564],
+          "S3": [2.8284, 2.8284],
+          "S4": [3.564, 1.816],
+          "S5": [3.9508, 0.6257],
+          "S6": [3.9508, -0.6257],
+          "S7": [3.564, -1.816],
+          "S8": [2.8284, -2.8284],
+          "S9": [1.816, -3.564],
+          "S10": [0.6257, -3.9508],
+          "S11": [-0.6257, -3.9508],
+          "S12": [-1.816, -3.564],
+          "S13": [-2.8284, -2.8284],
+          "S14": [-3.564, -1.816],
+          "S15": [-3.9508, -0.6257],
+          "S16": [-3.9508, 0.6257],
+          "S17": [-3.564, 1.816],
+          "S18": [-2.8284, 2.8284],
+          "S19": [-1.816, 3.564],
+          "S20": [-0.6257, 3.9508]
+        },
+        "an_ten": [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17",
+          "R18",
+          "R19",
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20"
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 5
+          }
+        ],
+        "doan": [
+          ["O", "R0"],
+          ["O", "R1"],
+          ["O", "R2"],
+          ["O", "R3"],
+          ["O", "R4"],
+          ["O", "R5"],
+          ["O", "R6"],
+          ["O", "R7"],
+          ["O", "R8"],
+          ["O", "R9"],
+          ["O", "R10"],
+          ["O", "R11"],
+          ["O", "R12"],
+          ["O", "R13"],
+          ["O", "R14"],
+          ["O", "R15"],
+          ["O", "R16"],
+          ["O", "R17"],
+          ["O", "R18"],
+          ["O", "R19"]
+        ],
+        "nhan": [
+          {
+            "diem": "S1",
+            "text": "1"
+          },
+          {
+            "diem": "S2",
+            "text": "2"
+          },
+          {
+            "diem": "S3",
+            "text": "3"
+          },
+          {
+            "diem": "S4",
+            "text": "4"
+          },
+          {
+            "diem": "S5",
+            "text": "5"
+          },
+          {
+            "diem": "S6",
+            "text": "6"
+          },
+          {
+            "diem": "S7",
+            "text": "7"
+          },
+          {
+            "diem": "S8",
+            "text": "8"
+          },
+          {
+            "diem": "S9",
+            "text": "9"
+          },
+          {
+            "diem": "S10",
+            "text": "10"
+          },
+          {
+            "diem": "S11",
+            "text": "11"
+          },
+          {
+            "diem": "S12",
+            "text": "12"
+          },
+          {
+            "diem": "S13",
+            "text": "13"
+          },
+          {
+            "diem": "S14",
+            "text": "14"
+          },
+          {
+            "diem": "S15",
+            "text": "15"
+          },
+          {
+            "diem": "S16",
+            "text": "16"
+          },
+          {
+            "diem": "S17",
+            "text": "17"
+          },
+          {
+            "diem": "S18",
+            "text": "18"
+          },
+          {
+            "diem": "S19",
+            "text": "19"
+          },
+          {
+            "diem": "S20",
+            "text": "20"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "126",
+          "chap_nhan": ["126°"],
+          "loi_giai": [
+            "Mỗi hình quạt ứng với cung 360° : 20 = 18°.",
+            "Từ chính giữa quạt 2 đến chính giữa quạt 15 (đi theo chiều số tăng) cách 13 hình quạt: 13 · 18° = 234° > 180°.",
+            "Cung nhỏ PQ = 360° − 234° = 126° (đi theo chiều ngược lại qua các quạt 16, …, 20, 1: 7 hình quạt)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "234",
+              "ma": "CUNG_LON",
+              "lo_hong": "Đếm theo chiều số tăng, ra cung lớn và không so với 180°."
+            },
+            {
+              "dap_an": "252",
+              "ma": "DEM_CA_HAI_DAU",
+              "lo_hong": "Đếm 15 − 2 + 1 = 14 hình quạt (tính cả hai đầu) rồi nhân 18°."
+            },
+            {
+              "dap_an": "108",
+              "ma": "DEM_CA_HAI_DAU_CUNG_NHO",
+              "lo_hong": "Đếm 14 quạt rồi lấy 360° − 252° (biết lấy cung nhỏ nhưng đếm sai khoảng)."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H1: định nghĩa P, Q là điểm chính giữa cung để khoảng cách là số nguyên lần 18°.",
+        "H2: đáp số không lộ; ba lỗi tách được.",
+        "H5: tính nhẩm, dưới 2 phút."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: góc P = 63°, Q = −171°: hiệu 234°, cung nhỏ = 126°; 14·18 = 252; 360 − 252 = 108."
+    },
+    {
+      "id": "KCD4-07",
+      "vi_tri": "KC:D4",
+      "dang": "day-bang-ban-kinh",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "[Không có câu gốc, chị Nam đã chốt giữ] Vòng sửa 1: dây bằng bán kính (60°) quá dễ đoán. Đổi thành cho góc giữa thanh nẹp và nan OA (26°), em dùng tam giác OAB cân (OA = OB) để tìm góc ở tâm rồi số đo cung.",
+      "de_bai": "Một chiếc vòng trang trí hình tròn tâm O bán kính 20 cm. Người ta gắn một thanh nẹp thẳng AB với hai đầu A, B nằm trên vòng, sao cho thanh nẹp tạo với đoạn OA một góc OAB = 26°. Tính số đo cung nhỏ AB.",
+      "hinh": {
+        "mo_ta": "Vòng tròn tâm O bán kính 20 cm, thanh nẹp AB; ghi góc OAB = 26°. Không ghi góc AOB.",
+        "diem": {
+          "O": [0, 0],
+          "A": [20, 0],
+          "B": [-12.3132, 15.7602]
+        },
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 20
+          }
+        ],
+        "doan": [["A", "B"]],
+        "net_dut": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "A"],
+            "text": "20 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "O",
+            "text": "26°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "ans",
+          "dap_an": "128",
+          "chap_nhan": ["128°"],
+          "loi_giai": [
+            "OA = OB (bán kính) nên tam giác OAB cân tại O: góc OBA = góc OAB = 26°.",
+            "Góc AOB = 180° − 2 · 26° = 128°, nên cung nhỏ AB có số đo 128°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "26",
+              "ma": "LAY_GOC_DAY",
+              "lo_hong": "Lấy luôn góc OAB làm số đo cung."
+            },
+            {
+              "dap_an": "52",
+              "ma": "GAP_DOI",
+              "lo_hong": "Lấy 2 · 26°."
+            },
+            {
+              "dap_an": "154",
+              "ma": "QUEN_CAN",
+              "lo_hong": "Lấy 180° − 26° (không dùng góc OBA = OAB)."
+            },
+            {
+              "dap_an": "232",
+              "ma": "CUNG_LON",
+              "lo_hong": "Trả lời cung lớn 360° − 128°."
+            }
+          ],
+          "manh": "D4",
+          "don_vi": "°"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số 128 không đoán được; bốn lỗi cho bốn giá trị khác.",
+        "H3: cần tam giác cân (lớp 7) để ra góc ở tâm; lỗi QUEN_CAN tách được."
+      ],
+      "phut": 1,
+      "kiem_tra": "check.py: 180 − 52 = 128; toạ độ B = 20(cos128°; sin128°): góc OAB đo lại = 26,0°; 360 − 128 = 232.",
+      "gan_nhan": ["khong-co-cau-goc"]
+    },
+    {
+      "id": "KCD5-01",
+      "vi_tri": "KC:D5",
+      "dang": "do-dai-cung-quat-giay",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Ngọc Hà",
+        "nam_hoc": "2026–2027",
+        "cau": "4.1a",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+        "nguyen_van": "Một chiếc quạt giấy khi mở hết cỡ có dạng như hình vẽ. Biết OA bằng 25cm và góc AOB = 140°. Phần nan quạt để trống (không dán giấy) có OD bằng 10 cm. a) Tính độ dài cung tròn AB của chiếc quạt khi mở hết cỡ. (Lấy π ≈ 3,14 và làm tròn kết quả đến hàng phần trăm).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ số liệu, bỏ chi tiết OD (không dùng ở ý này). Đổi làm tròn từ hàng phần trăm sang hàng phần mười: với π ≈ 3,14 ra 61,06 còn phím π ra 61,09; làm tròn hàng phần mười cả hai đều 61,1.",
+      "de_bai": "Một chiếc quạt giấy khi mở hết cỡ có dạng hình quạt tròn tâm O, bán kính OA = 25 cm, góc AOB = 140°. Tính độ dài cung tròn AB (lấy π ≈ 3,14 hoặc dùng phím π, làm tròn kết quả đến hàng phần mười, đơn vị cm).",
+      "hinh": {
+        "mo_ta": "Quạt tâm O bán kính 25 cm, góc 140°.",
+        "diem": {
+          "O": [0, 0],
+          "A": [-23.4923, 8.5505],
+          "B": [23.4923, 8.5505]
+        },
+        "cung": [
+          {
+            "tam": "O",
+            "r": 25,
+            "tu": 20,
+            "den": 160
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "A"],
+            "text": "25 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "B",
+            "den": "A",
+            "text": "140°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "61,1",
+          "chap_nhan": ["61.1"],
+          "loi_giai": [
+            "Độ dài cung n°: l = πRn/180.",
+            "l = π · 25 · 140/180 = 175π/9 ≈ 61,06 (π ≈ 3,14) hoặc 61,09 (phím π).",
+            "l ≈ 61,1 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "763,6",
+              "ma": "DIEN_TICH_QUAT",
+              "lo_hong": "Dùng công thức diện tích hình quạt πR²n/360 (≈ 763,2 với π ≈ 3,14; ≈ 763,6 với phím π)."
+            },
+            {
+              "dap_an": "30,5",
+              "ma": "CHIA_360",
+              "lo_hong": "Dùng πRn/360 (quên nhân 2 của chu vi 2πR), hoặc dùng R = 12,5 như nửa bán kính."
+            },
+            {
+              "dap_an": "157,1",
+              "ma": "QUEN_N",
+              "lo_hong": "Tính cả chu vi 2πR, quên nhân n/360 (157,0 với π ≈ 3,14)."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng phần mười",
+          "don_vi": "cm"
+        }
+      ],
+      "kieu_hong": [
+        "H1: chọn làm tròn hàng phần mười để π ≈ 3,14 và phím π ra cùng 61,1.",
+        "H2: các công thức sai cho giá trị cách xa.",
+        "H3: không cần đổi đơn vị, một công thức."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 3,14·25·140/180 = 61,056 → 61,1; π·25·140/180 = 61,087 → 61,1. Sai: πR²n/360 = 763,19/763,58; πRn/360 = 30,53/30,54; 2πR = 157,0/157,08."
+    },
+    {
+      "id": "KCD5-02",
+      "vi_tri": "KC:D5",
+      "dang": "dien-tich-quat-giay",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Ngô Sĩ Liên (đề 2)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "Một người thợ thủ công làm một chiếc quạt giấy. Khi xòe ra hết cỡ, phần mặt giấy của chiếc quạt có dạng một hình quạt tròn với bán kính 20 cm và góc ở tâm 162°. (Lấy π ≈ 3,14 giả sử phần nếp gấp, mép dán và bề dày của các nan tre là không đáng kể). 1) Tính diện tích mặt giấy của chiếc quạt đó (làm tròn kết quả đến hàng đơn vị của cm²).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên số liệu và yêu cầu làm tròn; π ≈ 3,14 ra 565,2 và phím π ra 565,49, cả hai làm tròn 565.",
+      "de_bai": "Khi xoè hết cỡ, phần mặt giấy của một chiếc quạt có dạng hình quạt tròn bán kính 20 cm, góc ở tâm 162°. Tính diện tích mặt giấy của chiếc quạt (lấy π ≈ 3,14, làm tròn kết quả đến hàng đơn vị, đơn vị cm²).",
+      "hinh": {
+        "mo_ta": "Mặt giấy quạt: hình quạt bán kính 20 cm, góc 162° (tô).",
+        "diem": {
+          "O": [0, 0],
+          "A": [-19.7538, 3.1287],
+          "B": [19.7538, 3.1287]
+        },
+        "cung": [
+          {
+            "tam": "O",
+            "r": 20,
+            "tu": 9,
+            "den": 171,
+            "to": true
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "B"],
+            "text": "20 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "B",
+            "den": "A",
+            "text": "162°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "565",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Diện tích hình quạt n°: S = πR²n/360.",
+            "S ≈ 3,14 · 20² · 162/360 = 3,14 · 180 = 565,2.",
+            "S ≈ 565 cm²."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "57",
+              "ma": "DO_DAI_CUNG",
+              "lo_hong": "Tính độ dài cung πRn/180 ≈ 56,52 thay vì diện tích."
+            },
+            {
+              "dap_an": "1130",
+              "ma": "CHIA_180",
+              "lo_hong": "Dùng πR²n/180 (nhầm với mẫu của công thức độ dài cung)."
+            },
+            {
+              "dap_an": "1256",
+              "ma": "QUEN_N",
+              "lo_hong": "Tính diện tích cả hình tròn πR², quên n/360."
+            },
+            {
+              "dap_an": "141",
+              "ma": "DUONG_KINH",
+              "lo_hong": "Coi 20 cm là đường kính (R = 10): 3,14 · 100 · 162/360 ≈ 141,3."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "cm²"
+        }
+      ],
+      "kieu_hong": [
+        "H1: hai cách lấy π cùng ra 565.",
+        "H2: đáp án sai 57 (độ dài cung) là lỗi nhầm hai công thức hay gặp nhất.",
+        "H6: khác KCD5-01 ở đại lượng hỏi (diện tích vs độ dài) và bẫy."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 3,14·400·162/360 = 565,2 → 565; π → 565,49 → 565. Sai: 56,52/56,55 → 57; 1130,4/1130,97 → 1130/1131 (cả hai được nhận); 1256/1256,6 → 1256/1257; R = 10: 141,3/141,37 → 141."
+    },
+    {
+      "id": "KCD5-03",
+      "vi_tri": "KC:D5",
+      "dang": "vanh-khuyen-be-rong",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Ngô Gia Tự (Bạch Mai)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Người ta làm một sân chơi hình tròn cho trẻ em gồm khu sân cát ở giữa, phần trồng cỏ xung quanh và một lối vào như hình vẽ bên. Phần sân cát là hình tròn có bán kính 3m, phần trồng cỏ có bề rộng là 1,5m; … b) Biết chi phí trồng cỏ là 80 nghìn đồng cho 1m². Tính chi phí trồng cỏ của sân chơi (lấy π ≈ 3,14).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Bỏ lối vào và chi phí; hỏi diện tích cả hình vành khuyên (phần cỏ chưa trừ lối vào). Đo mảnh 'bán kính ngoài = bán kính trong + bề rộng' và công thức vành khuyên. Làm tròn hàng phần mười (π ≈ 3,14 ra 35,325, phím π ra 35,34, cùng 35,3).",
+      "de_bai": "Một sân chơi hình tròn gồm khu sân cát ở giữa là hình tròn bán kính 3 m và phần trồng cỏ bao quanh có bề rộng 1,5 m (phần cỏ là hình vành khuyên). Tính diện tích phần trồng cỏ (lấy π ≈ 3,14, làm tròn kết quả đến hàng phần mười, đơn vị m²).",
+      "hinh": {
+        "mo_ta": "Sân cát hình tròn bán kính 3 m ở giữa, vành cỏ bao quanh rộng 1,5 m (tô vành khuyên).",
+        "diem": {
+          "O": [0, 0],
+          "D": [3, 0],
+          "A": [4.5, 0]
+        },
+        "an_ten": ["D", "A"],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 3
+          },
+          {
+            "tam": "O",
+            "r": 4.5
+          }
+        ],
+        "doan": [
+          ["O", "D"],
+          ["D", "A"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "D"],
+            "text": "3 m"
+          },
+          {
+            "giua": ["D", "A"],
+            "text": "1,5 m"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "35,3",
+          "chap_nhan": ["35.3"],
+          "loi_giai": [
+            "Bán kính vòng ngoài R = 3 + 1,5 = 4,5 m.",
+            "S = π(R² − r²) = π(4,5² − 3²) = 11,25π.",
+            "S ≈ 11,25 · 3,14 = 35,325 ≈ 35,3 m²."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "7,1",
+              "ma": "BE_RONG_LA_BAN_KINH",
+              "lo_hong": "Coi bề rộng 1,5 m là bán kính: π · 1,5² (hoặc π(4,5 − 3)²)."
+            },
+            {
+              "dap_an": "63,6",
+              "ma": "QUEN_TRU",
+              "lo_hong": "Tính cả hình tròn lớn π · 4,5², quên trừ sân cát."
+            },
+            {
+              "dap_an": "84,8",
+              "ma": "CONG_HAI_LAN",
+              "lo_hong": "Lấy R = 3 + 2 · 1,5 = 6 (cộng bề rộng hai lần như cộng vào đường kính): π(36 − 9)."
+            },
+            {
+              "dap_an": "21,2",
+              "ma": "BE_RONG_KHONG_CONG",
+              "lo_hong": "Lấy R = 3, r = 1,5 (hiểu bề rộng là bán kính trong): π(9 − 2,25)."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng phần mười",
+          "don_vi": "m²"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ghi rõ π ≈ 3,14 và làm tròn; phím π cũng ra 35,3.",
+        "H2: đề cho bề rộng, không cho bán kính ngoài, nên lỗi không cộng hiện ra.",
+        "H6: khác KCD5-08 (khăn: cho hai đường kính, đổi cm sang m)."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 3,14·11,25 = 35,325 → 35,3; π·11,25 = 35,343 → 35,3. Sai: 7,065/7,069 → 7,1; 63,585/63,617 → 63,6; 84,78/84,82 → 84,8; 21,195/21,206 → 21,2."
+    },
+    {
+      "id": "KCD5-04",
+      "vi_tri": "KC:D5",
+      "dang": "hoa-tiet-nua-vanh-khuyen",
+      "nguon": {
+        "de": "Khảo sát tháng 12, THCS Trưng Vương",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1b",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+        "nguyen_van": "Một họa tiết trang trí có dạng hình tròn với bán kính 4 dm được chia thành tám hình quạt “bằng nhau” và được tô màu trắng, màu đen xen kẽ như hình bên dưới. Số đo góc ở tâm tương ứng của mỗi hình quạt bằng 45°. Lấy π ≈ 3,14. … b) Người ta cắt bỏ phần bên trong họa tiết theo một hình tròn đồng tâm O bán kính OA = 2,5 dm. Hỏi diện tích phần màu đen còn lại là bao nhiêu đề-xi-mét vuông (làm tròn kết quả đến hàng phần trăm)?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ số liệu; đổi làm tròn từ hàng phần trăm sang hàng phần mười. Lí do: biểu điểm ra 4,875 · 3,14 = 15,3075 ≈ 15,31, còn phím π ra 15,315… ≈ 15,32: em dùng phím π sẽ bị chấm sai oan (H1). Làm tròn hàng phần mười cả hai ra 15,3.",
+      "de_bai": "Một hoạ tiết trang trí hình tròn tâm O bán kính 4 dm được chia thành 8 hình quạt bằng nhau, tô trắng và đen xen kẽ. Người ta cắt bỏ phần bên trong theo hình tròn đồng tâm O bán kính 2,5 dm. Tính diện tích phần màu đen còn lại (lấy π ≈ 3,14, làm tròn kết quả đến hàng phần mười, đơn vị dm²).",
+      "hinh": {
+        "mo_ta": "Hoạ tiết tròn bán kính 4 dm, 8 quạt bằng nhau tô đen xen kẽ; phần trong bán kính 2,5 dm bị cắt bỏ (để trắng).",
+        "diem": {
+          "O": [0, 0],
+          "P": [4, 0],
+          "Q": [-0.9567, 2.3097],
+          "T0": [4.0, 0.0],
+          "T1": [2.8284, 2.8284],
+          "T2": [0.0, 4.0],
+          "T3": [-2.8284, 2.8284],
+          "T4": [-4.0, 0.0],
+          "T5": [-2.8284, -2.8284],
+          "T6": [-0.0, -4.0],
+          "T7": [2.8284, -2.8284]
+        },
+        "an_ten": ["P", "Q", "T0", "T1", "T2", "T3", "T4", "T5", "T6", "T7"],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 4
+          },
+          {
+            "tam": "O",
+            "r": 2.5
+          }
+        ],
+        "cung": [
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 0,
+            "den": 45,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 90,
+            "den": 135,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 180,
+            "den": 225,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 270,
+            "den": 315,
+            "to": true
+          }
+        ],
+        "doan": [
+          ["O", "T0"],
+          ["O", "T1"],
+          ["O", "T2"],
+          ["O", "T3"],
+          ["O", "T4"],
+          ["O", "T5"],
+          ["O", "T6"],
+          ["O", "T7"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "P"],
+            "text": "4 dm"
+          },
+          {
+            "giua": ["O", "Q"],
+            "text": "2,5 dm"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "15,3",
+          "chap_nhan": ["15.3"],
+          "loi_giai": [
+            "Phần còn lại là hình vành khuyên: S = π(4² − 2,5²) = 9,75π.",
+            "Phần đen là 4 trong 8 quạt bằng nhau, tức một nửa vành khuyên: 9,75π : 2 = 4,875π.",
+            "≈ 4,875 · 3,14 = 15,3075 ≈ 15,3 dm²."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "30,6",
+              "ma": "QUEN_CHIA_DOI",
+              "lo_hong": "Tính cả vành khuyên, quên chỉ lấy phần đen (một nửa)."
+            },
+            {
+              "dap_an": "25,1",
+              "ma": "QUEN_TRU",
+              "lo_hong": "Lấy nửa hình tròn lớn π · 16 : 2, quên cắt bỏ phần trong."
+            },
+            {
+              "dap_an": "3,5",
+              "ma": "BINH_PHUONG_HIEU",
+              "lo_hong": "Tính π(4 − 2,5)² : 2 (bình phương hiệu thay vì hiệu bình phương)."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng phần mười",
+          "don_vi": "dm²"
+        }
+      ],
+      "kieu_hong": [
+        "H1: đã đổi làm tròn để π ≈ 3,14 và phím π ra cùng đáp số (bản gốc lệch 15,31 / 15,32).",
+        "H3: một bước 'lấy nửa' nằm trong ý D5 (phần quạt của vành khuyên), không cần mảnh khác."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 3,14·4,875 = 15,3075 → 15,3; π·4,875 = 15,315 → 15,3. Sai: 30,615/30,631 → 30,6; 25,12/25,13 → 25,1; π·2,25/2 = 3,53/3,53 → 3,5."
+    },
+    {
+      "id": "KCD5-05",
+      "vi_tri": "KC:D5",
+      "dang": "chu-vi-hinh-quat-logo",
+      "nguon": {
+        "de": "Khảo sát lần 2, TH&THCS Đông Ngạc",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1b",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Một logo trang trí có dạng hình quạt tròn tâm O với bán kính OB = 60 cm và góc ở tâm AOB = 60° (như hình vẽ). Cho biết π ≈ 3,14. … b) Người ta muốn gắn một dây đèn LED chạy dọc xung quanh toàn bộ đường viền của logo để trang trí đón năm mới. Biết cửa hàng chỉ bán tròn mét (không bán lẻ từng centimet), hỏi người đó cần mua ít nhất bao nhiêu mét dây đèn LED?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ logo và 'toàn bộ đường viền'; hỏi chiều dài đường viền theo cm làm tròn hàng đơn vị thay vì số mét phải mua (đáp số 2 m đoán được và trộn thêm mảnh làm tròn lên).",
+      "de_bai": "Một logo trang trí có dạng hình quạt tròn tâm O bán kính 60 cm, góc ở tâm 60°. Người ta gắn một dây đèn LED chạy dọc quanh toàn bộ đường viền của logo. Tính chiều dài dây đèn cần dùng (lấy π ≈ 3,14, làm tròn kết quả đến hàng đơn vị, đơn vị cm).",
+      "hinh": {
+        "mo_ta": "Logo hình quạt bán kính 60 cm, góc 60°; viền đậm cả hai bán kính và cung.",
+        "diem": {
+          "O": [0, 0],
+          "A": [-30.0, 51.9615],
+          "B": [30.0, 51.9615]
+        },
+        "cung": [
+          {
+            "tam": "O",
+            "r": 60,
+            "tu": 60,
+            "den": 120,
+            "to": true
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "B"],
+            "text": "60 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "B",
+            "den": "A",
+            "text": "60°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "183",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Đường viền hình quạt gồm hai bán kính OA, OB và cung AB.",
+            "Cung AB: l = πRn/180 = π · 60 · 60/180 = 20π ≈ 62,8 cm.",
+            "Chiều dài dây = 60 + 60 + 62,8 = 182,8 ≈ 183 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "63",
+              "ma": "CHI_CUNG",
+              "lo_hong": "Chỉ tính độ dài cung, quên hai bán kính."
+            },
+            {
+              "dap_an": "123",
+              "ma": "MOT_BAN_KINH",
+              "lo_hong": "Cộng cung với một bán kính."
+            },
+            {
+              "dap_an": "1884",
+              "ma": "DIEN_TICH",
+              "lo_hong": "Tính diện tích hình quạt πR²n/360 ≈ 1884 thay vì chiều dài."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "cm"
+        }
+      ],
+      "kieu_hong": [
+        "H1: hỏi theo cm, làm tròn hàng đơn vị; π ≈ 3,14 ra 182,8, phím π ra 182,83, cùng 183.",
+        "H2: 'toàn bộ đường viền' là chỗ em hay bỏ hai bán kính.",
+        "H6: câu chu vi hình quạt duy nhất."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 120 + 3,14·20 = 182,8 → 183; 120 + 20π = 182,83 → 183. Sai: 62,8/62,83 → 63; 122,8/122,83 → 123; 3,14·3600/6 = 1884 (π: 1885)."
+    },
+    {
+      "id": "KCD5-06",
+      "vi_tri": "KC:D5",
+      "dang": "vanh-quat-quat-giay",
+      "nguon": {
+        "de": "Giữa kì 1, hệ thống Newton-Pascal",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1b",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Có một chiếc quạt như hình vẽ (Hình 2). … b) Tính diện tích phần giấy cả 2 mặt để làm chiếc quạt như hình vẽ (Phần tô đậm), biết rằng diện tích các mép dán không đáng kể (làm tròn kết quả đến hàng đơn vị). [Số liệu trên hình, đọc từ lời giải: OB = 22 cm, nan để trống 10 cm, góc ở tâm 145°.]",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ R = 22, r = 10, 145°; chỉ hỏi một mặt giấy. Lí do: cả hai mặt ra 971,3 (π ≈ 3,14) và 971,8 (phím π), làm tròn khác nhau (971/972). Một mặt: 485,65 và 485,90, cùng 486.",
+      "de_bai": "Một chiếc quạt giấy khi mở hết cỡ có góc ở tâm 145°. Nan quạt dài 22 cm, trong đó phần 10 cm gần tâm để trống, phần còn lại dán giấy (phần giấy là hình giới hạn bởi hai cung tròn đồng tâm và hai bán kính). Tính diện tích phần giấy ở một mặt quạt (lấy π ≈ 3,14, làm tròn kết quả đến hàng đơn vị, đơn vị cm²).",
+      "hinh": {
+        "mo_ta": "Quạt mở 145°, nan dài 22 cm, 10 cm gần tâm để trống; giấy là phần giữa hai cung (tô).",
+        "diem": {
+          "O": [0, 0],
+          "A": [-20.9818, 6.6155],
+          "B": [20.9818, 6.6155],
+          "C": [-9.5372, 3.0071],
+          "D": [9.5372, 3.0071]
+        },
+        "cung": [
+          {
+            "tam": "O",
+            "r": 22,
+            "tu": 17.5,
+            "den": 162.5,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 10,
+            "tu": 17.5,
+            "den": 162.5
+          }
+        ],
+        "doan": [
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "B"],
+            "text": "22 cm"
+          },
+          {
+            "giua": ["O", "C"],
+            "text": "10 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "B",
+            "den": "A",
+            "text": "145°"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "486",
+          "chap_nhan": [],
+          "loi_giai": [
+            "Phần giấy = quạt lớn (R = 22) − quạt nhỏ (r = 10), cùng góc 145°.",
+            "S = π · 145 · (22² − 10²)/360 = π · 145 · 384/360 = 464π/3.",
+            "S ≈ 485,65 (π ≈ 3,14) hoặc 485,90 (phím π) ≈ 486 cm²."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "182",
+              "ma": "BINH_PHUONG_HIEU",
+              "lo_hong": "Dùng (22 − 10)² thay vì 22² − 10²."
+            },
+            {
+              "dap_an": "612",
+              "ma": "QUEN_TRU",
+              "lo_hong": "Tính cả quạt lớn, quên trừ phần để trống."
+            },
+            {
+              "dap_an": "971",
+              "ma": "HAI_MAT",
+              "lo_hong": "Tính cả hai mặt (đề hỏi một mặt); nhận cả 972."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng đơn vị",
+          "don_vi": "cm²"
+        }
+      ],
+      "kieu_hong": [
+        "H1: nói rõ một mặt và mô tả hình bằng lời (nan 22 cm gồm 10 cm để trống).",
+        "H2: lỗi BINH_PHUONG_HIEU và QUEN_TRU cho số khác hẳn.",
+        "H6: vành quạt (có góc), khác vành khuyên KCD5-03/04/08."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 3,14·145·384/360 = 485,65 → 486; π → 485,90 → 486. Sai: 182,12/182,21 → 182; 612,13/612,44 → 612; 971,31/971,80 → 971/972."
+    },
+    {
+      "id": "KCD5-07",
+      "vi_tri": "KC:D5",
+      "dang": "nguoc-ban-kinh-tu-dien-tich",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Thành Công",
+        "nam_hoc": "2026–2027",
+        "cau": "4.1b",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "b) Người ta chọn một chiếc hộp có đáy là hình vuông để đặt lọt chiếc bánh vào trong đó (mà vẫn giữ nguyên hình tròn). Hỏi độ dài cạnh hình vuông của đáy chiếc hộp đó tối thiểu phải dài bao nhiêu centimét (làm tròn đến hàng đơn vị), biết rằng diện tích bề mặt cả cái bánh bằng 480cm²",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ diện tích 480 cm²; chỉ hỏi bán kính bánh (bước đầu của câu gốc), làm tròn hàng phần mười. Đo chiều ngược của công thức S = πR² (không phải bài thuận như các câu khác).",
+      "de_bai": "Mặt trên của một chiếc bánh là hình tròn có diện tích 480 cm². Tính bán kính của chiếc bánh (lấy π ≈ 3,14, làm tròn kết quả đến hàng phần mười, đơn vị cm).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "12,4",
+          "chap_nhan": ["12.4"],
+          "loi_giai": [
+            "πR² = 480 nên R² = 480/π.",
+            "R = √(480/3,14) ≈ 12,364 (phím π: 12,361).",
+            "R ≈ 12,4 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "24,7",
+              "ma": "DUONG_KINH",
+              "lo_hong": "Tính ra đường kính 2R."
+            },
+            {
+              "dap_an": "152,9",
+              "ma": "QUEN_CAN",
+              "lo_hong": "Dừng ở R² = 480/π, quên khai căn."
+            },
+            {
+              "dap_an": "76,4",
+              "ma": "NHAM_CHU_VI",
+              "lo_hong": "Dùng công thức chu vi 2πR = 480."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng phần mười",
+          "don_vi": "cm"
+        }
+      ],
+      "kieu_hong": ["H1: hai cách lấy π cùng ra 12,4.", "H6: câu ngược duy nhất trong D5."],
+      "phut": 2,
+      "kiem_tra": "check.py: √(480/3,14) = 12,364 → 12,4; √(480/π) = 12,361 → 12,4. Sai: 24,73/24,72 → 24,7; 152,87/152,79 → 152,9/152,8 (cả hai được nhận); 76,43/76,39 → 76,4."
+    },
+    {
+      "id": "KCD5-08",
+      "vi_tri": "KC:D5",
+      "dang": "khan-ru-xuong-vanh-khuyen",
+      "nguon": {
+        "de": "Khảo sát tháng 11, THCS Giảng Võ",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "1) Một chiếc bàn ăn tròn có mặt bàn đường kính 90cm. Người ta trải lên bàn một tấm khăn vải hình tròn đường kính 120cm sao cho khăn rủ xuống đều xung quanh mép bàn. a) Tính bán kính của tấm khăn và bán kính của mặt bàn. b) Hỏi diện tích phần khăn nằm ngoài mặt bàn (phần rủ xuống) là bao nhiêu mét vuông? (bỏ qua các nếp gấp và đường may; lấy π ≈ 3,14; kết quả làm tròn đến hàng phần trăm).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Gộp ý a vào ý b (một ô trả lời), giữ nguyên số liệu, đơn vị m² và làm tròn hàng phần trăm (π ≈ 3,14 ra 0,49455, phím π ra 0,4948, cùng 0,49).",
+      "de_bai": "Một chiếc bàn ăn tròn có mặt bàn đường kính 90 cm. Người ta trải lên bàn một tấm khăn hình tròn đường kính 120 cm sao cho khăn rủ xuống đều xung quanh mép bàn. Tính diện tích phần khăn nằm ngoài mặt bàn (phần rủ xuống), bỏ qua nếp gấp và đường may (lấy π ≈ 3,14, làm tròn kết quả đến hàng phần trăm, đơn vị m²).",
+      "hinh": {
+        "mo_ta": "Nhìn từ trên: khăn tròn đường kính 120 cm, mặt bàn đường kính 90 cm, đồng tâm; tô phần rủ xuống.",
+        "diem": {
+          "O": [0, 0],
+          "P": [-60, 0],
+          "Q": [60, 0],
+          "K": [0, 45],
+          "L": [0, -45]
+        },
+        "an_ten": ["O", "P", "Q", "K", "L"],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 60
+          },
+          {
+            "tam": "O",
+            "r": 45
+          }
+        ],
+        "doan": [
+          ["P", "Q"],
+          ["K", "L"]
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "Q"],
+            "text": "120 cm"
+          },
+          {
+            "giua": ["O", "K"],
+            "text": "90 cm"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "",
+          "kieu": "round",
+          "dap_an": "0,49",
+          "chap_nhan": ["0.49"],
+          "loi_giai": [
+            "Bán kính khăn R = 120 : 2 = 60 cm = 0,6 m; bán kính mặt bàn r = 90 : 2 = 45 cm = 0,45 m.",
+            "Phần rủ xuống là hình vành khuyên: S = π(R² − r²) = π(0,36 − 0,2025) = 0,1575π.",
+            "S ≈ 0,1575 · 3,14 = 0,49455 ≈ 0,49 m²."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1,98",
+              "ma": "DUNG_DUONG_KINH",
+              "lo_hong": "Dùng đường kính làm bán kính: π(1,2² − 0,9²)."
+            },
+            {
+              "dap_an": "4945,5",
+              "ma": "QUEN_DOI_DON_VI",
+              "lo_hong": "Tính đúng theo cm² (π(60² − 45²) ≈ 4945,5) mà không đổi sang m² (nhận 4946)."
+            },
+            {
+              "dap_an": "0,07",
+              "ma": "BINH_PHUONG_HIEU",
+              "lo_hong": "Tính π(0,6 − 0,45)²."
+            },
+            {
+              "dap_an": "1,13",
+              "ma": "QUEN_TRU",
+              "lo_hong": "Tính cả tấm khăn π · 0,6², quên trừ mặt bàn."
+            }
+          ],
+          "manh": "D5",
+          "lam_tron": "đến hàng phần trăm",
+          "don_vi": "m²"
+        }
+      ],
+      "kieu_hong": [
+        "H1: giữ nguyên đề gốc vì hai cách lấy π cùng ra 0,49.",
+        "H3: gộp đổi đơn vị vào; lỗi QUEN_DOI_DON_VI có mã riêng nên vẫn tách được.",
+        "H6: khác KCD5-03 (cho bề rộng, không đổi đơn vị)."
+      ],
+      "phut": 2,
+      "kiem_tra": "check.py: 3,14·0,1575 = 0,49455 → 0,49; π·0,1575 = 0,49480 → 0,49 (khớp lời giải tham khảo 0,49 m²). Sai: 1,9782/1,9792 → 1,98; 4945,5/4948,0; 0,0707 → 0,07; 1,1304/1,1310 → 1,13."
+    }
+  ]
+}

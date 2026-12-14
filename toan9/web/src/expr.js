@@ -4,6 +4,8 @@ export function parseExpr(src) {
   const s = String(src)
     .replace(/[−–]/g, '-')
     .replace(/[×·]/g, '*')
+    .replace(/²/g, '^2')
+    .replace(/³/g, '^3')
     .replace(/:/g, '/')
     .replace(/căn|can|sqrt/gi, '√')
     .replace(/,/g, '.')

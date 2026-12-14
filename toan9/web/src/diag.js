@@ -3,20 +3,25 @@
 // - Một ô trả lời chung cho mọi câu (ans.js): không lộ đáp án có mấy số hay dạng gì.
 // - Phần 2: sai lần 1 → "xem lại" (D-014); sai lần 2 → ghi lại, sang ý sau. Không đưa đáp án để đi tiếp.
 // - Phần 3: tìm lỗi trình bày trong lời giải của bạn (bấm dòng hoặc khe, chọn loại lỗi cố định).
+// - 14/12 (bản 3): câu lấy từ ngân hàng soạn sẵn toan9/bank/chandoan (mỗi câu từ một câu đề Hà Nội thật, có
+//   danh sách kiểu hỏng), không còn sinh câu bằng thay số. Bộ sinh cũ (bai.js, trinhbay.js) chỉ còn cho tự luyện.
 import { mkRng } from '../../generators/core.js';
-import { PIECES } from '../../generators/gen9.js';
-import { EXTRA } from './extra.js';
-import { cau1, cau2a, cau2b, cau3, cau4 } from './bai.js';
-import { trinhBay, TBLIST, TB_BAD } from './trinhbay.js';
-import { parseAns, parseNum, gradeAns, keyOf, showAns, NONE, UNDEF } from './ans.js';
+import { TBLIST } from './trinhbay.js';
+import { parseAns, parseNum, gradeAns, showAns, NONE, UNDEF } from './ans.js';
 import { parseExpr, sameFn } from './expr.js';
+import { pickPlan, retryId, kcItem, baiItem, tbItem } from './bank.js';
 
-const V = 't9-diag-2026-12-10b';
-const ALL = { ...PIECES, ...EXTRA };
-const KC_PLAN = ['C1', 'C2', 'C3', 'C8', 'C4', 'C6', 'P5', 'P2', 'P1T', 'P3', 'H1', 'D3', 'D4', 'D5', 'D6'];
-const NAME = {
+const V = 't9-diag-2026-12-14b'; // 14/12 bản 3: ngân hàng câu soạn sẵn (toan9/bank/chandoan)
+// Bỏ C6 căn bậc ba, D6 hai đường tròn, P5 tính chất BĐT: không đề Hà Nội 2026–2027 nào có (chị chốt 14/12).
+// P3S đi cặp với P3: cùng thao tác giải hệ nhưng hệ số thập phân/phân số, để tách lỗi tính toán khỏi lỗi giải hệ.
+export const KC_PLAN = ['C1', 'C2D', 'C3', 'C8', 'C4', 'P2M', 'P1T', 'P3', 'P3S', 'H1', 'D3', 'D4', 'D5'];
+export const NAME = {
   C1: '√(A²) = |A|',
   C2: 'Điều kiện xác định',
+  C2D: 'Điều kiện xác định (đủ các điều kiện)',
+  P2M: 'Bất phương trình có mẫu số',
+  P3S: 'Giải hệ có hệ số thập phân, phân số',
+  P2T: 'Bất phương trình lời văn (thực tế)',
   C3: 'Đưa thừa số ra ngoài dấu căn',
   C4: 'Trục căn thức ở mẫu',
   C5: 'Quy đồng, rút gọn biểu thức chứa căn',
@@ -37,16 +42,30 @@ const NAME = {
   D5: 'Độ dài cung, hình quạt',
   D6: 'Hai đường tròn',
 };
-const BAI = { CAU1: cau1, CAU2A: cau2a, CAU2B: cau2b, CAU3: cau3, CAU4: cau4 };
-const BAINAME = {
+export const BAI = { CAU1: 1, CAU2A: 1, CAU2C: 1, CAU2B: 1, CAU3: 1, CAU4: 1 }; // thứ tự bài ở Phần 2
+export const BAINAME = {
   CAU1: 'Câu 1 · Biểu thức chứa căn',
   CAU2A: 'Câu 2.1 · Phương trình chứa ẩn ở mẫu',
+  CAU2C: 'Câu 2.1 · Bất phương trình lời văn',
   CAU2B: 'Câu 2.2 · Lập hệ phương trình',
   CAU3: 'Câu 3 · Hình thực tế',
   CAU4: 'Câu 4 · Phần tính',
 };
 const $ = (id) => document.getElementById(id);
 const app = () => $('app');
+// màn làm câu hẹp cho dễ đọc, màn kết quả rộng (main[data-w])
+const narrow = (n) => {
+  app().dataset.w = n ? 'n' : '';
+  if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); // mỗi màn mới cuộn về đầu trang
+};
+// Nút "Tạm dừng" ở đầu mỗi câu: bài đã lưu sau mỗi câu (S), chỉ lưu thêm thời gian làm bài rồi về trang chính / về đầu.
+document.addEventListener('click', (e) => {
+  if (!H || !S || !e.target || !e.target.closest || !e.target.closest('#pause')) return;
+  tick();
+  save();
+  if (H.exit) H.exit();
+  else home();
+});
 export const esc = (s) =>
   String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 export const strip = (h) =>
@@ -59,7 +78,8 @@ export const strip = (h) =>
 let S = null;
 let CUR = null; // câu đang hiện (cho kiểm thử tự động)
 // Nơi chứa bài (host): trang /toan9/chan-doan lưu trong trình duyệt; web /toan9 lưu lên máy chủ.
-// host = { load(), save(S), code?, restart?, exit?, onLog?(o), onDone?(summary), synced? }
+// host = { load(), save(S), code?, restart?, exit?, onLog?(o), onDone?(summary), synced?, practice?(keys) }
+// practice(keys): nút "Luyện ngay phần yếu" ở màn kết quả; keys là mã mảnh (NAME/skill của ý), yếu nhất trước.
 let H = null;
 const load = () => H.load();
 const save = () => H.save(S);
@@ -81,31 +101,40 @@ document.addEventListener('visibilitychange', () =>
 );
 
 // ---------- kế hoạch ----------
+// Tiến độ không tính câu hỏi lại: sai ở Phần 1 thì máy chèn thêm một câu, nếu tổng số câu tăng (1/26 → 1/27)
+// em đoán được mình vừa sai (D-001: trong bài không báo đúng sai). Câu hỏi lại dùng chung số thứ tự với câu đầu.
+const prg = () => {
+  const done = S.plan.slice(0, S.pos).filter((u) => !u.att).length;
+  return { done, total: S.plan.filter((u) => !u.att).length };
+};
 function newPlan(seed) {
   const rng = mkRng(seed);
   const s = () => Math.floor(rng() * 1e9);
-  const plan = KC_PLAN.map((k) => ({ t: 'kc', k, att: 0, seed: s() }));
-  Object.keys(BAI).forEach((k) => plan.push({ t: 'bai', k, seed: s() }));
-  const bad = TB_BAD.slice()
-    .sort(() => rng() - 0.5)
-    .slice(0, 6);
-  const tb = bad.concat([rng() < 0.5 ? 'du' : 'du2']).sort(() => rng() - 0.5);
-  tb.forEach((k) => plan.push({ t: 'tb', k, seed: s() }));
+  const P = pickPlan(rng, KC_PLAN, Object.keys(BAI));
+  const plan = KC_PLAN.filter((k) => P.kc[k]).map((k) => ({ t: 'kc', k, id: P.kc[k], att: 0, seed: s() }));
+  Object.keys(BAI).forEach((k) => P.bai[k] && plan.push({ t: 'bai', k, id: P.bai[k], seed: s() }));
+  // Phần 3: mỗi loại lỗi một lời giải (không bao giờ hai lời giải cùng loại), cộng một lời giải đủ điểm
+  P.tb.forEach((id) => plan.push({ t: 'tb', k: id.replace(/-\d+$/, ''), id, seed: s() }));
   return plan;
 }
 const PART = { kc: 'Phần 1 · Kiến thức', bai: 'Phần 2 · Bài kiểu đề', tb: 'Phần 3 · Tìm lỗi trình bày' };
 
 function home() {
   S = load();
+  if (S && S.plan && !S.done && (S.v !== V || S.plan.some((u) => !u.id))) S = null; // bài đang làm dở của phiên bản cũ: làm bài mới
   const has = S && S.plan && !S.done;
-  app().innerHTML = `<h1>Bài chẩn đoán Toán 9 · Học kỳ I</h1>
+  narrow(true);
+  const P = has ? prg() : { done: 0, total: 1 };
+  const pg = has ? Math.round((P.done / P.total) * 100) : 0;
+  app().innerHTML = `<div class="pagehead"><div><div class="sect">${H.exit ? 'Bước 1' : 'Toán 9 · Học kỳ I'}</div><h1>Bài chẩn đoán Toán 9 · Học kỳ I</h1></div>${H.exit ? '<button class="btn ghost" id="out">← Về trang chính</button>' : ''}</div>
   <div class="card"><p>Bài này giúp chị biết em đang chắc phần nào, hổng phần nào trước bài kiểm tra cuối kỳ I.</p>
-  <ul><li><b>Phần 1 · Kiến thức</b>: các câu ngắn.</li>
-  <li><b>Phần 2 · Bài kiểu đề</b>: 5 bài giống đề Hà Nội. Em làm ra nháp rồi nhập kết quả từng ý. Sai thì được xem lại một lần.</li>
-  <li><b>Phần 3 · Tìm lỗi trình bày</b>: đọc lời giải của một bạn, xem có bị trừ điểm không và vì sao.</li></ul>
-  <p class="small mut">Khoảng 40 phút. Cần giấy nháp và máy tính cầm tay. Phần nào em chưa học thì bấm "Em chưa học phần này", đừng đoán.</p></div>
-  ${has ? `<div class="row"><button class="btn pri" id="go">Làm tiếp (${S.pos}/${S.plan.length})</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm lại từ đầu</button>'}</div>` : S && S.done ? `<div class="row"><button class="btn pri" id="res">Xem kết quả</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm bài mới</button>'}</div>` : `${H.code ? '' : '<label class="small">Mã của em: <input id="nm" class="inp" maxlength="20" autocomplete="off"></label>'}<div class="row"><button class="btn pri" id="new">Bắt đầu</button></div>`}
-  ${H.exit ? '<div class="row"><button class="btn ghost" id="out">Về trang chính</button></div>' : ''}`;
+  <ol class="plist"><li><span class="ic" aria-hidden="true">1</span><b>Phần 1 · Kiến thức</b><span class="small mut">Các câu ngắn.</span></li>
+  <li><span class="ic" aria-hidden="true">2</span><b>Phần 2 · Bài kiểu đề</b><span class="small mut">5 bài giống đề Hà Nội. Em làm ra nháp rồi nhập kết quả từng ý. Sai thì được xem lại một lần.</span></li>
+  <li><span class="ic" aria-hidden="true">3</span><b>Phần 3 · Tìm lỗi trình bày</b><span class="small mut">Đọc lời giải của một bạn, xem có bị trừ điểm không và vì sao.</span></li></ol>
+  <p class="notice">Khoảng 40 phút. Cần giấy nháp và máy tính cầm tay. Phần nào em chưa học thì bấm "Em chưa học phần này", đừng đoán. Mệt thì bấm <b>Tạm dừng</b>: bài đã lưu, lúc khác làm tiếp.</p>
+  ${has ? `<div class="meter"><div class="lab"><span>Em đã làm</span><b>${P.done}/${P.total} câu</b></div><div class="bar" role="progressbar" aria-label="Tiến độ bài chẩn đoán" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pg}"><i style="width:${pg}%"></i></div></div>` : ''}
+  ${!has && !(S && S.done) && !H.code ? '<label class="fld" style="max-width:320px;margin-top:16px">Mã của em<input id="nm" class="inp" maxlength="20" autocomplete="off" placeholder="T9-…"></label>' : ''}</div>
+  ${has ? `<div class="row"><button class="btn pri lg" id="go">Làm tiếp (${P.done}/${P.total})</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm lại từ đầu</button>'}</div>` : S && S.done ? `<div class="row"><button class="btn pri lg" id="res">Xem kết quả</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm bài mới</button>'}</div>` : `<div class="row"><button class="btn pri lg" id="new">Bắt đầu</button></div>`}`;
   if ($('out')) $('out').onclick = H.exit;
   if ($('go')) $('go').onclick = step;
   if ($('res')) $('res').onclick = result;
@@ -144,8 +173,16 @@ function step() {
     return result();
   }
   const u = S.plan[S.pos];
-  const prog = Math.round((S.pos / S.plan.length) * 100);
-  const head = `<div class="top"><span class="sect">${PART[u.t]}</span><span class="small mut">${S.pos + 1}/${S.plan.length}</span></div><div class="bar"><i style="width:${prog}%"></i></div>`;
+  const P = prg();
+  const cur = S.plan[S.pos];
+  const no = P.done + (cur && cur.att ? 0 : 1);
+  const prog = Math.round((P.done / P.total) * 100);
+  const pi = ['kc', 'bai', 'tb'].indexOf(u.t);
+  const parts = Object.values(PART)
+    .map((t, i) => `<span class="${i === pi ? 'on' : i < pi ? 'past' : ''}">${t}</span>`)
+    .join('');
+  narrow(true);
+  const head = `<div class="dhead"><div class="top"><span class="sect">Bài chẩn đoán</span><span class="sp"></span><span class="small mut">${no}/${P.total}</span><button class="btn ghost sm" id="pause" type="button" aria-label="Tạm dừng: bài đã lưu, lúc khác làm tiếp">Tạm dừng</button></div><div class="parts" aria-hidden="true">${parts}</div><div class="bar" role="progressbar" aria-label="Tiến độ bài chẩn đoán" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${prog}"><i style="width:${prog}%"></i></div></div>`;
   if (u.t === 'kc') return kcUnit(u, head);
   if (u.t === 'bai') return baiUnit(u, head);
   return tbUnit(u, head);
@@ -163,12 +200,30 @@ const log = (o) => {
 
 // ---------- ô trả lời chung ----------
 export const ANS_HELP =
-  'Có thể gõ: một số (−3, 2/5, 1,5) · nhiều số cách nhau bởi dấu ; · một bất đẳng thức (x > 2) · một cặp số (1; 2).';
+  'Có thể gõ: một số (−3, 2/5, 1,5, 4√3) · nhiều số cách nhau bởi dấu ; · một bất đẳng thức (x > 2) · các điều kiện cách nhau bởi dấu ; (x ≥ 0; x ≠ 4) · một cặp số (1; 2).';
+// Thanh nút có ở MỌI ô trả lời (giống nhau ở mọi câu nên không lộ dạng đáp án): em gõ được ≥ ≤ ≠ √ dù bàn phím không có.
+export const KEYS = ['≥', '≤', '>', '<', '≠', '√', ';', '−', '/'];
+export const keysHTML = () =>
+  `<div class="fix keys">${KEYS.map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div>`;
+export function wireKeys(root, inp, after) {
+  root.querySelectorAll('.key').forEach((b) => {
+    b.onclick = () => {
+      if (inp.disabled) return;
+      const k = b.dataset.k;
+      const st = inp.selectionStart ?? inp.value.length;
+      inp.value = inp.value.slice(0, st) + k + inp.value.slice(inp.selectionEnd ?? st);
+      inp.focus();
+      inp.selectionStart = inp.selectionEnd = st + k.length;
+      if (after) after();
+    };
+  });
+}
 export const ansHTML = () =>
-  `<div class="ansbox"><input class="inp wide" id="i0" autocomplete="off" placeholder="Đáp án của em"><div class="fix"><button class="btn sm tog" type="button" data-b="${NONE}">Vô nghiệm / không có giá trị nào</button><button class="btn sm tog" type="button" data-b="${UNDEF}">Không xác định</button></div><div class="small mut">${ANS_HELP}</div></div>`;
+  `<div class="ansbox"><input class="inp wide" id="i0" autocomplete="off" placeholder="Đáp án của em">${keysHTML()}<div class="fix"><button class="btn sm tog" type="button" data-b="${NONE}">Vô nghiệm / không có giá trị nào</button><button class="btn sm tog" type="button" data-b="${UNDEF}">Không xác định</button></div><div class="small mut">${ANS_HELP}</div></div>`;
 export function wireAns(root) {
   let btn = null;
   const inp = root.querySelector('#i0');
+  wireKeys(root, inp);
   root.querySelectorAll('.tog').forEach((b) => {
     b.onclick = () => {
       btn = btn === b.dataset.b ? null : b.dataset.b;
@@ -194,71 +249,87 @@ export function wireChoice(root, choices) {
 }
 export const FMT = 'Em chưa nhập, hoặc nhập chưa đúng dạng. ' + ANS_HELP;
 
+// ---------- ô nhập của một ý (Phần 1 và Phần 2 dùng chung) ----------
+export function yInputHTML(y) {
+  if (y.kind === 'ans') return ansHTML();
+  if (y.kind === 'expr') return exprHTML();
+  if (y.kind === 'choice') return choiceHTML(y.choices);
+  if (y.kind === 'two')
+    return `<div class="two">${y.labels.map(([l, un], i) => `<label>${esc(l)}: <input class="inp" id="t${i}" autocomplete="off"> ${esc(un)}</label>`).join('')}</div>`;
+  // 'num' (đáp số thực tế, làm tròn hoặc số nguyên)
+  return `<div class="two"><label>Đáp số${y.approx ? ' ≈' : ':'} <input class="inp" id="i0" autocomplete="off"> ${esc(y.unit || '')}</label></div>`;
+}
+export function yReader(root, y) {
+  if (y.kind === 'ans') return wireAns(root);
+  if (y.kind === 'expr') return wireExpr(root);
+  if (y.kind === 'choice') return wireChoice(root, y.choices);
+  if (y.kind === 'two') return () => y.labels.map((_, i) => parseNum(root.querySelector('#t' + i).value));
+  return () => parseNum(root.querySelector('#i0').value);
+}
+export const yShown = (y, a) =>
+  y.kind === 'ans'
+    ? showAns(a)
+    : y.kind === 'two'
+      ? a.map((z) => z.txt()).join('; ')
+      : y.kind === 'num'
+        ? a.txt()
+        : y.kind === 'choice'
+          ? strip(a)
+          : String(a);
+const yMsg = (y) =>
+  y.kind === 'expr'
+    ? 'Em gõ biểu thức theo x, ví dụ (2√x − 1)/(√x + 3).'
+    : y.kind === 'ans'
+      ? FMT
+      : y.kind === 'choice'
+        ? 'Em chọn một đáp án nhé.'
+        : 'Em nhập số, ví dụ 12 hoặc 12,5.';
+
 // ---------- Phần 1: kiến thức ----------
 function kcUnit(u, head) {
-  const P = ALL[u.k];
-  const it = P.gen(mkRng(u.seed + u.att * 7919), { disc: true });
-  const q = String(it.q).replace(/<br>\s*Nghiệm của bất phương trình có dạng x ▢ a\./, '');
-  const isChoice = it.kind === 'choice';
-  const kk = isChoice ? null : keyOf(it);
-  app().innerHTML = `${head}<div class="card q"><div class="qq">${q}</div>${it.fig ? fig(it.fig) : ''}${isChoice ? choiceHTML(it.choices) : ansHTML()}<div id="msg" class="small"></div>
+  // Câu hỏi lại (att 1) là một câu khác trong ngân hàng, ưu tiên khác dạng với câu vừa sai.
+  const id = u.att > 0 ? retryId(u.k, u.first || u.id, u.seed) : u.id;
+  const it = kcItem(id);
+  const y = it.ys[0];
+  app().innerHTML = `${head}<div class="card q"><div class="qq">${it.q}${y.ask ? '<br>' + y.ask : ''}</div>${it.fig ? fig(it.fig) : ''}<div class="anslab">Câu trả lời của em</div>${yInputHTML(y)}<div id="msg" class="small" aria-live="polite"></div>
   <div class="row"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Em chưa học phần này</button></div></div>`;
-  const read = isChoice ? wireChoice(app(), it.choices) : wireAns(app());
-  CUR = { t: 'kc', k: u.k, kind: isChoice ? 'choice' : 'ans', it, key: kk && kk.key };
+  const card = app().querySelector('.card');
+  const read = yReader(card, y);
+  CUR = { t: 'kc', k: u.k, id, y };
   const t0 = Date.now();
+  const q = strip(it.q + ' ' + (y.ask || ''));
   $('skip').onclick = () => {
-    log({
-      p: 'kc',
-      k: u.k,
-      att: u.att,
-      q: strip(q),
-      skip: true,
-      ok: false,
-      e: ['SKIP'],
-      ms: Date.now() - t0,
-    });
+    log({ p: 'kc', k: u.k, id, att: u.att, q, skip: true, ok: false, e: ['SKIP'], ms: Date.now() - t0 });
     next();
   };
   const go = () => {
     const a = read();
-    if (!a) return ($('msg').textContent = isChoice ? 'Em chọn một đáp án nhé.' : FMT);
-    let g;
-    if (isChoice) {
-      g =
-        a === it.ans
-          ? { ok: true, e: [] }
-          : {
-              ok: false,
-              e: [it.errs.find((z) => z[0] === a)?.[1] || 'X'],
-              note: it.errs.find((z) => z[0] === a)?.[2],
-            };
-    } else {
-      g = gradeAns(kk.key, a, kk.errs);
-      if (!g.ok && a.t === UNDEF && u.k === 'C6')
-        g = { ok: false, e: ['CBNEG'], note: 'Số âm vẫn có căn bậc ba' };
-    }
+    const g = gradeY(y, a);
+    if (!g) return ($('msg').textContent = yMsg(y));
     log({
       p: 'kc',
       k: u.k,
+      id,
       att: u.att,
-      q: strip(q),
-      a: isChoice ? a : showAns(a),
-      ans: isChoice ? it.ans : showAns(kk.key),
+      q,
+      a: yShown(y, a),
       ok: g.ok,
       e: g.e,
       note: g.note,
       ms: Date.now() - t0,
     });
     // sai câu đầu: hỏi thêm một câu cùng mảnh để chắc chắn (không báo đúng sai trong phần này)
-    if (!g.ok && u.att === 0) S.plan.splice(S.pos + 1, 0, { t: 'kc', k: u.k, att: 1, seed: u.seed });
+    if (!g.ok && u.att === 0)
+      S.plan.splice(S.pos + 1, 0, { t: 'kc', k: u.k, id: u.id, first: u.id, att: 1, seed: u.seed });
     next();
   };
   $('chk').onclick = go;
-  const i0 = $('i0');
-  if (i0)
-    i0.onkeydown = (e) => {
-      if (e.key === 'Enter') go(); // không trả về false: handler on… trả false là huỷ phím
-    };
+  card.querySelectorAll('input').forEach(
+    (i) =>
+      (i.onkeydown = (e) => {
+        if (e.key === 'Enter') go(); // không trả về false: handler on… trả false là huỷ phím
+      }),
+  );
 }
 
 // ---------- Phần 2: bài kiểu đề, mỗi ý hỏi kết quả cuối ----------
@@ -285,10 +356,42 @@ export function wireExpr(root) {
   return () => inp.value.replace(/^\s*[A-Za-z]\s*=/, '');
 }
 export function gradeY(y, a) {
-  if (y.kind === 'ans') return a ? gradeAns(y.key, a, y.errs) : null;
+  if (y.kind === 'ans') {
+    if (!a) return null;
+    const g = gradeAns(y.key, a, y.errs);
+    // cách ghi khác được chấp nhận (ví dụ làm tròn trung gian hợp lý, chị chốt 14/12)
+    if (!g.ok && (y.keys || []).slice(1).some((k) => gradeAns(k, a, []).ok)) return { ok: true, e: [] };
+    return g;
+  }
+  if (y.kind === 'num') {
+    // đáp số thực tế: khớp một trong các giá trị được chấp nhận; lỗi hay gặp trong errs
+    if (!a) return null;
+    const eq = (p, q) => Math.abs(p.val() - q.val()) < 1e-9;
+    if (y.acc.some((k) => eq(a, k))) return { ok: true, e: [] };
+    for (const [w, c, n] of y.errs) if (eq(a, w)) return { ok: false, e: [c], note: n };
+    if (y.int && a.d !== 1) return { ok: false, e: ['NOINT'], note: 'Đáp số thực tế phải là số nguyên' };
+    return { ok: false, e: ['X'] };
+  }
+  if (y.kind === 'choice') {
+    if (!a) return null;
+    if (a === y.ans) return { ok: true, e: [] };
+    const w = (y.errs || []).find((z) => z[0] === a);
+    return { ok: false, e: [w ? w[1] : 'X'], note: w ? w[2] : undefined };
+  }
+  if (y.kind === 'int') {
+    // đáp số thực tế phải là số nguyên (số hộp, số câu, số người…): so khớp đúng, lỗi hay gặp trong errs
+    if (!a) return null;
+    if (a.eq(y.key)) return { ok: true, e: [] };
+    for (const [w, c, n] of y.errs || []) if (a.eq(w)) return { ok: false, e: [c], note: n };
+    return {
+      ok: false,
+      e: [a.d !== 1 ? 'NOINT' : 'X'],
+      note: a.d !== 1 ? 'Đáp số thực tế phải là số nguyên' : undefined,
+    };
+  }
   if (y.kind === 'two') {
     if (!a || a.some((z) => !z)) return null;
-    if (a[0].eq(y.key[0]) && a[1].eq(y.key[1])) return { ok: true, e: [] };
+    if ((y.keys || [y.key]).some((k) => a[0].eq(k[0]) && a[1].eq(k[1]))) return { ok: true, e: [] };
     for (const [w, c, n] of y.errs) if (a[0].eq(w[0]) && a[1].eq(w[1])) return { ok: false, e: [c], note: n };
     return { ok: false, e: ['X'] };
   }
@@ -324,10 +427,14 @@ export function gradeY(y, a) {
   return null;
 }
 function baiUnit(u, head) {
-  const B = BAI[u.k](mkRng(u.seed));
-  const res = {}; // lab → 'ok' | 'ok2' | 'no' | 'skip' | 'blocked'
+  const B = baiItem(u.id, BAINAME[u.k]);
+  // Kết quả từng ý lưu ngay vào kế hoạch (u.res): tạm dừng / tải lại giữa bài thì làm tiếp từ ý đang dở,
+  // không làm lại (và ghi trùng) các ý đã trả lời.
+  const res = (u.res = u.res || {}); // lab → 'ok' | 'ok2' | 'no' | 'skip' | 'blocked'
   const done = [];
-  let j = 0,
+  let j0 = 0;
+  while (B.ys[j0] && res[B.ys[j0].lab] !== undefined) done.push({ y: B.ys[j0], st: res[B.ys[j0++].lab] });
+  let j = j0,
     tries = 0;
   const render = () => {
     // ý cần ý trước đúng mà ý trước chưa đúng: không hỏi, như khi làm trên giấy
@@ -364,32 +471,19 @@ function baiUnit(u, head) {
       .join('');
     let cur = `<div class="row"><button class="btn pri" id="nx">Sang bài tiếp</button></div>`;
     if (y) {
-      const inp =
-        y.kind === 'ans'
-          ? ansHTML()
-          : y.kind === 'expr'
-            ? exprHTML()
-            : y.kind === 'two'
-              ? `<div class="two">${y.labels.map(([l, un], i) => `<label>${esc(l)}: <input class="inp" id="t${i}" autocomplete="off"> ${esc(un)}</label>`).join('')}</div>`
-              : `<div class="two"><label>Đáp số ≈ <input class="inp" id="i0" autocomplete="off"> ${esc(y.unit)}</label></div>`;
-      cur = `<div class="stp cur">${y.ask || y.lab ? `<div class="ask">${lab(y)}${y.ask}</div>` : ''}${inp}<div id="msg" class="small"></div><div class="row"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Em chưa làm được ý này</button></div></div>`;
+      const inp = yInputHTML(y);
+      cur = `<div class="stp cur">${y.ask || y.lab ? `<div class="ask">${lab(y)}${y.ask}</div>` : ''}${inp}<div id="msg" class="small" aria-live="polite"></div><div class="row"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Em chưa làm được ý này</button></div></div>`;
     }
     app().innerHTML = `${head}<div class="card q"><div class="small mut">${B.title}</div><div class="qq de">${B.de}</div>${B.fig ? fig(B.fig) : ''}${past}${cur}</div>`;
     if (!y) return ($('nx').onclick = next);
     const root = app().querySelector('.stp.cur');
-    const read =
-      y.kind === 'ans'
-        ? wireAns(root)
-        : y.kind === 'expr'
-          ? wireExpr(root)
-          : y.kind === 'two'
-            ? () => y.labels.map((_, i) => parseNum($('t' + i).value))
-            : () => parseNum($('i0').value);
-    CUR = { t: 'bai', k: u.k, y, v: B.v };
+    const read = yReader(root, y);
+    CUR = { t: 'bai', k: u.k, id: B.id, y, v: B.v };
     const t0 = Date.now();
     const fin = (st) => {
       res[y.lab] = st;
       done.push({ y, st });
+      save();
       j++;
       tries = 0;
       render();
@@ -411,25 +505,13 @@ function baiUnit(u, head) {
     const go = () => {
       const a = read();
       const g = gradeY(y, a);
-      if (!g)
-        return ($('msg').textContent =
-          y.kind === 'expr'
-            ? 'Em gõ biểu thức theo x, ví dụ (2√x − 1)/(√x + 3).'
-            : y.kind === 'ans'
-              ? FMT
-              : 'Em nhập số, ví dụ 12 hoặc 12,5.');
+      if (!g) return ($('msg').textContent = yMsg(y));
       tries++;
-      const shown =
-        y.kind === 'ans'
-          ? showAns(a)
-          : y.kind === 'two'
-            ? a.map((z) => z.txt()).join('; ')
-            : y.kind === 'round'
-              ? a.txt()
-              : String(a);
+      const shown = yShown(y, a);
       log({
         p: 'bai',
         k: u.k,
+        id: B.id,
         y: y.lab,
         skill: y.skill,
         diem: y.diem,
@@ -441,8 +523,9 @@ function baiUnit(u, head) {
         ms: Date.now() - t0,
       });
       if (g.ok) return fin(tries === 1 ? 'ok' : 'ok2');
-      if (tries === 1) {
-        $('msg').innerHTML = '<span class="warn">Chưa đúng. Em xem lại nhé.</span>';
+      // ý chọn đáp án (bước lập hệ): chỉ một lần, vì được chọn lại thì loại dần cũng ra đúng
+      if (tries === 1 && !y.oneTry) {
+        $('msg').innerHTML = '<div class="hint warn">Chưa đúng. Em xem lại nhé.</div>';
         return;
       }
       fin('no');
@@ -460,17 +543,17 @@ function baiUnit(u, head) {
 
 // ---------- Phần 3: tìm lỗi trình bày ----------
 function tbUnit(u, head) {
-  const it = trinhBay(mkRng(u.seed), u.k);
+  const it = tbItem(u.id);
   const rows = [];
   it.lines.forEach((l, i) => {
     rows.push(`<button class="gap" type="button" data-p="G${i}">+ thiếu một dòng ở đây</button>`);
     rows.push(`<button class="ln" type="button" data-p="L${i}">${l}</button>`);
   });
   rows.push(`<button class="gap" type="button" data-p="G${it.lines.length}">+ thiếu một dòng ở đây</button>`);
-  app().innerHTML = `${head}<div class="card q"><div class="small mut">Đề bài</div><div class="qq de">${it.de}</div><div class="small mut">Lời giải của một bạn</div><div class="paper">${rows.join('')}</div>
+  app().innerHTML = `${head}<div class="card q"><div class="small mut">Đề bài</div><div class="qq de">${it.de}</div>${it.fig ? fig(it.fig) : ''}<div class="small mut">Lời giải của một bạn</div><div class="paper">${rows.join('')}</div>
   <div class="ask">1) Nếu chấm theo hướng dẫn chấm, lời giải này:</div>${choiceHTML(['Đủ điểm', 'Bị trừ điểm'])}
   <div id="more" hidden><div class="ask">2) Bấm vào <b>dòng</b> bị trừ điểm, hoặc vào khe <b>+</b> nếu thiếu hẳn một dòng.</div><div class="small" id="locmsg">Chưa chọn chỗ.</div><div class="ask">3) Lỗi đó thuộc loại nào?</div><div id="types">${choiceHTML(TBLIST)}</div></div>
-  <div id="msg" class="small"></div><div class="row"><button class="btn pri" id="chk">Trả lời</button></div></div>`;
+  <div id="msg" class="small" aria-live="polite"></div><div class="row"><button class="btn pri" id="chk">Trả lời</button></div></div>`;
   const card = app().querySelector('.card');
   const v1 = wireChoice(card.querySelector('.opts'), ['Đủ điểm', 'Bị trừ điểm']);
   const typ = wireChoice($('types'), TBLIST);
@@ -501,6 +584,7 @@ function tbUnit(u, head) {
     log({
       p: 'tb',
       k: u.k,
+      id: it.id,
       a: { bad, loc, type: ty },
       ans: { bad: it.bad, loc: it.loc, type: it.bad ? TBLIST[it.type] : null },
       okV,
@@ -591,17 +675,31 @@ function result() {
       ),
     ),
   );
-  app().innerHTML = `<h1>Kết quả bài chẩn đoán</h1>
-  <div class="card hero"><p>${S.name ? esc(S.name) + ' · ' : ''}thời gian làm bài thật: <b>${mins} phút</b>.</p>
-  <p>Phần 2 (bài kiểu đề): đúng <b>${pt(got)} / ${pt(max)} điểm</b> của các ý đã có trên web. Phần 3: nhận ra đúng lỗi trình bày <b>${tbOk}/${R.tb.length}</b> lời giải.</p></div>
-  <div class="card"><b>Phần 1 · Kiến thức</b>
+  // mảnh cần luyện, yếu nhất trước: Phần 1 hổng → chưa chắc, rồi các ý Phần 2 chưa đúng ngay
+  const weak = [
+    ...order.filter((k) => R.kc[k].st === 'help' || R.kc[k].st === 'self'),
+    ...Object.values(R.bai).flatMap((ys) =>
+      Object.values(ys)
+        .filter((y) => y.skill && y.st !== 'ok' && y.st !== 'blocked')
+        .map((y) => y.skill),
+    ),
+  ];
+  const nst = (st) => KC_PLAN.filter((k) => R.kc[k].st === st).length;
+  narrow(false);
+  app().innerHTML = `<div class="pagehead"><div><div class="sect">Bài chẩn đoán Toán 9 · Học kỳ I</div><h1>Kết quả bài chẩn đoán</h1></div><button class="btn ghost" id="h">${H.exit ? '← Về trang chính' : 'Về đầu'}</button></div>
+  <section class="welcome res"><div><p>${S.name ? esc(S.name) + ' · ' : ''}thời gian làm bài thật: <b>${mins} phút</b>.</p>
+  <p>Phần 2 (bài kiểu đề): đúng <b>${pt(got)} / ${pt(max)} ý</b>. Phần 3: nhận ra đúng lỗi trình bày <b>${tbOk}/${R.tb.length}</b> lời giải.</p>
+  <div class="pills" style="margin-top:12px"><span class="pill">Phần 1: <b>${nst('ok')}</b> đúng ngay</span><span class="pill"><b>${nst('self')}</b> chưa chắc</span><span class="pill"><b>${nst('help')}</b> hổng</span><span class="pill"><b>${nst('unk')}</b> chưa học</span></div></div>
+  ${H.practice ? `<div class="cta"><button class="btn gold lg full" id="weak">${weak.length ? 'Luyện ngay phần yếu' : 'Vào tự luyện'}</button><p class="small">${weak.length ? 'Máy đã ghi độ chắc ban đầu cho từng dạng theo bài này, và gợi ý dạng em nên luyện trước.' : 'Máy đã ghi độ chắc ban đầu cho từng dạng theo bài này.'}</p></div>` : ''}</section>
+  <div class="rgrid"><div>
+  <div class="card"><h2>Phần 1 · Kiến thức</h2><div class="legend" style="margin-bottom:6px"><span><i class="dot ok"></i>đúng ngay</span><span><i class="dot mid"></i>chưa chắc</span><span><i class="dot no"></i>hổng</span><span><i class="dot unk"></i>chưa học</span></div>
   ${order
     .map((k) => {
       const r = R.kc[k];
       return `<div class="skill"><span class="dot ${KST[r.st][1]}"></span><div><b>${esc(NAME[k])}</b> · ${KST[r.st][0]}${r.ans.length ? `<div class="small mut">Em đã trả lời: ${r.ans.map(esc).join(' · ')}</div>` : ''}${r.errs.length ? `<div class="small mut">${r.errs.join('<br>')}</div>` : ''}</div></div>`;
     })
-    .join('')}</div>
-  <div class="card"><b>Phần 2 · Bài kiểu đề</b>${Object.entries(R.bai)
+    .join('')}</div></div><div>
+  <div class="card"><h2>Phần 2 · Bài kiểu đề</h2>${Object.entries(R.bai)
     .map(
       ([k, ys]) =>
         `<div class="skill"><div><b>${BAINAME[k]}</b>${Object.entries(ys)
@@ -612,14 +710,15 @@ function result() {
           .join('')}</div></div>`,
     )
     .join('')}</div>
-  <div class="card"><b>Phần 3 · Tìm lỗi trình bày</b>${R.tb.map((z) => `<div class="small"><span class="dot sm ${z.ok ? 'ok' : z.okV ? 'mid' : 'no'}"></span>${z.ans.bad ? esc(z.ans.type) : 'Lời giải đủ điểm'}: ${z.ok ? 'em nhận ra đúng' : !z.okV ? (z.ans.bad ? 'em cho là đủ điểm' : 'em cho là bị trừ điểm') : !z.okL ? 'em thấy bị trừ nhưng chỉ sai chỗ' : 'em chỉ đúng chỗ nhưng sai loại lỗi'}</div>`).join('')}</div>
+  <div class="card"><h2>Phần 3 · Tìm lỗi trình bày</h2>${R.tb.map((z) => `<div class="small"><span class="dot sm ${z.ok ? 'ok' : z.okV ? 'mid' : 'no'}"></span>${z.ans.bad ? esc(z.ans.type) : 'Lời giải đủ điểm'}: ${z.ok ? 'em nhận ra đúng' : !z.okV ? (z.ans.bad ? 'em cho là đủ điểm' : 'em cho là bị trừ điểm') : !z.okL ? 'em thấy bị trừ nhưng chỉ sai chỗ' : 'em chỉ đúng chỗ nhưng sai loại lỗi'}</div>`).join('')}</div>
   ${
     H.synced
       ? ''
-      : `<div class="card"><b>Gửi kết quả cho chị</b><p class="small mut">Bấm "Sao chép" rồi dán vào tin nhắn cho chị.</p><textarea id="code" class="code" readonly>${code}</textarea>
+      : `<div class="card"><h2>Gửi kết quả cho chị</h2><p class="small mut">Bấm "Sao chép" rồi dán vào tin nhắn cho chị.</p><textarea id="code" class="code" readonly aria-label="Mã kết quả để gửi chị">${code}</textarea>
   <div class="row"><button class="btn pri" id="cp">Sao chép</button></div></div>`
   }
-  <div class="row"><button class="btn ghost" id="h">${H.exit ? 'Về trang chính' : 'Về đầu'}</button></div>`;
+  </div></div>`;
+  if ($('weak')) $('weak').onclick = () => H.practice(weak);
   if ($('cp'))
     $('cp').onclick = () => {
       $('code').select();
@@ -638,7 +737,162 @@ function result() {
 }
 
 // ---------- hình vẽ ----------
+// Hình của ngân hàng câu (khuôn toan9/bank/chandoan/HINH.md): toạ độ thật → SVG. Chỉ hiện tên điểm và nhãn đề cho.
+export function figPts(h) {
+  const P = h.diem || {};
+  const ks = Object.keys(P);
+  if (!ks.length) return '';
+  const xs = [],
+    ys = [];
+  const add = (x, y) => (xs.push(x), ys.push(y));
+  ks.forEach((k) => add(...P[k]));
+  const cen = (c) => (c.tam && P[c.tam]) || [0, 0];
+  const rad = (c) =>
+    c.r ?? (c.qua && P[c.qua] ? Math.hypot(P[c.qua][0] - cen(c)[0], P[c.qua][1] - cen(c)[1]) : 0);
+  (h.duong_tron || []).forEach((c) => {
+    const [x, y] = cen(c),
+      r = rad(c);
+    add(x - r, y - r);
+    add(x + r, y + r);
+  });
+  // cung: chỉ bao phần cung thật sự vẽ (không cả đường tròn), để hình quạt không thừa khoảng trống
+  (h.cung || []).forEach((c) => {
+    const [x, y] = cen(c),
+      r = rad(c),
+      span = (((c.den - c.tu) % 360) + 360) % 360 || 360;
+    for (let t = 0; t <= 24; t++) {
+      const a = ((c.tu + (span * t) / 24) * Math.PI) / 180;
+      add(x + r * Math.cos(a), y + r * Math.sin(a));
+    }
+    add(x, y);
+  });
+  const x0 = Math.min(...xs),
+    x1 = Math.max(...xs),
+    y0 = Math.min(...ys),
+    y1 = Math.max(...ys);
+  const W = 380,
+    H = 240,
+    pad = 28;
+  const sc = Math.min((W - 2 * pad) / (x1 - x0 || 1), (H - 2 * pad) / (y1 - y0 || 1));
+  const ox = (W - sc * (x1 - x0)) / 2,
+    oy = (H - sc * (y1 - y0)) / 2;
+  const X = (x) => ox + (x - x0) * sc,
+    Y = (y) => H - oy - (y - y0) * sc;
+  const pt = (k) => [X(P[k][0]), Y(P[k][1])];
+  const ln = (a, b, c = '') =>
+    P[a] && P[b]
+      ? `<line x1="${pt(a)[0]}" y1="${pt(a)[1]}" x2="${pt(b)[0]}" y2="${pt(b)[1]}" class="${c}"/>`
+      : '';
+  let g = '';
+  (h.duong_tron || []).forEach((c) => {
+    const [x, y] = cen(c);
+    g += `<circle cx="${X(x)}" cy="${Y(y)}" r="${rad(c) * sc}" class="thin" fill="none"/>`;
+  });
+  (h.cung || []).forEach((c) => {
+    const [x, y] = cen(c),
+      r = rad(c) * sc;
+    const q = (a) => [X(x) + r * Math.cos((a * Math.PI) / 180), Y(y) - r * Math.sin((a * Math.PI) / 180)];
+    const [ax, ay] = q(c.tu),
+      [bx, by] = q(c.den);
+    const big = (((c.den - c.tu) % 360) + 360) % 360 > 180 ? 1 : 0;
+    g += c.to
+      ? `<path d="M${X(x)} ${Y(y)} L${ax} ${ay} A${r} ${r} 0 ${big} 0 ${bx} ${by} Z" class="fill"/>`
+      : `<path d="M${ax} ${ay} A${r} ${r} 0 ${big} 0 ${bx} ${by}" class="thin" fill="none"/>`;
+  });
+  (h.doan || []).forEach(([a, b]) => (g += ln(a, b)));
+  (h.net_dut || []).forEach(([a, b]) => (g += ln(a, b, 'dash')));
+  const unit = (a, b) => {
+    const [ax, ay] = pt(a),
+      [bx, by] = pt(b);
+    const d = Math.hypot(bx - ax, by - ay) || 1;
+    return [(bx - ax) / d, (by - ay) / d];
+  };
+  (h.vuong || []).forEach((v) => {
+    const o = typeof v === 'string' ? null : v;
+    if (!o || !P[o.dinh] || !P[o.tu] || !P[o.den]) return;
+    const [x, y] = pt(o.dinh),
+      u = unit(o.dinh, o.tu),
+      w = unit(o.dinh, o.den),
+      s = 10;
+    g += `<path d="M${x + u[0] * s} ${y + u[1] * s} L${x + (u[0] + w[0]) * s} ${y + (u[1] + w[1]) * s} L${x + w[0] * s} ${y + w[1] * s}" class="thin" fill="none"/>`;
+  });
+  (h.goc || []).forEach((o) => {
+    if (!P[o.dinh] || !P[o.tu] || !P[o.den]) return;
+    const [x, y] = pt(o.dinh),
+      u = unit(o.dinh, o.tu),
+      w = unit(o.dinh, o.den),
+      r = 22;
+    const cross = u[0] * w[1] - u[1] * w[0];
+    g += `<path d="M${x + u[0] * r} ${y + u[1] * r} A${r} ${r} 0 0 ${cross > 0 ? 1 : 0} ${x + w[0] * r} ${y + w[1] * r}" class="thin" fill="none"/>`;
+    if (o.text) {
+      const m = [u[0] + w[0], u[1] + w[1]],
+        d = Math.hypot(...m) || 1;
+      g += `<text x="${x + (m[0] / d) * (r + 14)}" y="${y + (m[1] / d) * (r + 14) + 4}" text-anchor="middle" class="lab">${esc(o.text)}</text>`;
+    }
+  });
+  const cx = X((x0 + x1) / 2),
+    cy = Y((y0 + y1) / 2);
+  const hide = new Set(h.an_ten || []);
+  // tên điểm: đặt về phía không có đoạn thẳng nào đi ra từ điểm đó (tránh đè lên hình và nhãn góc)
+  const segs = [...(h.doan || []), ...(h.net_dut || [])];
+  ks.filter((k) => !hide.has(k)).forEach((k) => {
+    const [x, y] = pt(k);
+    let sx = 0,
+      sy = 0;
+    segs.forEach(([a, b]) => {
+      const o = a === k ? b : b === k ? a : null;
+      if (o && P[o]) {
+        const u = unit(k, o);
+        sx += u[0];
+        sy += u[1];
+      }
+    });
+    (h.goc || []).forEach((o) => {
+      if (o.dinh === k && P[o.tu] && P[o.den]) {
+        const u = unit(k, o.tu),
+          w = unit(k, o.den);
+        sx += 2 * (u[0] + w[0]);
+        sy += 2 * (u[1] + w[1]);
+      }
+    });
+    let dx = -sx,
+      dy = -sy;
+    if (Math.hypot(dx, dy) < 0.3) {
+      dx = x - cx;
+      dy = y - cy;
+    }
+    const d = Math.hypot(dx, dy) || 1;
+    g += `<text x="${x + (dx / d) * 13}" y="${y + (dy / d) * 13 + 4}" text-anchor="middle">${esc(k)}</text>`;
+  });
+  (h.nhan || []).forEach((n) => {
+    let x, y;
+    if (n.giua && P[n.giua[0]] && P[n.giua[1]]) {
+      const [ax, ay] = pt(n.giua[0]),
+        [bx, by] = pt(n.giua[1]);
+      const mx = (ax + bx) / 2,
+        my = (ay + by) / 2;
+      let nx = -(by - ay),
+        ny = bx - ax;
+      const d = Math.hypot(nx, ny) || 1;
+      if ((mx - cx) * nx + (my - cy) * ny < 0) {
+        nx = -nx;
+        ny = -ny;
+      }
+      const off = Math.hypot(bx - ax, by - ay) < 40 ? 26 : 14; // đoạn ngắn: đặt nhãn xa hơn cho khỏi đè tên điểm
+      x = mx + (nx / d) * off;
+      y = my + (ny / d) * off + 4;
+    } else if (n.diem && P[n.diem]) {
+      [x, y] = pt(n.diem);
+      y -= 14;
+    } else return;
+    g += `<text x="${x}" y="${y}" text-anchor="middle" class="lab">${esc(n.text)}</text>`;
+  });
+  return `<svg class="fig" viewBox="0 0 ${W} ${H}" role="img">${g}</svg>`;
+}
+
 export function fig(f) {
+  if (!f || typeof f === 'string') return ''; // mô tả bằng chữ: chưa vẽ được, không hiện cho em
+  if (f.diem) return figPts(f);
   const W = 360,
     H = 200;
   const svg = (inner) => `<svg class="fig" viewBox="0 0 ${W} ${H}" role="img">${inner}</svg>`;
@@ -670,7 +924,57 @@ export function fig(f) {
     const ox = f.t === 'flag' ? 60 : 60;
     const ey = gy - eye;
     return svg(
-      `${L(gx0, gy, 340, gy)}${L(tx, gy, tx, top, 'thick')}${L(ox, ey, tx, top, 'dash')}${eye ? L(ox, gy, ox, ey, 'thick') + L(ox, ey, tx, ey, 'thin') + T(ox - 6, gy - eye / 2 + 4, String(f.H0).replace('.', ',') + ' m', 'end') : ''}${right(tx, eye ? ey : gy, -12, -12)}${arc(ox, ey, 26, 0, Math.atan((ey - top) / (tx - ox)) * (180 / Math.PI))}${T(ox + 36, ey - 6, 'α', 'start')}${T((ox + tx) / 2, gy + 18, f.t === 'flag' ? 'bóng ' + f.s + ' m' : f.d + ' m')}${T(tx + 8, (top + gy) / 2, f.t === 'flag' ? f.h + ' m' : '?', 'start')}`,
+      `${L(gx0, gy, 340, gy)}${L(tx, gy, tx, top, 'thick')}${L(ox, ey, tx, top, 'dash')}${eye ? L(ox, gy, ox, ey, 'thick') + L(ox, ey, tx, ey, 'thin') + T(ox - 6, gy - eye / 2 + 4, String(f.H0).replace('.', ',') + ' m', 'end') : ''}${right(tx, eye ? ey : gy, -12, -12)}${arc(ox, ey, 26, 0, Math.atan((ey - top) / (tx - ox)) * (180 / Math.PI))}${T(ox + 36, ey - 6, 'α', 'start')}${T((ox + tx) / 2, gy + 18, f.t === 'flag' ? 'bóng ' + f.s + ' m' : f.d + ' m')}${T(tx + 8, (top + gy) / 2, f.t === 'flag' ? (f.h === '?' ? '?' : f.h + ' m') : '?', 'start')}`,
+    );
+  }
+  if (f.t === 'depress') {
+    // đài quan sát bên trái, thuyền bên phải; góc hạ đo từ phương nằm ngang ở đỉnh đài
+    const bx = 60,
+      gy = 170,
+      ty = 45,
+      sx = 310;
+    return svg(
+      `${L(30, gy, 340, gy, 'thin')}${L(bx, gy, bx, ty, 'thick')}${L(bx, ty, 330, ty, 'dash')}${L(bx, ty, sx, gy - 6)}${right(bx, gy, 12, -12)}<path d="M${sx - 16} ${gy - 6} L${sx + 16} ${gy - 6} L${sx + 10} ${gy + 2} L${sx - 10} ${gy + 2} Z" class="thin"/>${arc(bx, ty, 40, -26, 0)}${T(bx + 46, ty + 16, 'α', 'start')}${T(bx - 8, (ty + gy) / 2, f.h + ' m', 'end')}${T((bx + sx) / 2, gy + 18, '?')}`,
+    );
+  }
+  if (f.t === 'rtalt') {
+    const A = [90, 40],
+      B = [40, 170],
+      C = [320, 170];
+    const t =
+      ((A[0] - B[0]) * (C[0] - B[0]) + (A[1] - B[1]) * (C[1] - B[1])) /
+      ((C[0] - B[0]) ** 2 + (C[1] - B[1]) ** 2);
+    const Hh = [B[0] + t * (C[0] - B[0]), B[1] + t * (C[1] - B[1])];
+    return svg(
+      `${L(...A, ...B)}${L(...A, ...C)}${L(...B, ...C)}${L(...A, ...Hh, 'thin')}${right(Hh[0], Hh[1], 10, -10)}${T(A[0], A[1] - 8, 'A')}${T(B[0] - 10, B[1] + 6, 'B')}${T(C[0] + 10, C[1] + 6, 'C')}${T(Hh[0], Hh[1] + 16, 'H')}`,
+    );
+  }
+  if (f.t === 'semi') {
+    const O = [180, 165],
+      R = 130,
+      A = [O[0] - R, O[1]],
+      B = [O[0] + R, O[1]];
+    const th = (125 * Math.PI) / 180,
+      C = [O[0] + R * Math.cos(th), O[1] - R * Math.sin(th)],
+      Hh = [C[0], O[1]];
+    return svg(
+      `<path d="M${A[0]} ${A[1]} A${R} ${R} 0 0 1 ${B[0]} ${B[1]}" class="thin"/>${L(...A, ...B)}${L(...A, ...C)}${L(...B, ...C)}${L(...C, ...Hh, 'thin')}${right(Hh[0], Hh[1], 10, -10)}${T(A[0] - 10, A[1] + 6, 'A')}${T(B[0] + 10, B[1] + 6, 'B')}${T(C[0] - 4, C[1] - 8, 'C')}${T(Hh[0], Hh[1] + 16, 'H')}${T(O[0], O[1] + 16, 'O')}<circle cx="${O[0]}" cy="${O[1]}" r="2.5"/>`,
+    );
+  }
+  if (f.t === 'alt2') {
+    const A = [150, 30],
+      B = [40, 175],
+      C = [320, 175];
+    const foot = (P, U, V) => {
+      const t =
+        ((P[0] - U[0]) * (V[0] - U[0]) + (P[1] - U[1]) * (V[1] - U[1])) /
+        ((V[0] - U[0]) ** 2 + (V[1] - U[1]) ** 2);
+      return [U[0] + t * (V[0] - U[0]), U[1] + t * (V[1] - U[1])];
+    };
+    const D = foot(B, A, C),
+      E = foot(C, A, B);
+    return svg(
+      `${L(...A, ...B)}${L(...A, ...C)}${L(...B, ...C)}${L(...B, ...D, 'thin')}${L(...C, ...E, 'thin')}${T(A[0], A[1] - 8, 'A')}${T(B[0] - 10, B[1] + 6, 'B')}${T(C[0] + 10, C[1] + 6, 'C')}${T(D[0] + 10, D[1] - 2, 'D')}${T(E[0] - 12, E[1] - 2, 'E')}`,
     );
   }
   if (f.t === 'ladder') {
@@ -679,7 +983,9 @@ export function fig(f) {
       fx = 170,
       ty = 35;
     return svg(
-      `${L(40, gy, 330, gy)}${L(wx, gy, wx, 20, 'thick')}${L(fx, gy, wx, ty, 'thick')}${right(wx, gy, -12, -12)}${arc(fx, gy, 26, 0, 47)}${T(fx + 32, gy - 8, 'α', 'start')}${T(220, 95, String(f.L).replace('.', ',') + ' m', 'end')}${T(f.up ? wx + 8 : (fx + wx) / 2, f.up ? 110 : gy + 18, '?', f.up ? 'start' : 'middle')}`,
+      f.slide
+        ? `${L(40, gy, 330, gy)}${L(wx, gy, wx, ty, 'thick')}${L(fx, gy, wx, ty, 'thick')}${right(wx, gy, -12, -12)}${arc(fx, gy, 26, 0, 47)}${T(fx + 32, gy - 8, '?', 'start')}${T(220, 95, String(f.L).replace('.', ',') + ' m', 'end')}${T(wx + 8, 110, String(f.h).replace('.', ',') + ' m', 'start')}`
+        : `${L(40, gy, 330, gy)}${L(wx, gy, wx, 20, 'thick')}${L(fx, gy, wx, ty, 'thick')}${right(wx, gy, -12, -12)}${arc(fx, gy, 26, 0, 47)}${T(fx + 32, gy - 8, 'α', 'start')}${T(220, 95, String(f.L).replace('.', ',') + ' m', 'end')}${T(f.up ? wx + 8 : (fx + wx) / 2, f.up ? 110 : gy + 18, '?', f.up ? 'start' : 'middle')}`,
     );
   }
   if (f.t === 'kite') {

@@ -1,0 +1,1522 @@
+{
+  "nhom": "cau22",
+  "soan_ngay": "2026-12-14",
+  "nguon_da_doc": [
+    {
+      "ten": "Newton-Pascal, KS học kì I 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu III.1 đơn hàng 2 ứng dụng, 6 và 9 phút/đơn, ca 8 giờ (tổng số lượng + tổng thời gian). Đọc ảnh đề."
+    },
+    {
+      "ten": "TH&THCS Đông Ngạc, KS lần 2 (28/11/2026)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1 tàu du lịch xuôi/ngược sông Hồng, 12 km, 1 giờ và 36 phút."
+    },
+    {
+      "ten": "THCS Trần Phú B, KS lần 2 tháng 11/2026 (format thi vào 10)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.2 bóng rổ cú ném 2 điểm/3 điểm (tổng số lượng + tổng điểm)."
+    },
+    {
+      "ten": "THCS Giảng Võ, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III vé loại I/II, doanh thu triệu đồng."
+    },
+    {
+      "ten": "THCS Ngô Gia Tự (Bạch Mai), KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1 hai nhóm làm video: 18 giờ; 6 giờ + 8 giờ được 40%. Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Ngô Sĩ Liên, KS tháng 11/2026, đề 2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu III.1 hai đội: 20 ngày; 6 ngày + 15 ngày được 50%. Câu III.2 chuyển động lập PT một ẩn (36 phút). Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Nguyễn Trường Tộ, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1 tiết kiệm 15% + chứng khoán 25%, tổng lãi 1 tỉ 30 triệu. Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Thành Công, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Bài II.1 thời gian tập hai bài thể dục, tổng 40 phút, 335 calo (dựng lại từ lời giải; chưa đọc ảnh đề)."
+    },
+    {
+      "ten": "THCS Yên Thường, KS tháng 11/2026, đề số 01 (format thi vào 10)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-thuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1 xe đạp và xe máy ngược chiều, 85 km, 1 giờ 40 phút. Bài III.2 ấm đun nước + bộ cốc chén giảm 10%/15%, được giảm 72 nghìn. Đọc ảnh đề."
+    },
+    {
+      "ten": "TH&THCS Tây Hồ, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Bài II.1 giá vở và bút (hai lần mua). Dựng lại từ lời giải."
+    },
+    {
+      "ten": "THCS Hoài Đức, KS lần 1 2026–2027 (format thi vào 10)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-lan-1-nam-2026-2027-truong-thcs-hoai-duc-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Vé loại I/II, cùng số liệu đề Giảng Võ. Dựng lại từ lời giải."
+    },
+    {
+      "ten": "THCS Ngọc Hà, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 3.1 hai đội: 12 ngày; 4 ngày + 6 ngày được 40%. Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Quảng Tân, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.2 hai công nhân: 6 giờ; 3 giờ 20 phút + 10 giờ thì xong. Bài II.1 giảm giá ba lô (lập PT một ẩn). Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Yên Nghĩa, KS tháng 11/2026",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1 hai người: 16 giờ; 3 giờ + 6 giờ được 1/4 công việc. Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Trưng Vương, KS tháng 12/2026 (có biểu điểm)",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III dãy ghế hội trường (hai phương án sắp xếp): dạng số học/hình, không thuộc 6 dạng."
+    },
+    {
+      "ten": "TH&THCS Tây Hồ, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2.1 mảnh đất hình chữ nhật (lập PT, hình học)."
+    },
+    {
+      "ten": "THCS Nghĩa Tân, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-nghia-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II hạt giống lúa X, Y: 500 kg, nảy mầm 90%/95%, 462 kg (phần trăm của từng phần, gần dạng vượt mức). Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Thiên Lộc, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.2 ô tô điện tăng 8%, xe máy điện giảm 5%."
+    },
+    {
+      "ten": "THCS Từ Liêm 2, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-tu-liem-2-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2 tivi giảm 30%, máy giặt giảm 20%, 32,5 và 24,05 triệu. Đọc ảnh đề."
+    },
+    {
+      "ten": "THCS Trịnh Thế Xương, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.1 hoa hồng/hoa cúc (đơn giá). Bài II.2 ô tô và xe máy ngược chiều 200 km, điều kiện \"tăng 10, giảm 5 thì gấp 2 lần\"."
+    },
+    {
+      "ten": "TH&THCS Sóc Sơn, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-ththcs-soc-son-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.1 tấm pin (hình). Bài II.2 máy chiếu giảm 10%, bảng tương tác giảm 15%, 60 và 52 triệu."
+    },
+    {
+      "ten": "THCS Chu Văn An (Thanh Liệt), GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu III.1 hai xí nghiệp vượt mức 12%/10%, 360 và 400."
+    },
+    {
+      "ten": "TH&THCS Tiền Dương, GK1 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 2 thu hoạch cam gấp 1,5 lần và gấp đôi dự định, 500 và 850 kg (dạng vượt mức viết bằng \"gấp\")."
+    },
+    {
+      "ten": "TH&THCS Đông Ngạc, GK1 (29/10/2026)",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.1 áo sơ mi giảm 15%, quần âu giảm 18%. Bài II.2 hai đội làm chung 12 ngày, làm chung 4 ngày rồi đội II làm nốt 20 ngày."
+    },
+    {
+      "ten": "Bộ 15 đề ôn tập cuối kì 1 theo cấu trúc Sở Hà Nội (irismath, không phải đề trường)",
+      "url": "https://thcs.toanmath.com/2026/12/15-de-on-tap-cuoi-ki-1-toan-9-nam-2026-2027-theo-cau-truc-so-gddt-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu 2b gồm: hoa (đơn giá), sân bóng rổ (hình), từ điển + đồ chơi giảm 20%/10%, giấy báo cũ, vòi nước (3 giờ; 20 phút + 30 phút được 1/8 bể), đội kỹ thuật làm chung, lãi suất hai ngân hàng (2 trường hợp), bút và vở, vé. Không tính vào bảng đếm đề trường. Đề số 9 (lãi suất hai trường hợp) là nguồn của CAU2B-12."
+    },
+    {
+      "ten": "THCS Ngô Gia Tự (Việt Hưng), cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu III hai xí nghiệp vượt 20%/10%, làm thêm 50 dụng cụ."
+    },
+    {
+      "ten": "THCS Lý Sơn, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.2 tổ I vượt 20%, tổ II giảm 10%, 700 và 720. Bài II.1 chuyển động lập PT một ẩn (12 phút)."
+    },
+    {
+      "ten": "THCS Ngọc Thụy, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II gửi ngân hàng 5% + mua vàng lãi 7%, 250 triệu, lãi 15 triệu."
+    },
+    {
+      "ten": "THCS Đức Giang, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-duc-giang-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1 hai đội xe chở cát: 18 ngày; 6 + 8 ngày được 40%. Bài III.2 ca nô xuôi/ngược (lập PT một ẩn, 30 phút)."
+    },
+    {
+      "ten": "THCS Ái Mộ, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Bài III.1 hai thợ sơn: 6 ngày; 5 ngày + 4 ngày (phân số phần việc mất trong lớp chữ). Bài III.2 xe máy 40/30 km/h, 45 phút (lập PT một ẩn)."
+    },
+    {
+      "ten": "THCS Hát Môn, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.2 hai tổ may áo: 3 ngày + 5 ngày được 1310 áo, tổ I hơn 10 áo/ngày (năng suất theo sản phẩm)."
+    },
+    {
+      "ten": "THCS Giang Biên, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu 3a 20 xe tải 10 tấn/5 tấn, 140 tấn (tổng số lượng + tổng giá trị)."
+    },
+    {
+      "ten": "THCS Tân Triều, cuối kì 1 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-9-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu 3.1 số có hai chữ số (dạng số học)."
+    },
+    {
+      "ten": "Đề tham khảo số 6 cuối kì 1 cấu trúc Sở Hà Nội (mathvn)",
+      "url": "https://www.mathvn.com/2026/12/de-so-6-ck1-toan-9-ha-noi-2026-2027.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Theo toan9/bank/REFERENCES.md: Câu II gửi tiết kiệm hai ngân hàng. Không đọc lại trong phiên này."
+    }
+  ],
+  "cau": [
+    {
+      "id": "CAU2B-01",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "lam-chung-cong-viec",
+      "nguon": {
+        "de": "THCS Ngọc Hà (phường Ngọc Hà), đề khảo sát chất lượng tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 3.1",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+        "nguyen_van": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình: Hai đội công nhân cùng làm chung một công việc thì 12 ngày xong. Nếu chỉ đội thứ nhất làm trong 4 ngày rồi nghỉ, sau đó đội thứ hai làm tiếp trong 6 ngày thì cả hai đội làm được 40% công việc. Hỏi nếu làm riêng, mỗi đội cần bao nhiêu ngày để hoàn thành công việc đó?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ kiểu dữ kiện của đề Ngọc Hà (\"chỉ đội I làm … rồi nghỉ, sau đó đội II làm tiếp … thì được p% công việc\") nhưng cho hai lần như vậy (đổi thứ tự hai đội), không cho thời gian làm chung. Mục đích: lỗi đọc đề \"rồi nghỉ\" (cho đội làm trước làm luôn cả phần sau) xuất hiện được ở cả hai phương trình, để dựng lưới phương án 2×2.",
+      "de_bai": "Hai đội công nhân cùng nhận một công việc. Nếu chỉ đội thứ nhất làm trong 6 ngày rồi nghỉ, sau đó đội thứ hai làm tiếp một mình trong 12 ngày thì cả hai đội làm được 55% công việc. Nếu chỉ đội thứ hai làm trong 10 ngày rồi nghỉ, sau đó đội thứ nhất làm tiếp một mình trong 12 ngày thì cả hai đội làm được 75% công việc. Hỏi nếu làm riêng thì mỗi đội cần bao nhiêu ngày để hoàn thành công việc đó? (Giả sử năng suất làm việc của mỗi đội không thay đổi.)",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi thời gian đội thứ nhất, đội thứ hai làm riêng xong công việc lần lượt là x, y (ngày; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "6/x + 12/y = 0,55 và 12/x + 10/y = 0,75",
+          "chap_nhan": [],
+          "phuong_an": [
+            "18/x + 12/y = 0,55 và 12/x + 10/y = 0,75",
+            "6/x + 12/y = 0,55 và 12/x + 10/y = 0,75",
+            "6/x + 12/y = 0,55 và 12/x + 22/y = 0,75",
+            "18/x + 12/y = 0,55 và 12/x + 22/y = 0,75"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Mỗi ngày đội I làm được 1/x, đội II làm được 1/y công việc.",
+            "Lần 1: đội I làm 6 ngày, đội II làm 12 ngày: 6/x + 12/y = 0,55.",
+            "Lần 2: đội II làm 10 ngày, đội I làm 12 ngày: 12/x + 10/y = 0,75."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "18/x + 12/y = 0,55 và 12/x + 10/y = 0,75",
+              "ma": "BO_QUA_ROI_NGHI_1",
+              "lo_hong": "Lần thứ nhất bỏ qua chữ \"rồi nghỉ\": cho đội I làm cả 6 + 12 = 18 ngày (đúng: đội I chỉ làm 6 ngày)"
+            },
+            {
+              "dap_an": "6/x + 12/y = 0,55 và 12/x + 22/y = 0,75",
+              "ma": "BO_QUA_ROI_NGHI_2",
+              "lo_hong": "Lần thứ hai bỏ qua chữ \"rồi nghỉ\": cho đội II làm cả 10 + 12 = 22 ngày (đúng: đội II chỉ làm 10 ngày)"
+            },
+            {
+              "dap_an": "18/x + 12/y = 0,55 và 12/x + 22/y = 0,75",
+              "ma": "BO_QUA_ROI_NGHI",
+              "lo_hong": "Bỏ qua chữ \"rồi nghỉ\" ở cả hai lần: coi đội làm trước vẫn làm tiếp cùng đội sau"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Đội thứ nhất (ngày)", "Đội thứ hai (ngày)"],
+          "don_vi": "ngày",
+          "dap_an": "24; 40",
+          "chap_nhan": ["(24; 40)"],
+          "loi_giai": [
+            "Đặt u = 1/x, v = 1/y: 6u + 12v = 0,55; 12u + 10v = 0,75.",
+            "Nhân phương trình đầu với 2: 12u + 24v = 1,1. Trừ vế: 14v = 0,35, v = 0,025 = 1/40.",
+            "6u = 0,55 − 0,3 = 0,25, u = 1/24.",
+            "x = 24, y = 40 (thoả mãn). Đội I làm riêng 24 ngày, đội II làm riêng 40 ngày."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/24; 1/40",
+              "ma": "TRA_LOI_NANG_SUAT",
+              "lo_hong": "Dừng ở ẩn phụ: trả lời phần việc làm trong một đơn vị thời gian (1/x; 1/y) thay vì thời gian x, y"
+            },
+            {
+              "dap_an": "40; 24",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H1: chữ \"rồi nghỉ\", \"làm tiếp một mình\" ở cả hai lần, chỉ có một cách hiểu.",
+        "H6: khác CAU2B-02 (cho thời gian làm chung, giờ lẻ) và CAU2B-03 (vòi nước, có phần chảy chung): ở đây hai đội làm lần lượt, không lúc nào làm chung."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (24; 40); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 18/x + 12/y = 0,55…: (-72/7; 120/23); 6/x + 12/y = 0,55…: (-120/31; 40/7); 18/x + 12/y = 0,55…: (2520/31; 840/23)."
+    },
+    {
+      "id": "CAU2B-02",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "lam-chung-cong-viec",
+      "nguon": {
+        "de": "THCS Quảng Tân (phường Tây Hồ), đề kiểm tra khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Hai công nhân cùng làm chung một công việc trong 6 giờ thì xong. Nếu người thứ nhất làm trong 3 giờ 20 phút và người thứ hai làm trong 10 giờ thì xong công việc. Tính thời gian mỗi công nhân khi làm riêng xong công việc.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ khung đề Quảng Tân (thời gian làm chung + mỗi người làm một khoảng có giờ lẻ thì xong). Thời gian làm chung 8 giờ 45 phút và người II làm 12 giờ 36 phút để có lỗi đổi phút ra giờ ở cả hai phương trình.",
+      "de_bai": "Hai công nhân cùng làm chung một công việc thì sau 8 giờ 45 phút sẽ xong. Nếu người thứ nhất làm trong 6 giờ và người thứ hai làm trong 12 giờ 36 phút thì xong công việc. Tính thời gian mỗi công nhân khi làm riêng xong công việc.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi thời gian người thứ nhất, người thứ hai làm một mình xong công việc lần lượt là x, y (giờ; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "1/x + 1/y = 1/8,75 và 6/x + 12,6/y = 1",
+          "chap_nhan": [],
+          "phuong_an": [
+            "1/x + 1/y = 1/8,45 và 6/x + 12,6/y = 1",
+            "1/x + 1/y = 1/8,75 và 6/x + 12,36/y = 1",
+            "1/x + 1/y = 1/8,45 và 6/x + 12,36/y = 1",
+            "1/x + 1/y = 1/8,75 và 6/x + 12,6/y = 1"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Mỗi giờ người I làm 1/x, người II làm 1/y công việc.",
+            "8 giờ 45 phút = 8,75 giờ: 1/x + 1/y = 1/8,75.",
+            "12 giờ 36 phút = 12,6 giờ: 6/x + 12,6/y = 1."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/x + 1/y = 1/8,45 và 6/x + 12,6/y = 1",
+              "ma": "DOI_PHUT_SAI_1",
+              "lo_hong": "Đổi 8 giờ 45 phút thành 8,45 giờ (đúng: 45 : 60 = 0,75, nên 8,75 giờ)"
+            },
+            {
+              "dap_an": "1/x + 1/y = 1/8,75 và 6/x + 12,36/y = 1",
+              "ma": "DOI_PHUT_SAI_2",
+              "lo_hong": "Đổi 12 giờ 36 phút thành 12,36 giờ (đúng: 36 : 60 = 0,6, nên 12,6 giờ)"
+            },
+            {
+              "dap_an": "1/x + 1/y = 1/8,45 và 6/x + 12,36/y = 1",
+              "ma": "DOI_PHUT_SAI",
+              "lo_hong": "Đổi phút ra giờ bằng cách viết số phút sau dấu phẩy (45 phút = 0,45 giờ; 36 phút = 0,36 giờ) ở cả hai phương trình"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Người thứ nhất (giờ)", "Người thứ hai (giờ)"],
+          "don_vi": "giờ",
+          "dap_an": "15; 21",
+          "chap_nhan": ["(15; 21)"],
+          "loi_giai": [
+            "Đặt u = 1/x, v = 1/y: u + v = 4/35; 6u + 12,6v = 1.",
+            "Nhân phương trình đầu với 6: 6u + 6v = 24/35. Trừ vế: 6,6v = 11/35, v = 1/21.",
+            "u = 4/35 − 1/21 = 12/105 − 5/105 = 1/15.",
+            "x = 15, y = 21 (thoả mãn). Người I làm riêng 15 giờ, người II làm riêng 21 giờ."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/15; 1/21",
+              "ma": "TRA_LOI_NANG_SUAT",
+              "lo_hong": "Dừng ở ẩn phụ: trả lời phần việc làm trong một đơn vị thời gian (1/x; 1/y) thay vì thời gian x, y"
+            },
+            {
+              "dap_an": "21; 15",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H2: lời gọi ẩn chỉ ghi x, y > 0, không lộ 8,75.",
+        "H4: giờ lẻ như đề Quảng Tân, Ngô Sĩ Liên, Đông Ngạc."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (15; 21); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 1/x + 1/y = 1/8,45…: (5577/415; 5577/245); 1/x + 1/y = 1/8,75…: (5565/361; 1113/55); 1/x + 1/y = 1/8,45…: (26871/1955; 26871/1225)."
+    },
+    {
+      "id": "CAU2B-03",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "lam-chung-cong-viec",
+      "nguon": {
+        "de": "TH&THCS Đông Ngạc, đề kiểm tra giữa học kì I (29/10/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Hai đội công nhân cùng làm chung một công việc thì sau 12 ngày sẽ hoàn thành. Sau khi làm chung với nhau 4 ngày thì đội I được điều đi làm việc khác, đội II tiếp tục làm một mình nốt phần việc còn lại trong 20 ngày nữa thì xong. Hỏi nếu làm riêng một mình, mỗi đội cần bao nhiêu ngày mới hoàn thành công việc đó?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ cấu trúc \"làm chung một thời gian rồi một bên làm nốt\" của đề Đông Ngạc, đổi sang hai vòi nước và cho hai lần (lần sau khoá vòi kia), không cho thời gian chảy chung đầy bể. Lỗi \"quên phần thời gian vòi chảy tiếp đã chảy chung\" xuất hiện được ở cả hai phương trình.",
+      "de_bai": "Hai vòi nước cùng chảy vào một bể không có nước. Nếu mở cả hai vòi cùng chảy trong 2 giờ rồi khoá vòi thứ nhất, để vòi thứ hai chảy tiếp một mình thêm 7 giờ nữa thì đầy bể. Nếu mở cả hai vòi cùng chảy trong 3 giờ rồi khoá vòi thứ hai, để vòi thứ nhất chảy tiếp một mình thêm 3 giờ nữa thì cũng đầy bể. Hỏi nếu chảy một mình thì mỗi vòi cần bao nhiêu giờ để đầy bể?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi thời gian vòi thứ nhất, vòi thứ hai chảy một mình đầy bể lần lượt là x, y (giờ; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "2/x + 9/y = 1 và 6/x + 3/y = 1",
+          "chap_nhan": [],
+          "phuong_an": [
+            "2/x + 9/y = 1 và 6/x + 3/y = 1",
+            "2/x + 7/y = 1 và 6/x + 3/y = 1",
+            "2/x + 9/y = 1 và 3/x + 3/y = 1",
+            "2/x + 7/y = 1 và 3/x + 3/y = 1"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Mỗi giờ vòi I chảy 1/x bể, vòi II chảy 1/y bể.",
+            "Lần 1: vòi I chảy 2 giờ, vòi II chảy 2 + 7 = 9 giờ: 2/x + 9/y = 1.",
+            "Lần 2: vòi II chảy 3 giờ, vòi I chảy 3 + 3 = 6 giờ: 6/x + 3/y = 1."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2/x + 7/y = 1 và 6/x + 3/y = 1",
+              "ma": "QUEN_CHAY_CHUNG_1",
+              "lo_hong": "Lần thứ nhất quên vòi II đã chảy cùng 2 giờ đầu: vòi II chảy tổng cộng 2 + 7 = 9 giờ, không phải 7 giờ"
+            },
+            {
+              "dap_an": "2/x + 9/y = 1 và 3/x + 3/y = 1",
+              "ma": "QUEN_CHAY_CHUNG_2",
+              "lo_hong": "Lần thứ hai quên vòi I đã chảy cùng 3 giờ đầu: vòi I chảy tổng cộng 3 + 3 = 6 giờ, không phải 3 giờ"
+            },
+            {
+              "dap_an": "2/x + 7/y = 1 và 3/x + 3/y = 1",
+              "ma": "QUEN_CHAY_CHUNG",
+              "lo_hong": "Ở cả hai lần chỉ tính phần vòi chảy tiếp một mình, quên phần nó đã chảy chung với vòi kia"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Vòi thứ nhất (giờ)", "Vòi thứ hai (giờ)"],
+          "don_vi": "giờ",
+          "dap_an": "8; 12",
+          "chap_nhan": ["(8; 12)"],
+          "loi_giai": [
+            "Đặt u = 1/x, v = 1/y: 2u + 9v = 1; 6u + 3v = 1.",
+            "Nhân phương trình đầu với 3: 6u + 27v = 3. Trừ vế: 24v = 2, v = 1/12.",
+            "2u = 1 − 9/12 = 1/4, u = 1/8.",
+            "x = 8, y = 12. Vòi I chảy một mình 8 giờ, vòi II chảy một mình 12 giờ."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1/8; 1/12",
+              "ma": "TRA_LOI_NANG_SUAT",
+              "lo_hong": "Dừng ở ẩn phụ: trả lời phần việc làm trong một đơn vị thời gian (1/x; 1/y) thay vì thời gian x, y"
+            },
+            {
+              "dap_an": "3,75; 15",
+              "ma": "GIAI_HE_QUEN_CHAY_CHUNG",
+              "lo_hong": "Giải hệ đã quên phần chảy chung ở cả hai lần (phương án QUEN_CHAY_CHUNG ở ý a)"
+            },
+            {
+              "dap_an": "12; 8",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H1: hỏi \"bao nhiêu giờ\"; \"cũng đầy bể\" ở lần hai, không có cách hiểu khác.",
+        "H6: khác CAU2B-01: ở đây có phần chảy chung, bẫy ngược với CAU2B-01 (quên một phần thời gian thay vì cộng thừa)."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (8; 12); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 2/x + 7/y = 1…: (9; 9); 2/x + 9/y = 1…: (3,5; 21); 2/x + 7/y = 1…: (3,75; 15)."
+    },
+    {
+      "id": "CAU2B-04",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "gia-niem-yet-giam-gia",
+      "nguon": {
+        "de": "THCS Từ Liêm 2, đề kiểm tra giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-tu-liem-2-ha-noi.html",
+        "nguyen_van": "Nhân dịp kỷ niệm Ngày Phụ nữ Việt Nam 20/10, một siêu thị điện máy tổ chức chương trình khuyến mãi lớn để kích cầu mua sắm. Giá niêm yết của một chiếc tivi và một chiếc máy giặt có tổng cộng là 32,5 triệu đồng. Trong chương trình khuyến mãi, chiếc tivi được giảm 30% so với giá niêm yết và chiếc máy giặt được giảm 20%. Sau khi áp dụng các mức giảm giá, chị Lan đã mua cả hai mặt hàng này với tổng số tiền là 24,05 triệu đồng. Hãy tính giá niêm yết của một chiếc tivi và một chiếc máy giặt (trước khi giảm giá).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ khung Từ Liêm 2 (tổng giá niêm yết, hai mức giảm, tổng tiền phải trả có số thập phân). Đổi mặt hàng (nồi cơm điện, máy xay sinh tố), mức giảm 25% và 12%, đơn vị nghìn đồng.",
+      "de_bai": "Nhân dịp khai trương, một siêu thị điện máy giảm giá 25% cho mỗi chiếc nồi cơm điện và 12% cho mỗi chiếc máy xay sinh tố so với giá niêm yết. Tổng giá niêm yết của một chiếc nồi cơm điện và một chiếc máy xay sinh tố là 3 100 nghìn đồng. Bác Hoa mua một chiếc nồi cơm điện và một chiếc máy xay sinh tố trong dịp khai trương nên chỉ phải trả 2 488,8 nghìn đồng. Hỏi giá niêm yết của một chiếc nồi cơm điện và một chiếc máy xay sinh tố là bao nhiêu nghìn đồng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi giá niêm yết của một chiếc nồi cơm điện, một chiếc máy xay sinh tố lần lượt là x, y (nghìn đồng; 0 < x < 3100, 0 < y < 3100). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "x + y = 3100 và 0,75x + 0,88y = 2488,8",
+          "chap_nhan": [],
+          "phuong_an": [
+            "x + y = 3100 và 0,25x + 0,88y = 2488,8",
+            "x + y = 3100 và 0,75x + 0,12y = 2488,8",
+            "x + y = 3100 và 0,75x + 0,88y = 2488,8",
+            "x + y = 3100 và 0,25x + 0,12y = 2488,8"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Nồi cơm điện giảm 25% nên phải trả 0,75x; máy xay giảm 12% nên phải trả 0,88y.",
+            "Tổng giá niêm yết: x + y = 3100.",
+            "Tổng tiền phải trả: 0,75x + 0,88y = 2488,8."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x + y = 3100 và 0,25x + 0,88y = 2488,8",
+              "ma": "GIAM_THANH_TRA_1",
+              "lo_hong": "Nồi cơm điện giảm 25% thì phải trả 75% giá niêm yết (0,75x), không phải 0,25x"
+            },
+            {
+              "dap_an": "x + y = 3100 và 0,75x + 0,12y = 2488,8",
+              "ma": "GIAM_THANH_TRA_2",
+              "lo_hong": "Máy xay giảm 12% thì phải trả 88% giá niêm yết (0,88y), không phải 0,12y"
+            },
+            {
+              "dap_an": "x + y = 3100 và 0,25x + 0,12y = 2488,8",
+              "ma": "GIAM_THANH_TRA",
+              "lo_hong": "Lấy phần trăm được giảm (25%, 12%) làm phần trăm phải trả cho cả hai món"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Nồi cơm điện (nghìn đồng)", "Máy xay sinh tố (nghìn đồng)"],
+          "don_vi": "nghìn đồng",
+          "dap_an": "1840; 1260",
+          "chap_nhan": ["(1840; 1260)"],
+          "loi_giai": [
+            "Từ x = 3100 − y: 0,75(3100 − y) + 0,88y = 2488,8.",
+            "2325 + 0,13y = 2488,8, nên 0,13y = 163,8, y = 1260.",
+            "x = 3100 − 1260 = 1840 (thoả mãn).",
+            "Giá niêm yết: nồi cơm điện 1840 nghìn đồng, máy xay sinh tố 1260 nghìn đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1380; 1108,8",
+              "ma": "TRA_LOI_GIA_SAU_GIAM",
+              "lo_hong": "Trả lời giá sau khi giảm (0,75x; 0,88y) thay vì giá niêm yết"
+            },
+            {
+              "dap_an": "2974; 126",
+              "ma": "THAP_PHAN",
+              "lo_hong": "Đến 0,13y = 163,8 thì chia sai dấu phẩy ra y = 126 (đúng là 1260)"
+            },
+            {
+              "dap_an": "1260; 1840",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H1: đơn vị nghìn đồng ở đề và ô trả lời; đáp số nguyên.",
+        "H6: khác CAU2B-05 (mua theo số lượng, hai lần mua, bẫy là lần nào được giảm) và CAU2B-06 (một tăng một giảm)."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (1840; 1260); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: x + y = 3100…: (23920/63; 171380/63); x + y = 3100…: (3360; -260); x + y = 3100…: (211680/13; -171380/13)."
+    },
+    {
+      "id": "CAU2B-05",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "gia-niem-yet-giam-gia",
+      "nguon": {
+        "de": "TH&THCS Sóc Sơn, đề kiểm tra giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-ththcs-soc-son-ha-noi.html",
+        "nguyen_van": "Để trang bị phòng học thông minh, lớp 9H dự định mua một máy chiếu và một bảng tương tác với tổng giá tiền niêm yết là 60 triệu đồng. Nhân dịp khai giảng năm học mới, đơn vị cung cấp áp dụng chương trình khuyến mại như sau: mua máy chiếu được giảm giá 10%, còn mua bảng tương tác được giảm giá 15% so với giá niêm yết. Vì vậy, lớp 9H chỉ phải thanh toán tổng cộng 52 triệu đồng. Hỏi giá niêm yết của mỗi thiết bị là bao nhiêu tiền?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ ý giá niêm yết + giảm % khác nhau cho hai mặt hàng (đề Sóc Sơn), nhưng đổi cấu trúc: mua nhiều chiếc, hai lần mua (như đề vở–bút của Tây Hồ, bộ 15 đề), chỉ lần sau được giảm giá. Không cho tổng giá niêm yết của hai món. Bẫy là áp giảm giá vào nhầm lần mua.",
+      "de_bai": "Chị Hà mua 3 chiếc áo phông và 2 chiếc quần soóc theo giá niêm yết, hết 840 nghìn đồng. Tuần sau, cửa hàng giảm giá 20% cho mỗi chiếc áo phông và 15% cho mỗi chiếc quần soóc so với giá niêm yết; chị Hà mua thêm 2 chiếc áo phông và 4 chiếc quần soóc, hết 910 nghìn đồng. Hỏi giá niêm yết của mỗi chiếc áo phông và mỗi chiếc quần soóc là bao nhiêu nghìn đồng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi giá niêm yết của mỗi chiếc áo phông, mỗi chiếc quần soóc lần lượt là x, y (nghìn đồng; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "3x + 2y = 840 và 2 · 0,8x + 4 · 0,85y = 910",
+          "chap_nhan": [],
+          "phuong_an": [
+            "3 · 0,8x + 2 · 0,85y = 840 và 2 · 0,8x + 4 · 0,85y = 910",
+            "3x + 2y = 840 và 2 · 0,8x + 4 · 0,85y = 910",
+            "3x + 2y = 840 và 2x + 4y = 910",
+            "3 · 0,8x + 2 · 0,85y = 840 và 2x + 4y = 910"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Lần đầu theo giá niêm yết: 3x + 2y = 840.",
+            "Lần sau mỗi áo trả 0,8x, mỗi quần trả 0,85y: 2 · 0,8x + 4 · 0,85y = 910, tức 1,6x + 3,4y = 910."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3 · 0,8x + 2 · 0,85y = 840 và 2 · 0,8x + 4 · 0,85y = 910",
+              "ma": "GIAM_CA_LAN_DAU",
+              "lo_hong": "Áp giảm giá cho cả lần mua đầu, trong khi lần đầu mua theo giá niêm yết"
+            },
+            {
+              "dap_an": "3x + 2y = 840 và 2x + 4y = 910",
+              "ma": "QUEN_GIAM_LAN_SAU",
+              "lo_hong": "Quên giảm giá ở lần mua sau: mỗi áo chỉ trả 0,8x, mỗi quần 0,85y"
+            },
+            {
+              "dap_an": "3 · 0,8x + 2 · 0,85y = 840 và 2x + 4y = 910",
+              "ma": "DAO_LAN_GIAM",
+              "lo_hong": "Áp giảm giá vào lần mua đầu thay vì lần mua sau (đọc nhầm lần nào được giảm)"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Áo phông (nghìn đồng)", "Quần soóc (nghìn đồng)"],
+          "don_vi": "nghìn đồng",
+          "dap_an": "148; 198",
+          "chap_nhan": ["(148; 198)"],
+          "loi_giai": [
+            "Từ phương trình đầu: y = (840 − 3x) : 2 = 420 − 1,5x.",
+            "1,6x + 3,4(420 − 1,5x) = 910, nên 1,6x + 1428 − 5,1x = 910, 3,5x = 518, x = 148.",
+            "y = 420 − 222 = 198 (thoả mãn).",
+            "Giá niêm yết: áo phông 148 nghìn đồng, quần soóc 198 nghìn đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "118,4; 168,3",
+              "ma": "TRA_LOI_GIA_SAU_GIAM",
+              "lo_hong": "Trả lời giá sau khi giảm (0,8x; 0,85y) thay vì giá niêm yết"
+            },
+            {
+              "dap_an": "192,5; 131,25",
+              "ma": "GIAI_HE_QUEN_GIAM",
+              "lo_hong": "Giải hệ quên giảm giá ở lần mua sau (phương án QUEN_GIAM_LAN_SAU ở ý a), ra giá không nguyên mà không đối chiếu"
+            },
+            {
+              "dap_an": "198; 148",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H6: khác CAU2B-04 thật: ẩn là đơn giá, có số lượng, hai lần mua, không cho tổng giá niêm yết; bẫy là lần mua nào được giảm, không phải phần trăm giảm hay trả.",
+        "H1: \"theo giá niêm yết\" ở lần đầu và \"tuần sau, cửa hàng giảm giá\" nói rõ lần nào được giảm."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (148; 198); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 3 · 0,8x + 2 · 0,85y = 840…: (240,625; 2625/17); 3x + 2y = 840…: (192,5; 131,25); 3 · 0,8x + 2 · 0,85y = 840…: (9065/31; 2520/31)."
+    },
+    {
+      "id": "CAU2B-06",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "gia-niem-yet-giam-gia",
+      "nguon": {
+        "de": "THCS Thiên Lộc, đề kiểm tra giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+        "nguyen_van": "Giải bài toán sau bằng cách lập hệ phương trình: Tại một cửa hàng bán xe, tổng giá bán ban đầu của một chiếc ô tô điện và một chiếc xe máy điện là 540 triệu đồng. Sau khi Chính phủ ban hành chính sách khuyến khích sử dụng xe điện nhằm giảm khí thải. Giá bán của ô tô điện tăng thêm 8% so với giá bán ban đầu. Giá bán của xe máy điện lại giảm 5% so với giá bán ban đầu. Vì vậy khi bán cả hai phương tiện trên với giá mới, cửa hàng thu về 579,04 triệu đồng. Hỏi ban đầu giá bán mỗi loại xe là bao nhiêu?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ ý một khoản tăng %, một khoản giảm % của đề Thiên Lộc; đổi sang tiền điện, tiền nước của gia đình.",
+      "de_bai": "Tháng 11, tổng số tiền điện và tiền nước gia đình bác Lan phải trả là 1 450 nghìn đồng. Sang tháng 12, tiền điện tăng 12% còn tiền nước giảm 5% so với tháng 11, nên tổng số tiền điện và tiền nước tháng 12 gia đình bác phải trả là 1 569,6 nghìn đồng. Hỏi tháng 11 gia đình bác Lan phải trả bao nhiêu nghìn đồng tiền điện và bao nhiêu nghìn đồng tiền nước?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi số tiền điện, tiền nước tháng 11 gia đình bác Lan phải trả lần lượt là x, y (nghìn đồng; 0 < x < 1450, 0 < y < 1450). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "x + y = 1450 và 1,12x + 0,95y = 1569,6",
+          "chap_nhan": [],
+          "phuong_an": [
+            "x + y = 1450 và 0,88x + 0,95y = 1569,6",
+            "x + y = 1450 và 1,12x + 1,05y = 1569,6",
+            "x + y = 1450 và 0,88x + 1,05y = 1569,6",
+            "x + y = 1450 và 1,12x + 0,95y = 1569,6"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Tháng 12 tiền điện tăng 12% nên bằng 1,12x; tiền nước giảm 5% nên bằng 0,95y.",
+            "Tháng 11: x + y = 1450.",
+            "Tháng 12: 1,12x + 0,95y = 1569,6."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x + y = 1450 và 0,88x + 0,95y = 1569,6",
+              "ma": "TANG_THANH_GIAM",
+              "lo_hong": "Tăng 12% phải nhân 1,12, không phải 0,88"
+            },
+            {
+              "dap_an": "x + y = 1450 và 1,12x + 1,05y = 1569,6",
+              "ma": "GIAM_THANH_TANG",
+              "lo_hong": "Giảm 5% phải nhân 0,95, không phải 1,05"
+            },
+            {
+              "dap_an": "x + y = 1450 và 0,88x + 1,05y = 1569,6",
+              "ma": "DAO_TANG_GIAM",
+              "lo_hong": "Nhầm chiều ở cả hai khoản: tăng thì nhân (1 − p), giảm thì nhân (1 + p)"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Tiền điện tháng 11 (nghìn đồng)", "Tiền nước tháng 11 (nghìn đồng)"],
+          "don_vi": "nghìn đồng",
+          "dap_an": "1130; 320",
+          "chap_nhan": ["(1130; 320)"],
+          "loi_giai": [
+            "Từ y = 1450 − x: 1,12x + 0,95(1450 − x) = 1569,6.",
+            "1377,5 + 0,17x = 1569,6, nên 0,17x = 192,1, x = 1130.",
+            "y = 1450 − 1130 = 320 (thoả mãn).",
+            "Tháng 11: tiền điện 1130 nghìn đồng, tiền nước 320 nghìn đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1265,6; 304",
+              "ma": "TRA_LOI_THANG_12",
+              "lo_hong": "Trả lời số tiền tháng 12 (1,12x; 0,95y) thay vì tháng 11"
+            },
+            {
+              "dap_an": "320; 1130",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H6: khác CAU2B-04, 05: có cả tăng và giảm, bẫy là chiều của phần trăm.",
+        "H1: câu hỏi nêu rõ \"tháng 11\"."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (1130; 320); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: x + y = 1450…: (-19210/7; 29360/7); x + y = 1450…: (4710/7; 5440/7); x + y = 1450…: (-4710/17; 29360/17)."
+    },
+    {
+      "id": "CAU2B-07",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "chuyen-dong-xuoi-nguoc",
+      "nguon": {
+        "de": "TH&THCS Đông Ngạc, đề khảo sát lớp 9 lần 2 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Một tàu du lịch xuất phát từ bến Bát Tràng (Gia Lâm) đi ngược dòng sông Hồng lên bến Chương Dương Độ (Hoàn Kiếm) cách nhau 12 km mất 1 giờ. Sau đó tàu quay đầu đi xuôi dòng từ bến Chương Dương Độ về lại bến Bát Tràng chỉ mất 36 phút. Tính vận tốc của tàu du lịch khi nước yên lặng và vận tốc dòng chảy của sông Hồng lúc đó.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ dạng xuôi/ngược dòng của đề Đông Ngạc; đổi số liệu (30 km; 1 giờ 15 phút; 1 giờ 30 phút).",
+      "de_bai": "Một ca nô xuôi dòng một khúc sông dài 30 km hết 1 giờ 15 phút, rồi ngược dòng khúc sông đó hết 1 giờ 30 phút. Tính vận tốc riêng của ca nô và vận tốc của dòng nước (coi vận tốc riêng của ca nô và vận tốc dòng nước không đổi).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi vận tốc riêng của ca nô là x, vận tốc của dòng nước là y (km/h; x > y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "1,25(x + y) = 30 và 1,5(x − y) = 30",
+          "chap_nhan": [],
+          "phuong_an": [
+            "1,25(x + y) = 30 và 1,5(x − y) = 30",
+            "1,25(x − y) = 30 và 1,5(x − y) = 30",
+            "1,25(x + y) = 30 và 1,5(x + y) = 30",
+            "1,25(x − y) = 30 và 1,5(x + y) = 30"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Vận tốc xuôi dòng x + y, ngược dòng x − y (km/h).",
+            "1 giờ 15 phút = 1,25 giờ; 1 giờ 30 phút = 1,5 giờ.",
+            "1,25(x + y) = 30 và 1,5(x − y) = 30."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1,25(x − y) = 30 và 1,5(x − y) = 30",
+              "ma": "NGUOC_CA_HAI",
+              "lo_hong": "Dùng x − y cho cả hai chiều: xuôi dòng thì dòng nước đẩy thêm, vận tốc là x + y"
+            },
+            {
+              "dap_an": "1,25(x + y) = 30 và 1,5(x + y) = 30",
+              "ma": "XUOI_CA_HAI",
+              "lo_hong": "Dùng x + y cho cả hai chiều: ngược dòng thì dòng nước cản, vận tốc là x − y"
+            },
+            {
+              "dap_an": "1,25(x − y) = 30 và 1,5(x + y) = 30",
+              "ma": "XUOI_NGUOC",
+              "lo_hong": "Đổi chỗ vận tốc xuôi dòng và ngược dòng"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Vận tốc riêng của ca nô (km/h)", "Vận tốc dòng nước (km/h)"],
+          "don_vi": "km/h",
+          "dap_an": "22; 2",
+          "chap_nhan": ["(22; 2)"],
+          "loi_giai": [
+            "x + y = 30 : 1,25 = 24; x − y = 30 : 1,5 = 20.",
+            "Cộng vế: 2x = 44, x = 22; trừ vế: 2y = 4, y = 2.",
+            "Thoả mãn x > y > 0.",
+            "Vận tốc riêng của ca nô 22 km/h, vận tốc dòng nước 2 km/h."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "24; 20",
+              "ma": "TRA_LOI_XUOI_NGUOC",
+              "lo_hong": "Dừng ở vận tốc xuôi dòng (24) và ngược dòng (20), chưa tính vận tốc riêng và vận tốc dòng nước"
+            },
+            {
+              "dap_an": "22; 4",
+              "ma": "QUEN_CHIA_2",
+              "lo_hong": "Từ x + y = 24, x − y = 20 trừ vế được 2y = 4 nhưng quên chia 2"
+            },
+            {
+              "dap_an": "22; -2",
+              "ma": "GIAI_HE_XUOI_NGUOC",
+              "lo_hong": "Giải hệ đã đổi chỗ xuôi/ngược (phương án XUOI_NGUOC ở ý a), ra vận tốc dòng nước âm mà không đối chiếu điều kiện"
+            },
+            {
+              "dap_an": "2; 22",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H3: ý a đo đúng một khái niệm (chiều của vận tốc dòng nước); đổi giờ phút đã có ở CAU2B-02, 08.",
+        "H3: đáp án sai 24; 20 tách lỗi dừng giữa chừng ở ý b."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (22; 2); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 1,25(x − y) = 30…: vô nghiệm; 1,25(x + y) = 30…: vô nghiệm; 1,25(x − y) = 30…: (22; -2)."
+    },
+    {
+      "id": "CAU2B-08",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "chuyen-dong-gap-nhau",
+      "nguon": {
+        "de": "THCS Yên Thường (xã Phù Đổng), đề kiểm tra khảo sát tháng 11, đề số 01",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-thuong-ha-noi.html",
+        "nguyen_van": "Xe đạp và xe máy cùng khởi hành từ hai địa điểm A và B cách nhau 85km. Hai xe đi ngược chiều nhau thì sau 1 giờ 40 phút sẽ gặp nhau. Tính vận tốc của mỗi xe biết vận tốc của xe máy lớn hơn vận tốc của xe đạp là 15 km/h.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ dạng hai xe đi ngược chiều gặp nhau, thời gian có phút (đề Yên Thường). Thay điều kiện thứ hai bằng tình huống \"xe đạp khởi hành trước\" (dạng thường gặp trong SGK) để cả hai phương trình đều có giờ + phút. Chọn 45 phút và 15 phút để số giờ đúng và số giờ đổi sai dài bằng nhau.",
+      "de_bai": "Quãng đường AB dài 99 km. Một xe máy đi từ A và một xe đạp đi từ B, đi ngược chiều nhau. Nếu hai xe khởi hành cùng một lúc thì sau 2 giờ 45 phút sẽ gặp nhau. Nếu xe đạp khởi hành trước xe máy 2 giờ thì hai xe gặp nhau sau khi xe máy đi được 2 giờ 15 phút. Tính vận tốc của mỗi xe (coi vận tốc mỗi xe không đổi).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi vận tốc của xe máy là x, vận tốc của xe đạp là y (km/h; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "2,75(x + y) = 99 và 2,25x + 4,25y = 99",
+          "chap_nhan": [],
+          "phuong_an": [
+            "2,45(x + y) = 99 và 2,25x + 4,25y = 99",
+            "2,75(x + y) = 99 và 2,15x + 4,15y = 99",
+            "2,75(x + y) = 99 và 2,25x + 4,25y = 99",
+            "2,45(x + y) = 99 và 2,15x + 4,15y = 99"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Đi ngược chiều, khi gặp nhau tổng quãng đường hai xe đi bằng 99 km.",
+            "Cùng khởi hành: 2 giờ 45 phút = 2,75 giờ, nên 2,75(x + y) = 99.",
+            "Xe đạp đi trước 2 giờ: xe máy đi 2,25 giờ, xe đạp đi 2 + 2,25 = 4,25 giờ, nên 2,25x + 4,25y = 99."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2,45(x + y) = 99 và 2,25x + 4,25y = 99",
+              "ma": "DOI_PHUT_SAI_1",
+              "lo_hong": "Đổi 2 giờ 45 phút thành 2,45 giờ (đúng: 2,75 giờ)"
+            },
+            {
+              "dap_an": "2,75(x + y) = 99 và 2,15x + 4,15y = 99",
+              "ma": "DOI_PHUT_SAI_2",
+              "lo_hong": "Đổi 2 giờ 15 phút thành 2,15 giờ (đúng: 2,25 giờ; xe đạp đi 2 + 2,25 = 4,25 giờ)"
+            },
+            {
+              "dap_an": "2,45(x + y) = 99 và 2,15x + 4,15y = 99",
+              "ma": "DOI_PHUT_SAI",
+              "lo_hong": "Viết số phút sau dấu phẩy (45 phút = 0,45 giờ; 15 phút = 0,15 giờ) ở cả hai phương trình"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Vận tốc xe máy (km/h)", "Vận tốc xe đạp (km/h)"],
+          "don_vi": "km/h",
+          "dap_an": "27; 9",
+          "chap_nhan": ["(27; 9)"],
+          "loi_giai": [
+            "x + y = 36, nên x = 36 − y.",
+            "2,25(36 − y) + 4,25y = 99, 81 + 2y = 99, y = 9.",
+            "x = 36 − 9 = 27 (thoả mãn).",
+            "Vận tốc xe máy 27 km/h, xe đạp 9 km/h."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "25,2; 10,8",
+              "ma": "GIAI_HE_DOI_PHUT_SAI_2",
+              "lo_hong": "Giải hệ đổi 2 giờ 15 phút thành 2,15 giờ (phương án DOI_PHUT_SAI_2 ở ý a)"
+            },
+            {
+              "dap_an": "9; 27",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H2: 45 phút → 0,75 / 0,45 và 15 phút → 0,25 / 0,15 dài bằng nhau, phương án đúng không lộ bằng độ dài.",
+        "H6: khác CAU2B-07 (xuôi ngược dòng)."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (27; 9); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 2,45(x + y) = 99…: (1782/49; 198/49); 2,75(x + y) = 99…: (25,2; 10,8); 2,45(x + y) = 99…: (1683/49; 297/49)."
+    },
+    {
+      "id": "CAU2B-09",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "vuot-muc-ke-hoach",
+      "nguon": {
+        "de": "THCS Chu Văn An (phường Thanh Liệt), đề kiểm tra giữa học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu III.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+        "nguyen_van": "Hai xí nghiệp theo kế hoạch phải làm tổng cộng 360 công cụ. Nhờ sắp xếp hợp lý dây chuyền sản xuất nên xí nghiệp I đã vượt mức 12% kế hoạch, xí nghiệp II đã vượt mức 10% kế hoạch. Do đó cả hai xí nghiệp đã làm được 400 công cụ. Tính số công cụ mỗi xí nghiệp phải làm theo kế hoạch.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ nguyên dạng đề Chu Văn An (hai đơn vị cùng vượt mức, cho tổng kế hoạch và tổng thực tế). Đổi số liệu (435; 15% và 8%; 488).",
+      "de_bai": "Theo kế hoạch, hai phân xưởng phải sản xuất tổng cộng 435 sản phẩm. Khi thực hiện, phân xưởng I vượt mức 15% và phân xưởng II vượt mức 8% so với kế hoạch của mỗi phân xưởng, nên cả hai phân xưởng sản xuất được 488 sản phẩm. Tính số sản phẩm mỗi phân xưởng phải sản xuất theo kế hoạch.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi số sản phẩm phân xưởng I, phân xưởng II phải sản xuất theo kế hoạch lần lượt là x, y (sản phẩm; x, y nguyên dương, x < 435, y < 435). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "x + y = 435 và 1,15x + 1,08y = 488",
+          "chap_nhan": [],
+          "phuong_an": [
+            "x + y = 435 và 0,15x + 1,08y = 488",
+            "x + y = 435 và 1,15x + 1,08y = 488",
+            "x + y = 435 và 1,15x + 0,08y = 488",
+            "x + y = 435 và 0,15x + 0,08y = 488"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Thực tế phân xưởng I làm 1,15x, phân xưởng II làm 1,08y sản phẩm.",
+            "Kế hoạch: x + y = 435.",
+            "Thực tế: 1,15x + 1,08y = 488."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x + y = 435 và 0,15x + 1,08y = 488",
+              "ma": "VUOT_THANH_PHAN_1",
+              "lo_hong": "Phân xưởng I vượt mức 15% thì làm được 115% kế hoạch (1,15x), không phải 0,15x"
+            },
+            {
+              "dap_an": "x + y = 435 và 1,15x + 0,08y = 488",
+              "ma": "VUOT_THANH_PHAN_2",
+              "lo_hong": "Phân xưởng II vượt mức 8% thì làm được 108% kế hoạch (1,08y), không phải 0,08y"
+            },
+            {
+              "dap_an": "x + y = 435 và 0,15x + 0,08y = 488",
+              "ma": "VUOT_THANH_PHAN",
+              "lo_hong": "Dùng phần vượt (0,15x; 0,08y) nhưng vế phải lại là tổng thực tế 488"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Phân xưởng I (sản phẩm)", "Phân xưởng II (sản phẩm)"],
+          "don_vi": "sản phẩm",
+          "dap_an": "260; 175",
+          "chap_nhan": ["(260; 175)"],
+          "loi_giai": [
+            "Từ y = 435 − x: 1,15x + 1,08(435 − x) = 488.",
+            "469,8 + 0,07x = 488, nên 0,07x = 18,2, x = 260.",
+            "y = 435 − 260 = 175 (thoả mãn).",
+            "Theo kế hoạch: phân xưởng I 260, phân xưởng II 175 sản phẩm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "299; 189",
+              "ma": "TRA_LOI_THUC_TE",
+              "lo_hong": "Trả lời số sản phẩm thực tế (1,15x; 1,08y) thay vì theo kế hoạch"
+            },
+            {
+              "dap_an": "26; 409",
+              "ma": "THAP_PHAN",
+              "lo_hong": "Đến 0,07x = 18,2 thì chia sai dấu phẩy ra x = 26 (đúng là 260)"
+            },
+            {
+              "dap_an": "175; 260",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H6: khác CAU2B-10 thật: ở đây cho tổng kế hoạch và tổng thực tế; CAU2B-10 cho hiệu kế hoạch và \"làm được bằng nhau\", bẫy là vai trò hai tổ.",
+        "H2: số thực tế 299 và 189 đều nguyên nên đáp án sai TRA_LOI_THUC_TE không bị loại vì số lẻ."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (260; 175); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: x + y = 435…: (-1820/93; 42275/93); x + y = 435…: (45320/107; 1225/107); x + y = 435…: (45320/7; -42275/7)."
+    },
+    {
+      "id": "CAU2B-10",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "vuot-muc-ke-hoach",
+      "nguon": {
+        "de": "THCS Lý Sơn (phường Việt Hưng), đề kiểm tra cuối học kì I (25/12/2025)",
+        "nam_hoc": "2025–2026",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+        "nguyen_van": "Theo kế hoạch hai tổ sản xuất 700 sản phẩm. Nhưng khi thực hiện, tổ thứ nhất vượt mức 20%, tổ thứ hai giảm mức 10% so với kế hoạch. Vì vậy hai tổ sản xuất được 720 sản phẩm. Hỏi theo kế hoạch mỗi tổ sản xuất bao nhiêu sản phẩm?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ ý hai tổ có mức vượt khác nhau (đề Lý Sơn), nhưng đổi hẳn dữ kiện: không cho tổng mà cho hiệu kế hoạch (\"tổ I nhiều hơn tổ II 30 sản phẩm\") và kết quả thực tế \"bằng nhau\". Bẫy chuyển từ phần trăm sang vai trò hai tổ (hiệu ngược, gán nhầm mức vượt).",
+      "de_bai": "Theo kế hoạch, tổ I phải làm nhiều hơn tổ II 30 sản phẩm. Khi thực hiện, tổ I vượt mức 10% còn tổ II vượt mức 25% so với kế hoạch của mỗi tổ, nên số sản phẩm hai tổ làm được bằng nhau. Hỏi theo kế hoạch mỗi tổ phải làm bao nhiêu sản phẩm?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi số sản phẩm tổ I, tổ II phải làm theo kế hoạch lần lượt là x, y (sản phẩm; x, y nguyên dương). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "x − y = 30 và 1,1x = 1,25y",
+          "chap_nhan": [],
+          "phuong_an": [
+            "y − x = 30 và 1,1x = 1,25y",
+            "x − y = 30 và 1,25x = 1,1y",
+            "y − x = 30 và 1,25x = 1,1y",
+            "x − y = 30 và 1,1x = 1,25y"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Thực tế tổ I làm 1,1x, tổ II làm 1,25y sản phẩm.",
+            "Tổ I nhiều hơn tổ II 30 sản phẩm: x − y = 30.",
+            "Hai tổ làm được bằng nhau: 1,1x = 1,25y."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "y − x = 30 và 1,1x = 1,25y",
+              "ma": "HIEU_NGUOC",
+              "lo_hong": "Viết hiệu ngược: tổ I (x) nhiều hơn tổ II (y) nên x − y = 30"
+            },
+            {
+              "dap_an": "x − y = 30 và 1,25x = 1,1y",
+              "ma": "DAO_MUC_VUOT",
+              "lo_hong": "Gán nhầm mức vượt: tổ I (x) vượt 10% nên làm 1,1x; tổ II (y) vượt 25% nên làm 1,25y"
+            },
+            {
+              "dap_an": "y − x = 30 và 1,25x = 1,1y",
+              "ma": "DAO_VAI_TRO",
+              "lo_hong": "Lập cả hệ cho x là tổ II, y là tổ I (ngược lời gọi ẩn)"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Tổ I (sản phẩm)", "Tổ II (sản phẩm)"],
+          "don_vi": "sản phẩm",
+          "dap_an": "250; 220",
+          "chap_nhan": ["(250; 220)"],
+          "loi_giai": [
+            "Thế x = y + 30: 1,1(y + 30) = 1,25y, nên 1,1y + 33 = 1,25y.",
+            "0,15y = 33, y = 220.",
+            "x = 220 + 30 = 250 (thoả mãn).",
+            "Theo kế hoạch: tổ I 250 sản phẩm, tổ II 220 sản phẩm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "275; 275",
+              "ma": "TRA_LOI_THUC_TE",
+              "lo_hong": "Trả lời số sản phẩm thực tế (bằng nhau) thay vì theo kế hoạch"
+            },
+            {
+              "dap_an": "220; 250",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời; cũng là nghiệm của phương án DAO_VAI_TRO ở ý a"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H6: khác CAU2B-09 ở cả dữ kiện (hiệu, bằng nhau) lẫn bẫy (vai trò hai tổ).",
+        "H3: phương án DAO_VAI_TRO giải ra đúng hai số nhưng đảo chỗ, nên ý b có SWAP để bắt tiếp."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (250; 220); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: y − x = 30…: (-250; -220); x − y = 30…: (-220; -250); y − x = 30…: (220; 250)."
+    },
+    {
+      "id": "CAU2B-11",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "lai-suat",
+      "nguon": {
+        "de": "THCS Ngọc Thụy (phường Bồ Đề), đề thi cuối học kì I, mã đề T9-G1-901 (25/12/2025)",
+        "nam_hoc": "2025–2026",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+        "nguyen_van": "Bác Huy đầu tư 250 triệu đồng cho hai khoản: gửi ngân hàng với lãi suất 5% /năm và mua vàng. Sau một năm bác Huy tính được lãi mua vàng là 7% /năm và tổng tiền lãi của cả hai khoản là 15 triệu đồng. Vậy bác Huy đầu tư mỗi khoản là bao nhiêu tiền?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ dạng đề Ngọc Thụy (tổng vốn, hai mức lãi, cho tổng tiền lãi). Đổi thành hai ngân hàng, lãi suất 6,5% và 5%.",
+      "de_bai": "Bác Thảo gửi tổng cộng 400 triệu đồng vào hai ngân hàng A và B theo kì hạn một năm. Ngân hàng A trả lãi suất 6,5%/năm, ngân hàng B trả lãi suất 5%/năm. Sau một năm, tổng số tiền lãi bác Thảo nhận được từ hai ngân hàng là 22,7 triệu đồng. Hỏi bác Thảo đã gửi vào mỗi ngân hàng bao nhiêu triệu đồng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi số tiền bác Thảo gửi vào ngân hàng A, ngân hàng B lần lượt là x, y (triệu đồng; 0 < x < 400, 0 < y < 400). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "x + y = 400 và 0,065x + 0,05y = 22,7",
+          "chap_nhan": [],
+          "phuong_an": [
+            "x + y = 400 và 0,065x + 0,05y = 22,7",
+            "x + y = 400 và 1,065x + 0,05y = 22,7",
+            "x + y = 400 và 0,065x + 1,05y = 22,7",
+            "x + y = 400 và 1,065x + 1,05y = 22,7"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Tiền lãi sau một năm: ngân hàng A 0,065x, ngân hàng B 0,05y (triệu đồng).",
+            "Tổng tiền gửi: x + y = 400.",
+            "Tổng tiền lãi: 0,065x + 0,05y = 22,7."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x + y = 400 và 1,065x + 0,05y = 22,7",
+              "ma": "GOC_LAI_1",
+              "lo_hong": "Với ngân hàng A dùng cả gốc lẫn lãi (1,065x) trong khi 22,7 triệu chỉ là tiền lãi"
+            },
+            {
+              "dap_an": "x + y = 400 và 0,065x + 1,05y = 22,7",
+              "ma": "GOC_LAI_2",
+              "lo_hong": "Với ngân hàng B dùng cả gốc lẫn lãi (1,05y) trong khi 22,7 triệu chỉ là tiền lãi"
+            },
+            {
+              "dap_an": "x + y = 400 và 1,065x + 1,05y = 22,7",
+              "ma": "GOC_LAI",
+              "lo_hong": "Lập phương trình theo cả gốc lẫn lãi trong khi đề cho tổng tiền lãi"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Ngân hàng A (triệu đồng)", "Ngân hàng B (triệu đồng)"],
+          "don_vi": "triệu đồng",
+          "dap_an": "180; 220",
+          "chap_nhan": ["(180; 220)"],
+          "loi_giai": [
+            "Từ y = 400 − x: 0,065x + 0,05(400 − x) = 22,7.",
+            "20 + 0,015x = 22,7, nên 0,015x = 2,7, x = 180.",
+            "y = 400 − 180 = 220 (thoả mãn).",
+            "Bác Thảo gửi ngân hàng A 180 triệu đồng, ngân hàng B 220 triệu đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "11,7; 11",
+              "ma": "TRA_LOI_TIEN_LAI",
+              "lo_hong": "Trả lời tiền lãi của từng ngân hàng thay vì số tiền gửi"
+            },
+            {
+              "dap_an": "18; 382",
+              "ma": "THAP_PHAN",
+              "lo_hong": "Đến 0,015x = 2,7 thì chia sai dấu phẩy ra x = 18 (đúng là 180)"
+            },
+            {
+              "dap_an": "4,5; 395,5",
+              "ma": "DOI_PHAN_TRAM",
+              "lo_hong": "Đổi 6,5% thành 0,65 khi lập phương trình rồi giải ra số không thoả đề"
+            },
+            {
+              "dap_an": "220; 180",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H6: khác CAU2B-12 thật: ở đây có tổng vốn và một mức lãi mỗi ngân hàng, bẫy là lãi hay gốc + lãi; CAU2B-12 không cho tổng vốn, có hai trường hợp lãi suất, bẫy là gán lãi suất cho đúng ngân hàng.",
+        "H4: hệ số 0,065 như đề thật ghi 6,5%."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (180; 220); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: x + y = 400…: (540/203; 80660/203); x + y = 400…: (79460/197; -660/197); x + y = 400…: (-79460/3; 80660/3)."
+    },
+    {
+      "id": "CAU2B-12",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "lai-suat",
+      "nguon": {
+        "de": "Bộ 15 đề ôn tập cuối kì I Toán 9 theo cấu trúc Sở GD&ĐT Hà Nội (thcs.irismath.com, đăng trên toanmath), Đề số 9",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu 2b",
+        "url": "https://thcs.toanmath.com/2026/12/15-de-on-tap-cuoi-ki-1-toan-9-nam-2026-2027-theo-cau-truc-so-gddt-ha-noi.html",
+        "nguyen_van": "Giải bài toán sau bằng cách lập hệ phương trình: Bác Hải dự định chia một khoản tiền thành hai phần để gửi vào hai ngân hàng A và B trong một năm. Với cùng cách chia tiền đó: Trường hợp 1: Nếu lãi suất của ngân hàng A là 6%/năm, ngân hàng B là 8%/năm thì tổng số tiền cả gốc lẫn lãi bác nhận được sau một năm là 640 triệu đồng. Trường hợp 2: Nếu lãi suất của ngân hàng A là 7%/năm, ngân hàng B là 9%/năm thì tổng tiền lãi bác nhận được sau một năm là 46 triệu đồng. Hỏi bác Hải dự định gửi vào mỗi ngân hàng bao nhiêu tiền?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ cấu trúc hai trường hợp lãi suất của Đề số 9 bộ 15 đề ôn tập (trường hợp 1 cho cả gốc lẫn lãi, trường hợp 2 cho tiền lãi). Đổi tên, lãi suất (5%/7% và 6%/8%) và các tổng (637; 43).",
+      "de_bai": "Cô Nga dự định chia một khoản tiền thành hai phần để gửi vào hai ngân hàng A và B trong một năm. Với cùng cách chia tiền đó: nếu lãi suất của ngân hàng A là 5%/năm và của ngân hàng B là 7%/năm thì tổng số tiền cả gốc lẫn lãi cô nhận được sau một năm là 637 triệu đồng; nếu lãi suất của ngân hàng A là 6%/năm và của ngân hàng B là 8%/năm thì tổng số tiền lãi cô nhận được sau một năm là 43 triệu đồng. Hỏi cô Nga dự định gửi vào mỗi ngân hàng bao nhiêu triệu đồng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi số tiền cô Nga dự định gửi vào ngân hàng A, ngân hàng B lần lượt là x, y (triệu đồng; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "1,05x + 1,07y = 637 và 0,06x + 0,08y = 43",
+          "chap_nhan": [],
+          "phuong_an": [
+            "1,07x + 1,05y = 637 và 0,06x + 0,08y = 43",
+            "1,05x + 1,07y = 637 và 0,08x + 0,06y = 43",
+            "1,05x + 1,07y = 637 và 0,06x + 0,08y = 43",
+            "1,07x + 1,05y = 637 và 0,08x + 0,06y = 43"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Trường hợp 1 (cả gốc lẫn lãi): 1,05x + 1,07y = 637.",
+            "Trường hợp 2 (chỉ tiền lãi): 0,06x + 0,08y = 43."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1,07x + 1,05y = 637 và 0,06x + 0,08y = 43",
+              "ma": "DAO_LAI_SUAT_1",
+              "lo_hong": "Trường hợp 1 gán nhầm lãi suất: ngân hàng A (x) là 5%, ngân hàng B (y) là 7%"
+            },
+            {
+              "dap_an": "1,05x + 1,07y = 637 và 0,08x + 0,06y = 43",
+              "ma": "DAO_LAI_SUAT_2",
+              "lo_hong": "Trường hợp 2 gán nhầm lãi suất: ngân hàng A (x) là 6%, ngân hàng B (y) là 8%"
+            },
+            {
+              "dap_an": "1,07x + 1,05y = 637 và 0,08x + 0,06y = 43",
+              "ma": "DAO_LAI_SUAT",
+              "lo_hong": "Gán lãi suất của ngân hàng A cho y và của ngân hàng B cho x ở cả hai trường hợp"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Ngân hàng A (triệu đồng)", "Ngân hàng B (triệu đồng)"],
+          "don_vi": "triệu đồng",
+          "dap_an": "250; 350",
+          "chap_nhan": ["(250; 350)"],
+          "loi_giai": [
+            "Nhân phương trình hai với 17,5: 1,05x + 1,4y = 752,5.",
+            "Trừ phương trình một: 0,33y = 115,5, y = 350.",
+            "0,06x = 43 − 28 = 15, x = 250 (thoả mãn).",
+            "Cô Nga dự định gửi ngân hàng A 250 triệu đồng, ngân hàng B 350 triệu đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "262,5; 374,5",
+              "ma": "TRA_LOI_GOC_LAI",
+              "lo_hong": "Trả lời số tiền cả gốc lẫn lãi của từng ngân hàng ở trường hợp 1 thay vì số tiền gửi"
+            },
+            {
+              "dap_an": "350; 250",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời; cũng là nghiệm của phương án DAO_LAI_SUAT ở ý a"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H1: mỗi trường hợp ghi rõ \"cả gốc lẫn lãi\" hay \"tiền lãi\".",
+        "H5: hệ số thập phân, cần phép khử khéo; khoảng 4 phút."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (250; 350); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 1,07x + 1,05y = 637…: (29050/113; 38950/113); 1,05x + 1,07y = 637…: (38950/113; 29050/113); 1,07x + 1,05y = 637…: (350; 250)."
+    },
+    {
+      "id": "CAU2B-13",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "ve-doanh-thu",
+      "nguon": {
+        "de": "THCS Giảng Võ, đề khảo sát chất lượng tháng 11 (28/11/2026)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "Nhân dịp Ngày Văn hóa Việt Nam (24/11) năm 2026, một chương trình biểu diễn ca nhạc được tổ chức nhằm tôn vinh các giá trị văn hóa truyền thống và lan tỏa tình yêu quê hương, đất nước. Ban tổ chức đã bán được tổng cộng 1500 vé, gồm hai loại: vé loại I giá 250 nghìn đồng một vé và vé loại II giá 150 nghìn đồng một vé. Biết tổng doanh thu từ bán vé là 285 triệu đồng (giả sử mọi vé đều bán đúng giá niêm yết, không có vé tặng hay vé giảm giá). Hỏi ban tổ chức đã bán được bao nhiêu vé mỗi loại?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ ý vé hai loại, giá nghìn đồng, doanh thu triệu đồng phải đổi đơn vị (đề Giảng Võ). Đổi thành hai buổi biểu diễn, ẩn là giá vé (cấu trúc hai lần mua như đề vở–bút Tây Hồ) để cả hai phương trình đều phải đổi triệu → nghìn đồng.",
+      "de_bai": "Một rạp xiếc bán vé người lớn và vé trẻ em với giá không đổi. Buổi biểu diễn thứ nhất bán được 300 vé người lớn và 500 vé trẻ em, thu được 83 triệu đồng. Buổi biểu diễn thứ hai bán được 450 vé người lớn và 380 vé trẻ em, thu được 93,05 triệu đồng. Hỏi giá mỗi vé người lớn và mỗi vé trẻ em là bao nhiêu nghìn đồng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi giá mỗi vé người lớn, mỗi vé trẻ em lần lượt là x, y (nghìn đồng; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "300x + 500y = 83000 và 450x + 380y = 93050",
+          "chap_nhan": [],
+          "phuong_an": [
+            "300x + 500y = 83 và 450x + 380y = 93050",
+            "300x + 500y = 83000 và 450x + 380y = 93050",
+            "300x + 500y = 83000 và 450x + 380y = 93,05",
+            "300x + 500y = 83 và 450x + 380y = 93,05"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "Đổi 83 triệu = 83 000 nghìn; 93,05 triệu = 93 050 nghìn đồng.",
+            "Buổi 1: 300x + 500y = 83000. Buổi 2: 450x + 380y = 93050."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "300x + 500y = 83 và 450x + 380y = 93050",
+              "ma": "KHONG_DOI_DON_VI_1",
+              "lo_hong": "Buổi thứ nhất để nguyên 83 triệu trong khi giá vé tính bằng nghìn đồng (83 triệu = 83 000 nghìn)"
+            },
+            {
+              "dap_an": "300x + 500y = 83000 và 450x + 380y = 93,05",
+              "ma": "KHONG_DOI_DON_VI_2",
+              "lo_hong": "Buổi thứ hai để nguyên 93,05 triệu (93,05 triệu = 93 050 nghìn)"
+            },
+            {
+              "dap_an": "300x + 500y = 83 và 450x + 380y = 93,05",
+              "ma": "KHONG_DOI_DON_VI",
+              "lo_hong": "Không đổi triệu đồng ra nghìn đồng ở cả hai phương trình"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Vé người lớn (nghìn đồng)", "Vé trẻ em (nghìn đồng)"],
+          "don_vi": "nghìn đồng",
+          "dap_an": "135; 85",
+          "chap_nhan": ["(135; 85)"],
+          "loi_giai": [
+            "Chia phương trình một cho 100: 3x + 5y = 830; nhân với 150: 450x + 750y = 124500.",
+            "Trừ phương trình hai: 370y = 31450, y = 85.",
+            "3x = 830 − 425 = 405, x = 135 (thoả mãn).",
+            "Vé người lớn 135 nghìn đồng, vé trẻ em 85 nghìn đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "0,135; 0,085",
+              "ma": "GIAI_HE_KHONG_DOI_DON_VI",
+              "lo_hong": "Giải hệ không đổi đơn vị: ra giá tính bằng triệu đồng nhưng ghi vào ô nghìn đồng"
+            },
+            {
+              "dap_an": "85; 135",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H1: câu hỏi ghi rõ \"bao nhiêu nghìn đồng\".",
+        "H6: khác CAU2B-14: đổi đơn vị tiền, ẩn là giá."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (135; 85); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 300x + 500y = 83…: (418,86; -251,15); 300x + 500y = 83000…: (-283,725; 336,235); 300x + 500y = 83…: (0,135; 0,085)."
+    },
+    {
+      "id": "CAU2B-14",
+      "vi_tri": "BAI:CAU2B",
+      "dang": "don-hang-thoi-gian",
+      "nguon": {
+        "de": "Hệ thống giáo dục Newton-Pascal, đề khảo sát chất lượng học kì I",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu III.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình. Anh Hải là nhân viên giao hàng công nghệ. Mỗi ngày, anh nhận đơn hàng từ hai ứng dụng khác nhau. Với ứng dụng A, anh Hải cần trung bình 6 phút để hoàn thành một đơn hàng. Với ứng dụng B, anh Hải cần trung bình 9 phút để hoàn thành một đơn hàng. Trong một ca làm việc 8 giờ, anh Hải đã hoàn thành tổng cộng 70 đơn hàng từ cả hai ứng dụng trên. Hỏi anh Hải đã nhận bao nhiêu đơn hàng từ mỗi ứng dụng trong ca làm việc đó?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ bối cảnh đơn hàng từ hai ứng dụng, mỗi đơn mất số phút khác nhau, tổng thời gian cho bằng giờ (đề Newton-Pascal). Đổi thành hai ngày làm việc, ẩn là số phút mỗi đơn, để cả hai phương trình đều phải đổi giờ → phút.",
+      "de_bai": "Một nhân viên giao hàng nhận đơn từ hai ứng dụng A và B; thời gian trung bình để hoàn thành mỗi đơn của từng ứng dụng không đổi. Ngày thứ nhất, nhân viên đó hoàn thành 16 đơn từ ứng dụng A và 14 đơn từ ứng dụng B, hết tổng cộng 8 giờ 24 phút. Ngày thứ hai, nhân viên đó hoàn thành 22 đơn từ ứng dụng A và 8 đơn từ ứng dụng B, hết tổng cộng 7 giờ 48 phút. Hỏi trung bình mỗi đơn hàng của từng ứng dụng cần bao nhiêu phút?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Gọi thời gian trung bình để hoàn thành một đơn của ứng dụng A, ứng dụng B lần lượt là x, y (phút; x > 0, y > 0). Hệ phương trình lập được là:",
+          "kieu": "choice",
+          "dap_an": "16x + 14y = 504 và 22x + 8y = 468",
+          "chap_nhan": [],
+          "phuong_an": [
+            "16x + 14y = 8,4 và 22x + 8y = 468",
+            "16x + 14y = 504 và 22x + 8y = 7,8",
+            "16x + 14y = 8,4 và 22x + 8y = 7,8",
+            "16x + 14y = 504 và 22x + 8y = 468"
+          ],
+          "chon_mot_lan": true,
+          "loi_giai": [
+            "8 giờ 24 phút = 504 phút; 7 giờ 48 phút = 468 phút.",
+            "Ngày 1: 16x + 14y = 504. Ngày 2: 22x + 8y = 468."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "16x + 14y = 8,4 và 22x + 8y = 468",
+              "ma": "LECH_DON_VI_1",
+              "lo_hong": "Ngày thứ nhất vế trái tính bằng phút, vế phải lại bằng giờ (8,4 giờ); phải đổi 8 giờ 24 phút = 504 phút"
+            },
+            {
+              "dap_an": "16x + 14y = 504 và 22x + 8y = 7,8",
+              "ma": "LECH_DON_VI_2",
+              "lo_hong": "Ngày thứ hai vế phải để bằng giờ (7,8 giờ); phải đổi 7 giờ 48 phút = 468 phút"
+            },
+            {
+              "dap_an": "16x + 14y = 8,4 và 22x + 8y = 7,8",
+              "ma": "LECH_DON_VI",
+              "lo_hong": "Ẩn tính bằng phút nhưng cả hai vế phải để bằng giờ"
+            }
+          ],
+          "manh": "P4"
+        },
+        {
+          "nhan": "b",
+          "hoi": "Trả lời câu hỏi của bài toán.",
+          "kieu": "two",
+          "nhan_o": ["Ứng dụng A (phút)", "Ứng dụng B (phút)"],
+          "don_vi": "phút",
+          "dap_an": "14; 20",
+          "chap_nhan": ["(14; 20)"],
+          "loi_giai": [
+            "Chia hai phương trình cho 2: 8x + 7y = 252; 11x + 4y = 234.",
+            "Nhân phương trình đầu với 4, phương trình sau với 7: 32x + 28y = 1008; 77x + 28y = 1638. Trừ vế: 45x = 630, x = 14.",
+            "7y = 252 − 112 = 140, y = 20 (thoả mãn).",
+            "Mỗi đơn ứng dụng A mất 14 phút, ứng dụng B mất 20 phút."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "7/30; 1/3",
+              "ma": "GIAI_HE_LECH_DON_VI",
+              "lo_hong": "Giải hệ để vế phải bằng giờ: ra thời gian tính bằng giờ nhưng ghi vào ô phút"
+            },
+            {
+              "dap_an": "20; 14",
+              "ma": "SWAP",
+              "lo_hong": "Ra đúng hai số nhưng đảo chỗ hai đại lượng: không đối chiếu ẩn đã gọi khi trả lời"
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2 (lộ phương án): bốn phương án là lưới 2×2, mỗi chi tiết (phương trình, số hạng, số) có mặt đúng 2 lần; quy tắc \"chọn phương án có nhiều chi tiết lặp nhất\" không tách được phương án đúng (đã thử bằng script). Phương án sai thứ ba là cùng một lỗi áp nhất quán ở cả hai chỗ.",
+        "H1: câu hỏi ghi \"bao nhiêu phút\".",
+        "H6: khác CAU2B-13: đổi đơn vị thời gian, ẩn là số phút mỗi đơn."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp (Python, Fraction): giải lại hệ đúng bằng Cramer ra (14; 20); thay vào lời văn đề (tính lại từng dữ kiện) đúng; đáp số không thoả phương án sai nào; đáp án sai ý b đôi một khác nhau, khác đáp án đúng; mã GIAI_HE_* khớp nghiệm phương án sai tương ứng. Nghiệm các phương án sai: 16x + 14y = 8,4…: (2702/75; -3043/75); 16x + 14y = 504…: (-3269/150; 4568/75); 16x + 14y = 8,4…: (7/30; 1/3)."
+    }
+  ]
+}

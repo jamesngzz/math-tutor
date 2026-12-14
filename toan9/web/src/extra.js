@@ -2,7 +2,7 @@
 // C4 trục căn, C8 khai căn tích/thương, P5 bất đẳng thức, H1 tỉ số lượng giác,
 // D3 đường thẳng và đường tròn, D4 góc ở tâm, D5 độ dài cung, D6 hai đường tròn.
 // Cùng khuôn với gen9.js: { id, kind, q, ans, errs: [[sai, mã, ghi chú]], hint, sol, v }.
-import { F, fr, sq, mn, ri, pick, same } from '../../generators/core.js';
+import { F, fr, sq, mn, ri, pick, same, gcd } from '../../generators/core.js';
 
 const clean = (it) => {
   // bỏ đáp án sai trùng đáp án đúng hoặc trùng nhau
@@ -41,7 +41,7 @@ function genC4(rng) {
     [10, 2],
     [11, 7],
     [13, 5],
-  ];
+  ].filter(([, b]) => b !== 1);
   const [a, b] = pick(rng, pairs);
   const minus = rng() < 0.75; // mẫu √a − √b (dễ nhầm) hay √a + √b
   const k = pick(rng, [1, 2, 3, 4, 6, 8, 12]);
@@ -52,7 +52,8 @@ function genC4(rng) {
   const it = {
     id: 'C4',
     kind: 'num',
-    q: `Trục căn thức ở mẫu: ${fr(k, den)} = m(${conj}). Tìm m.`,
+    // Không viết sẵn biểu thức liên hợp trong đề (14/12): viết sẵn thì lộ cách làm, không đo được lỗi CONJ
+    q: `Trục căn thức ở mẫu của phân thức ${fr(k, den)}. Sau khi rút gọn, kết quả có dạng m(${sq('a')} + ${sq('b')}) hoặc m(${sq('a')} − ${sq('b')}) với a, b là số tự nhiên. Tìm giá trị của m.`,
     ans,
     errs: [
       [
@@ -83,7 +84,36 @@ function genC4(rng) {
 
 // ---------- C8 · Khai căn với phép nhân, phép chia ----------
 function genC8(rng) {
-  const t = pick(rng, ['sum', 'sum', 'mul', 'div']);
+  const t = pick(rng, ['sum', 'mul', 'div', 'frac']);
+  if (t === 'frac') {
+    // √(A/B) với A = m·p², B = m·q²: phải rút gọn trong căn rồi khai căn cả tử lẫn mẫu (khác √A/√B)
+    const m = pick(rng, [2, 3, 5, 6, 7]);
+    const p = pick(rng, [1, 2, 3, 4, 5]),
+      q = pick(
+        rng,
+        [2, 3, 4, 5, 6, 7].filter((z) => z !== p && gcd(z, p) === 1),
+      );
+    const A = m * p * p,
+      B = m * q * q;
+    return clean({
+      id: 'C8',
+      kind: 'num',
+      q: `${sq(fr(A, B))} = ?`,
+      ans: new F(p, q),
+      errs: [
+        [
+          new F(p * p, q * q),
+          'NOSQ',
+          `Rút gọn trong căn được ${p * p}/${q * q}, còn phải khai căn cả tử và mẫu`,
+        ],
+        [new F(p, q * q), 'HALF', 'Khai căn một phân số thì khai căn cả tử lẫn mẫu'],
+        [new F(p * p, q), 'HALF', 'Khai căn một phân số thì khai căn cả tử lẫn mẫu'],
+      ],
+      hint: 'Rút gọn phân số trong căn trước, rồi dùng √(A/B) = √A/√B.',
+      sol: `${sq(fr(A, B))} = ${sq(fr(p * p, q * q))} = ${fr(p, q)}`,
+      v: { t, A, B },
+    });
+  }
   if (t === 'sum') {
     // √(a² + b²) với bộ ba Pythagore: quy tắc sai √a² + √b² = a + b
     const [a, b, c] = pick(rng, [
@@ -287,64 +317,337 @@ function genD6(rng) {
 }
 
 // ---------- D4 · Góc ở tâm, số đo cung ----------
+// 7/22 đề Hà Nội 2026–2027 có, luôn trong bối cảnh thực tế (bánh chia phần, quạt giấy, logo hình quạt).
 function genD4(rng) {
-  const a = pick(rng, [40, 50, 60, 70, 80, 100, 110, 120, 130, 140]);
-  const big = rng() < 0.7;
+  const t = pick(rng, ['banh', 'quat', 'cung']);
+  if (t === 'banh') {
+    const n = pick(rng, [4, 5, 6, 8, 9, 10, 12, 15, 18, 20]);
+    return clean({
+      id: 'D4',
+      kind: 'num',
+      q: `Một chiếc bánh hình tròn được cắt thành ${n} miếng bằng nhau (mỗi miếng là một hình quạt có đỉnh ở tâm bánh). Mỗi miếng bánh ứng với cung có số đo bằng bao nhiêu độ?`,
+      ans: new F(360, n),
+      errs: [
+        [new F(180, n), 'HALF', 'Cả đường tròn là 360°, chia đều cho các miếng'],
+        [new F(100, n), 'D100', 'Cả đường tròn là 360° chứ không phải 100'],
+      ],
+      hint: 'Cả đường tròn có số đo 360°.',
+      sol: `Mỗi miếng ứng với góc ở tâm 360° : ${n} = ${new F(360, n).txt()}°, nên cung có số đo ${new F(360, n).txt()}°.`,
+      v: { t, n },
+    });
+  }
+  const a = pick(
+    rng,
+    t === 'quat'
+      ? [100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160]
+      : [35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 95, 100, 110, 120, 130, 140, 150],
+  );
+  const q =
+    t === 'quat'
+      ? `Một chiếc quạt giấy khi mở ra có dạng hình quạt tròn, góc ở tâm bằng ${a}°. Phần còn lại của hình tròn (không có giấy) ứng với cung có số đo bằng bao nhiêu độ?`
+      : `Trên đường tròn (O) lấy hai điểm A, B sao cho góc AOB = ${a}°. Số đo cung lớn AB bằng bao nhiêu độ?`;
   return clean({
     id: 'D4',
     kind: 'num',
-    q: `Trên đường tròn (O) lấy hai điểm A, B sao cho góc AOB = ${a}°. Số đo cung ${big ? 'lớn' : 'nhỏ'} AB bằng bao nhiêu độ?`,
-    ans: new F(big ? 360 - a : a),
+    q,
+    ans: new F(360 - a),
     errs: [
-      [new F(big ? a : 360 - a), 'ARC', 'Cung nhỏ bằng góc ở tâm; cung lớn bằng 360° trừ cung nhỏ'],
-      [
-        new F(big ? 180 - a : a / 2),
-        'HALF',
-        'Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó (không chia đôi)',
-      ],
+      [new F(a), 'ARC', 'Cung nhỏ bằng góc ở tâm; cung lớn bằng 360° trừ cung nhỏ'],
+      [new F(180 - a), 'HALF', 'Cả đường tròn là 360°, không phải 180°'],
     ],
-    hint: 'Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó.',
-    sol: `Cung nhỏ AB = ${a}°, cung lớn AB = 360° − ${a}° = ${360 - a}°.`,
-    v: { a, big },
+    hint: 'Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó; cả đường tròn là 360°.',
+    sol: `Cung nhỏ ${a}°, phần còn lại là 360° − ${a}° = ${360 - a}°.`,
+    v: { t, a },
   });
 }
 
-// ---------- D5 · Độ dài cung tròn, diện tích hình quạt ----------
+// ---------- D5 · Độ dài cung, diện tích hình quạt, hình vành khuyên ----------
+// ~10/22 đề Hà Nội 2026–2027 có: quạt giấy, khăn trải bàn, bánh, logo; thường cho π ≈ 3,14 và yêu cầu làm tròn.
+// Chỉ chọn số liệu mà tính bằng π ≈ 3,14 hay bằng phím π của máy tính đều làm tròn ra cùng một số (không bắt lỗi oan).
+const PI = 3.14;
+const RD = ['hàng đơn vị', 'hàng phần mười'];
+const roundF = (x, d) => F.of(Math.round(x * 10 ** d) / 10 ** d);
 function genD5(rng) {
-  const t = pick(rng, ['arc', 'arc', 'sec']);
-  const n = pick(rng, [30, 45, 60, 90, 120, 135, 150]);
-  const R = pick(rng, [2, 3, 4, 6, 8, 9, 10, 12]);
-  if (t === 'arc') {
-    const ans = new F(R * n, 180);
+  for (let tries = 0; tries < 200; tries++) {
+    const t = pick(rng, ['arc', 'sec', 'ring', 'quat2']);
+    const d = pick(rng, [0, 1]);
+    let q, f, wrong, unit, sol;
+    if (t === 'arc') {
+      const n = pick(rng, [100, 110, 120, 135, 140, 150, 160]),
+        R = pick(rng, [15, 18, 20, 22, 24, 25]);
+      f = (pi) => (pi * R * n) / 180;
+      wrong = [
+        [(PI * R * R * n) / 360, 'AREA', 'Độ dài cung là πRn/180; πR²n/360 là diện tích hình quạt'],
+        [(PI * R * n) / 360, 'D360', 'Độ dài cung n° là πRn/180 (2πR · n/360)'],
+      ];
+      unit = 'cm';
+      q = `Một chiếc quạt giấy khi mở ra có dạng hình quạt tròn, góc ở tâm ${n}°, nan quạt dài ${R} cm. Tính độ dài đường viền cong của quạt (lấy π ≈ 3,14, làm tròn kết quả đến ${RD[d]}, đơn vị cm).`;
+      sol = `l = πRn/180 ≈ 3,14 · ${R} · ${n}/180`;
+    } else if (t === 'sec') {
+      const n = pick(rng, [30, 40, 45, 60, 72, 90]),
+        R = pick(rng, [12, 14, 15, 16, 18, 20]);
+      f = (pi) => (pi * R * R * n) / 360;
+      wrong = [
+        [(PI * R * n) / 180, 'ARC', 'Diện tích hình quạt là πR²n/360; πRn/180 là độ dài cung'],
+        [(PI * R * R * n) / 180, 'D180', 'Diện tích hình quạt n° là πR² · n/360'],
+      ];
+      unit = 'cm²';
+      q = `Một miếng bánh có mặt trên là hình quạt tròn bán kính ${R} cm, góc ở tâm ${n}°. Tính diện tích mặt trên của miếng bánh (lấy π ≈ 3,14, làm tròn kết quả đến ${RD[d]}, đơn vị cm²).`;
+      sol = `S = πR²n/360 ≈ 3,14 · ${R}² · ${n}/360`;
+    } else if (t === 'ring') {
+      const r = pick(rng, [40, 45, 50, 55, 60]),
+        R = r + pick(rng, [10, 15, 20, 25]);
+      f = (pi) => pi * (R * R - r * r);
+      wrong = [
+        [PI * (R - r) * (R - r), 'RING', 'Diện tích hình vành khuyên là π(R² − r²), không phải π(R − r)²'],
+        [PI * R * R, 'NOSUB', 'Phải trừ đi phần mặt bàn: π(R² − r²)'],
+      ];
+      unit = 'cm²';
+      q = `Một chiếc khăn trải bàn hình tròn bán kính ${R} cm được trải lên mặt bàn hình tròn bán kính ${r} cm sao cho tâm khăn trùng tâm bàn. Tính diện tích phần khăn rủ xuống ngoài mép bàn (lấy π ≈ 3,14, làm tròn kết quả đến ${RD[d]}, đơn vị cm²).`;
+      sol = `Phần khăn rủ xuống là hình vành khuyên: S = π(R² − r²) ≈ 3,14 · (${R}² − ${r}²)`;
+    } else {
+      const n = pick(rng, [120, 135, 140, 145, 150]),
+        R = pick(rng, [20, 22, 24, 25]),
+        r = pick(rng, [8, 10, 12]);
+      f = (pi) => (pi * (R * R - r * r) * n) / 360;
+      wrong = [
+        [
+          (PI * R * R * n) / 360,
+          'NOSUB',
+          'Phần giấy là hình quạt lớn trừ hình quạt nhỏ (phần cán quạt không có giấy)',
+        ],
+        [(PI * (R - r) * (R - r) * n) / 360, 'RING', 'Hiệu hai hình quạt là π(R² − r²)n/360'],
+      ];
+      unit = 'cm²';
+      q = `Một chiếc quạt giấy khi mở ra có dạng hình quạt tròn bán kính ${R} cm, góc ở tâm ${n}°. Phần gần trục quạt là hình quạt bán kính ${r} cm (cùng tâm, cùng góc) không dán giấy. Tính diện tích phần giấy của quạt (lấy π ≈ 3,14, làm tròn kết quả đến ${RD[d]}, đơn vị cm²).`;
+      sol = `S = π(R² − r²)n/360 ≈ 3,14 · (${R}² − ${r}²) · ${n}/360`;
+    }
+    const ans = roundF(f(PI), d);
+    if (!roundF(f(Math.PI), d).eq(ans)) continue; // π ≈ 3,14 và phím π cho cùng đáp số
+    const exact = f(PI);
     return clean({
       id: 'D5',
       kind: 'num',
-      q: `Tính độ dài cung tròn ${n}° của đường tròn bán kính ${R} cm. Viết kết quả dưới dạng k·π (cm), nhập k.`,
+      dec: true,
+      q,
       ans,
       errs: [
-        [new F(R * R * n, 360), 'AREA', 'Độ dài cung là πRn/180; πR²n/360 là diện tích hình quạt'],
-        [new F(R * n, 360), 'D360', 'Độ dài cả đường tròn là 2πR, nên cung n° dài 2πR · n/360 = πRn/180'],
+        ...wrong.map(([w, c, n]) => [roundF(w, d), c, n]),
+        ...(Math.abs(exact - ans.val()) > 1e-9
+          ? [[F.of(+exact.toFixed(4)), 'ROUND', `Làm tròn kết quả đến ${RD[d]} theo yêu cầu`]]
+          : []),
       ],
-      hint: 'Độ dài cung n° của đường tròn bán kính R là l = πRn/180.',
-      sol: `l = π · ${R} · ${n}/180 = ${ans.txt()}π (cm).`,
-      v: { t, n, R },
+      hint: 'Độ dài cung: πRn/180. Diện tích hình quạt: πR²n/360. Hình vành khuyên: π(R² − r²).',
+      sol: `${sol} ≈ ${String(ans.val()).replace('.', ',')} (${unit}).`,
+      v: { t, d },
     });
   }
-  const ans = new F(R * R * n, 360);
-  return clean({
-    id: 'D5',
-    kind: 'num',
-    q: `Tính diện tích hình quạt tròn bán kính ${R} cm, ứng với cung ${n}°. Viết kết quả dưới dạng k·π (cm²), nhập k.`,
-    ans,
-    errs: [
-      [new F(R * n, 180), 'ARC', 'Diện tích hình quạt là πR²n/360; πRn/180 là độ dài cung'],
-      [new F(R * R * n, 180), 'D180', 'Diện tích cả hình tròn là πR², nên hình quạt n° là πR² · n/360'],
-    ],
-    hint: 'Diện tích hình quạt tròn: S = πR²n/360.',
-    sol: `S = π · ${R}² · ${n}/360 = ${ans.txt()}π (cm²).`,
-    v: { t, n, R },
-  });
+  return genD4(rng);
 }
+
+// ---------- C2D · Điều kiện xác định: em ghi ĐỦ các điều kiện ----------
+// Chị góp ý 14/12: câu cũ ("ngoài x ≥ 0, x còn phải khác số nào") nhắc sẵn điều kiện căn, nên không đo được lỗi hay
+// gặp nhất: quên một trong các điều kiện (nhớ mẫu ≠ 0 mà quên căn, hoặc quên √x ở mẫu thì phải x > 0).
+const C2D_NUM = ['1', '2', '3', sq('x'), `${sq('x')} + 1`, `2${sq('x')}`, `x + 2`];
+const cnd = (s, a) => ({ s, a: F.of(a) });
+const C2D = {
+  id: 'C2D',
+  name: 'Điều kiện xác định (đủ các điều kiện)',
+  main: 'NOSQ',
+  kind: 'cond',
+  gen(rng = Math.random, o = {}) {
+    const d = o && typeof o.disc === 'boolean' ? o.disc : rng() < 0.7;
+    const form = d ? pick(rng, ['one', 'sum', 'sqrtden']) : 'easy';
+    let k = 1,
+      m;
+    if (form === 'easy') m = 1;
+    else
+      do {
+        k = pick(rng, [1, 1, 1, 2, 3]);
+        m = ri(rng, 2, 9);
+      } while (gcd(k, m) !== 1 || m === k);
+    const r = new F(m, k),
+      bad = r.sqr();
+    const den = `${k === 1 ? '' : k}${sq('x')} − ${m}`;
+    const main = fr(pick(rng, C2D_NUM), den);
+    let expr,
+      p = null,
+      root = cnd('≥', 0);
+    if (form === 'sum') {
+      p = ri(rng, 1, 5);
+      expr = `${main} + ${fr(pick(rng, ['1', '2', sq('x')]), `${sq('x')} + ${p}`)}`;
+    } else if (form === 'sqrtden') {
+      expr = `${fr(pick(rng, ['1', '2', '3']), sq('x'))} − ${main}`;
+      root = cnd('>', 0);
+    } else expr = main;
+    const ans = [root, cnd('≠', bad)];
+    const errs = [
+      [[cnd('≠', bad)], 'NOROOT', 'Thiếu điều kiện để căn bậc hai có nghĩa'],
+      [[root], 'NODEN', `Thiếu điều kiện mẫu khác 0 (x ≠ ${bad.txt()})`],
+      ...(r.eq(bad)
+        ? []
+        : [
+            [
+              [root, cnd('≠', r)],
+              'NOSQ',
+              `Mẫu bằng 0 khi √x = ${r.txt()}, tức là x = ${bad.txt()}: nhớ bình phương`,
+            ],
+          ]),
+      ...(form === 'sqrtden'
+        ? [[[cnd('≥', 0), cnd('≠', bad)], 'STRICT', '√x nằm ở mẫu thì phải khác 0: x > 0']]
+        : []),
+      ...(p
+        ? [
+            [
+              [root, cnd('≠', bad), cnd('≠', p * p)],
+              'POS',
+              `√x + ${p} > 0 với mọi x ≥ 0, không cần loại x = ${p * p}`,
+            ],
+          ]
+        : []),
+    ];
+    return {
+      id: 'C2D',
+      kind: 'cond',
+      q: `Tìm điều kiện xác định của biểu thức A = ${expr}.`,
+      ans,
+      errs,
+      hint: 'Biểu thức dưới dấu căn không âm; mọi mẫu khác 0.',
+      sol:
+        (form === 'sqrtden' ? `√x ở mẫu nên x > 0. ` : 'Căn bậc hai có nghĩa khi x ≥ 0. ') +
+        `${den} ≠ 0 ⇔ ${sq('x')} ≠ ${r.txt()} ⇔ x ≠ ${bad.txt()}.` +
+        (p ? ` Mẫu ${sq('x')} + ${p} luôn dương.` : '') +
+        ` Vậy ĐKXĐ: ${form === 'sqrtden' ? 'x > 0' : 'x ≥ 0'}, x ≠ ${bad.txt()}.`,
+      v: { form, k, m, p },
+    };
+  },
+  disc: (it) => it.v.form !== 'easy',
+};
+
+// ---------- P2M · Bất phương trình có mẫu số (Câu II.1, ~11/22 đề) ----------
+const FLIPS = { '<': '>', '>': '<', '≤': '≥', '≥': '≤' };
+const lcm = (a, b) => (a * b) / gcd(a, b);
+const hop = (o) => o.replace('<', '&lt;').replace('>', '&gt;');
+const linS = (a, b) => {
+  const t = a === 0 ? '' : a === 1 ? 'x' : a === -1 ? '−x' : `${mn(a)}x`;
+  const c = b === 0 ? '' : t ? (b > 0 ? ` + ${b}` : ` − ${-b}`) : mn(b);
+  return t + c || '0';
+};
+const P2M = {
+  id: 'P2M',
+  name: 'Bất phương trình có mẫu số',
+  main: 'MINUS',
+  kind: 'ineq',
+  gen(rng = Math.random) {
+    for (;;) {
+      const m = pick(rng, [2, 3, 4, 5, 6]),
+        n = pick(
+          rng,
+          [2, 3, 4, 6].filter((z) => z !== m),
+        );
+      const L = lcm(m, n);
+      const p1 = pick(rng, [1, 2, 3, -1]),
+        p2 = pick(rng, [1, 2, 3, -1]),
+        q1 = ri(rng, -6, 6),
+        q2 = pick(rng, [-5, -4, -3, -2, -1, 1, 2, 3, 4, 5]);
+      const A = (L / m) * p1 - (L / n) * p2;
+      if (A === 0) continue;
+      const c = ri(rng, -3, 3),
+        op = pick(rng, ['<', '>', '≤', '≥']);
+      const B = (L / m) * q1 - (L / n) * q2;
+      const t = new F(c * L - B, A),
+        dir = A < 0 ? FLIPS[op] : op;
+      const tL = new F(c - B, A),
+        tM = new F(c * L - ((L / m) * q1 + (L / n) * q2), A);
+      if (t.d > 6) continue;
+      const it = {
+        id: 'P2M',
+        kind: 'ineq',
+        q: `Giải bất phương trình: ${fr(linS(p1, q1), m)} − ${fr(linS(p2, q2), n)} ${hop(op)} ${mn(c)}.`,
+        ans: { s: dir, a: t },
+        errs: [
+          [
+            { s: dir, a: tL },
+            'LCD',
+            `Nhân cả hai vế với mẫu chung ${L}: vế phải ${mn(c)} cũng phải nhân với ${L}`,
+          ],
+          [{ s: dir, a: tM }, 'MINUS', 'Trước phân thức có dấu trừ: bỏ ngoặc phải đổi dấu cả tử'],
+          ...(A < 0
+            ? [[{ s: op, a: t }, 'FLIP', 'Chia hai vế cho số âm thì phải đổi chiều bất phương trình']]
+            : []),
+        ].filter(([w]) => !(w.s === dir && w.a.eq(t))),
+        hint: `Quy đồng mẫu chung ${L}, khử mẫu, rồi chuyển vế.`,
+        sol: `Nhân hai vế với ${L}: ${L / m}(${linS(p1, q1)}) − ${L / n}(${linS(p2, q2)}) ${hop(op)} ${mn(c * L)} ⇔ ${linS(A, 0)} ${hop(op)} ${mn(c * L - B)} ⇔ x ${hop(dir)} ${t.txt().replace('-', '−')}${A < 0 ? ' (chia cho số âm nên đổi chiều)' : ''}.`,
+        v: { m, n, p1, p2, q1, q2, c, op, A },
+      };
+      return it;
+    }
+  },
+  disc: (it) => it.errs.some((e) => e[1] === 'MINUS'),
+};
+
+// ---------- P3S · Giải hệ có hệ số thập phân, phân số (đi cặp với P3) ----------
+// Học thích ứng: P3 (hệ số nguyên) đo thuần thao tác giải hệ; P3S cùng thao tác nhưng hệ số thập phân/phân số
+// (giống bài lập hệ có %, giờ lẻ trong đề Hà Nội). Đúng P3 mà sai P3S: lỗi nằm ở tính toán với số, không ở giải hệ.
+const coefS = (c, v, first) => {
+  // c: F; viết kiểu vở: 0,2x  ·  3/2 y  ·  −x
+  const neg = c.n < 0,
+    a = new F(Math.abs(c.n), c.d);
+  const body =
+    a.n === 1 && a.d === 1
+      ? v
+      : a.d === 1
+        ? `${a.n}${v}`
+        : [2, 4, 5, 10, 20, 25, 50, 100].includes(a.d)
+          ? `${String(a.n / a.d).replace('.', ',')}${v}`
+          : `${fr(a.n, a.d)}${v}`;
+  return first ? (neg ? '−' : '') + body : ` ${neg ? '−' : '+'} ${body}`;
+};
+const numS = (c) =>
+  c.d === 1
+    ? mn(c.n)
+    : [2, 4, 5, 10, 20, 25, 50, 100].includes(c.d)
+      ? mn(String(c.n / c.d).replace('.', ','))
+      : (c.n < 0 ? '−' : '') + fr(Math.abs(c.n), c.d);
+const P3S = {
+  id: 'P3S',
+  name: 'Giải hệ có hệ số thập phân, phân số',
+  main: 'ARITH',
+  kind: 'parts',
+  gen(rng = Math.random) {
+    for (;;) {
+      const x0 = ri(rng, -4, 6),
+        y0 = ri(rng, -4, 6);
+      const a1 = pick(rng, [1, 2, 3, 4, 5]),
+        b1 = pick(rng, [1, 2, 3, -1, -2]),
+        a2 = pick(rng, [1, 2, 3, -1]),
+        b2 = pick(rng, [1, 2, 3, 4, -2]);
+      if (a1 * b2 - a2 * b1 === 0) continue;
+      const c1 = a1 * x0 + b1 * y0,
+        c2 = a2 * x0 + b2 * y0;
+      // phương trình 1 chia 10 (thập phân), phương trình 2 chia 2 hoặc 3 (phân số)
+      const k2 = pick(rng, [2, 3]);
+      const e1 = [new F(a1, 10), new F(b1, 10), new F(c1, 10)],
+        e2 = [new F(a2, k2), new F(b2, k2), new F(c2, k2)];
+      if (e2.every((z) => z.d === 1) || e1.every((z) => z.d === 1)) continue;
+      const show = (e) => `${coefS(e[0], 'x', true)}${coefS(e[1], 'y', false)} = ${numS(e[2])}`;
+      const sys = `<span class="he"><span class="ngoac">{</span><span class="pt"><span>${show(e1)}</span><span>${show(e2)}</span></span></span>`;
+      return {
+        id: 'P3S',
+        kind: 'parts',
+        q: `Giải hệ phương trình: ${sys}`,
+        parts: [
+          { ask: 'x', kind: 'num', ans: new F(x0), errs: [] },
+          { ask: 'y', kind: 'num', ans: new F(y0), errs: [] },
+        ],
+        hint: 'Nhân hai vế của mỗi phương trình với một số để được hệ số nguyên, rồi giải như thường.',
+        sol: `Nhân phương trình thứ nhất với 10, phương trình thứ hai với ${k2}: ${a1}x ${b1 < 0 ? '−' : '+'} ${Math.abs(b1)}y = ${c1}; ${a2}x ${b2 < 0 ? '−' : '+'} ${Math.abs(b2)}y = ${c2}. Nghiệm (x; y) = (${mn(x0)}; ${mn(y0)}).`,
+        v: { x0, y0, a1, b1, a2, b2, k2 },
+      };
+    }
+  },
+  disc: () => true,
+};
 
 const mk = (id, name, main, kind, g) => ({
   id,
@@ -355,12 +658,19 @@ const mk = (id, name, main, kind, g) => ({
   disc: (it) => disc(it, main),
 });
 export const EXTRA = {
+  C2D,
+  P2M,
+  P3S,
   C4: mk('C4', 'Trục căn thức ở mẫu', 'CONJ', 'num', genC4),
   C8: mk('C8', 'Khai căn với phép nhân, phép chia', 'ADD', 'num', genC8),
   P5: mk('P5', 'Bất đẳng thức và tính chất', 'FLIP', 'choice', genP5),
   H1: mk('H1', 'Tỉ số lượng giác của góc nhọn', 'ANG', 'num', genH1),
   D3: mk('D3', 'Đường thẳng và đường tròn', 'DR', 'num', genD3),
-  D4: mk('D4', 'Góc ở tâm, số đo cung', 'ARC', 'num', genD4),
-  D5: mk('D5', 'Độ dài cung, diện tích hình quạt', 'AREA', 'num', genD5),
+  // D4, D5: mỗi dạng bối cảnh có mã lỗi riêng, không lọc theo "câu dễ nhầm" (lọc thì chỉ còn một dạng)
+  D4: { ...mk('D4', 'Góc ở tâm, số đo cung', 'ARC', 'num', genD4), gen: (rng) => genD4(rng) },
+  D5: {
+    ...mk('D5', 'Độ dài cung, hình quạt, hình vành khuyên', 'AREA', 'num', genD5),
+    gen: (rng) => genD5(rng),
+  },
   D6: mk('D6', 'Hai đường tròn', 'RR', 'num', genD6),
 };

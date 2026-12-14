@@ -92,13 +92,9 @@ export function makeDe(n) {
     paper:
       'Các ý chứng minh của Câu IV (bốn điểm cùng thuộc một đường tròn, hệ thức, thẳng hàng… khoảng 2 điểm) và Câu V (0,5 điểm): em làm vào vở. Web chưa chấm phần này.',
     ys: [
-      { ...C4.ys[0], lab: 'a', diem: 0.5, sol: `AB = √(OA² − OB²) = ${C4.v.ab} cm.` },
-      {
-        ...C4.ys[rng() < 0.5 ? 1 : 2],
-        lab: 'b',
-        diem: 0.5,
-        sol: 'BC = 2BH, với BH là đường cao của tam giác vuông ABO; góc AOB tính từ cos AOB = OB/OA.',
-      },
+      // 14/12: Câu 4 có 4 họ hình; lời giải lấy từ chính ý đó (trước đây viết cố định cho hình hai tiếp tuyến)
+      { ...C4.ys[0], lab: 'a', diem: 0.5 },
+      { ...C4.ys[rng() < 0.5 ? 1 : 2], lab: 'b', diem: 0.5 },
     ],
   };
   return { n, title: `Đề ${n}`, caus: [I, II, III, IV] };

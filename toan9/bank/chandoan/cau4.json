@@ -1,0 +1,1845 @@
+{
+  "nhom": "cau4",
+  "soan_ngay": "2026-12-14",
+  "nguon_da_doc": [
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Giảng Võ (Hà Nội) 2026–2027, IV.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-01"
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Thành Công (Hà Nội) 2026–2027, 4.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-02"
+    },
+    {
+      "ten": "Đề khảo sát tháng 12, THCS Trưng Vương (Hà Nội) 2026–2027, IV.2",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-03"
+    },
+    {
+      "ten": "Đề khảo sát lần 2, TH&THCS Đông Ngạc (Hà Nội) 2026–2027, IV.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-04"
+    },
+    {
+      "ten": "Đề giữa học kì I, TH&THCS Đông Ngạc (Hà Nội) 2026–2027, IV",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-05"
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Yên Nghĩa (Hà Nội) 2026–2027, IV.2",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-06"
+    },
+    {
+      "ten": "Đề kiểm tra khảo sát tháng 11, THCS Quảng Tân (Hà Nội) 2026–2027, IV",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-07"
+    },
+    {
+      "ten": "Đề khảo sát lần 2 tháng 11, THCS Trần Phú B (Hà Nội) 2026–2027, IV.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-08"
+    },
+    {
+      "ten": "Đề tham khảo số 1 kiểm tra cuối kì I theo cấu trúc Sở GD&ĐT Hà Nội (mathvn.com) 2026–2027, IV",
+      "url": "https://www.mathvn.com/2026/12/e-tham-khao-kiem-tra-cuoi-ki-1-mon-toan.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Dùng làm khung câu CAU4-09. Đọc qua công cụ tải trang (bản tóm tắt trích dẫn), chưa đối chiếu ảnh đề."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Nguyễn Trường Tộ (Hà Nội) 2026–2027, IV",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-10"
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, TH&THCS Tây Hồ (Hà Nội) 2026–2027, 4.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-11"
+    },
+    {
+      "ten": "Đề khảo sát chất lượng học kì I, Hệ thống giáo dục Newton-Pascal (Hà Nội) 2026–2027, IV.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Dùng làm khung câu CAU4-12"
+    },
+    {
+      "ten": "Đề khảo sát lần 1, THCS Hoài Đức (HN) 2026–2027, Bài IV.2",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-lan-1-nam-2026-2027-truong-thcs-hoai-duc-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ ba đường cao; trùng nguyên văn Giảng Võ (AB > AC, AD, BE, CF; A, E, H, F; AF.AB = AE.AC, EH phân giác; BM // EF). Đọc từ ảnh trang 2."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Ngô Sĩ Liên (HN) 2026–2027, Câu V",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ ba đường cao (đề 6 câu, hình học ở Câu V): AB < AC, AD, BE, CF; A, F, H, E; AE.AC = AF.AB và ΔFHE ∽ ΔKHC (F trung điểm BK); HN ⊥ NP."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Ngọc Hà (HN) 2026–2027, Bài 4.2",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ hai đường cao BD, CE: A, E, H, D (chỉ rõ tâm, bán kính); BE.BA + CD.CA = BC² và PQ ⊥ ED; AH.BC = 2ED.PQ."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Yên Thường (HN) 2026–2027, Bài IV.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-thuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ tam giác vuông + đường cao: ΔHAB ∽ ΔHCA và HA² = HB.HC; M trên tia đối AC, MA = AC, MC² = 4CH.CB; MH ⊥ NH. Không có ý \"4 điểm cùng thuộc đường tròn\". Đề 120 phút format thi vào 10."
+    },
+    {
+      "ten": "Đề giữa HK1, THCS & THPT Lương Thế Vinh (HN) 2026–2027, Bài 4.2",
+      "url": "https://thi.tuyensinh247.com/de-thi-giua-hoc-ki-i-mon-toan-lop-9-truong-thcs-thpt-luong-the-vinh-hn-c30a91491.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ tam giác vuông + đường cao AD, M trung điểm AD, đường qua M vuông góc BM; A, B, E, M cùng thuộc đường tròn; FA.FE = FM.FB. Bản PDF đọc qua toanmath (lớp chữ)."
+    },
+    {
+      "ten": "Đề giữa HK1, Hệ thống Newton-Pascal (HN) 2026–2027, Bài IV.2",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ hai tiếp tuyến MA, MB: M, A, O, B; MO ⊥ AB và OH.OM = R²; tam giác KOM ∽ HOF."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11, THCS Ngô Gia Tự (HN) 2026–2027, Bài IV.2",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Họ hai tiếp tuyến: M trên d ⊥ HO, tiếp tuyến MA, MB; M, H, O, A; OM ⊥ AB và OH.OK = R²; cực trị diện tích MPQ. Đọc từ ảnh trang 2."
+    }
+  ],
+  "cau": [
+    {
+      "id": "CAU4-01",
+      "vi_tri": "BAI:CAU4",
+      "dang": "ba-duong-cao-cap-AEB-AFC",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, THCS Giảng Võ (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-giang-vo-ha-noi.html",
+        "nguyen_van": "2) Cho tam giác ABC nhọn (AB > AC), các đường cao AD, BE, CF cắt nhau tại H. a) Chứng minh bốn điểm A, E, H, F cùng thuộc một đường tròn. b) Chứng minh AF⋅AB = AE⋅AC và tia EH là tia phân giác của góc FED. c) Kẻ đường thẳng qua điểm B và song song với đường thẳng EF cắt đường thẳng AC tại điểm M. Chứng minh đường thẳng ED đi qua trung điểm của đoạn thẳng BM.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ nguyên hình và ý a, b của đề Giảng Võ (trùng nguyên văn đề Hoài Đức). Thêm số liệu AB = 25, AC = 20, AE = 7 (cos A = 0,28, không phải góc đặc biệt) và ba ý tính để đo riêng Pythagore, hệ thức tích từ đồng dạng, tỉ số lượng giác. Bỏ ý c (chứng minh khó, không gõ được).",
+      "de_bai": "Cho tam giác ABC nhọn (AB > AC), các đường cao AD, BE, CF cắt nhau tại H. Biết AB = 25 cm, AC = 20 cm, AE = 7 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh bốn điểm A, E, H, F cùng thuộc một đường tròn. b) Chứng minh AF · AB = AE · AC.",
+      "hinh": {
+        "mo_ta": "Tam giác nhọn ABC (AB > AC), ba đường cao AD, BE, CF đồng quy tại H.",
+        "diem": {
+          "A": [0.0, 0.0],
+          "B": [7.0, 24.0],
+          "C": [20.0, 0.0],
+          "D": [15.4631, 8.3758],
+          "E": [7.0, 0.0],
+          "F": [1.568, 5.376],
+          "H": [7.0, 3.7917]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "D"],
+          ["B", "E"],
+          ["C", "F"]
+        ],
+        "vuong": [
+          {
+            "dinh": "D",
+            "tu": "A",
+            "den": "C"
+          },
+          {
+            "dinh": "E",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "F",
+            "tu": "C",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài BE.",
+          "kieu": "ans",
+          "dap_an": "24",
+          "don_vi": "cm",
+          "loi_giai": [
+            "BE ⊥ AC nên tam giác ABE vuông tại E.",
+            "BE² = AB² − AE² = 625 − 49 = 576, BE = 24 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "√674",
+              "ma": "PY_CONG",
+              "lo_hong": "Pythagore: cộng bình phương hai cạnh thay vì lấy cạnh huyền AB² trừ AE² (gõ ≈ 25,96 cũng là lỗi này)"
+            },
+            {
+              "dap_an": "18",
+              "ma": "TRU_DAI",
+              "lo_hong": "Trừ thẳng độ dài AB − AE, không bình phương"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "pythagore"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài AF.",
+          "kieu": "ans",
+          "dap_an": "5,6",
+          "chap_nhan": ["28/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AFC đồng dạng tam giác AEB (g.g) nên AF · AB = AE · AC (ý b).",
+            "AF = AE · AC : AB = 7 · 20 : 25 = 5,6 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "8,75",
+              "ma": "DD_DAO",
+              "lo_hong": "Ghép sai cặp cạnh tương ứng: AF = AE · AB : AC"
+            },
+            {
+              "dap_an": "7",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng AF = AE vì nhìn hình thấy gần bằng (chỉ đúng khi AB = AC)"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "dong-dang-he-thuc-tich"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính số đo góc BAC (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "74",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["Tam giác ABE vuông tại E: cos BAC = AE/AB = 7/25 = 0,28.", "Góc BAC ≈ 73,74° ≈ 74°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "16",
+              "ma": "DOI_KE",
+              "lo_hong": "Dùng sin BAC = AE/AB: lấy cạnh kề AE làm cạnh đối"
+            },
+            {
+              "dap_an": "73",
+              "ma": "LAM_TRON",
+              "lo_hong": "Bỏ phần thập phân 73,74 thay vì làm tròn"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        }
+      ],
+      "kieu_hong": [
+        "H1: đơn vị cm, làm tròn đến độ ghi rõ ngay trong ý; đáp số BE, AF là số hữu hạn, gõ được.",
+        "H2: cos A = 0,28 không phải góc đặc biệt; AF ≠ AE nên không đoán theo hình được.",
+        "H3: ba ý độc lập, mỗi ý một mảnh (Pythagore / hệ thức tích / tỉ số lượng giác); ý 2 không cần kết quả ý 1.",
+        "H6: cấu hình ba đường cao, hệ thức AF·AB = AE·AC; khác CAU4-02 (đường tròn qua B, C, D, E), CAU4-03 (tiếp tuyến IE), CAU4-04 (AE·EB = EH·EC)."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 24 (toạ độ 24.0000); ý 2: 5,6 (toạ độ 5.6000); ý 3: 74 (toạ độ 73.7398)."
+    },
+    {
+      "id": "CAU4-02",
+      "vi_tri": "BAI:CAU4",
+      "dang": "hai-duong-cao-tam-trung-diem-BC",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, THCS Thành Công (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "4.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "4.2. Cho ΔABC nhọn (AB < AC) có đường cao BD và CE cắt nhau tại H. a) Chứng minh bốn điểm B; D; C; E cùng thuộc một đường tròn. Xác định tâm I của đường tròn đó. b) Gọi K là điểm đối xứng với H qua I. Chứng minh AE·AB = AD·AC và BC < AK. c) Gọi O là trung điểm AK, G là trọng tâm của ΔABC. Chứng minh HG = 2·GO.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình và ý a, ý b (phần AE·AB = AD·AC) của đề Thành Công. Thêm số liệu AD = 20, BD = 15, CD = 8 để hỏi bán kính đường tròn qua B, D, C, E (tâm là trung điểm BC, khác họ \"A, E, H, F\"), độ dài AE và góc ACB. Bỏ phần BC < AK và ý c.",
+      "de_bai": "Cho tam giác ABC nhọn (AB < AC) có hai đường cao BD và CE cắt nhau tại H. Biết AD = 20 cm, BD = 15 cm, CD = 8 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh bốn điểm B, D, C, E cùng thuộc một đường tròn. Xác định tâm I của đường tròn đó. b) Chứng minh AE · AB = AD · AC.",
+      "hinh": {
+        "mo_ta": "Tam giác nhọn ABC (AB < AC), hai đường cao BD, CE cắt nhau tại H. Không vẽ tâm I và đường tròn qua B, D, C, E (em phải tự xác định).",
+        "diem": {
+          "A": [0.0, 0.0],
+          "B": [20.0, 15.0],
+          "C": [28.0, 0.0],
+          "D": [20.0, 0.0],
+          "E": [17.92, 13.44],
+          "H": [20.0, 10.6667]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["B", "D"],
+          ["C", "E"]
+        ],
+        "vuong": [
+          {
+            "dinh": "D",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "E",
+            "tu": "C",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính bán kính của đường tròn đi qua bốn điểm B, D, C, E.",
+          "kieu": "ans",
+          "dap_an": "8,5",
+          "chap_nhan": ["17/2"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác BDC vuông tại D: BC = √(15² + 8²) = 17 cm.",
+            "Hai tam giác vuông BDC, BEC có chung cạnh huyền BC nên B, D, C, E thuộc đường tròn tâm I là trung điểm BC, bán kính BC/2 = 8,5 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "17",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính BC làm bán kính"
+            },
+            {
+              "dap_an": "7,5",
+              "ma": "TAM_SAI",
+              "lo_hong": "Chọn tâm là trung điểm BD (bán kính BD/2) thay vì trung điểm cạnh huyền chung BC"
+            },
+            {
+              "dap_an": "11,5",
+              "ma": "PY_CONG",
+              "lo_hong": "Cộng thẳng BD + CD rồi chia 2, không dùng Pythagore để tính BC"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài AE.",
+          "kieu": "ans",
+          "dap_an": "22,4",
+          "chap_nhan": ["112/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "AC = AD + DC = 28 cm; tam giác ABD vuông tại D: AB = √(20² + 15²) = 25 cm.",
+            "AE · AB = AD · AC (ý b) nên AE = 20 · 28 : 25 = 22,4 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "125/7",
+              "ma": "DD_DAO",
+              "lo_hong": "Ghép sai cặp cạnh tương ứng: AE = AD · AB : AC (≈ 17,86)"
+            },
+            {
+              "dap_an": "20",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng AE = AD vì nhìn hình (chỉ đúng khi AB = AC)"
+            },
+            {
+              "dap_an": "6,4",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Lấy AC = DC = 8 cm (nhầm đoạn), quên AC = AD + DC"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "dong-dang-he-thuc-tich"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính số đo góc ACB (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "62",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["Tam giác BDC vuông tại D: sin ACB = BD/BC = 15/17.", "Góc ACB ≈ 61,93° ≈ 62°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "28",
+              "ma": "DOI_KE",
+              "lo_hong": "Lấy CD là cạnh đối của góc C (sin C = 8/17)"
+            },
+            {
+              "dap_an": "41",
+              "ma": "TI_SO",
+              "lo_hong": "Dùng tan C = BD/BC: chia cạnh đối cho cạnh huyền nhưng bấm tan⁻¹"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        }
+      ],
+      "kieu_hong": [
+        "H1: hỏi \"bán kính\" (không hỏi tâm) để gõ được số; BC phải tự tính nên không lộ.",
+        "H2: bán kính 8,5 không suy ra được nếu chọn sai tâm; AE ≠ AD.",
+        "H3: ý 1 đo D2 (tâm đường tròn qua 4 điểm), ý 2 đo hệ thức tích, ý 3 đo tỉ số lượng giác; ý 2 cần AB, AC nhưng không cần kết quả ý 1.",
+        "H6: điểm thứ 4 là B, C, D, E (tâm trung điểm BC), khác mọi câu \"A, E, H, F\"."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 8,5 (toạ độ 8.5000); ý 2: 22,4 (toạ độ 22.4000); ý 3: 62 (toạ độ 61.9275)."
+    },
+    {
+      "id": "CAU4-03",
+      "vi_tri": "BAI:CAU4",
+      "dang": "hai-duong-cao-IE-tiep-tuyen",
+      "nguon": {
+        "de": "Đề khảo sát tháng 12, THCS Trưng Vương (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.html",
+        "nguyen_van": "2) Cho tam giác ABC nhọn (AB < AC), hai đường cao BE và CF cắt nhau tại H. Gọi I là trung điểm của AH. a) Chứng minh bốn điểm A, E, H, F cùng thuộc đường tròn tâm I. b) Chứng minh BF.BA = BH.BE và IE là tiếp tuyến của đường tròn tâm O đường kính BC. c) Đường thẳng qua I và vuông góc với OH cắt EF tại điểm M. Chứng minh MH song song với BC.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình, ý a và ý b của đề Trưng Vương (biểu điểm thật duy nhất trong 22 đề). Thêm AE = 9, AH = 15, BC = 36 để tính EH, bán kính đường tròn tâm I và IO (dùng IE ⊥ OE từ ý b). Bỏ ý c.",
+      "de_bai": "Cho tam giác ABC nhọn (AB < AC), hai đường cao BE và CF cắt nhau tại H. Gọi I là trung điểm của AH, O là trung điểm của BC. Biết AE = 9 cm, AH = 15 cm, BC = 36 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh bốn điểm A, E, H, F cùng thuộc đường tròn tâm I. b) Chứng minh BF · BA = BH · BE và IE là tiếp tuyến của đường tròn tâm O đường kính BC.",
+      "hinh": {
+        "mo_ta": "Tam giác nhọn ABC (AB < AC), hai đường cao BE, CF cắt nhau tại H; I trung điểm AH, O trung điểm BC; các đoạn IE, OE, IO. Không vẽ hai đường tròn (để không lộ tâm/bán kính), không đánh dấu IE ⊥ OE (điều phải chứng minh).",
+        "diem": {
+          "A": [5.76, 22.68],
+          "B": [0.0, 0.0],
+          "C": [36.0, 0.0],
+          "E": [12.96, 17.28],
+          "F": [2.1813, 8.5889],
+          "H": [5.76, 7.68],
+          "I": [5.76, 15.18],
+          "O": [18.0, 0.0]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["B", "E"],
+          ["C", "F"],
+          ["A", "H"],
+          ["I", "E"],
+          ["O", "E"],
+          ["I", "O"]
+        ],
+        "vuong": [
+          {
+            "dinh": "E",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "F",
+            "tu": "C",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài EH.",
+          "kieu": "ans",
+          "dap_an": "12",
+          "don_vi": "cm",
+          "loi_giai": ["BE ⊥ AC nên tam giác AEH vuông tại E.", "EH = √(AH² − AE²) = √(225 − 81) = 12 cm."],
+          "dap_an_sai": [
+            {
+              "dap_an": "3√34",
+              "ma": "PY_CONG",
+              "lo_hong": "Cộng AH² + AE² (coi AH là cạnh góc vuông), ≈ 17,49"
+            },
+            {
+              "dap_an": "7,5",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Nhầm EH với bán kính IE = AH/2"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "pythagore"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính bán kính của đường tròn đi qua bốn điểm A, E, H, F.",
+          "kieu": "ans",
+          "dap_an": "7,5",
+          "chap_nhan": ["15/2"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AEH, AFH vuông có chung cạnh huyền AH nên đường tròn có tâm I, bán kính AH/2.",
+            "Bán kính = 15 : 2 = 7,5 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "15",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính AH làm bán kính"
+            },
+            {
+              "dap_an": "6",
+              "ma": "TAM_SAI",
+              "lo_hong": "Lấy tâm là trung điểm EH (bán kính EH/2)"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính độ dài đoạn thẳng IO.",
+          "kieu": "ans",
+          "dap_an": "19,5",
+          "chap_nhan": ["39/2"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "IE là tiếp tuyến của (O) tại E nên IE ⊥ OE: tam giác IEO vuông tại E.",
+            "IE = AH/2 = 7,5 cm; E thuộc đường tròn đường kính BC nên OE = BC/2 = 18 cm.",
+            "IO = √(7,5² + 18²) = √380,25 = 19,5 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "25,5",
+              "ma": "THANG_HANG",
+              "lo_hong": "Cộng IE + OE: coi I, E, O thẳng hàng, không dùng IE ⊥ OE"
+            },
+            {
+              "dap_an": "3√61",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy IE = AH = 15 (đường kính thay bán kính), ≈ 23,43"
+            },
+            {
+              "dap_an": "√1352,25",
+              "ma": "QUEN_2R",
+              "lo_hong": "Lấy OE = BC = 36, quên bán kính bằng nửa đường kính (≈ 36,77)"
+            }
+          ],
+          "manh": "D3",
+          "manh_chi_tiet": "tinh-chat-tiep-tuyen"
+        }
+      ],
+      "kieu_hong": [
+        "H1: IO chỉ có một cách hiểu (O là trung điểm BC được nêu trong đề).",
+        "H2: IO không phải số \"đẹp\" đoán được; phải dùng đúng IE ⊥ OE.",
+        "H3: ý 1 Pythagore, ý 2 tâm đường tròn, ý 3 tiếp tuyến ⊥ bán kính; ý 3 cần IE, OE nhưng không cần EH.",
+        "H6: duy nhất câu dùng tiếp tuyến trong họ đường cao."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 12 (toạ độ 12.0000); ý 2: 7,5 (toạ độ 7.5000); ý 3: 19,5 (toạ độ 19.5000)."
+    },
+    {
+      "id": "CAU4-04",
+      "vi_tri": "BAI:CAU4",
+      "dang": "hai-duong-cao-AE.EB=EH.EC",
+      "nguon": {
+        "de": "Đề khảo sát lần 2, TH&THCS Đông Ngạc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "2) Cho tam giác ABC nhọn có AB < AC, các đường cao BD và CE cắt nhau tại H. a) Chứng minh bốn điểm A, E, H, D cùng thuộc một đường tròn. b) Chứng minh AE.EB = EH.EC. c) Tia phân giác của góc EHB cắt AB tại P, tia phân giác của góc DHC cắt AC tại Q. Qua điểm P kẻ một đường thẳng song song với đường thẳng EH cắt đường thẳng BH tại M, qua điểm Q kẻ một đường thẳng song song với đường thẳng HD cắt đường thẳng CH tại N. Hai đường thẳng PM và QN cắt nhau tại K. Gọi I là trung điểm của BC. Chứng minh MN // BC và ba điểm H, K, I thẳng hàng.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình, ý a, ý b của đề Đông Ngạc lần 2 (đề Ngọc Hà cùng hình hai đường cao BD, CE). Thêm AE = 6, EB = 4, CE = 10 để tính EH (hệ thức tích từ cặp tam giác AEH, CEB), góc ABC, bán kính đường tròn qua A, E, H, D. Số liệu chọn để góc ABC ra cùng 68° dù em tính bằng tan, sin hay cos với tỉ số làm tròn ≥ 2 chữ số. Bỏ ý c.",
+      "de_bai": "Cho tam giác ABC nhọn có AB < AC, các đường cao BD và CE cắt nhau tại H. Biết AE = 6 cm, EB = 4 cm, CE = 10 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh bốn điểm A, E, H, D cùng thuộc một đường tròn. b) Chứng minh AE · EB = EH · EC.",
+      "hinh": {
+        "mo_ta": "Tam giác nhọn ABC (AB < AC), hai đường cao BD, CE cắt nhau tại H.",
+        "diem": {
+          "A": [0.0, 0.0],
+          "B": [10.0, 0.0],
+          "C": [6.0, 10.0],
+          "D": [2.6471, 4.4118],
+          "E": [6.0, 0.0],
+          "H": [6.0, 2.4]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["B", "D"],
+          ["C", "E"]
+        ],
+        "vuong": [
+          {
+            "dinh": "D",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "E",
+            "tu": "C",
+            "den": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài EH.",
+          "kieu": "ans",
+          "dap_an": "2,4",
+          "chap_nhan": ["12/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AEH đồng dạng tam giác CEB (g.g) nên AE · EB = EH · EC (ý b).",
+            "EH = 6 · 4 : 10 = 2,4 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "20/3",
+              "ma": "DD_DAO",
+              "lo_hong": "Ghép sai cặp cạnh: EH = EC · EB : AE (≈ 6,67)"
+            },
+            {
+              "dap_an": "5",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng H là trung điểm CE vì nhìn hình"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "dong-dang-he-thuc-tich"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính số đo góc ABC (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "68",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["Tam giác BEC vuông tại E: tan ABC = CE/EB = 10/4 = 2,5.", "Góc ABC ≈ 68,2° ≈ 68°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "22",
+              "ma": "DOI_KE",
+              "lo_hong": "Đảo cạnh đối/kề: tan B = EB/CE"
+            },
+            {
+              "dap_an": "59",
+              "ma": "SAI_TAM_GIAC",
+              "lo_hong": "Lấy AE thay EB: tan = CE/AE = 10/6 (góc BAC, sai tam giác)"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính bán kính của đường tròn đi qua bốn điểm A, E, H, D (làm tròn kết quả đến hàng phần trăm).",
+          "kieu": "round",
+          "dap_an": "3,23",
+          "chap_nhan": ["√41,76/2"],
+          "lam_tron": "đến hàng phần trăm",
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AEH, ADH vuông có chung cạnh huyền AH nên đường tròn có tâm là trung điểm AH, bán kính AH/2.",
+            "AH = √(AE² + EH²) = √(36 + 5,76) = √41,76 ≈ 6,46 cm; bán kính ≈ 3,23 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "6,46",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính AH làm bán kính"
+            },
+            {
+              "dap_an": "3",
+              "ma": "TAM_SAI",
+              "lo_hong": "Lấy tâm là trung điểm AE (bán kính AE/2)"
+            },
+            {
+              "dap_an": "4,48",
+              "ma": "DAY_CHUYEN",
+              "lo_hong": "Dùng EH = 20/3 sai từ ý 1: AH ≈ 8,97, bán kính ≈ 4,48 (lỗi ở ý 1, không phải ở D2)"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ý 3 ghi rõ làm tròn đến hàng phần trăm; làm tròn AH ≈ 6,46 ở bước giữa vẫn ra 3,23.",
+        "H2: EH ≠ CE/2; góc B không đặc biệt và ra cùng 68° theo mọi cách làm tròn trung gian hợp lý.",
+        "H3: ý 3 phụ thuộc ý 1 (cần EH); đã thêm mã DAY_CHUYEN để tách: sai ý 3 đúng bằng giá trị suy từ EH sai thì quy lỗi về ý 1.",
+        "H6: hệ thức AE·EB = EH·EC (cặp AEH–CEB), khác cặp AFC–AEB của CAU4-01, CAU4-02."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 2,4 (toạ độ 2.4000); ý 2: 68 (toạ độ 68.1986); ý 3: 3,23 (toạ độ 3.2311)."
+    },
+    {
+      "id": "CAU4-05",
+      "vi_tri": "BAI:CAU4",
+      "dang": "vuong-duong-cao-trung-diem-AC-hinh-chieu-tren-BM",
+      "nguon": {
+        "de": "Đề giữa học kì I, TH&THCS Đông Ngạc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH (H ∈ BC). a) Biết AB = 12 cm, AC = 16 cm. Hãy tính độ dài các đoạn thẳng BC, AH và số đo góc ACB (số đo góc làm tròn đến độ). b) Gọi M là trung điểm của AC, gọi E là chân đường vuông góc kẻ từ điểm A đến đường thẳng BM. Chứng minh AB² = BE.BM và góc BMH = góc ECB. c) Đường thẳng đi qua M và vuông góc với đường thẳng BC, cắt tia AE tại K. Tính số đo góc MHK.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ hình và cách hỏi ý a (tính AH, góc ACB) của đề Đông Ngạc GK1, đổi AB = 12, AC = 16 (bộ 3-4-5, đáp số đẹp dễ đoán) thành AB = 7, AC = 24 (góc C ra cùng 16° theo mọi cách làm tròn trung gian). Bỏ BC. Thêm ý tính BE dựa vào AB² = BE · BM (ý b đề gốc).",
+      "de_bai": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH (H ∈ BC). Biết AB = 7 cm, AC = 24 cm. Gọi M là trung điểm của AC, E là chân đường vuông góc kẻ từ A đến đường thẳng BM.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> Chứng minh AB² = BE · BM và góc BMH bằng góc ECB.",
+      "hinh": {
+        "mo_ta": "Tam giác ABC vuông tại A, đường cao AH; M trung điểm AC; E chân đường vuông góc từ A xuống BM.",
+        "diem": {
+          "A": [0.0, 0.0],
+          "B": [0.0, 7.0],
+          "C": [24.0, 0.0],
+          "H": [1.8816, 6.4512],
+          "M": [12.0, 0.0],
+          "E": [3.0466, 5.2228]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "H"],
+          ["B", "M"],
+          ["A", "E"]
+        ],
+        "vuong": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          },
+          {
+            "dinh": "E",
+            "tu": "A",
+            "den": "M"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài AH.",
+          "kieu": "ans",
+          "dap_an": "6,72",
+          "chap_nhan": ["168/25"],
+          "don_vi": "cm",
+          "loi_giai": ["BC = √(7² + 24²) = 25 cm.", "AH · BC = AB · AC nên AH = 7 · 24 : 25 = 6,72 cm."],
+          "dap_an_sai": [
+            {
+              "dap_an": "12,5",
+              "ma": "TRUNG_TUYEN",
+              "lo_hong": "Nhầm đường cao AH với trung tuyến (AH = BC/2)"
+            },
+            {
+              "dap_an": "1,96",
+              "ma": "HT_NHAM",
+              "lo_hong": "Nhầm hệ thức: tính hình chiếu BH = AB²/BC thay vì đường cao"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính số đo góc ACB (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "16",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["tan ACB = AB/AC = 7/24.", "Góc ACB ≈ 16,26° ≈ 16°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "74",
+              "ma": "DOI_KE",
+              "lo_hong": "Đảo cạnh đối/kề: tan C = AC/AB (ra góc B)"
+            },
+            {
+              "dap_an": "17",
+              "ma": "TI_SO",
+              "lo_hong": "Dùng sin C = AB/AC: lấy cạnh góc vuông AC làm cạnh huyền"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính độ dài BE (làm tròn kết quả đến hàng phần trăm).",
+          "kieu": "round",
+          "dap_an": "3,53",
+          "chap_nhan": ["49/√193", "49√193/193"],
+          "lam_tron": "đến hàng phần trăm",
+          "don_vi": "cm",
+          "loi_giai": [
+            "AM = AC/2 = 12 cm; tam giác ABM vuông tại A: BM = √(49 + 144) = √193 ≈ 13,89 cm.",
+            "AE là đường cao của tam giác vuông ABM: AB² = BE · BM, BE = 49/√193 ≈ 3,53 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "10,37",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Tính nhầm ME = AM²/BM (hình chiếu của AM) thay vì BE"
+            },
+            {
+              "dap_an": "4,08",
+              "ma": "HT_NHAM",
+              "lo_hong": "Nhầm cạnh huyền: BE = AB²/AM"
+            },
+            {
+              "dap_an": "6,95",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng E là trung điểm BM vì nhìn hình"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        }
+      ],
+      "kieu_hong": [
+        "H1: AH ra số hữu hạn 6,72 (không cần làm tròn); ý 3 ghi rõ làm tròn đến hàng phần trăm, làm tròn BM ≈ 13,89 ở bước giữa vẫn ra 3,53.",
+        "H2: đổi khỏi bộ 3-4-5; đáp án sai BH, ME, BM/2 chặn kiểu nhớ mang máng hệ thức hoặc đoán theo hình.",
+        "H3: ý 1 hệ thức lượng (đường cao), ý 2 tỉ số lượng giác, ý 3 hệ thức b² = ab' trong tam giác ABM; độc lập nhau.",
+        "H6: tam giác vuông có thêm M trung điểm AC và E trên BM, khác CAU4-06 (hình chiếu của H), CAU4-07 (K trên BE với E trung điểm)."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 6,72 (toạ độ 6.7200); ý 2: 16 (toạ độ 16.2602); ý 3: 3,53 (toạ độ 3.5271)."
+    },
+    {
+      "id": "CAU4-06",
+      "vi_tri": "BAI:CAU4",
+      "dang": "vuong-duong-cao-hinh-chieu-cua-H-hcn",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, THCS Yên Nghĩa (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+        "nguyen_van": "2) Cho tam giác ABC vuông tại A, đường cao AH. Gọi D, E lần lượt là chân đường vuông góc hạ từ điểm H trên AB, AC. a) Chứng minh 4 điểm A, D, H, E cùng thuộc một đường tròn b) Chứng minh: DB.DA = DH² và DB.DA + CE.EA = AH². c) Trên cạnh AC lấy điểm M bất kì. Từ C kẻ đường thẳng vuông góc với BM tại K cắt tia BA tại điểm G. Chứng minh GK = GM.sin GAK.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình, ý a, ý b của đề Yên Nghĩa. Thêm BH = 9, AH = 12 (cho đường cao và một hình chiếu, không cho cạnh) để đo h² = b'c', đường cao trong tam giác AHB, và diện tích hình chữ nhật ADHE (không hỏi DE vì DE = AH đã cho sẵn, đoán được). Bỏ ý c.",
+      "de_bai": "Cho tam giác ABC vuông tại A, đường cao AH. Gọi D, E lần lượt là chân đường vuông góc hạ từ điểm H xuống AB, AC. Biết BH = 9 cm, AH = 12 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh 4 điểm A, D, H, E cùng thuộc một đường tròn. b) Chứng minh DB · DA = DH² và DB · DA + CE · EA = AH².",
+      "hinh": {
+        "mo_ta": "Tam giác ABC vuông tại A, đường cao AH; D, E là chân đường vuông góc từ H xuống AB, AC.",
+        "diem": {
+          "A": [0.0, 0.0],
+          "B": [0.0, 15.0],
+          "C": [20.0, 0.0],
+          "H": [7.2, 9.6],
+          "D": [0.0, 9.6],
+          "E": [7.2, 0.0]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "H"],
+          ["H", "D"],
+          ["H", "E"]
+        ],
+        "vuong": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          },
+          {
+            "dinh": "D",
+            "tu": "H",
+            "den": "A"
+          },
+          {
+            "dinh": "E",
+            "tu": "H",
+            "den": "A"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài HC.",
+          "kieu": "ans",
+          "dap_an": "16",
+          "don_vi": "cm",
+          "loi_giai": ["Tam giác ABC vuông tại A, đường cao AH: AH² = BH · HC.", "HC = 144 : 9 = 16 cm."],
+          "dap_an_sai": [
+            {
+              "dap_an": "3√7",
+              "ma": "PY_SAI",
+              "lo_hong": "Coi tam giác AHC có cạnh huyền AH: HC² = AH² − BH² (≈ 7,94)"
+            },
+            {
+              "dap_an": "6,75",
+              "ma": "HT_NHAM",
+              "lo_hong": "Nhầm hệ thức: HC = BH²/AH"
+            },
+            {
+              "dap_an": "15",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Tính AB = √(9² + 12²) thay vì HC"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài DH.",
+          "kieu": "ans",
+          "dap_an": "7,2",
+          "chap_nhan": ["36/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AHB vuông tại H: AB = √(9² + 12²) = 15 cm.",
+            "HD là đường cao của tam giác vuông AHB: HD · AB = AH · HB, HD = 12 · 9 : 15 = 7,2 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "6",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng DH = AH/2 (nhầm với bán kính / nhìn hình)"
+            },
+            {
+              "dap_an": "5,4",
+              "ma": "HT_NHAM",
+              "lo_hong": "Tính hình chiếu DB = BH²/AB thay vì đường cao HD"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính diện tích tứ giác ADHE.",
+          "kieu": "ans",
+          "dap_an": "69,12",
+          "don_vi": "cm²",
+          "loi_giai": [
+            "Tứ giác ADHE có ba góc vuông tại A, D, E nên là hình chữ nhật: HE = AD.",
+            "Tam giác AHB vuông tại H, đường cao HD: AD = AH² : AB = 144 : 15 = 9,6 cm (hoặc HE · AC = AH · HC với AC = 20 cm).",
+            "Diện tích ADHE = DH · HE = 7,2 · 9,6 = 69,12 cm²."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "34,56",
+              "ma": "CONG_THUC_S",
+              "lo_hong": "Tính như tam giác: ½ · DH · HE"
+            },
+            {
+              "dap_an": "86,4",
+              "ma": "CANH_SAI",
+              "lo_hong": "Lấy đường chéo AH làm cạnh: AH · DH"
+            },
+            {
+              "dap_an": "51,84",
+              "ma": "DAY_CHUYEN",
+              "lo_hong": "Dùng DH = 5,4 sai từ ý 2 (5,4 · 9,6) (lỗi ở ý 2)"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "hinh-chu-nhat"
+        }
+      ],
+      "kieu_hong": [
+        "H1: mọi đáp số là số hữu hạn; đơn vị cm, cm².",
+        "H2: không cho AB, AC nên phải dùng h² = b'c' trước; không hỏi DE (= AH đã cho) mà hỏi diện tích ADHE, phải nhận ra hình chữ nhật và tính được cạnh thứ hai.",
+        "H3: ý 3 dùng DH của ý 2; thêm mã DAY_CHUYEN để tách lỗi.",
+        "H6: cho đường cao + hình chiếu (khác các câu cho hai cạnh góc vuông)."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 16 (toạ độ 16.0000); ý 2: 7,2 (toạ độ 7.2000); ý 3: 69,12 (toạ độ 69.1200)."
+    },
+    {
+      "id": "CAU4-07",
+      "vi_tri": "BAI:CAU4",
+      "dang": "vuong-duong-cao-K-hinh-chieu-A-tren-BE",
+      "nguon": {
+        "de": "Đề kiểm tra khảo sát tháng 11, THCS Quảng Tân (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+        "nguyen_van": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH (H ∈ BC). Gọi E là trung điểm của đoạn thẳng AC và K là hình chiếu của A trên đường thẳng BE. a) Chứng minh bốn điểm A, B, H và K cùng thuộc một đường tròn. Xác định tâm và bán kính của đường tròn đó. b) Chứng minh BK·BE = BH·BC và ΔKEC đồng dạng với ΔCEB. c) Giả sử tia CK là tia phân giác của góc ACB. Chứng minh: AB²/AE² = CB/CE và 2cos ABC = tan ABC.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình, ý a, ý b của đề Quảng Tân. Thêm AB = 6, AC = 8 để tính bán kính đường tròn qua A, B, H, K (tâm trung điểm AB), BK (từ AB² = BK · BE) và góc ACB (ra cùng 37° theo mọi cách làm tròn trung gian). Bỏ ý c.",
+      "de_bai": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH (H ∈ BC). Gọi E là trung điểm của đoạn thẳng AC và K là hình chiếu của A trên đường thẳng BE. Biết AB = 6 cm, AC = 8 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh bốn điểm A, B, H và K cùng thuộc một đường tròn. Xác định tâm và bán kính của đường tròn đó. b) Chứng minh BK · BE = BH · BC và tam giác KEC đồng dạng với tam giác CEB.",
+      "hinh": {
+        "mo_ta": "Tam giác ABC vuông tại A, đường cao AH; E trung điểm AC; K hình chiếu của A trên BE. Không vẽ đường tròn qua A, B, H, K.",
+        "diem": {
+          "A": [0.0, 0.0],
+          "B": [0.0, 6.0],
+          "C": [8.0, 0.0],
+          "H": [2.88, 3.84],
+          "E": [4.0, 0.0],
+          "K": [2.7692, 1.8462]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "H"],
+          ["B", "E"],
+          ["A", "K"]
+        ],
+        "vuong": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          },
+          {
+            "dinh": "K",
+            "tu": "A",
+            "den": "E"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính bán kính của đường tròn đi qua bốn điểm A, B, H, K.",
+          "kieu": "ans",
+          "dap_an": "3",
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AHB vuông tại H, tam giác AKB vuông tại K có chung cạnh huyền AB.",
+            "Đường tròn có tâm là trung điểm AB, bán kính AB/2 = 3 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "6",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính AB làm bán kính"
+            },
+            {
+              "dap_an": "√13",
+              "ma": "TAM_SAI",
+              "lo_hong": "Lấy tâm là trung điểm BE (bán kính BE/2 ≈ 3,61)"
+            },
+            {
+              "dap_an": "5",
+              "ma": "TAM_SAI_BC",
+              "lo_hong": "Lấy tâm là trung điểm BC (bán kính BC/2)"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài BK (làm tròn kết quả đến hàng phần trăm).",
+          "kieu": "round",
+          "dap_an": "4,99",
+          "chap_nhan": ["18√13/13", "36/√52"],
+          "lam_tron": "đến hàng phần trăm",
+          "don_vi": "cm",
+          "loi_giai": [
+            "AE = AC/2 = 4 cm; tam giác ABE vuông tại A: BE = √(6² + 4²) = √52 ≈ 7,21 cm.",
+            "AK là đường cao của tam giác vuông ABE: AB² = BK · BE, BK = 36/√52 ≈ 4,99 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3,33",
+              "ma": "HT_NHAM",
+              "lo_hong": "Tính đường cao AK = AB · AE/BE thay vì hình chiếu BK"
+            },
+            {
+              "dap_an": "2,22",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Tính KE = AE²/BE (hình chiếu của AE) thay vì BK"
+            },
+            {
+              "dap_an": "3,6",
+              "ma": "QUEN_TRUNG_DIEM",
+              "lo_hong": "Dùng AC thay AE (quên E là trung điểm): BE = 10, BK = 3,6"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính số đo góc ACB (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "37",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["tan ACB = AB/AC = 6/8 = 0,75.", "Góc ACB ≈ 36,87° ≈ 37°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "53",
+              "ma": "DOI_KE",
+              "lo_hong": "Đảo cạnh đối/kề (ra góc ABC)"
+            },
+            {
+              "dap_an": "49",
+              "ma": "TI_SO",
+              "lo_hong": "Dùng sin C = AB/AC: lấy cạnh góc vuông làm cạnh huyền"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        }
+      ],
+      "kieu_hong": [
+        "H1: hỏi bán kính (số) thay vì \"xác định tâm\"; BK ghi rõ làm tròn đến hàng phần trăm, làm tròn BE ≈ 7,21 ở bước giữa vẫn ra 4,99.",
+        "H2: ba đáp án sai AK, KE, BE/2 cùng nằm trên hình, chặn đoán theo hình.",
+        "H3: ba ý độc lập.",
+        "H6: điểm K trên BE, tâm đường tròn là trung điểm AB; khác CAU4-05 (E trên BM, không hỏi đường tròn)."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 3 (toạ độ 3.0000); ý 2: 4,99 (toạ độ 4.9923); ý 3: 37 (toạ độ 36.8699)."
+    },
+    {
+      "id": "CAU4-08",
+      "vi_tri": "BAI:CAU4",
+      "dang": "nhon-duong-cao-AH-hinh-chieu-M-N",
+      "nguon": {
+        "de": "Đề khảo sát lần 2 tháng 11, THCS Trần Phú B (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+        "nguyen_van": "2) Cho ΔABC nhọn (AB < AC), đường cao AH. Gọi M, N lần lượt là chân các đường vuông góc kẻ từ H xuống AB, AC. a) Cho AH = 8cm, HC = 6cm. Tính độ dài AC và góc HCA (kết quả góc làm tròn đến độ). b) Chứng minh rằng 4 điểm A, M, H, N cùng thuộc một đường tròn, xác định tâm và bán kính. c) Chứng minh: ΔAMN ∽ ΔACB.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên số liệu AH = 8, HC = 6 và câu hỏi góc HCA của đề Trần Phú B (đề thật có ý tính, làm tròn đến độ). Bỏ hỏi AC (chỉ là Pythagore 6-8-10, đáp số dễ đoán). Thêm ý tính AN (AH² = AN · AC) và bán kính đường tròn qua A, M, H, N (ý b đề gốc).",
+      "de_bai": "Cho tam giác ABC nhọn (AB < AC), đường cao AH. Gọi M, N lần lượt là chân các đường vuông góc kẻ từ H xuống AB, AC. Cho AH = 8 cm, HC = 6 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh rằng 4 điểm A, M, H, N cùng thuộc một đường tròn, xác định tâm và bán kính. b) Chứng minh tam giác AMN đồng dạng tam giác ACB.",
+      "hinh": {
+        "mo_ta": "Tam giác nhọn ABC (AB < AC), đường cao AH; M, N chân đường vuông góc từ H xuống AB, AC. Không vẽ đường tròn qua A, M, H, N.",
+        "diem": {
+          "A": [0.0, 8.0],
+          "B": [-4.0, 0.0],
+          "C": [6.0, 0.0],
+          "H": [0.0, 0.0],
+          "M": [-3.2, 1.6],
+          "N": [3.84, 2.88]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "H"],
+          ["H", "M"],
+          ["H", "N"]
+        ],
+        "vuong": [
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          },
+          {
+            "dinh": "M",
+            "tu": "H",
+            "den": "A"
+          },
+          {
+            "dinh": "N",
+            "tu": "H",
+            "den": "A"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính số đo góc HCA (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "53",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["Tam giác AHC vuông tại H: tan HCA = AH/HC = 8/6.", "Góc HCA ≈ 53,13° ≈ 53°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "37",
+              "ma": "DOI_KE",
+              "lo_hong": "Đảo cạnh đối/kề: tan C = HC/AH"
+            },
+            {
+              "dap_an": "41",
+              "ma": "TI_SO",
+              "lo_hong": "Dùng cos C = HC/AH: coi AH là cạnh huyền"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài AN.",
+          "kieu": "ans",
+          "dap_an": "6,4",
+          "chap_nhan": ["32/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AHC vuông tại H: AC = √(8² + 6²) = 10 cm.",
+            "HN là đường cao của tam giác vuông AHC: AH² = AN · AC, AN = 64 : 10 = 6,4 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "4,8",
+              "ma": "HT_NHAM",
+              "lo_hong": "Tính đường cao HN = AH · HC/AC thay vì hình chiếu AN"
+            },
+            {
+              "dap_an": "3,6",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Tính CN = HC²/AC (hình chiếu của HC)"
+            },
+            {
+              "dap_an": "5",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng N là trung điểm AC vì nhìn hình"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính bán kính của đường tròn đi qua bốn điểm A, M, H, N.",
+          "kieu": "ans",
+          "dap_an": "4",
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác AMH, ANH vuông có chung cạnh huyền AH nên đường tròn có tâm là trung điểm AH.",
+            "Bán kính = AH/2 = 4 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "8",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính AH làm bán kính"
+            },
+            {
+              "dap_an": "5",
+              "ma": "TAM_SAI",
+              "lo_hong": "Lấy tâm là trung điểm AC (bán kính AC/2)"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        }
+      ],
+      "kieu_hong": [
+        "H1: giữ nguyên câu đề thật, làm tròn đến độ như đề.",
+        "H2: góc 53° và cạnh 6-8-10 khá quen, bù lại ý 2 có ba đáp án sai đều là đoạn có trên hình (HN, CN, AC/2).",
+        "H3: ba ý độc lập (ý 2 cần AC nhưng tự tính được).",
+        "H6: tam giác nhọn (không vuông) với đường cao và hai hình chiếu, khác CAU4-06 (tam giác vuông, D, E là hình chiếu của H)."
+      ],
+      "phut": 4,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 53 (toạ độ 53.1301); ý 2: 6,4 (toạ độ 6.4000); ý 3: 4 (toạ độ 4.0000)."
+    },
+    {
+      "id": "CAU4-09",
+      "vi_tri": "BAI:CAU4",
+      "dang": "hai-tiep-tuyen-OA-BC-chu-vi-APQ",
+      "nguon": {
+        "de": "Đề tham khảo số 1 kiểm tra cuối kì I theo cấu trúc Sở GD&ĐT Hà Nội (mathvn.com)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV",
+        "url": "https://www.mathvn.com/2026/12/e-tham-khao-kiem-tra-cuoi-ki-1-mon-toan.html",
+        "nguyen_van": "Cho đường tròn (O; R) và điểm A nằm ngoài đường tròn sao cho OA = 2R. Kẻ hai tiếp tuyến AB, AC của (O) (B, C là các tiếp điểm). Gọi H là giao điểm của OA và BC. 1) Vẽ hình và chứng minh bốn điểm A, B, O, C cùng thuộc một đường tròn. 2) Chứng minh OA ⊥ BC tại H. Tính số đo góc BAC và độ dài đoạn thẳng BC theo R. 3) Gọi M là điểm di động trên cung nhỏ BC của (O) (M khác B, C). Tiếp tuyến tại M của (O) cắt AB, AC lần lượt tại P và Q. Chứng minh chu vi tam giác APQ không đổi khi M di động trên cung nhỏ BC.",
+        "do_tin_cay": "dung-lai"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ hình và cả ba ý của đề tham khảo số 1 (mathvn). Đổi \"OA = 2R\" (góc 60°, BC = R√3: đáp số quen, dễ đoán) thành R = 9, OA = 15; số liệu chọn để mọi cách làm tròn trung gian (sin/cos/tan của góc BAO với 2–4 chữ số, hoặc làm tròn góc BAO đến độ rồi nhân đôi: 37° · 2 = 74°) đều ra cùng góc BAC. Đã thử 8-15-17 nhưng cos BAO ≈ 0,88 cho 57° ≠ 56°. Ý \"chu vi APQ không đổi\" chuyển thành ý tính chu vi.",
+      "de_bai": "Cho đường tròn (O; R) và điểm A nằm ngoài đường tròn. Kẻ hai tiếp tuyến AB, AC của (O) (B, C là các tiếp điểm). Gọi H là giao điểm của OA và BC. Lấy điểm M trên cung nhỏ BC của (O) (M khác B, C); tiếp tuyến tại M của (O) cắt AB, AC lần lượt tại P và Q. Biết R = 9 cm, OA = 15 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> 1) Chứng minh bốn điểm A, B, O, C cùng thuộc một đường tròn. 2) Chứng minh OA ⊥ BC tại H. 3) Chứng minh chu vi tam giác APQ không đổi khi M di động trên cung nhỏ BC.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O; 9), A ngoài đường tròn, OA = 15; hai tiếp tuyến AB, AC; H giao của OA và BC; tiếp tuyến tại M (trên cung nhỏ BC) cắt AB, AC tại P, Q. Không đánh dấu góc vuông ở tiếp điểm (đề không cho sẵn).",
+        "diem": {
+          "O": [0.0, 0.0],
+          "A": [15.0, 0.0],
+          "B": [5.4, 7.2],
+          "C": [5.4, -7.2],
+          "H": [5.4, 0.0],
+          "M": [8.6933, 2.3294],
+          "P": [7.8883, 5.3338],
+          "Q": [10.2684, -3.5487]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "C"],
+          ["O", "A"],
+          ["B", "C"],
+          ["O", "B"],
+          ["O", "C"],
+          ["P", "Q"]
+        ],
+        "vuong": [],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 9
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài BC.",
+          "kieu": "ans",
+          "dap_an": "14,4",
+          "chap_nhan": ["72/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "AB ⊥ OB (tiếp tuyến): AB = √(15² − 9²) = 12 cm.",
+            "BH là đường cao của tam giác ABO vuông tại B: BH · OA = AB · OB, BH = 12 · 9 : 15 = 7,2 cm.",
+            "OA là trung trực của BC nên H là trung điểm BC: BC = 2BH = 14,4 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "7,2",
+              "ma": "QUEN_NHAN2",
+              "lo_hong": "Tính BH rồi dừng, quên BC = 2BH"
+            },
+            {
+              "dap_an": "18",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Coi dây BC là đường kính (BC = 2R) vì nhìn hình"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính số đo góc BAC (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "74",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": [
+            "Tam giác ABO vuông tại B: sin BAO = OB/OA = 9/15 = 0,6, góc BAO ≈ 36,87°.",
+            "AO là tia phân giác của góc BAC (tính chất hai tiếp tuyến cắt nhau): góc BAC = 2 · BAO ≈ 73,74° ≈ 74°."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "37",
+              "ma": "QUEN_NHAN2",
+              "lo_hong": "Chỉ tính góc BAO, quên AO là phân giác (phải nhân 2)"
+            },
+            {
+              "dap_an": "106",
+              "ma": "GOC_SAI",
+              "lo_hong": "Tính góc BOC (≈ 106,26°) thay vì góc BAC"
+            }
+          ],
+          "manh": "D3",
+          "manh_chi_tiet": "tinh-chat-tiep-tuyen"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính chu vi tam giác APQ.",
+          "kieu": "ans",
+          "dap_an": "24",
+          "don_vi": "cm",
+          "loi_giai": [
+            "PM = PB, QM = QC (tính chất hai tiếp tuyến cắt nhau).",
+            "Chu vi APQ = AP + PM + MQ + QA = (AP + PB) + (AQ + QC) = AB + AC = 2AB.",
+            "AB = 12 cm nên chu vi = 24 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "12",
+              "ma": "TT_THIEU",
+              "lo_hong": "Chỉ lấy AB, quên AC = AB (chu vi = AB + AC)"
+            },
+            {
+              "dap_an": "38,4",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Coi PQ = BC: chu vi = AB + AC + BC"
+            },
+            {
+              "dap_an": "6√34",
+              "ma": "PY_CONG",
+              "lo_hong": "Tính AB = √(15² + 9²) (cộng thay vì trừ): chu vi = 2√306 ≈ 34,99"
+            }
+          ],
+          "manh": "D3",
+          "manh_chi_tiet": "tinh-chat-tiep-tuyen"
+        }
+      ],
+      "kieu_hong": [
+        "H1: OA, R cho bằng số; BC = 14,4 là số hữu hạn; góc BAO làm tròn 37° rồi nhân 2 vẫn ra 74°, mọi tỉ số làm tròn ≥ 2 chữ số cũng ra 74°.",
+        "H2: bỏ OA = 2R (60° quá quen); chu vi 24 chỉ ra được nếu dùng PM = PB, QM = QC.",
+        "H3: ý 2 đo riêng tính chất phân giác của hai tiếp tuyến; ý 3 đo tính chất đoạn tiếp tuyến bằng nhau; ý 1 đo hệ thức lượng + H trung điểm BC.",
+        "H6: duy nhất câu có tiếp tuyến thứ ba cắt hai tiếp tuyến (P, Q)."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 14,4 (toạ độ 14.4000); ý 2: 74 (toạ độ 73.7398); ý 3: 24 (toạ độ 24.0000)."
+    },
+    {
+      "id": "CAU4-10",
+      "vi_tri": "BAI:CAU4",
+      "dang": "hai-tiep-tuyen-duong-kinh-CD-cat-tuyen-DA",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, THCS Nguyễn Trường Tộ (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+        "nguyen_van": "Bài IV (3,5 điểm). Cho đường tròn (O, R) và hai điểm B, C nằm trên đường tròn. Gọi d là đường thẳng qua B và vuông góc với OB, gọi d' là đường thẳng qua C và vuông góc với OC. Hai đường thẳng d và d' cắt nhau tại A. 1) Chứng minh 4 điểm O, B, A, C cùng thuộc một đường tròn. 2) Chứng minh OA là trung trực của BC và OA là phân giác của góc BOC. 3) Gọi giao điểm của đường thẳng OA và đường thẳng BC là điểm E. Vẽ đường kính CD của đường tròn (O). Đường thẳng DA cắt đường tròn (O) tại điểm thứ hai là M (M ≠ D) và cắt đoạn thẳng BC tại điểm K. Chứng minh ΔCMD vuông và AM·AD = AE·AO. 4) Tia CM cắt đoạn thẳng AO tại điểm H. Chứng minh các đường thẳng DH, MO, CK đồng quy.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình và ý 1, 2, 3 của đề Nguyễn Trường Tộ. Thêm R = 3, OA = 5 để tính AE, AD (bẫy quên CD = 2R) và AM (từ AM · AD = AE · AO). Bỏ ý 4 và điểm K, H.",
+      "de_bai": "Cho đường tròn (O; R) và hai điểm B, C nằm trên đường tròn. Gọi d là đường thẳng qua B và vuông góc với OB, d' là đường thẳng qua C và vuông góc với OC. Hai đường thẳng d và d' cắt nhau tại A. Gọi E là giao điểm của OA và BC. Vẽ đường kính CD của đường tròn (O). Đường thẳng DA cắt đường tròn (O) tại điểm thứ hai là M (M ≠ D). Biết R = 3 cm, OA = 5 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> 1) Chứng minh 4 điểm O, B, A, C cùng thuộc một đường tròn. 2) Chứng minh OA là trung trực của BC. 3) Chứng minh AM · AD = AE · AO.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O; 3); B, C trên đường tròn; d ⊥ OB tại B, d' ⊥ OC tại C cắt nhau tại A (OA = 5); E giao của OA và BC; đường kính CD; DA cắt (O) tại M. Đã bỏ điểm K (không dùng).",
+        "diem": {
+          "O": [0.0, 0.0],
+          "A": [5.0, 0.0],
+          "B": [1.8, 2.4],
+          "C": [1.8, -2.4],
+          "D": [-1.8, 2.4],
+          "E": [1.8, 0.0],
+          "M": [2.9077, 0.7385]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "C"],
+          ["O", "A"],
+          ["B", "C"],
+          ["C", "D"],
+          ["D", "A"],
+          ["O", "B"]
+        ],
+        "vuong": [
+          {
+            "dinh": "B",
+            "tu": "O",
+            "den": "A"
+          },
+          {
+            "dinh": "C",
+            "tu": "O",
+            "den": "A"
+          }
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 3
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài AE.",
+          "kieu": "ans",
+          "dap_an": "3,2",
+          "chap_nhan": ["16/5"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "AB ⊥ OB: AB = √(5² − 3²) = 4 cm.",
+            "OA ⊥ BC tại E nên BE là đường cao của tam giác ABO vuông tại B: AB² = AE · AO, AE = 16 : 5 = 3,2 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1,8",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Tính OE = OB²/OA (hình chiếu của OB) thay vì AE"
+            },
+            {
+              "dap_an": "2,5",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng E là trung điểm OA vì nhìn hình"
+            },
+            {
+              "dap_an": "2,4",
+              "ma": "HT_NHAM",
+              "lo_hong": "Tính đường cao BE thay vì hình chiếu AE"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "he-thuc-luong"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài AD (làm tròn kết quả đến hàng phần trăm).",
+          "kieu": "round",
+          "dap_an": "7,21",
+          "chap_nhan": ["2√13", "√52"],
+          "lam_tron": "đến hàng phần trăm",
+          "don_vi": "cm",
+          "loi_giai": [
+            "AC ⊥ OC và O thuộc CD nên AC ⊥ CD: tam giác ACD vuông tại C.",
+            "AC = AB = 4 cm (tính chất hai tiếp tuyến cắt nhau); CD = 2R = 6 cm.",
+            "AD = √(4² + 6²) = √52 ≈ 7,21 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5",
+              "ma": "QUEN_2R",
+              "lo_hong": "Lấy CD = R = 3 cm, quên đường kính bằng 2R"
+            },
+            {
+              "dap_an": "10",
+              "ma": "PY_CONG",
+              "lo_hong": "Cộng thẳng AC + CD, không dùng Pythagore"
+            }
+          ],
+          "manh": "D1",
+          "manh_chi_tiet": "duong-kinh-2R"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính độ dài AM (làm tròn kết quả đến hàng phần trăm).",
+          "kieu": "round",
+          "dap_an": "2,22",
+          "chap_nhan": ["8√13/13", "16/√52"],
+          "lam_tron": "đến hàng phần trăm",
+          "don_vi": "cm",
+          "loi_giai": ["AM · AD = AE · AO = 3,2 · 5 = 16 (ý 3).", "AM = 16 : √52 ≈ 2,22 cm."],
+          "dap_an_sai": [
+            {
+              "dap_an": "3,61",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng M là trung điểm AD vì nhìn hình"
+            },
+            {
+              "dap_an": "4,62",
+              "ma": "DD_DAO",
+              "lo_hong": "Đảo tỉ lệ: AM = AE · AD : AO"
+            },
+            {
+              "dap_an": "3,2",
+              "ma": "DAY_CHUYEN",
+              "lo_hong": "Dùng AD = 5 sai từ ý 2 (quên 2R): AM = 16 : 5 (lỗi ở ý 2)"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "dong-dang-he-thuc-tich"
+        }
+      ],
+      "kieu_hong": [
+        "H1: AD, AM làm tròn ghi rõ; chấp nhận dạng căn đúng.",
+        "H2: OE, BE, OA/2 đều là đoạn trên hình làm đáp án sai.",
+        "H3: ý 3 phụ thuộc ý 2; thêm mã DAY_CHUYEN để tách lỗi.",
+        "H6: hai tiếp tuyến + đường kính CD + cát tuyến DA, bẫy quên đường kính = 2R; khác CAU4-09, CAU4-11."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 3,2 (toạ độ 3.2000); ý 2: 7,21 (toạ độ 7.2111); ý 3: 2,22 (toạ độ 2.2188)."
+    },
+    {
+      "id": "CAU4-11",
+      "vi_tri": "BAI:CAU4",
+      "dang": "duong-kinh-BC-tiep-tuyen-tai-B-va-A",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, TH&THCS Tây Hồ (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "4.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-ththcs-tay-ho-ha-noi.html",
+        "nguyen_van": "2. Cho (O) đường kính BC, lấy A thuộc đường tròn sao cho AB < AC (A khác B và C). Kẻ đường thẳng Bx vuông góc BC và Ay vuông góc AO. Đường thẳng Bx và Ay cắt nhau tại M. Gọi K là trung điểm MO. a) Chứng minh 4 điểm A, M, B, O cùng thuộc một đường tròn tâm K. b) Lấy điểm D nằm giữa A và C, từ D kẻ đường thẳng vuông góc với BC tại E, cắt đường thẳng AB tại F. Gọi I và N lần lượt là trung điểm của BE và DE. Chứng minh rằng: ΔDCE ∽ ΔBFE và góc CNE = góc FIE. c) Chứng minh 3 điểm M, N, C thẳng hàng.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình và ý a của đề Tây Hồ (MB, MA là hai tiếp tuyến của (O) vẽ từ M). Thêm BC = 10, AB = 6 để tính AC (A thuộc đường tròn đường kính BC), MB (tính chất hai tiếp tuyến, OM ⊥ AB), bán kính đường tròn tâm K. Bỏ ý b, c (điểm D, E, F, I, N).",
+      "de_bai": "Cho (O) đường kính BC, lấy A thuộc đường tròn sao cho AB < AC (A khác B và C). Kẻ đường thẳng Bx vuông góc BC và Ay vuông góc AO. Đường thẳng Bx và Ay cắt nhau tại M. Gọi K là trung điểm MO. Biết BC = 10 cm, AB = 6 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh 4 điểm A, M, B, O cùng thuộc một đường tròn tâm K.",
+      "hinh": {
+        "mo_ta": "(O) đường kính BC = 10; A trên đường tròn, AB = 6; Bx ⊥ BC, Ay ⊥ AO cắt nhau tại M; K trung điểm MO. Không vẽ đường tròn tâm K, không đánh dấu góc BAC vuông (em phải tự suy ra).",
+        "diem": {
+          "O": [0.0, 0.0],
+          "A": [-1.4, 4.8],
+          "B": [-5.0, 0.0],
+          "C": [5.0, 0.0],
+          "M": [-5.0, 3.75],
+          "K": [-2.5, 1.875]
+        },
+        "doan": [
+          ["B", "C"],
+          ["A", "B"],
+          ["A", "C"],
+          ["O", "A"],
+          ["M", "B"],
+          ["M", "A"],
+          ["M", "O"]
+        ],
+        "vuong": [
+          {
+            "dinh": "B",
+            "tu": "M",
+            "den": "C"
+          },
+          {
+            "dinh": "A",
+            "tu": "M",
+            "den": "O"
+          }
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "qua": "B"
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài AC.",
+          "kieu": "ans",
+          "dap_an": "8",
+          "don_vi": "cm",
+          "loi_giai": [
+            "OA = OB = OC = BC/2 nên tam giác ABC có trung tuyến AO bằng nửa cạnh BC, do đó vuông tại A.",
+            "AC = √(10² − 6²) = 8 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2√34",
+              "ma": "PY_CONG",
+              "lo_hong": "Coi BC là cạnh góc vuông: AC² = BC² + AB² (≈ 11,66)"
+            },
+            {
+              "dap_an": "4",
+              "ma": "TRU_DAI",
+              "lo_hong": "Trừ thẳng BC − AB"
+            }
+          ],
+          "manh": "H2",
+          "manh_chi_tiet": "tam-giac-noi-tiep-duong-kinh"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính độ dài MB.",
+          "kieu": "ans",
+          "dap_an": "3,75",
+          "chap_nhan": ["15/4"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "MB ⊥ OB tại B, MA ⊥ OA tại A nên MA, MB là hai tiếp tuyến của (O): MA = MB, OM là trung trực của AB. Gọi I là giao điểm của OM và AB: OM ⊥ AB tại I, IB = 3 cm.",
+            "Tam giác OIB vuông tại I: OI = √(5² − 3²) = 4 cm, tan BOM = IB/OI = 3/4.",
+            "Tam giác MBO vuông tại B: MB = OB · tan BOM = 5 · 3/4 = 3,75 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3",
+              "ma": "DOAN_SAI",
+              "lo_hong": "Nhầm MB với IB = AB/2"
+            },
+            {
+              "dap_an": "20/3",
+              "ma": "DOI_KE",
+              "lo_hong": "Đảo cạnh đối/kề: MB = OB · OI/IB (≈ 6,67)"
+            },
+            {
+              "dap_an": "6",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng tam giác MAB đều (MB = AB) vì nhìn hình"
+            }
+          ],
+          "manh": "D3",
+          "manh_chi_tiet": "tinh-chat-tiep-tuyen"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính bán kính của đường tròn tâm K.",
+          "kieu": "ans",
+          "dap_an": "3,125",
+          "chap_nhan": ["25/8"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác MBO vuông tại B: MO = √(5² + 3,75²) = 6,25 cm.",
+            "Bán kính đường tròn tâm K = MO/2 = 3,125 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "6,25",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính MO làm bán kính"
+            },
+            {
+              "dap_an": "5",
+              "ma": "DUONG_TRON_SAI",
+              "lo_hong": "Lấy bán kính của (O) thay vì đường tròn tâm K"
+            },
+            {
+              "dap_an": "25/6",
+              "ma": "DAY_CHUYEN",
+              "lo_hong": "Dùng MB = 20/3 sai từ ý 2: MO = 25/3, bán kính ≈ 4,17 (lỗi ở ý 2)"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        }
+      ],
+      "kieu_hong": [
+        "H1: không hỏi tâm; bán kính 3,125 gõ được, chấp nhận 25/8.",
+        "H2: MB không đoán được từ hình; phải biết MA, MB là hai tiếp tuyến và OM ⊥ AB.",
+        "H3: ý 3 phụ thuộc ý 2, có mã DAY_CHUYEN.",
+        "H6: hai tiếp tuyến dựng từ đường kính BC và điểm A trên đường tròn (góc BAC vuông), khác CAU4-09, CAU4-10."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 8 (toạ độ 8.0000); ý 2: 3,75 (toạ độ 3.7500); ý 3: 3,125 (toạ độ 3.1250)."
+    },
+    {
+      "id": "CAU4-12",
+      "vi_tri": "BAI:CAU4",
+      "dang": "nua-duong-tron-ba-tiep-tuyen-AC.BD=R2",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng học kì I, Hệ thống giáo dục Newton-Pascal (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "IV.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "2) Cho nửa đường tròn (O) đường kính AB. Điểm M (M khác A, B) nằm trên nửa đường tròn. Tiếp tuyến tại M cắt tiếp tuyến tại A và B của đường tròn (O) lần lượt tại C và D. a) Chứng minh rằng: tứ giác ACMO nội tiếp. b) Gọi P là giao điểm CD và AB. Chứng minh: PA.PO = PC.PM và CM.DP = CP.DM. c) Gọi E là giao điểm của AM và BD; F là giao điểm của AC và BM. Chứng minh ba điểm E, F, P thẳng hàng.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình và ý b của đề Newton-Pascal HK1. Ý a \"tứ giác ACMO nội tiếp\" dùng kiến thức HK2 (Chương 9) nên đổi thành \"bốn điểm A, C, M, O cùng thuộc một đường tròn\" (D2). Thêm AB = 10, AC = 2 để tính BD (bẫy quên R = AB/2), bán kính đường tròn qua A, C, M, O và góc AOC. Bỏ ý c.",
+      "de_bai": "Cho nửa đường tròn (O) đường kính AB. Điểm M (M khác A, B) nằm trên nửa đường tròn. Tiếp tuyến tại M cắt tiếp tuyến tại A và B của đường tròn (O) lần lượt tại C và D. Gọi P là giao điểm của CD và AB. Biết AB = 10 cm, AC = 2 cm.<br><i>Phần chứng minh (làm vào vở, không chấm):</i> a) Chứng minh bốn điểm A, C, M, O cùng thuộc một đường tròn. b) Chứng minh PA · PO = PC · PM và CM · DP = CP · DM.",
+      "hinh": {
+        "mo_ta": "Nửa đường tròn (O) đường kính AB = 10; tiếp tuyến tại A, B, M; C trên tiếp tuyến tại A (AC = 2), D trên tiếp tuyến tại B; P giao của CD và AB. Lưu ý: toạ độ đúng tỉ lệ nên đo trên toạ độ được BD = 12,5; web không hiện toạ độ hay số đo nên không lộ.",
+        "diem": {
+          "O": [0.0, 0.0],
+          "A": [-5.0, 0.0],
+          "B": [5.0, 0.0],
+          "C": [-5.0, 2.0],
+          "D": [5.0, 12.5],
+          "M": [-3.6207, 3.4483],
+          "P": [-6.9048, 0.0]
+        },
+        "doan": [
+          ["P", "B"],
+          ["A", "C"],
+          ["B", "D"],
+          ["P", "D"],
+          ["O", "C"],
+          ["O", "D"],
+          ["O", "M"]
+        ],
+        "vuong": [],
+        "cung": [
+          {
+            "tam": "O",
+            "r": 5,
+            "tu": 0,
+            "den": 180
+          }
+        ]
+      },
+      "y": [
+        {
+          "nhan": "1",
+          "hoi": "Tính độ dài BD.",
+          "kieu": "ans",
+          "dap_an": "12,5",
+          "chap_nhan": ["25/2"],
+          "don_vi": "cm",
+          "loi_giai": [
+            "CM = CA = 2 cm, DM = DB (tính chất hai tiếp tuyến cắt nhau); OC, OD là phân giác của hai góc kề bù AOM, MOB nên góc COD = 90°.",
+            "Tam giác COD vuông tại O, đường cao OM = R = 5 cm: OM² = CM · DM, DM = 25 : 2 = 12,5 cm.",
+            "BD = DM = 12,5 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "50",
+              "ma": "QUEN_2R",
+              "lo_hong": "Lấy OM = AB = 10 cm, quên bán kính bằng nửa đường kính"
+            },
+            {
+              "dap_an": "2",
+              "ma": "NHIN_HINH",
+              "lo_hong": "Cho rằng BD = AC vì nhìn hình đối xứng"
+            },
+            {
+              "dap_an": "0,8",
+              "ma": "HT_NHAM",
+              "lo_hong": "Nhầm hệ thức: DM = CM²/OM"
+            }
+          ],
+          "manh": "D3",
+          "manh_chi_tiet": "tinh-chat-tiep-tuyen"
+        },
+        {
+          "nhan": "2",
+          "hoi": "Tính bán kính của đường tròn đi qua bốn điểm A, C, M, O (làm tròn kết quả đến hàng phần mười).",
+          "kieu": "round",
+          "dap_an": "2,7",
+          "chap_nhan": ["2,70", "√29/2"],
+          "lam_tron": "đến hàng phần mười",
+          "don_vi": "cm",
+          "loi_giai": [
+            "Tam giác CAO vuông tại A, tam giác CMO vuông tại M có chung cạnh huyền OC: đường tròn có tâm là trung điểm OC, bán kính OC/2.",
+            "OC = √(OA² + AC²) = √(25 + 4) = √29 ≈ 5,39 cm; bán kính = √29/2 ≈ 2,7 cm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5,4",
+              "ma": "DK_BK",
+              "lo_hong": "Lấy đường kính OC làm bán kính"
+            },
+            {
+              "dap_an": "5,1",
+              "ma": "QUEN_2R",
+              "lo_hong": "Lấy OA = AB = 10: OC = √104, bán kính ≈ 5,1"
+            },
+            {
+              "dap_an": "2,5",
+              "ma": "TAM_SAI",
+              "lo_hong": "Lấy tâm là trung điểm OA (bán kính R/2)"
+            }
+          ],
+          "manh": "D2",
+          "manh_chi_tiet": "duong-tron-qua-4-diem"
+        },
+        {
+          "nhan": "3",
+          "hoi": "Tính số đo góc AOC (làm tròn kết quả đến độ).",
+          "kieu": "round",
+          "dap_an": "22",
+          "lam_tron": "đến độ",
+          "don_vi": "°",
+          "loi_giai": ["Tam giác CAO vuông tại A: tan AOC = AC/OA = 2/5.", "Góc AOC ≈ 21,80° ≈ 22°."],
+          "dap_an_sai": [
+            {
+              "dap_an": "68",
+              "ma": "DOI_KE",
+              "lo_hong": "Đảo cạnh đối/kề: tan = OA/AC (ra góc ACO)"
+            },
+            {
+              "dap_an": "24",
+              "ma": "TI_SO",
+              "lo_hong": "Dùng sin AOC = AC/OA: coi OA là cạnh huyền"
+            }
+          ],
+          "manh": "H1",
+          "manh_chi_tiet": "ti-so-luong-giac"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ý a đề gốc dùng \"tứ giác nội tiếp\" (ngoài phạm vi HK1) đã đổi sang D2; bán kính làm tròn đến hàng phần mười để làm tròn OC ≈ 5,39 ở bước giữa vẫn ra 2,7.",
+        "H2: BD = 12,5 không đoán từ hình (hình không đối xứng).",
+        "H3: ba ý độc lập; ý 1 đo tính chất tiếp tuyến + góc COD vuông, ý 2 D2, ý 3 tỉ số lượng giác.",
+        "H6: duy nhất câu nửa đường tròn với ba tiếp tuyến."
+      ],
+      "phut": 5,
+      "kiem_tra": "Script /tmp/c4work (không ghi vào repo), chạy lại 14/12 sau kiểm tra chéo: dựng toạ độ từ số liệu đề, kiểm số liệu khớp (độ dài, vuông góc, nhọn, AB so với AC, điểm thuộc đường tròn, hệ thức tích của ý chứng minh); tính lại đáp số từ toạ độ và so với dap_an sau làm tròn; thử các cách làm tròn trung gian hợp lý (độ dài làm tròn 2 chữ số thập phân ở bước giữa, tỉ số lượng giác 2–4 chữ số với sin/cos/tan, góc làm tròn đến độ rồi dùng tiếp) — mọi kết quả trùng đáp án hoặc nằm trong chap_nhan; đáp án sai khác đáp án đúng và chap_nhan (cả sau làm tròn), khác nhau từng đôi. Đáp số: ý 1: 12,5 (toạ độ 12.5000); ý 2: 2,7 (toạ độ 2.6926); ý 3: 22 (toạ độ 21.8014)."
+    }
+  ]
+}

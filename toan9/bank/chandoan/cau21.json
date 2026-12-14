@@ -1,0 +1,1197 @@
+{
+  "nhom": "cau21",
+  "soan_ngay": "2026-12-14",
+  "nguon_da_doc": [
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, TH&THCS Đông Ngạc, 2026–2027 (29/10/2026)",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh PDF. Bài I: (2x+1)(3x−6)=0; PT chứa ẩn ở mẫu có loại nghiệm x = 4; BPT có mẫu số."
+    },
+    {
+      "ten": "Đề khảo sát lần 2 Toán 9, TH&THCS Đông Ngạc, 2026–2027 (28/11/2026)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Lớp chữ PDF (Word). Bài III.2: thang máy 550 kg, BPT lời văn. Bài IV.1b: mua dây LED làm tròn lên (không thuộc vị trí này)."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, TH&THCS Tây Hồ, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài 1: PT đặt nhân tử chung, PT chứa ẩn ở mẫu x(x+2) (loại x = 0), BPT có mẫu số. Bài 2.2: bể nước 90 m³, đổi đơn vị."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, TH&THCS Tiên Dương (mã 01, 02), 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh mã 01 + lớp chữ mã 02. PT tích, PT chứa ẩn ở mẫu x²−2x (loại x = 0), BPT có mẫu số, BPT lời văn đổi điểm thưởng."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, THCS Chu Văn An (Thanh Liệt), 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. PT (x−4)(2x+1)−2x+8=0; PT mẫu x²+x−2; BPT có mẫu số; BPT lời văn cuộc thi có điểm trừ, có sẵn 20 điểm."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, THCS & THPT Lương Thế Vinh, 2026–2027",
+      "url": "https://thi.tuyensinh247.com/de-thi-giua-hoc-ki-i-mon-toan-lop-9-truong-thcs-thpt-luong-the-vinh-hn-c30a91491.html (PDF bản toanmath: thcs-pdf/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-luong-the-vinh-ha-noi.pdf)",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài 1: (x−4)² = (4−x)(8−7x); PT chứa ẩn ở mẫu (loại x = −3/2). Bài 2: BPT có mẫu −8; cước xe công nghệ."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, THCS Nghĩa Tân, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-nghia-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. PT tích; x² − 2 = 3x − 2; PT chứa ẩn ở mẫu ra x² = 7; BPT (x + 3)(x − 2) < x² + 4x."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, THCS Thiên Lộc, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. PT chứa ẩn ở mẫu x² − 3x; x² − 36 = 5(x + 6); BPT có mẫu số; BPT lời văn trả góp căn hộ."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, THCS Trịnh Thế Xương, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. (2x−1)(x+5)=0; PT chứa ẩn ở mẫu x² − 1 (ra bậc nhất)."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, TH&THCS Sóc Sơn, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-ththcs-soc-son-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. PT chứa ẩn ở mẫu x² − 9 (ra tam thức, loại x = 3); BPT có mẫu số."
+    },
+    {
+      "ten": "Đề KT giữa HK1 Toán 9, THCS Từ Liêm 2, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-tu-liem-2-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. (2x−1)(6+x)=0; (x+1)² + x(3−x) = 5; (x−1)/(x+3) = −2/3."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Nguyễn Trường Tộ, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. BPT có mẫu −6; PT chứa ẩn ở mẫu (x+1)(x−2); BPT lời văn trắc nghiệm có điểm trừ, 'hơn 100 điểm'."
+    },
+    {
+      "ten": "Đề khảo sát HK1 Toán 9, hệ thống Newton–Pascal, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Câu III.2: hộp quả châu giảm 20% tổng hoá đơn, ngân sách 500 000 đồng."
+    },
+    {
+      "ten": "Đề KSCL giữa HK1 Toán 9, hệ thống Newton–Pascal, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh + lớp chữ. BPT có mẫu số; BPT lời văn cước chuyển phát (phí cố định + theo km)."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Ngô Gia Tự, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài III.2: có sẵn 500 000 đồng, làm thêm 650 000 đồng/tuần, mua khoá học 3 000 000 đồng."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Ngọc Hà, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài 3.2: tiết kiệm phần còn lại sau ăn sáng để mua sách."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Thành Công, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. BPT có mẫu số; Bài 3.2: gửi tiết kiệm lãi 6,5%/năm, nhận ít nhất 319 500 000 đồng."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Yên Nghĩa, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài III.2: điểm trung bình có hệ số, điểm tối thiểu môn Tiếng Anh."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Yên Thường, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-thuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. Bài III.3: tiết kiệm mua xe đạp (đề 120 phút, format thi vào 10)."
+    },
+    {
+      "ten": "Đề khảo sát lần 2 tháng 11 Toán 9, THCS Trần Phú B, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Lớp chữ PDF. Bài III.1: kho 120 sản phẩm, 25 sản phẩm/ngày, cần tối thiểu 400 (format thi vào 10)."
+    },
+    {
+      "ten": "Đề khảo sát tháng 11 Toán 9, THCS Quảng Tân, 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-quang-tan-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc ảnh. BPT có mẫu số 1/2 − 3(x+2)/4 ≤ 3 − (x−4)/6 (trùng đề Thiên Lộc)."
+    },
+    {
+      "ten": "Các đề Hà Nội khác đã đọc nhưng không có câu cho hai vị trí này",
+      "url": "thcs.toanmath.com (Giảng Võ T11, Trưng Vương T12, Hoài Đức, Ngô Sĩ Liên)",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu II.1 các đề này là PT chứa căn hoặc hệ phương trình, không phải PT ẩn ở mẫu/BPT lời văn."
+    }
+  ],
+  "cau": [
+    {
+      "id": "CAU2A-01",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "an-mau-hieu-binh-phuong-loai-nghiem",
+      "nguon": {
+        "de": "TH&THCS Đông Ngạc, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I c)",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Giải hệ phương trình, phương trình và bất phương trình: … c) (x + 7)/(x + 4) − 7/(x − 4) = −56/(x² − 16).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ khung (x + a)/(x + b) − c/(x − b) = d/(x² − b²). Đề gốc ra x² − 4x = 0, nghiệm bị loại là x = 4 và tử thứ hai trùng tử thứ nhất (7). Đổi số để nghiệm bị loại là x = −8 (âm) và để lỗi phá ngoặc −(x + 8) cho ra một số riêng (−4) thay vì vô nghiệm như đề gốc, nhờ đó tách được 3 lỗi.",
+      "de_bai": "Giải phương trình: (x + 17)/(x + 8) − 1/(x − 8) = −144/(x² − 64).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "0",
+          "chap_nhan": ["x = 0"],
+          "loi_giai": [
+            "ĐKXĐ: x ≠ 8 và x ≠ −8.",
+            "Quy đồng mẫu (x − 8)(x + 8) = x² − 64 rồi khử mẫu: (x + 17)(x − 8) − (x + 8) = −144.",
+            "x² + 9x − 136 − x − 8 = −144 ⇔ x² + 8x = 0 ⇔ x(x + 8) = 0.",
+            "x = 0 (thoả mãn ĐKXĐ) hoặc x = −8 (không thoả mãn ĐKXĐ, loại).",
+            "Vậy phương trình có nghiệm x = 0."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "0; -8",
+              "ma": "QUEN_DK",
+              "lo_hong": "Giải đúng x(x + 8) = 0 nhưng không đối chiếu ĐKXĐ, giữ cả x = −8 làm mẫu x + 8 bằng 0."
+            },
+            {
+              "dap_an": "NONE",
+              "ma": "CHIA_X",
+              "lo_hong": "Chia hai vế của x² + 8x = 0 cho x (làm mất nghiệm x = 0), còn x = −8 bị loại nên kết luận vô nghiệm."
+            },
+            {
+              "dap_an": "-4",
+              "ma": "DAU_NGOAC",
+              "lo_hong": "Phá ngoặc −(x + 8) thành −x + 8: x² + 8x − 128 = −144 ⇔ (x + 4)² = 0 ⇔ x = −4."
+            }
+          ],
+          "manh": "P1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không nhắc ĐKXĐ, ô trả lời chung không lộ số nghiệm; có nút Vô nghiệm nên em quên đối chiếu không được gợi ý.",
+        "H3: ba lỗi (quên đối chiếu, chia cho x, phá ngoặc sai dấu) cho ba đáp số khác nhau và khác đáp án đúng.",
+        "H1: đáp số 0 gõ được ngay; nhận cả 'x = 0'.",
+        "H6: khác CAU2A-02/03/07 ở chỗ nghiệm bị loại là số âm (−8) và bẫy là dấu trừ trước phân thức."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {0}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-02",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "an-mau-mau-x(x+c)-loai-x0",
+      "nguon": {
+        "de": "TH&THCS Tây Hồ, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1 b)",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+        "nguyen_van": "Giải các phương trình, hệ phương trình và bất phương trình sau: … b) (2x − 4)/(x(x + 2)) + 2/x = (3 − x)/(x + 2).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ khung mẫu x(x + c), x, x + c và nghiệm bị loại x = 0. Đổi số để nghiệm còn lại là số dương (2) thay vì −1 như đề gốc, và để lỗi 'khử mẫu quên nhân vế phải với x' cho ra phân số riêng 7/6.",
+      "de_bai": "Giải phương trình: (3x − 6)/(x(x + 3)) + 2/x = (7 − x)/(x + 3).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "2",
+          "chap_nhan": ["x = 2"],
+          "loi_giai": [
+            "ĐKXĐ: x ≠ 0 và x ≠ −3.",
+            "Mẫu chung x(x + 3). Khử mẫu: 3x − 6 + 2(x + 3) = x(7 − x).",
+            "5x = 7x − x² ⇔ x² − 2x = 0 ⇔ x(x − 2) = 0.",
+            "x = 0 (không thoả mãn ĐKXĐ, loại) hoặc x = 2 (thoả mãn).",
+            "Vậy phương trình có nghiệm x = 2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "0; 2",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ, giữ x = 0 làm mẫu x và x(x + 3) bằng 0."
+            },
+            {
+              "dap_an": "7/6",
+              "ma": "NHAN_THIEU",
+              "lo_hong": "Khử mẫu nhưng không nhân vế phải với nhân tử phụ x: 5x = 7 − x ⇔ x = 7/6."
+            }
+          ],
+          "manh": "P1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không nhắc điều kiện; mẫu x(x + 3) cho sẵn dạng tích nên đo đúng việc đối chiếu chứ không đo phân tích mẫu.",
+        "H3: lỗi khử mẫu (nhân thiếu) và lỗi quên đối chiếu cho đáp số khác nhau.",
+        "H6: khác CAU2A-01 (mẫu hiệu hai bình phương, bẫy dấu trừ) và CAU2A-03 (vô nghiệm)."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {2}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-03",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "an-mau-vo-nghiem-sau-khi-loai",
+      "nguon": {
+        "de": "TH&THCS Tiên Dương, đề kiểm tra giữa HK1 (mã đề 01)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1 d)",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+        "nguyen_van": "Giải phương trình, hệ phương trình và bất phương trình. … d) (3x + 1)/(x − 2) − 1/x = (3x + 2)/(x² − 2x)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc ra 3x² − 3x = 0, loại x = 0, còn x = 1. Phát triển: chọn số để CẢ HAI nghiệm của phương trình sau khi khử mẫu đều làm mẫu bằng 0, đáp án là 'vô nghiệm' (dạng này có ở đề thật nhưng ít; đo đúng việc dám kết luận vô nghiệm sau khi loại). Đổi dấu trừ thành cộng để bẫy là nhân thiếu tử phụ, không lặp bẫy dấu của CAU2A-01.",
+      "de_bai": "Giải phương trình: (2x + 1)/(x + 2) + 3/x = 6/(x² + 2x).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "NONE",
+          "chap_nhan": [],
+          "loi_giai": [
+            "ĐKXĐ: x ≠ 0 và x ≠ −2 (x² + 2x = x(x + 2)).",
+            "Khử mẫu x(x + 2): x(2x + 1) + 3(x + 2) = 6.",
+            "2x² + x + 3x + 6 = 6 ⇔ 2x² + 4x = 0 ⇔ 2x(x + 2) = 0.",
+            "x = 0 hoặc x = −2: cả hai đều không thoả mãn ĐKXĐ, loại.",
+            "Vậy phương trình vô nghiệm."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "0; -2",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ, nhận cả hai giá trị làm mẫu bằng 0."
+            },
+            {
+              "dap_an": "1; -3/2",
+              "ma": "NHAN_THIEU",
+              "lo_hong": "Khử mẫu nhưng không nhân 3 với nhân tử phụ (x + 2): 2x² + x + 3 = 6 ⇔ 2x² + x − 3 = 0 ⇔ x = 1 hoặc x = −3/2."
+            }
+          ],
+          "manh": "P1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp án là nút Vô nghiệm có ở mọi câu, nên em không biết trước câu nào vô nghiệm; bấm bừa Vô nghiệm ở các câu khác sẽ sai.",
+        "H3: hai đáp số sai ứng với hai lỗi riêng (quên đối chiếu; nhân thiếu tử phụ). Đáp số gộp hai lỗi (chia cho x rồi không loại −2) không gắn mã.",
+        "H2: dòng hỏi giống mọi câu, không nhắc nút Vô nghiệm (nút có sẵn ở mọi ô).",
+        "H6: khác CAU2A-01/02/07: đáp án rỗng."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm ∅, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-04",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "an-mau-mau-tam-thuc-ra-bac-nhat",
+      "nguon": {
+        "de": "THCS Chu Văn An (Thanh Liệt), đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+        "nguyen_van": "Giải phương trình sau: … 2) 5/(x + 2) + 3/(x − 1) = (3x + 4)/(x² + x − 2)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ mẫu chung x² + x − 2 = (x + 2)(x − 1) và việc khử mẫu ra phương trình bậc nhất (đề gốc ra 8x + 1 = 3x + 4, x = 3/5). Đổi dấu cộng giữa hai phân thức thành dấu trừ và đổi tử để bẫy phá ngoặc −2(x + 2) và chuyển vế; đáp số 4/3.",
+      "de_bai": "Giải phương trình: 3/(x + 2) − 2/(x − 1) = (4x − 11)/(x² + x − 2).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "4/3",
+          "chap_nhan": ["x = 4/3"],
+          "loi_giai": [
+            "x² + x − 2 = (x + 2)(x − 1). ĐKXĐ: x ≠ −2 và x ≠ 1.",
+            "Khử mẫu: 3(x − 1) − 2(x + 2) = 4x − 11.",
+            "3x − 3 − 2x − 4 = 4x − 11 ⇔ x − 7 = 4x − 11 ⇔ −3x = −4 ⇔ x = 4/3 (thoả mãn ĐKXĐ).",
+            "Vậy phương trình có nghiệm x = 4/3."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "4",
+              "ma": "DAU_NGOAC",
+              "lo_hong": "Phá ngoặc −2(x + 2) thành −2x + 4: x + 1 = 4x − 11 ⇔ x = 4."
+            },
+            {
+              "dap_an": "3",
+              "ma": "BO_MAU",
+              "lo_hong": "Bỏ mẫu mà không nhân tử với nhân tử phụ: 3 − 2 = 4x − 11 ⇔ x = 3."
+            },
+            {
+              "dap_an": "6",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển −7 sang vế phải không đổi dấu: x − 4x = −11 − 7 ⇔ −3x = −18 ⇔ x = 6."
+            },
+            {
+              "dap_an": "-4/3",
+              "ma": "CHIA_DAU",
+              "lo_hong": "Từ −3x = −4 chia ra x = −4/3 (sai dấu khi chia cho số âm)."
+            }
+          ],
+          "manh": "P1"
+        }
+      ],
+      "kieu_hong": [
+        "H3: bốn lỗi ở bốn bước (phá ngoặc, khử mẫu, chuyển vế, chia) cho bốn đáp số khác nhau.",
+        "H2: nghiệm 4/3 không trùng giá trị bị loại nên câu này không đo đối chiếu ĐKXĐ (đã có ở 01/02/03/07); đo quy đồng, khử mẫu.",
+        "H1: phải phân tích x² + x − 2 nhưng hai mẫu kia gợi sẵn hai nhân tử (đúng như đề Chu Văn An), nhân lại kiểm được ngay.",
+        "H6: là câu duy nhất ra bậc nhất sau khi khử mẫu."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {4/3}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-05",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "pt-tich-dat-nhan-tu-chung-an",
+      "nguon": {
+        "de": "THCS Chu Văn An (Thanh Liệt), đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu I.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+        "nguyen_van": "Giải phương trình sau: 1) (x − 4)(2x + 1) − 2x + 8 = 0",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ dạng (x − a)(mx + n) − k x + k a = 0 phải nhóm −kx + ka = −k(x − a) để đặt nhân tử chung (cùng kiểu với Lương Thế Vinh (x − 4)² = (4 − x)(8 − 7x), Tây Hồ 2x(x + 5) − x − 5 = 0). Đổi số: (x − 3)(2x + 5) − 4x + 12 = 0, nghiệm 3 và −1/2.",
+      "de_bai": "Giải phương trình: (x − 3)(2x + 5) − 4x + 12 = 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "3; -1/2",
+          "chap_nhan": ["-1/2; 3", "x = 3; x = -1/2", "3; -0,5"],
+          "loi_giai": [
+            "−4x + 12 = −4(x − 3).",
+            "Phương trình trở thành (x − 3)(2x + 5) − 4(x − 3) = 0 ⇔ (x − 3)(2x + 1) = 0.",
+            "x − 3 = 0 ⇔ x = 3; 2x + 1 = 0 ⇔ x = −1/2.",
+            "Vậy phương trình có hai nghiệm x = 3; x = −1/2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "-1/2",
+              "ma": "CHIA_NHAN_TU",
+              "lo_hong": "Chia hai vế cho (x − 3) (biểu thức chứa ẩn) nên mất nghiệm x = 3."
+            },
+            {
+              "dap_an": "3; -9/2",
+              "ma": "DAU_NHAN_TU",
+              "lo_hong": "Đặt −4x + 12 thành +4(x − 3): (x − 3)(2x + 9) = 0 ⇔ x = 3 hoặc x = −9/2."
+            },
+            {
+              "dap_an": "-3; 1/2",
+              "ma": "GIAI_TICH_SAI_DAU",
+              "lo_hong": "Đặt nhân tử đúng nhưng giải x − 3 = 0 ra −3 và 2x + 1 = 0 ra 1/2 (lấy nghiệm sai dấu)."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không cho sẵn dạng tích, em phải tự thấy −4x + 12 = −4(x − 3); ô trả lời không lộ có 2 nghiệm.",
+        "H3: chia cho nhân tử, đặt nhân tử sai dấu, giải nhân tử sai dấu: ba đáp số khác nhau.",
+        "H1: nhận thứ tự nghiệm bất kì và −0,5.",
+        "H6: khác CAU2A-06 (A² = B²) và CAU2A-08 (hiệu hai bình phương)."
+      ],
+      "phut": 2,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {−1/2; 3}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-06",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "A2-bang-B2",
+      "nguon": {
+        "de": "THCS & THPT Lương Thế Vinh, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1 a)",
+        "url": "https://thi.tuyensinh247.com/de-thi-giua-hoc-ki-i-mon-toan-lop-9-truong-thcs-thpt-luong-the-vinh-hn-c30a91491.html (PDF bản toanmath: thcs-pdf/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-luong-the-vinh-ha-noi.pdf)",
+        "nguyen_van": "Giải các phương trình và hệ phương trình sau: a) (x − 4)² = (4 − x).(8 − 7x)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Trong các đề đã đọc không có câu A² = B² đúng nguyên dạng; câu gần nhất là Lương Thế Vinh (bình phương = tích, chuyển vế rồi đặt nhân tử) và Trần Phú B √(1 − 6x + 9x²) = 7 (hai trường hợp ±). Phát triển thành (2x − 1)² = (x + 4)² để đo đúng bước 'A² = B² ⇔ A = B hoặc A = −B' mà bảng đếm 22 đề ghi là có (cùng nhóm PT tích, 3 đề).",
+      "de_bai": "Giải phương trình: (2x − 1)² = (x + 4)².",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "5; -1",
+          "chap_nhan": ["-1; 5", "x = 5; x = -1"],
+          "loi_giai": [
+            "(2x − 1)² − (x + 4)² = 0 ⇔ (2x − 1 − x − 4)(2x − 1 + x + 4) = 0 ⇔ (x − 5)(3x + 3) = 0.",
+            "x − 5 = 0 ⇔ x = 5; 3x + 3 = 0 ⇔ x = −1.",
+            "Vậy phương trình có hai nghiệm x = 5; x = −1."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5",
+              "ma": "CHI_A_BANG_B",
+              "lo_hong": "Khai căn hai vế thành 2x − 1 = x + 4, bỏ mất trường hợp 2x − 1 = −(x + 4)."
+            },
+            {
+              "dap_an": "5; 5/3",
+              "ma": "DAU_NGOAC",
+              "lo_hong": "Trường hợp thứ hai viết −(x + 4) = −x + 4: 3x = 5 ⇔ x = 5/3."
+            },
+            {
+              "dap_an": "-3; -1",
+              "ma": "DAU_NGOAC",
+              "lo_hong": "Dùng hiệu hai bình phương nhưng phá ngoặc 2x − 1 − (x + 4) thành x + 3: (x + 3)(3x + 3) = 0 ⇔ x = −3 hoặc x = −1."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: không lộ cách làm (không cho sẵn hiệu hai bình phương); ô không lộ số nghiệm.",
+        "H3: bỏ nghiệm âm và sai dấu ở hai cách làm khác nhau cho đáp số riêng.",
+        "H4: nguồn không phải A² = B² nguyên dạng (ghi rõ ở da_doi); cần đối chiếu đề thật ngày 18/12.",
+        "H5: khai triển hai vế rồi giải bậc hai bằng máy tính cũng ra đúng, không phạt cách làm."
+      ],
+      "phut": 2,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {−1; 5}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-07",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "an-mau-ra-x2-bang-a-loai-mot-nghiem",
+      "nguon": {
+        "de": "THCS Nghĩa Tân, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1 c)",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-nghia-tan-ha-noi.html",
+        "nguyen_van": "1) Giải các phương trình sau: … c) (3 + x)/x + 5/(x − 2) = (6x + 1)/(x² − 2x).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc khử mẫu ra x² = 7 (hai nghiệm ±√7, không nghiệm nào bị loại). Phát triển: chọn số để ra x² = 9 với x = 3 trùng giá trị bị loại, còn x = −3. Một câu bắt được cả lỗi quên nghiệm âm của x² = a và lỗi quên đối chiếu.",
+      "de_bai": "Giải phương trình: (2 + x)/x + 4/(x − 3) = (3x + 3)/(x² − 3x).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "-3",
+          "chap_nhan": ["x = -3"],
+          "loi_giai": [
+            "x² − 3x = x(x − 3). ĐKXĐ: x ≠ 0 và x ≠ 3.",
+            "Khử mẫu: (2 + x)(x − 3) + 4x = 3x + 3.",
+            "x² − x − 6 + 4x = 3x + 3 ⇔ x² = 9 ⇔ x = 3 hoặc x = −3.",
+            "x = 3 không thoả mãn ĐKXĐ (loại); x = −3 thoả mãn.",
+            "Vậy phương trình có nghiệm x = −3."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "3; -3",
+              "ma": "QUEN_DK",
+              "lo_hong": "Không đối chiếu ĐKXĐ, giữ x = 3 làm mẫu x − 3 bằng 0."
+            },
+            {
+              "dap_an": "NONE",
+              "ma": "MAT_NGHIEM_AM",
+              "lo_hong": "Từ x² = 9 chỉ lấy x = 3, rồi loại x = 3 nên kết luận vô nghiệm (quên nghiệm âm)."
+            }
+          ],
+          "manh": "P1"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số −3 không đoán được; có nút Vô nghiệm nên bấm Vô nghiệm theo thói quen sẽ bị bắt.",
+        "H3: 'NONE' (quên nghiệm âm) và '3; −3' (quên đối chiếu) tách được hai lỗ hổng; đáp số '3' gộp cả hai lỗi nên không gắn mã.",
+        "H6: khác CAU2A-01/02 vì ra x² = a (không phải tích có sẵn nhân tử x)."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {−3}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2A-08",
+      "vi_tri": "BAI:CAU2A",
+      "dang": "hieu-binh-phuong-dat-nhan-tu",
+      "nguon": {
+        "de": "THCS Thiên Lộc, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+        "nguyen_van": "Bài I (1,5 điểm). Giải các phương trình sau: … 2) x² − 36 = 5(x + 6)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ dạng x² − a² = k(x + a): phải nhận ra hằng đẳng thức x² − a² = (x − a)(x + a) rồi đặt nhân tử chung (x + a). Đổi 36 → 64, 5 → 3; nghiệm −8 và 11. Thay câu PT tích có sẵn hai nhân tử (quá dễ, chỉ đo giải ax + b = 0).",
+      "de_bai": "Giải phương trình: x² − 64 = 3(x + 8).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của phương trình (nhiều nghiệm thì ghi cách nhau bởi dấu ;).",
+          "kieu": "ans",
+          "dap_an": "-8; 11",
+          "chap_nhan": ["11; -8", "x = -8; x = 11"],
+          "loi_giai": [
+            "x² − 64 = (x − 8)(x + 8).",
+            "Phương trình trở thành (x − 8)(x + 8) − 3(x + 8) = 0 ⇔ (x + 8)(x − 8 − 3) = 0 ⇔ (x + 8)(x − 11) = 0.",
+            "x + 8 = 0 ⇔ x = −8; x − 11 = 0 ⇔ x = 11.",
+            "Vậy phương trình có hai nghiệm x = −8; x = 11."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "11",
+              "ma": "CHIA_NHAN_TU",
+              "lo_hong": "Chia hai vế cho (x + 8) (biểu thức chứa ẩn): x − 8 = 3 ⇔ x = 11, mất nghiệm x = −8."
+            },
+            {
+              "dap_an": "-8; 5",
+              "ma": "DAU_NHAN_TU",
+              "lo_hong": "Đặt nhân tử chung sai dấu: (x + 8)(x − 8 + 3) = 0 ⇔ x = −8 hoặc x = 5."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không cho sẵn dạng tích; nghiệm −8 âm, 11 không đoán được.",
+        "H3: chia cho nhân tử (11), đặt nhân tử sai dấu (−8; 5) cho đáp số riêng.",
+        "H5: khai triển x² − 3x − 88 = 0 rồi bấm máy tính cũng ra đúng; không phạt cách làm.",
+        "H6: khác CAU2A-05 (nhóm −4x + 12 = −4(x − 3)) ở chỗ phải dùng hằng đẳng thức hiệu hai bình phương."
+      ],
+      "phut": 2,
+      "kiem_tra": "Script /tmp (sympy, độc lập với lời giải): đọc lại phương trình từ chữ của de_bai, loại các giá trị làm mẫu bằng 0, solveset trên ℝ → tập nghiệm {−8; 11}, trùng dap_an. Giải lại từng phương trình sai (mô phỏng từng lỗi) → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-01",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "mua-hang-giam-gia-ngan-sach",
+      "nguon": {
+        "de": "Hệ thống Newton–Pascal, đề khảo sát chất lượng HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu III.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Giải bài toán sau bằng cách lập bất phương trình. Chị An mua hộp quả châu để trang trí Noel cho công ty. Giá một hộp quả châu ban đầu là 35 000 đồng. Nhân dịp Giáng sinh cửa hàng có chương trình giảm giá thêm 20% tổng hóa đơn. Hỏi với ngân sách 500 000 đồng, chị An mua được nhiều nhất bao nhiêu hộp quả châu? (Biết rằng cửa hàng chỉ bán theo hộp và không bán lẻ)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi giá 35 000 → 45 000 đồng, giảm 20% → 15%, ngân sách 500 000 → 600 000 đồng (giá sau giảm 38 250 đồng, không chia hết). Đổi bối cảnh quả châu thành hộp quà cuối năm.",
+      "de_bai": "Chị Hoa mua hộp quà để tặng nhân viên dịp cuối năm. Giá niêm yết của mỗi hộp quà là 45 000 đồng. Cửa hàng đang giảm giá 15% trên tổng hoá đơn. Hỏi với ngân sách 600 000 đồng, chị Hoa mua được nhiều nhất bao nhiêu hộp quà? (Cửa hàng chỉ bán theo hộp, không bán lẻ.)",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số hộp quà nhiều nhất chị Hoa mua được.",
+          "kieu": "int",
+          "dap_an": "15",
+          "chap_nhan": [],
+          "don_vi": "hộp",
+          "loi_giai": [
+            "Gọi x là số hộp quà chị Hoa mua (x ∈ ℕ*).",
+            "Số tiền phải trả: 45 000 · x · (1 − 0,15) = 38 250x (đồng).",
+            "Ta có bất phương trình 38 250x ≤ 600 000 ⇔ x ≤ 600 000/38 250 ≈ 15,69.",
+            "x là số tự nhiên lớn nhất thoả mãn nên x = 15.",
+            "Vậy chị Hoa mua được nhiều nhất 15 hộp quà."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "16",
+              "ma": "LAM_TRON_LEN",
+              "lo_hong": "Làm tròn 15,69 thành 16: 16 hộp hết 612 000 đồng, vượt ngân sách."
+            },
+            {
+              "dap_an": "13",
+              "ma": "QUEN_GIAM_GIA",
+              "lo_hong": "Không trừ 15% giảm giá: 45 000x ≤ 600 000 ⇔ x ≤ 13,3."
+            },
+            {
+              "dap_an": "15,69",
+              "ma": "SO_THUC",
+              "lo_hong": "Trả lời bằng nghiệm thực, không lấy số nguyên theo nghĩa thực tế (số hộp)."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ghi rõ chỉ bán theo hộp nên đáp số phải nguyên; 'nhiều nhất' chỉ một chiều làm tròn.",
+        "H2: 600 000/45 000 và 600 000/38 250 đều không nguyên, đáp số không phải số tròn.",
+        "H3: lỗi giảm giá (13) và lỗi làm tròn (16) tách nhau."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n lớn nhất thoả điều kiện của đề → 15, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-02",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "cuoc-xe-km-dau-khong-qua",
+      "nguon": {
+        "de": "THCS & THPT Lương Thế Vinh, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 2.2",
+        "url": "https://thi.tuyensinh247.com/de-thi-giua-hoc-ki-i-mon-toan-lop-9-truong-thcs-thpt-luong-the-vinh-hn-c30a91491.html (PDF bản toanmath: thcs-pdf/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-luong-the-vinh-ha-noi.pdf)",
+        "nguyen_van": "Một hãng xe công nghệ áp dụng cước phí: 20 000 đồng cho 1 km đầu tiên và 14 000 đồng cho mỗi km tiếp theo. Bác Nam có 150 000 đồng và muốn đi từ nhà đến cơ quan có khoảng cách bằng 10 km. Hỏi bác có đủ tiền để đi bằng hãng xe này không?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc hỏi có/không (đủ tiền đi 10 km không), không đo được làm tròn. Phát triển thành hỏi số km nhiều nhất với cụm 'không quá' (Newton–Pascal GK1 Bài III.2 cũng hỏi quãng đường tối đa với ngân sách tối đa). Đổi km đầu thành phí mở cửa 30 000 đồng (gồm 1 km đầu), 12 000 đồng/km tiếp theo, ngân sách 170 000 đồng: giá km đầu lớn hơn hẳn giá km sau nên lỗi 'tính mọi km cùng giá 12 000 đồng' ra số riêng (14).",
+      "de_bai": "Một hãng taxi tính cước như sau: giá mở cửa là 30 000 đồng cho 1 km đầu tiên, từ km thứ hai trở đi là 12 000 đồng/km; hãng tính tiền theo số ki-lô-mét nguyên. Chị Lan muốn số tiền phải trả không quá 170 000 đồng. Hỏi chị Lan đi được nhiều nhất bao nhiêu ki-lô-mét?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số ki-lô-mét nhiều nhất chị Lan đi được.",
+          "kieu": "int",
+          "dap_an": "12",
+          "chap_nhan": [],
+          "don_vi": "km",
+          "loi_giai": [
+            "Gọi x là số ki-lô-mét chị Lan đi (x ∈ ℕ*).",
+            "Số tiền phải trả: 30 000 + 12 000(x − 1) (đồng).",
+            "Ta có bất phương trình 30 000 + 12 000(x − 1) ≤ 170 000 ⇔ 12 000(x − 1) ≤ 140 000 ⇔ x − 1 ≤ 11,67 (≈) ⇔ x ≤ 12,67 (≈).",
+            "x là số tự nhiên lớn nhất thoả mãn nên x = 12 (12 km hết 162 000 đồng; 13 km hết 174 000 đồng).",
+            "Vậy chị Lan đi được nhiều nhất 12 km."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "13",
+              "ma": "LAM_TRON_LEN",
+              "lo_hong": "Làm tròn 12,67 lên 13: 13 km hết 174 000 đồng, quá 170 000 đồng."
+            },
+            {
+              "dap_an": "11",
+              "ma": "QUEN_KM_DAU",
+              "lo_hong": "Lập 30 000 + 12 000x ≤ 170 000 rồi lấy x = 11 làm đáp số: x lúc này là số km tiếp theo, chưa cộng km đầu tiên."
+            },
+            {
+              "dap_an": "14",
+              "ma": "MOI_KM_CUNG_GIA",
+              "lo_hong": "Tính mọi km giá 12 000 đồng, bỏ giá mở cửa: 12 000x ≤ 170 000 ⇔ x ≤ 14,17."
+            },
+            {
+              "dap_an": "12,67",
+              "ma": "SO_THUC",
+              "lo_hong": "Trả lời nghiệm thực, không lấy số nguyên (hãng tính theo km nguyên)."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ghi rõ 'tính tiền theo số ki-lô-mét nguyên' để đáp số nguyên không còn hai cách hiểu.",
+        "H2: bốn lỗi (làm tròn lên, quên km đầu, mọi km cùng giá, số thực) ra bốn số khác nhau và khác 12.",
+        "H6: khác CAU2C-07 (đổi điểm: phần cố định nhân số lượng) ở cấu trúc 'km đầu / km tiếp theo'."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n lớn nhất thoả điều kiện của đề → 12, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-03",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "thang-may-tai-trong",
+      "nguon": {
+        "de": "TH&THCS Đông Ngạc, đề khảo sát lớp 9 lần 2",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-nam-2026-2027-truong-ththcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Một cửa hàng cần chuyển các thùng hàng từ kho lên tầng trên bằng thang máy có tải trọng tối đa là 550 kg. Mỗi thùng hàng có khối lượng 25 kg. Trong mỗi lượt vận chuyển, ngoài hàng hóa, trong thang máy còn có một nhân viên giao hàng đi cùng với khối lượng 65 kg. Hỏi mỗi lượt thang máy có thể vận chuyển nhiều nhất bao nhiêu thùng hàng?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi tải trọng 550 → 630 kg, thùng 25 → 30 kg, nhân viên 65 → 70 kg (đáp số 18, nghiệm thực 18,67 nên làm tròn sai chiều cho số khác).",
+      "de_bai": "Một cửa hàng chuyển các thùng hàng từ kho lên tầng trên bằng thang máy có tải trọng tối đa là 630 kg. Mỗi thùng hàng có khối lượng 30 kg. Trong mỗi lượt vận chuyển, trong thang máy còn có một nhân viên đi cùng với khối lượng 70 kg. Hỏi mỗi lượt thang máy có thể vận chuyển nhiều nhất bao nhiêu thùng hàng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số thùng hàng nhiều nhất mỗi lượt.",
+          "kieu": "int",
+          "dap_an": "18",
+          "chap_nhan": [],
+          "don_vi": "thùng",
+          "loi_giai": [
+            "Gọi x là số thùng hàng mỗi lượt (x ∈ ℕ).",
+            "Tổng khối lượng mỗi lượt: 30x + 70 (kg).",
+            "Ta có bất phương trình 30x + 70 ≤ 630 ⇔ 30x ≤ 560 ⇔ x ≤ 18,67 (≈).",
+            "x là số tự nhiên lớn nhất thoả mãn nên x = 18.",
+            "Vậy mỗi lượt chở được nhiều nhất 18 thùng hàng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "19",
+              "ma": "LAM_TRON_LEN",
+              "lo_hong": "Làm tròn 18,67 lên 19: 19 thùng và nhân viên nặng 640 kg, quá tải."
+            },
+            {
+              "dap_an": "21",
+              "ma": "QUEN_PHAN_CO_DINH",
+              "lo_hong": "Không tính khối lượng nhân viên: 30x ≤ 630 ⇔ x ≤ 21."
+            },
+            {
+              "dap_an": "18,67",
+              "ma": "SO_THUC",
+              "lo_hong": "Trả lời nghiệm thực, không lấy số nguyên (số thùng)."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: 630/30 = 21 nguyên, nhưng là đáp số của lỗi quên nhân viên, không phải đáp án.",
+        "H6: bối cảnh khối lượng, khác tiền/điểm ở các câu còn lại."
+      ],
+      "phut": 2,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n lớn nhất thoả điều kiện của đề → 18, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-04",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "trac-nghiem-diem-tru-hon",
+      "nguon": {
+        "de": "THCS Nguyễn Trường Tộ, đề khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+        "nguyen_van": "Bạn An làm một bài thi Toán gồm 40 câu hỏi trắc nghiệm, mỗi câu đúng được cộng 5 điểm, mỗi câu sai bị trừ 2 điểm, câu nào không làm thì không bị trừ cũng không được cộng điểm. Bạn An đã làm 30 câu và đạt hơn 100 điểm. Hãy cho biết bạn An cần trả lời ít nhất bao nhiêu câu hỏi đúng để đạt số điểm như trên?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ 40 câu, làm 30 câu, +5/−2. Đổi 'hơn 100 điểm' thành 'hơn 108 điểm' để nghiệm của 7x > 168 là đúng x > 24 (biên là số nguyên): em đọc 'hơn' như 'ít nhất' sẽ ra 24. Đề gốc ra x > 22,86 nên không bắt được lỗi này.",
+      "de_bai": "Bạn Hùng làm một bài thi gồm 40 câu hỏi trắc nghiệm. Mỗi câu trả lời đúng được cộng 5 điểm, mỗi câu trả lời sai bị trừ 2 điểm, câu nào không làm thì không bị trừ cũng không được cộng điểm. Bạn Hùng đã làm 30 câu và đạt hơn 108 điểm. Hỏi bạn Hùng đã trả lời đúng ít nhất bao nhiêu câu?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số câu trả lời đúng ít nhất.",
+          "kieu": "int",
+          "dap_an": "25",
+          "chap_nhan": [],
+          "don_vi": "câu",
+          "loi_giai": [
+            "Gọi x là số câu Hùng trả lời đúng (x ∈ ℕ, x ≤ 30); số câu sai là 30 − x.",
+            "Số điểm: 5x − 2(30 − x) = 7x − 60.",
+            "Ta có bất phương trình 7x − 60 > 108 ⇔ 7x > 168 ⇔ x > 24.",
+            "x là số tự nhiên nhỏ nhất lớn hơn 24 nên x = 25 (25 câu đúng được 115 điểm; 24 câu đúng được đúng 108 điểm, không 'hơn').",
+            "Vậy Hùng trả lời đúng ít nhất 25 câu."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "24",
+              "ma": "DOC_SAI_HON",
+              "lo_hong": "Đọc 'hơn 108' thành 'ít nhất 108' (≥): 24 câu đúng chỉ được đúng 108 điểm."
+            },
+            {
+              "dap_an": "22",
+              "ma": "QUEN_DIEM_TRU",
+              "lo_hong": "Không trừ điểm câu sai: 5x > 108 ⇔ x > 21,6."
+            },
+            {
+              "dap_an": "27",
+              "ma": "DEM_SAI_SO_CAU_SAI",
+              "lo_hong": "Lấy số câu sai là 40 − x (tính cả 10 câu không làm): 7x − 80 > 108 ⇔ x > 26,86."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: biên x > 24 nguyên là cố ý, để tách người hiểu dấu > khỏi người dùng ≥.",
+        "H1: 'hơn 108 điểm' viết như đề gốc ('đạt hơn 100 điểm'), không mơ hồ.",
+        "H3: ba lỗi ở ba bước (đếm câu sai, lập biểu thức điểm, đọc dấu) cho ba số khác nhau."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n nhỏ nhất thoả điều kiện của đề → 25, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-05",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "tiet-kiem-phan-du-co-san",
+      "nguon": {
+        "de": "THCS Ngọc Hà, đề khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 3.2",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-ngoc-ha-ha-noi.html",
+        "nguyen_van": "Giải bài toán bằng cách lập bất phương trình: Bạn An muốn mua bộ sách luyện thi với tổng giá bìa là 450 000 đồng. Mỗi ngày đến trường, An được mẹ cho 35 000 đồng ăn sáng. Để dành tiền mua sách, bạn chỉ ăn sáng hết 20 000 đồng và tiết kiệm phần tiền còn lại. Hỏi An cần tiết kiệm trong ít nhất bao nhiêu ngày để có đủ tiền mua bộ sách trên?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc ra đúng 30 ngày (450 000/15 000 nguyên) nên không đo làm tròn. Đổi số (380 000; 30 000; 18 000) và thêm số tiền có sẵn 50 000 đồng như đề Ngô Gia Tự (anh Hải có sẵn 500 000 đồng) để có nghiệm 27,5 → làm tròn lên 28.",
+      "de_bai": "Bạn An muốn mua một bộ sách giá 380 000 đồng. An đã có sẵn 50 000 đồng. Mỗi ngày đến trường, An được mẹ cho 30 000 đồng ăn sáng; An chỉ ăn sáng hết 18 000 đồng và tiết kiệm phần tiền còn lại. Hỏi An cần tiết kiệm trong ít nhất bao nhiêu ngày để có đủ tiền mua bộ sách?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số ngày ít nhất.",
+          "kieu": "int",
+          "dap_an": "28",
+          "chap_nhan": [],
+          "don_vi": "ngày",
+          "loi_giai": [
+            "Gọi x là số ngày An tiết kiệm (x ∈ ℕ*). Mỗi ngày An tiết kiệm 30 000 − 18 000 = 12 000 đồng.",
+            "Ta có bất phương trình 50 000 + 12 000x ≥ 380 000 ⇔ 12 000x ≥ 330 000 ⇔ x ≥ 27,5.",
+            "x là số tự nhiên nhỏ nhất thoả mãn nên x = 28.",
+            "Vậy An cần tiết kiệm ít nhất 28 ngày."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "27",
+              "ma": "LAM_TRON_XUONG",
+              "lo_hong": "Làm tròn 27,5 xuống 27: sau 27 ngày An mới có 374 000 đồng, chưa đủ."
+            },
+            {
+              "dap_an": "32",
+              "ma": "QUEN_PHAN_CO_SAN",
+              "lo_hong": "Không tính 50 000 đồng có sẵn: 12 000x ≥ 380 000 ⇔ x ≥ 31,67."
+            },
+            {
+              "dap_an": "11",
+              "ma": "QUEN_TRU_CHI",
+              "lo_hong": "Lấy cả 30 000 đồng mẹ cho làm tiền tiết kiệm mỗi ngày: 50 000 + 30 000x ≥ 380 000 ⇔ x ≥ 11."
+            },
+            {
+              "dap_an": "27,5",
+              "ma": "SO_THUC",
+              "lo_hong": "Trả lời nghiệm thực, không lấy số nguyên (số ngày)."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H3: bốn lỗi (làm tròn, quên phần có sẵn, quên trừ phần chi, không lấy nguyên) cho bốn số khác nhau.",
+        "H6: là câu 'ít nhất → làm tròn lên' có phần có sẵn; khác CAU2C-06 (phần trăm lãi suất)."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n nhỏ nhất thoả điều kiện của đề → 28, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-06",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "gui-tiet-kiem-lai-suat",
+      "nguon": {
+        "de": "THCS Thành Công, đề khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 3.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+        "nguyen_van": "Ông Minh gửi tiền tiết kiệm kì hạn 12 tháng ở một ngân hàng với lãi suất 6,5%/năm. Ông Minh dự định tổng số tiền nhận được sau khi gửi 12 tháng ít nhất là 319 500 000 đồng. Hỏi ông Minh phải gửi số tiền tiết kiệm ít nhất là bao nhiêu để đạt được dự định đó?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ lãi 6,5%/năm. Đề gốc ra đúng 300 000 000 đồng (chia hết) nên không đo làm tròn. Đổi mục tiêu thành 308 triệu đồng và thêm điều kiện 'số tiền gửi là số tròn triệu đồng' để đáp số phải làm tròn lên: 308/1,065 ≈ 289,2 → 290.",
+      "de_bai": "Ông Minh gửi tiền tiết kiệm kì hạn 12 tháng ở một ngân hàng với lãi suất 6,5%/năm. Ông muốn sau 12 tháng nhận được tổng số tiền (cả gốc và lãi) ít nhất là 308 triệu đồng. Biết số tiền gửi là một số tròn triệu đồng. Hỏi ông Minh phải gửi ít nhất bao nhiêu triệu đồng?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số tiền gửi ít nhất (triệu đồng).",
+          "kieu": "int",
+          "dap_an": "290",
+          "chap_nhan": [],
+          "don_vi": "triệu đồng",
+          "loi_giai": [
+            "Gọi x (triệu đồng) là số tiền ông Minh gửi (x ∈ ℕ*).",
+            "Sau 12 tháng ông nhận x + 6,5%·x = 1,065x (triệu đồng).",
+            "Ta có bất phương trình 1,065x ≥ 308 ⇔ x ≥ 308/1,065 ≈ 289,2.",
+            "x là số tự nhiên nhỏ nhất thoả mãn nên x = 290 (gửi 289 triệu chỉ nhận 307,785 triệu).",
+            "Vậy ông Minh phải gửi ít nhất 290 triệu đồng."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "289",
+              "ma": "LAM_TRON_XUONG",
+              "lo_hong": "Làm tròn 289,2 theo quy tắc thường thành 289: chưa đạt 308 triệu."
+            },
+            {
+              "dap_an": "288",
+              "ma": "TRU_PHAN_TRAM_SAI",
+              "lo_hong": "Tính số tiền gửi bằng 308 − 6,5%·308 = 287,98 (lấy lãi trên số tiền nhận, không phải trên tiền gửi) rồi làm tròn lên 288."
+            },
+            {
+              "dap_an": "289,2",
+              "ma": "SO_THUC",
+              "lo_hong": "Trả lời nghiệm thực, không lấy số tròn triệu như đề yêu cầu."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ghi rõ 'số tròn triệu đồng' và hỏi theo đơn vị triệu đồng để không phải gõ số 9 chữ số.",
+        "H2: 308/1,065 không nguyên; ba đáp số sai 288, 289, 289,2 đều khác 290.",
+        "H5: phép chia cho 1,065 bấm máy tính được (đề Hà Nội cho dùng máy tính cầm tay)."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n nhỏ nhất thoả điều kiện của đề → 290, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-07",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "doi-diem-thuong-phan-co-dinh",
+      "nguon": {
+        "de": "TH&THCS Tiên Dương, đề kiểm tra giữa HK1 (mã đề 01)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 3",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+        "nguyen_van": "Giải bài toán bằng cách lập bất phương trình. Để khuyến khích phong trào đọc sách, Câu lạc bộ Văn học trường cấp cho mỗi học sinh một sổ tích điểm. Bạn Mai đã tích lũy được 95 điểm thưởng. Mai muốn dùng điểm để đổi 3 cuốn truyện tranh làm phần thưởng và một số quyển sổ tay học tập. Biết rằng, để đổi 1 cuốn truyện tranh cần 12 điểm, còn 1 quyển sổ tay học tập cần 15 điểm. Hỏi bạn Mai có thể đổi được nhiều nhất bao nhiêu quyển sổ tay học tập?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi 95 → 120 điểm, 3 → 4 truyện, 12 → 14 điểm/truyện (giữ 15 điểm/sổ) để bốn lỗi (làm tròn lên, quên phần truyện, chỉ trừ một truyện) cho bốn số khác nhau.",
+      "de_bai": "Để khuyến khích phong trào đọc sách, Câu lạc bộ Văn học của trường cấp cho mỗi học sinh một sổ tích điểm. Bạn Mai đã tích lũy được 120 điểm thưởng. Mai muốn dùng điểm để đổi 4 cuốn truyện tranh và một số quyển sổ tay. Biết rằng để đổi 1 cuốn truyện tranh cần 14 điểm, còn 1 quyển sổ tay cần 15 điểm. Hỏi Mai có thể đổi được nhiều nhất bao nhiêu quyển sổ tay?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Số quyển sổ tay nhiều nhất.",
+          "kieu": "int",
+          "dap_an": "4",
+          "chap_nhan": [],
+          "don_vi": "quyển",
+          "loi_giai": [
+            "Gọi x là số quyển sổ tay Mai đổi (x ∈ ℕ).",
+            "Số điểm cần dùng: 4 · 14 + 15x = 56 + 15x.",
+            "Ta có bất phương trình 56 + 15x ≤ 120 ⇔ 15x ≤ 64 ⇔ x ≤ 4,27 (≈).",
+            "x là số tự nhiên lớn nhất thoả mãn nên x = 4.",
+            "Vậy Mai đổi được nhiều nhất 4 quyển sổ tay."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5",
+              "ma": "LAM_TRON_LEN",
+              "lo_hong": "Làm tròn 4,27 lên 5: cần 56 + 75 = 131 điểm, quá 120."
+            },
+            {
+              "dap_an": "8",
+              "ma": "QUEN_PHAN_CO_DINH",
+              "lo_hong": "Quên 4 cuốn truyện: 15x ≤ 120 ⇔ x ≤ 8."
+            },
+            {
+              "dap_an": "7",
+              "ma": "NHAN_THIEU_SO_LUONG",
+              "lo_hong": "Chỉ trừ điểm của 1 cuốn truyện: 14 + 15x ≤ 120 ⇔ x ≤ 7,07."
+            },
+            {
+              "dap_an": "4,27",
+              "ma": "SO_THUC",
+              "lo_hong": "Trả lời nghiệm thực, không lấy số nguyên."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số nhỏ (4) nhưng không đoán được vì 120/15 = 8 là số 'đẹp' của lỗi quên phần truyện.",
+        "H6: bối cảnh điểm thưởng, khác tiền/khối lượng."
+      ],
+      "phut": 2,
+      "kiem_tra": "Script /tmp: dò mọi số nguyên n (tiền tính bằng phân số đúng, không làm tròn), lấy n lớn nhất thoả điều kiện của đề → 4, trùng dap_an. Dò lại điều kiện của từng lỗi → đúng các đáp án sai đã ghi; các đáp án sai khác nhau và khác đáp án đúng."
+    },
+    {
+      "id": "CAU2C-08",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "diem-trung-binh-he-so",
+      "nguon": {
+        "de": "THCS Yên Nghĩa, đề khảo sát tháng 11",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.2",
+        "url": "https://thcs.toanmath.com/2026/12/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-yen-nghia-ha-noi.html",
+        "nguyen_van": "Giải bài toán bằng cách lập bất phương trình. Trong một kì thi gồm ba môn Toán, Ngữ văn và Tiếng Anh. Điểm môn Toán và môn Ngữ văn tính theo hệ số 2, điểm môn Tiếng Anh tính theo hệ số 1. Để trúng tuyển, điểm số trung bình của ba môn ít nhất phải bằng 8 . Bạn Linh đã đạt 9,0 điểm môn Toán và 7,5 điểm môn Ngữ văn. Hãy tìm điểm số tối thiểu môn Tiếng Anh mà bạn Linh phải đạt để trúng tuyển?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi điểm Toán 9,0 → 7,5 và Văn 7,5 → 8,25; đổi hệ số: Toán, Văn hệ số 1, Tiếng Anh hệ số 2 (đề gốc Tiếng Anh hệ số 1) để em phải đọc kĩ môn nào hệ số mấy. Đáp số 8,125 → vì điểm là bội của 0,25 nên tối thiểu 8,25 (thêm bước làm tròn lên theo thang điểm, đề gốc ra đúng 7 nên không có bước này). Thay câu bể nước (chỉ chia rồi lấy phần nguyên).",
+      "de_bai": "Trong một kì thi gồm ba môn Toán, Ngữ văn và Tiếng Anh, điểm môn Toán và môn Ngữ văn tính hệ số 1, điểm môn Tiếng Anh tính hệ số 2. Để trúng tuyển, điểm trung bình của ba môn (đã tính hệ số) ít nhất phải bằng 8. Bạn Linh đạt 7,5 điểm môn Toán và 8,25 điểm môn Ngữ văn. Biết điểm mỗi môn là bội của 0,25. Hỏi điểm môn Tiếng Anh tối thiểu mà Linh phải đạt để trúng tuyển là bao nhiêu?",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Điểm môn Tiếng Anh tối thiểu.",
+          "kieu": "ans",
+          "dap_an": "8,25",
+          "chap_nhan": ["8.25", "33/4"],
+          "don_vi": "điểm",
+          "loi_giai": [
+            "Gọi x là điểm môn Tiếng Anh của Linh (0 ≤ x ≤ 10, x là bội của 0,25).",
+            "Điểm trung bình: (7,5 + 8,25 + 2x)/4.",
+            "Ta có bất phương trình (7,5 + 8,25 + 2x)/4 ≥ 8 ⇔ 15,75 + 2x ≥ 32 ⇔ 2x ≥ 16,25 ⇔ x ≥ 8,125.",
+            "x là bội của 0,25 nhỏ nhất thoả mãn nên x = 8,25.",
+            "Vậy Linh phải đạt tối thiểu 8,25 điểm môn Tiếng Anh."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "8,125",
+              "ma": "SO_THUC",
+              "lo_hong": "Dừng ở nghiệm x ≥ 8,125, không lấy theo thang điểm (bội của 0,25) như đề cho."
+            },
+            {
+              "dap_an": "8",
+              "ma": "LAM_TRON_XUONG",
+              "lo_hong": "Làm tròn 8,125 xuống 8 (theo bội 0,25 gần nhất): TB chỉ được 7,94, không trúng tuyển."
+            },
+            {
+              "dap_an": "4,25",
+              "ma": "CHIA_SO_MON",
+              "lo_hong": "Chia cho số môn (3) thay vì tổng hệ số (4): (15,75 + 2x)/3 ≥ 8 ⇔ x ≥ 4,125, lấy 4,25."
+            },
+            {
+              "dap_an": "8,5",
+              "ma": "NHAM_HE_SO",
+              "lo_hong": "Gán hệ số 2 cho Toán và Văn, hệ số 1 cho Tiếng Anh (như đề quen thuộc): (2·7,5 + 2·8,25 + x)/5 ≥ 8 ⇔ x ≥ 8,5."
+            }
+          ],
+          "manh": "P2T"
+        }
+      ],
+      "kieu_hong": [
+        "H1: ghi rõ điểm là bội của 0,25 để 'tối thiểu' chỉ có một đáp số.",
+        "H3: đọc sai hệ số (8,5), làm tròn xuống (8), dừng ở số thực (8,125) cho đáp số khác nhau.",
+        "H6: là câu duy nhất có trung bình có hệ số và đáp số thập phân."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp: dò mọi điểm Tiếng Anh x là bội của 0,25 trong [0; 10] (phân số đúng), lấy x nhỏ nhất có (7,5 + 8,25 + 2x)/4 ≥ 8 → 8,25, trùng dap_an. Dò lại điều kiện của từng lỗi (chia 3, hệ số 2–2–1, làm tròn xuống) → 4,25; 8,5; 8; các đáp án sai khác nhau và khác đáp án."
+    },
+    {
+      "id": "CAU2C-09",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "bpt-mau-so-am",
+      "nguon": {
+        "de": "THCS & THPT Lương Thế Vinh, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 2.1 b)",
+        "url": "https://thi.tuyensinh247.com/de-thi-giua-hoc-ki-i-mon-toan-lop-9-truong-thcs-thpt-luong-the-vinh-hn-c30a91491.html (PDF bản toanmath: thcs-pdf/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-luong-the-vinh-ha-noi.pdf)",
+        "nguyen_van": "b) Giải bất phương trình sau: (1 − 3x)/6 − x + 2 > (x + 5)/(−8).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ khung: phân thức − x + hằng số > phân thức có mẫu ÂM (Nguyễn Trường Tộ cũng có (3x − 2)/(−6)). Đổi mẫu 6, −8 thành 2, −6 (mẫu chung 6) cho tính tay nhanh; đáp số x < 3/2 thay vì 67/33. Đo: chia cho số âm phải đổi chiều, mẫu âm, nhân hằng/hạng tử không có mẫu với mẫu chung.",
+      "de_bai": "Giải bất phương trình: (1 − x)/2 − x + 1 > (x + 3)/(−6).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của bất phương trình.",
+          "kieu": "ans",
+          "dap_an": "x < 3/2",
+          "chap_nhan": ["x < 1,5", "3/2 > x"],
+          "loi_giai": [
+            "Nhân hai vế với 6 (số dương, giữ chiều): 3(1 − x) − 6x + 6 > −(x + 3).",
+            "3 − 3x − 6x + 6 > −x − 3 ⇔ −9x + 9 > −x − 3 ⇔ −8x > −12.",
+            "Chia hai vế cho −8 (số âm, đổi chiều): x < 3/2.",
+            "Vậy nghiệm của bất phương trình là x < 3/2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x > 3/2",
+              "ma": "CHIA_AM_KHONG_DOI_CHIEU",
+              "lo_hong": "Từ −8x > −12 chia cho −8 nhưng giữ nguyên chiều."
+            },
+            {
+              "dap_an": "x < 3/5",
+              "ma": "MAU_AM",
+              "lo_hong": "Coi (x + 3)/(−6) như (x + 3)/6 (bỏ dấu trừ của mẫu): 9 − 9x > x + 3 ⇔ x < 3/5."
+            },
+            {
+              "dap_an": "x < 7/3",
+              "ma": "NHAN_THIEU",
+              "lo_hong": "Không nhân −x + 1 với 6: 3(1 − x) − x + 1 > −(x + 3) ⇔ −3x > −7 ⇔ x < 7/3."
+            },
+            {
+              "dap_an": "x ≤ 3/2",
+              "ma": "DAU_KHONG_NGHIEM",
+              "lo_hong": "Đổi bất phương trình chặt thành không chặt (> thành ≥ rồi đổi chiều thành ≤)."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H2: ô trả lời chung có nút ≥ ≤ > <, không lộ chiều của bất đẳng thức.",
+        "H3: ba lỗi ở ba bước (khử mẫu âm, nhân phân phối, chia số âm) cho ba đáp số khác nhau.",
+        "H1: nhận x < 1,5 và 3/2 > x."
+      ],
+      "phut": 3,
+      "kiem_tra": "Script /tmp (sympy): đọc lại bất phương trình từ de_bai, solveset → (−∞; 3/2), trùng dap_an. Giải lại bất phương trình của từng lỗi → đúng đáp án sai đã ghi; không trùng nhau, không trùng đáp án."
+    },
+    {
+      "id": "CAU2C-10",
+      "vi_tri": "BAI:CAU2C",
+      "dang": "bpt-khai-trien-tich-x2-triet-tieu",
+      "nguon": {
+        "de": "THCS Nghĩa Tân, đề kiểm tra giữa HK1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.3",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-nghia-tan-ha-noi.html",
+        "nguyen_van": "3) Giải bất phương trình: (x + 3)(x − 2) < x² + 4x.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ dạng tích hai nhị thức so với tam thức, khai triển thì x² triệt tiêu, còn bất phương trình bậc nhất có hệ số x âm (phải đổi chiều). Đổi thành (x − 4)(x + 3) > x² + 2x − 5; đáp số x < −7/3. Thay câu BPT có mẫu số thứ hai (trùng dạng với CAU2C-09).",
+      "de_bai": "Giải bất phương trình: (x − 4)(x + 3) > x² + 2x − 5.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "a",
+          "hoi": "Nghiệm của bất phương trình.",
+          "kieu": "ans",
+          "dap_an": "x < -7/3",
+          "chap_nhan": ["-7/3 > x"],
+          "loi_giai": [
+            "Khai triển: (x − 4)(x + 3) = x² − x − 12.",
+            "x² − x − 12 > x² + 2x − 5 ⇔ −x − 2x > −5 + 12 ⇔ −3x > 7.",
+            "Chia hai vế cho −3 (đổi chiều): x < −7/3.",
+            "Vậy nghiệm của bất phương trình là x < −7/3."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x > -7/3",
+              "ma": "CHIA_AM_KHONG_DOI_CHIEU",
+              "lo_hong": "Từ −3x > 7 chia cho −3 nhưng giữ nguyên chiều."
+            },
+            {
+              "dap_an": "x < -7",
+              "ma": "NHAN_DA_THUC",
+              "lo_hong": "Khai triển (x − 4)(x + 3) thành x² + x − 12 (sai hệ số của x): x − 12 > 2x − 5 ⇔ x < −7."
+            },
+            {
+              "dap_an": "x < 17/3",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển −12 sang vế phải không đổi dấu: −3x > −5 − 12 = −17 ⇔ x < 17/3."
+            }
+          ],
+          "manh": "P2"
+        }
+      ],
+      "kieu_hong": [
+        "H2: ô trả lời chung có nút ≥ ≤ > <, không lộ chiều.",
+        "H3: khai triển sai, chuyển vế sai, chia số âm: ba lỗi ra ba đáp số khác nhau.",
+        "H6: khác CAU2C-09 (BPT có mẫu số âm): câu này không có mẫu, đo khai triển tích và đổi chiều."
+      ],
+      "phut": 2,
+      "kiem_tra": "Script /tmp (sympy): đọc lại bất phương trình từ de_bai, solveset → (−∞; −7/3), trùng dap_an. Giải lại bất phương trình của từng lỗi → đúng đáp án sai đã ghi; không trùng nhau, không trùng đáp án."
+    }
+  ]
+}

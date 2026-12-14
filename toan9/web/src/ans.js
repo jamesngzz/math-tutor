@@ -26,7 +26,8 @@ export function parseNum(s) {
 }
 
 const FLIP = { '<': '>', '>': '<', '≤': '≥', '≥': '≤' };
-// trả về { t: 'nums', v: [F] } | { t: 'ineq', s, a } | { t: 'pair', v: [F, F] } | { t: NONE } | { t: UNDEF } | null
+// trả về { t: 'nums', v: [F] } | { t: 'ineq', s, a } | { t: 'pair', v: [F, F] } | { t: 'cond', v: [{ s, a }] }
+//        | { t: NONE } | { t: UNDEF } | null
 export function parseAns(raw, btn) {
   if (btn === NONE || btn === UNDEF) return { t: btn };
   let s = String(raw || '')
@@ -36,7 +37,39 @@ export function parseAns(raw, btn) {
     .replace(/>=|=>/g, '≥')
     .replace(/\s+/g, '');
   if (!s) return null;
+  // em gõ chữ thay cho bấm nút
+  if (/^(vônghiệm|ptvônghiệm|khôngcó(giátrịnào|nghiệm)?|không(có)?xácđịnh)$/i.test(s))
+    return { t: /xácđịnh/i.test(s) ? UNDEF : NONE };
+  // đơn vị em gõ kèm đáp số (56°, 6cm, 12,5m²): bỏ đi, chỉ chấm số
+  s = s.replace(/(°|độ|(?:k|d|c|m)?m[²³23]?|lít|giờ|phút|ngày)$/i, '');
+  s = s.replace(/!=|<>|=\/=/g, '≠').replace(/khác/gi, '≠');
   s = s.replace(/^S=/i, '').replace(/^\{|\}$/g, '');
+  // danh sách điều kiện (câu điều kiện xác định): "x ≥ 0; x ≠ 25", "x > 0, x ≠ 9", "x≥0 và x≠4"
+  // bất đẳng thức kép "0 ≤ x < 121/4" là hai điều kiện "x ≥ 0" và "x < 121/4"
+  const cs = s
+    .split(/;|,(?=x)|và/i)
+    .filter(Boolean)
+    .flatMap((z) => {
+      const d = z.match(/^([^<>≤≥x]+)([<>≤≥])x([<>≤≥])(.+)$/i);
+      return d ? [`${d[1]}${d[2]}x`, `x${d[3]}${d[4]}`] : [z];
+    });
+  if (cs.length > 1 || /≠/.test(s)) {
+    const v = cs.map((z) => {
+      const m1 = z.match(/^x([<>≤≥≠])(.+)$/i);
+      if (m1) {
+        const a = parseNum(m1[2]);
+        return a ? { s: m1[1], a } : null;
+      }
+      const m2 = z.match(/^(.+)([<>≤≥])x$/i);
+      if (m2) {
+        const a = parseNum(m2[1]);
+        return a ? { s: FLIP[m2[2]], a } : null;
+      }
+      return null;
+    });
+    if (v.every(Boolean)) return { t: 'cond', v };
+    if (/≠/.test(s)) return null;
+  }
   // bất đẳng thức: x > a hoặc a < x
   let m = s.match(/^x([<>≤≥])(.+)$/i);
   if (m) {
@@ -55,7 +88,7 @@ export function parseAns(raw, btn) {
       b = parseNum(m[2]);
     return a && b ? { t: 'pair', v: [a, b] } : null;
   }
-  m = s.match(/^x=([^;,]+)[;,]y=(.+)$/i) || s.match(/^y=([^;,]+)[;,]x=(.+)$/i);
+  m = s.match(/^x=(.+?)[;,]y=(.+)$/i) || s.match(/^y=(.+?)[;,]x=(.+)$/i); // "x=0,05;y=1/30": dấu phẩy thập phân không phải dấu tách
   if (m) {
     const a = parseNum(m[1]),
       b = parseNum(m[2]);
@@ -79,6 +112,72 @@ export function parseAns(raw, btn) {
   return v.length && v.every(Boolean) ? { t: 'nums', v } : null;
 }
 
+// Danh sách điều kiện về dạng chuẩn: bỏ trùng; "x ≥ a" và "x ≠ a" cùng lúc là "x > a"; sắp xếp để so sánh.
+export function normCond(v) {
+  const L = [];
+  for (const c of v) if (!L.some((z) => z.s === c.s && z.a.eq(c.a))) L.push(c);
+  for (const c of L.filter((z) => z.s === '≥')) {
+    const i = L.findIndex((z) => z.s === '≠' && z.a.eq(c.a));
+    if (i >= 0) {
+      L.splice(i, 1);
+      c.s = '>';
+    }
+  }
+  return L.map((c) => `${c.s}${c.a.txt()}`).sort();
+}
+const asCond = (a) => (a.t === 'cond' ? a.v : a.t === 'ineq' ? [{ s: a.s, a: a.a }] : null);
+const condEq = (k, a) => {
+  const x = asCond(a);
+  return !!x && normCond(k).join('|') === normCond(x).join('|');
+};
+// Chấm câu điều kiện xác định theo phần chênh lệch (một câu có thể sai nhiều chỗ: ghi hết các mã)
+function condErrs(key, a) {
+  const x = asCond(a);
+  if (!x) return null;
+  const K = normCond(key.v),
+    A = normCond(x);
+  const e = [],
+    notes = [];
+  const kIneq = K.find((z) => /^[<>≤≥]/.test(z)),
+    aIneq = A.find((z) => /^[<>≤≥]/.test(z));
+  if (kIneq && !aIneq) {
+    e.push('NOROOT');
+    notes.push('Thiếu điều kiện để căn bậc hai có nghĩa');
+  } else if (kIneq && aIneq && kIneq !== aIneq) {
+    e.push(kIneq[0] === '>' && aIneq[0] === '≥' ? 'STRICT' : 'ROOT');
+    notes.push(
+      kIneq[0] === '>' && aIneq[0] === '≥'
+        ? '√x nằm ở mẫu thì phải khác 0: x > 0, không phải x ≥ 0'
+        : 'Điều kiện để căn bậc hai có nghĩa chưa đúng',
+    );
+  }
+  const kNe = K.filter((z) => z[0] === '≠'),
+    aNe = A.filter((z) => z[0] === '≠');
+  const miss = kNe.filter((z) => !aNe.includes(z)),
+    extra = aNe.filter((z) => !kNe.includes(z));
+  for (const m of miss) {
+    const val = m.slice(1);
+    const want = parseNum(val);
+    const sq = extra.find((z) => {
+      const r = parseNum(z.slice(1));
+      return r && want && r.sqr().eq(want);
+    });
+    if (sq) {
+      e.push('NOSQ');
+      notes.push(`Mẫu bằng 0 khi √x = ${sq.slice(1)}, tức là x = ${val}: nhớ bình phương`);
+      extra.splice(extra.indexOf(sq), 1);
+    } else {
+      e.push('NODEN');
+      notes.push(`Thiếu điều kiện mẫu khác 0 (x ≠ ${val})`);
+    }
+  }
+  if (extra.length) {
+    e.push('POS');
+    notes.push('Có điều kiện thừa: mẫu dạng √x + p luôn dương nên không cần loại giá trị nào');
+  }
+  return e.length ? { ok: false, e, note: notes.join('. ') } : null;
+}
+
 // Đáp án đúng của một câu ở dạng chuẩn: { t: 'num', v: F } | { t: 'set', v: [F] } | { t: 'ineq', s, a } | { t: 'pair', v } | { t: NONE } | { t: UNDEF }
 const sameAns = (key, a) => {
   if (!a) return false;
@@ -93,6 +192,7 @@ const sameAns = (key, a) => {
   if (key.t === 'set') return (a.t === 'nums' && setEq(a.v, key.v)) || (a.t === NONE && key.v.length === 0);
   if (key.t === 'ineq') return a.t === 'ineq' && a.s === key.s && a.a.eq(key.a);
   if (key.t === 'pair') return a.t === 'pair' && a.v[0].eq(key.v[0]) && a.v[1].eq(key.v[1]);
+  if (key.t === 'cond') return condEq(key.v, a);
   return false;
 };
 
@@ -100,6 +200,12 @@ const sameAns = (key, a) => {
 export function gradeAns(key, a, errs = []) {
   if (sameAns(key, a)) return { ok: true, e: [] };
   for (const [w, code, note] of errs) if (sameAns(w, a)) return { ok: false, e: [code], note };
+  if (key.t === 'cond') {
+    // em chỉ gõ số bị loại (thói quen "x khác số nào"): coi như ghi x ≠ … và thiếu điều kiện căn
+    const b = a.t === 'nums' ? { t: 'cond', v: a.v.map((z) => ({ s: '≠', a: z })) } : a;
+    if (sameAns(key, b)) return { ok: true, e: [] };
+    return condErrs(key, b) || { ok: false, e: ['X'] };
+  }
   // lỗi chung: căn bậc hai cho hai giá trị ±
   if (
     key.t === 'num' &&
@@ -125,9 +231,19 @@ export function gradeAns(key, a, errs = []) {
 // Đổi câu do toan9/generators sinh ra sang dạng chuẩn ở trên.
 export function keyOf(it) {
   if (it.kind === 'num')
-    return { key: { t: 'num', v: it.ans }, errs: it.errs.map(([w, c, n]) => [{ t: 'num', v: w }, c, n]) };
+    return {
+      key: { t: 'num', v: it.ans, dec: !!it.dec },
+      errs: it.errs.map(([w, c, n]) => [{ t: 'num', v: w, dec: !!it.dec }, c, n]),
+    };
   if (it.kind === 'set')
     return { key: { t: 'set', v: it.ans }, errs: it.errs.map(([w, c, n]) => [{ t: 'set', v: w }, c, n]) };
+  if (it.kind === 'ineq')
+    return {
+      key: { t: 'ineq', s: it.ans.s, a: it.ans.a },
+      errs: it.errs.map(([w, c, n]) => [{ t: 'ineq', s: w.s, a: w.a }, c, n]),
+    };
+  if (it.kind === 'cond')
+    return { key: { t: 'cond', v: it.ans }, errs: it.errs.map(([w, c, n]) => [{ t: 'cond', v: w }, c, n]) };
   if (it.kind === 'parts' && it.parts.length === 2 && it.parts[1].kind === 'sign') {
     // bất phương trình: phần số a và phần dấu
     const [pa, ps] = it.parts;
@@ -150,15 +266,18 @@ export function keyOf(it) {
   return null;
 }
 
+const mnDec = (x) => String(+x.toFixed(4)).replace('.', ',').replace('-', '−');
 export const showAns = (a) => {
   if (!a) return '';
   const f = (z) => z.txt().replace('-', '−');
   if (a.t === NONE) return 'không có / vô nghiệm';
   if (a.t === UNDEF) return 'không xác định';
-  if (a.t === 'num') return f(a.v);
+  // đáp số đã làm tròn (bài thực tế): hiện dạng thập phân như em gõ (56,5), không hiện 113/2
+  if (a.t === 'num') return a.dec && a.v.d !== 1 ? mnDec(a.v.val()) : f(a.v);
   if (a.t === 'nums' || a.t === 'set') return a.v.map(f).join('; ') || 'không có';
   if (a.t === 'ineq') return `x ${a.s} ${f(a.a)}`;
   if (a.t === 'pair') return `(${f(a.v[0])}; ${f(a.v[1])})`;
   if (a.t === 'real') return a.raw || a.txt || String(+a.v.toFixed(4));
+  if (a.t === 'cond') return a.v.map((c) => `x ${c.s} ${f(c.a)}`).join('; ');
   return String(a);
 };

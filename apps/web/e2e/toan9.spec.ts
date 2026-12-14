@@ -19,21 +19,16 @@ test('toan9: chẩn đoán chạy độc lập, không gọi API Toán 7, không
   // làm 3 câu đầu bằng đáp án đúng (đọc từ hook kiểm thử), rồi bỏ qua một câu
   for (let i = 0; i < 3; i++) {
     const cur = await page.evaluate(() => {
-      type Fr = { n: number; d: number };
-      type Key = { t: string; v?: Fr | Fr[]; s?: string; a?: Fr };
-      const c = (window as unknown as { __t9: { cur: { kind: string; it: { ans: string }; key: Key } } }).__t9
-        .cur;
-      const f = (z: Fr) => (z.d === 1 ? String(z.n) : `${z.n}/${z.d}`);
-      if (c.kind === 'choice') return { choice: c.it.ans };
-      const k = c.key;
-      if (k.t === 'num') return { text: f(k.v as Fr) };
-      if (k.t === 'set')
-        return (k.v as Fr[]).length ? { text: (k.v as Fr[]).map(f).join('; ') } : { btn: 'NONE' };
-      if (k.t === 'ineq') return { text: `x ${k.s} ${f(k.a as Fr)}` };
-      if (k.t === 'pair') return { text: `(${(k.v as Fr[]).map(f).join('; ')})` };
-      return { btn: k.t };
+      const y = (
+        window as unknown as {
+          __t9: { cur: { y: { kind: string; ans: string; raw: string; choices: string[] } } };
+        }
+      ).__t9.cur.y;
+      if (y.kind === 'choice') return { pick: y.choices.indexOf(y.ans) };
+      if (y.raw === 'NONE' || y.raw === 'UNDEF') return { btn: y.raw };
+      return { text: y.raw };
     });
-    if ('choice' in cur) await page.locator('.opt').filter({ hasText: cur.choice }).first().click();
+    if ('pick' in cur) await page.locator('.opt').nth(cur.pick).click();
     else if ('btn' in cur) await page.locator(`.tog[data-b="${cur.btn}"]`).click();
     else await page.fill('#i0', cur.text as string);
     await page.click('#chk');
@@ -66,5 +61,83 @@ test('toan9: gõ bàn phím vào ô trả lời được, Enter vẫn nộp bài
   await expect(box).toHaveValue('-1,');
   await page.keyboard.type('5');
   await page.keyboard.press('Enter');
-  await expect(page.locator('.top .small')).not.toHaveText('1/27');
+  // Enter đã nộp: câu trả lời được ghi (số thứ tự câu có thể giữ nguyên nếu máy hỏi lại câu khác cùng mảnh — D-001)
+  await expect
+    .poll(() =>
+      page.evaluate(() => (window as unknown as { __t9: { S: { logs: unknown[] } } }).__t9.S.logs.length),
+    )
+    .toBe(1);
+});
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- dữ liệu câu hỏi đọc từ trang, kiểu tự do
+type Loose = any;
+
+// Thiết kế lại 14/12: đi hết bài chẩn đoán (câu từ ngân hàng soạn sẵn), làm đúng hết thì kết quả phải báo đúng hết.
+test('toan9: làm hết bài chẩn đoán mới, đúng hết, kết quả đúng hết, không lỗi trang', async ({ page }) => {
+  test.setTimeout(120_000);
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/toan9/chan-doan');
+  await page.fill('#nm', 'T9-TEST');
+  await page.click('#new');
+  for (let step = 0; step < 80; step++) {
+    if (await page.locator('h1', { hasText: 'Kết quả bài chẩn đoán' }).isVisible()) break;
+    if (await page.locator('#nx').isVisible()) {
+      await page.click('#nx');
+      continue;
+    }
+    const a = await page.evaluate(() => {
+      const c = (window as unknown as { __t9: { cur: Loose } }).__t9.cur;
+      if (c.t === 'tb')
+        return {
+          tb: { bad: c.it.bad, loc: c.it.bad ? c.it.loc[0] : null, type: c.it.bad ? c.it.type : null },
+        };
+      // Phần 1 và Phần 2: mỗi ý mang sẵn đáp án đúng như em gõ (raw) từ ngân hàng câu
+      const y = c.y;
+      if (y.kind === 'choice') return { pick: y.choices.indexOf(y.ans) };
+      if (y.kind === 'two')
+        return {
+          two: String(y.raw)
+            .replace(/^\(|\)$/g, '')
+            .split(';')
+            .map((z: string) => z.trim()),
+        };
+      if (y.raw === 'NONE' || y.raw === 'UNDEF') return { btn: y.raw };
+      return { text: String(y.raw) };
+    });
+    if ('tb' in a) {
+      const t = a.tb as { bad: boolean; loc: string; type: number };
+      await page
+        .locator('.opts')
+        .first()
+        .locator('.opt')
+        .nth(t.bad ? 1 : 0)
+        .click();
+      if (t.bad) {
+        await page.locator(`.paper [data-p="${t.loc}"]`).click();
+        await page.locator('#types .opt').nth(t.type).click();
+      }
+    } else if ('pick' in a)
+      await page
+        .locator('.opt')
+        .nth(a.pick as number)
+        .click();
+    else if ('btn' in a) await page.locator(`.tog[data-b="${a.btn}"]`).first().click();
+    else if ('two' in a) {
+      const v = a.two as string[];
+      await page.fill('#t0', v[0]!);
+      await page.fill('#t1', v[1]!);
+    } else await page.fill('#i0', a.text as string);
+    await page.click('#chk');
+  }
+  await expect(page.locator('h1')).toHaveText('Kết quả bài chẩn đoán');
+  const logs = await page.evaluate(
+    () =>
+      (window as unknown as { __t9: { S: { logs: { ok: boolean; p: string; k: string; a?: unknown }[] } } })
+        .__t9.S.logs,
+  );
+  const wrong = logs.filter((l) => !l.ok);
+  expect(wrong, JSON.stringify(wrong)).toEqual([]);
+  expect(logs.filter((l) => l.p === 'tb').length).toBe(7);
+  expect(errors).toEqual([]);
 });

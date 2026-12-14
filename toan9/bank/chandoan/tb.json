@@ -1,0 +1,1747 @@
+{
+  "nhom": "tb",
+  "soan_ngay": "2026-12-14",
+  "sua_vong": 2,
+  "quy_uoc": {
+    "loai": {
+      "1": "Thiếu điều kiện (ĐKXĐ, điều kiện của ẩn)",
+      "2": "Không đối chiếu với điều kiện",
+      "3": "Thiếu kết luận, hoặc kết luận chưa trả lời câu hỏi",
+      "4": "Thiếu đơn vị, thiếu dấu ≈, hoặc làm tròn sai yêu cầu",
+      "5": "Thiếu lý do, hoặc dùng điều chưa được chứng minh",
+      "6": "Tính toán hoặc biến đổi sai",
+      "0": "Lời giải đủ điểm"
+    },
+    "ranh_gioi_cac_loai": [
+      "Loại 1 vs 2: loại 1 = điều kiện không được viết ra hoặc viết thiếu/sai (đề KHÔNG cho sẵn); loại 2 = điều kiện đã có (đề cho hoặc em đã viết đúng) nhưng giá trị tìm được/giá trị thay vào không được kiểm. Đề có sẵn điều kiện thì không bao giờ là loại 1.",
+      "Loại 2 vs 3: lời giải loại 3 luôn có dòng đối chiếu/kết hợp điều kiện; chỉ câu \"Vậy …\" thiếu hoặc trả lời sai đối tượng.",
+      "Loại 1 vs 4 ở dòng gọi ẩn: loại 1 có đơn vị nhưng không có điều kiện; loại 4 có điều kiện nhưng không có đơn vị.",
+      "Loại 4 vs 6: loại 4 là số đúng nhưng viết sai hình thức (≈, đơn vị, số chữ số làm tròn); loại 6 là con số/biểu thức sai.",
+      "Loại 5 gồm cả bài đại số lẫn bài hình: (a) khẳng định không có lý do (ví dụ \"P > 0 nên |P| = P\" không giải thích vì sao P > 0, đúng dòng Giảng Võ \"HS không chứng minh P > 0 trừ 0,25 đ\"); (b) dùng điều đề không cho mà chưa chứng minh (nhìn hình thấy vuông, thấy bằng nhau).",
+      "Loại 4 gồm cả làm tròn giữa chừng làm sai chữ số cuối (phép tính tự nó đúng); loại 6 gồm mọi sai về toán ở một dòng: tính, biến đổi, dùng sai tỉ số/công thức.",
+      "Dòng sau dòng lỗi được tính đúng THEO dòng lỗi (hệ quả); không có lỗi thứ hai độc lập."
+    ],
+    "dong_loi": "Số thứ tự dòng (đếm từ 1) chứa lỗi. Nếu thieu_dong = true thì lỗi là THIẾU HẲN một dòng, nằm ngay sau dòng dong_loi (với TB1-01: trước dòng 1).",
+    "loc": "Các chỗ bấm được chấp nhận, cùng quy ước với web/src/trinhbay.js: \"Lk\" = dòng thứ k (đếm từ 0), \"Gk\" = khe sau dòng thứ k (G0 = trước dòng đầu).",
+    "html": "Phân số <span class=\"fr\">, căn <span class=\"sq\">, hệ <span class=\"he\"> đúng khuôn generators/core.js và trinhbay.js; tên góc viết chữ thường \"góc ABC\".",
+    "hinh": "hinh = null hoặc object theo khuôn chung toan9/bank/chandoan/HINH.md (diem, doan, duong_tron, cung, nhan, goc, vuong). Hình bài chứng minh không kí hiệu điều cần chứng minh; chỉ kí hiệu vuông góc khi đề cho (đường cao, HD ⊥ AB…), không kí hiệu góc vuông của tiếp tuyến."
+  },
+  "nguon_da_doc": [
+    {
+      "ten": "Đề kiểm tra học kì I Toán 9, Phòng VH-XH phường Giảng Võ (Hà Nội), đề chính thức, ngày 19/12/2025 (kèm hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF ảnh 8 trang, đọc trực tiếp ảnh: đề + hướng dẫn chấm đầy đủ. Dòng trừ điểm: \"HS không chứng minh P > 0 trừ 0,25 đ\"; \"Thay x = 9 (tmđk)\"; \"x = 7 (TMĐK)\"; kết luận 0,25 riêng."
+    },
+    {
+      "ten": "Đề kiểm tra học kỳ I lớp 9, Phòng VH-XH phường Ba Đình (Hà Nội), đề chính thức, ngày 18/12/2025 (kèm hướng dẫn chấm 9 trang)",
+      "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có chữ + đối chiếu ảnh. Hướng dẫn chấm chi tiết nhất: \"Kết luận sai hoặc thiếu trừ 1 dấu “-”\"; \"Thiếu kết hợp ĐKXĐ trừ 1 dấu “-”\"; gọi ẩn \"thiếu điều kiện và đơn vị trừ 1 dấu “-”\"; \"Thiếu hoặc sai đơn vị từ 2 lần trừ 1 dấu “-”, sai 3 lần trừ 0,25đ\"; \"Không giải thích đại lượng 3x; 4y trừ 1 dấu “-”\"; \"Không đối chiếu kết quả với điều kiện trừ 1 dấu “-”\"; \"bấm máy tính ra kết quả luôn trừ 0,25đ\"; \"Làm tròn sai trừ 1 dấu “-”\"; \"Kết luận dùng sai từ “là” trừ 1 dấu “-”\"; \"Trên hình không vẽ trung điểm của MO thì trừ 1 dấu “-”\"."
+    },
+    {
+      "ten": "Đề khảo sát chất lượng tháng 12 Toán 9, THCS Trưng Vương (Hà Nội), đề chính thức, ngày 03/12/2026 (kèm biểu điểm)",
+      "url": "https://thcs.toanmath.com/thcs-pdf/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có chữ + ảnh: \"Thay x = 9 (TMĐK) vào A: 0,25\"; \"Thử lại … (ktm) … (tm)\"; \"Hs không dùng dấu xấp xỉ: trừ 0,25đ\"; \"(Hs chỉ ghi dấu “=” không có điểm)\"; kết luận 0,25."
+    },
+    {
+      "ten": "Kiểm tra cuối học kì I Toán 9, THCS Ngô Sĩ Liên (phường Cửa Nam, Hà Nội), đề chính thức, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có chữ: đề + hướng dẫn chấm (gọi ẩn 0,25, giải 0,5 \"(tmđk)\", kết luận 0,25; Câu IV từng bước)."
+    },
+    {
+      "ten": "Đề kiểm tra cuối kì I Toán 9, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội), mã đề 01, ngày 24/12/2025 (kèm hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có chữ: ma trận, đề, hướng dẫn chấm. Hướng dẫn chấm in nhầm \"sin 10\" ở câu máy bay 20° (kết quả 5847,6 vẫn đúng)."
+    },
+    {
+      "ten": "Đề kiểm tra cuối kỳ học kì I Toán 9, THCS Ái Mộ (phường Bồ Đề, Hà Nội), mã đề 902, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có chữ: đề + hướng dẫn chấm (in nhầm đơn vị cm² ở câu con bò)."
+    },
+    {
+      "ten": "Đề kiểm tra giữa học kì I Toán 9, TH & THCS Đông Ngạc (Hà Nội), ngày 29/10/2026",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề có chữ; lời giải là \"lời giải tham khảo do AI & toanmath viết\" nên chỉ dùng làm đối chiếu toán, không dùng làm biểu điểm."
+    },
+    {
+      "ten": "Đề thi giữa học kỳ 1 Toán 9, Trường Thực nghiệm KHGD (Hà Nội), đề số 2",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-9-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề có chữ; lời giải tham khảo AI, không có biểu điểm."
+    },
+    {
+      "ten": "Đề khảo sát chất lượng học kì I Toán 9, Hệ thống giáo dục Newton-Pascal (Hà Nội), đề chính thức",
+      "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đề là ảnh, đọc trực tiếp ảnh trang 1; lời giải tham khảo AI. URL trang dựng theo mẫu toanmath (đã tải được PDF thcs-pdf/… cùng tên)."
+    }
+  ],
+  "cau": [
+    {
+      "id": "TB1-01",
+      "vi_tri": "TB:1",
+      "loai": 1,
+      "cau_hn": "II.1",
+      "dang": "pt-an-o-mau-khong-dkxd",
+      "nguon": {
+        "de": "Đề kiểm tra học kì I Toán 9, Phòng VH-XH phường Giảng Võ (Hà Nội), đề chính thức, ngày 19/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài I.1b",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+        "nguyen_van": "Giải các phương trình sau … b) 2/(x + 1) = (3x − 11)/((x + 1)(x − 2)).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải theo các bước của hướng dẫn chấm Giảng Võ, bỏ dòng \"ĐKXĐ: x ≠ −1; x ≠ 2\" (vì không có điều kiện nên cũng không có \"(TMĐK)\").",
+      "de_bai": "Giải phương trình <span class=\"fr\"><span class=\"n\">2</span><span class=\"d\">x + 1</span></span> = <span class=\"fr\"><span class=\"n\">3x − 11</span><span class=\"d\">(x + 1)(x − 2)</span></span>.",
+      "hinh": null,
+      "dong": [
+        "Quy đồng mẫu hai vế: <span class=\"fr\"><span class=\"n\">2(x − 2)</span><span class=\"d\">(x + 1)(x − 2)</span></span> = <span class=\"fr\"><span class=\"n\">3x − 11</span><span class=\"d\">(x + 1)(x − 2)</span></span>",
+        "Suy ra 2(x − 2) = 3x − 11",
+        "⇔ 2x − 4 = 3x − 11 ⇔ x = 7.",
+        "Vậy phương trình có nghiệm x = 7."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": true,
+      "loc": ["G0", "L0"],
+      "sua": "Trước khi quy đồng, khử mẫu phải viết \"ĐKXĐ: x ≠ −1; x ≠ 2\", và ghi \"x = 7 (TMĐK)\" khi tìm ra nghiệm.",
+      "vi_sao": "Phương trình chứa ẩn ở mẫu mà không nêu ĐKXĐ: khử mẫu khi chưa có điều kiện là biến đổi không tương đương, và vì không có điều kiện nên nghiệm x = 7 cũng không được kiểm. Hướng dẫn chấm Giảng Võ để dòng \"ĐKXĐ: x ≠ −1; x ≠ 2\" trong 0,25 điểm đầu. Gốc lỗi là thiếu điều kiện (loại 1); việc không ghi \"(TMĐK)\" là hệ quả, không tính là lỗi thứ hai.",
+      "bieu_diem": "Giảng Võ HK1 2025-2026, Bài I.1b (0,5đ): \"ĐKXĐ: x ≠ −1; x ≠ 2 … quy đồng\" 0,25; \"2x − 4 = 3x − 11, x = 7 (TMĐK), Vậy …\" 0,25.",
+      "kieu_hong": [
+        "H1 (vòng 2): bỏ dòng thử lại x + 1 = 8 ≠ 0, x − 2 = 5 ≠ 0 để lỗi rõ, giáo viên nào cũng trừ.",
+        "H2: đề không nhắc gì về điều kiện."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(2/(x+1) = (3x−11)/((x+1)(x−2))) = [7]; 2(x−2) = 3x − 11 ⇔ x = 7 đúng."
+    },
+    {
+      "id": "TB1-02",
+      "vi_tri": "TB:1",
+      "loai": 1,
+      "cau_hn": "II.1",
+      "dang": "pt-an-o-mau-dkxd-thieu-truong-hop",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kỳ học kì I Toán 9, THCS Ái Mộ (phường Bồ Đề, Hà Nội), mã đề 902, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài I.2",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+        "nguyen_van": "Giải các phương trình sau … 2. 60/x = 90/(x + 20)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. ĐKXĐ viết thiếu x ≠ −20; nghiệm x = 40 không phụ thuộc chỗ thiếu, nên lỗi chỉ có một cách xếp (loại 1).",
+      "de_bai": "Giải phương trình <span class=\"fr\"><span class=\"n\">60</span><span class=\"d\">x</span></span> = <span class=\"fr\"><span class=\"n\">90</span><span class=\"d\">x + 20</span></span>.",
+      "hinh": null,
+      "dong": [
+        "ĐKXĐ: x ≠ 0.",
+        "Khử mẫu: 60(x + 20) = 90x",
+        "⇔ 60x + 1200 = 90x ⇔ 30x = 1200 ⇔ x = 40 (thoả mãn ĐKXĐ).",
+        "Vậy phương trình có nghiệm x = 40."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "ĐKXĐ: x ≠ 0; x ≠ −20 (cả hai mẫu x và x + 20 đều phải khác 0).",
+      "vi_sao": "Điều kiện xác định viết thiếu mẫu x + 20. Nghiệm x = 40 vẫn đúng và đã được đối chiếu, nên không có lỗi \"không đối chiếu\" (loại 2); lỗi duy nhất là điều kiện viết thiếu. Hướng dẫn chấm Ái Mộ: \"ĐKXĐ: x ≠ 0; x ≠ −20\" 0,25.",
+      "bieu_diem": "Ái Mộ CK1 2025-2026, Bài I.2 (0,5đ): \"ĐKXĐ: x ≠ 0; x ≠ −20\" 0,25; \"60(x + 20) = 90x, x = 40 (TM), Vậy …\" 0,25.",
+      "kieu_hong": [
+        "H1 (vòng 2): bản cũ (thiếu x ≠ 4 rồi nhận x = 4) xếp được cả loại 1 lẫn 2; bản này nghiệm không rơi vào giá trị bị thiếu nên chỉ còn loại 1.",
+        "Đúng lỗi chị nêu: nhớ một mẫu, quên mẫu kia."
+      ],
+      "phut": 1,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(60/x = 90/(x + 20)) = [40]; 60·60 = 3600 = 90·40."
+    },
+    {
+      "id": "TB1-03",
+      "vi_tri": "TB:1",
+      "loai": 1,
+      "cau_hn": "II.2",
+      "dang": "lap-he-goi-an-khong-dieu-kien",
+      "nguon": {
+        "de": "Đề kiểm tra học kì I Toán 9, Phòng VH-XH phường Giảng Võ (Hà Nội), đề chính thức, ngày 19/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài III",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+        "nguyen_van": "Trong một chuyến đi ủng hộ đồng bào miền Trung chịu ảnh hưởng bởi bão lũ, một tổ chức từ thiện đã thuê 20 chiếc xe để vận chuyển hàng hóa cứu trợ. Tổ chức đó thuê hai loại phương tiện: xe tải lớn có thể chở được tối đa 7 tấn và xe bán tải có thể chở được tối đa 3 tấn mỗi xe. Biết rằng các xe đều chở tối đa khối lượng hàng cho phép và sau một chuyến vận chuyển, số hàng cứu trợ được chở đi là 112 tấn. Hỏi tổ chức đã thuê bao nhiêu chiếc xe mỗi loại?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải theo hướng dẫn chấm, viết đủ chuỗi giải hệ (hướng dẫn chấm chỉ ghi \"Giải hệ … tìm x = 13, y = 7\"), bỏ điều kiện ở dòng gọi ẩn (vẫn có đơn vị \"xe\").",
+      "de_bai": "Giải bài toán bằng cách lập hệ phương trình: Trong một chuyến đi ủng hộ đồng bào miền Trung chịu ảnh hưởng bởi bão lũ, một tổ chức từ thiện đã thuê 20 chiếc xe để vận chuyển hàng hóa cứu trợ. Tổ chức đó thuê hai loại phương tiện: xe tải lớn có thể chở được tối đa 7 tấn và xe bán tải có thể chở được tối đa 3 tấn mỗi xe. Biết rằng các xe đều chở tối đa khối lượng hàng cho phép và sau một chuyến vận chuyển, số hàng cứu trợ được chở đi là 112 tấn. Hỏi tổ chức đã thuê bao nhiêu chiếc xe mỗi loại?",
+      "hinh": null,
+      "dong": [
+        "Gọi số xe tải lớn là x (xe), số xe bán tải là y (xe).",
+        "Tổ chức đã thuê tổng cộng 20 chiếc xe nên ta có phương trình: x + y = 20 (1).",
+        "Xe tải lớn chở được 7x (tấn), xe bán tải chở được 3y (tấn). Số hàng cứu trợ được chở đi là 112 tấn nên ta có phương trình: 7x + 3y = 112 (2).",
+        "Từ (1) và (2) ta có hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + y = 20</span><span>7x + 3y = 112</span></span></span>",
+        "Từ (1) suy ra y = 20 − x. Thay vào (2): 7x + 3(20 − x) = 112 ⇔ 7x + 60 − 3x = 112 ⇔ 4x = 52 ⇔ x = 13.",
+        "Suy ra y = 20 − 13 = 7.",
+        "Ta thấy x = 13 và y = 7 đều là số nguyên dương.",
+        "Vậy tổ chức đã thuê 13 xe tải lớn và 7 xe bán tải."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "Gọi số xe tải lớn là x (xe), số xe bán tải là y (xe) (x, y ∈ ℕ*; x, y < 20).",
+      "vi_sao": "Khi gọi ẩn phải nêu điều kiện của ẩn: số xe là số nguyên dương. Hướng dẫn chấm Giảng Võ: \"Gọi số xe tải lớn là x (xe, x ∈ ℕ*)\" trong 0,25 điểm đầu. Dòng gọi ẩn đã có đơn vị nên đây là thiếu điều kiện (loại 1), không phải thiếu đơn vị (loại 4).",
+      "bieu_diem": "Giảng Võ HK1 2025-2026, Bài III: \"Gọi số xe tải lớn là x (xe, x ∈ ℕ*); Số xe bán tải là y (xe, y ∈ ℕ*)\" 0,25. Ba Đình HK1 2025-2026, Bài III: \"thiếu điều kiện và đơn vị trừ 1 dấu “-”\".",
+      "kieu_hong": [
+        "H1: dòng gọi ẩn có đơn vị, chỉ thiếu điều kiện, nên không lẫn với loại 4.",
+        "H1: dòng 7 kiểm cụ thể \"số nguyên dương\" nên không có lỗi \"không đối chiếu\" đi kèm.",
+        "Chuỗi giải hệ viết đủ (theo comment chị)."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(x + y = 20, 7x + 3y = 112) = {x: 13, y: 7}; 7·13 + 3·7 = 112."
+    },
+    {
+      "id": "TB1-04",
+      "vi_tri": "TB:1",
+      "loai": 1,
+      "cau_hn": "II.2",
+      "dang": "lam-chung-goi-an-khong-dieu-kien",
+      "nguon": {
+        "de": "Kiểm tra cuối học kì I Toán 9, THCS Ngô Sĩ Liên (phường Cửa Nam, Hà Nội), đề chính thức, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài 2.1",
+        "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+        "nguyen_van": "Hai nhóm họa sĩ được giao nhiệm vụ vẽ một bức tranh bích họa lớn trang trí tường rào trường học. Nếu cả hai nhóm cùng làm thì sau 4 ngày sẽ hoàn thành bức tranh. Tuy nhiên, trên thực tế, hai nhóm chỉ làm chung được 2 ngày thì nhóm I phải chuyển đi làm việc khác. Nhóm II tiếp tục làm một mình trong 6 ngày nữa thì hoàn thành nốt phần việc còn lại. Hỏi nếu làm riêng ngay từ đầu, mỗi nhóm mất bao nhiêu ngày để hoàn thành bức tranh?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải theo hướng dẫn chấm Ngô Sĩ Liên, viết đủ các bước giải, bỏ điều kiện ở dòng gọi ẩn.",
+      "de_bai": "Giải bài toán bằng cách lập hệ phương trình: Hai nhóm họa sĩ được giao nhiệm vụ vẽ một bức tranh bích họa lớn trang trí tường rào trường học. Nếu cả hai nhóm cùng làm thì sau 4 ngày sẽ hoàn thành bức tranh. Tuy nhiên, trên thực tế, hai nhóm chỉ làm chung được 2 ngày thì nhóm I phải chuyển đi làm việc khác. Nhóm II tiếp tục làm một mình trong 6 ngày nữa thì hoàn thành nốt phần việc còn lại. Hỏi nếu làm riêng ngay từ đầu, mỗi nhóm mất bao nhiêu ngày để hoàn thành bức tranh?",
+      "hinh": null,
+      "dong": [
+        "Gọi thời gian nhóm I và nhóm II làm một mình xong bức tranh lần lượt là x, y (ngày).",
+        "Mỗi ngày nhóm I làm được <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">x</span></span> (bức tranh), nhóm II làm được <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">y</span></span> (bức tranh). Hai nhóm cùng làm thì sau 4 ngày xong nên ta có phương trình: <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">x</span></span> + <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">y</span></span> = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">4</span></span> (1).",
+        "Hai nhóm làm chung 2 ngày được 2 · <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">4</span></span> = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">2</span></span> (bức tranh), nhóm II làm tiếp 6 ngày được <span class=\"fr\"><span class=\"n\">6</span><span class=\"d\">y</span></span> (bức tranh) thì xong nên ta có phương trình: <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">2</span></span> + <span class=\"fr\"><span class=\"n\">6</span><span class=\"d\">y</span></span> = 1 (2).",
+        "Từ (2): <span class=\"fr\"><span class=\"n\">6</span><span class=\"d\">y</span></span> = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">2</span></span> ⇔ y = 12.",
+        "Thay y = 12 vào (1): <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">x</span></span> = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">4</span></span> − <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">12</span></span> = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">12</span></span> − <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">12</span></span> = <span class=\"fr\"><span class=\"n\">2</span><span class=\"d\">12</span></span> = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">6</span></span> ⇔ x = 6.",
+        "Ta thấy x = 6 và y = 12 đều lớn hơn 4.",
+        "Vậy nếu làm riêng ngay từ đầu, nhóm I mất 6 ngày, nhóm II mất 12 ngày để hoàn thành bức tranh."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "Gọi thời gian nhóm I và nhóm II làm một mình xong bức tranh lần lượt là x, y (ngày) (x > 4, y > 4). (Hướng dẫn chấm Ngô Sĩ Liên chấp nhận x, y > 0.)",
+      "vi_sao": "Dòng gọi ẩn có đơn vị \"ngày\" nhưng không nêu điều kiện của ẩn. Hướng dẫn chấm Ngô Sĩ Liên cho 0,25 điểm dòng \"Gọi … là x, y (ngày) (x, y > 0)\".",
+      "bieu_diem": "Ngô Sĩ Liên CK1 2025-2026, Bài 2a: \"Gọi thời gian Nhóm I và Nhóm II làm một mình xong bức tranh là x, y (ngày) (x, y > 0)\" 0,25; \"Giải ra được x = 6 và y = 12 (tmđk)\" 0,5; \"Kết luận\" 0,25.",
+      "kieu_hong": [
+        "H6: khác TB1-03 ở dạng bài (làm chung công việc, ẩn ở mẫu) và cách giải hệ (ẩn phụ, rút trực tiếp từ (2)).",
+        "H1: dòng 6 kiểm cụ thể (lớn hơn 4) nên không có lỗi loại 2 đi kèm."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(1/a + 1/b = 1/4, 2(1/a + 1/b) + 6/b = 1) = (6, 12); 1/4 − 1/12 = 1/6."
+    },
+    {
+      "id": "TB2-01",
+      "vi_tri": "TB:2",
+      "loai": 2,
+      "cau_hn": "I.1",
+      "dang": "thay-gia-tri-khong-tmdk",
+      "nguon": {
+        "de": "Đề kiểm tra học kỳ I lớp 9, Phòng VH-XH phường Ba Đình (Hà Nội), đề chính thức, ngày 18/12/2025 (kèm hướng dẫn chấm 9 trang)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài II",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+        "nguyen_van": "Cho hai biểu thức A = (√x + 2)/(√x − 3) và B = √x/(√x + 2) + (4√x + 4)/(x + 2√x) với x > 0; x ≠ 9. 1) Tính giá trị của biểu thức A với x = 25. 2) Chứng minh B = (√x + 2)/√x. 3) Cho P = A : B …",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ A, B, điều kiện và P = A : B của đề; đổi ý tính giá trị sang tính P tại x = 0, giá trị nằm ngoài điều kiện x > 0 (B có mẫu √x) nhưng thay vào dạng rút gọn của P vẫn \"ra số\", nên lỗi không đối chiếu thấy rõ.",
+      "de_bai": "Cho A = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> và B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span></span> với x > 0; x ≠ 9. Cho P = A : B, rút gọn được P = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span>. Tính giá trị của P khi x = 0.",
+      "hinh": null,
+      "dong": [
+        "Thay x = 0 vào biểu thức P, ta được:",
+        "P = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">0</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">0</span></span> − 3</span></span> = <span class=\"fr\"><span class=\"n\">0</span><span class=\"d\">−3</span></span> = 0.",
+        "Vậy P = 0 khi x = 0."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0", "G0", "L2"],
+      "sua": "x = 0 không thoả mãn điều kiện x > 0 (B có mẫu √x bằng 0) nên P không xác định tại x = 0.",
+      "vi_sao": "Phải đối chiếu giá trị được thay với điều kiện của bài trước khi thay. x = 0 vi phạm x > 0, nên không tính được P; thay vào dạng rút gọn vẫn ra 0 là bẫy. Biểu điểm Trưng Vương cho riêng 0,25 dòng \"Thay x = 9 (TMĐK) vào A\"; ở đây bỏ bước đối chiếu dẫn tới kết quả sai.",
+      "bieu_diem": "Trưng Vương KS 12/2026, Bài II.1: \"Thay x = 9 (TMĐK) vào A\" 0,25. Ba Đình Bài II.1: \"Thay x = 25 (TMĐK) vào biểu thức A\" 0,25.",
+      "kieu_hong": [
+        "H1 (vòng 2): bản cũ (thiếu \"(TMĐK)\" với x = 9 hiển nhiên thoả) quá nhẹ; bản này giá trị vi phạm điều kiện nên giáo viên nào cũng trừ.",
+        "Đề có sẵn điều kiện nên không phải loại 1."
+      ],
+      "phut": 1,
+      "kiem_tra": "Tay: x = 0 vi phạm x > 0; B = (√x + 2)/√x không xác định tại 0; công thức rút gọn cho 0/(−3) = 0."
+    },
+    {
+      "id": "TB2-02",
+      "vi_tri": "TB:2",
+      "loai": 2,
+      "cau_hn": "I.3",
+      "dang": "tim-x-de-P-bang-a-nhan-x-ngoai-dk",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kì I Toán 9, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội), mã đề 01, ngày 24/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Câu II",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Cho hai biểu thức A = (x + 7)/(3√x) và B = (√x + 1)/(√x − 3) + 2√x/(√x + 3) + (7√x + 3)/(9 − x) với x > 0, x ≠ 9 … 2) Chứng minh B = 3√x/(√x + 3).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc chỉ có ý 1, 2. Thêm ý I.3 dạng \"Tìm x để B = a\" (dạng gặp ở 5/22 đề) trên chính biểu thức B đã rút gọn; chọn a = 3/2 để nghiệm √x = 3 rơi đúng vào giá trị bị loại x = 9.",
+      "de_bai": "Cho biểu thức B = <span class=\"fr\"><span class=\"n\">3<span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span></span> với x > 0, x ≠ 9. Tìm x để B = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">2</span></span>.",
+      "hinh": null,
+      "dong": [
+        "B = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">2</span></span> ⇔ <span class=\"fr\"><span class=\"n\">3<span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span></span> = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">2</span></span>",
+        "⇔ 2 · 3<span class=\"sq\">√<span class=\"rad\">x</span></span> = 3(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3) (vì <span class=\"sq\">√<span class=\"rad\">x</span></span> + 3 > 0)",
+        "⇔ 6<span class=\"sq\">√<span class=\"rad\">x</span></span> = 3<span class=\"sq\">√<span class=\"rad\">x</span></span> + 9 ⇔ 3<span class=\"sq\">√<span class=\"rad\">x</span></span> = 9 ⇔ <span class=\"sq\">√<span class=\"rad\">x</span></span> = 3 ⇔ x = 9.",
+        "Vậy x = 9 thì B = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">2</span></span>."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2", "G3", "L3"],
+      "sua": "x = 9 không thoả mãn điều kiện x ≠ 9 nên loại. Vậy không có giá trị nào của x để B = 3/2.",
+      "vi_sao": "Tìm được x = 9 nhưng không đối chiếu với điều kiện x > 0, x ≠ 9 của đề. Kết luận sai là hệ quả của việc không đối chiếu. Biểu điểm Trưng Vương (ý 3) và Giảng Võ (ý 3) đều ghi \"(tm)/(tmđk)\" cạnh giá trị tìm được.",
+      "bieu_diem": "Giảng Võ HK1 2025-2026, Bài II.3: \"√x = 11/2 ⇒ x = 121/4 (tmđk). Vậy x = 121/4\" 0,25. Trưng Vương KS 12/2026, Bài II.3: \"⇔ x = 1 (tm)\" 0,25.",
+      "kieu_hong": [
+        "H2: đề không gợi ý giá trị bị loại; em phải tự đối chiếu.",
+        "H1: chấp nhận bấm dòng 3 (chỗ tìm ra x = 9), khe trước kết luận hoặc dòng kết luận."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(3√x/(√x + 3) = 3/2) = [9] (sympy không biết ĐK), x = 9 vi phạm x ≠ 9 ⇒ vô nghiệm."
+    },
+    {
+      "id": "TB2-03",
+      "vi_tri": "TB:2",
+      "loai": 2,
+      "cau_hn": "II.1",
+      "dang": "pt-an-o-mau-giu-nghiem-ngoai-lai",
+      "nguon": {
+        "de": "Đề thi giữa học kỳ 1 Toán 9, Trường Thực nghiệm KHGD (Hà Nội), đề số 2",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài I.4",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-9-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+        "nguyen_van": "Giải hệ phương trình, phương trình và bất phương trình sau: … 4) x/(x − 3) + (x² − 5x)/(x² − 9) = (x − 1)/(x + 3).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải có ĐKXĐ đúng nhưng nhận cả hai giá trị tìm được.",
+      "de_bai": "Giải phương trình <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">x − 3</span></span> + <span class=\"fr\"><span class=\"n\">x<sup>2</sup> − 5x</span><span class=\"d\">x<sup>2</sup> − 9</span></span> = <span class=\"fr\"><span class=\"n\">x − 1</span><span class=\"d\">x + 3</span></span>.",
+      "hinh": null,
+      "dong": [
+        "ĐKXĐ: x ≠ 3; x ≠ −3.",
+        "Quy đồng mẫu x<sup>2</sup> − 9 = (x − 3)(x + 3) rồi khử mẫu: x(x + 3) + x<sup>2</sup> − 5x = (x − 1)(x − 3)",
+        "⇔ x<sup>2</sup> + 3x + x<sup>2</sup> − 5x = x<sup>2</sup> − 4x + 3 ⇔ 2x<sup>2</sup> − 2x = x<sup>2</sup> − 4x + 3 ⇔ x<sup>2</sup> + 2x − 3 = 0",
+        "⇔ x<sup>2</sup> − x + 3x − 3 = 0 ⇔ x(x − 1) + 3(x − 1) = 0 ⇔ (x − 1)(x + 3) = 0 ⇔ x = 1 hoặc x = −3.",
+        "Vậy phương trình có tập nghiệm S = {1; −3}."
+      ],
+      "dong_loi": 4,
+      "thieu_dong": false,
+      "loc": ["L3", "G4", "L4"],
+      "sua": "x = 1 (thoả mãn ĐKXĐ); x = −3 (không thoả mãn ĐKXĐ, loại). Vậy phương trình có nghiệm x = 1.",
+      "vi_sao": "ĐKXĐ đã viết đúng (x ≠ ±3) nhưng giá trị tìm được không được đối chiếu, nên giữ lại x = −3 làm mẫu bằng 0. Khác TB1-02: ở đây điều kiện đúng, chỉ thiếu bước đối chiếu.",
+      "bieu_diem": "Giảng Võ, Bài I.1b: \"x = 7 (TMĐK)\" nằm trong 0,25 cuối. Lời giải tham khảo đề Thực nghiệm: \"x = 1 (thỏa mãn) hoặc x = −3 (không thỏa mãn ĐKXĐ)\".",
+      "kieu_hong": [
+        "H1: tách rõ với TB1-02 (điều kiện sai) và TB3 (kết luận).",
+        "H2: một nghiệm thoả, một nghiệm không, đoán mò \"loại cả hai\" cũng sai."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): expand x(x+3) + x² − 5x = 2x² − 2x; (x−1)(x−3) = x² − 4x + 3; solve(phương trình gốc) = [1]."
+    },
+    {
+      "id": "TB2-04",
+      "vi_tri": "TB:2",
+      "loai": 2,
+      "cau_hn": "II.2",
+      "dang": "lap-he-khong-doi-chieu-ket-qua",
+      "nguon": {
+        "de": "Đề kiểm tra học kỳ I lớp 9, Phòng VH-XH phường Ba Đình (Hà Nội), đề chính thức, ngày 18/12/2025 (kèm hướng dẫn chấm 9 trang)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài III",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+        "nguyen_van": "Trong một xưởng có hai chiếc máy sản xuất cốc giấy. Mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc cốc giấy. Nếu máy thứ nhất làm trong 3 giờ và máy thứ hai làm trong 4 giờ thì cả hai máy làm được 1700 cốc giấy. Hỏi mỗi giờ mỗi máy làm được bao nhiêu chiếc cốc giấy?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải theo đúng hướng dẫn chấm Ba Đình (cả điều kiện x > 100), chỉ bỏ \"(TM)\" sau giá trị tìm được.",
+      "de_bai": "Giải bài toán bằng cách lập hệ phương trình: Trong một xưởng có hai chiếc máy sản xuất cốc giấy. Mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc cốc giấy. Nếu máy thứ nhất làm trong 3 giờ và máy thứ hai làm trong 4 giờ thì cả hai máy làm được 1700 cốc giấy. Hỏi mỗi giờ mỗi máy làm được bao nhiêu chiếc cốc giấy?",
+      "hinh": null,
+      "dong": [
+        "Gọi số chiếc cốc giấy mỗi giờ máy thứ nhất và máy thứ hai làm được lần lượt là x, y (chiếc) (x, y ∈ ℕ*, x > 100).",
+        "Mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc nên ta có phương trình: x − y = 100 (1).",
+        "Số cốc máy thứ nhất làm trong 3 giờ là 3x (chiếc), số cốc máy thứ hai làm trong 4 giờ là 4y (chiếc). Cả hai máy làm được 1700 chiếc nên ta có phương trình: 3x + 4y = 1700 (2).",
+        "Từ (1) và (2) ta có hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x − y = 100</span><span>3x + 4y = 1700</span></span></span>",
+        "Từ (1) suy ra x = 100 + y. Thay vào (2): 3(100 + y) + 4y = 1700 ⇔ 300 + 3y + 4y = 1700 ⇔ 7y = 1400 ⇔ y = 200.",
+        "Suy ra x = 100 + 200 = 300.",
+        "Vậy mỗi giờ máy thứ nhất làm được 300 chiếc cốc, máy thứ hai làm được 200 chiếc cốc."
+      ],
+      "dong_loi": 6,
+      "thieu_dong": false,
+      "loc": ["L4", "L5", "G6"],
+      "sua": "y = 200 (thoả mãn), x = 300 (thoả mãn điều kiện x, y ∈ ℕ*, x > 100).",
+      "vi_sao": "Đã nêu điều kiện x, y ∈ ℕ*, x > 100 nhưng tìm ra x, y không đối chiếu lại. Hướng dẫn chấm Ba Đình ghi rõ: \"Không đối chiếu kết quả với điều kiện trừ 1 dấu “-”\".",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài III: \"y = 200 (TM), x = 300 (TM)\"; \"Không đối chiếu kết quả với điều kiện trừ 1 dấu “-”\"; \"Yêu cầu HS phải giải hệ phương trình đầy đủ. Nếu HS bấm máy tính ra kết quả luôn trừ 0,25đ\".",
+      "kieu_hong": [
+        "H1: chấp nhận bấm dòng y = 200, dòng x = 300 hoặc khe trước kết luận.",
+        "Chuỗi giải hệ đầy đủ (Ba Đình trừ 0,25 nếu bấm máy ra luôn)."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(x − y = 100, 3x + 4y = 1700) = {x: 300, y: 200}."
+    },
+    {
+      "id": "TB3-01",
+      "vi_tri": "TB:3",
+      "loai": 3,
+      "cau_hn": "I.3",
+      "dang": "so-nguyen-nho-nhat-ket-luan-bang-mien",
+      "nguon": {
+        "de": "Đề kiểm tra học kỳ I lớp 9, Phòng VH-XH phường Ba Đình (Hà Nội), đề chính thức, ngày 18/12/2025 (kèm hướng dẫn chấm 9 trang)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài II.3",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+        "nguyen_van": "Cho hai biểu thức A = (√x + 2)/(√x − 3) và B = √x/(√x + 2) + (4√x + 4)/(x + 2√x) với x > 0; x ≠ 9. … 2) Chứng minh rằng: B = (√x + 2)/√x. 3) Cho P = A : B. Tìm số nguyên x nhỏ nhất để 2P > 1.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Thay B bằng dạng đã chứng minh ở ý 2 (B = (√x + 2)/√x) để câu chỉ đo ý 3. Lời giải theo đúng hướng dẫn chấm Ba Đình (có dòng kết hợp ĐKXĐ), dừng ở \"x > 9\".",
+      "de_bai": "Cho A = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> và B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span></span> với x > 0; x ≠ 9. Cho P = A : B. Tìm số nguyên x nhỏ nhất để 2P > 1.",
+      "hinh": null,
+      "dong": [
+        "P = A : B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> : <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span></span> = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> · <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span> = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span>.",
+        "2P > 1 ⇔ <span class=\"fr\"><span class=\"n\">2<span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> − 1 > 0 ⇔ <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> > 0.",
+        "Vì <span class=\"sq\">√<span class=\"rad\">x</span></span> + 3 > 0 với mọi x > 0 nên <span class=\"sq\">√<span class=\"rad\">x</span></span> − 3 > 0 ⇔ <span class=\"sq\">√<span class=\"rad\">x</span></span> > 3 ⇔ x > 9.",
+        "Kết hợp với ĐKXĐ ta được x > 9.",
+        "Vậy x > 9 thì 2P > 1."
+      ],
+      "dong_loi": 5,
+      "thieu_dong": false,
+      "loc": ["L4"],
+      "sua": "Mà x là số nguyên nhỏ nhất nên x = 10. Vậy x = 10 là số nguyên nhỏ nhất để 2P > 1.",
+      "vi_sao": "Câu hỏi là \"số nguyên x nhỏ nhất\", kết luận lại trả lời \"x > 9\" (một khoảng giá trị). Các bước giải và bước kết hợp ĐKXĐ đều đúng; chỉ có câu kết luận không trả lời đúng câu hỏi.",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài II.3 (0,5đ): \"Kết hợp với ĐKXĐ suy ra x > 9; mà x là số nguyên nhỏ nhất nên x = 10. Vậy x = 10 thì 2P > 1\" 0,25; \"Thiếu kết hợp ĐKXĐ trừ 1 dấu “-”\".",
+      "kieu_hong": [
+        "H1: dòng 4 đã kết hợp ĐKXĐ nên không lẫn với loại 2.",
+        "H2: đáp số đúng (x = 10) không xuất hiện trong lời giải."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): P = √x/(√x − 3); 2P − 1 = (√x + 3)/(√x − 3) > 0 ⇔ x > 9; số nguyên nhỏ nhất 10."
+    },
+    {
+      "id": "TB3-02",
+      "vi_tri": "TB:3",
+      "loai": 3,
+      "cau_hn": "II.2",
+      "dang": "lap-he-ket-luan-sai-dai-luong",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng tháng 12 Toán 9, THCS Trưng Vương (Hà Nội), đề chính thức, ngày 03/12/2026 (kèm biểu điểm)",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài III",
+        "url": "https://thcs.toanmath.com/thcs-pdf/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+        "nguyen_van": "Một hội trường đa năng có số lượng ghế ngồi cố định được chia thành các dãy ghế với số ghế mỗi dãy như nhau. … + Phương án 1: Nếu giảm 5 dãy ghế thì mỗi dãy tăng 12 ghế. + Phương án 2: Nếu tăng thêm 5 dãy ghế thì mỗi dãy phải giảm 4 ghế. Hỏi hội trường có tổng cộng bao nhiêu ghế?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Rút gọn phần dẫn (bỏ câu về sự kiện 24/11). Lời giải theo biểu điểm Trưng Vương, viết đủ chuỗi giải hệ (biểu điểm chỉ ghi \"⇒ x = 10, y = 12\"), kết luận dừng ở số dãy và số ghế mỗi dãy.",
+      "de_bai": "Giải bài toán bằng cách lập hệ phương trình: Một hội trường đa năng có số lượng ghế ngồi cố định được chia thành các dãy ghế với số ghế mỗi dãy như nhau. Ban quản lý xây dựng thêm hai phương án sắp xếp khác mà không làm thay đổi tổng số lượng ghế:<br>+ Phương án 1: Nếu giảm 5 dãy ghế thì mỗi dãy tăng 12 ghế.<br>+ Phương án 2: Nếu tăng thêm 5 dãy ghế thì mỗi dãy phải giảm 4 ghế.<br>Hỏi hội trường có tổng cộng bao nhiêu ghế?",
+      "hinh": null,
+      "dong": [
+        "Gọi số dãy ghế và số ghế mỗi dãy ban đầu lần lượt là x (dãy), y (ghế) (x, y ∈ ℕ*, x > 5, y > 4).",
+        "Nếu giảm 5 dãy ghế thì mỗi dãy tăng 12 ghế, tổng số ghế không đổi nên ta có phương trình: (x − 5)(y + 12) = xy (1).",
+        "Nếu tăng thêm 5 dãy ghế thì mỗi dãy giảm 4 ghế, tổng số ghế không đổi nên ta có phương trình: (x + 5)(y − 4) = xy (2).",
+        "(1) ⇔ xy + 12x − 5y − 60 = xy ⇔ 12x − 5y = 60; (2) ⇔ xy − 4x + 5y − 20 = xy ⇔ −4x + 5y = 20. Ta có hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>12x − 5y = 60</span><span>−4x + 5y = 20</span></span></span>",
+        "Cộng từng vế hai phương trình ta được 8x = 80 ⇔ x = 10. Thay x = 10 vào −4x + 5y = 20: −40 + 5y = 20 ⇔ 5y = 60 ⇔ y = 12.",
+        "Ta thấy x = 10, y = 12 thoả mãn điều kiện.",
+        "Vậy ban đầu hội trường có 10 dãy ghế, mỗi dãy có 12 ghế."
+      ],
+      "dong_loi": 7,
+      "thieu_dong": false,
+      "loc": ["L6"],
+      "sua": "Vậy hội trường có tổng cộng 10 · 12 = 120 ghế.",
+      "vi_sao": "Đề hỏi tổng số ghế, kết luận lại trả lời số dãy và số ghế mỗi dãy (là hai ẩn). Biểu điểm Trưng Vương cho riêng 0,25 điểm dòng \"Vậy nhà hát có sức chứa là 120 ghế\".",
+      "bieu_diem": "Trưng Vương KS 12/2026, Bài III (1,5đ): gọi ẩn 0,25; hai phương trình 0,25 + 0,25; hệ và nghiệm x = 10, y = 12 0,5; \"Vậy nhà hát có sức chứa là 120 ghế\" 0,25.",
+      "kieu_hong": [
+        "H1: có dòng đối chiếu (dòng 6) nên không lẫn với loại 2.",
+        "H6: khác TB3-01 (Câu I) và TB3-03 (BPT lời văn): ở đây ẩn không phải đại lượng được hỏi."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): expand((x−5)(y+12) − xy) = 12x − 5y − 60; expand((x+5)(y−4) − xy) = −4x + 5y − 20; nghiệm (10; 12); 10·12 = 120."
+    },
+    {
+      "id": "TB3-03",
+      "vi_tri": "TB:3",
+      "loai": 3,
+      "cau_hn": "II.1",
+      "dang": "bpt-loi-van-ket-luan-bang-bpt",
+      "nguon": {
+        "de": "Đề thi giữa học kỳ 1 Toán 9, Trường Thực nghiệm KHGD (Hà Nội), đề số 2",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-9-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+        "nguyen_van": "Giải bài toán bằng cách lập bất phương trình: Để lập đội tuyển năng khiếu về bóng rổ của trường, thầy thể dục đưa ra quy định tuyển chọn như sau: mỗi bạn dự tuyển sẽ ném 20 quả bóng, quả bóng ném vào rổ được cộng 10 điểm, quả bóng ném ra ngoài bị trừ 4 điểm. Nếu bạn nào có số điểm từ 100 điểm trở lên thì sẽ được chọn vào đội tuyển. Hỏi một học sinh muốn được chọn vào đội tuyển thì cần ném ít nhất bao nhiêu quả vào rổ?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề (dạng BPT lời văn, có ở 10/22 đề). Lời giải đủ điều kiện, kết hợp điều kiện, chỉ sai câu kết luận.",
+      "de_bai": "Giải bài toán bằng cách lập bất phương trình: Để lập đội tuyển năng khiếu về bóng rổ của trường, thầy thể dục đưa ra quy định tuyển chọn như sau: mỗi bạn dự tuyển sẽ ném 20 quả bóng, quả bóng ném vào rổ được cộng 10 điểm, quả bóng ném ra ngoài bị trừ 4 điểm. Nếu bạn nào có số điểm từ 100 điểm trở lên thì sẽ được chọn vào đội tuyển. Hỏi một học sinh muốn được chọn vào đội tuyển thì cần ném ít nhất bao nhiêu quả vào rổ?",
+      "hinh": null,
+      "dong": [
+        "Gọi số quả bóng ném vào rổ là x (quả) (x ∈ ℕ, x ≤ 20).",
+        "Số quả bóng ném ra ngoài là 20 − x (quả). Số điểm đạt được là 10x − 4(20 − x) = 14x − 80 (điểm).",
+        "Để được chọn vào đội tuyển thì 14x − 80 ≥ 100 ⇔ 14x ≥ 180 ⇔ x ≥ <span class=\"fr\"><span class=\"n\">90</span><span class=\"d\">7</span></span>.",
+        "Vì x ∈ ℕ, x ≤ 20 và 12 < <span class=\"fr\"><span class=\"n\">90</span><span class=\"d\">7</span></span> < 13 nên 13 ≤ x ≤ 20.",
+        "Vậy x ≥ 13."
+      ],
+      "dong_loi": 5,
+      "thieu_dong": false,
+      "loc": ["L4"],
+      "sua": "Vậy học sinh đó cần ném ít nhất 13 quả vào rổ.",
+      "vi_sao": "Kết luận phải trả lời câu hỏi bằng lời của bài toán (\"cần ném ít nhất 13 quả\"), không dừng ở bất đẳng thức của ẩn. Các bước lập BPT, giải và kết hợp điều kiện đều đúng.",
+      "bieu_diem": "Lời giải tham khảo đề Thực nghiệm kết thúc bằng câu trả lời bằng lời; Ngô Sĩ Liên, Ngô Gia Tự, Trưng Vương đều có 0,25 riêng cho \"Kết luận\".",
+      "kieu_hong": [
+        "H4: phủ dạng BPT lời văn (10/22 đề).",
+        "H1: dòng 4 đã kết hợp điều kiện và làm tròn đúng chiều nên không lẫn với loại 2/4."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): 10x − 4(20 − x) = 14x − 80; 180/14 = 90/7 ≈ 12,86; số tự nhiên nhỏ nhất ≥ 90/7 là 13; 14·13 − 80 = 102 ≥ 100, 14·12 − 80 = 88 < 100."
+    },
+    {
+      "id": "TB3-04",
+      "vi_tri": "TB:3",
+      "loai": 3,
+      "cau_hn": "III",
+      "dang": "hinh-tron-ket-luan-sai-dai-luong",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng học kì I Toán 9, Hệ thống giáo dục Newton-Pascal (Hà Nội), đề chính thức",
+        "nam_hoc": "2026-2027",
+        "cau": "Câu IV.1b",
+        "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Một chiếc bàn ăn mặt tròn có đường kính là 1,4 m. Người ta đặt may một chiếc khăn trải bàn hình tròn để phủ lên mặt bàn, sao cho mép khăn rủ xuống xung quanh mép bàn một đoạn đều bằng 15 cm. a) Hỏi diện tích của chiếc khăn trải bàn đó là bao nhiêu m²? (làm tròn kết quả đến chữ số thập phân thứ hai). b) Tính số tiền cần trả để mua chiếc khăn trải bàn đó, biết giá vải may khăn là 45 000 đồng/m² (làm tròn kết quả đến hàng đơn vị).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ ý b (tiền mua khăn), viết lại phần dẫn chung. Lời giải đủ đổi đơn vị, ≈, làm tròn; câu kết luận trả lời diện tích (ý a) thay vì số tiền.",
+      "de_bai": "Một chiếc bàn ăn mặt tròn có đường kính là 1,4 m. Người ta đặt may một chiếc khăn trải bàn hình tròn để phủ lên mặt bàn, sao cho mép khăn rủ xuống xung quanh mép bàn một đoạn đều bằng 15 cm. Tính số tiền cần trả để mua chiếc khăn trải bàn đó, biết giá vải may khăn là 45 000 đồng/m<sup>2</sup> (làm tròn kết quả đến hàng đơn vị).",
+      "hinh": null,
+      "dong": [
+        "Đổi 15 cm = 0,15 m. Bán kính mặt bàn là 1,4 : 2 = 0,7 (m).",
+        "Bán kính chiếc khăn trải bàn là R = 0,7 + 0,15 = 0,85 (m).",
+        "Diện tích chiếc khăn trải bàn là S = πR<sup>2</sup> = π · 0,85<sup>2</sup> = 0,7225π (m<sup>2</sup>).",
+        "Số tiền cần trả là 45 000 · 0,7225π = 32 512,5π ≈ 102 141 (đồng).",
+        "Vậy diện tích chiếc khăn trải bàn khoảng 2,27 m<sup>2</sup>."
+      ],
+      "dong_loi": 5,
+      "thieu_dong": false,
+      "loc": ["L4"],
+      "sua": "Vậy số tiền cần trả để mua chiếc khăn trải bàn khoảng 102 141 đồng.",
+      "vi_sao": "Đề hỏi số tiền, câu kết luận lại trả lời diện tích khăn. Các dòng tính (kể cả số tiền ≈ 102 141 đồng) đều đúng, chỉ câu kết luận không trả lời đúng câu hỏi.",
+      "bieu_diem": "Ngô Gia Tự Câu IV.1, Giảng Võ Bài IV.1: câu \"Vậy …\" trả lời đúng đại lượng được hỏi có 0,25 riêng. Ba Đình: \"Kết luận sai hoặc thiếu trừ 1 dấu “-”\".",
+      "kieu_hong": [
+        "H1 (vòng 2): bản cũ (hải đăng, chỉ thiếu \"Vậy …\" sau dòng ≈ 14 (m)) quá nhẹ; bản này kết luận sai đại lượng nên chắc chắn bị trừ.",
+        "H1: không phải loại 4 (≈, đơn vị, làm tròn ở dòng 4 đều đúng)."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Python: 0,85² = 0,7225; 45000·0,7225π = 32512,5π = 102141,03 ≈ 102141; 0,7225π = 2,2698 ≈ 2,27."
+    },
+    {
+      "id": "TB3-05",
+      "vi_tri": "TB:3",
+      "loai": 3,
+      "cau_hn": "IV",
+      "dang": "bon-diem-ket-luan-chua-tra-loi",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kì I Toán 9, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội), mã đề 01, ngày 24/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Câu IV.2a",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O;R). Từ điểm A nằm ngoài đường tròn kẻ các tiếp tuyến AB, AC với đường tròn (B, C là các tiếp điểm). Gọi H là giao điểm của OA và BC. a) Chứng minh các điểm A, B, C, O cùng thuộc một đường tròn.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ ý a (bỏ điểm H không dùng). Lời giải theo hướng dẫn chấm Ngô Gia Tự (dùng trung tuyến ứng với cạnh huyền, như Ba Đình), câu cuối chỉ nêu các đoạn bằng nhau.",
+      "de_bai": "Cho đường tròn (O; R). Từ điểm A nằm ngoài đường tròn kẻ các tiếp tuyến AB, AC với đường tròn (B, C là các tiếp điểm). Chứng minh các điểm A, B, C, O cùng thuộc một đường tròn.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O; R); A ngoài, bên trái. AB, AC tiếp tuyến (B trên, C dưới). Không vẽ điểm I (do lời giải dựng), không kí hiệu góc vuông.",
+        "diem": {
+          "O": [0, 0],
+          "A": [-5, 0],
+          "B": [-0.8, 1.833],
+          "C": [-0.8, -1.833]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "C"],
+          ["A", "O"],
+          ["O", "B"],
+          ["O", "C"]
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "qua": "B"
+          }
+        ]
+      },
+      "dong": [
+        "Vì AB là tiếp tuyến của (O) tại B nên AB ⊥ OB, suy ra tam giác OAB vuông tại B.",
+        "Gọi I là trung điểm của OA. Tam giác OAB vuông tại B có BI là đường trung tuyến ứng với cạnh huyền nên IB = IO = IA = <span class=\"fr\"><span class=\"n\">OA</span><span class=\"d\">2</span></span>.",
+        "Vì AC là tiếp tuyến của (O) tại C nên AC ⊥ OC, suy ra tam giác OAC vuông tại C, có CI là đường trung tuyến ứng với cạnh huyền nên IC = IO = IA = <span class=\"fr\"><span class=\"n\">OA</span><span class=\"d\">2</span></span>.",
+        "Vậy IA = IB = IC = IO."
+      ],
+      "dong_loi": 4,
+      "thieu_dong": false,
+      "loc": ["L3"],
+      "sua": "Vậy bốn điểm A, B, C, O cùng thuộc đường tròn tâm I, đường kính OA.",
+      "vi_sao": "Đề yêu cầu chứng minh bốn điểm cùng thuộc một đường tròn; câu cuối chỉ nhắc lại các đoạn bằng nhau mà chưa kết luận điều phải chứng minh. Hướng dẫn chấm Ngô Gia Tự cho riêng 0,25 điểm câu \"Từ (1) và (2) suy ra A, O, B, C cùng thuộc một đường tròn đường kính OA\"; Ba Đình 0,25 cho \"nên 4 điểm M, A, O, B cùng thuộc một đường tròn\".",
+      "bieu_diem": "Ngô Gia Tự CK1 2025-2026, Câu IV.2a: \"Chứng minh tam giác OAB vuông tại B\" 0,25; \"… B thuộc đường tròn đường kính OA\" 0,25; \"… tam giác OAC vuông tại C\" 0,25; \"… C thuộc đường tròn đường kính OA\" 0,25; \"Từ (1) và (2) suy ra A, O, B, C cùng thuộc một đường tròn đường kính OA\" 0,25.",
+      "kieu_hong": [
+        "H1: mọi dòng trước có đủ lý do (tiếp tuyến ⊥ bán kính, trung tuyến ứng với cạnh huyền) nên không lẫn với loại 5.",
+        "H4: phủ Câu IV ý 1 (luôn là 4 điểm cùng thuộc đường tròn)."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Dựng hình bằng toạ độ (geo.py): IA = IB = IC = IO = 2,5 với O(0,0), A(−5,0), R = 2."
+    },
+    {
+      "id": "TB4-01",
+      "vi_tri": "TB:4",
+      "loai": 4,
+      "cau_hn": "III",
+      "dang": "luong-giac-lam-tron-giua-chung",
+      "nguon": {
+        "de": "Đề thi giữa học kỳ 1 Toán 9, Trường Thực nghiệm KHGD (Hà Nội), đề số 2",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài III",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-9-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+        "nguyen_van": "Một tòa tháp có bóng trên mặt đất dài 59 m, biết rằng góc tạo bởi tia nắng mặt trời với mặt đất là 32°. Hỏi tòa tháp cao bao nhiêu m? (làm tròn đến hàng phần mười).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải làm tròn tan 32° ≈ 0,62 ở bước giữa rồi mới nhân, nên kết quả cuối làm tròn sai (36,6 thay vì 36,9).",
+      "de_bai": "Một tòa tháp có bóng trên mặt đất dài 59 m, biết rằng góc tạo bởi tia nắng mặt trời với mặt đất là 32°. Hỏi tòa tháp cao bao nhiêu m? (làm tròn đến hàng phần mười).",
+      "hinh": null,
+      "dong": [
+        "Gọi chiều cao của tòa tháp là h (m), h > 0.",
+        "Tòa tháp, bóng của tháp và tia nắng tạo thành tam giác vuông tại chân tháp, góc tạo bởi tia nắng với mặt đất là 32° nên tan 32° = <span class=\"fr\"><span class=\"n\">h</span><span class=\"d\">59</span></span> (tỉ số lượng giác của góc nhọn).",
+        "⇒ h = 59 · tan 32° ≈ 59 · 0,62 = 36,58 ≈ 36,6 (m).",
+        "Vậy tòa tháp cao khoảng 36,6 m."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2", "L3"],
+      "sua": "h = 59 · tan 32° ≈ 36,9 (m): bấm máy cả biểu thức 59 · tan 32° rồi mới làm tròn đến hàng phần mười.",
+      "vi_sao": "Làm tròn tan 32° ≈ 0,62 ở bước trung gian làm sai chữ số hàng phần mười của kết quả (36,87 → phải là 36,9, lời giải ra 36,6). Đề yêu cầu làm tròn kết quả, không làm tròn giữa chừng. Phép nhân 59 · 0,62 = 36,58 tự nó đúng, nên đây là lỗi làm tròn (loại 4), không phải lỗi tính (loại 6). Kết luận 36,6 là hệ quả.",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài IV.1 (làm tròn đến hàng đơn vị): \"MA = 43,03… ≈ 43 (cm)\" (giữ số máy tính rồi mới làm tròn); \"Làm tròn sai trừ 1 dấu “-”\".",
+      "kieu_hong": [
+        "Vòng 2: bỏ kiểu \"gọi h thiếu (m)\" vì người chấm mù không trừ và trùng TB4-02.",
+        "H6: khác TB4-04 (làm tròn sai số chữ số yêu cầu): ở đây đúng số chữ số nhưng làm tròn giữa chừng."
+      ],
+      "phut": 1,
+      "kiem_tra": "Python: 59·tan 32° = 36,867 ≈ 36,9; 59·0,62 = 36,58 ≈ 36,6."
+    },
+    {
+      "id": "TB4-02",
+      "vi_tri": "TB:4",
+      "loai": 4,
+      "cau_hn": "II.2",
+      "dang": "lap-he-goi-an-thieu-don-vi-tien",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I Toán 9, TH & THCS Đông Ngạc (Hà Nội), ngày 29/10/2026",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài II.1",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Bác Hà muốn mua một chiếc áo sơ mi và một chiếc quần âu. Tổng số tiền theo giá niêm yết của một chiếc áo sơ mi và một chiếc quần âu đó là 700 nghìn đồng. Bác Hà mua vào dịp \"Tuần lễ người Việt Nam ưu tiên dùng hàng Việt Nam\" nên giá tiền của một chiếc áo sơ mi được giảm 15% và giá tiền của một chiếc quần âu được giảm 18% so với giá tiền niêm yết. Do đó tổng số tiền bác Hà phải trả là 583 nghìn đồng khi mua hai sản phẩm này. Hỏi giá niêm yết của một chiếc áo sơ mi và một chiếc quần âu trên là bao nhiêu?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề (dạng giá niêm yết + giảm %, hệ số thập phân như đề thật). Lời giải gọi ẩn có điều kiện, thiếu đơn vị \"nghìn đồng\".",
+      "de_bai": "Giải bài toán bằng cách lập hệ phương trình: Bác Hà muốn mua một chiếc áo sơ mi và một chiếc quần âu. Tổng số tiền theo giá niêm yết của một chiếc áo sơ mi và một chiếc quần âu đó là 700 nghìn đồng. Bác Hà mua vào dịp \"Tuần lễ người Việt Nam ưu tiên dùng hàng Việt Nam\" nên giá tiền của một chiếc áo sơ mi được giảm 15% và giá tiền của một chiếc quần âu được giảm 18% so với giá tiền niêm yết. Do đó tổng số tiền bác Hà phải trả là 583 nghìn đồng khi mua hai sản phẩm này. Hỏi giá niêm yết của một chiếc áo sơ mi và một chiếc quần âu trên là bao nhiêu?",
+      "hinh": null,
+      "dong": [
+        "Gọi giá niêm yết của một chiếc áo sơ mi và một chiếc quần âu lần lượt là x, y (0 < x < 700, 0 < y < 700).",
+        "Tổng giá niêm yết của áo và quần là 700 nghìn đồng nên ta có phương trình: x + y = 700 (1).",
+        "Giá áo sau khi giảm 15% là (100% − 15%)x = 0,85x (nghìn đồng), giá quần sau khi giảm 18% là 0,82y (nghìn đồng). Bác Hà phải trả 583 nghìn đồng nên ta có phương trình: 0,85x + 0,82y = 583 (2).",
+        "Từ (1) và (2) ta có hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + y = 700</span><span>0,85x + 0,82y = 583</span></span></span>",
+        "Từ (1) suy ra y = 700 − x. Thay vào (2): 0,85x + 0,82(700 − x) = 583 ⇔ 0,85x + 574 − 0,82x = 583 ⇔ 0,03x = 9 ⇔ x = 300.",
+        "Suy ra y = 700 − 300 = 400. Ta thấy x = 300, y = 400 thoả mãn điều kiện.",
+        "Vậy giá niêm yết của một chiếc áo sơ mi là 300 nghìn đồng, của một chiếc quần âu là 400 nghìn đồng."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "Gọi giá niêm yết của một chiếc áo sơ mi và một chiếc quần âu lần lượt là x, y (nghìn đồng) (0 < x < 700, 0 < y < 700).",
+      "vi_sao": "Ẩn là số tiền nên khi gọi phải ghi đơn vị (nghìn đồng). Hướng dẫn chấm Ba Đình trừ điểm khi phần gọi ẩn thiếu đơn vị; Ngô Gia Tự, Giảng Võ đều ghi đơn vị trong ngoặc khi gọi ẩn.",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài III: \"thiếu điều kiện và đơn vị trừ 1 dấu “-”\"; Ngô Gia Tự: \"Gọi số dụng cụ … lần lượt là x; y (x; y ∈ ℕ*) (dụng cụ)\" 0,25.",
+      "kieu_hong": [
+        "Giữ kiểu \"gọi ẩn thiếu đơn vị\" (comment chị) ở một câu duy nhất; ranh giới với loại 1: dòng gọi ẩn có điều kiện, chỉ thiếu đơn vị.",
+        "H1: có điều kiện nên không lẫn với loại 1."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(x + y = 700, 0,85x + 0,82y = 583) = {x: 300, y: 400}; 0,82·700 = 574."
+    },
+    {
+      "id": "TB4-03",
+      "vi_tri": "TB:4",
+      "loai": 4,
+      "cau_hn": "III",
+      "dang": "do-dai-cung-thieu-dau-xap-xi",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng tháng 12 Toán 9, THCS Trưng Vương (Hà Nội), đề chính thức, ngày 03/12/2026 (kèm biểu điểm)",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài IV.1a",
+        "url": "https://thcs.toanmath.com/thcs-pdf/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+        "nguyen_van": "Một họa tiết trang trí có dạng hình tròn với bán kính 4 dm được chia thành tám hình quạt “bằng nhau” và được tô màu trắng, màu đen xen kẽ như hình bên dưới. Số đo góc ở tâm tương ứng của mỗi hình quạt bằng 45°. Lấy π ≈ 3,14. a) Tính độ dài cung MN của hình quạt như hình vẽ.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải viết \"=\" ở chỗ thay π ≈ 3,14 (đúng lỗi biểu điểm Trưng Vương nêu).",
+      "de_bai": "Một họa tiết trang trí có dạng hình tròn với bán kính 4 dm được chia thành tám hình quạt “bằng nhau” và được tô màu trắng, màu đen xen kẽ như hình vẽ. Số đo góc ở tâm tương ứng của mỗi hình quạt bằng 45°. Lấy π ≈ 3,14. Tính độ dài cung MN của hình quạt như hình vẽ.",
+      "hinh": {
+        "mo_ta": "Hình tròn tâm O bán kính 4 dm chia 8 hình quạt bằng nhau, tô đen/trắng xen kẽ. ON nằm ngang, OM hợp ON góc 45°; hình quạt MON để trắng.",
+        "diem": {
+          "O": [0, 0],
+          "N": [4, 0],
+          "M": [2.828, 2.828]
+        },
+        "doan": [
+          ["O", "M"],
+          ["O", "N"]
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 4
+          }
+        ],
+        "cung": [
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 45,
+            "den": 90,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 135,
+            "den": 180,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 225,
+            "den": 270,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 315,
+            "den": 360,
+            "to": true
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "O",
+            "tu": "N",
+            "den": "M",
+            "text": "45°"
+          }
+        ]
+      },
+      "dong": [
+        "Cung MN có số đo 45°, bán kính R = 4 dm.",
+        "Độ dài cung MN là: l = <span class=\"fr\"><span class=\"n\">πRn</span><span class=\"d\">180</span></span> = <span class=\"fr\"><span class=\"n\">π · 4 · 45</span><span class=\"d\">180</span></span> = π = 3,14 (dm).",
+        "Vậy độ dài cung MN khoảng 3,14 dm."
+      ],
+      "dong_loi": 2,
+      "thieu_dong": false,
+      "loc": ["L1"],
+      "sua": "l = π · 4 · 45/180 = π ≈ 3,14 (dm).",
+      "vi_sao": "π ≈ 3,14 là giá trị gần đúng nên kết quả phải dùng dấu ≈. Biểu điểm Trưng Vương ghi ngay dưới ý này: \"Hs không dùng dấu xấp xỉ: trừ 0,25đ\".",
+      "bieu_diem": "Trưng Vương KS 12/2026, Bài IV.1a (0,5đ): \"Độ dài cung MN … ≈ 3,14 dm\" 0,5; \"Hs không dùng dấu xấp xỉ: trừ 0,25đ\".",
+      "kieu_hong": [
+        "H1: đơn vị và kết luận (\"khoảng\") đều đúng, chỉ thiếu ≈ ở dòng tính.",
+        "H6: khác TB4-04 (làm tròn sai chữ số) và TB4-05 (sai đơn vị)."
+      ],
+      "phut": 1,
+      "kiem_tra": "Python: 45/180·3,14·4 = 3,14; với phím π: 3,1416 (làm tròn cũng ra 3,14)."
+    },
+    {
+      "id": "TB4-04",
+      "vi_tri": "TB:4",
+      "loai": 4,
+      "cau_hn": "III",
+      "dang": "luong-giac-lam-tron-sai-chu-so",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kì I Toán 9, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội), mã đề 01, ngày 24/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Câu IV.1",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Một chiếc máy bay đang cất cánh, đường bay của máy bay tạo với phương nằm ngang một góc 20°. Hỏi khi ở độ cao 2000m thì máy bay đã bay được một đoạn đường dài bao nhiêu mét? (Làm tròn kết quả tới hàng phần mười).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. (Hướng dẫn chấm gốc in nhầm \"sin 10\" nhưng ra đúng 5847,6 của sin 20°.) Lời giải làm tròn đến hàng đơn vị thay vì hàng phần mười.",
+      "de_bai": "Một chiếc máy bay đang cất cánh, đường bay của máy bay tạo với phương nằm ngang một góc 20°. Hỏi khi ở độ cao 2000 m thì máy bay đã bay được một đoạn đường dài bao nhiêu mét? (Làm tròn kết quả tới hàng phần mười).",
+      "hinh": {
+        "mo_ta": "Lời giải tự vẽ: A cất cánh, H trên mặt đất, B (máy bay) ngay trên H; góc BAH = 20°, BH = 2000 m.",
+        "diem": {
+          "A": [0, 0],
+          "H": [5.5, 0],
+          "B": [5.5, 2]
+        },
+        "doan": [
+          ["A", "H"],
+          ["H", "B"],
+          ["A", "B"]
+        ],
+        "nhan": [
+          {
+            "giua": ["B", "H"],
+            "text": "2000 m"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "A",
+            "tu": "H",
+            "den": "B",
+            "text": "20°"
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "B"
+          }
+        ]
+      },
+      "dong": [
+        "Gọi A là vị trí cất cánh, B là vị trí máy bay khi ở độ cao 2000 m, H là hình chiếu của B trên mặt đất (như hình vẽ). Khi đó tam giác ABH vuông tại H, BH = 2000 m, góc BAH = 20°.",
+        "Xét tam giác ABH vuông tại H, ta có: sin BAH = <span class=\"fr\"><span class=\"n\">BH</span><span class=\"d\">AB</span></span> (tỉ số lượng giác của góc nhọn).",
+        "⇒ AB = <span class=\"fr\"><span class=\"n\">BH</span><span class=\"d\">sin BAH</span></span> = <span class=\"fr\"><span class=\"n\">2000</span><span class=\"d\">sin 20°</span></span> ≈ 5848 (m).",
+        "Vậy máy bay đã bay được một đoạn đường dài khoảng 5848 m."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2", "L3"],
+      "sua": "AB = 2000/sin 20° ≈ 5847,6 (m). Vậy máy bay đã bay được khoảng 5847,6 m.",
+      "vi_sao": "Đề yêu cầu làm tròn đến hàng phần mười, lời giải làm tròn đến hàng đơn vị. Hướng dẫn chấm Ba Đình: \"Làm tròn sai trừ 1 dấu “-”\". Kết luận 5848 là hệ quả của dòng 3.",
+      "bieu_diem": "Ngô Gia Tự CK1 2025-2026, Câu IV.1: \"sin A = BH/BA\" 0,25; \"AB = BH/sin A ≈ 5847,6 (m)\" 0,25; \"Vậy máy bay đã bay được một đoạn đường dài khoảng 5847,6 mét\" 0,25. Ba Đình Bài IV.1: \"Làm tròn sai trừ 1 dấu “-”\".",
+      "kieu_hong": [
+        "H1: có dấu ≈ và đơn vị, chỉ sai số chữ số làm tròn; chấp nhận bấm dòng 3 hoặc dòng kết luận."
+      ],
+      "phut": 1,
+      "kiem_tra": "Python: 2000/sin 20° = 5847,61 ≈ 5847,6 (m)."
+    },
+    {
+      "id": "TB4-05",
+      "vi_tri": "TB:4",
+      "loai": 4,
+      "cau_hn": "III",
+      "dang": "dien-tich-quat-sai-don-vi",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kỳ học kì I Toán 9, THCS Ái Mộ (phường Bồ Đề, Hà Nội), mã đề 902, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài IV.1",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+        "nguyen_van": "Một con bò được nhốt trong một mảnh vườn cỏ hình vuông cạnh là 5m. Con bò được buộc bằng một sợi dây dài 1,5m vào một cái cột ở góc vườn. Nếu diện tích cỏ mà con bò ăn được là nhiều nhất thì diện tích phần cỏ còn lại là bao nhiêu? (lấy π ≈ 3,14)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải ghi đơn vị cm² cho đại lượng tính bằng m² (chính hướng dẫn chấm gốc cũng in nhầm \"cm²\", cho thấy lỗi này rất dễ xảy ra).",
+      "de_bai": "Một con bò được nhốt trong một mảnh vườn cỏ hình vuông cạnh là 5 m. Con bò được buộc bằng một sợi dây dài 1,5 m vào một cái cột ở góc vườn. Nếu diện tích cỏ mà con bò ăn được là nhiều nhất thì diện tích phần cỏ còn lại là bao nhiêu? (lấy π ≈ 3,14)",
+      "hinh": {
+        "mo_ta": "Hình vuông ABCD cạnh 5 m, cột ở góc A; hình quạt tâm A bán kính 1,5 m trong góc DAB được tô.",
+        "diem": {
+          "A": [0, 0],
+          "B": [5, 0],
+          "C": [5, 5],
+          "D": [0, 5]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "D"],
+          ["D", "A"]
+        ],
+        "cung": [
+          {
+            "tam": "A",
+            "r": 1.5,
+            "tu": 0,
+            "den": 90,
+            "to": true
+          }
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "B"],
+            "text": "5 m"
+          },
+          {
+            "diem": "A",
+            "text": "1,5 m"
+          }
+        ]
+      },
+      "dong": [
+        "Cột buộc bò ở góc A của mảnh vườn hình vuông ABCD, dây dài 1,5 m nên phần cỏ con bò ăn được nhiều nhất là hình quạt tròn tâm A, bán kính 1,5 m, góc ở tâm 90°.",
+        "Diện tích hình quạt đó là: S<sub>q</sub> = <span class=\"fr\"><span class=\"n\">πR<sup>2</sup>n</span><span class=\"d\">360</span></span> ≈ <span class=\"fr\"><span class=\"n\">3,14 · 1,5<sup>2</sup> · 90</span><span class=\"d\">360</span></span> = 1,76625 (m<sup>2</sup>).",
+        "Diện tích mảnh vườn là: 5<sup>2</sup> = 25 (m<sup>2</sup>).",
+        "Diện tích phần cỏ còn lại là: S ≈ 25 − 1,76625 = 23,23375 (cm<sup>2</sup>).",
+        "Vậy diện tích phần cỏ còn lại khoảng 23,23375 m<sup>2</sup>."
+      ],
+      "dong_loi": 4,
+      "thieu_dong": false,
+      "loc": ["L3"],
+      "sua": "S ≈ 25 − 1,76625 = 23,23375 (m²).",
+      "vi_sao": "Cạnh vườn và dây tính bằng mét nên diện tích phải là m²; dòng 4 ghi cm² là sai đơn vị. Hướng dẫn chấm Ba Đình: \"Thiếu hoặc sai đơn vị từ 2 lần trừ 1 dấu “-”\".",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài III: \"Thiếu hoặc sai đơn vị từ 2 lần trừ 1 dấu “-”; sai 3 lần trừ 0,25đ\". Ái Mộ, Bài IV.1: \"Diện tích phần còn lại là: 5² − π·1,5²·90/360\" (hướng dẫn chấm in nhầm đơn vị cm²).",
+      "kieu_hong": [
+        "H1: có ≈ ở cả dòng 2 và 4, kết luận đúng đơn vị; chỉ dòng 4 sai đơn vị.",
+        "H1: đề không yêu cầu làm tròn nên giữ 23,23375 không phải lỗi."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Python: 3,14·1,5²·90/360 = 1,76625; 25 − 1,76625 = 23,23375."
+    },
+    {
+      "id": "TB5-01",
+      "vi_tri": "TB:5",
+      "loai": 5,
+      "cau_hn": "I.3",
+      "dang": "tri-tuyet-doi-khong-chung-minh-P-duong",
+      "nguon": {
+        "de": "Đề kiểm tra học kì I Toán 9, Phòng VH-XH phường Giảng Võ (Hà Nội), đề chính thức, ngày 19/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài II.3",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+        "nguyen_van": "Cho hai biểu thức A = (√x + 7)/√x và B = 1/(√x + 2) − √x/(√x − 2) − (2x − √x + 2)/(4 − x) với x > 0, x ≠ 4. … 2) Chứng minh B = √x/(√x + 2). 3) Cho P = A · B. Tìm tất cả các giá trị của x để |P| = 5/3.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Thay B bằng dạng đã chứng minh ở ý 2 để câu chỉ đo ý 3. Lời giải theo đúng hướng dẫn chấm Giảng Võ, chỉ bỏ lý do vì sao P > 0.",
+      "de_bai": "Cho A = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 7</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span></span> và B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span> với x > 0, x ≠ 4. Cho P = A · B. Tìm tất cả các giá trị của x để |P| = <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">3</span></span>.",
+      "hinh": null,
+      "dong": [
+        "Ta có P = A · B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 7</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span></span> · <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span> = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 7</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span>.",
+        "Ta có P > 0 nên |P| = P.",
+        "|P| = <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">3</span></span> ⇔ <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 7</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span> = <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">3</span></span> ⇔ 3<span class=\"sq\">√<span class=\"rad\">x</span></span> + 21 = 5<span class=\"sq\">√<span class=\"rad\">x</span></span> + 10 ⇔ 2<span class=\"sq\">√<span class=\"rad\">x</span></span> = 11 ⇔ <span class=\"sq\">√<span class=\"rad\">x</span></span> = <span class=\"fr\"><span class=\"n\">11</span><span class=\"d\">2</span></span> ⇔ x = <span class=\"fr\"><span class=\"n\">121</span><span class=\"d\">4</span></span> (TMĐK).",
+        "Vậy x = <span class=\"fr\"><span class=\"n\">121</span><span class=\"d\">4</span></span>."
+      ],
+      "dong_loi": 2,
+      "thieu_dong": false,
+      "loc": ["L1"],
+      "sua": "Vì √x + 7 > 0 và √x + 2 > 0 với mọi x > 0, x ≠ 4 nên P > 0, do đó |P| = P.",
+      "vi_sao": "Khẳng định P > 0 mà không giải thích. Hướng dẫn chấm Giảng Võ ghi rõ: \"HS không chứng minh P > 0 trừ 0,25 đ\".",
+      "bieu_diem": "Giảng Võ HK1 2025-2026, Bài II.3 (0,5đ): \"Dễ chứng minh được P > 0 nên |P| = P … \" 0,25; \"x = 121/4 (tmđk). Vậy x = 121/4\" 0,25; \"(HS không chứng minh P > 0 trừ 0,25 đ)\".",
+      "kieu_hong": [
+        "H4: loại 5 không chỉ ở bài hình; đây là dòng biểu điểm thật ở Câu I.",
+        "H1: các bước giải và đối chiếu (TMĐK) đều đủ."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): P = (√x + 7)/(√x + 2); solve((√x+7)/(√x+2) = 5/3) = [121/4]."
+    },
+    {
+      "id": "TB5-02",
+      "vi_tri": "TB:5",
+      "loai": 5,
+      "cau_hn": "IV",
+      "dang": "hai-tiep-tuyen-goc-vuong-nhin-hinh",
+      "nguon": {
+        "de": "Đề kiểm tra học kì I Toán 9, Phòng VH-XH phường Giảng Võ (Hà Nội), đề chính thức, ngày 19/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài IV.2b",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O,R) và một điểm A nằm ngoài đường tròn. Kẻ tiếp tuyến AB, AC với đường tròn (O) (B, C là các tiếp điểm). Gọi giao điểm của đường thẳng OA và đường thẳng BC là điểm E. a) Chứng minh đường thẳng OA là đường trung trực của đoạn thẳng BC. b) Vẽ đường kính CD của đường tròn (O). Đường thẳng DA cắt đường tròn (O) tại điểm thứ hai là M (M ≠ D) và cắt đoạn thẳng BC tại điểm K. Chứng minh tam giác CMD là tam giác vuông và AM · AD = AE · AO.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên ý b, cho sẵn kết quả ý a. Lời giải theo hướng chấm Giảng Võ (dùng hai cặp tam giác đồng dạng), nhưng khẳng định góc CMD = 90° vì \"nhìn hình thấy vuông\".",
+      "de_bai": "Cho đường tròn (O; R) và một điểm A nằm ngoài đường tròn. Kẻ tiếp tuyến AB, AC với đường tròn (O) (B, C là các tiếp điểm). Gọi giao điểm của đường thẳng OA và đường thẳng BC là điểm E. Biết OA là đường trung trực của đoạn thẳng BC. Vẽ đường kính CD của đường tròn (O). Đường thẳng DA cắt đường tròn (O) tại điểm thứ hai là M (M ≠ D) và cắt đoạn thẳng BC tại điểm K. Chứng minh tam giác CMD là tam giác vuông và AM · AD = AE · AO.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O); A ngoài, bên trái. AB, AC tiếp tuyến (B trên, C dưới). E = OA ∩ BC. Đường kính CD. DA cắt (O) tại M, cắt BC tại K. KHÔNG kí hiệu góc vuông nào (góc CMD = 90° là điều phải chứng minh).",
+        "diem": {
+          "O": [0, 0],
+          "A": [-5, 0],
+          "B": [-0.8, 1.833],
+          "C": [-0.8, -1.833],
+          "D": [0.8, 1.833],
+          "M": [-1.708, 1.04],
+          "E": [-0.8, 0.0],
+          "K": [-0.8, 1.327]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "C"],
+          ["A", "O"],
+          ["B", "C"],
+          ["C", "D"],
+          ["D", "A"],
+          ["C", "M"]
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "qua": "B"
+          }
+        ]
+      },
+      "dong": [
+        "Ta có góc CMD = 90° nên tam giác CMD vuông tại M.",
+        "Vì AC là tiếp tuyến của (O) tại C nên AC ⊥ OC, tức là AC ⊥ CD, góc ACD = 90°.",
+        "Xét ΔAMC và ΔACD có: góc CAD chung; góc AMC = góc ACD = 90°. Suy ra ΔAMC ∽ ΔACD (g.g), nên <span class=\"fr\"><span class=\"n\">AM</span><span class=\"d\">AC</span></span> = <span class=\"fr\"><span class=\"n\">AC</span><span class=\"d\">AD</span></span>, hay AM · AD = AC<sup>2</sup>. (1)",
+        "Vì OA là đường trung trực của BC nên CE ⊥ OA, góc AEC = 90°. Xét ΔAEC và ΔACO có: góc CAO chung; góc AEC = góc ACO = 90°. Suy ra ΔAEC ∽ ΔACO (g.g), nên <span class=\"fr\"><span class=\"n\">AE</span><span class=\"d\">AC</span></span> = <span class=\"fr\"><span class=\"n\">AC</span><span class=\"d\">AO</span></span>, hay AE · AO = AC<sup>2</sup>. (2)",
+        "Từ (1) và (2) suy ra AM · AD = AE · AO."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "Vì M thuộc (O) nên OM = OC = OD = <span class=\"fr\"><span class=\"n\">CD</span><span class=\"d\">2</span></span>. Tam giác CMD có đường trung tuyến MO bằng nửa cạnh CD nên tam giác CMD vuông tại M.",
+      "vi_sao": "Góc CMD = 90° là điều đề yêu cầu chứng minh, nhìn hình thấy vuông nhưng chưa có lý do. Hướng dẫn chấm Giảng Võ dành 0,75 điểm cho ba bước: chứng minh MO = CD/2, MO là trung tuyến, suy ra tam giác CMD vuông tại M. Dòng 3 dùng góc AMC = 90° là hệ quả của dòng 1.",
+      "bieu_diem": "Giảng Võ HK1 2025-2026, Bài IV.2b (1,5đ): \"Chứng minh MO = CD/2\" 0,25; \"O là trung điểm của CD nên MO là đường trung tuyến\" 0,25; \"Xét ΔCMD có MO là trung tuyến mà MO = CD/2 nên ΔCMD vuông tại M\" 0,25; \"ΔDCM ∽ ΔDAC (g-g) ⇒ AM·AD = AC²\" 0,25; \"ΔOEC ∽ ΔOCA (g-g) ⇒ AE·AO = AC²\" 0,25; kết luận 0,25.",
+      "kieu_hong": [
+        "Theo comment chị: hình phức tạp, \"nhìn ra góc bằng nhau nhưng đề không cho, phải chứng minh\".",
+        "H1: hình không đánh dấu góc vuông tại M.",
+        "H6: họ hình hai tiếp tuyến + đường kính, khác các họ ở TB5-03, 04, 05."
+      ],
+      "phut": 2.5,
+      "kiem_tra": "Dựng hình bằng toạ độ (geo.py): tích vô hướng MC·MD = 0 (góc CMD vuông thật); AM·AD = AE·AO = AC² = 21 với O(0,0), A(−5,0), R = 2."
+    },
+    {
+      "id": "TB5-03",
+      "vi_tri": "TB:5",
+      "loai": 5,
+      "cau_hn": "IV",
+      "dang": "hai-duong-cao-goc-bang-nhau-nhin-hinh",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng tháng 12 Toán 9, THCS Trưng Vương (Hà Nội), đề chính thức, ngày 03/12/2026 (kèm biểu điểm)",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài IV.2b",
+        "url": "https://thcs.toanmath.com/thcs-pdf/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+        "nguyen_van": "Cho tam giác ABC nhọn (AB < AC), hai đường cao BE và CF cắt nhau tại H. Gọi I là trung điểm của AH. … b) Chứng minh BF · BA = BH · BE và IE là tiếp tuyến của đường tròn tâm O đường kính BC.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Chỉ giữ vế đầu ý b (BF·BA = BH·BE). Lời giải dùng cặp góc \"nhìn hình thấy bằng nhau\" thay vì hai góc vuông đã có.",
+      "de_bai": "Cho tam giác ABC nhọn (AB < AC), hai đường cao BE và CF cắt nhau tại H. Chứng minh BF · BA = BH · BE.",
+      "hinh": {
+        "mo_ta": "Tam giác ABC nhọn, AB < AC. Hai đường cao BE, CF cắt nhau tại H. Kí hiệu vuông tại E, F (đề cho là đường cao). Không kí hiệu góc BHF, BAE.",
+        "diem": {
+          "A": [1.5, 4],
+          "B": [0, 0],
+          "C": [5, 0],
+          "E": [2.832, 2.478],
+          "F": [0.616, 1.644],
+          "H": [1.5, 1.312]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["B", "E"],
+          ["C", "F"]
+        ],
+        "vuong": [
+          {
+            "dinh": "E",
+            "tu": "B",
+            "den": "A"
+          },
+          {
+            "dinh": "F",
+            "tu": "C",
+            "den": "A"
+          }
+        ]
+      },
+      "dong": [
+        "Xét ΔBFH và ΔBEA có: góc FBH = góc EBA (góc chung);",
+        "góc BHF = góc BAE.",
+        "Suy ra ΔBFH ∽ ΔBEA (g.g).",
+        "Suy ra <span class=\"fr\"><span class=\"n\">BF</span><span class=\"d\">BE</span></span> = <span class=\"fr\"><span class=\"n\">BH</span><span class=\"d\">BA</span></span> (các cạnh tương ứng tỉ lệ), do đó BF · BA = BH · BE."
+      ],
+      "dong_loi": 2,
+      "thieu_dong": false,
+      "loc": ["L1"],
+      "sua": "Thay dòng 2 bằng: góc BFH = góc BEA = 90° (vì CF ⊥ AB, BE ⊥ AC).",
+      "vi_sao": "Hai góc BHF và BAE đúng là bằng nhau, nhưng điều đó chưa được chứng minh (chỉ nhìn hình mà thấy); thực ra nó là hệ quả của hai tam giác đồng dạng đang cần chứng minh. Biểu điểm Trưng Vương cho 0,5 điểm \"Chỉ ra ΔBFH đồng dạng ΔBEA (g – g)\", phải có hai cặp góc có lý do.",
+      "bieu_diem": "Trưng Vương KS 12/2026, Bài IV.2 (1,0đ): \"Chỉ ra ΔBFH đồng dạng ΔBEA (g – g)\" 0,5; \"Suy ra BF/BE = BH/BA (cạnh tương ứng)\" 0,25; \"Suy ra BF·BA = BH·BE\" 0,25.",
+      "kieu_hong": [
+        "H6: họ hình hai đường cao, khác TB5-02 (tiếp tuyến) và các câu khác.",
+        "H1: cặp góc chung có ghi lý do, chỉ cặp thứ hai dùng điều chưa chứng minh."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Dựng hình bằng toạ độ (geo.py): BF·BA = BH·BE = 7,5 (A(1,5;4), B(0;0), C(5;0); BF·BA = vectơ BC·BA = 7,5); góc BHF = góc BAE ≈ 61,7° (đúng nhưng chưa chứng minh)."
+    },
+    {
+      "id": "TB5-04",
+      "vi_tri": "TB:5",
+      "loai": 5,
+      "cau_hn": "IV",
+      "dang": "nua-duong-tron-trung-diem-nhin-hinh",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kỳ học kì I Toán 9, THCS Ái Mộ (phường Bồ Đề, Hà Nội), mã đề 902, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài IV.2c",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O; R), đường kính AB. Lấy điểm C thuộc (O; R) sao cho AC > BC. Kẻ đường cao CH của ΔABC (H ∈ AB), kéo dài CH cắt (O; R) tại điểm D (D ≠ C). Tiếp tuyến tại điểm A và tiếp tuyến tại điểm C của đường tròn (O; R) cắt nhau tại điểm M. Gọi I là giao điểm của OM và AC. Hai đường thẳng MC và AB cắt nhau tại F … c) Chứng minh BC = 2.IO và AF.BH = BF.AH",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Chỉ giữ các điểm cần cho vế \"BC = 2·IO\" (bỏ H, D, F). Lời giải khẳng định I là trung điểm AC mà không chứng minh.",
+      "de_bai": "Cho đường tròn (O; R), đường kính AB. Lấy điểm C thuộc (O; R) sao cho AC > BC. Tiếp tuyến tại điểm A và tiếp tuyến tại điểm C của đường tròn (O; R) cắt nhau tại điểm M. Gọi I là giao điểm của OM và AC. Chứng minh BC = 2 · IO.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O), đường kính AB nằm ngang. C trên nửa trên, gần B (AC > BC). Tiếp tuyến tại A và tại C cắt nhau tại M. I = OM ∩ AC. Không kí hiệu IA = IC, không kí hiệu góc vuông.",
+        "diem": {
+          "O": [0, 0],
+          "A": [-3, 0],
+          "B": [3, 0],
+          "C": [1.5, 2.598],
+          "M": [-3, 5.196],
+          "I": [-0.75, 1.299]
+        },
+        "doan": [
+          ["A", "B"],
+          ["A", "C"],
+          ["B", "C"],
+          ["M", "A"],
+          ["M", "C"],
+          ["O", "M"]
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "qua": "A"
+          }
+        ]
+      },
+      "dong": [
+        "Ta có I là trung điểm của AC.",
+        "Mà O là trung điểm của AB (AB là đường kính của (O)).",
+        "Nên IO là đường trung bình của tam giác ABC, suy ra IO = <span class=\"fr\"><span class=\"n\">BC</span><span class=\"d\">2</span></span>.",
+        "Vậy BC = 2 · IO."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "Vì MA, MC là hai tiếp tuyến của (O) cắt nhau tại M nên MA = MC; lại có OA = OC = R nên OM là đường trung trực của AC. Do đó I là trung điểm của AC.",
+      "vi_sao": "Đề không cho I là trung điểm AC, chỉ cho I là giao điểm của OM và AC. Nhìn hình thấy IA = IC nhưng phải chứng minh qua tính chất hai tiếp tuyến cắt nhau. Hướng dẫn chấm Ái Mộ dành riêng 0,25 điểm để chứng minh I là trung điểm AC.",
+      "bieu_diem": "Ái Mộ CK1 2025-2026, Bài IV.2c: \"MA và MC là hai tiếp tuyến cắt nhau tại M … OM là tia phân giác của góc AOC; ΔOAC cân … nên OM cũng là đường trung tuyến … I là trung điểm của AC\" 0,25; \"IO là đường trung bình của ΔABC ⇒ BC = 2IO\" 0,25.",
+      "kieu_hong": [
+        "Theo comment chị: \"nhìn ra 2 cạnh bằng nhau nhưng đề không có sẵn\".",
+        "H6: họ hình nửa đường tròn + tiếp tuyến.",
+        "H1: hình không đánh dấu IA = IC."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Dựng hình bằng toạ độ (geo.py): I = OM ∩ AC trùng trung điểm AC (−0,75; 1,299); IO = 1,5 = BC/2."
+    },
+    {
+      "id": "TB5-05",
+      "vi_tri": "TB:5",
+      "loai": 5,
+      "cau_hn": "IV",
+      "dang": "vuong-duong-cao-hinh-chu-nhat-khong-ly-do",
+      "nguon": {
+        "de": "Đề thi giữa học kỳ 1 Toán 9, Trường Thực nghiệm KHGD (Hà Nội), đề số 2",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài IV",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-9-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+        "nguyen_van": "Cho ∆ABC vuông tại A, đường cao AH. Từ H kẻ HD, HE lần lượt vuông góc với AB, AC tại D và E. 1) Giải ∆ABC khi góc ABC = 60° và AB = 8cm. 2) Chứng minh ∆AHB ∽ ∆ADH và AD.AB = AH². …",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Giữ hình của đề (tam giác vuông, đường cao, hai hình chiếu D, E), đổi câu hỏi thành \"Chứng minh DE² = HB · HC\" (dạng quen thuộc của họ hình này) để có bước \"tứ giác ADHE là hình chữ nhật\" hay bị bỏ lý do.",
+      "de_bai": "Cho ΔABC vuông tại A, đường cao AH. Từ H kẻ HD, HE lần lượt vuông góc với AB, AC tại D và E. Chứng minh DE<sup>2</sup> = HB · HC.",
+      "hinh": {
+        "mo_ta": "Tam giác ABC vuông tại A, đường cao AH, HD ⊥ AB, HE ⊥ AC (đều là dữ kiện đề cho, được kí hiệu vuông). Vẽ DE. Không kí hiệu gì thêm.",
+        "diem": {
+          "A": [0, 0],
+          "B": [0, 3],
+          "C": [4, 0],
+          "H": [1.44, 1.92],
+          "D": [0, 1.92],
+          "E": [1.44, 0]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "H"],
+          ["H", "D"],
+          ["H", "E"],
+          ["D", "E"]
+        ],
+        "vuong": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          },
+          {
+            "dinh": "D",
+            "tu": "H",
+            "den": "A"
+          },
+          {
+            "dinh": "E",
+            "tu": "H",
+            "den": "A"
+          }
+        ]
+      },
+      "dong": [
+        "Tứ giác ADHE là hình chữ nhật.",
+        "Suy ra DE = AH (hai đường chéo của hình chữ nhật bằng nhau).",
+        "Xét ΔHBA và ΔHAC có: góc BHA = góc AHC = 90°; góc HBA = góc HAC (cùng phụ với góc HAB). Suy ra ΔHBA ∽ ΔHAC (g.g), nên <span class=\"fr\"><span class=\"n\">HB</span><span class=\"d\">HA</span></span> = <span class=\"fr\"><span class=\"n\">HA</span><span class=\"d\">HC</span></span>, hay AH<sup>2</sup> = HB · HC.",
+        "Do đó DE<sup>2</sup> = AH<sup>2</sup> = HB · HC."
+      ],
+      "dong_loi": 1,
+      "thieu_dong": false,
+      "loc": ["L0"],
+      "sua": "Tứ giác ADHE có góc DAE = 90° (ΔABC vuông tại A), góc ADH = 90° (HD ⊥ AB), góc AEH = 90° (HE ⊥ AC) nên là hình chữ nhật.",
+      "vi_sao": "Khẳng định ADHE là hình chữ nhật (nhìn hình thấy) mà không nêu dấu hiệu nhận biết (tứ giác có ba góc vuông). Các bước sau đều có lý do.",
+      "bieu_diem": "Các hướng dẫn chấm Câu IV (Ba Đình, Giảng Võ, Ngô Gia Tự, Trưng Vương) đều chấm theo từng bước \"chỉ ra/chứng minh được …\"; một khẳng định không có lý do thì không được điểm bước đó.",
+      "kieu_hong": [
+        "H6: họ hình tam giác vuông + đường cao + hình chiếu.",
+        "H1: dòng 3 có đủ lý do cho cặp tam giác đồng dạng, chỉ dòng 1 thiếu lý do."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Dựng hình bằng toạ độ (geo.py): A(0;0), B(0;3), C(4;0): DE = AH = 2,4; DE² = 5,76 = HB·HC = 1,8·3,2."
+    },
+    {
+      "id": "TB6-01",
+      "vi_tri": "TB:6",
+      "loai": 6,
+      "cau_hn": "II.1",
+      "dang": "bpt-nhan-phan-phoi-voi-so-am-sai",
+      "nguon": {
+        "de": "Đề kiểm tra học kì I Toán 9, Phòng VH-XH phường Giảng Võ (Hà Nội), đề chính thức, ngày 19/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài I.3",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-9-nam-2025-2026-phuong-giang-vo-ha-noi.html",
+        "nguyen_van": "Giải bất phương trình (x − 2)/5 + 3 ≤ x/10 − (2x − 1)/2.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải theo các bước của hướng dẫn chấm, sai khi bỏ ngoặc −5(2x − 1).",
+      "de_bai": "Giải bất phương trình <span class=\"fr\"><span class=\"n\">x − 2</span><span class=\"d\">5</span></span> + 3 ≤ <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">10</span></span> − <span class=\"fr\"><span class=\"n\">2x − 1</span><span class=\"d\">2</span></span>.",
+      "hinh": null,
+      "dong": [
+        "<span class=\"fr\"><span class=\"n\">x − 2</span><span class=\"d\">5</span></span> + 3 ≤ <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">10</span></span> − <span class=\"fr\"><span class=\"n\">2x − 1</span><span class=\"d\">2</span></span>",
+        "⇔ <span class=\"fr\"><span class=\"n\">2(x − 2)</span><span class=\"d\">10</span></span> + <span class=\"fr\"><span class=\"n\">30</span><span class=\"d\">10</span></span> ≤ <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">10</span></span> − <span class=\"fr\"><span class=\"n\">5(2x − 1)</span><span class=\"d\">10</span></span>",
+        "⇔ 2x − 4 + 30 ≤ x − 10x − 5",
+        "⇔ 2x + 26 ≤ −9x − 5 ⇔ 11x ≤ −31",
+        "⇔ x ≤ <span class=\"fr\"><span class=\"n\">−31</span><span class=\"d\">11</span></span>",
+        "Vậy bất phương trình có nghiệm x ≤ <span class=\"fr\"><span class=\"n\">−31</span><span class=\"d\">11</span></span>."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2"],
+      "sua": "−5(2x − 1) = −10x + 5, dòng đúng: 2x − 4 + 30 ≤ x − 10x + 5, suy ra 11x ≤ −21, x ≤ −21/11.",
+      "vi_sao": "Bỏ ngoặc có dấu trừ đằng trước: −5(2x − 1) = −10x + 5, lời giải viết −10x − 5 (nhân phân phối với số âm sai dấu ở hạng tử thứ hai). Các dòng sau tính đúng từ dòng sai.",
+      "bieu_diem": "Giảng Võ HK1 2025-2026, Bài I.3 (0,5đ): \"2x − 4 + 30 ≤ x − 10x + 5\" 0,25; \"11x ≤ −21, x ≤ −21/11, Vậy …\" 0,25.",
+      "kieu_hong": [
+        "H6: lỗi phá ngoặc khi khử mẫu, khác lỗi \"chia cho số âm không đổi chiều\" của bản cũ.",
+        "H1: các dòng sau đúng theo dòng sai, kết luận đầy đủ."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): BPT gốc ⇔ x ≤ −21/11; BPT ở dòng sai 2x − 4 + 30 ≤ x − 10x − 5 ⇔ x ≤ −31/11 (khớp các dòng 4–6)."
+    },
+    {
+      "id": "TB6-02",
+      "vi_tri": "TB:6",
+      "loai": 6,
+      "cau_hn": "I.2",
+      "dang": "rut-gon-nhan-da-thuc-thieu-hang-tu",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kì I Toán 9, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội), mã đề 01, ngày 24/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Câu II.2",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Cho hai biểu thức A = (x + 7)/(3√x) và B = (√x + 1)/(√x − 3) + 2√x/(√x + 3) + (7√x + 3)/(9 − x) với x > 0, x ≠ 9 … 2) Chứng minh B = 3√x/(√x + 3).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đổi \"Chứng minh B = 3√x/(√x + 3)\" thành \"Rút gọn B\" (để lời giải sai không bị dạng đích \"kéo\" về đúng). Lời giải theo các bước của hướng dẫn chấm, sai khi nhân (√x + 1)(√x + 3).",
+      "de_bai": "Cho biểu thức B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 1</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> + <span class=\"fr\"><span class=\"n\">2<span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span></span> + <span class=\"fr\"><span class=\"n\">7<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span><span class=\"d\">9 − x</span></span> với x > 0, x ≠ 9. Rút gọn B.",
+      "hinh": null,
+      "dong": [
+        "B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 1</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span></span> + <span class=\"fr\"><span class=\"n\">2<span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span></span> − <span class=\"fr\"><span class=\"n\">7<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 3)(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3)</span></span>",
+        "B = <span class=\"fr\"><span class=\"n\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 1)(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3) + 2<span class=\"sq\">√<span class=\"rad\">x</span></span>(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 3) − (7<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3)</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 3)(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3)</span></span>",
+        "B = <span class=\"fr\"><span class=\"n\">x + 3 + 2x − 6<span class=\"sq\">√<span class=\"rad\">x</span></span> − 7<span class=\"sq\">√<span class=\"rad\">x</span></span> − 3</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 3)(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3)</span></span>",
+        "B = <span class=\"fr\"><span class=\"n\">3x − 13<span class=\"sq\">√<span class=\"rad\">x</span></span></span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 3)(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 3)</span></span> = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span>(3<span class=\"sq\">√<span class=\"rad\">x</span></span> − 13)</span><span class=\"d\">x − 9</span></span>",
+        "Vậy B = <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span>(3<span class=\"sq\">√<span class=\"rad\">x</span></span> − 13)</span><span class=\"d\">x − 9</span></span> với x > 0, x ≠ 9."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2"],
+      "sua": "(√x + 1)(√x + 3) = x + 4√x + 3. Tử số đúng: x + 4√x + 3 + 2x − 6√x − 7√x − 3 = 3x − 9√x = 3√x(√x − 3), nên B = 3√x/(√x + 3).",
+      "vi_sao": "Nhân hai nhị thức (√x + 1)(√x + 3) bỏ mất hạng tử giữa 4√x (chỉ nhân đầu với đầu, cuối với cuối). Các dòng sau rút gọn đúng từ dòng sai.",
+      "bieu_diem": "Ngô Gia Tự CK1 2025-2026, Câu II.2 (1,0đ): quy đồng 0,25; \"(x + 4√x + 3 + 2x − 6√x − 7√x − 3)/(x − 9) = (3x − 9√x)/(x − 9)\" 0,25; phân tích 0,25; kết quả 0,25.",
+      "kieu_hong": [
+        "H6: lỗi nhân đa thức, khác các lỗi tính khác của loại 6.",
+        "H2: đổi sang \"Rút gọn\" để em không đối chiếu được với dạng đích."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): simplify(B − 3√x/(√x+3)) = 0; tử ở dòng sai: x + 3 + 2x − 6√x − 7√x − 3 = 3x − 13√x (khớp dòng 4)."
+    },
+    {
+      "id": "TB6-03",
+      "vi_tri": "TB:6",
+      "loai": 6,
+      "cau_hn": "II.2",
+      "dang": "lap-he-chia-hai-ve-sai",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng học kì I Toán 9, Hệ thống giáo dục Newton-Pascal (Hà Nội), đề chính thức",
+        "nam_hoc": "2026-2027",
+        "cau": "Câu III.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-hoc-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Anh Hải là nhân viên giao hàng công nghệ. Mỗi ngày, anh nhận đơn hàng từ hai ứng dụng khác nhau. Với ứng dụng A, anh Hải cần trung bình 6 phút để hoàn thành một đơn hàng. Với ứng dụng B, anh Hải cần trung bình 9 phút để hoàn thành một đơn hàng. Trong một ca làm việc 8 giờ, anh Hải đã hoàn thành tổng cộng 70 đơn hàng từ cả hai ứng dụng trên. Hỏi anh Hải đã nhận bao nhiêu đơn hàng từ mỗi ứng dụng trong ca làm việc đó?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề (đổi giờ ra phút như đề thật). Lời giải sai khi chia hai vế 6x + 9y = 480 cho 3.",
+      "de_bai": "Giải bài toán bằng cách lập hệ phương trình: Anh Hải là nhân viên giao hàng công nghệ. Mỗi ngày, anh nhận đơn hàng từ hai ứng dụng khác nhau. Với ứng dụng A, anh Hải cần trung bình 6 phút để hoàn thành một đơn hàng. Với ứng dụng B, anh Hải cần trung bình 9 phút để hoàn thành một đơn hàng. Trong một ca làm việc 8 giờ, anh Hải đã hoàn thành tổng cộng 70 đơn hàng từ cả hai ứng dụng trên. Hỏi anh Hải đã nhận bao nhiêu đơn hàng từ mỗi ứng dụng trong ca làm việc đó?",
+      "hinh": null,
+      "dong": [
+        "Gọi số đơn hàng anh Hải nhận từ ứng dụng A và ứng dụng B lần lượt là x, y (đơn hàng) (x, y ∈ ℕ*; x, y < 70).",
+        "Anh Hải hoàn thành tổng cộng 70 đơn hàng nên ta có phương trình: x + y = 70 (1).",
+        "Đổi 8 giờ = 480 phút. Thời gian hoàn thành x đơn của ứng dụng A là 6x (phút), y đơn của ứng dụng B là 9y (phút) nên ta có phương trình: 6x + 9y = 480 ⇔ 2x + 3y = 180 (2).",
+        "Từ (1) và (2) ta có hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + y = 70</span><span>2x + 3y = 180</span></span></span>",
+        "Nhân hai vế của (1) với 2 ta được 2x + 2y = 140. Trừ từng vế phương trình (2) cho phương trình này ta được y = 40.",
+        "Suy ra x = 70 − 40 = 30. Ta thấy x = 30, y = 40 thoả mãn điều kiện.",
+        "Vậy anh Hải đã nhận 30 đơn hàng từ ứng dụng A và 40 đơn hàng từ ứng dụng B."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2"],
+      "sua": "6x + 9y = 480 ⇔ 2x + 3y = 160 (480 : 3 = 160). Giải ra y = 20, x = 50: anh Hải nhận 50 đơn từ ứng dụng A và 20 đơn từ ứng dụng B.",
+      "vi_sao": "Chia hai vế cho 3 nhưng tính sai vế phải: 480 : 3 = 160, không phải 180. Phương trình lập đúng, chỉ sai phép chia. Các dòng sau giải đúng hệ đã viết.",
+      "bieu_diem": "Lời giải tham khảo đề Newton-Pascal: \"6x + 9y = 480, hay 2x + 3y = 160 (2) … y = 20, x = 50\". Ba Đình: \"Yêu cầu HS phải giải hệ phương trình đầy đủ\".",
+      "kieu_hong": [
+        "H3: lập phương trình đúng (6x + 9y = 480 có trên dòng), lỗi nằm ở phép chia, đúng loại 6.",
+        "H6: lỗi chia số, khác lỗi phá ngoặc (TB6-01) và nhân đa thức (TB6-02).",
+        "H1: nghiệm sai (30; 40) vẫn là số nguyên dương nhỏ hơn 70, nên dòng đối chiếu không lộ lỗi."
+      ],
+      "phut": 2,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): hệ đúng {x + y = 70, 6x + 9y = 480} ⇒ (50; 20); hệ ở dòng sai {x + y = 70, 2x + 3y = 180} ⇒ (30; 40) (khớp các dòng 5–7)."
+    },
+    {
+      "id": "TB6-04",
+      "vi_tri": "TB:6",
+      "loai": 6,
+      "cau_hn": "III",
+      "dang": "luong-giac-rut-an-sai-guong",
+      "nguon": {
+        "de": "Đề kiểm tra học kỳ I lớp 9, Phòng VH-XH phường Ba Đình (Hà Nội), đề chính thức, ngày 18/12/2025 (kèm hướng dẫn chấm 9 trang)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài IV.1",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+        "nguyen_van": "Một người thợ muốn treo một chiếc gương có dạng hình tròn (hình a) vào một đinh móc tại điểm M bằng hai đoạn dây bằng nhau MA, MB không dãn để gương được cân bằng (không tính các nút thắt buộc tại 2 đầu A và B). Mỗi đoạn dây lần lượt tiếp xúc với viền gỗ của gương tại điểm A và B (hình b). Biết bán kính của chiếc gương là OA = 25cm và góc giữa đoạn dây MA với phương thẳng đứng là AMO = 30°. Hỏi chiều dài mỗi đoạn dây MA, MB bằng bao nhiêu? (làm tròn kết quả đến hàng đơn vị).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề và hình b. Lời giải theo hướng dẫn chấm Ba Đình, sai khi rút MA từ tan AMO = OA/MA (nhân thay vì chia). Kết quả 14 cm không vô lý ngay (cùng cỡ với bán kính 25 cm), em phải kiểm phép biến đổi.",
+      "de_bai": "Một người thợ muốn treo một chiếc gương có dạng hình tròn vào một đinh móc tại điểm M bằng hai đoạn dây bằng nhau MA, MB không dãn để gương được cân bằng (không tính các nút thắt buộc tại 2 đầu A và B). Mỗi đoạn dây lần lượt tiếp xúc với viền gỗ của gương tại điểm A và B (như hình vẽ). Biết bán kính của chiếc gương là OA = 25 cm và góc giữa đoạn dây MA với phương thẳng đứng là góc AMO = 30°. Hỏi chiều dài mỗi đoạn dây MA, MB bằng bao nhiêu? (làm tròn kết quả đến hàng đơn vị).",
+      "hinh": {
+        "mo_ta": "Hình b của đề Ba Đình: gương tròn tâm O bán kính OA = 25 cm, đinh M ở trên, MO thẳng đứng; MA, MB tiếp xúc gương tại A, B; góc AMO = 30°.",
+        "diem": {
+          "O": [0, 0],
+          "M": [0, 50],
+          "A": [-21.651, 12.5],
+          "B": [21.651, 12.5]
+        },
+        "doan": [
+          ["M", "A"],
+          ["M", "B"],
+          ["M", "O"],
+          ["O", "A"]
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 25
+          }
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "A"],
+            "text": "25 cm"
+          }
+        ],
+        "goc": [
+          {
+            "dinh": "M",
+            "tu": "O",
+            "den": "A",
+            "text": "30°"
+          }
+        ]
+      },
+      "dong": [
+        "Vì hai dây MA, MB tiếp xúc với viền gương tại A và B nên MA, MB là tiếp tuyến của đường tròn (O), suy ra MA ⊥ OA.",
+        "Xét tam giác MAO vuông tại A, ta có: tan AMO = <span class=\"fr\"><span class=\"n\">OA</span><span class=\"d\">MA</span></span> (tỉ số lượng giác của góc nhọn).",
+        "⇒ MA = OA · tan AMO = 25 · tan 30° ≈ 14 (cm).",
+        "Vậy mỗi đoạn dây MA, MB dài khoảng 14 cm."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2"],
+      "sua": "⇒ MA = OA : tan AMO = 25 : tan 30° ≈ 43 (cm). Vậy mỗi đoạn dây dài khoảng 43 cm.",
+      "vi_sao": "Từ tan AMO = OA/MA phải suy ra MA = OA : tan AMO; lời giải lại nhân (biến đổi đẳng thức sai khi rút ẩn ở mẫu). Tỉ số lượng giác ở dòng 2 đúng; ≈, đơn vị, làm tròn đều đúng hình thức.",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài IV.1 (1,0đ): \"MA, MB là tiếp tuyến … suy ra MA ⊥ OA\" 0,25; \"OA/MA = tan AMO\" 0,25; \"MA = 25/tan 30°\" 0,25; \"MA = 43,03… ≈ 43 (cm). Vậy mỗi đoạn dây MA, MB khoảng 43 cm\" 0,25.",
+      "kieu_hong": [
+        "Vòng 2: bỏ bản tàu ngầm (AC = 150 m ngắn hơn độ sâu 300 m, vô lý, lộ lỗi).",
+        "H6: lỗi rút ẩn ở mẫu; khác TB6-05 (nhầm cạnh đối/kề)."
+      ],
+      "phut": 1,
+      "kiem_tra": "Python: 25/tan 30° = 43,30 ≈ 43; 25·tan 30° = 14,43 ≈ 14."
+    },
+    {
+      "id": "TB6-05",
+      "vi_tri": "TB:6",
+      "loai": 6,
+      "cau_hn": "IV",
+      "dang": "luong-giac-nham-ti-so",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I Toán 9, TH & THCS Đông Ngạc (Hà Nội), ngày 29/10/2026",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài IV.a",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH (H ∈ BC). a) Biết AB = 12 cm, AC = 16 cm. Hãy tính độ dài các đoạn thẳng BC, AH và số đo góc ACB (số đo góc làm tròn đến độ).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. BC, AH tính đúng; khi tính góc ACB lấy tan bằng cạnh kề chia cạnh đối (16/12), ra 53° (số đo hợp lý nên không lộ).",
+      "de_bai": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH (H ∈ BC). Biết AB = 12 cm, AC = 16 cm. Hãy tính độ dài các đoạn thẳng BC, AH và số đo góc ACB (số đo góc làm tròn đến độ).",
+      "hinh": {
+        "mo_ta": "Tam giác ABC vuông tại A, BC nằm ngang, đường cao AH. Nhãn AB = 12 cm, AC = 16 cm (dữ kiện).",
+        "diem": {
+          "B": [0, 0],
+          "C": [5, 0],
+          "A": [1.8, 2.4],
+          "H": [1.8, 0]
+        },
+        "doan": [
+          ["A", "B"],
+          ["B", "C"],
+          ["C", "A"],
+          ["A", "H"]
+        ],
+        "nhan": [
+          {
+            "giua": ["A", "B"],
+            "text": "12 cm"
+          },
+          {
+            "giua": ["A", "C"],
+            "text": "16 cm"
+          }
+        ],
+        "vuong": [
+          {
+            "dinh": "A",
+            "tu": "B",
+            "den": "C"
+          },
+          {
+            "dinh": "H",
+            "tu": "A",
+            "den": "C"
+          }
+        ]
+      },
+      "dong": [
+        "Tam giác ABC vuông tại A nên BC<sup>2</sup> = AB<sup>2</sup> + AC<sup>2</sup> = 12<sup>2</sup> + 16<sup>2</sup> = 144 + 256 = 400 (định lí Pythagore), suy ra BC = 20 (cm).",
+        "Tam giác ABC vuông tại A có AH là đường cao nên AH · BC = AB · AC (cùng bằng hai lần diện tích tam giác ABC), suy ra AH = <span class=\"fr\"><span class=\"n\">AB · AC</span><span class=\"d\">BC</span></span> = <span class=\"fr\"><span class=\"n\">12 · 16</span><span class=\"d\">20</span></span> = 9,6 (cm).",
+        "Xét tam giác ABC vuông tại A, ta có tan ACB = <span class=\"fr\"><span class=\"n\">AC</span><span class=\"d\">AB</span></span> = <span class=\"fr\"><span class=\"n\">16</span><span class=\"d\">12</span></span> = <span class=\"fr\"><span class=\"n\">4</span><span class=\"d\">3</span></span> ⇒ góc ACB ≈ 53°.",
+        "Vậy BC = 20 cm, AH = 9,6 cm, góc ACB ≈ 53°."
+      ],
+      "dong_loi": 3,
+      "thieu_dong": false,
+      "loc": ["L2", "L3"],
+      "sua": "tan ACB = AB/AC = 12/16 = 3/4 (cạnh đối chia cạnh kề của góc C) ⇒ góc ACB ≈ 37°.",
+      "vi_sao": "Với góc C, cạnh đối là AB, cạnh kề là AC; lời giải lấy AC/AB nên ra góc B (≈ 53°) chứ không phải góc C. BC, AH tính đúng. Kết luận 53° là hệ quả của dòng 3.",
+      "bieu_diem": "Lời giải tham khảo đề Đông Ngạc: BC = 20 cm, AH = 9,6 cm, góc ACB ≈ 37°.",
+      "kieu_hong": [
+        "Vòng 2: bỏ bản √(12² + 16²) = 12 + 16 (quá lộ).",
+        "H1: 53° là số đo hợp lý (là góc B), em phải xét đúng cạnh đối/kề mới thấy sai; AB < AC nên góc C phải nhỏ hơn 45°."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Python: hypot(12, 16) = 20; 12·16/20 = 9,6; atan(12/16) = 36,87° ≈ 37°; atan(16/12) = 53,13° ≈ 53°."
+    },
+    {
+      "id": "TB0-01",
+      "vi_tri": "TB:0",
+      "loai": 0,
+      "cau_hn": "I.2",
+      "dang": "chung-minh-rut-gon-du-diem",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng tháng 12 Toán 9, THCS Trưng Vương (Hà Nội), đề chính thức, ngày 03/12/2026 (kèm biểu điểm)",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài II.2",
+        "url": "https://thcs.toanmath.com/thcs-pdf/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+        "nguyen_van": "Cho hai biểu thức A = (√x − 2)/(√x + 1) và B = 2/(√x − 2) + 1/(√x + 2) − (√x + 6)/(4 − x) với x ≥ 0, x ≠ 4. … 2) Chứng minh B = 4/(√x − 2).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Chỉ giữ biểu thức B. Lời giải theo đúng các dòng biểu điểm Trưng Vương.",
+      "de_bai": "Cho biểu thức B = <span class=\"fr\"><span class=\"n\">2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 2</span></span> + <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span> − <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 6</span><span class=\"d\">4 − x</span></span> với x ≥ 0, x ≠ 4. Chứng minh B = <span class=\"fr\"><span class=\"n\">4</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 2</span></span>.",
+      "hinh": null,
+      "dong": [
+        "Với x ≥ 0, x ≠ 4 ta có: B = <span class=\"fr\"><span class=\"n\">2</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 2</span></span> + <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 2</span></span> + <span class=\"fr\"><span class=\"n\"><span class=\"sq\">√<span class=\"rad\">x</span></span> + 6</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2)(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 2)</span></span>",
+        "B = <span class=\"fr\"><span class=\"n\">2(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2) + (<span class=\"sq\">√<span class=\"rad\">x</span></span> − 2) + <span class=\"sq\">√<span class=\"rad\">x</span></span> + 6</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2)(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 2)</span></span>",
+        "B = <span class=\"fr\"><span class=\"n\">2<span class=\"sq\">√<span class=\"rad\">x</span></span> + 4 + <span class=\"sq\">√<span class=\"rad\">x</span></span> − 2 + <span class=\"sq\">√<span class=\"rad\">x</span></span> + 6</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2)(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 2)</span></span> = <span class=\"fr\"><span class=\"n\">4<span class=\"sq\">√<span class=\"rad\">x</span></span> + 8</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2)(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 2)</span></span>",
+        "B = <span class=\"fr\"><span class=\"n\">4(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2)</span><span class=\"d\">(<span class=\"sq\">√<span class=\"rad\">x</span></span> + 2)(<span class=\"sq\">√<span class=\"rad\">x</span></span> − 2)</span></span> = <span class=\"fr\"><span class=\"n\">4</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 2</span></span>.",
+        "Vậy B = <span class=\"fr\"><span class=\"n\">4</span><span class=\"d\"><span class=\"sq\">√<span class=\"rad\">x</span></span> − 2</span></span> với x ≥ 0, x ≠ 4."
+      ],
+      "dong_loi": null,
+      "thieu_dong": false,
+      "loc": [],
+      "sua": "Lời giải đủ điểm: đổi dấu phân thức thứ ba đúng, quy đồng, rút gọn đủ bước, kết luận kèm điều kiện.",
+      "vi_sao": "Mỗi dòng ứng với một dòng 0,25 điểm trong biểu điểm Trưng Vương. Bẫy: đổi −(√x + 6)/(4 − x) thành +(√x + 6)/(x − 4) là đúng, không phải lỗi.",
+      "bieu_diem": "Trưng Vương KS 12/2026, Bài II.2 (1,0đ): bốn dòng, mỗi dòng 0,25.",
+      "kieu_hong": [
+        "H2: có chỗ \"trông như sai\" (đổi dấu khi đổi 4 − x thành x − 4) để em không mặc định chọn \"có lỗi\"."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): simplify(B − 4/(√x − 2)) = 0; tử 2(√x+2) + (√x−2) + √x + 6 = 4√x + 8."
+    },
+    {
+      "id": "TB0-02",
+      "vi_tri": "TB:0",
+      "loai": 0,
+      "cau_hn": "II.1",
+      "dang": "bpt-co-mau-du-diem",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I Toán 9, TH & THCS Đông Ngạc (Hà Nội), ngày 29/10/2026",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài I.d",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Giải hệ phương trình, phương trình và bất phương trình: … d) (2x − 7)/12 − (x − 1)/3 ≥ (x + 2)/4.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề. Lời giải đủ bước, có lý do đổi chiều.",
+      "de_bai": "Giải bất phương trình <span class=\"fr\"><span class=\"n\">2x − 7</span><span class=\"d\">12</span></span> − <span class=\"fr\"><span class=\"n\">x − 1</span><span class=\"d\">3</span></span> ≥ <span class=\"fr\"><span class=\"n\">x + 2</span><span class=\"d\">4</span></span>.",
+      "hinh": null,
+      "dong": [
+        "<span class=\"fr\"><span class=\"n\">2x − 7</span><span class=\"d\">12</span></span> − <span class=\"fr\"><span class=\"n\">4(x − 1)</span><span class=\"d\">12</span></span> ≥ <span class=\"fr\"><span class=\"n\">3(x + 2)</span><span class=\"d\">12</span></span>",
+        "⇔ 2x − 7 − 4(x − 1) ≥ 3(x + 2)",
+        "⇔ 2x − 7 − 4x + 4 ≥ 3x + 6",
+        "⇔ −2x − 3 ≥ 3x + 6 ⇔ −5x ≥ 9",
+        "⇔ x ≤ <span class=\"fr\"><span class=\"n\">−9</span><span class=\"d\">5</span></span> (chia hai vế cho −5 < 0 nên đổi chiều bất phương trình).",
+        "Vậy bất phương trình có nghiệm x ≤ <span class=\"fr\"><span class=\"n\">−9</span><span class=\"d\">5</span></span>."
+      ],
+      "dong_loi": null,
+      "thieu_dong": false,
+      "loc": [],
+      "sua": "Lời giải đủ điểm: quy đồng đúng, phá ngoặc −4(x − 1) = −4x + 4 đúng, đổi chiều khi chia cho số âm, có kết luận.",
+      "vi_sao": "Đây là lời giải chuẩn; có hai chỗ hay sai (phá ngoặc có dấu trừ, chia cho số âm) đều làm đúng.",
+      "bieu_diem": "Như Giảng Võ Bài I.3: quy đồng và khử mẫu 0,25; giải và kết luận 0,25.",
+      "kieu_hong": [
+        "H2: có cùng \"chỗ bẫy\" với TB6-01 (phá ngoặc có dấu trừ) nhưng làm đúng, để em không đoán theo hình thức."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve((2x−7)/12 − (x−1)/3 ≥ (x+2)/4) ⇔ x ≤ −9/5; 2x − 7 − 4(x − 1) = −2x − 3."
+    },
+    {
+      "id": "TB0-03",
+      "vi_tri": "TB:0",
+      "loai": 0,
+      "cau_hn": "II.2",
+      "dang": "chuyen-dong-lap-pt-du-diem",
+      "nguon": {
+        "de": "Đề kiểm tra cuối kỳ học kì I Toán 9, THCS Ái Mộ (phường Bồ Đề, Hà Nội), mã đề 902, ngày 25/12/2025 (kèm hướng dẫn chấm)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài III.2",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+        "nguyen_van": "Một người đi xe máy từ A đến B với vận tốc 40km/h. Lúc về, cũng trên quãng đường đó xe máy đi với vận tốc 30km/h nên thời gian về nhiều hơn thời gian đi là 45 phút. Tính độ dài quãng đường AB.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề (dạng chuyển động, đổi 45 phút ra giờ). Lời giải theo hướng dẫn chấm Ái Mộ, viết đủ bước giải.",
+      "de_bai": "Giải bài toán bằng cách lập phương trình: Một người đi xe máy từ A đến B với vận tốc 40 km/h. Lúc về, cũng trên quãng đường đó xe máy đi với vận tốc 30 km/h nên thời gian về nhiều hơn thời gian đi là 45 phút. Tính độ dài quãng đường AB.",
+      "hinh": null,
+      "dong": [
+        "Gọi độ dài quãng đường AB là x (km) (x > 0).",
+        "Thời gian người đó đi từ A đến B là <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">40</span></span> (giờ), thời gian đi từ B về A là <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">30</span></span> (giờ).",
+        "Đổi 45 phút = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span> giờ. Vì thời gian về nhiều hơn thời gian đi 45 phút nên ta có phương trình: <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">30</span></span> − <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">40</span></span> = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span>.",
+        "⇔ <span class=\"fr\"><span class=\"n\">4x</span><span class=\"d\">120</span></span> − <span class=\"fr\"><span class=\"n\">3x</span><span class=\"d\">120</span></span> = <span class=\"fr\"><span class=\"n\">90</span><span class=\"d\">120</span></span> ⇔ 4x − 3x = 90 ⇔ x = 90 (thoả mãn điều kiện).",
+        "Vậy quãng đường AB dài 90 km."
+      ],
+      "dong_loi": null,
+      "thieu_dong": false,
+      "loc": [],
+      "sua": "Lời giải đủ điểm: gọi ẩn có đơn vị và điều kiện, đổi đơn vị thời gian, giải đủ bước, đối chiếu, kết luận.",
+      "vi_sao": "Mỗi dòng ứng với một dòng biểu điểm Ái Mộ (gọi ẩn 0,25; hai biểu thức thời gian 0,25 + 0,25; phương trình 0,25; giải 0,5; kết luận 0,25).",
+      "bieu_diem": "Ái Mộ CK1 2025-2026, Bài III.2: \"Gọi độ dài quãng đường AB là x (km), x > 0\" 0,25; … \"x = 90 (thoả mãn ĐK)\" 0,25; \"Vậy chiều dài của đoạn đường AB dài 90 km\" 0,25.",
+      "kieu_hong": ["H2: có đổi đơn vị (45 phút = 3/4 giờ) là chỗ hay bị nghi ngờ, ở đây làm đúng."],
+      "phut": 1.5,
+      "kiem_tra": "Kiểm bằng sympy trong /tmp (chk.py): solve(x/30 − x/40 = 3/4) = [90]."
+    },
+    {
+      "id": "TB0-04",
+      "vi_tri": "TB:0",
+      "loai": 0,
+      "cau_hn": "III",
+      "dang": "vanh-khuyen-du-diem",
+      "nguon": {
+        "de": "Đề khảo sát chất lượng tháng 12 Toán 9, THCS Trưng Vương (Hà Nội), đề chính thức, ngày 03/12/2026 (kèm biểu điểm)",
+        "nam_hoc": "2026-2027",
+        "cau": "Bài IV.1b",
+        "url": "https://thcs.toanmath.com/thcs-pdf/de-khao-sat-toan-9-thang-12-nam-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+        "nguyen_van": "Một họa tiết trang trí có dạng hình tròn với bán kính 4 dm được chia thành tám hình quạt “bằng nhau” và được tô màu trắng, màu đen xen kẽ … Lấy π ≈ 3,14. … b) Người ta cắt bỏ phần bên trong họa tiết theo một hình tròn đồng tâm O bán kính OA = 2,5 dm. Hỏi diện tích phần màu đen còn lại là bao nhiêu đề-xi-mét vuông (làm tròn kết quả đến hàng phần trăm)?",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên câu đề và hình. Lời giải theo biểu điểm Trưng Vương, đủ ≈, đơn vị, làm tròn.",
+      "de_bai": "Một họa tiết trang trí có dạng hình tròn với bán kính 4 dm được chia thành tám hình quạt “bằng nhau” và được tô màu trắng, màu đen xen kẽ. Lấy π ≈ 3,14. Người ta cắt bỏ phần bên trong họa tiết theo một hình tròn đồng tâm O bán kính OA = 2,5 dm (như hình vẽ). Hỏi diện tích phần màu đen còn lại là bao nhiêu đề-xi-mét vuông (làm tròn kết quả đến hàng phần trăm)?",
+      "hinh": {
+        "mo_ta": "Họa tiết tròn tâm O bán kính 4 dm, 8 hình quạt đen/trắng xen kẽ; phần trong hình tròn tâm O bán kính OA = 2,5 dm bị cắt bỏ (vẽ đường tròn trong, để trắng bên trong).",
+        "diem": {
+          "O": [0, 0],
+          "A": [1.768, -1.768]
+        },
+        "doan": [["O", "A"]],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "r": 4
+          },
+          {
+            "tam": "O",
+            "r": 2.5
+          }
+        ],
+        "cung": [
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 45,
+            "den": 90,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 135,
+            "den": 180,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 225,
+            "den": 270,
+            "to": true
+          },
+          {
+            "tam": "O",
+            "r": 4,
+            "tu": 315,
+            "den": 360,
+            "to": true
+          }
+        ],
+        "nhan": [
+          {
+            "giua": ["O", "A"],
+            "text": "2,5 dm"
+          }
+        ]
+      },
+      "dong": [
+        "Phần họa tiết còn lại là hình vành khuyên giới hạn bởi hai đường tròn đồng tâm O, bán kính R = 4 dm và r = OA = 2,5 dm.",
+        "Diện tích hình vành khuyên là: S<sub>v</sub> = π(R<sup>2</sup> − r<sup>2</sup>) = π(4<sup>2</sup> − 2,5<sup>2</sup>) = 9,75π (dm<sup>2</sup>).",
+        "Tám hình quạt bằng nhau được tô đen, trắng xen kẽ nên phần màu đen chiếm một nửa hình vành khuyên.",
+        "Diện tích phần màu đen còn lại là: S = 9,75π : 2 = 4,875π ≈ 4,875 · 3,14 = 15,3075 ≈ 15,31 (dm<sup>2</sup>).",
+        "Vậy diện tích phần màu đen còn lại khoảng 15,31 dm<sup>2</sup>."
+      ],
+      "dong_loi": null,
+      "thieu_dong": false,
+      "loc": [],
+      "sua": "Lời giải đủ điểm: giữ π đến bước cuối, dùng ≈ khi thay π ≈ 3,14 và khi làm tròn, đơn vị dm², làm tròn đến hàng phần trăm.",
+      "vi_sao": "Đúng các dòng biểu điểm Trưng Vương (diện tích vành khăn 0,25; diện tích phần đen ≈ 15,31 dm² 0,25).",
+      "bieu_diem": "Trưng Vương KS 12/2026, Bài IV.1b (0,5đ): \"Diện tích hình vành khăn\" 0,25; \"S = 9,75 : 2 = 4,875·3,14 = 15,3075 ≈ 15,31 (dm²)\" 0,25.",
+      "kieu_hong": [
+        "H2: có cả \"=\" (với 9,75π, 4,875π là giá trị đúng) lẫn \"≈\" để em phân biệt chỗ nào bắt buộc ≈.",
+        "H1: với phím π ra 15,32 khác 15,31: lời giải theo đúng đề (π ≈ 3,14)."
+      ],
+      "phut": 1.5,
+      "kiem_tra": "Python: (16 − 6,25)/2·3,14 = 15,3075 ≈ 15,31."
+    },
+    {
+      "id": "TB0-05",
+      "vi_tri": "TB:0",
+      "loai": 0,
+      "cau_hn": "IV",
+      "dang": "hai-tiep-tuyen-he-thuc-du-diem",
+      "nguon": {
+        "de": "Đề kiểm tra học kỳ I lớp 9, Phòng VH-XH phường Ba Đình (Hà Nội), đề chính thức, ngày 18/12/2025 (kèm hướng dẫn chấm 9 trang)",
+        "nam_hoc": "2025-2026",
+        "cau": "Bài IV.2b",
+        "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-9-nam-2025-2026-phuong-ba-dinh-ha-noi.html",
+        "nguyen_van": "Cho đường tròn (O; R) và một điểm M cố định nằm ngoài đường tròn (O). Từ M kẻ các tiếp tuyến MA, MB tới đường tròn (O) (A, B là các tiếp điểm). … b) Gọi giao điểm của MO và AB là H. Chứng minh MO ⊥ AB và OH.OM = R².",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên ý b. Lời giải theo đúng hướng dẫn chấm Ba Đình.",
+      "de_bai": "Cho đường tròn (O; R) và một điểm M nằm ngoài đường tròn (O). Từ M kẻ các tiếp tuyến MA, MB tới đường tròn (O) (A, B là các tiếp điểm). Gọi giao điểm của MO và AB là H. Chứng minh MO ⊥ AB và OH · OM = R<sup>2</sup>.",
+      "hinh": {
+        "mo_ta": "Đường tròn (O; R); M ngoài, bên trái. MA, MB tiếp tuyến (A trên, B dưới). H = MO ∩ AB. Không kí hiệu góc vuông (MO ⊥ AB là điều phải chứng minh).",
+        "diem": {
+          "O": [0, 0],
+          "M": [-5, 0],
+          "A": [-0.8, 1.833],
+          "B": [-0.8, -1.833],
+          "H": [-0.8, 0]
+        },
+        "doan": [
+          ["M", "A"],
+          ["M", "B"],
+          ["M", "O"],
+          ["A", "B"],
+          ["O", "A"],
+          ["O", "B"]
+        ],
+        "duong_tron": [
+          {
+            "tam": "O",
+            "qua": "A"
+          }
+        ]
+      },
+      "dong": [
+        "Vì MA, MB là hai tiếp tuyến của (O) cắt nhau tại M nên MA = MB, suy ra M thuộc đường trung trực của AB.",
+        "Lại có OA = OB (= R) nên O thuộc đường trung trực của AB. Suy ra MO là đường trung trực của AB, do đó MO ⊥ AB tại H.",
+        "Vì MA là tiếp tuyến của (O) tại A nên MA ⊥ OA, tức là góc OAM = 90°.",
+        "Xét ΔOAH và ΔOMA có: góc AOH chung; góc OHA = góc OAM = 90°. Suy ra ΔOAH ∽ ΔOMA (g.g).",
+        "Suy ra <span class=\"fr\"><span class=\"n\">OA</span><span class=\"d\">OM</span></span> = <span class=\"fr\"><span class=\"n\">OH</span><span class=\"d\">OA</span></span> (các cạnh tương ứng tỉ lệ), do đó OH · OM = OA<sup>2</sup> = R<sup>2</sup>.",
+        "Vậy MO ⊥ AB và OH · OM = R<sup>2</sup>."
+      ],
+      "dong_loi": null,
+      "thieu_dong": false,
+      "loc": [],
+      "sua": "Lời giải đủ điểm: mọi khẳng định đều có lý do (tính chất hai tiếp tuyến, đường trung trực, tiếp tuyến ⊥ bán kính, g.g).",
+      "vi_sao": "Đúng các dòng hướng dẫn chấm Ba Đình (0,25 mỗi dòng). Góc OHA = 90° ở dòng 4 đã được chứng minh ở dòng 2, không phải \"nhìn hình\".",
+      "bieu_diem": "Ba Đình HK1 2025-2026, Bài IV.2b (1,25đ): \"MA = MB suy ra M nằm trên đường trung trực của AB\" 0,25; \"OA = OB (= R) nên O thuộc đường trung trực\" 0,25; \"MO ⊥ AB\" 0,25; \"ΔOAH ∽ ΔOMA (g-g)\" 0,25; \"OH.OM = OA² = R²\" 0,25.",
+      "kieu_hong": [
+        "H2: là \"bản đúng\" của kiểu lỗi loại 5 (dùng góc vuông tại H khi chưa chứng minh), để em không mặc định bài hình nào cũng có lỗi."
+      ],
+      "phut": 2,
+      "kiem_tra": "Dựng hình bằng toạ độ (geo.py): O(0,0), M(−5,0), R = 2: H(−0,8; 0), OH·OM = 0,8·5 = 4 = R²."
+    }
+  ]
+}

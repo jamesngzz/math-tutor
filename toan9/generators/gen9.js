@@ -177,7 +177,7 @@ const C2 = {
 };
 
 // ============ C3 · Đưa thừa số ra ngoài dấu căn ============
-const C3_M = [2, 3, 5, 6, 7, 10, 11]; // không chia hết cho số chính phương nào > 1
+const C3_M = [2, 3, 5, 6, 7, 10, 11, 13, 14, 15, 17, 19, 21, 22]; // không chia hết cho số chính phương nào > 1
 const C3 = {
   id: 'C3',
   name: 'Đưa thừa số ra ngoài dấu căn',
@@ -189,7 +189,7 @@ const C3 = {
     do {
       k = pick(rng, d ? [4, 6, 8, 9, 10] : [2, 3, 5, 7]);
       m = pick(rng, C3_M);
-    } while (k * k * m > 600);
+    } while (k * k * m > 1200); // 14/12: nới từ 600 lên 1200 và thêm m để bộ câu đủ lớn (chị thấy câu lặp)
     const n = k * k * m,
       form = pick(rng, ['k', 'min']);
     const q =

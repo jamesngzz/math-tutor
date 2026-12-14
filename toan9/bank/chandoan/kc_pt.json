@@ -1,0 +1,1701 @@
+{
+  "nhom": "kc_pt",
+  "soan_ngay": "2026-12-14",
+  "nguon_da_doc": [
+    {
+      "ten": "Đề giữa HK1 TH&THCS Đông Ngạc 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "PDF có chữ: Bài I a) hệ, b) PT tích, d) BPT có mẫu. Dùng P2M-01, P1T-01 (đổi số), P3-02."
+    },
+    {
+      "ten": "Đề giữa HK1 THCS & THPT Lương Thế Vinh 2026–2027",
+      "url": "https://thcs.toanmath.com/thcs-pdf/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-luong-the-vinh-ha-noi.pdf",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1a PT (x − 4)² = (4 − x)(8 − 7x); Bài 2.1b BPT mẫu âm (bản đầu dùng làm P2M-02, đã thay vì lạ so với đề HN). Dùng P1T-02."
+    },
+    {
+      "ten": "Đề KSCL giữa HK1 Newton – Pascal 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài II.1 hai BPT; Bài III.1 làm chung công việc. Dùng P2M-03, P3S-08."
+    },
+    {
+      "ten": "Đề giữa HK1 TH&THCS Tiền Dương 2026–2027 (2 đề, có hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1: PT tích, hệ, BPT có mẫu, PT chứa ẩn ở mẫu. Dùng P2M-04."
+    },
+    {
+      "ten": "Đề cuối HK1 THCS Hát Môn 2025–2026 (có ma trận, hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.1a (3x − 4)² − (x + 2)² = 0; b) BPT có mẫu. Dùng P1T-04, P2M-05."
+    },
+    {
+      "ten": "Đề giữa HK1 THCS Thiên Lộc 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Đọc từ ảnh trang 1 (chữ trích bị mất dấu). Bài I.2 x² − 36 = 5(x + 6); Bài II.1 hệ có ngoặc; Bài III.1 BPT. Dùng P1T-07, P2M-06."
+    },
+    {
+      "ten": "Đề giữa HK1 THCS Chu Văn An (Thanh Liệt) 2026–2027 (có đáp án)",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu I.1 PT đưa về tích; Câu II.2 hệ có ngoặc; Câu III.1 lập hệ 1,12x + 1,1y = 400. Dùng P1T-03 (đổi số), P3-05."
+    },
+    {
+      "ten": "Đề giữa HK1 THCS Trịnh Thế Xương 2026–2027 (có hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I: PT tích, PT chứa ẩn ở mẫu, hai hệ (một hệ có ngoặc). Hướng dẫn chấm ghi \"Bấm máy tính ra kết quả không cho điểm\". Dùng P3-01."
+    },
+    {
+      "ten": "Đề cuối HK1 THCS Ngô Gia Tự (Việt Hưng) 2025–2026 (có ma trận, hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Câu I.1 hệ dạng rút sẵn x = 2y − 1; y = 6 − 5x; Câu I.2 BPT có mẫu. Dùng P3-04, P2M-02 (đổi số)."
+    },
+    {
+      "ten": "Đề giữa HK1 TH và THCS Tây Hồ 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài 1: 2x(x + 5) − x − 5 = 0 (cùng kiểu P1T-03), BPT có mẫu, hệ có ngoặc. Chỉ dùng để đếm dạng."
+    },
+    {
+      "ten": "Đề cuối HK1 THCS Lý Sơn 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài I.2 (x − 5)(5x − 1) = 0 và BPT có mẫu. Đếm dạng."
+    },
+    {
+      "ten": "Đề cuối HK1 THCS Giang Biên 2025–2026 (ma trận + 2 đề)",
+      "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Mục tiêu ghi rõ \"giải phương trình tích dạng (a1x + b1)(a2x + b2) = 0; giải hệ; giải BPT bậc nhất\". Đếm dạng."
+    },
+    {
+      "ten": "Đề giữa HK1 TH&THCS Sóc Sơn 2026–2027 (có ma trận, hướng dẫn chấm)",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-ththcs-soc-son-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Chữ trích mất dấu phép tính; đọc được: hệ có ngoặc, PT chứa ẩn ở mẫu, BPT có mẫu. Đếm dạng, không trích."
+    },
+    {
+      "ten": "Đề HK1 THCS Đức Giang 2025–2026",
+      "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-duc-giang-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Chữ trích mất dấu; Bài I có PT/BPT. Không dùng."
+    },
+    {
+      "ten": "Đề giữa HK1 THCS Nghĩa Tân 2026–2027 (chỉ có lời giải AI & toanmath)",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-nghia-tan-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "PT tích, x² − 2 = 3x − 2, hệ có ngoặc, BPT. Dùng P1T-05."
+    },
+    {
+      "ten": "Đề giữa HK1 THCS Từ Liêm 2 2026–2027 (chỉ có lời giải AI & toanmath)",
+      "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-tu-liem-2-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Hai hệ, PT tích (2x − 1)(6 + x) = 0. Dùng P3-03."
+    },
+    {
+      "ten": "Đề khảo sát T11 THCS Nguyễn Trường Tộ 2026–2027 (chỉ có lời giải AI & toanmath)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "BPT mẫu âm, hệ có tích xy, lập hệ 0,15x + 0,25y = 1030. Dùng P3-07, P3S-06."
+    },
+    {
+      "ten": "Đề khảo sát T11 THCS Trần Phú B 2026–2027",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Bài III.2 bóng rổ (lập hệ x + y = 27; 2x + 3y = 67). Bài III.3 là PT/BPT chứa căn (không thuộc nhóm này). Dùng P3-06."
+    },
+    {
+      "ten": "Đề khảo sát T11 THCS Quang Tân, Thành Công, Ngô Sĩ Liên, Ngọc Hà, Yên Nghĩa; KS Hoài Đức; KS lần 2 Đông Ngạc; KS T11 Giảng Võ; KS T12 Trưng Vương (lời giải AI hoặc đề có chữ)",
+      "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-thanh-cong-ha-noi.html",
+      "do_tin_cay": "dung-lai",
+      "ghi_chu": "Đếm dạng: BPT có mẫu (Quang Tân, Thành Công, Nguyễn Trường Tộ), hệ (Ngô Sĩ Liên), hệ trong bài lập hệ có phân số (Ngọc Hà, Yên Nghĩa, Quang Tân, Ngô Sĩ Liên). Giảng Võ, Trưng Vương, Đông Ngạc KS2 không có PT tích/hệ trần ở Câu I–II."
+    },
+    {
+      "ten": "Bộ 15 đề ôn tập cuối HK1 Toán 9 theo hướng dẫn Sở GD&ĐT Hà Nội (Iris Math)",
+      "url": "https://thcs.toanmath.com/2026/12/15-de-on-tap-cuoi-ki-1-toan-9-nam-2026-2027-theo-cau-truc-so-gddt-ha-noi.html",
+      "do_tin_cay": "nguyen-van",
+      "ghi_chu": "Không phải đề trường. Câu 2a của 15 đề: 8 BPT, 7 PT tích. Dùng P2M-07, P1T-06."
+    }
+  ],
+  "cau": [
+    {
+      "id": "P2M-01",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-tru-phan-thuc-chia-so-am",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, TH&THCS Đông Ngạc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.d",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Giải hệ phương trình, phương trình và bất phương trình: … d) (2x − 7)/12 − (x − 1)/3 ≥ (x + 2)/4.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên bất phương trình. Bẫy chính của đề gốc đúng là hai bẫy cần đo: dấu trừ trước phân thức (x − 1)/3 và chia cho số âm (−5x ≥ 9).",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">2x − 7</span><span class=\"d\">12</span></span> − <span class=\"fr\"><span class=\"n\">x − 1</span><span class=\"d\">3</span></span> ≥ <span class=\"fr\"><span class=\"n\">x + 2</span><span class=\"d\">4</span></span>.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x ≤ −9/5",
+          "chap_nhan": ["x<=-9/5", "−9/5 ≥ x", "x ≤ −1,8", "x<=-1,8", "−1,8 ≥ x"],
+          "loi_giai": [
+            "Nhân hai vế với 12 (số dương, giữ chiều): (2x − 7) − 4(x − 1) ≥ 3(x + 2).",
+            "Bỏ ngoặc: 2x − 7 − 4x + 4 ≥ 3x + 6, tức −2x − 3 ≥ 3x + 6.",
+            "Chuyển vế: −2x − 3x ≥ 6 + 3, tức −5x ≥ 9.",
+            "Chia hai vế cho −5 (số âm) phải đổi chiều: x ≤ −9/5."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≤ −17/5",
+              "ma": "MINUS",
+              "lo_hong": "Bỏ ngoặc sau dấu trừ: −4(x − 1) viết thành −4x − 4 (không đổi dấu số hạng −1)."
+            },
+            {
+              "dap_an": "x ≥ −9/5",
+              "ma": "FLIP",
+              "lo_hong": "Chia hai vế cho số âm −5 mà không đổi chiều bất phương trình."
+            },
+            {
+              "dap_an": "x ≤ −3/5",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển −3 sang vế phải mà không đổi dấu (−5x ≥ 6 − 3)."
+            },
+            {
+              "dap_an": "x ≤ −5/3",
+              "ma": "THUA_SO_PHU",
+              "lo_hong": "Nhân 12 nhưng quên nhân thừa số phụ 3 cho tử (x + 2) của vế phải."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số −9/5 không tròn, không đoán được; đề không gợi ý nhân với số nào.",
+        "H3: mỗi đáp án sai khớp đúng một bước sai; nếu em sai cả hai bẫy (MINUS và FLIP) thì ra x ≥ −17/5, máy chỉ chấm \"sai\" chung (không có trong danh sách), không quy oan một mã.",
+        "H1: nhận cả x ≤ −1,8 và −9/5 ≥ x."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P2M-02",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-hai-phan-thuc-ve-phai-hang-so",
+      "nguon": {
+        "de": "Đề kiểm tra cuối học kì I, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội)",
+        "nam_hoc": "2025–2026",
+        "cau": "Câu I.2",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Câu I (2,5 điểm): … 2) Giải bất phương trình: (x + 3)/4 − x/6 < 1",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi tử x/6 thành (x − 2)/6 để có dấu trừ trước phân thức có hai hạng tử, và đáp số đổi từ x < 3 sang x < −1. Giữ khuôn đề cuối kì thật: hai phân thức mẫu 4 và 6, vế phải là hằng số 1 (bẫy quên nhân 12).",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">x + 3</span><span class=\"d\">4</span></span> − <span class=\"fr\"><span class=\"n\">x − 2</span><span class=\"d\">6</span></span> &lt; 1.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x < −1",
+          "chap_nhan": ["x<-1", "−1 > x"],
+          "loi_giai": [
+            "Nhân hai vế với 12: 3(x + 3) − 2(x − 2) < 12.",
+            "3x + 9 − 2x + 4 < 12, tức x + 13 < 12.",
+            "x < −1."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x < −12",
+              "ma": "LCD_HANG",
+              "lo_hong": "Quên nhân vế phải 1 với mẫu chung 12 (x + 13 < 1)."
+            },
+            {
+              "dap_an": "x < 7",
+              "ma": "MINUS",
+              "lo_hong": "−2(x − 2) viết thành −2x − 4."
+            },
+            {
+              "dap_an": "x > 0",
+              "ma": "THUA_SO_PHU",
+              "lo_hong": "Nhân đảo thừa số phụ: 2(x + 3) − 3(x − 2) < 12."
+            },
+            {
+              "dap_an": "x < 25",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển 13 sang vế phải không đổi dấu (x < 12 + 13)."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H6: khuôn đề cuối kì thường gặp nhất (hai phân thức, vế phải hằng số); bẫy chính là hằng số vế phải (LCD_HANG).",
+        "H2: đáp số −1 nguyên, nhưng bốn đáp án sai cũng nguyên và khác chiều/dấu nên không đoán theo \"đẹp\" được."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P2M-03",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-ba-phan-thuc-hang-so",
+      "nguon": {
+        "de": "Đề KSCL giữa học kì I, Hệ thống giáo dục Newton – Pascal (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.1b",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "1. Giải các bất phương trình sau: … b) (5x + 1)/3 − 2 ≤ (x + 4)/2 + (3 − 2x)/4.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Bẫy chính: hằng số −2 không có mẫu bị quên nhân với 12; ba mẫu khác nhau nên dễ nhầm thừa số phụ; hạng tử chứa x ở vế phải triệt tiêu (6x − 6x).",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">5x + 1</span><span class=\"d\">3</span></span> − 2 ≤ <span class=\"fr\"><span class=\"n\">x + 4</span><span class=\"d\">2</span></span> + <span class=\"fr\"><span class=\"n\">3 − 2x</span><span class=\"d\">4</span></span>.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x ≤ 53/20",
+          "chap_nhan": ["x<=53/20", "53/20 ≥ x", "x ≤ 2,65", "x<=2,65", "2,65 ≥ x"],
+          "loi_giai": [
+            "Nhân hai vế với 12: 4(5x + 1) − 24 ≤ 6(x + 4) + 3(3 − 2x).",
+            "20x + 4 − 24 ≤ 6x + 24 + 9 − 6x, tức 20x − 20 ≤ 33.",
+            "20x ≤ 53, x ≤ 53/20."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≤ 31/20",
+              "ma": "LCD_HANG",
+              "lo_hong": "Quên nhân hằng số −2 với mẫu chung 12 (vẫn để −2)."
+            },
+            {
+              "dap_an": "x ≤ 50/29",
+              "ma": "THUA_SO_PHU",
+              "lo_hong": "Nhầm thừa số phụ của hai mẫu 2 và 4 (nhân (x + 4) với 3 và (3 − 2x) với 6)."
+            },
+            {
+              "dap_an": "x ≤ 13/20",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển −20 sang vế phải không đổi dấu (20x ≤ 33 − 20)."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H2: 53/20 không đoán được; vế phải có 6x − 6x triệt tiêu nên em phải tính thật chứ không nhìn dạng.",
+        "H6: bẫy chính là hằng số không có mẫu, khác P2M-01 (dấu trừ) và P2M-02 (mẫu âm)."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P2M-04",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-ket-qua-am-khong-doi-chieu",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, TH&THCS Tiền Dương (Hà Nội), đề 1",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1c",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+        "nguyen_van": "Bài 1 (3,0 điểm). Giải phương trình, hệ phương trình và bất phương trình. … c) (4x − 1)/3 − x + 2 > x/5.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Đo một bẫy ngược với FLIP: hệ số của x dương (2x > −25) nhưng vế phải âm, học sinh hay đổi chiều thừa.",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">4x − 1</span><span class=\"d\">3</span></span> − x + 2 &gt; <span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">5</span></span>.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x > −25/2",
+          "chap_nhan": ["x>-25/2", "−25/2 < x", "x > −12,5", "x>-12,5", "−12,5 < x"],
+          "loi_giai": [
+            "Nhân hai vế với 15: 5(4x − 1) − 15x + 30 > 3x.",
+            "20x − 5 − 15x + 30 > 3x, tức 5x + 25 > 3x.",
+            "2x > −25. Chia cho 2 (số dương) giữ chiều: x > −25/2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x < −25/2",
+              "ma": "FLIP_THUA",
+              "lo_hong": "Đổi chiều khi chia cho số dương vì thấy vế phải âm (nhầm \"có số âm là đổi chiều\")."
+            },
+            {
+              "dap_an": "x > 3/16",
+              "ma": "LCD_HANG",
+              "lo_hong": "Quên nhân −x + 2 (không có mẫu) với 15."
+            },
+            {
+              "dap_an": "x > 25/2",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển 25 sang vế phải không đổi dấu."
+            },
+            {
+              "dap_an": "x > −29/2",
+              "ma": "BO_NGOAC",
+              "lo_hong": "5(4x − 1) viết thành 20x − 1 (chỉ nhân số hạng đầu)."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H3: FLIP_THUA tách được khỏi FLIP (P2M-01, P2M-06): em có thể thuộc \"chia số âm đổi chiều\" nhưng hiểu sai thành \"thấy số âm là đổi chiều\".",
+        "H1: nhận x > −12,5."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P2M-05",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-tru-phan-thuc-tu-hai-hang-tu",
+      "nguon": {
+        "de": "Đề kiểm tra cuối học kì I, THCS Hát Môn (Hà Nội)",
+        "nam_hoc": "2025–2026",
+        "cau": "Bài III.1b",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+        "nguyen_van": "1. Giải phương trình, bất phương trình sau: … b) (3x + 2)/3 − (3x − 1)/7 < 2",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Đề cuối kì I thật (năm trước, cùng chương trình). Bẫy chính: dấu trừ trước (3x − 1)/7.",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">3x + 2</span><span class=\"d\">3</span></span> − <span class=\"fr\"><span class=\"n\">3x − 1</span><span class=\"d\">7</span></span> &lt; 2.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x < 25/12",
+          "chap_nhan": ["x<25/12", "25/12 > x"],
+          "loi_giai": [
+            "Nhân hai vế với 21: 7(3x + 2) − 3(3x − 1) < 42.",
+            "21x + 14 − 9x + 3 < 42, tức 12x + 17 < 42.",
+            "12x < 25, x < 25/12."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x < 31/12",
+              "ma": "MINUS",
+              "lo_hong": "−3(3x − 1) viết thành −9x − 3 (không đổi dấu số hạng −1)."
+            },
+            {
+              "dap_an": "x < −5/4",
+              "ma": "LCD_HANG",
+              "lo_hong": "Quên nhân vế phải 2 với 21."
+            },
+            {
+              "dap_an": "x < 59/12",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển 17 sang vế phải không đổi dấu."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H6: cùng mã MINUS với P2M-01 nhưng ở P2M-01 bẫy chính là chia số âm; ở đây hệ số x dương nên đo MINUS sạch, không lẫn FLIP.",
+        "H2: 25/12 không đoán được."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P2M-06",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-he-so-truoc-phan-thuc-chia-am",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS Thiên Lộc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+        "nguyen_van": "1) Giải bất phương trình sau: 1/2 − 3(x + 2)/4 ≤ 3 − (x − 4)/6",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên (đọc từ ảnh trang 1 của PDF; cùng bất phương trình này có trong lời giải đề khảo sát tháng 11 THCS Quang Tân). Bẫy: tử có hệ số 3(x + 2), dấu trừ trước (x − 4)/6, hằng số 3 không mẫu, chia −7 đổi chiều.",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">2</span></span> − <span class=\"fr\"><span class=\"n\">3(x + 2)</span><span class=\"d\">4</span></span> ≤ 3 − <span class=\"fr\"><span class=\"n\">x − 4</span><span class=\"d\">6</span></span>.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x ≥ −8",
+          "chap_nhan": ["x>=-8", "−8 ≤ x"],
+          "loi_giai": [
+            "Nhân hai vế với 12: 6 − 9(x + 2) ≤ 36 − 2(x − 4).",
+            "6 − 9x − 18 ≤ 36 − 2x + 8, tức −9x − 12 ≤ 44 − 2x.",
+            "−7x ≤ 56. Chia cho −7, đổi chiều: x ≥ −8."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≤ −8",
+              "ma": "FLIP",
+              "lo_hong": "Chia cho −7 mà không đổi chiều."
+            },
+            {
+              "dap_an": "x ≥ −40/7",
+              "ma": "MINUS",
+              "lo_hong": "−2(x − 4) viết thành −2x − 8."
+            },
+            {
+              "dap_an": "x ≥ −44",
+              "ma": "HE_SO_TU",
+              "lo_hong": "Nhân 12 vào 3(x + 2)/4 chỉ được 3(x + 2) (quên nhân thừa số phụ 3 với hệ số 3 đã có)."
+            },
+            {
+              "dap_an": "x ≥ −23/7",
+              "ma": "LCD_HANG",
+              "lo_hong": "Quên nhân hằng số 3 ở vế phải với 12."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số −8 là số nguyên, nhưng bốn đáp án sai đều khác hẳn; không đoán được dấu và chiều.",
+        "H6: bẫy riêng HE_SO_TU (tử có hệ số đứng trước ngoặc) chỉ có ở câu này."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P2M-07",
+      "vi_tri": "KC:P2M",
+      "dang": "bpt-ve-phai-phan-so",
+      "nguon": {
+        "de": "Bộ 15 đề ôn tập cuối học kì I Toán 9 theo hướng dẫn của Sở GD&ĐT Hà Nội (Iris Math, đăng trên toanmath), Đề 7",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu 2a",
+        "url": "https://thcs.toanmath.com/2026/12/15-de-on-tap-cuoi-ki-1-toan-9-nam-2026-2027-theo-cau-truc-so-gddt-ha-noi.html",
+        "nguyen_van": "a) Giải bất phương trình (x − 3)/2 + (x + 1)/5 ≥ 3/10. (1,0 điểm)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Nguồn là bộ đề ôn tập theo cấu trúc Sở (không phải đề trường). Bẫy riêng: vế phải cũng là phân số; mẫu 2 và 5 dễ nhân đảo thừa số phụ.",
+      "de_bai": "Giải bất phương trình: <span class=\"fr\"><span class=\"n\">x − 3</span><span class=\"d\">2</span></span> + <span class=\"fr\"><span class=\"n\">x + 1</span><span class=\"d\">5</span></span> ≥ <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">10</span></span>.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm của bất phương trình là gì? (ghi dạng x > … ; x ≥ … ; x < … hoặc x ≤ …). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "x ≥ 16/7",
+          "chap_nhan": ["x>=16/7", "16/7 ≤ x"],
+          "loi_giai": [
+            "Nhân hai vế với 10: 5(x − 3) + 2(x + 1) ≥ 3.",
+            "5x − 15 + 2x + 2 ≥ 3, tức 7x − 13 ≥ 3.",
+            "7x ≥ 16, x ≥ 16/7."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "x ≥ 4/7",
+              "ma": "THUA_SO_PHU",
+              "lo_hong": "Nhân đảo thừa số phụ: 2(x − 3) + 5(x + 1) (nhân mỗi tử với mẫu của chính nó)."
+            },
+            {
+              "dap_an": "x ≥ 19/10",
+              "ma": "QUEN_NHAN_VP",
+              "lo_hong": "Nhân vế trái với 10 nhưng vế phải vẫn để 3/10."
+            },
+            {
+              "dap_an": "x ≥ −10/7",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển −13 sang vế phải không đổi dấu."
+            }
+          ],
+          "manh": "P2M"
+        }
+      ],
+      "kieu_hong": [
+        "H6: là câu duy nhất có vế phải là phân số; THUA_SO_PHU ở đây là nhân đảo cả hai tử (khác kiểu ở P2M-03).",
+        "H2: 16/7 không đoán được."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve_univariate_inequality trên biểu thức gốc, không qua bước quy đồng) trong /tmp: khớp. Mỗi đáp án sai được tính lại bằng cách chạy đúng phép biến đổi sai tương ứng; đã kiểm không trùng đáp án đúng, không trùng nhau."
+    },
+    {
+      "id": "P1T-01",
+      "vi_tri": "KC:P1T",
+      "dang": "tich-co-san-nhan-tu-b-tru-ax",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, TH&THCS Đông Ngạc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.b",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "b) (2x + 1)(3x − 6) = 0.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi (2x + 1)(3x − 6) thành (3x + 2)(12 − 2x): nhân tử thứ hai dạng b − ax (như (6 + x), (8 − 7x) trong đề thật) để đo lỗi dấu; nghiệm −2/3; 6 không trùng nghiệm câu P1T nào khác.",
+      "de_bai": "Giải phương trình: (3x + 2)(12 − 2x) = 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "−2/3; 6",
+          "chap_nhan": ["-2/3; 6", "6; −2/3", "6; -2/3", "x = −2/3 hoặc x = 6"],
+          "loi_giai": [
+            "Tích bằng 0 khi một trong hai nhân tử bằng 0.",
+            "3x + 2 = 0 ⇔ x = −2/3.",
+            "12 − 2x = 0 ⇔ 2x = 12 ⇔ x = 6.",
+            "Vậy x = −2/3; x = 6."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2/3; 6",
+              "ma": "SAI_DAU_AX_B",
+              "lo_hong": "Giải ax + b = 0 ra x = b/a (quên đổi dấu khi chuyển vế)."
+            },
+            {
+              "dap_an": "−2/3; −6",
+              "ma": "SAI_DAU_B_AX",
+              "lo_hong": "Giải b − ax = 0 ra x = −b/a (nhân tử dạng 12 − 2x)."
+            },
+            {
+              "dap_an": "−2/3; 1/6",
+              "ma": "CHIA_NGUOC",
+              "lo_hong": "2x = 12 nhưng lấy x = 2/12 = 1/6 (chia ngược)."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đề không cho số nghiệm; ô trả lời không lộ có mấy số; 7 câu P1T không có nghiệm chung nên không đoán theo câu trước.",
+        "H1: nhận cả hai thứ tự và cách gõ \"x = … hoặc x = …\"."
+      ],
+      "phut": 1,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P1T-02",
+      "vi_tri": "KC:P1T",
+      "dang": "hai-ve-co-nhan-tu-doi-nhau",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS & THPT Lương Thế Vinh (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1a",
+        "url": "https://thcs.toanmath.com/thcs-pdf/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-luong-the-vinh-ha-noi.pdf",
+        "nguyen_van": "Giải các phương trình và hệ phương trình sau: a) (x − 4)² = (4 − x).(8 − 7x).",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Đo đúng bẫy chính của P1T: chia hai vế cho (x − 4) làm mất nghiệm x = 4, và nhận ra 4 − x = −(x − 4).",
+      "de_bai": "Giải phương trình: (x − 4)<sup>2</sup> = (4 − x)(8 − 7x).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "4; 2/3",
+          "chap_nhan": ["2/3; 4", "x = 4 hoặc x = 2/3"],
+          "loi_giai": [
+            "(x − 4)² − (4 − x)(8 − 7x) = 0 ⇔ (x − 4)² + (x − 4)(8 − 7x) = 0.",
+            "(x − 4)[(x − 4) + (8 − 7x)] = 0 ⇔ (x − 4)(4 − 6x) = 0.",
+            "x = 4 hoặc x = 2/3."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "2/3",
+              "ma": "CHIA_MAT_NGHIEM",
+              "lo_hong": "Chia hai vế cho (x − 4) (biểu thức chứa ẩn có thể bằng 0) nên mất nghiệm x = 4."
+            },
+            {
+              "dap_an": "4; 3/2",
+              "ma": "DOI_DAU_NHAN_TU",
+              "lo_hong": "Coi 4 − x như x − 4 (không đổi dấu khi đưa ra nhân tử chung)."
+            },
+            {
+              "dap_an": "4; −2/3",
+              "ma": "SAI_DAU_NGHIEM",
+              "lo_hong": "4 − 6x = 0 giải ra x = −2/3."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H3: CHIA_MAT_NGHIEM và DOI_DAU_NHAN_TU cho đáp án khác nhau nên tách được.",
+        "H2: nghiệm 2/3 không tròn; em chỉ ra \"4\" (thử số) vẫn bị chấm thiếu nghiệm."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P1T-03",
+      "vi_tri": "KC:P1T",
+      "dang": "nhom-nhan-tu-chung-doi-dau",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS Chu Văn An (phường Thanh Liệt, Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu I.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+        "nguyen_van": "Giải phương trình sau: 1) (x − 4)(2x + 1) − 2x + 8 = 0",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi (x − 4)(2x + 1) − 2x + 8 thành (x − 5)(2x + 3) − 2x + 10 để không chung nghiệm 4 với P1T-02; giữ bẫy nhân tử chung bị \"giấu\" trong −2x + 10 = −2(x − 5).",
+      "de_bai": "Giải phương trình: (x − 5)(2x + 3) − 2x + 10 = 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "5; −1/2",
+          "chap_nhan": [
+            "5; -1/2",
+            "−1/2; 5",
+            "-1/2; 5",
+            "5; −0,5",
+            "5; -0,5",
+            "−0,5; 5",
+            "-0,5; 5",
+            "x = 5 hoặc x = −1/2"
+          ],
+          "loi_giai": [
+            "−2x + 10 = −2(x − 5).",
+            "(x − 5)(2x + 3) − 2(x − 5) = 0 ⇔ (x − 5)(2x + 1) = 0.",
+            "x = 5 hoặc x = −1/2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "5; −5/2",
+              "ma": "NHOM_SAI_DAU",
+              "lo_hong": "Viết −2x + 10 thành +2(x − 5), ra (x − 5)(2x + 5) = 0."
+            },
+            {
+              "dap_an": "−1/2",
+              "ma": "CHIA_MAT_NGHIEM",
+              "lo_hong": "Chia cho (x − 5) nên mất nghiệm x = 5."
+            },
+            {
+              "dap_an": "5; 1/2",
+              "ma": "SAI_DAU_NGHIEM",
+              "lo_hong": "2x + 1 = 0 giải ra x = 1/2."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H6: khác P1T-02 ở chỗ nhân tử chung phải tự nhóm từ −2x + 10 (bẫy chính NHOM_SAI_DAU).",
+        "H5: khai triển ra bậc hai sẽ bế tắc (chưa học công thức nghiệm ở HK1), nên câu cũng đo việc chọn cách đặt nhân tử chung."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P1T-04",
+      "vi_tri": "KC:P1T",
+      "dang": "hieu-hai-binh-phuong",
+      "nguon": {
+        "de": "Đề kiểm tra cuối học kì I, THCS Hát Môn (Hà Nội)",
+        "nam_hoc": "2025–2026",
+        "cau": "Bài III.1a",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-9-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+        "nguyen_van": "1. Giải phương trình, bất phương trình sau: a) (3x - 4)2 - (x + 2)2 = 0",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên (đề gốc gõ \"(3x - 4)2\" là bình phương). Bẫy: bỏ ngoặc sau dấu trừ trong A − B; chỉ xét A = B.",
+      "de_bai": "Giải phương trình: (3x − 4)<sup>2</sup> − (x + 2)<sup>2</sup> = 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "3; 1/2",
+          "chap_nhan": ["1/2; 3", "3; 0,5", "0,5; 3", "x = 3 hoặc x = 1/2"],
+          "loi_giai": [
+            "A² − B² = (A − B)(A + B): [(3x − 4) − (x + 2)][(3x − 4) + (x + 2)] = 0.",
+            "(2x − 6)(4x − 2) = 0.",
+            "x = 3 hoặc x = 1/2."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "1; 1/2",
+              "ma": "BO_NGOAC",
+              "lo_hong": "(3x − 4) − (x + 2) viết thành 3x − 4 − x + 2 = 2x − 2."
+            },
+            {
+              "dap_an": "3",
+              "ma": "CHI_A_BANG_B",
+              "lo_hong": "Từ A² = B² chỉ suy ra A = B, bỏ sót A = −B (cũng ra đúng đáp án này nếu viết nhầm A² − B² = (A − B)²)."
+            },
+            {
+              "dap_an": "3; 2",
+              "ma": "CHIA_NGUOC",
+              "lo_hong": "4x − 2 = 0 lấy x = 4/2 = 2 (chia ngược)."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H3 còn lại: đáp án \"3\" do hai lỗi khác nhau sinh ra (chỉ xét A = B; hoặc nhầm hằng đẳng thức thành (A − B)²); cả hai đều là lỗi sót nghiệm của PT tích nên vẫn quy về một mã.",
+        "H2: không có nghiệm âm, nhưng đề không gợi ý."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P1T-05",
+      "vi_tri": "KC:P1T",
+      "dang": "chuyen-ve-mat-nghiem-0",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS Nghĩa Tân (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.1b",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-nghia-tan-ha-noi.html",
+        "nguyen_van": "b) x² − 2 = 3x − 2 (dựng lại từ lời giải tham khảo AI & toanmath; đề đăng dạng ảnh)",
+        "do_tin_cay": "dung-lai"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Đề gốc có −2 ở hai vế triệt tiêu ngay nên lộ dạng x² = 3x. Đổi thành 3x² + 2x = x(x + 7): phải khai triển, chuyển vế, rút gọn mới ra x(2x − 5) = 0; vẫn giữ bẫy chia hai vế cho x làm mất nghiệm 0.",
+      "de_bai": "Giải phương trình: 3x<sup>2</sup> + 2x = x(x + 7).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "0; 5/2",
+          "chap_nhan": ["5/2; 0", "0; 2,5", "2,5; 0", "x = 0 hoặc x = 5/2"],
+          "loi_giai": ["3x² + 2x = x² + 7x ⇔ 2x² − 5x = 0.", "x(2x − 5) = 0.", "x = 0 hoặc x = 5/2."],
+          "dap_an_sai": [
+            {
+              "dap_an": "5/2",
+              "ma": "CHIA_MAT_NGHIEM",
+              "lo_hong": "Chia hai vế cho x (3x + 2 = x + 7) nên mất nghiệm x = 0."
+            },
+            {
+              "dap_an": "0; −9/2",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Chuyển 7x sang vế trái không đổi dấu: 2x² + 9x = 0."
+            },
+            {
+              "dap_an": "0; −5/2",
+              "ma": "SAI_DAU_NGHIEM",
+              "lo_hong": "2x − 5 = 0 giải ra x = −5/2."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H6: nhân tử chung là chính x (nghiệm 0), khác P1T-02/03/07 (nhân tử là nhị thức).",
+        "H2: không còn hằng số triệt tiêu lộ dạng; em hổng lỗi chia sẽ chỉ ghi 5/2."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P1T-06",
+      "vi_tri": "KC:P1T",
+      "dang": "tong-hai-tich-co-nhan-tu-chung",
+      "nguon": {
+        "de": "Bộ 15 đề ôn tập cuối học kì I Toán 9 theo hướng dẫn của Sở GD&ĐT Hà Nội (Iris Math, đăng trên toanmath)",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu 2a (một đề trong bộ)",
+        "url": "https://thcs.toanmath.com/2026/12/15-de-on-tap-cuoi-ki-1-toan-9-nam-2026-2027-theo-cau-truc-so-gddt-ha-noi.html",
+        "nguyen_van": "a) Giải phương trình 5(x + 2) + (x + 2)(x − 2) = 0. (1,0 điểm)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Thay câu A² = B² cũ (trùng khuôn với P1T-04). Dạng tổng hai tích có sẵn nhân tử chung (x + 2): đo việc đặt nhân tử chung rồi rút gọn ngoặc còn lại, thay vì khai triển.",
+      "de_bai": "Giải phương trình: 5(x + 2) + (x + 2)(x − 2) = 0.",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "−2; −3",
+          "chap_nhan": ["-2; -3", "−3; −2", "-3; -2", "x = −2 hoặc x = −3"],
+          "loi_giai": ["(x + 2)[5 + (x − 2)] = 0 ⇔ (x + 2)(x + 3) = 0.", "x = −2 hoặc x = −3."],
+          "dap_an_sai": [
+            {
+              "dap_an": "−3",
+              "ma": "CHIA_MAT_NGHIEM",
+              "lo_hong": "Chia hai vế cho (x + 2) nên mất nghiệm x = −2."
+            },
+            {
+              "dap_an": "−2; 2",
+              "ma": "NHAN_TU_CHUNG_SAI",
+              "lo_hong": "Đặt nhân tử chung sai thành (x + 2)·5(x − 2) (nhân thay vì cộng phần còn lại)."
+            },
+            {
+              "dap_an": "2; 3",
+              "ma": "SAI_DAU_NGHIEM",
+              "lo_hong": "x + 2 = 0 ra x = 2 và x + 3 = 0 ra x = 3."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H6: khác P1T-04 (hiệu hai bình phương) và P1T-03 (nhân tử chung bị giấu): ở đây nhân tử chung đã hiện sẵn, đo bước rút gọn phần còn lại.",
+        "H2: cả hai nghiệm âm, không chung nghiệm với câu khác."
+      ],
+      "phut": 1,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P1T-07",
+      "vi_tri": "KC:P1T",
+      "dang": "hang-dang-thuc-roi-nhan-tu-chung",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS Thiên Lộc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+        "nguyen_van": "Bài I (1,5 điểm). Giải các phương trình sau: … 2) x² − 36 = 5(x + 6)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên (đọc từ ảnh trang 1 của PDF). Nhân tử chung x + 6 chỉ hiện ra sau khi dùng hằng đẳng thức ở vế trái.",
+      "de_bai": "Giải phương trình: x<sup>2</sup> − 36 = 5(x + 6).",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Tìm tất cả các nghiệm của phương trình (nhiều nghiệm thì cách nhau bởi dấu ;). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "−6; 11",
+          "chap_nhan": ["-6; 11", "11; −6", "11; -6", "x = −6 hoặc x = 11"],
+          "loi_giai": [
+            "x² − 36 = (x − 6)(x + 6).",
+            "(x − 6)(x + 6) − 5(x + 6) = 0 ⇔ (x + 6)(x − 11) = 0.",
+            "x = −6 hoặc x = 11."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "11",
+              "ma": "CHIA_MAT_NGHIEM",
+              "lo_hong": "Chia hai vế cho (x + 6) nên mất nghiệm x = −6."
+            },
+            {
+              "dap_an": "6; −11",
+              "ma": "SAI_DAU_NGHIEM",
+              "lo_hong": "x + 6 = 0 ra x = 6 và x − 11 = 0 ra x = −11 (sai dấu khi chuyển vế)."
+            },
+            {
+              "dap_an": "−6; 1",
+              "ma": "GOP_SAI",
+              "lo_hong": "(x − 6) − 5 tính thành x − 1."
+            }
+          ],
+          "manh": "P1T"
+        }
+      ],
+      "kieu_hong": [
+        "H6: khác P1T-02 (nhân tử đối nhau) và P1T-05 (nhân tử x): ở đây phải phân tích hằng đẳng thức trước.",
+        "H5: em khai triển ra x² − 5x − 66 = 0 sẽ bế tắc ở HK1; đúng là lỗi phương pháp cần thấy."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (solve trên phương trình gốc, không phân tích tay) trong /tmp: tập nghiệm khớp. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng (so như tập hợp), không trùng nhau."
+    },
+    {
+      "id": "P3-01",
+      "vi_tri": "KC:P3",
+      "dang": "cong-truc-tiep-he-so-doi",
+      "nguon": {
+        "de": "Đề kiểm tra giữa kì I, THCS Trịnh Thế Xương (Phúc Thọ, Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.c",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-9-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+        "nguyen_van": "Bài I (2,5 điểm): Giải các phương trình và hệ phương trình sau … c) x + 3y = 5 ; 4x − 3y = 10 (hướng dẫn chấm: HPT có nghiệm (x; y) = (3; 2/3); \"Bấm máy tính ra kết quả không cho điểm\")",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Hệ số của y đối nhau, cộng trực tiếp; y không nguyên nên không đoán được.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + 3y = 5</span><span>4x − 3y = 10</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(3; 2/3)",
+          "chap_nhan": ["(3;2/3)", "x = 3; y = 2/3"],
+          "loi_giai": [
+            "Cộng từng vế: 5x = 15, x = 3.",
+            "Thay vào x + 3y = 5: 3y = 2, y = 2/3.",
+            "Nghiệm (3; 2/3)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(−1; 2)",
+              "ma": "TRU_VP",
+              "lo_hong": "Cộng vế trái nhưng trừ vế phải (5x = 5 − 10)."
+            },
+            {
+              "dap_an": "(3; 3/2)",
+              "ma": "CHIA_NGUOC",
+              "lo_hong": "3y = 2 lấy y = 3/2."
+            },
+            {
+              "dap_an": "(2/3; 3)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": ["H2: y = 2/3 không đoán được.", "H1: nhận cả \"x = 3; y = 2/3\"."],
+      "phut": 1,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-01"]
+    },
+    {
+      "id": "P3-02",
+      "vi_tri": "KC:P3",
+      "dang": "nhan-mot-phuong-trinh",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, TH&THCS Đông Ngạc (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.a",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-truong-th-thcs-dong-ngac-ha-noi.html",
+        "nguyen_van": "Giải hệ phương trình, phương trình và bất phương trình: a) 4x − 3y = 6 ; 2x + y = 8.",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Phải nhân một phương trình rồi cộng/trừ (hoặc rút y rồi thế).",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>4x − 3y = 6</span><span>2x + y = 8</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(3; 2)",
+          "chap_nhan": ["(3;2)", "x = 3; y = 2"],
+          "loi_giai": [
+            "Nhân hai vế phương trình thứ hai với 3: 6x + 3y = 24.",
+            "Cộng với phương trình thứ nhất: 10x = 30, x = 3.",
+            "y = 8 − 2·3 = 2. Nghiệm (3; 2)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(7/5; 26/5)",
+              "ma": "NHAN_THIEU_VP",
+              "lo_hong": "Nhân phương trình thứ hai với 3 nhưng quên nhân vế phải (6x + 3y = 8), rồi thay x vào 2x + y = 8."
+            },
+            {
+              "dap_an": "(−1; 10)",
+              "ma": "TRU_SAI_DAU",
+              "lo_hong": "Nhân PT2 với 2 rồi trừ: −3y − 2y tính thành −y (y = 10), rồi tìm x từ 2x + y = 8."
+            },
+            {
+              "dap_an": "(−15; 38)",
+              "ma": "THE_SAI_DAU",
+              "lo_hong": "Rút y = 8 − 2x, thế vào: 4x − 3(8 − 2x) viết thành 4x − 24 − 6x."
+            },
+            {
+              "dap_an": "(2; 3)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H2: đáp số (3; 2) tròn nhưng là đề thật; các đáp án sai đều được bắt mã, nên đoán (2; 3) bị bắt DAO_THU_TU.",
+        "H6: khác P3-01 vì phải nhân trước khi cộng."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-02"]
+    },
+    {
+      "id": "P3-03",
+      "vi_tri": "KC:P3",
+      "dang": "nhan-ca-hai-phuong-trinh",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS Từ Liêm 2 (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài 1.1b",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-9-nam-2026-2027-truong-thcs-tu-liem-2-ha-noi.html",
+        "nguyen_van": "b) 2x + 3y = −4 ; 5x − 4y = −33 (dựng lại từ lời giải tham khảo AI & toanmath; đề đăng dạng ảnh)",
+        "do_tin_cay": "dung-lai"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Phải nhân cả hai phương trình (×4 và ×3) mới khử được y; nghiệm có số âm.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>2x + 3y = −4</span><span>5x − 4y = −33</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(−5; 2)",
+          "chap_nhan": ["(-5;2)", "x = −5; y = 2"],
+          "loi_giai": [
+            "Nhân PT1 với 4, PT2 với 3: 8x + 12y = −16; 15x − 12y = −99.",
+            "Cộng: 23x = −115, x = −5.",
+            "Thay vào 2x + 3y = −4: −10 + 3y = −4, y = 2. Nghiệm (−5; 2)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(5; −14/3)",
+              "ma": "SAI_DAU_CHIA",
+              "lo_hong": "23x = −115 ra x = 5 (sai dấu khi chia), rồi thay vào 2x + 3y = −4."
+            },
+            {
+              "dap_an": "(−5; −14/3)",
+              "ma": "THE_SAI_DAU",
+              "lo_hong": "Thay x = −5 vào 2x + 3y = −4 nhưng tính 3y = −4 − 10 (sai dấu khi chuyển vế)."
+            },
+            {
+              "dap_an": "(2; −5)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": ["H6: khác P3-02 vì phải nhân cả hai phương trình.", "H2: có nghiệm âm, không đoán được."],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-03"]
+    },
+    {
+      "id": "P3-04",
+      "vi_tri": "KC:P3",
+      "dang": "the-dang-rut-san",
+      "nguon": {
+        "de": "Đề kiểm tra cuối học kì I, THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội)",
+        "nam_hoc": "2025–2026",
+        "cau": "Câu I.1",
+        "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+        "nguyen_van": "Câu I (2,5 điểm): 1) Giải hệ phương trình: x = 2y − 1 ; y = 6 − 5x",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Đổi số (đề gốc có nghiệm (1; 1), đoán được) thành x = 2y − 7; y = −4x − 1, nghiệm (−1; 3). Giữ dạng \"đã rút sẵn\" để đo thao tác thế và nhân phân phối số âm vào ngoặc.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x = 2y − 7</span><span>y = −4x − 1</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(−1; 3)",
+          "chap_nhan": ["(-1;3)", "x = −1; y = 3"],
+          "loi_giai": [
+            "Thế y = −4x − 1 vào phương trình thứ nhất: x = 2(−4x − 1) − 7 = −8x − 9.",
+            "9x = −9, x = −1.",
+            "y = −4·(−1) − 1 = 3. Nghiệm (−1; 3)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(−8/9; 23/9)",
+              "ma": "BO_NGOAC",
+              "lo_hong": "2(−4x − 1) viết thành −8x − 1."
+            },
+            {
+              "dap_an": "(9/7; −43/7)",
+              "ma": "CHUYEN_VE",
+              "lo_hong": "Từ x = −8x − 9 chuyển −8x sang vế trái không đổi dấu (x − 8x = −9)."
+            },
+            {
+              "dap_an": "(3; −1)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": ["H2: đã đổi khỏi nghiệm (1; 1) của đề gốc.", "H6: dạng thế, khác các câu cộng đại số."],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-04"]
+    },
+    {
+      "id": "P3-05",
+      "vi_tri": "KC:P3",
+      "dang": "he-co-ngoac-bien-doi",
+      "nguon": {
+        "de": "Đề kiểm tra giữa học kì I, THCS Chu Văn An (phường Thanh Liệt, Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Câu II.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-9-nam-2026-2027-truong-thcs-chu-van-an-ha-noi.html",
+        "nguyen_van": "Giải hệ phương trình, bất phương trình: … 2) 2(x + 1) − y = 6 ; 4x − 3(y − 2) = 16",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "giu-nguyen",
+      "da_doi": "Giữ nguyên. Dạng rất hay gặp ở đề Hà Nội (Trịnh Thế Xương, Tây Hồ, Nghĩa Tân, Thiên Lộc, Sóc Sơn đều có): phải bỏ ngoặc đưa về hệ chuẩn trước khi giải.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>2(x + 1) − y = 6</span><span>4x − 3(y − 2) = 16</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(1; −2)",
+          "chap_nhan": ["(1;-2)", "x = 1; y = −2"],
+          "loi_giai": [
+            "Bỏ ngoặc: 2x − y = 4; 4x − 3y = 10.",
+            "Từ PT1: y = 2x − 4. Thế: 4x − 3(2x − 4) = 10 ⇔ −2x + 12 = 10 ⇔ x = 1.",
+            "y = 2·1 − 4 = −2. Nghiệm (1; −2)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(−5; −14)",
+              "ma": "BO_NGOAC",
+              "lo_hong": "−3(y − 2) viết thành −3y − 6."
+            },
+            {
+              "dap_an": "(5/2; 0)",
+              "ma": "NHAN_NGOAC_THIEU",
+              "lo_hong": "2(x + 1) viết thành 2x + 1 (chỉ nhân số hạng đầu)."
+            },
+            {
+              "dap_an": "(−2; 1)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H3: lỗi bỏ ngoặc thuộc biến đổi đại số, nhưng là một phần không tách được của \"giải hệ\" ở đề Hà Nội; mã riêng BO_NGOAC giúp tách khỏi lỗi khử ẩn."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-05"]
+    },
+    {
+      "id": "P3-06",
+      "vi_tri": "KC:P3",
+      "dang": "he-x-cong-y-tu-bai-lap-he",
+      "nguon": {
+        "de": "Đề kiểm tra khảo sát chất lượng lớp 9 lần 2 – tháng 11, THCS Trần Phú B (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.2",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-lan-2-thang-11-nam-2026-truong-thcs-tran-phu-b-ha-noi.html",
+        "nguyen_van": "2) Trong một trận bóng rổ, một cầu thủ ghi điểm bằng các cú ném 2 điểm và 3 điểm, không tính quả ném phạt. Biết rằng trong trận đấu đó cầu thủ thực hiện thành công tổng cộng 27 cú ném và ghi được 67 điểm từ các cú ném này. Hỏi cầu thủ đã thực hiện thành công bao nhiêu cú ném 2 điểm và bao nhiêu cú ném 3 điểm? (lời giải lập hệ x + y = 27; 2x + 3y = 67)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy hệ của bài lập hệ (x + y = 27; 2x + 3y = 67) làm câu giải hệ trần, đổi vế phải để nghiệm có số âm (−3; 7) — không còn bối cảnh nên không đoán bằng nghĩa thực tế. Đây là câu \"anh em\" của P3S-06 và P3S-08 (cùng ma trận hệ số).",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + y = 4</span><span>2x + 3y = 15</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(−3; 7)",
+          "chap_nhan": ["(-3;7)", "x = −3; y = 7"],
+          "loi_giai": [
+            "Nhân PT1 với 2: 2x + 2y = 8.",
+            "Trừ từng vế: y = 7.",
+            "x = 4 − 7 = −3. Nghiệm (−3; 7)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(−7; 11)",
+              "ma": "NHAN_THIEU_VP",
+              "lo_hong": "Nhân PT1 với 2 nhưng vế phải vẫn là 4 (2x + 2y = 4)."
+            },
+            {
+              "dap_an": "(−19; 23)",
+              "ma": "TRU_SAI_VP",
+              "lo_hong": "Trừ vế trái nhưng cộng vế phải (y = 15 + 8)."
+            },
+            {
+              "dap_an": "(7; −3)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": ["H2: nghiệm có số âm, không đoán được bằng nghĩa thực tế."],
+      "phut": 1,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-06", "P3S-08"]
+    },
+    {
+      "id": "P3-07",
+      "vi_tri": "KC:P3",
+      "dang": "he-co-tich-xy-triet-tieu",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, THCS Nguyễn Trường Tộ (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài I.3",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+        "nguyen_van": "Hệ (x − 3)(y + 4) = xy + 2y − 1 ; 2x + 5y = 12 (dựng lại từ lời giải tham khảo AI & toanmath: \"Biến đổi phương trình thứ nhất: (x − 3)(y + 4) = xy + 2y − 1 … 4x − 5y = 11. Ta được hệ 4x − 5y = 11; 2x + 5y = 12\"; đề đăng dạng ảnh)",
+        "do_tin_cay": "dung-lai"
+      },
+      "quan_he": "doi-so",
+      "da_doi": "Giữ phương trình thứ nhất, đổi vế phải phương trình thứ hai 12 → 13 để nghiệm là (4; 1) thay vì (23/6; 13/15) (đáp số gốc quá lẻ, dễ báo hổng oan vì tính phân số).",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>(x − 3)(y + 4) = xy + 2y − 1</span><span>2x + 5y = 13</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(4; 1)",
+          "chap_nhan": ["(4;1)", "x = 4; y = 1"],
+          "loi_giai": [
+            "Khai triển PT1: xy + 4x − 3y − 12 = xy + 2y − 1 ⇔ 4x − 5y = 11.",
+            "Cộng với 2x + 5y = 13: 6x = 24, x = 4.",
+            "5y = 13 − 8 = 5, y = 1. Nghiệm (4; 1)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(0; 13/5)",
+              "ma": "BIEN_DOI_SAI_DAU",
+              "lo_hong": "Khai triển (x − 3)(y + 4) được +12 thay vì −12 (hoặc chuyển −12 sang vế phải không đổi dấu), ra 4x − 5y = −13."
+            },
+            {
+              "dap_an": "(34/11; 15/11)",
+              "ma": "GOP_SAI",
+              "lo_hong": "Gộp −3y − 2y thành −y (ra 4x − y = 11)."
+            },
+            {
+              "dap_an": "(1; 4)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x)."
+            }
+          ],
+          "manh": "P3"
+        }
+      ],
+      "kieu_hong": [
+        "H3 còn lại: hai lỗi (khai triển sai dấu, chuyển vế sai dấu) cùng ra (0; 13/5), đều là lỗi biến đổi PT1 nên gộp một mã."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau.",
+      "cap_voi": ["P3S-07"]
+    },
+    {
+      "id": "P3S-01",
+      "vi_tri": "KC:P3S",
+      "dang": "thap-phan-va-phan-so-he-so",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Không có câu gốc giải hệ thập phân/phân số trực tiếp trong đề Hà Nội (hệ số thập phân, phân số chỉ xuất hiện trong bài lập hệ: 0,15x + 0,25y = 1030 ở Nguyễn Trường Tộ; 1,12x + 1,1y = 400 ở Chu Văn An; x/45 − x/50 ở Lý Sơn). Câu được dựng từ P3-01 bằng cách nhân PT1 với 0,1 và PT2 với 1/12, rồi đổi vế phải: khử thập phân/mẫu xong là đúng ma trận hệ số của P3-01.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>0,1x + 0,3y = −0,1</span><span><span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">3</span></span> − <span class=\"fr\"><span class=\"n\">y</span><span class=\"d\">4</span></span> = <span class=\"fr\"><span class=\"n\">11</span><span class=\"d\">12</span></span></span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(2; −1)",
+          "chap_nhan": ["(2;-1)", "x = 2; y = −1"],
+          "loi_giai": [
+            "Nhân PT1 với 10: x + 3y = −1. Nhân PT2 với 12: 4x − 3y = 11.",
+            "Cộng: 5x = 10, x = 2.",
+            "3y = −1 − 2 = −3, y = −1. Nghiệm (2; −1)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(1/5; −17/5)",
+              "ma": "LECH_THAP_PHAN",
+              "lo_hong": "Nhân vế trái PT1 với 10 nhưng vế phải −0,1 lại thành −10 (nhân 100)."
+            },
+            {
+              "dap_an": "(29/13; −14/13)",
+              "ma": "NHAN_CHEO",
+              "lo_hong": "Khử mẫu x/3 − y/4 ra 3x − 4y (nhân mỗi hạng tử với mẫu của chính nó)."
+            },
+            {
+              "dap_an": "(−1; 2)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi trình bày nghiệm, cùng loại với P3, không phải lỗi tính với số."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": [
+        "H3: đây chính là câu tách mảnh: cùng thao tác cộng đại số với P3-01, chỉ thêm bước khử thập phân/phân số.",
+        "H1: nhận cả \"(2; −1)\" dạng \"x = 2; y = −1\"."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-01"
+    },
+    {
+      "id": "P3S-02",
+      "vi_tri": "KC:P3S",
+      "dang": "thap-phan-hai-phuong-trinh",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Dựng từ P3-02 (4x − 3y; 2x + y): nhân PT1 với 0,3 và PT2 với 0,2, đổi vế phải. Hệ số kiểu 1,2x; 0,9y như bài lập hệ phần trăm. Không có câu gốc giải hệ thập phân trần trong đề Hà Nội.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>1,2x − 0,9y = 2,4</span><span>0,4x + 0,2y = 2,8</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(5; 4)",
+          "chap_nhan": ["(5;4)", "x = 5; y = 4"],
+          "loi_giai": [
+            "Nhân PT1 với 10 rồi chia 3: 4x − 3y = 8. Nhân PT2 với 5: 2x + y = 14.",
+            "Nhân 2x + y = 14 với 3 rồi cộng: 10x = 50, x = 5.",
+            "y = 14 − 10 = 4. Nghiệm (5; 4)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(107/25; 136/25)",
+              "ma": "QUEN_NHAN_VP",
+              "lo_hong": "Nhân vế trái PT1 với 10 (12x − 9y) nhưng vế phải vẫn là 2,4."
+            },
+            {
+              "dap_an": "(−3; 20)",
+              "ma": "CONG_TRU_THAP_PHAN",
+              "lo_hong": "Làm thẳng với số thập phân: nhân PT2 với 3 được 1,2x + 0,6y = 8,4; lấy PT1 trừ phương trình này nhưng tính −0,9y − 0,6y = −0,3y (đúng là −1,5y), ra −0,3y = −6, y = 20, rồi x = −3."
+            },
+            {
+              "dap_an": "(4; 5)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": ["H3: tách được lỗi tính thập phân khỏi lỗi khử ẩn nhờ so với P3-02."],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-02"
+    },
+    {
+      "id": "P3S-03",
+      "vi_tri": "KC:P3S",
+      "dang": "phan-so-va-thap-phan-nhan-ca-hai",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Dựng từ P3-03 (2x + 3y; 5x − 4y): chia PT1 cho 6 (ra x/3 + y/2) và nhân PT2 với 0,1, đổi vế phải. Không có câu gốc giải hệ trần dạng này.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span><span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">3</span></span> + <span class=\"fr\"><span class=\"n\">y</span><span class=\"d\">2</span></span> = −<span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">6</span></span></span><span>0,5x − 0,4y = 3,2</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(4; −3)",
+          "chap_nhan": ["(4;-3)", "x = 4; y = −3"],
+          "loi_giai": [
+            "Nhân PT1 với 6: 2x + 3y = −1. Nhân PT2 với 10: 5x − 4y = 32.",
+            "Nhân PT1 với 4, PT2 với 3 rồi cộng: 23x = 92, x = 4.",
+            "3y = −1 − 8 = −9, y = −3. Nghiệm (4; −3)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(30/11; −101/22)",
+              "ma": "NHAN_CHEO",
+              "lo_hong": "Khử mẫu x/3 + y/2 ra 3x + 2y (nhân mỗi hạng tử với mẫu của chính nó)."
+            },
+            {
+              "dap_an": "(−3; 4)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": ["H3: so với P3-03 (cùng ma trận 2x + 3y; 5x − 4y)."],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-03"
+    },
+    {
+      "id": "P3S-04",
+      "vi_tri": "KC:P3S",
+      "dang": "the-voi-phan-thuc",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Dựng từ P3-04 (dạng đã rút sẵn, ma trận x − 2y; 4x + y): viết y và x dưới dạng phân thức, đổi vế phải. Đo phép thế có phân số lồng nhau. Không có câu gốc dạng này.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>y = <span class=\"fr\"><span class=\"n\">x − 7</span><span class=\"d\">2</span></span></span><span>x = <span class=\"fr\"><span class=\"n\">10 − y</span><span class=\"d\">4</span></span></span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(3; −2)",
+          "chap_nhan": ["(3;-2)", "x = 3; y = −2"],
+          "loi_giai": [
+            "Thế y vào PT2: 4x = 10 − (x − 7)/2.",
+            "Nhân 2: 8x = 20 − (x − 7) = 27 − x ⇔ 9x = 27 ⇔ x = 3.",
+            "y = (3 − 7)/2 = −2. Nghiệm (3; −2)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(17/9; −23/9)",
+              "ma": "LCD_HANG",
+              "lo_hong": "Nhân hai vế với 2 nhưng quên nhân số 10 (8x = 10 − x + 7)."
+            },
+            {
+              "dap_an": "(13/9; −25/9)",
+              "ma": "BO_NGOAC_PHAN_THUC",
+              "lo_hong": "Dấu trừ trước phân thức (x − 7)/2: bỏ ngoặc thành −x − 7."
+            },
+            {
+              "dap_an": "(−2; 3)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": ["H3: so với P3-04 (cùng ma trận, cùng phép thế)."],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-04"
+    },
+    {
+      "id": "P3S-05",
+      "vi_tri": "KC:P3S",
+      "dang": "ngoac-thap-phan-phan-so",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Dựng từ P3-05 (2(x + 1) − y; 4x − 3(y − 2)): nhân PT1 với 0,1 và PT2 với 1/12, đổi vế phải. Không có câu gốc dạng này.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>0,2(x + 1) − 0,1y = 0,5</span><span><span class=\"fr\"><span class=\"n\">x</span><span class=\"d\">3</span></span> − <span class=\"fr\"><span class=\"n\">y − 2</span><span class=\"d\">4</span></span> = <span class=\"fr\"><span class=\"n\">11</span><span class=\"d\">12</span></span></span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(2; 1)",
+          "chap_nhan": ["(2;1)", "x = 2; y = 1"],
+          "loi_giai": [
+            "Nhân PT1 với 10: 2(x + 1) − y = 5 ⇔ 2x − y = 3. Nhân PT2 với 12: 4x − 3(y − 2) = 11 ⇔ 4x − 3y = 5.",
+            "y = 2x − 3; 4x − 6x + 9 = 5 ⇔ x = 2.",
+            "y = 1. Nghiệm (2; 1)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(−4; −11)",
+              "ma": "BO_NGOAC",
+              "lo_hong": "−3(y − 2) viết thành −3y − 6 — cùng lỗi BO_NGOAC của P3-05, không phải lỗi tính với số."
+            },
+            {
+              "dap_an": "(9/5; 3/5)",
+              "ma": "NHAN_CHEO",
+              "lo_hong": "Khử mẫu ra 3x − 4(y − 2) = 11 (nhân mỗi hạng tử với mẫu của chính nó)."
+            },
+            {
+              "dap_an": "(139/2; 91)",
+              "ma": "LECH_THAP_PHAN",
+              "lo_hong": "Nhân vế trái PT1 với 10 nhưng vế phải 0,5 thành 50 (nhân 100)."
+            },
+            {
+              "dap_an": "(1; 2)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": [
+        "H3: đáp án BO_NGOAC trùng loại lỗi với P3-05, nên nếu em sai cả hai cùng mã thì kết luận hổng bỏ ngoặc (P3), không phải tính số."
+      ],
+      "phut": 3,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-05"
+    },
+    {
+      "id": "P3S-06",
+      "vi_tri": "KC:P3S",
+      "dang": "phan-tram-lai-suat",
+      "nguon": {
+        "de": "Đề khảo sát tháng 11, THCS Nguyễn Trường Tộ (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài II.1",
+        "url": "https://thcs.toanmath.com/2026/11/de-khao-sat-toan-9-thang-11-nam-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+        "nguyen_van": "Hệ trong lời giải bài lập hệ: x + y = 5000 ; 0,15x + 0,25y = 1030 (dựng lại từ lời giải tham khảo AI & toanmath; đề đăng dạng ảnh)",
+        "do_tin_cay": "dung-lai"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy kiểu hệ \"tổng + phần trăm\" của bài lập hệ thật, nhưng chọn hệ số 4% và 6% để khử thập phân xong ra đúng ma trận 2x + 3y của P3-06 (x + y = 400; 0,04x + 0,06y = 19 ⇔ 2x + 3y = 950).",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + y = 400</span><span>0,04x + 0,06y = 19</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(250; 150)",
+          "chap_nhan": ["(250;150)", "x = 250; y = 150"],
+          "loi_giai": [
+            "Nhân PT2 với 50: 2x + 3y = 950.",
+            "Nhân PT1 với 2 rồi trừ: y = 950 − 800 = 150.",
+            "x = 400 − 150 = 250. Nghiệm (250; 150)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(385; 15)",
+              "ma": "CHIA_THAP_PHAN",
+              "lo_hong": "Làm thẳng: 0,02y = 3 nhưng tính y = 3 : 0,02 = 15 (đúng là 150)."
+            },
+            {
+              "dap_an": "(1105; −705)",
+              "ma": "LECH_THAP_PHAN",
+              "lo_hong": "Nhân vế trái PT2 với 100 (4x + 6y) nhưng vế phải chỉ nhân 10 (190)."
+            },
+            {
+              "dap_an": "(150; 250)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": [
+        "H2: nghiệm 250; 150 là số tròn như bài lập hệ thật; đáp án sai đều bắt mã.",
+        "H3: so với P3-06 (cùng ma trận x + y; 2x + 3y)."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-06"
+    },
+    {
+      "id": "P3S-07",
+      "vi_tri": "KC:P3S",
+      "dang": "tich-xy-va-thap-phan",
+      "nguon": null,
+      "quan_he": "phat-trien",
+      "da_doi": "Dựng từ P3-07 nhưng viết PT1 bằng một tích khác hẳn ((x + 5)(y − 4) thay vì (x − 3)(y + 4)) để em làm liền hai câu không nhận ra; rút gọn xong PT1 vẫn là 4x − 5y = 11 (cùng hàng hệ số với P3-07). PT2 viết dạng thập phân (2x + 5y nhân 0,1), vế phải đổi. Không có câu gốc dạng này.",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>(x + 5)(y − 4) = xy − 8x + 10y − 9</span><span>0,2x + 0,5y = −1,7</span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(−1; −3)",
+          "chap_nhan": ["(-1;-3)", "x = −1; y = −3"],
+          "loi_giai": [
+            "Khai triển PT1: xy − 4x + 5y − 20 = xy − 8x + 10y − 9 ⇔ 4x − 5y = 11.",
+            "PT2 nhân 10: 2x + 5y = −17. Cộng: 6x = −6, x = −1.",
+            "5y = −17 + 2 = −15, y = −3. Nghiệm (−1; −3)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(31/20; −24/25)",
+              "ma": "QUEN_NHAN_VP",
+              "lo_hong": "Nhân vế trái PT2 với 10 nhưng vế phải vẫn là −1,7."
+            },
+            {
+              "dap_an": "(−23/3; −1/3)",
+              "ma": "BIEN_DOI_SAI_DAU",
+              "lo_hong": "Khai triển (x + 5)(y − 4) được +20 thay vì −20, ra 4x − 5y = −29 (lỗi biến đổi cùng loại P3-07, không phải lỗi tính với số)."
+            },
+            {
+              "dap_an": "(−3; −1)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": [
+        "H3: so với P3-07 (cùng ma trận 4x − 5y; 2x + 5y sau khi rút gọn/khử thập phân).",
+        "H6: PT1 nhìn khác hẳn PT1 của P3-07 nên em không chép được cách làm hay đáp số."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-07"
+    },
+    {
+      "id": "P3S-08",
+      "vi_tri": "KC:P3S",
+      "dang": "phan-so-lam-chung",
+      "nguon": {
+        "de": "Đề KSCL giữa học kì I, Hệ thống giáo dục Newton – Pascal (Hà Nội)",
+        "nam_hoc": "2026–2027",
+        "cau": "Bài III.1",
+        "url": "https://thcs.toanmath.com/2026/10/de-giua-ki-1-toan-9-nam-2026-2027-he-thong-giao-duc-newton-pascal-ha-noi.html",
+        "nguyen_van": "Hai đội công nhân cùng tham gia dọn dẹp vệ sinh đường phố … Nếu cả hai đội cùng làm thì sau 12 ngày sẽ hoàn thành xong công việc. … cả hai đội cùng làm trong 4 ngày thì đội I được điều chuyển đi làm việc khác, đội II tiếp tục làm một mình trong 10 ngày nữa thì hoàn thành được 5/6 công việc. (lời giải đặt ẩn phụ, ra hệ với vế phải 1/12, 5/6)",
+        "do_tin_cay": "nguyen-van"
+      },
+      "quan_he": "phat-trien",
+      "da_doi": "Lấy kiểu hệ của bài làm chung công việc (ẩn là phần việc mỗi ngày, vế phải là phân số như 1/12), viết thẳng dưới dạng hệ theo x, y để chỉ đo giải hệ với phân số (không đo bước đặt ẩn phụ). Ma trận x + y; 2x + 3y giống P3-06. Nghiệm là phân số như đề thật (1/20; 1/30).",
+      "de_bai": "Giải hệ phương trình: <span class=\"he\"><span class=\"ngoac\">{</span><span class=\"pt\"><span>x + y = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">12</span></span></span><span>2x + 3y = <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">5</span></span></span></span></span>",
+      "hinh": null,
+      "y": [
+        {
+          "nhan": "",
+          "hoi": "Nghiệm (x; y) của hệ phương trình là gì? (ghi dạng (x; y)). Số không nguyên ghi dạng phân số (ví dụ 7/2) hoặc số thập phân nếu viết được đúng (3,5); không làm tròn.",
+          "kieu": "ans",
+          "dap_an": "(1/20; 1/30)",
+          "chap_nhan": ["(1/20;1/30)", "x = 1/20; y = 1/30", "(0,05; 1/30)", "(0,05;1/30)"],
+          "loi_giai": [
+            "Nhân PT1 với 2: 2x + 2y = 1/6.",
+            "Trừ: y = 1/5 − 1/6 = 1/30.",
+            "x = 1/12 − 1/30 = 5/60 − 2/60 = 3/60 = 1/20. Nghiệm (1/20; 1/30)."
+          ],
+          "dap_an_sai": [
+            {
+              "dap_an": "(20; 30)",
+              "ma": "NGHICH_DAO",
+              "lo_hong": "Ghi nghịch đảo của nghiệm (20; 30): lẫn với đáp số \"số ngày\" của bài lập hệ."
+            },
+            {
+              "dap_an": "(−3/40; 19/120)",
+              "ma": "NHAN_PHAN_SO",
+              "lo_hong": "Nhân 2 với 1/12 ra 1/24 (chia thay vì nhân)."
+            },
+            {
+              "dap_an": "(1/30; 1/20)",
+              "ma": "DAO_THU_TU",
+              "lo_hong": "Ghi ngược thứ tự (y; x) — lỗi cùng loại P3."
+            }
+          ],
+          "manh": "P3S"
+        }
+      ],
+      "kieu_hong": [
+        "H1: x nhận 1/20 hoặc 0,05. y CHỈ nhận phân số 1/30: 1/30 = 0,0333… không viết được thành số thập phân hữu hạn, nên gõ 0,03 hoặc 0,033 là làm tròn và bị chấm sai (đề đã dặn không làm tròn).",
+        "H3: so với P3-06 (cùng ma trận x + y; 2x + 3y)."
+      ],
+      "phut": 2,
+      "kiem_tra": "Đã giải lại độc lập bằng sympy (linsolve trên hệ gốc, kể cả dạng có ngoặc/thập phân, không qua bước quy đồng tay) trong /tmp: khớp, nghiệm duy nhất. Đáp án sai tính lại theo đúng phép biến đổi sai; đã kiểm không trùng đáp án đúng, không trùng nhau. Đã kiểm thêm: nhân khử mẫu/thập phân xong ra đúng hệ nguyên có cùng ma trận hệ số với câu anh em (cap_voi).",
+      "cap_voi": "P3-06"
+    }
+  ]
+}

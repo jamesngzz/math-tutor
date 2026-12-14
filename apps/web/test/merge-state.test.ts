@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 
 // merge-state.js là script chèn vào trang legacy; cuối file có module.exports để test được.
 const require = createRequire(import.meta.url);
-// eslint-disable-next-line @typescript-eslint/no-require-imports
+
 const { mergeState } = require('../legacy-adapters/merge-state.js') as {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any -- trạng thái legacy là JSON tự do
   mergeState: (a: any, b: any) => any;

@@ -8,3 +8,4 @@ packages/schemas/src/db.types.ts
 docs/
 *.md
 .env.example
+toan9/web/src/bankdata.js

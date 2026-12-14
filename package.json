@@ -9,7 +9,7 @@
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",
     "build:legacy": "node scripts/build-legacy.mjs",
-    "test": "pnpm -r --if-present test && node --test toan9/generators/test.mjs toan9/web/test.mjs toan9/web/test-app.mjs",
+    "test": "pnpm -r --if-present test && node --test toan9/generators/test.mjs toan9/web/test.mjs toan9/web/test-app.mjs toan9/web/test-merge.mjs",
     "e2e": "pnpm --filter web e2e",
     "typecheck": "pnpm -r --if-present typecheck",
     "lint": "eslint . && prettier --check .",
@@ -19,7 +19,8 @@
     "db:test": "supabase test db",
     "db:push": "supabase db push --linked",
     "db:types": "supabase gen types typescript --local --schema public > packages/schemas/src/db.types.ts",
-    "teacher:create": "node --env-file=apps/web/.env.local scripts/create-teacher.mjs"
+    "teacher:create": "node --env-file=apps/web/.env.local scripts/create-teacher.mjs",
+    "review:t9": "node toan9/review/server.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",
