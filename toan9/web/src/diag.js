@@ -255,7 +255,10 @@ function kcUnit(u, head) {
   };
   $('chk').onclick = go;
   const i0 = $('i0');
-  if (i0) i0.onkeydown = (e) => e.key === 'Enter' && go();
+  if (i0)
+    i0.onkeydown = (e) => {
+      if (e.key === 'Enter') go(); // không trả về false: handler on… trả false là huỷ phím
+    };
 }
 
 // ---------- Phần 2: bài kiểu đề, mỗi ý hỏi kết quả cuối ----------
@@ -445,7 +448,12 @@ function baiUnit(u, head) {
       fin('no');
     };
     $('chk').onclick = go;
-    root.querySelectorAll('input').forEach((i) => (i.onkeydown = (e) => e.key === 'Enter' && go()));
+    root.querySelectorAll('input').forEach(
+      (i) =>
+        (i.onkeydown = (e) => {
+          if (e.key === 'Enter') go(); // không trả về false: handler on… trả false là huỷ phím, em không gõ được
+        }),
+    );
   };
   render();
 }

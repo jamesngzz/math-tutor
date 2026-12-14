@@ -522,7 +522,12 @@ function runItem(id, q) {
     after(finish(g, a));
   };
   $('chk').onclick = go;
-  root.querySelectorAll('input').forEach((i) => (i.onkeydown = (e) => e.key === 'Enter' && go()));
+  root.querySelectorAll('input').forEach(
+    (i) =>
+      (i.onkeydown = (e) => {
+        if (e.key === 'Enter') go(); // không trả về false: handler on… trả false là huỷ phím, em không gõ được
+      }),
+  );
 }
 function milestone(id, h, p) {
   app().innerHTML = `<h1>${h}</h1><div class="card"><p>${p}</p></div><div class="row"><button class="btn pri" id="m">Luyện dạng khác</button><button class="btn" id="h">Về trang chính</button></div>`;
@@ -662,7 +667,12 @@ function deRun(n, queue) {
     done(g, a);
   };
   $('chk').onclick = go;
-  root.querySelectorAll('input').forEach((i) => (i.onkeydown = (e) => e.key === 'Enter' && go()));
+  root.querySelectorAll('input').forEach(
+    (i) =>
+      (i.onkeydown = (e) => {
+        if (e.key === 'Enter') go(); // không trả về false: handler on… trả false là huỷ phím, em không gõ được
+      }),
+  );
 }
 function deResult(n) {
   CUR = null;

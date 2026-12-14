@@ -51,3 +51,20 @@ test('toan9: chẩn đoán chạy độc lập, không gọi API Toán 7, không
   expect(api).toEqual([]);
   expect(errors).toEqual([]);
 });
+
+// Lỗi 14/12: gõ phím vào ô trả lời không ra chữ (onkeydown trả về false → trình duyệt huỷ phím).
+// fill() đi vòng qua bàn phím nên test cũ không bắt được: ở đây gõ thật từng phím.
+test('toan9: gõ bàn phím vào ô trả lời được, Enter vẫn nộp bài', async ({ page }) => {
+  await page.goto('/toan9/chan-doan');
+  await page.fill('#nm', 'T9-TEST');
+  await page.click('#new');
+  const box = page.locator('#i0');
+  await box.click();
+  await page.keyboard.type('-1,5');
+  await expect(box).toHaveValue('-1,5');
+  await page.keyboard.press('Backspace');
+  await expect(box).toHaveValue('-1,');
+  await page.keyboard.type('5');
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.top .small')).not.toHaveText('1/27');
+});
