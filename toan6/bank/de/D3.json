@@ -402,11 +402,11 @@
     "nguyen_van": "Câu 3. Sắp xếp các số 3; -12; 9; 0; -45; -6; 17 theo thứ tự giảm dần ta được:\nA. 17; 9; 3; 0; -6; -12; -45   B. -45; -12; -6; 0; 3; 9; 17\nC. 17; 9; 3; 0; -45; -12; -6   D. -45; 17; -12; 9; -6; 3; 0",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Giữ câu hỏi, giữ A, B, C. Thay D (xếp xen kẽ, không ứng lỗ hổng nào, ai cũng loại được) bằng \"−6; −12; −45; 0; 3; 9; 17\" để bốn phương án thành lưới 2×2: (chiều giảm/tăng) × (xếp số âm đúng / xếp số âm theo phần số).",
+   "quan_he": "doi-so",
+   "da_doi": "Vòng 3 (tự kiểm): ĐỔI SỐ dãy 3; −12; 9; 0; −45; −6; 17 → 5; −14; 8; 0; −37; −9; 21 (cùng cấu trúc: 3 số dương, số 0, 3 số âm, xen kẽ) vì trùng y hệt câu chẩn đoán Z2-01 (QUYET-DINH 3f: trùng thì đổi số ở đề luyện). Giữ câu hỏi, giữ dạng A, B, C của đề gốc. Thay D (xếp xen kẽ, không ứng lỗ hổng nào, ai cũng loại được) bằng \"−6; −12; −45; 0; 3; 9; 17\" để bốn phương án thành lưới 2×2: (chiều giảm/tăng) × (xếp số âm đúng / xếp số âm theo phần số).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn. Với D gốc, em loại ngay D; B là đảo ngược của A nên A là phương án \"có cặp\": đoán theo hình thức dễ trúng.",
    "tren_may": "K1 + sửa phương án nhiễu (bài học 1): A ↔ B và C ↔ D mới là hai cặp đảo ngược; mỗi chiều (giảm/tăng) có 2 phương án, mỗi cách xếp khối số âm có 2 phương án. Bài chẩn đoán đã đo cùng dãy số bằng kéo thả (Z2-01); trong đề giữ dạng 4 lựa chọn như đề giấy.",
-   "de_bai": "Sắp xếp các số 3; −12; 9; 0; −45; −6; 17 theo thứ tự giảm dần ta được:",
+   "de_bai": "Sắp xếp các số 5; −14; 8; 0; −37; −9; 21 theo thứ tự giảm dần ta được:",
    "hinh": null,
    "y": [
     {
@@ -417,33 +417,33 @@
      "kieu": "choice",
      "chon_mot_lan": true,
      "phuong_an": [
-      "17; 9; 3; 0; −6; −12; −45",
-      "−45; −12; −6; 0; 3; 9; 17",
-      "17; 9; 3; 0; −45; −12; −6",
-      "−6; −12; −45; 0; 3; 9; 17"
+      "21; 8; 5; 0; −9; −14; −37",
+      "−37; −14; −9; 0; 5; 8; 21",
+      "21; 8; 5; 0; −37; −14; −9",
+      "−9; −14; −37; 0; 5; 8; 21"
      ],
-     "dap_an": "17; 9; 3; 0; −6; −12; −45",
+     "dap_an": "21; 8; 5; 0; −9; −14; −37",
      "dap_an_sai": [
       {
-       "dap_an": "17; 9; 3; 0; −45; −12; −6",
+       "dap_an": "21; 8; 5; 0; −37; −14; −9",
        "ma": "AM_NHU_N",
-       "lo_hong": "So sánh hai số âm như số tự nhiên (coi −45 > −12 > −6 vì 45 > 12 > 6)."
+       "lo_hong": "So sánh hai số âm như số tự nhiên (coi −37 > −14 > −9 vì 37 > 14 > 9)."
       },
       {
-       "dap_an": "−45; −12; −6; 0; 3; 9; 17",
+       "dap_an": "−37; −14; −9; 0; 5; 8; 21",
        "ma": "NGUOC_CHIEU",
        "lo_hong": "So sánh đúng nhưng xếp theo thứ tự tăng dần: nhầm \"giảm dần\" với \"tăng dần\"."
       },
       {
-       "dap_an": "−6; −12; −45; 0; 3; 9; 17",
+       "dap_an": "−9; −14; −37; 0; 5; 8; 21",
        "ma": "AM_NHU_N_NGUOC_CHIEU",
        "lo_hong": "Xếp tăng dần và xếp khối số âm theo phần số (ô thứ tư của lưới 2×2, cùng lúc hai lỗi trên)."
       }
      ],
      "loi_giai": [
       "Số dương > 0 > số âm.",
-      "Hai số âm: số nào có phần số nhỏ hơn thì lớn hơn: −6 > −12 > −45.",
-      "Giảm dần: 17; 9; 3; 0; −6; −12; −45."
+      "Hai số âm: số nào có phần số nhỏ hơn thì lớn hơn: −9 > −14 > −37.",
+      "Giảm dần: 21; 8; 5; 0; −9; −14; −37."
      ],
      "manh": "Z2",
      "dang": "sap-xep-giam-dan"
@@ -451,10 +451,11 @@
    ],
    "kieu_hong": [
     "H2: lưới 2×2, mỗi phương án có đúng một phương án \"đảo ngược\" nên không còn mẹo \"chọn phương án có cặp\".",
-    "H6: cùng dãy số với Z2-01 của bài chẩn đoán (kéo thả); đề luyện giữ dạng trắc nghiệm của đề gốc. Nếu chị muốn tránh lặp, đổi sang dãy khác của đề khác."
+    "H6 (vòng 3): đã đổi dãy số, không còn trùng Z2-01."
    ],
    "phut": 0.5,
-   "kiem_tra": "/tmp/D3/check.py: sorted giảm dần = [17, 9, 3, 0, −6, −12, −45]; xếp âm theo phần số = [17, 9, 3, 0, −45, −12, −6]; tăng dần = [−45, …, 17]; đảo của C = [−6, −12, −45, 0, 3, 9, 17]. Bốn phương án khác nhau."
+   "sua_vong": "3 (16/12 tự kiểm): đổi dãy số (trùng chẩn đoán Z2-01) thành 5; −14; 8; 0; −37; −9; 21, giữ lưới 2×2 phương án; quan_he doi-so.",
+   "kiem_tra": "/tmp/D3/check.py (V3_TN3): giảm dần = [21, 8, 5, 0, −9, −14, −37]; xếp âm theo phần số = [21, 8, 5, 0, −37, −14, −9]; tăng dần = [−37, …, 21]; đảo của C = [−9, −14, −37, 0, 5, 8, 21]. Bốn phương án khác nhau."
   },
   {
    "id": "D3-TLN5",
@@ -707,59 +708,16 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên ba biểu thức. Mỗi ý gốc 0,5 tách thành một ý cách làm/bước trung gian (0,25) và một ý đáp số cuối (0,25).",
+   "da_doi": "Giữ nguyên ba biểu thức. Ý b, c tách một ý cách làm/bước trung gian (0,25) và một ý đáp số cuối (0,25); ý a là một ý đáp số 0,5 (vòng 3).",
    "ban_giay": "Mỗi ý 0,5 điểm; em viết các dòng biến đổi. Đáp án: a) −100; b) −300; c) 31. Biểu điểm chi tiết từng dòng của Bài 1 không có trong de.json (PDF không mở lại được).",
-   "tren_may": "Không dùng máy tính cầm tay nên đáp số cuối đo được việc tính (K1). Thêm một ý đo cách làm cho mỗi ý: a) K3 cho sẵn cách nhóm, gõ giá trị hai nhóm (như B1-01, B1-03 đã duyệt); b) K3 viết dưới dạng 12.A, tìm A (nhận ra 13.12 = 12.13 để đặt thừa số chung, như B1-03 ý b); c) K2 giá trị ngoặc nhọn {…} trước, rồi đáp số (tách lỗi trong ngoặc khỏi lỗi 2025⁰ và thứ tự chia/cộng ở ngoài).",
+   "tren_may": "Không dùng máy tính cầm tay nên đáp số cuối đo được việc tính (K1). Thêm một ý đo cách làm cho mỗi ý: a) K1 đáp số (vòng 3: bỏ ý cho sẵn cách nhóm vì ý đáp số sau đó không đo gì thêm; mỗi lỗi cộng số nguyên vẫn ra một đáp số riêng); b) K3 viết dưới dạng 12.A, tìm A (nhận ra 13.12 = 12.13 để đặt thừa số chung, như B1-03 ý b); c) K2 giá trị ngoặc nhọn {…} trước, rồi đáp số (tách lỗi trong ngoặc khỏi lỗi 2025⁰ và thứ tự chia/cộng ở ngoài).",
    "de_bai": "Thực hiện phép tính:\na) (−141) + (−62) + (−38) + 141\nb) 12.87 + 13.12 + (−1500)\nc) {62.5 − [13 + (10 − 7)³]} : 9 + 2025⁰",
    "hinh": null,
    "y": [
     {
-     "nhan": "a1",
+     "nhan": "a",
      "y_goc": "a",
-     "diem": 0.25,
-     "kieu": "two",
-     "hoi": "Ở biểu thức a), nhóm [(−141) + 141] và [(−62) + (−38)]. Gõ giá trị của hai nhóm, theo thứ tự đó.",
-     "nhan_o": [
-      "(−141) + 141",
-      "(−62) + (−38)"
-     ],
-     "dap_an": "0; −100",
-     "chap_nhan": [
-      "0; -100",
-      "0;-100",
-      "0;−100",
-      "0, −100",
-      "0, -100",
-      "0,-100"
-     ],
-     "dap_an_sai": [
-      {
-       "dap_an": "0; 100",
-       "ma": "CUNG_AM_RA_DUONG",
-       "lo_hong": "Cộng hai số âm ra số dương: (−62) + (−38) = 100."
-      },
-      {
-       "dap_an": "0; −24",
-       "ma": "CUNG_DAU_TRU_PHAN_SO",
-       "lo_hong": "Cộng hai số cùng dấu mà lấy hiệu phần số: 62 − 38 = 24 (quy tắc khác dấu dùng nhầm cho cùng dấu)."
-      },
-      {
-       "dap_an": "−282; −100",
-       "ma": "SO_DOI_CONG_PHAN_SO",
-       "lo_hong": "Cộng hai số đối (−141) + 141 mà cộng phần số rồi lấy dấu −: chưa biết tổng hai số đối bằng 0."
-      }
-     ],
-     "loi_giai": [
-      "(−141) + 141 = 0 (hai số đối).",
-      "(−62) + (−38) = −(62 + 38) = −100 (hai số âm: cộng phần số, đặt dấu −)."
-     ],
-     "manh": "Z3",
-     "dang": "tinh-hop-li-so-nguyen"
-    },
-    {
-     "nhan": "a2",
-     "y_goc": "a",
-     "diem": 0.25,
+     "diem": 0.5,
      "kieu": "ans",
      "hoi": "Giá trị của biểu thức a) là:",
      "dap_an": "−100",
@@ -770,21 +728,22 @@
       {
        "dap_an": "100",
        "ma": "CUNG_AM_RA_DUONG",
-       "lo_hong": "Hệ quả của (−62) + (−38) = 100 (máy chỉ gắn lỗi ở a1)."
+       "lo_hong": "Cộng hai số âm ra số dương: (−62) + (−38) = 100."
       },
       {
        "dap_an": "−24",
        "ma": "CUNG_DAU_TRU_PHAN_SO",
-       "lo_hong": "Hệ quả của (−62) + (−38) = −24."
+       "lo_hong": "Cộng hai số cùng dấu mà lấy hiệu phần số: (−62) + (−38) = −24."
       },
       {
        "dap_an": "−382",
        "ma": "SO_DOI_CONG_PHAN_SO",
-       "lo_hong": "Hệ quả của (−141) + 141 = −282."
+       "lo_hong": "Cộng hai số đối (−141) + 141 mà cộng phần số rồi lấy dấu −: −282 (chưa biết tổng hai số đối bằng 0)."
       }
      ],
      "loi_giai": [
-      "0 + (−100) = −100."
+      "[(−141) + 141] + [(−62) + (−38)]",
+      "= 0 + (−100) = −100."
      ],
      "manh": "Z3",
      "dang": "tinh-hop-li-so-nguyen"
@@ -905,12 +864,13 @@
     }
    ],
    "kieu_hong": [
-    "H2: a1 cho sẵn cách nhóm (như mẫu B1-01 đã duyệt), nên a2 gần như cộng 0 với một số; ý a2 giữ lại vì đề giấy chấm kết quả. Nếu chị thấy thừa, gộp a thành một ý two 0,5.",
-    "H3: lỗi ở a2, b2 do a1, b1 kéo theo được ghi là hệ quả; máy chỉ gắn lỗ hổng ở ý gốc của lỗi.",
+    "Vòng 3: gộp a1 + a2 thành một ý 0,5 (a2 chỉ cộng hai số vừa gõ ở a1). Ý a không đo cách nhóm (đề gốc \"Thực hiện phép tính\", không bắt tính hợp lí).",
+    "H3: lỗi ở b2 do b1 kéo theo được ghi là hệ quả; máy chỉ gắn lỗ hổng ở b1.",
     "H3: c1 có lỗi N3 (3³) và Z5 (bỏ ngoặc); c2 có lỗi N3 (2025⁰) và N4 (thứ tự). Mảnh của ý ghi N4 (dạng bài thứ tự thực hiện), mã lỗi chỉ sang mảnh thật.",
     "b1: đề cho sẵn thừa số chung 12 (như B1-03 \"dạng 68.A\"); đo việc nhận ra 13.12 = 12.13, không đo việc tự tìm thừa số chung."
    ],
-   "phut": 5,
+   "phut": 4,
+   "sua_vong": "3 (16/12 tự kiểm): gộp a1 (giá trị hai nhóm cho sẵn) và a2 (đáp số) thành một ý a 0,5, đáp án sai 100 / −24 / −382.",
    "kiem_tra": "/tmp/D3/check.py: a) (−141) + 141 = 0, (−62) + (−38) = −100, tổng −100; b) 12.87 + 13.12 = 12.100 = 1200, 1200 − 1500 = −300, 12.99 − 1500 = −312; c) 13 + 3³ = 40, 310 − 40 = 270, 310 − 22 = 288, 310 − 13 + 27 = 324, 270 : 9 + 1 = 31, 270 : 9 + 0 = 30, 30 + 2025 = 2055, 270 : 10 = 27. Mọi đáp án sai khác đáp án đúng và khác nhau."
   },
   {
@@ -928,10 +888,10 @@
    },
    "quan_he": "doi-so",
    "duyet": "founder 16/12",
-   "da_doi": "Giữ nguyên 1a, 2b. ĐỔI SỐ ba câu: 1b) 3 + 9(x − 4) = 12 → = 48 và 2a) 80 : 2ˣ − 70 = −30 → = −60 vì tính sai vẫn ra đúng đáp số (bài học 4; với số gốc, lỗi cộng 3 + 9 trước ra x = 5 đúng, lỗi coi 2ˣ là 2.x ra x = 1 đúng); 2c) x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700 → x ⋮ 8, x ⋮ 12, x ⋮ 18 và 200 < x < 250 (vòng 2: số liệu gốc trùng y hệt D4-TL3 và chẩn đoán B3-01/C6-02; bộ mới vẫn sạch: BCNN 72, ƯCLN 2, tích 1728, số mũ nhỏ 6, bội 144/216/288 khác nhau, đúng một bội trong khoảng). 1b, 2c tách hai bước 0,25; 1a, 2a, 2b là một ý 0,5.",
+   "da_doi": "Giữ nguyên 1a. ĐỔI SỐ bốn câu: 2b) (x + 1)² = 1³ + 2³ + 3³ → (x + 2)² = 1³ + 2³ + 3³ + 4³ (vòng 3: trùng y hệt chẩn đoán B2-03 a; giữ cấu trúc bình phương = tổng lập phương, đáp số 5 → 8; mỗi lỗi một đáp số: 48, 98, 12, không có x); 1b) 3 + 9(x − 4) = 12 → = 48 và 2a) 80 : 2ˣ − 70 = −30 → = −60 vì tính sai vẫn ra đúng đáp số (bài học 4; với số gốc, lỗi cộng 3 + 9 trước ra x = 5 đúng, lỗi coi 2ˣ là 2.x ra x = 1 đúng); 2c) x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700 → x ⋮ 8, x ⋮ 12, x ⋮ 18 và 200 < x < 250 (vòng 2: số liệu gốc trùng y hệt D4-TL3 và chẩn đoán B3-01/C6-02; bộ mới vẫn sạch: BCNN 72, ƯCLN 2, tích 1728, số mũ nhỏ 6, bội 144/216/288 khác nhau, đúng một bội trong khoảng). 1b, 2c tách hai bước 0,25; 1a, 2a, 2b là một ý 0,5.",
    "ban_giay": "Mỗi ý 0,5 điểm, chấm từng dòng biến đổi và kết luận. Biểu điểm 2.2c: \"x ⋮ 12, x ⋮ 18, x ⋮ 30 ⇒ x ∈ BC(12,18,30) = {0;180;360;540;720;...} Mà 500 < x < 700 ⇒ x = 540. — 0,5\". Đáp án gốc: 1a) 21; 1b) 5; 2a) 1; 2b) 5; 2c) 540.",
    "tren_may": "K2 tách bước chỉ ở chỗ bước giữa đo một lỗ hổng riêng: 1b) giá trị x − 4 (bắt lỗi cộng 3 + 9 trước, trừ thay chia) rồi x; 2c) số cần tính BCNN hay ƯCLN rồi x. 1a, 2a, 2b gộp thành một ý gõ x (bước tính vế phải hiển nhiên; mỗi lỗi vẫn ra một đáp số riêng hoặc nút \"Không có giá trị nào\"). Em gõ x trong một ô chung (A10), có nút \"Không có giá trị nào\" ở mọi ô. Không dùng máy tính cầm tay.",
-   "de_bai": "1. Tìm số nguyên x, biết:\na) x − 16 = 10 + (−5)\nb) 3 + 9(x − 4) = 48\n2. Tìm số tự nhiên x, biết:\na) 80 : 2ˣ − 70 = −60\nb) (x + 1)² = 1³ + 2³ + 3³\nc) x ⋮ 8, x ⋮ 12, x ⋮ 18 và 200 < x < 250",
+   "de_bai": "1. Tìm số nguyên x, biết:\na) x − 16 = 10 + (−5)\nb) 3 + 9(x − 4) = 48\n2. Tìm số tự nhiên x, biết:\na) 80 : 2ˣ − 70 = −60\nb) (x + 2)² = 1³ + 2³ + 3³ + 4³\nc) x ⋮ 8, x ⋮ 12, x ⋮ 18 và 200 < x < 250",
    "hinh": null,
    "y": [
     {
@@ -1072,36 +1032,36 @@
      "diem": 0.5,
      "kieu": "ans",
      "hoi": "Câu 2b). Tìm x.",
-     "dap_an": "5",
+     "dap_an": "8",
      "chap_nhan": [
-      "x = 5",
-      "x=5"
+      "x = 8",
+      "x=8"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "17",
+       "dap_an": "48",
        "ma": "BINH_PHUONG_NHAN_2",
-       "lo_hong": "Coi (x + 1)² = 2(x + 1): x + 1 = 18."
+       "lo_hong": "Coi (x + 2)² = 2(x + 2): x + 2 = 50."
       },
       {
-       "dap_an": "35",
+       "dap_an": "98",
        "ma": "QUEN_KHAI_LUY_THUA",
-       "lo_hong": "Bỏ quên số mũ 2: x + 1 = 36."
+       "lo_hong": "Bỏ quên số mũ 2: x + 2 = 100."
       },
       {
-       "dap_an": "7",
+       "dap_an": "12",
        "ma": "TIM_SO_HANG_BANG_CONG",
-       "lo_hong": "x + 1 = 6 ⇒ x = 6 + 1 (tìm số hạng bằng phép cộng)."
+       "lo_hong": "x + 2 = 10 ⇒ x = 10 + 2 (tìm số hạng bằng phép cộng)."
       },
       {
        "dap_an": "NONE",
        "ma": "TINH_SAI_TONG_LAP_PHUONG",
-       "lo_hong": "Tính sai vế phải (1³ + 2³ + 3³ = 3 + 6 + 9 = 18 hoặc = (1 + 2 + 3)³ = 216; lỗi N3), không số chính phương nào bằng nên cho rằng không có x."
+       "lo_hong": "Tính sai vế phải (1³ + 2³ + 3³ + 4³ = 3 + 6 + 9 + 12 = 30 hoặc = (1 + 2 + 3 + 4)³ = 1000; lỗi N3), không có bình phương nào bằng nên cho rằng không có x."
       }
      ],
      "loi_giai": [
-      "1³ + 2³ + 3³ = 1 + 8 + 27 = 36 = 6².",
-      "x là số tự nhiên nên x + 1 = 6, x = 5."
+      "1³ + 2³ + 3³ + 4³ = 1 + 8 + 27 + 64 = 100 = 10².",
+      "x là số tự nhiên nên x + 2 = 10, x = 8."
      ],
      "manh": "N5",
      "dang": "tim-x-luy-thua"
@@ -1181,11 +1141,11 @@
     "H2: câu hỏi bước 1b1 (\"Tìm giá trị của x − 4\") không nói làm phép gì. Ý 2c1 nêu cả BCNN và ƯCLN (như B3-01 đã duyệt) nên không lộ.",
     "H3: 2a, 2b gộp nên các lỗi tính vế phải chỉ hiện thành nút \"Không có giá trị nào\" (không tách được với lỗi tìm số chia ở 2a); 1a gộp nhưng lỗi vế phải ra 31 / 1, khác lỗi tìm số bị trừ 11 / −11.",
     "A10: mọi ô x là một ô chung, có nút \"Không có giá trị nào\"; 2c2 đáp án một số nhưng em được gõ nhiều số.",
-    "H6: 2b cùng câu với chẩn đoán B2-03a (giữ nguyên câu đề gốc); 2c đã đổi số (vòng 2) để không trùng D4-TL3, B3-01, C6-02."
+    "H6: 2b đã đổi số (vòng 3) để không trùng B2-03 a; 2c đã đổi số (vòng 2) để không trùng D4-TL3, B3-01, C6-02."
    ],
    "phut": 7,
-   "sua_vong": "2 (16/12): sau giải mù — 2c đổi số liệu (12, 18, 30; 500–700; 540 → 8, 12, 18; 200–250; 216) vì trùng D4-TL3 và chẩn đoán; gộp bước hiển nhiên 1a, 2a, 2b (10 ý → 7 ý), điểm mỗi ý gốc giữ 0,5.",
-   "kiem_tra": "/tmp/D3/check.py duyệt x: 1a) 10 + (−5) = 5 ⇒ [21]; vế phải 15 ⇒ 31, −15 ⇒ 1; 16 − 5 = 11; 5 − 16 = −11. 1b) gốc (= 12) ⇒ [5] và lỗi (3 + 9)(x − 4) = 12 cũng ⇒ [5] (lý do đổi số); bản đổi (= 48) ⇒ [9], x − 4 = 5, lỗi cộng trước 48 : 12 = 4 ⇒ x = 8, 48 − 3 − 9 = 36 ⇒ 40, 5 − 4 = 1. 2a) gốc ⇒ [1] và lỗi 2.x = 2 cũng ⇒ 1 (lý do đổi số); bản đổi (= −60) ⇒ [3]; 2x = 8 ⇒ 4; 2ˣ = 800, −130, −10, 130 không có x. 2b) 36 ⇒ [5]; 2(x + 1) = 36 ⇒ 17; x + 1 = 36 ⇒ 35; 6 + 1 = 7; (x + 1)² = 18 hoặc 216 không có x. 2c (vòng 2) BCNN(8, 12, 18) = 72, ƯCLN = 2, tích 1728, 2.3 = 6; bội trong (200; 250) = [216]; 144, 288 ngoài khoảng."
+   "sua_vong": "2 (16/12): sau giải mù — 2c đổi số liệu (12, 18, 30; 500–700; 540 → 8, 12, 18; 200–250; 216) vì trùng D4-TL3 và chẩn đoán; gộp bước hiển nhiên 1a, 2a, 2b (10 ý → 7 ý), điểm mỗi ý gốc giữ 0,5. | 3 (16/12 tự kiểm): 2b đổi số (trùng chẩn đoán B2-03 a): (x + 1)² = 1³ + 2³ + 3³ → (x + 2)² = 1³ + 2³ + 3³ + 4³, đáp số 8.",
+   "kiem_tra": "/tmp/D3/check.py duyệt x: 1a) 10 + (−5) = 5 ⇒ [21]; vế phải 15 ⇒ 31, −15 ⇒ 1; 16 − 5 = 11; 5 − 16 = −11. 1b) gốc (= 12) ⇒ [5] và lỗi (3 + 9)(x − 4) = 12 cũng ⇒ [5] (lý do đổi số); bản đổi (= 48) ⇒ [9], x − 4 = 5, lỗi cộng trước 48 : 12 = 4 ⇒ x = 8, 48 − 3 − 9 = 36 ⇒ 40, 5 − 4 = 1. 2a) gốc ⇒ [1] và lỗi 2.x = 2 cũng ⇒ 1 (lý do đổi số); bản đổi (= −60) ⇒ [3]; 2x = 8 ⇒ 4; 2ˣ = 800, −130, −10, 130 không có x. 2b) (vòng 3, V3_2b) 1 + 8 + 27 + 64 = 100 ⇒ [8]; 2(x + 2) = 100 ⇒ 48; x + 2 = 100 ⇒ 98; 10 + 2 = 12; (x + 2)² = 30 hoặc 1000 không có x. 2c (vòng 2) BCNN(8, 12, 18) = 72, ƯCLN = 2, tích 1728, 2.3 = 6; bội trong (200; 250) = [216]; 144, 288 ngoài khoảng."
   },
   {
    "id": "D3-TL3",
@@ -1200,11 +1160,11 @@
     "nguyen_van": "Bài 3. (1,5 điểm). Nhân dịp kỉ niệm ngày thành lập trường, đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề. Tách theo các dòng biểu điểm: lập luận (a), phân tích + ƯCLN (b), câu hỏi phụ (c), gọi ẩn + kết luận (d, tìm lỗi trình bày).",
-   "ban_giay": "1,5 điểm, biểu điểm Ngô Sĩ Liên: Gọi số nhóm hát múa có thể chia là x — 0,25; 24 ⋮ x, 36 ⋮ x, 30 ⋮ x, x lớn nhất ⇒ x ∈ ƯCLN(24; 36; 30) — 0,25; 24 = 2³.3, 36 = 2².3², 30 = 2.3.5 — 0,25; nên x = 2.3 = 6 — 0,25; Vậy có thể chia nhiều nhất thành 6 nhóm hát múa — 0,25; Khi đó mỗi nhóm có số học sinh khối 6 là 24 : 6 = 4 (học sinh) — 0,25.",
-   "tren_may": "a) K4 chọn điều kiện của x, đúng dòng lập luận của biểu điểm (24 ⋮ x, 36 ⋮ x, 30 ⋮ x, x lớn nhất) ↔ 0,25; bốn phương án lưới 2×2 (chiều chia hết × lớn nhất/nhỏ nhất), cùng độ dài, không chú thích. b) K1 số nhóm nhiều nhất ↔ dòng phân tích + x = 6, 0,5. c) K1 số học sinh khối 6 mỗi nhóm ↔ dòng 24 : 6 = 4, 0,25. d) K6 tìm lỗi trình bày: lời giải của một bạn theo đúng các dòng biểu điểm nhưng KHÔNG có dòng gọi ẩn (chữ x dùng luôn) ↔ dòng gọi ẩn 0,25 + kết luận 0,25 (em đọc lại toàn bộ lời giải, trong đó có dòng kết luận đúng mẫu).",
-   "de_bai": "Nhân dịp kỉ niệm ngày thành lập trường, đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
+   "quan_he": "doi-so",
+   "da_doi": "Vòng 3 (tự kiểm): ĐỔI SỐ 24, 36, 30 → 30, 45, 60 học sinh (khối 6, 7, 8) vì đề gốc trùng câu Phần 3 chẩn đoán TB4-01 (QUYET-DINH 3f: trùng thì đổi số ở đề luyện). Giữ nguyên lời văn và câu hỏi. Bộ số mới: ƯCLN 15, BCNN 180, lấy số mũ lớn nhất của thừa số chung 3².5 = 45, bỏ thừa số 3 còn 5, mỗi nhóm 2 học sinh khối 6, tổng mỗi nhóm 9: mọi lỗi một đáp số riêng. Tách theo các dòng biểu điểm: lập luận (a), phân tích + ƯCLN (b), câu hỏi phụ (c), gọi ẩn + kết luận (d, tìm lỗi trình bày).",
+   "ban_giay": "1,5 điểm, biểu điểm Ngô Sĩ Liên (số gốc 24, 36, 30): Gọi số nhóm hát múa có thể chia là x — 0,25; 24 ⋮ x, 36 ⋮ x, 30 ⋮ x, x lớn nhất ⇒ x ∈ ƯCLN(24; 36; 30) — 0,25; 24 = 2³.3, 36 = 2².3², 30 = 2.3.5 — 0,25; nên x = 2.3 = 6 — 0,25; Vậy có thể chia nhiều nhất thành 6 nhóm hát múa — 0,25; Khi đó mỗi nhóm có số học sinh khối 6 là 24 : 6 = 4 (học sinh) — 0,25.",
+   "tren_may": "a) K4 chọn điều kiện của số nhóm, đúng dòng lập luận của biểu điểm ↔ 0,25. Bốn phương án đều có \"và x lớn nhất\" (chữ \"nhiều nhất\" của đề không loại được phương án nào), khác nhau ở lưới 2×2: chiều chia hết (ước/bội) × xét từng khối/gộp tổng. Lời hỏi không viết sẵn câu gọi ẩn (vì ý d đo đúng dòng gọi ẩn). b) K1 số nhóm nhiều nhất ↔ dòng phân tích + x = 15, 0,5. c) K1 số học sinh khối 6 mỗi nhóm ↔ 0,25. d) K6 tìm lỗi trình bày: lời giải của một bạn theo đúng các dòng biểu điểm nhưng KHÔNG có dòng gọi ẩn ↔ dòng gọi ẩn 0,25 + kết luận 0,25.",
+   "de_bai": "Nhân dịp kỉ niệm ngày thành lập trường, đội văn nghệ của trường gồm 30 học sinh khối 6, 45 học sinh khối 7, 60 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
    "hinh": null,
    "y": [
     {
@@ -1213,69 +1173,69 @@
      "diem": 0.25,
      "kieu": "choice",
      "chon_mot_lan": true,
-     "hoi": "Gọi x là số nhóm hát múa (x là số tự nhiên khác 0). Số nhóm nhiều nhất là số x thỏa mãn điều kiện nào?",
+     "hoi": "Số nhóm hát múa nhiều nhất x thỏa mãn điều kiện nào?",
      "phuong_an": [
-      "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x lớn nhất",
-      "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x nhỏ nhất",
-      "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x nhỏ nhất",
-      "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất"
+      "(30 + 45 + 60) ⋮ x và x lớn nhất",
+      "x ⋮ 30, x ⋮ 45, x ⋮ 60 và x lớn nhất",
+      "x ⋮ (30 + 45 + 60) và x lớn nhất",
+      "30 ⋮ x, 45 ⋮ x, 60 ⋮ x và x lớn nhất"
      ],
-     "dap_an": "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất",
+     "dap_an": "30 ⋮ x, 45 ⋮ x, 60 ⋮ x và x lớn nhất",
      "dap_an_sai": [
       {
-       "dap_an": "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x lớn nhất",
+       "dap_an": "x ⋮ 30, x ⋮ 45, x ⋮ 60 và x lớn nhất",
        "ma": "BC_THAY_UC",
-       "lo_hong": "Nhầm chiều chia hết: viết x chia hết cho 24, 36, 30 (bội chung) trong khi số học sinh mỗi khối phải chia hết cho số nhóm."
+       "lo_hong": "Nhầm chiều chia hết: x chia hết cho 30, 45, 60 (bội chung), trong khi số học sinh mỗi khối phải chia hết cho số nhóm."
       },
       {
-       "dap_an": "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x nhỏ nhất",
-       "ma": "UC_NHO_NHAT",
-       "lo_hong": "Nhận đúng là ước chung nhưng lấy nhỏ nhất, trái với \"nhiều nhất\" (ước chung nhỏ nhất luôn là 1)."
+       "dap_an": "(30 + 45 + 60) ⋮ x và x lớn nhất",
+       "ma": "GOP_TONG",
+       "lo_hong": "Gộp cả đội rồi chia (tổng chia hết cho x): bỏ điều kiện mỗi khối trong mỗi nhóm như nhau."
       },
       {
-       "dap_an": "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x nhỏ nhất",
-       "ma": "BCNN_THAY_UCLN",
-       "lo_hong": "Nhầm bài chia nhiều nhất (ƯCLN) thành bài BCNN (bội chung nhỏ nhất)."
+       "dap_an": "x ⋮ (30 + 45 + 60) và x lớn nhất",
+       "ma": "GOP_TONG_BC",
+       "lo_hong": "Gộp cả đội và nhầm chiều chia hết (ô thứ tư của lưới 2×2, cùng lúc hai lỗi trên)."
       }
      ],
      "loi_giai": [
-      "Học sinh mỗi khối chia đều vào x nhóm ⇒ 24 ⋮ x, 36 ⋮ x, 30 ⋮ x (x là ước chung).",
-      "Số nhóm nhiều nhất ⇒ x lớn nhất, tức x = ƯCLN(24, 36, 30)."
+      "Học sinh mỗi khối chia đều vào x nhóm ⇒ 30 ⋮ x, 45 ⋮ x, 60 ⋮ x.",
+      "Số nhóm nhiều nhất ⇒ x lớn nhất, tức x = ƯCLN(30, 45, 60)."
      ],
      "manh": "C7",
      "dang": "ucln-chia-qua"
     },
     {
      "nhan": "b",
-     "y_goc": "phân tích, x = 6, trả lời",
+     "y_goc": "phân tích, x = 15, trả lời",
      "diem": 0.5,
      "kieu": "ans",
      "hoi": "Ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa?",
      "don_vi": "nhóm",
-     "dap_an": "6",
+     "dap_an": "15",
      "chap_nhan": [
-      "6 nhóm"
+      "15 nhóm"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "360",
+       "dap_an": "180",
        "ma": "TINH_BCNN",
-       "lo_hong": "Tính BCNN(24, 36, 30) = 360 thay vì ƯCLN."
+       "lo_hong": "Tính BCNN(30, 45, 60) = 180 thay vì ƯCLN."
       },
       {
-       "dap_an": "72",
+       "dap_an": "45",
        "ma": "UCLN_MU_LON",
-       "lo_hong": "Lấy thừa số chung với số mũ lớn nhất: 2³.3² = 72."
+       "lo_hong": "Lấy thừa số chung với số mũ lớn nhất: 3².5 = 45."
       },
       {
-       "dap_an": "3",
+       "dap_an": "5",
        "ma": "UC_KHONG_LON_NHAT",
-       "lo_hong": "Lấy một ước chung chưa lớn nhất (chỉ lấy thừa số 3, bỏ thừa số chung 2)."
+       "lo_hong": "Lấy một ước chung chưa lớn nhất (bỏ thừa số chung 3, chỉ lấy 5)."
       }
      ],
      "loi_giai": [
-      "24 = 2³.3; 36 = 2².3²; 30 = 2.3.5.",
-      "ƯCLN(24, 36, 30) = 2.3 = 6. Chia nhiều nhất 6 nhóm."
+      "30 = 2.3.5; 45 = 3².5; 60 = 2².3.5.",
+      "ƯCLN(30, 45, 60) = 3.5 = 15. Chia nhiều nhất 15 nhóm."
      ],
      "manh": "C5",
      "dang": "ucln-chia-qua"
@@ -1287,24 +1247,24 @@
      "kieu": "ans",
      "hoi": "Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
      "don_vi": "học sinh",
-     "dap_an": "4",
+     "dap_an": "2",
      "chap_nhan": [
-      "4 học sinh"
+      "2 học sinh"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "15",
+       "dap_an": "9",
        "ma": "TONG_MOI_NHOM",
-       "lo_hong": "Tính tổng số học sinh mỗi nhóm (24 + 36 + 30) : 6 = 15, không trả lời đúng đối tượng \"học sinh khối 6\"."
+       "lo_hong": "Tính tổng số học sinh mỗi nhóm (30 + 45 + 60) : 15 = 9, không trả lời đúng đối tượng \"học sinh khối 6\"."
       },
       {
-       "dap_an": "8",
+       "dap_an": "6",
        "ma": "UC_KHONG_LON_NHAT",
-       "lo_hong": "Hệ quả của số nhóm = 3 ở ý b: 24 : 3."
+       "lo_hong": "Hệ quả của số nhóm = 5 ở ý b: 30 : 5."
       }
      ],
      "loi_giai": [
-      "24 : 6 = 4 (học sinh)."
+      "30 : 15 = 2 (học sinh)."
      ],
      "manh": "C7",
      "dang": "ucln-chia-qua"
@@ -1316,11 +1276,11 @@
      "kieu": "tb",
      "hoi": "Dưới đây là lời giải của một bạn. Lời giải này đủ điểm hay bị trừ điểm? Nếu bị trừ, bấm vào dòng có lỗi (hoặc chỗ thiếu dòng) và chọn loại lỗi.",
      "dong": [
-      "Theo đề bài ta có 24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất ⇒ x = ƯCLN(24, 36, 30).",
-      "Ta có 24 = 2³.3; 36 = 2².3²; 30 = 2.3.5.",
-      "Nên x = 2.3 = 6.",
-      "Vậy có thể chia nhiều nhất thành 6 nhóm hát múa.",
-      "Khi đó, mỗi nhóm có số học sinh khối 6 là: 24 : 6 = 4 (học sinh)."
+      "Theo đề bài ta có 30 ⋮ x, 45 ⋮ x, 60 ⋮ x và x lớn nhất ⇒ x = ƯCLN(30, 45, 60).",
+      "Ta có 30 = 2.3.5; 45 = 3².5; 60 = 2².3.5.",
+      "Nên x = 3.5 = 15.",
+      "Vậy có thể chia nhiều nhất thành 15 nhóm hát múa.",
+      "Khi đó, mỗi nhóm có số học sinh khối 6 là: 30 : 15 = 2 (học sinh)."
      ],
      "dong_loi": 0,
      "thieu_dong": true,
@@ -1329,9 +1289,17 @@
       "L0"
      ],
      "loai": 1,
-     "dap_an": "Bị trừ: thiếu dòng trước dòng 1 (khe G0, hoặc bấm dòng 1 nơi x xuất hiện lần đầu); loại 1.",
+     "dap_an": {
+      "dong_loi": 0,
+      "thieu_dong": true,
+      "loai": 1,
+      "loc": [
+       "G0",
+       "L0"
+      ]
+     },
      "sua": "Thêm dòng đầu: \"Gọi số nhóm hát múa có thể chia là x (nhóm, x ∈ N*).\"",
-     "vi_sao": "Chữ x dùng ngay ở dòng 1 mà chưa nói x là gì. Biểu điểm Ngô Sĩ Liên cho 0,25 riêng dòng \"Gọi số nhóm hát múa có thể chia là x\". Mọi dòng khác (lập luận, phân tích, x = 6, kết luận, câu hỏi phụ) đúng và đủ theo biểu điểm.",
+     "vi_sao": "Chữ x dùng ngay ở dòng 1 mà chưa nói x là gì. Biểu điểm Ngô Sĩ Liên cho 0,25 riêng dòng \"Gọi số nhóm hát múa có thể chia là x\". Mọi dòng khác (lập luận, phân tích, x = 15, kết luận, câu hỏi phụ) đúng và đủ theo biểu điểm.",
      "bieu_diem": "Ngô Sĩ Liên HK1 2025-2026, Bài 3: \"Gọi số nhóm hát múa có thể chia là x — 0,25\".",
      "dap_an_sai": [
       {
@@ -1359,14 +1327,14 @@
     }
    ],
    "kieu_hong": [
-    "H2: ý d hiện sau khi đã nộp a–c (lời giải của bạn có đáp số 6 và 4).",
-    "H2 (vòng 2): ý a có bộ phương án riêng (viết bằng kí hiệu ⋮ như dòng biểu điểm), bốn phương án cùng độ dài, lưới 2×2; không còn chung bộ với D1, D4 và không có phương án dài nhất/có chú thích.",
-    "H6: cùng đề với TB4-01 của bài chẩn đoán (lỗi kết luận); ở đây chọn lỗi khác (thiếu gọi ẩn) để không lặp.",
-    "Điểm: ý d (0,5) gánh hai dòng biểu điểm gọi ẩn + kết luận nhưng lời giải chỉ có một lỗi (luật mỗi lời giải đúng một lỗi); dòng kết luận chỉ được đọc, không đo riêng. Biểu điểm gốc không ghi \"x ∈ N*\" ở dòng gọi ẩn nên KHÔNG dùng lỗi \"thiếu điều kiện\" (sẽ chấm oan theo chính biểu điểm này)."
+    "H2: ý d hiện sau khi đã nộp a–c (lời giải của bạn có đáp số 15 và 2).",
+    "H2 (vòng 3): ý a cả bốn phương án đều có \"và x lớn nhất\", chữ \"nhiều nhất\" của đề không chỉ ra phương án nào; lưới 2×2 (ước/bội × từng khối/gộp tổng), đoán theo hình thức 25%. Lời hỏi không viết sẵn câu gọi ẩn.",
+    "H6 (vòng 3): đã đổi số, không còn trùng TB4-01 (cùng đề gốc ở bài chẩn đoán).",
+    "Điểm: ý d (0,5) gánh hai dòng biểu điểm gọi ẩn + kết luận nhưng lời giải chỉ có một lỗi (luật mỗi lời giải đúng một lỗi); dòng kết luận chỉ được đọc, không đo riêng. Biểu điểm gốc không ghi \"x ∈ N*\" ở dòng gọi ẩn nên KHÔNG dùng lỗi \"thiếu điều kiện\"."
    ],
    "phut": 5,
-   "sua_vong": "2 (16/12): sau giải mù — ý a viết bộ phương án riêng (4 điều kiện của x bằng kí hiệu ⋮, lưới chiều chia hết × lớn nhất/nhỏ nhất, cùng độ dài, không chú thích trong ngoặc) thay cho bộ BCNN/bội chung/ƯCLN/ước chung dùng chung với D1, D4.",
-   "kiem_tra": "/tmp/D3/check.py: ƯCLN(24, 36, 30) = 6; BCNN = 360; 2³.3² = 72; 24 : 6 = 4; (24 + 36 + 30) : 6 = 15; 24 : 3 = 8. Lời giải ở ý d: các phép tính trong dòng 2, 3, 5 đúng."
+   "sua_vong": "2 (16/12): sau giải mù — ý a có bộ phương án riêng thay bộ BCNN/bội chung/ƯCLN/ước chung dùng chung với D1, D4. | 3 (16/12 tự kiểm): đổi số 24, 36, 30 → 30, 45, 60 (trùng chẩn đoán TB4-01; quan_he doi-so); ý a đổi lưới thành ước/bội × từng khối/gộp tổng, mọi phương án đều có \"x lớn nhất\", lời hỏi bỏ câu gọi ẩn; ý d dap_an ghi dạng object như D1/D2/D4.",
+   "kiem_tra": "/tmp/D3/check.py (V3_3): ƯCLN(30, 45, 60) = 15; BCNN = 180; 3².5 = 45; 30 : 15 = 2; (30 + 45 + 60) : 15 = 9; 30 : 5 = 6. Lời giải ở ý d: 30 = 2.3.5, 45 = 3².5, 60 = 2².3.5, 3.5 = 15, 30 : 15 = 2 đều đúng."
   },
   {
    "id": "D3-TL4",
@@ -1387,15 +1355,15 @@
    "tren_may": "K1 cho a; K2 cho b (đường chéo nằm ngang của một khu suy ra từ hình: 18 : 3, rồi diện tích) và c (diện tích ba khu, rồi tiền). Mỗi ý một kết quả, đơn vị hiện sẵn cạnh ô (đơn vị đo ở phần tìm lỗi trình bày của bài chẩn đoán). Hình chỉ ghi 18 m, 4 m và chữ \"cỏ\"; không ghi độ dài đường chéo 6 m.",
    "de_bai": "Sân vườn nhà bạn Dũng có dạng hình chữ nhật với chiều rộng 4 m, chiều dài 18 m (hình minh họa). Trong sân vườn, bố Dũng thiết kế ba khu trồng cỏ dạng hình thoi có kích thước như nhau. Biết chi phí trồng mỗi mét vuông cỏ là 120 000 đồng.",
    "hinh": {
-    "mo_ta": "Hình chữ nhật 18 m × 4 m nằm ngang. Bên trong có ba hình thoi giống nhau xếp liền nhau theo chiều dài: mỗi hình thoi có đỉnh trái, phải nằm trên đường giữa (cao 2 m), đỉnh trên chạm cạnh trên, đỉnh dưới chạm cạnh dưới; hai hình thoi kề nhau chung một đỉnh. Chữ \"cỏ\" ở giữa mỗi hình thoi. Đề gốc tô chấm đỏ các hình thoi; khuôn hình chưa tô màu nên ghi chữ.",
+    "mo_ta": "Hình chữ nhật 18 m × 4 m nằm ngang. Bên trong có ba hình thoi giống nhau xếp liền nhau theo chiều dài: mỗi hình thoi có đỉnh trái, phải nằm trên đường giữa (cao 2 m), đỉnh trên chạm cạnh trên, đỉnh dưới chạm cạnh dưới; hai hình thoi kề nhau chung một đỉnh. Chữ \"cỏ\" ở giữa mỗi hình thoi. Đề gốc tô chấm đỏ các hình thoi; khuôn hình chưa tô màu nên ghi chữ. Vòng 3: chiều rộng vẽ phóng 2 lần (toạ độ 18 × 8) để hình đủ cao trên điện thoại (18 × 4 đúng tỉ lệ chỉ cao khoảng 70 px); hình minh hoạ, số đo đọc từ nhãn, không đo trên hình. Nhãn \"4 m\" gắn cạnh phải (renderer đã neo ra ngoài cạnh), chữ \"cỏ\" đặt đúng tâm mỗi hình thoi.",
     "diem": {
      "A": [
       0,
-      4
+      8
      ],
      "B": [
       18,
-      4
+      8
      ],
      "C": [
       18,
@@ -1407,15 +1375,15 @@
      ],
      "L0": [
       0,
-      2
+      4
      ],
      "T0": [
       3,
-      4
+      8
      ],
      "R0": [
       6,
-      2
+      4
      ],
      "U0": [
       3,
@@ -1423,19 +1391,19 @@
      ],
      "O0": [
       3,
-      2
+      4
      ],
      "L1": [
       6,
-      2
+      4
      ],
      "T1": [
       9,
-      4
+      8
      ],
      "R1": [
       12,
-      2
+      4
      ],
      "U1": [
       9,
@@ -1443,19 +1411,19 @@
      ],
      "O1": [
       9,
-      2
+      4
      ],
      "L2": [
       12,
-      2
+      4
      ],
      "T2": [
       15,
-      4
+      8
      ],
      "R2": [
       18,
-      2
+      4
      ],
      "U2": [
       15,
@@ -1463,7 +1431,7 @@
      ],
      "O2": [
       15,
-      2
+      4
      ]
     },
     "an_ten": [
@@ -1775,13 +1743,14 @@
     }
    ],
    "kieu_hong": [
-    "H1: hình phải cho thấy rõ ba hình thoi phủ kín chiều dài (đỉnh chung) để em suy ra 18 : 3; đã vẽ đỉnh chung tại (6; 2), (12; 2). Không đọc lại được hình gốc (PDF bị chặn) nên toạ độ theo mô tả trong de.json; cần chị đối chiếu hình gốc.",
+    "H1: hình phải cho thấy rõ ba hình thoi phủ kín chiều dài (đỉnh chung) để em suy ra 18 : 3; đã vẽ đỉnh chung tại (6; 4), (12; 4) (toạ độ đã phóng chiều cao 2 lần). Không đọc lại được hình gốc (PDF bị chặn) nên toạ độ theo mô tả trong de.json; cần chị đối chiếu hình gốc.",
     "H2: b1 nói \"đường chéo nằm ngang\" là gợi ý dùng hai đường chéo (công thức). Chấp nhận như B4-02 hỏi chiều cao hình thang trước; nếu chị muốn đo cả việc nhớ công thức thì bỏ b1, để b2 0,5.",
     "H3: c1 = 72 có hai nguồn (lấy cả sân; hệ quả quên chia 2 ở b2); máy phân biệt bằng kết quả b2.",
     "Ba khu hình thoi luôn chiếm đúng nửa sân (36 = 72 : 2); em làm 72 : 2 vẫn là cách đúng."
    ],
    "phut": 6,
-   "kiem_tra": "/tmp/D3/check.py: (18 + 4).2 = 44; 18.4 = 72; 18 : 3 = 6; 6.4 : 2 = 12; 6.4 = 24; (6 + 4).2 = 20; 12.3 = 36; 120000.36 = 4 320 000; 120000.12 = 1 440 000; 120000.72 = 8 640 000. Toạ độ hình: ba hình thoi đường chéo 6 × 4, đỉnh trên/dưới ở y = 4 / y = 0."
+   "sua_vong": "3 (16/12 tự kiểm): hình phóng chiều rộng 2 lần (18 × 8) cho đủ cao, nhãn 4 m vẫn gắn cạnh phải (renderer chung đã sửa nhãn cạnh neo ra ngoài, nhãn điểm đặt đúng tâm). Số liệu và đáp án không đổi.",
+   "kiem_tra": "/tmp/D3/check.py: (18 + 4).2 = 44; 18.4 = 72; 18 : 3 = 6; 6.4 : 2 = 12; 6.4 = 24; (6 + 4).2 = 20; 12.3 = 36; 120000.36 = 4 320 000; 120000.12 = 1 440 000; 120000.72 = 8 640 000. Toạ độ hình (phóng chiều cao 2 lần): ba hình thoi đường chéo ngang 6, đứng 8 (ứng 4 m), đỉnh trên/dưới chạm cạnh trên/dưới."
   },
   {
    "id": "D3-TL5",

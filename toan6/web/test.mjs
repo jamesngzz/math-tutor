@@ -38,7 +38,8 @@ test('ngân hàng lớp 6: đủ vị trí (22 mảnh, 4 bài, 7 loại lời gi
   const n = {};
   QS.forEach((it) => it.ys.forEach((y) => (n[y.kind] = (n[y.kind] || 0) + 1)));
   // vòng 4 (16/12): 102 = 106 − 4 ý ans của B4-06 (founder chuyển sang tự luyện, chi_tu_luyen)
-  assert.deepEqual(n, { ans: 102, choice: 19, multi: 16, pick: 7, two: 4, order: 2 });
+  // vòng 5 (16/12 tự kiểm): multi 16 → 15 vì Z5-04 (1 ý multi) chuyển sang tự luyện (chi_tu_luyen)
+  assert.deepEqual(n, { ans: 102, choice: 19, multi: 15, pick: 7, two: 4, order: 2 });
 });
 
 test('mọi ý: đáp án đúng và mọi cách gõ được chấp nhận đều chấm đúng', () => {

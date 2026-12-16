@@ -16,7 +16,8 @@
   "dau_de": "Không dùng máy tính cầm tay. Thời gian gợi ý 90 phút như đề gốc.",
   "nhap": "Như toan6/bank/chandoan/bai.json: em chỉ GÕ SỐ; ý cần chữ/biểu thức chữ là choice. ans: một số, hoặc nhiều số cách nhau bằng ; hoặc , (tập hợp: có/không có { }, thứ tự tuỳ ý); số âm chấp nhận −, - hoặc –; số lớn chấp nhận dấu cách/dấu chấm nghìn; gõ kèm đơn vị đúng cũng được (đơn vị ghi sẵn cạnh ô trong `don_vi`). NONE = nút \"Không có giá trị nào\", hiện ở MỌI ý tìm x (không chỉ ý có đáp án NONE, A10).",
   "tach_buoc": "Ý có nhãn \"Bước k\": hiện lần lượt; câu hỏi bước sau ghi sẵn dòng đúng của bước trước (như KC:N5 của bài chẩn đoán), nên em sai bước trước vẫn làm tiếp được và mỗi bước sai được ghi riêng.",
-  "thu_tu_tinh_hop_li": "Bài 1: hỏi đáp số trước (đề thật chấm kết quả, không máy tính nên đo được tính toán), rồi mới hỏi bước trung gian của cách làm hợp lí (để phương án của ý cách làm không làm lộ đáp số).",
+  "thu_tu_tinh_hop_li": "Bài 1 (vòng 3): a), b) chỉ hỏi đáp số (đáp số đã bắt đủ lỗi nhóm, dấu, bỏ ngoặc); c) hỏi bước đặt thừa số chung TRƯỚC (phương án không chứa đáp số) rồi mới hỏi đáp số.",
+  "doi_so": "Vòng 3 (quyết định 3f): câu trùng bài chẩn đoán thì đổi số ở đề luyện, giữ lời văn và cấu trúc: TL1 (B1-01), TL2 c (B2-03 b), TL3 (B3-01, và khác D4), TL4 (TB5-01). Mỗi lỗi một đáp số riêng.",
   "diem": "Điểm mỗi ý trên máy cộng lại đúng bằng điểm ý gốc; tổng đề trên máy = 10, chua_thiet_ke rỗng.",
   "tb": "Ý kiểu tb theo toan6/bank/chandoan/tb.json (bảng loại lỗi ở tb.json → quy_uoc.loai, loc như toan9/web/src/trinhbay.js)."
  },
@@ -36,8 +37,8 @@
    },
    "quan_he": "doi-so",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, 0,25 điểm (HDC: mỗi câu đúng 0,25).",
-   "tren_may": "Vòng 2: giải mù đoán ngay vì chỉ một phương án gốc tận cùng 0. Giữ 4 số gốc, thêm 1050 và 3005, hỏi \"các số chia hết cho cả 2 và 5 là\", 4 phương án là 4 tập số theo 4 quy tắc: đúng (tận cùng 0), chỉ xét 5, chỉ xét 2, có chữ số 0 ở bất kì đâu. Mỗi phương án sai là đúng một quy tắc sai. Phương án đúng không còn là \"số duy nhất tận cùng 0\".",
-   "de_bai": "Trong các số 285; 282; 280; 504; 1050; 3005, các số chia hết cho cả 2 và 5 là:",
+   "tren_may": "Vòng 3: đổi từ 4 lựa chọn sang ô gõ tập số (ans, chấm tập: thứ tự tuỳ ý, có/không { }). Vòng 2 dùng 4 tập theo 4 quy tắc, nhưng tập đúng là phần giao của cả 4 phương án nên chọn \"phần chung\" là trúng (tự kiểm 16/12). Giữ 4 số gốc, thêm 1050 và 3005 để mỗi quy tắc sai ra một tập riêng. Ô gõ không lộ số phần tử (A10).",
+   "de_bai": "Trong các số 285; 282; 280; 504; 1050; 3005, những số nào chia hết cho cả 2 và 5?",
    "hinh": null,
    "y": [
     {
@@ -45,16 +46,17 @@
      "y_goc": "TN1",
      "diem": 0.25,
      "hoi": "",
-     "kieu": "choice",
-     "phuong_an": [
-      "285; 280; 1050; 3005",
-      "280; 504; 1050; 3005",
-      "280; 1050",
-      "282; 280; 504; 1050"
-     ],
+     "kieu": "ans",
      "dap_an": "280; 1050",
-     "chap_nhan": [],
-     "chon_mot_lan": true,
+     "chap_nhan": [
+      "280;1050",
+      "1050; 280",
+      "{280; 1050}",
+      "280, 1050",
+      "1050, 280",
+      "{1050; 280}"
+     ],
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, cách nhau ; hoặc ,",
      "dap_an_sai": [
       {
        "dap_an": "285; 280; 1050; 3005",
@@ -81,12 +83,12 @@
     }
    ],
    "kieu_hong": [
-    "H2 (vòng 2): đếm chồng lấn: đúng 6, chỉ xét 5: 7, chỉ xét 2: 7, chữ số 0: 8 → phương án \"giống các phương án khác nhất\" là phương án sai.",
-    "Còn một kẽ hở: tập đúng là giao của hai tập \"chỉ xét 2\" và \"chỉ xét 5\"; người đoán phải biết đúng quy tắc mới dùng được."
+    "H2 (vòng 3): không còn phương án để đoán; ba quy tắc sai ra ba tập khác nhau.",
+    "H1: chấm tập, thứ tự tuỳ ý; gõ thiếu/thừa một số là sai."
    ],
    "phut": 1,
-   "kiem_tra": "check.py TN1 (vòng 2): áp từng quy tắc lên {285; 282; 280; 504; 1050; 3005}: n % 10 == 0 → {280; 1050}; n % 5 == 0 → {285; 280; 1050; 3005}; n chẵn → {282; 280; 504; 1050}; có chữ số 0 → {280; 504; 1050; 3005}. Bốn tập khác nhau.",
-   "sua_vong": "2 (16/12): giải mù đoán theo hình thức (chỉ một phương án tận cùng 0) → hỏi các số chia hết trong 6 số, 4 phương án là 4 tập theo 4 quy tắc (đúng / chỉ xét 5 / chỉ xét 2 / có chữ số 0)."
+   "kiem_tra": "check.py TN1: áp từng quy tắc lên {285; 282; 280; 504; 1050; 3005}: n % 10 == 0 → {280; 1050}; n % 5 == 0 → {285; 280; 1050; 3005}; n chẵn → {282; 280; 504; 1050}; có chữ số 0 → {280; 504; 1050; 3005}. Bốn tập khác nhau.",
+   "sua_vong": "2 (16/12): giải mù đoán theo hình thức (chỉ một phương án tận cùng 0) → hỏi trong 6 số, 4 phương án theo 4 quy tắc. 3 (16/12 tự kiểm): tập đúng là phần giao của cả 4 phương án → đổi sang ô gõ tập số (ans, chấm tập), ba tập sai giữ làm dap_an_sai."
   },
   {
    "id": "D2-TN2",
@@ -1041,159 +1043,81 @@
     "nguyen_van": "Bài 1(2 điểm). Tính hợp lý nếu có thể a) 45 + (−128) + 55 + 28 … b) (−53 − 23) − (567 + 53) … c) 65.37 + 65.63 − 4³.10²",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "ban_giay": "Tính hợp lí (a 0,5; b 0,75; c 0,75). Giáo viên chấm cách làm và kết quả cuối: a) (45 + 55) + [(−128) + 28] = 100 + (−100) = 0; b) = −53 − 23 − 567 − 53 = −696; c) = 65.(37 + 63) − 64.100 = 65.100 − 64.100 = 100.(65 − 64) = 100 (HDC ghi nhầm \"100.(65 − 64)\" ở dòng giữa, de.json đã ghi chú). Biểu điểm chi tiết từng dòng của Bài 1 không trích được.",
-   "tren_may": "Giữ nguyên ba biểu thức. Mỗi ý gốc thành 2 ý trên máy: (1) K1 đáp số cuối (không máy tính cầm tay nên đáp số đo được tính toán; các đáp án sai là kết quả của từng lỗi hay gặp); (2) K3 hỏi bước trung gian của cách làm hợp lí (nhóm số hạng / bỏ ngoặc rồi nhóm / đặt thừa số chung) — vì trên giấy giáo viên chấm cách làm. Hỏi đáp số TRƯỚC để phương án của ý cách làm không gợi đáp số. Khác bài chẩn đoán B1-01 (cùng biểu thức): B1-01 chỉ hỏi bước trung gian (giá trị hai nhóm, biểu thức sau khi bỏ ngoặc, 4³.10²) mà không hỏi đáp số; ở đây giữ đáp số cuối (như đề thật chấm) và hỏi cách làm ở dạng khác: chọn cách nhóm tròn trăm, bỏ ngoặc KÈM nhóm, đặt thừa số chung.",
-   "de_bai": "Tính hợp lí nếu có thể: a) 45 + (−128) + 55 + 28; b) (−53 − 23) − (567 + 53); c) 65.37 + 65.63 − 4³.10².",
+   "quan_he": "doi-so",
+   "ban_giay": "Tính hợp lí (a 0,5; b 0,75; c 0,75). Giáo viên chấm cách làm và kết quả cuối. Đề gốc: a) (45 + 55) + [(−128) + 28] = 0; b) −53 − 23 − 567 − 53 = −696; c) 65.(37 + 63) − 64.100 = 100. Biểu điểm chi tiết từng dòng của Bài 1 không trích được.",
+   "tren_may": "Đổi số (vòng 3, quyết định 3f: đề luyện trùng câu chẩn đoán B1-01 thì đổi số ở đề luyện), giữ nguyên cấu trúc từng biểu thức: a) hai cặp tròn trăm có một số âm; b) hai ngoặc, ngoặc sau có dấu − đằng trước, một số xuất hiện hai lần và hai số còn lại cộng tròn trăm; c) a.b + a.c với b + c = 100, trừ một tích lũy thừa bằng 64.100. Mỗi lỗi hay gặp ra một đáp số riêng. a), b): K1 một ô đáp số (đáp số đã bắt đủ lỗi nhóm/dấu/bỏ ngoặc). c): K3 hỏi bước đặt thừa số chung TRƯỚC (phương án không chứa đáp số), rồi K1 đáp số.",
+   "de_bai": "Tính hợp lí nếu có thể: a) 36 + (−127) + 64 + 27; b) (−47 − 36) − (464 + 47); c) 66.48 + 66.52 − 2⁶.10².",
    "hinh": null,
    "y": [
     {
-     "nhan": "a1",
+     "nhan": "a",
      "y_goc": "a",
-     "diem": 0.25,
-     "hoi": "Tính a) 45 + (−128) + 55 + 28.",
+     "diem": 0.5,
+     "hoi": "Tính a) 36 + (−127) + 64 + 27.",
      "kieu": "ans",
      "dap_an": "0",
      "chap_nhan": [],
      "dap_an_sai": [
       {
-       "dap_an": "−56",
+       "dap_an": "−54",
        "ma": "KHAC_DAU_CONG_PHAN_SO",
-       "lo_hong": "Cộng hai số khác dấu mà cộng phần số: (−128) + 28 = −156, nên 100 + (−156) = −56."
+       "lo_hong": "Cộng hai số khác dấu mà cộng phần số: (−127) + 27 = −154, nên 100 + (−154) = −54."
       },
       {
        "dap_an": "200",
        "ma": "KHAC_DAU_SAI_DAU",
-       "lo_hong": "Cộng hai số khác dấu lấy dấu của số có phần số nhỏ hơn: (−128) + 28 = 100."
+       "lo_hong": "Cộng hai số khác dấu lấy dấu của số có phần số nhỏ hơn: (−127) + 27 = 100."
       },
       {
-       "dap_an": "256",
+       "dap_an": "254",
        "ma": "BO_DAU_AM",
-       "lo_hong": "Đổi chỗ/nhóm số hạng làm mất dấu âm của −128 (cộng 45 + 128 + 55 + 28)."
+       "lo_hong": "Đổi chỗ/nhóm số hạng làm mất dấu âm của −127 (cộng 36 + 127 + 64 + 27)."
       }
      ],
      "loi_giai": [
-      "= (45 + 55) + [(−128) + 28]",
+      "= (36 + 64) + [(−127) + 27]",
       "= 100 + (−100) = 0"
      ],
      "manh": "Z3",
      "dang": "tinh-hop-li-so-nguyen"
     },
     {
-     "nhan": "a2",
-     "y_goc": "a",
-     "diem": 0.25,
-     "hoi": "Để tính hợp lí biểu thức a), ghép các số hạng thành hai nhóm, mỗi nhóm có tổng là số tròn trăm. Cách viết nào đúng?",
-     "kieu": "choice",
-     "chon_mot_lan": true,
-     "phuong_an": [
-      "(45 + 55) + (128 + 28)",
-      "(45 + 28) + [(−128) + 55]",
-      "(45 + 55) + [(−128) + 28]",
-      "(45 + 55) + [(−128) − 28]"
-     ],
-     "dap_an": "(45 + 55) + [(−128) + 28]",
-     "chap_nhan": [],
-     "dap_an_sai": [
-      {
-       "dap_an": "(45 + 55) + (128 + 28)",
-       "ma": "BO_DAU_AM",
-       "lo_hong": "Đổi chỗ số hạng mà bỏ mất dấu của số âm (tính chất giao hoán: số hạng đi kèm dấu của nó)."
-      },
-      {
-       "dap_an": "(45 + 28) + [(−128) + 55]",
-       "ma": "CHUA_NHOM_TRON",
-       "lo_hong": "Ghép đúng dấu nhưng chưa nhìn ra cặp số hạng có tổng tròn trăm (45 + 55, −128 + 28): chưa biết cách tính hợp lí."
-      },
-      {
-       "dap_an": "(45 + 55) + [(−128) − 28]",
-       "ma": "DOI_DAU_KHI_GHEP",
-       "lo_hong": "Đổi dấu số hạng dương 28 khi ghép nó với số âm."
-      }
-     ],
-     "loi_giai": [
-      "Đổi chỗ, nhóm số hạng: mỗi số hạng giữ nguyên dấu của nó.",
-      "45 + 55 = 100; (−128) + 28 = −100: hai tổng tròn trăm."
-     ],
-     "manh": "Z5",
-     "dang": "tinh-hop-li-so-nguyen"
-    },
-    {
-     "nhan": "b1",
+     "nhan": "b",
      "y_goc": "b",
-     "diem": 0.5,
-     "hoi": "Tính b) (−53 − 23) − (567 + 53).",
+     "diem": 0.75,
+     "hoi": "Tính b) (−47 − 36) − (464 + 47).",
      "kieu": "ans",
-     "dap_an": "−696",
+     "dap_an": "−594",
      "chap_nhan": [
-      "-696",
-      "–696"
+      "-594",
+      "–594"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "−590",
+       "dap_an": "−500",
        "ma": "CHI_DOI_DAU_DAU",
-       "lo_hong": "Bỏ ngoặc có dấu − đằng trước chỉ đổi dấu số hạng đầu: −53 − 23 − 567 + 53 (Z5)."
+       "lo_hong": "Bỏ ngoặc có dấu − đằng trước chỉ đổi dấu số hạng đầu: −47 − 36 − 464 + 47 (Z5)."
       },
       {
-       "dap_an": "544",
+       "dap_an": "428",
        "ma": "KHONG_DOI_DAU",
-       "lo_hong": "Bỏ ngoặc có dấu − đằng trước mà không đổi dấu số hạng nào: −53 − 23 + 567 + 53 (Z5)."
+       "lo_hong": "Bỏ ngoặc có dấu − đằng trước mà không đổi dấu số hạng nào: −47 − 36 + 464 + 47 (Z5)."
       },
       {
-       "dap_an": "438",
+       "dap_an": "334",
        "ma": "DOI_DAU_SAI_CHO",
-       "lo_hong": "Đổi dấu nhầm số hạng: −53 − 23 + 567 − 53 (Z5)."
+       "lo_hong": "Đổi dấu nhầm số hạng: −47 − 36 + 464 − 47 (Z5)."
       },
       {
-       "dap_an": "−484",
+       "dap_an": "−406",
        "ma": "CONG_HAI_AM_LAY_HIEU",
-       "lo_hong": "Bỏ ngoặc đúng nhưng cộng hai số âm lại lấy hiệu phần số: (−106) + (−590) = −484."
+       "lo_hong": "Bỏ ngoặc đúng nhưng cộng hai số âm lại lấy hiệu phần số: (−94) + (−500) = −406."
       }
      ],
      "loi_giai": [
-      "= −53 − 23 − 567 − 53",
-      "= −(53 + 53) − (23 + 567)",
-      "= −106 − 590 = −696"
-     ],
-     "manh": "Z3",
-     "dang": "bo-ngoac-tinh-hop-li"
-    },
-    {
-     "nhan": "b2",
-     "y_goc": "b",
-     "diem": 0.25,
-     "hoi": "Bỏ dấu ngoặc rồi nhóm các số hạng, biểu thức b) được viết thành:",
-     "kieu": "choice",
-     "chon_mot_lan": true,
-     "phuong_an": [
-      "(−53 + 53) − (23 + 567)",
-      "−(53 + 53) − (23 − 567)",
-      "(−53 + 53) − (23 − 567)",
-      "−(53 + 53) − (23 + 567)"
-     ],
-     "dap_an": "−(53 + 53) − (23 + 567)",
-     "chap_nhan": [],
-     "dap_an_sai": [
-      {
-       "dap_an": "(−53 + 53) − (23 + 567)",
-       "ma": "CHI_DOI_DAU_DAU",
-       "lo_hong": "Bỏ ngoặc có dấu − chỉ đổi dấu số hạng đầu (−567 nhưng +53)."
-      },
-      {
-       "dap_an": "−(53 + 53) − (23 − 567)",
-       "ma": "DOI_DAU_SAI_CHO",
-       "lo_hong": "Đổi dấu nhầm số hạng (+567 nhưng −53)."
-      },
-      {
-       "dap_an": "(−53 + 53) − (23 − 567)",
-       "ma": "KHONG_DOI_DAU",
-       "lo_hong": "Bỏ ngoặc có dấu − mà không đổi dấu số hạng nào (+567, +53)."
-      }
-     ],
-     "loi_giai": [
-      "Ngoặc thứ hai có dấu − đằng trước: đổi dấu mọi số hạng: −567 − 53.",
-      "−53 − 23 − 567 − 53 = −(53 + 53) − (23 + 567)."
+      "= −47 − 36 − 464 − 47",
+      "= −(47 + 47) − (36 + 464)",
+      "= −94 − 500 = −594"
      ],
      "manh": "Z5",
      "dang": "bo-ngoac-tinh-hop-li"
@@ -1201,86 +1125,90 @@
     {
      "nhan": "c1",
      "y_goc": "c",
-     "diem": 0.5,
-     "hoi": "Tính c) 65.37 + 65.63 − 4³.10².",
-     "kieu": "ans",
-     "dap_an": "100",
-     "chap_nhan": [],
-     "dap_an_sai": [
-      {
-       "dap_an": "5300",
-       "ma": "LUY_THUA_NHAN_SO_MU",
-       "lo_hong": "Coi 4³ = 4.3 = 12 (nhân cơ số với số mũ): 6500 − 1200 (N3)."
-      },
-      {
-       "dap_an": "5220",
-       "ma": "LUY_THUA_NHAN_SO_MU_10",
-       "lo_hong": "Coi 10² = 10.2 = 20: 6500 − 64.20 (N3)."
-      },
-      {
-       "dap_an": "6600",
-       "ma": "TSC_CONG_HAI_LAN",
-       "lo_hong": "Đặt thừa số chung thành (65 + 65).(37 + 63) = 13000, rồi 13000 − 6400 (N2)."
-      }
-     ],
-     "loi_giai": [
-      "= 65.(37 + 63) − 64.100",
-      "= 65.100 − 64.100",
-      "= 100.(65 − 64) = 100"
-     ],
-     "manh": "N4",
-     "dang": "thua-so-chung-va-luy-thua"
-    },
-    {
-     "nhan": "c2",
-     "y_goc": "c",
      "diem": 0.25,
      "hoi": "Đặt thừa số chung để tính hợp lí, biểu thức c) được viết thành:",
      "kieu": "choice",
      "chon_mot_lan": true,
      "phuong_an": [
-      "130.(37 + 63) − 4³.10²",
-      "65.(37 + 63 − 4³.10²)",
-      "130.(37 + 63 − 4³.10²)",
-      "65.(37 + 63) − 4³.10²"
+      "132.(48 + 52) − 2⁶.10²",
+      "66.(48 + 52 − 2⁶.10²)",
+      "132.(48 + 52 − 2⁶.10²)",
+      "66.(48 + 52) − 2⁶.10²"
      ],
-     "dap_an": "65.(37 + 63) − 4³.10²",
+     "dap_an": "66.(48 + 52) − 2⁶.10²",
      "chap_nhan": [],
      "dap_an_sai": [
       {
-       "dap_an": "130.(37 + 63) − 4³.10²",
+       "dap_an": "132.(48 + 52) − 2⁶.10²",
        "ma": "TSC_CONG_HAI_LAN",
-       "lo_hong": "Thừa số chung 65 có ở hai số hạng nên cộng thành 65 + 65 = 130 rồi đưa ra ngoài."
+       "lo_hong": "Thừa số chung 66 có ở hai số hạng nên cộng thành 66 + 66 = 132 rồi đưa ra ngoài."
       },
       {
-       "dap_an": "65.(37 + 63 − 4³.10²)",
+       "dap_an": "66.(48 + 52 − 2⁶.10²)",
        "ma": "KEO_SO_HANG_KHONG_CHUNG",
-       "lo_hong": "Đưa cả số hạng không có thừa số 65 (4³.10²) vào trong ngoặc (đặt thừa số chung khi thừa số không chung)."
+       "lo_hong": "Đưa cả số hạng không có thừa số 66 (2⁶.10²) vào trong ngoặc (đặt thừa số chung khi thừa số không chung)."
       },
       {
-       "dap_an": "130.(37 + 63 − 4³.10²)",
+       "dap_an": "132.(48 + 52 − 2⁶.10²)",
        "ma": "TSC_CONG_VA_KEO",
-       "lo_hong": "Mắc cả hai lỗi: cộng hai thừa số chung thành 130 và kéo cả số hạng không chung vào ngoặc."
+       "lo_hong": "Mắc cả hai lỗi: cộng hai thừa số chung thành 132 và kéo cả số hạng không chung vào ngoặc."
       }
      ],
      "loi_giai": [
-      "a.b + a.c = a.(b + c): 65.37 + 65.63 = 65.(37 + 63).",
-      "Số hạng 4³.10² không có thừa số 65 nên để ngoài ngoặc."
+      "a.b + a.c = a.(b + c): 66.48 + 66.52 = 66.(48 + 52).",
+      "Số hạng 2⁶.10² không có thừa số 66 nên để ngoài ngoặc."
      ],
      "manh": "N2",
      "dang": "dat-thua-so-chung"
+    },
+    {
+     "nhan": "c2",
+     "y_goc": "c",
+     "diem": 0.5,
+     "hoi": "Tính c) 66.48 + 66.52 − 2⁶.10².",
+     "kieu": "ans",
+     "dap_an": "200",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "5400",
+       "ma": "LUY_THUA_NHAN_SO_MU",
+       "lo_hong": "Coi 2⁶ = 2.6 = 12 (nhân cơ số với số mũ): 6600 − 1200 (N3)."
+      },
+      {
+       "dap_an": "5320",
+       "ma": "LUY_THUA_NHAN_SO_MU_10",
+       "lo_hong": "Coi 10² = 10.2 = 20: 6600 − 64.20 (N3)."
+      },
+      {
+       "dap_an": "6800",
+       "ma": "TSC_CONG_HAI_LAN",
+       "lo_hong": "Đặt thừa số chung thành (66 + 66).(48 + 52) = 13200, rồi 13200 − 6400 (N2)."
+      },
+      {
+       "dap_an": "−415800",
+       "ma": "KEO_SO_HANG_KHONG_CHUNG",
+       "lo_hong": "Kéo cả 2⁶.10² vào ngoặc: 66.(48 + 52 − 6400) = 66.(−6300) (N2)."
+      }
+     ],
+     "loi_giai": [
+      "= 66.(48 + 52) − 64.100",
+      "= 66.100 − 64.100",
+      "= 100.(66 − 64) = 200"
+     ],
+     "manh": "N4",
+     "dang": "thua-so-chung-va-luy-thua"
     }
    ],
    "kieu_hong": [
-    "H2: ý a2 có 3/4 phương án chứa (45 + 55); trong ba phương án đó chỉ khác ở dấu của −128 và 28 — chọn được đúng là nhờ biết \"số hạng đi kèm dấu\" (đúng điều cần đo). Ý b2 là lưới 2×2 (dấu của 567 × dấu của 53 sau khi bỏ ngoặc): đoán 25%. Ý c2 (vòng 2): lưới 2×2 (thừa số đưa ra 65 / 130 × ngoặc chỉ hai số hạng đầu / kéo cả số hạng cuối vào), mọi phương án cùng hình thức, đoán 25%.",
-    "H2: hỏi đáp số trước, ý cách làm sau, nên phương án ý cách làm không gợi đáp số; ý cách làm chọn một lần (chon_mot_lan).",
-    "H3: đáp số a1/b1 gắn Z3 (cộng số nguyên), c1 gắn N4 (thứ tự có lũy thừa); các mã lỗi chỉ sang Z5/N3/N2 trong lo_hong; ý cách làm gắn Z5 (a2, b2) và N2 (c2).",
-    "H1: em có thể không nhóm mà tính từ trái sang phải vẫn đúng đáp số (đúng như đề thật cho điểm kết quả); ý cách làm vẫn chấm được vì chỉ hỏi cách viết nào đúng.",
-    "H6: cùng biểu thức với bài chẩn đoán B1-01; không trùng câu hỏi (B1-01 hỏi giá trị hai nhóm / chọn biểu thức sau khi bỏ ngoặc / 4³.10²)."
+    "Vòng 3 (tự kiểm 16/12): bỏ hai ý cách làm a2, b2 (hỏi sau đáp số nên em tính giá trị từng phương án là chọn được; mã lỗi trùng hệt ý đáp số; a2 còn lộ tiêu chí \"tròn trăm\"). Ý cách làm c1 hỏi TRƯỚC đáp số c2, phương án không chứa đáp số 200.",
+    "H2: c1 lưới 2×2 (thừa số đưa ra 66/132 × ngoặc chỉ hai số hạng đầu/kéo cả 2⁶.10² vào), bốn phương án cùng hình thức, đoán 25%. Phương án đúng chứa sẵn 66.(48 + 52) − 2⁶.10², em vẫn phải tự tính lũy thừa ở c2.",
+    "H3: a gắn Z3 (cộng số nguyên), b gắn Z5 (mọi lỗi bỏ ngoặc ra đáp số riêng; lỗi cộng hai số âm ghi trong lo_hong), c1 gắn N2, c2 gắn N4 (mã lỗi chỉ sang N3/N2).",
+    "H6 (vòng 3): đã đổi số so với chẩn đoán B1-01 (cùng đề gốc Lê Ngọc Hân)."
    ],
-   "phut": 7,
-   "kiem_tra": "check.py TL1: a) = 0; lỗi: (45 + 55) − (128 + 28) = −56; 100 + 100 = 200; 45 + 128 + 55 + 28 = 256. a2: tính giá trị 4 cách nhóm: đúng 0 và tròn trăm; (45 + 28) + [(−128) + 55] = 0 nhưng 73 và −73 không tròn trăm; hai cách kia 256, −56. b) = −696; lỗi bỏ ngoặc: −590, 544, 438; (−106) + (−590) lấy hiệu → −484; b2: kiểm mỗi phương án bằng đúng biểu thức bỏ ngoặc theo lỗi tương ứng (assert). c) = 100; 4³ = 12 → 5300; 10² = 20 → 5220; (65 + 65).100 − 6400 = 6600; c2 (vòng 2): tính giá trị 4 phương án: 65.100 − 6400 = 100 (đúng); 130.100 − 6400 = 6600 (trùng đáp án sai TSC_CONG_HAI_LAN của c1); 65.(100 − 6400) = −409500; 130.(100 − 6400) = −819000 — ba phương án sai khác 100. Mọi đáp án sai đôi một khác nhau và khác đáp án đúng.",
-   "sua_vong": "2 (16/12): c2 giải mù đoán theo hình thức (chỉ 65.(37 + 63) trông hợp lý) → viết lại cả biểu thức c), 4 phương án thành lưới 2×2: thừa số đưa ra 65/130 × ngoặc chỉ hai số hạng đầu/kéo cả 4³.10² vào."
+   "phut": 5,
+   "kiem_tra": "check.py TL1 (vòng 3): a) 36 + (−127) + 64 + 27 = 0; lỗi: 100 − 154 = −54; 100 + 100 = 200; 36 + 127 + 64 + 27 = 254. b) = −594; lỗi bỏ ngoặc: −500, 428, 334; (−94) + (−500) lấy hiệu → −406. c) = 6600 − 6400 = 200; 2⁶ = 12 → 5400; 10² = 20 → 5320; 132.100 − 6400 = 6800; 66.(100 − 6400) = −415800; c1: giá trị 4 phương án 200 / 6800 / −415800 / −831600, chỉ một phương án bằng 200. Đáp án sai đôi một khác nhau, khác đáp án đúng.",
+   "sua_vong": "2 (16/12): c2 giải mù đoán theo hình thức → lưới 2×2. 3 (16/12 tự kiểm): đổi số cả bài (trùng chẩn đoán B1-01): a) 36 + (−127) + 64 + 27, b) (−47 − 36) − (464 + 47), c) 66.48 + 66.52 − 2⁶.10²; bỏ a2, b2; ý đặt thừa số chung hỏi trước đáp số c; thêm mã KEO_SO_HANG_KHONG_CHUNG cho đáp số c; điểm a 0,5, b 0,75, c1 0,25, c2 0,5."
   },
   {
    "id": "D2-TL2",
@@ -1295,10 +1223,10 @@
     "nguyen_van": "Bài 2 (2 điểm). Tìm số nguyên x biết a) x + 13 = −19 … b) (−14) + 2.(x + 3) = 0 … c) 2ˣ⁺³.2² = 2².3 + 20",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
+   "quan_he": "doi-so",
    "ban_giay": "Tìm x (a 0,5; b 0,75; c 0,75), trình bày từng dòng biến đổi; biểu điểm chi tiết từng dòng không trích được, theo thói quen chấm 0,25/dòng biến đổi đúng.",
-   "tren_may": "Giữ nguyên ba phương trình. a) một bước → K1 gõ x. b), c) → K2 tách bước, mỗi bước gỡ một lớp phép tính (3 bước × 0,25 = 0,75 điểm của ý gốc), như KC:N5 của bài chẩn đoán: câu hỏi bước sau ghi sẵn dòng đúng của bước trước. Bước \"viết vế trái thành một lũy thừa\" của c) cần biểu thức chữ nên là choice (lưới 2×2: cơ số 2/4 × số mũ (x + 3) + 2 / (x + 3).2). Khác bài chẩn đoán B2-03 (dùng câu c này nhưng chỉ hỏi x cuối): ở đây tách ba bước để biết sai ở vế phải (N4), ở nhân hai lũy thừa (N3) hay ở tìm số mũ (N5). Ô có nút \"Không có giá trị nào\" (NONE) như mọi ý tìm x.",
-   "de_bai": "Tìm số nguyên x, biết: a) x + 13 = −19; b) (−14) + 2.(x + 3) = 0; c) 2ˣ⁺³.2² = 2².3 + 20.",
+   "tren_may": "Giữ nguyên ba phương trình. a) một bước → K1 gõ x. b), c) → K2 tách bước, mỗi bước gỡ một lớp phép tính (3 bước × 0,25 = 0,75 điểm của ý gốc), như KC:N5 của bài chẩn đoán: câu hỏi bước sau ghi sẵn dòng đúng của bước trước. Bước \"viết vế trái thành một lũy thừa\" của c) cần biểu thức chữ nên là choice (lưới 2×2: cơ số 3/9 × số mũ (x + 1) + 2 / (x + 1).2). Câu c đổi số (vòng 3, quyết định 3f: gần trùng chẩn đoán B2-03 b, đề gốc 2ˣ⁺³.2² = 2².3 + 20): 3ˣ⁺¹.3² = 3².2 + 9, giữ cấu trúc (lũy thừa nhân lũy thừa = lũy thừa nhân số + số, nghiệm x = 0). Tách ba bước để biết sai ở vế phải (N4), ở nhân hai lũy thừa (N3) hay ở tìm số mũ (N5). Ô có nút \"Không có giá trị nào\" (NONE) như mọi ý tìm x.",
+   "de_bai": "Tìm số nguyên x, biết: a) x + 13 = −19; b) (−14) + 2.(x + 3) = 0; c) 3ˣ⁺¹.3² = 3².2 + 9.",
    "hinh": null,
    "y": [
     {
@@ -1422,24 +1350,24 @@
      "nhan": "c1",
      "y_goc": "c",
      "diem": 0.25,
-     "hoi": "Bước 1. Tính vế phải: 2².3 + 20.",
+     "hoi": "Bước 1. Tính vế phải: 3².2 + 9.",
      "kieu": "ans",
-     "dap_an": "32",
+     "dap_an": "27",
      "chap_nhan": [],
      "dap_an_sai": [
       {
-       "dap_an": "92",
+       "dap_an": "99",
        "ma": "CONG_TRUOC_NHAN",
-       "lo_hong": "Cộng trước nhân: 2².(3 + 20) = 4.23."
+       "lo_hong": "Cộng trước nhân: 3².(2 + 9) = 9.11."
       },
       {
-       "dap_an": "56",
+       "dap_an": "45",
        "ma": "NHAN_TRUOC_LUY_THUA",
-       "lo_hong": "Nhân trước lũy thừa: (2.3)² + 20 = 36 + 20."
+       "lo_hong": "Nhân trước lũy thừa: (3.2)² + 9 = 36 + 9."
       }
      ],
      "loi_giai": [
-      "2².3 + 20 = 4.3 + 20 = 12 + 20 = 32"
+      "3².2 + 9 = 9.2 + 9 = 18 + 9 = 27"
      ],
      "manh": "N4",
      "dang": "tim-x-luy-thua"
@@ -1448,36 +1376,36 @@
      "nhan": "c2",
      "y_goc": "c",
      "diem": 0.25,
-     "hoi": "Bước 2. Viết vế trái 2<sup>x + 3</sup>.2<sup>2</sup> dưới dạng một lũy thừa.",
+     "hoi": "Bước 2. Viết vế trái 3<sup>x + 1</sup>.3<sup>2</sup> dưới dạng một lũy thừa.",
      "kieu": "choice",
      "chon_mot_lan": true,
      "phuong_an": [
-      "2<sup>(x + 3).2</sup>",
-      "4<sup>(x + 3) + 2</sup>",
-      "2<sup>(x + 3) + 2</sup>",
-      "4<sup>(x + 3).2</sup>"
+      "3<sup>(x + 1).2</sup>",
+      "9<sup>(x + 1) + 2</sup>",
+      "3<sup>(x + 1) + 2</sup>",
+      "9<sup>(x + 1).2</sup>"
      ],
-     "dap_an": "2<sup>(x + 3) + 2</sup>",
+     "dap_an": "3<sup>(x + 1) + 2</sup>",
      "chap_nhan": [],
      "dap_an_sai": [
       {
-       "dap_an": "2<sup>(x + 3).2</sup>",
+       "dap_an": "3<sup>(x + 1).2</sup>",
        "ma": "NHAN_SO_MU",
-       "lo_hong": "Nhân hai lũy thừa cùng cơ số mà nhân các số mũ: (x + 3).2."
+       "lo_hong": "Nhân hai lũy thừa cùng cơ số mà nhân các số mũ: (x + 1).2."
       },
       {
-       "dap_an": "4<sup>(x + 3) + 2</sup>",
+       "dap_an": "9<sup>(x + 1) + 2</sup>",
        "ma": "NHAN_CO_SO",
-       "lo_hong": "Cộng đúng số mũ nhưng nhân cả hai cơ số: 2.2 = 4."
+       "lo_hong": "Cộng đúng số mũ nhưng nhân cả hai cơ số: 3.3 = 9."
       },
       {
-       "dap_an": "4<sup>(x + 3).2</sup>",
+       "dap_an": "9<sup>(x + 1).2</sup>",
        "ma": "NHAN_CA_CO_SO_VA_SO_MU",
        "lo_hong": "Nhân cả cơ số lẫn số mũ (chưa có quy tắc aᵐ.aⁿ = aᵐ⁺ⁿ)."
       }
      ],
      "loi_giai": [
-      "aᵐ.aⁿ = aᵐ⁺ⁿ: 2<sup>x + 3</sup>.2<sup>2</sup> = 2<sup>(x + 3) + 2</sup> = 2<sup>x + 5</sup>"
+      "aᵐ.aⁿ = aᵐ⁺ⁿ: 3<sup>x + 1</sup>.3<sup>2</sup> = 3<sup>(x + 1) + 2</sup> = 3<sup>x + 3</sup>"
      ],
      "manh": "N3",
      "dang": "tim-x-luy-thua"
@@ -1486,7 +1414,7 @@
      "nhan": "c3",
      "y_goc": "c",
      "diem": 0.25,
-     "hoi": "Bước 3. Từ 2<sup>x + 5</sup> = 32, tìm x.",
+     "hoi": "Bước 3. Từ 3<sup>x + 3</sup> = 27, tìm x.",
      "kieu": "ans",
      "dap_an": "0",
      "chap_nhan": [
@@ -1498,27 +1426,27 @@
       {
        "dap_an": "NONE",
        "ma": "KHONG_NHAN_X0",
-       "lo_hong": "Ra x + 5 = 5 nhưng cho rằng không có x (không nhận x = 0)."
+       "lo_hong": "Ra x + 3 = 3 nhưng cho rằng không có x (không nhận x = 0)."
       },
       {
-       "dap_an": "5",
+       "dap_an": "3",
        "ma": "LAY_LUON_SO_MU",
-       "lo_hong": "Viết 32 = 2⁵ rồi lấy luôn x = 5 (quên x + 5 = 5)."
+       "lo_hong": "Viết 27 = 3³ rồi lấy luôn x = 3 (quên x + 3 = 3)."
       },
       {
-       "dap_an": "27",
+       "dap_an": "24",
        "ma": "BO_LUY_THUA",
-       "lo_hong": "Bỏ lũy thừa: x + 5 = 32."
+       "lo_hong": "Bỏ lũy thừa: x + 3 = 27."
       },
       {
-       "dap_an": "11",
+       "dap_an": "6",
        "ma": "LUY_THUA_THANH_NHAN",
-       "lo_hong": "Coi 2<sup>x + 5</sup> là 2.(x + 5): x + 5 = 16."
+       "lo_hong": "Coi 3<sup>x + 3</sup> là 3.(x + 3): x + 3 = 9."
       }
      ],
      "loi_giai": [
-      "32 = 2⁵ nên 2<sup>x + 5</sup> = 2<sup>5</sup>",
-      "x + 5 = 5, x = 0"
+      "27 = 3³ nên 3<sup>x + 3</sup> = 3<sup>3</sup>",
+      "x + 3 = 3, x = 0"
      ],
      "manh": "N5",
      "dang": "tim-x-luy-thua"
@@ -1528,12 +1456,12 @@
     "A10: mọi ý tìm x đều có nút \"Không có giá trị nào\" (co_none), không chỉ ý c3 có đáp án liên quan; một ô chung, không lộ số nghiệm.",
     "H1: c3 có đáp án x = 0 (em biết làm sẽ gõ 0); bắt lỗi KHONG_NHAN_X0 bằng nút NONE.",
     "H3: b) tách 3 bước: sai bước 1 là lỗi dấu (Z7), bước 2–3 là quy tắc tìm thừa số/số hạng (N5). c) tách: vế phải (N4), nhân lũy thừa (N3), tìm số mũ (N5).",
-    "H2 (vòng 2): c2 lưới 2×2 (cơ số 2/4 × số mũ (x + 3) + 2 / (x + 3).2); số mũ để dạng chưa thu gọn nên bốn phương án cùng hình thức (trước đây 2ˣ⁺⁵ là phương án duy nhất trông gọn), đoán 25%. Bước 3 của c) cho 2<sup>x + 5</sup> = 32 (không viết sẵn 2⁵) để vẫn đo việc nhận ra 32 = 2⁵.",
-    "Lỗi \"bỏ quên 2²\" (2ˣ⁺³ = 32 ⇒ x = 2) của bài chẩn đoán không đo được ở bước 3 vì bước 2 đã cho sẵn 2ˣ⁺⁵; nó hiện ra thành chọn sai ở bước 2."
+    "H2 (vòng 2): c2 lưới 2×2 (cơ số 3/9 × số mũ (x + 1) + 2 / (x + 1).2); số mũ để dạng chưa thu gọn nên bốn phương án cùng hình thức (trước đây 2ˣ⁺⁵ là phương án duy nhất trông gọn), đoán 25%. Bước 3 của c) cho 3<sup>x + 3</sup> = 27 (không viết sẵn 3³) để vẫn đo việc nhận ra 27 = 3³.",
+    "Lỗi \"bỏ quên 3²\" không đo được ở bước 3 vì bước 2 đã cho sẵn kết quả; nó hiện ra thành chọn sai ở bước 2."
    ],
    "phut": 6,
-   "kiem_tra": "check.py TL2: duyệt x ∈ [−500; 500): a) {−32}; b) {4}; c) duyệt x ∈ [0; 60): {0}. Bước: 0 − (−14) = 14, 14 : 2 = 7, 7 − 3 = 4; 2².3 + 20 = 32; 2ˣ⁺³.2² = 2ˣ⁺⁵ với mọi x thử (≠ 2^((x + 3).2), ≠ 4^((x + 3) + 2), ≠ 4^((x + 3).2) với x = 0…5); 2ˣ⁺⁵ = 32 ⇒ x = 0. Lỗi: −19 + 13 = −6; 19 − 13 = 6; 32; −14; 12; 28; 10; 92; 56; 5; 27; 11. Đáp án sai đôi một khác nhau và khác đáp án đúng trong từng ý.",
-   "sua_vong": "2 (16/12): c2 giải mù đoán theo hình thức (2ˣ⁺⁵ là phương án duy nhất trông hợp lý) → số mũ để dạng chưa thu gọn: 2/4 mũ (x + 3) + 2 / (x + 3).2, bốn phương án cùng hình thức."
+   "kiem_tra": "check.py TL2: duyệt x ∈ [−500; 500): a) {−32}; b) {4}; c) 3ˣ⁺¹.3² = 3².2 + 9, duyệt x ∈ [0; 60): {0}. Bước: 0 − (−14) = 14, 14 : 2 = 7, 7 − 3 = 4; 3².2 + 9 = 27; 3ˣ⁺¹.3² = 3^((x + 1) + 2) với x = 0…5; tại nghiệm x = 0 ba phương án sai cho 9, 729, 81 ≠ 27, và 3^((x + 1).2) = 27, 9^(…) = 27 vô nghiệm trong N (chọn sai số mũ không ra đúng nghiệm); 3ˣ⁺³ = 27 ⇒ x = 0. Lỗi: −19 + 13 = −6; 19 − 13 = 6; 32; −14; 12; 28; 10; 99; 45; NONE; 3; 24; 6. Đáp án sai đôi một khác nhau và khác đáp án đúng trong từng ý.",
+   "sua_vong": "2 (16/12): c2 giải mù đoán theo hình thức (2ˣ⁺⁵ là phương án duy nhất trông hợp lý) → số mũ để dạng chưa thu gọn, bốn phương án cùng hình thức. 3 (16/12 tự kiểm): đổi số câu c (gần trùng chẩn đoán B2-03 b): 3ˣ⁺¹.3² = 3².2 + 9 (x = 0), mỗi lỗi một đáp số riêng; tránh số mũ x + 2 nhân 3² vì (x + 2).2 = x + 4 tại x = 0 (nhân số mũ vẫn ra đúng nghiệm)."
   },
   {
    "id": "D2-TL3",
@@ -1548,10 +1476,10 @@
     "nguyen_van": "Bài 3 (1,5 điểm). Khối 6 của một trường THCS đi tham quan dã ngoại. Nếu chia số học sinh thành các đội sao cho mỗi đội có 12 bạn, 18 bạn và 30 bạn thì đều vừa đủ không thừa bạn nào. Biết số học sinh khối 6 trong khoảng từ 500 đến 700 em. Tính số học sinh khối 6 của trường đó đi tham quan dã ngoại.",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
+   "quan_he": "doi-so",
    "ban_giay": "Lời giải 6 dòng, mỗi dòng 0,25 (HDC): (1) Gọi số học sinh là x (hs) (x ∈ N*); (2) vì chia đội 12, 18, 30 bạn đều vừa đủ nên x ⋮ 12; x ⋮ 18; x ⋮ 30 ⇒ x ∈ BC(12; 18; 30); (3) phân tích, BCNN = 2².3².5 = 180; (4) BC = {0; 180; 360; 540; 720; …}; (5) mà 500 ≤ x ≤ 700 nên x = 540 (tm); (6) Vậy số học sinh khối 6 là 540 học sinh.",
-   "tren_may": "Mỗi dòng biểu điểm thành một ý: (2) K4 chọn lập luận (lưới 2×2: x chia hết cho các số / các số chia hết cho x × \"thuộc BC/ƯC\" / \"bằng BCNN/ƯCLN\"); (3) gõ BCNN; (4) gõ các phần tử của BC nhỏ hơn 800; (5) gõ số học sinh. Hai dòng trình bày (1) gọi ẩn và (6) kết luận (0,5 điểm) → K6: đọc lời giải của một bạn cho đúng bài này, có đúng một lỗi: thiếu hẳn câu kết luận; em bấm khe thiếu dòng và chọn loại lỗi. Ý tb đặt CUỐI và chỉ mở sau khi 4 ý số đã nộp (lời giải của bạn có đủ các số). Khác bài chẩn đoán B3-01 (cùng bài: chọn \"số cần tìm là gì của các số\", gõ BCNN, gõ đáp số) và TB1-01/TB4-03 (bài khác): ở đây ý lập luận hỏi đúng dòng \"vì … nên x ∈ BC(…)\" của biểu điểm, thêm dòng viết tập BC, và lời giải tìm lỗi dùng chính bài này.",
-   "de_bai": "Khối 6 của một trường THCS đi tham quan dã ngoại. Nếu chia số học sinh thành các đội sao cho mỗi đội có 12 bạn, 18 bạn và 30 bạn thì đều vừa đủ không thừa bạn nào. Biết số học sinh khối 6 trong khoảng từ 500 đến 700 em. Tính số học sinh khối 6 của trường đó đi tham quan dã ngoại.",
+   "tren_may": "Đổi số (vòng 3, quyết định 3f: trùng nguyên văn chẩn đoán B3-01 và D4-TL3): đội 14, 21, 28 bạn, khoảng 300–400 (BCNN 84, đáp số 336), khác B3-01 (12, 18, 30; 500–700) và D4 (16, 24, 40; 400–500); giữ lời văn và cấu trúc. Mỗi dòng biểu điểm thành một ý: (2) K4 chọn lập luận (lưới 2×2: x chia hết cho các số / các số chia hết cho x × \"thuộc BC/ƯC\" / \"bằng BCNN/ƯCLN\"); (3)+(4) gõ BCNN (0,5); (5) gõ số học sinh. Hai dòng trình bày (1) gọi ẩn và (6) kết luận (0,5 điểm) → K6: đọc lời giải của một bạn cho đúng bài này, có đúng một lỗi: thiếu hẳn câu kết luận; em bấm khe thiếu dòng và chọn loại lỗi. Ý tb đặt CUỐI và chỉ mở sau khi 3 ý số đã nộp (lời giải của bạn có đủ các số).",
+   "de_bai": "Khối 6 của một trường THCS đi tham quan dã ngoại. Nếu chia số học sinh thành các đội sao cho mỗi đội có 14 bạn, 21 bạn và 28 bạn thì đều vừa đủ không thừa bạn nào. Biết số học sinh khối 6 trong khoảng từ 300 đến 400 em. Tính số học sinh khối 6 của trường đó đi tham quan dã ngoại.",
    "hinh": null,
    "y": [
     {
@@ -1562,137 +1490,106 @@
      "kieu": "choice",
      "chon_mot_lan": true,
      "phuong_an": [
-      "Vì 12 ⋮ x; 18 ⋮ x; 30 ⋮ x nên x ∈ ƯC(12, 18, 30).",
-      "Vì x ⋮ 12; x ⋮ 18; x ⋮ 30 nên x = BCNN(12, 18, 30).",
-      "Vì x ⋮ 12; x ⋮ 18; x ⋮ 30 nên x ∈ BC(12, 18, 30).",
-      "Vì 12 ⋮ x; 18 ⋮ x; 30 ⋮ x nên x = ƯCLN(12, 18, 30)."
+      "Vì 14 ⋮ x; 21 ⋮ x; 28 ⋮ x nên x ∈ ƯC(14, 21, 28).",
+      "Vì x ⋮ 14; x ⋮ 21; x ⋮ 28 nên x = BCNN(14, 21, 28).",
+      "Vì x ⋮ 14; x ⋮ 21; x ⋮ 28 nên x ∈ BC(14, 21, 28).",
+      "Vì 14 ⋮ x; 21 ⋮ x; 28 ⋮ x nên x = ƯCLN(14, 21, 28)."
      ],
-     "dap_an": "Vì x ⋮ 12; x ⋮ 18; x ⋮ 30 nên x ∈ BC(12, 18, 30).",
+     "dap_an": "Vì x ⋮ 14; x ⋮ 21; x ⋮ 28 nên x ∈ BC(14, 21, 28).",
      "chap_nhan": [],
      "dap_an_sai": [
       {
-       "dap_an": "Vì 12 ⋮ x; 18 ⋮ x; 30 ⋮ x nên x ∈ ƯC(12, 18, 30).",
+       "dap_an": "Vì 14 ⋮ x; 21 ⋮ x; 28 ⋮ x nên x ∈ ƯC(14, 21, 28).",
        "ma": "UC_THAY_BC",
-       "lo_hong": "Đảo chiều quan hệ chia hết: chia đội vừa đủ lại viết 12, 18, 30 chia hết cho x (nhầm bội chung với ước chung)."
+       "lo_hong": "Đảo chiều quan hệ chia hết: chia đội vừa đủ lại viết 14, 21, 28 chia hết cho x (nhầm bội chung với ước chung)."
       },
       {
-       "dap_an": "Vì x ⋮ 12; x ⋮ 18; x ⋮ 30 nên x = BCNN(12, 18, 30).",
+       "dap_an": "Vì x ⋮ 14; x ⋮ 21; x ⋮ 28 nên x = BCNN(14, 21, 28).",
        "ma": "TRA_LOI_BCNN",
-       "lo_hong": "Nhận đúng quan hệ chia hết nhưng cho rằng x luôn là BCNN (bỏ điều kiện khoảng 500–700)."
+       "lo_hong": "Nhận đúng quan hệ chia hết nhưng cho rằng x luôn là BCNN (bỏ điều kiện khoảng 300–400)."
       },
       {
-       "dap_an": "Vì 12 ⋮ x; 18 ⋮ x; 30 ⋮ x nên x = ƯCLN(12, 18, 30).",
+       "dap_an": "Vì 14 ⋮ x; 21 ⋮ x; 28 ⋮ x nên x = ƯCLN(14, 21, 28).",
        "ma": "UCLN_THAY_BC",
        "lo_hong": "Nhận dạng sai cả bài: bài chia đội vừa đủ (bội chung) làm thành bài chia nhiều nhất (ƯCLN)."
       }
      ],
      "loi_giai": [
-      "Mỗi đội 12 bạn vừa đủ ⇒ x chia hết cho 12; tương tự với 18, 30.",
-      "x ⋮ 12; x ⋮ 18; x ⋮ 30 ⇒ x ∈ BC(12, 18, 30); đề cho khoảng nên x không nhất thiết là BCNN."
+      "Mỗi đội 14 bạn vừa đủ ⇒ x chia hết cho 14; tương tự với 21, 28.",
+      "x ⋮ 14; x ⋮ 21; x ⋮ 28 ⇒ x ∈ BC(14, 21, 28); đề cho khoảng nên x không nhất thiết là BCNN."
      ],
      "manh": "C7",
      "dang": "bc-trong-khoang"
     },
     {
      "nhan": "b",
-     "y_goc": "dòng 3 HDC",
-     "diem": 0.25,
-     "hoi": "Tính BCNN(12, 18, 30).",
+     "y_goc": "dòng 3 + dòng 4 HDC",
+     "diem": 0.5,
+     "hoi": "Tính BCNN(14, 21, 28).",
      "kieu": "ans",
-     "dap_an": "180",
+     "dap_an": "84",
      "chap_nhan": [],
      "dap_an_sai": [
       {
-       "dap_an": "6",
+       "dap_an": "7",
        "ma": "TINH_UCLN",
        "lo_hong": "Chỉ lấy thừa số chung với số mũ nhỏ nhất (ra ƯCLN)."
       },
       {
-       "dap_an": "6480",
+       "dap_an": "8232",
        "ma": "NHAN_TICH",
-       "lo_hong": "Nhân ba số với nhau: 12.18.30."
+       "lo_hong": "Nhân ba số với nhau: 14.21.28."
       },
       {
-       "dap_an": "30",
+       "dap_an": "42",
        "ma": "MU_NHO_NHAT",
-       "lo_hong": "Lấy đủ các thừa số nguyên tố nhưng với số mũ nhỏ nhất: 2.3.5."
+       "lo_hong": "Lấy đủ các thừa số nguyên tố nhưng với số mũ nhỏ nhất: 2.3.7."
       }
      ],
      "loi_giai": [
-      "12 = 2².3; 18 = 2.3²; 30 = 2.3.5",
-      "BCNN = 2².3².5 = 180"
+      "14 = 2.7; 21 = 3.7; 28 = 2².7",
+      "BCNN = 2².3.7 = 84"
      ],
      "manh": "C6",
      "dang": "bcnn-ba-so"
     },
     {
      "nhan": "c",
-     "y_goc": "dòng 4 HDC",
-     "diem": 0.25,
-     "hoi": "Viết tập hợp các bội chung của 12, 18 và 30 mà nhỏ hơn 800 (viết theo định nghĩa bội chung, chưa xét điều kiện của bài toán).",
-     "kieu": "ans",
-     "dap_an": "0; 180; 360; 540; 720",
-     "chap_nhan": [
-      "{0; 180; 360; 540; 720}",
-      "0, 180, 360, 540, 720",
-      "0;180;360;540;720"
-     ],
-     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, cách nhau ; hoặc ,",
-     "dap_an_sai": [
-      {
-       "dap_an": "180; 360; 540; 720",
-       "ma": "QUEN_SO_0",
-       "lo_hong": "Liệt kê bội chung quên số 0."
-      },
-      {
-       "dap_an": "180",
-       "ma": "CHI_BCNN",
-       "lo_hong": "Cho rằng BC chỉ gồm BCNN, không lấy các bội khác của BCNN."
-      }
-     ],
-     "loi_giai": [
-      "BC(12, 18, 30) = B(180) = {0; 180; 360; 540; 720; 900; …}",
-      "Nhỏ hơn 800: 0; 180; 360; 540; 720."
-     ],
-     "manh": "C6",
-     "dang": "viet-tap-bc"
-    },
-    {
-     "nhan": "d",
      "y_goc": "dòng 5 HDC",
      "diem": 0.25,
      "hoi": "Số học sinh khối 6 đi tham quan dã ngoại là bao nhiêu?",
      "kieu": "ans",
-     "dap_an": "540",
+     "dap_an": "336",
      "chap_nhan": [
-      "540 học sinh"
+      "336 học sinh"
      ],
      "don_vi": "học sinh",
      "dap_an_sai": [
       {
-       "dap_an": "180",
+       "dap_an": "84",
        "ma": "TRA_LOI_BCNN",
        "lo_hong": "Trả lời ngay BCNN, không chọn bội trong khoảng."
       },
       {
-       "dap_an": "360",
+       "dap_an": "252",
        "ma": "CHON_BOI_DUOI_KHOANG",
-       "lo_hong": "Chọn bội gần khoảng nhưng nhỏ hơn 500 (không đối chiếu điều kiện)."
+       "lo_hong": "Chọn bội gần khoảng nhưng nhỏ hơn 300 (không đối chiếu điều kiện)."
       },
       {
-       "dap_an": "720",
+       "dap_an": "420",
        "ma": "CHON_BOI_TREN_KHOANG",
-       "lo_hong": "Chọn bội ngay sau, lớn hơn 700 (không đối chiếu điều kiện)."
+       "lo_hong": "Chọn bội ngay sau, lớn hơn 400 (không đối chiếu điều kiện)."
       }
      ],
      "loi_giai": [
-      "Mà 500 ≤ x ≤ 700 nên x = 540 (thoả mãn)."
+      "BC(14, 21, 28) = B(84) = {0; 84; 168; 252; 336; 420; …}",
+      "Mà 300 ≤ x ≤ 400 nên x = 336 (thoả mãn)."
      ],
      "manh": "C7",
      "dang": "bc-trong-khoang"
     },
     {
-     "nhan": "e",
+     "nhan": "d",
      "y_goc": "dòng 1 + dòng 6 HDC",
      "diem": 0.5,
      "hoi": "Lời giải của một bạn cho bài trên như sau. Lời giải đủ điểm hay bị trừ điểm? Nếu bị trừ, bấm vào dòng có lỗi (hoặc khe giữa hai dòng nếu thiếu hẳn một dòng) và chọn loại lỗi.",
@@ -1702,23 +1599,22 @@
      "mo_sau": [
       "a",
       "b",
-      "c",
-      "d"
+      "c"
      ],
      "dong": [
-      "Gọi số học sinh khối 6 đi tham quan là x (học sinh, x ∈ N*, 500 ≤ x ≤ 700).",
-      "Vì chia thành các đội 12 bạn, 18 bạn hay 30 bạn đều vừa đủ nên x ⋮ 12; x ⋮ 18; x ⋮ 30 ⇒ x ∈ BC(12, 18, 30).",
-      "Ta có 12 = 2².3; 18 = 2.3²; 30 = 2.3.5 ⇒ BCNN(12, 18, 30) = 2².3².5 = 180.",
-      "BC(12, 18, 30) = B(180) = {0; 180; 360; 540; 720; …}.",
-      "Mà 500 ≤ x ≤ 700 nên x = 540 (thoả mãn)."
+      "Gọi số học sinh khối 6 đi tham quan là x (học sinh, x ∈ N*, 300 ≤ x ≤ 400).",
+      "Vì chia thành các đội 14 bạn, 21 bạn hay 28 bạn đều vừa đủ nên x ⋮ 14; x ⋮ 21; x ⋮ 28 ⇒ x ∈ BC(14, 21, 28).",
+      "Ta có 14 = 2.7; 21 = 3.7; 28 = 2².7 ⇒ BCNN(14, 21, 28) = 2².3.7 = 84.",
+      "BC(14, 21, 28) = B(84) = {0; 84; 168; 252; 336; 420; …}.",
+      "Mà 300 ≤ x ≤ 400 nên x = 336 (thoả mãn)."
      ],
      "dong_loi": 5,
      "thieu_dong": true,
      "loc": [
       "G5"
      ],
-     "sua": "Thêm sau dòng 5: \"Vậy khối 6 có 540 học sinh đi tham quan dã ngoại.\"",
-     "vi_sao": "Mọi dòng có mặt đều đúng và đủ (gọi ẩn kèm đơn vị và điều kiện, lập luận, đối chiếu khoảng), nhưng lời giải dừng ở x = 540, thiếu hẳn câu kết luận trả lời câu hỏi của bài. Vòng 1 dòng cuối là \"Vậy x = 540.\" (có thể đọc thành thiếu đơn vị, loại 5); nay bỏ hẳn dòng kết luận nên chỉ thuộc loại 4: theo quy_uoc của tb.json, loại 5 chỉ dùng cho SAI đơn vị ở dòng tính/kết quả, còn thiếu câu \"Vậy …\" là loại 4. HDC dòng 6: \"Vậy số học sinh của khối 6 là 540 học sinh — 0,25\".",
+     "sua": "Thêm sau dòng 5: \"Vậy khối 6 có 336 học sinh đi tham quan dã ngoại.\"",
+     "vi_sao": "Mọi dòng có mặt đều đúng và đủ (gọi ẩn kèm đơn vị và điều kiện, lập luận, đối chiếu khoảng), nhưng lời giải dừng ở x = 336, thiếu hẳn câu kết luận trả lời câu hỏi của bài. Vòng 1 dòng cuối là \"Vậy x = …\" (có thể đọc thành thiếu đơn vị, loại 5); nay bỏ hẳn dòng kết luận nên chỉ thuộc loại 4: theo quy_uoc của tb.json, loại 5 chỉ dùng cho SAI đơn vị ở dòng tính/kết quả, còn thiếu câu \"Vậy …\" là loại 4. HDC dòng 6: \"Vậy số học sinh của khối 6 là 540 học sinh — 0,25\".",
      "bieu_diem": "Lê Ngọc Hân HK1 2025-2026, Bài 3: \"Gọi số học sinh của khối 6 trường đó là x(hs) (x ∈ N*) — 0,25\"; \"Vậy số học sinh của khối 6 là 540 học sinh. — 0,25\".",
      "dap_an": {
       "dong_loi": 5,
@@ -1733,7 +1629,7 @@
       {
        "dap_an": "đủ điểm",
        "ma": "KHONG_THAY_THIEU_KET_LUAN",
-       "lo_hong": "Cho rằng tìm ra x = 540 là xong: chưa biết lời giải phải có câu kết luận trả lời câu hỏi, kèm đơn vị (T1)."
+       "lo_hong": "Cho rằng tìm ra x = 336 là xong: chưa biết lời giải phải có câu kết luận trả lời câu hỏi, kèm đơn vị (T1)."
       },
       {
        "dap_an": "dòng 1, loại 1",
@@ -1743,11 +1639,11 @@
       {
        "dap_an": "dòng 5, loại 3",
        "ma": "BAT_LOI_DOI_CHIEU_DU",
-       "lo_hong": "Bấm dòng đối chiếu dù đã có \"Mà 500 ≤ x ≤ 700 nên x = 540 (thoả mãn)\": chưa phân biệt loại 3 (không đối chiếu) với loại 4 (thiếu kết luận)."
+       "lo_hong": "Bấm dòng đối chiếu dù đã có \"Mà 300 ≤ x ≤ 400 nên x = 336 (thoả mãn)\": chưa phân biệt loại 3 (không đối chiếu) với loại 4 (thiếu kết luận)."
       }
      ],
      "loi_giai": [
-      "Thiếu dòng kết luận sau dòng 5 (khe G5, loại 4). Thêm: \"Vậy khối 6 có 540 học sinh đi tham quan dã ngoại.\""
+      "Thiếu dòng kết luận sau dòng 5 (khe G5, loại 4). Thêm: \"Vậy khối 6 có 336 học sinh đi tham quan dã ngoại.\""
      ],
      "manh": "T1",
      "dang": "bc-ket-luan-chua-tra-loi"
@@ -1755,16 +1651,14 @@
    ],
    "kieu_hong": [
     "H2: ý a lưới 2×2 (chiều chia hết × \"thuộc tập\"/\"bằng số lớn nhất, nhỏ nhất\"), đoán 25%; không nhắc tới khoảng trong phương án.",
-    "H2: lời giải ở ý e chứa mọi đáp số của a–d ⇒ ý e chỉ mở sau khi a–d đã nộp (mo_sau), và a–d chọn/gõ một lần. Cần web hỗ trợ khoá ý trước khi hiện ý tb (vấn đề mở).",
-    "H1: ý e có đúng một lỗi; dòng gọi ẩn có đủ đơn vị và điều kiện, dòng 5 có đối chiếu — theo ranh giới loại 3/4 của tb.json.",
-    "H1 (vòng 2): giải mù thấy \"Vậy x = 540.\" có thể xếp loại 4 hoặc 5 → bỏ hẳn dòng kết luận (thieu_dong, khe G5): thiếu câu kết luận chỉ là loại 4 (loại 5 của tb.json chỉ dành cho SAI đơn vị). Khác TB4-03 của chẩn đoán (kết luận trả lời BCNN).",
-    "MO_HO (vòng 2): ý c nói rõ \"theo định nghĩa bội chung, chưa xét điều kiện của bài toán\" để không ai bỏ 0 vì nghĩ tới số học sinh; không nhắc tới số 0 nên vẫn đo lỗi quên số 0.",
-    "H3: a, d gắn C7 (nhận dạng, chọn trong khoảng); b, c gắn C6; e gắn T1. Một ý tb chỉ đo được MỘT trong hai dòng trình bày (gọi ẩn hoặc kết luận); dòng gọi ẩn không đo trong đề này (đã đo ở chẩn đoán TB1-01…03) — 0,5 điểm của hai dòng dồn cho ý e.",
-    "H6: cùng bài với chẩn đoán B3-01; câu hỏi các ý khác (lập luận theo dòng biểu điểm, tập BC, lời giải có lỗi kết luận)."
+    "H2: lời giải ở ý d chứa mọi đáp số của a–c ⇒ ý d chỉ mở sau khi a–c đã nộp (mo_sau), và a–c chọn/gõ một lần.",
+    "H1: ý d có đúng một lỗi (thiếu hẳn câu kết luận, khe G5, loại 4); dòng gọi ẩn có đủ đơn vị và điều kiện, dòng 5 có đối chiếu. Loại 5 của tb.json chỉ dành cho SAI đơn vị nên không lẫn.",
+    "H3: a, c gắn C7 (nhận dạng, chọn trong khoảng); b gắn C6; d gắn T1. Lỗi \"chỉ lấy BCNN\" đo ở c (TRA_LOI_BCNN = 84).",
+    "H6 (vòng 3): đã đổi số, khác chẩn đoán B3-01 và đề D4."
    ],
    "phut": 6,
-   "kiem_tra": "check.py TL3: BCNN(12, 18, 30) = 180 (lcm), ƯCLN = 6, tích 6480, 2.3.5 = 30; duyệt n ∈ [0; 800) chia hết cho 12, 18, 30 → {0; 180; 360; 540; 720}; duyệt [500; 700] → {540}. Lời giải ý e (vòng 2): kiểm từng dòng (phân tích 12, 18, 30 đúng; BCNN 180; B(180) đúng; 540 trong khoảng) — 5 dòng đều đúng, chỉ thiếu dòng kết luận sau dòng 5.",
-   "sua_vong": "2 (16/12): c nói rõ viết theo định nghĩa bội chung, chưa xét điều kiện bài toán (giải mù không rõ có lấy 0); e bỏ hẳn dòng \"Vậy x = 540.\" → lỗi thiếu kết luận ở khe G5, chỉ thuộc loại 4 (trước có thể đọc thành loại 5)."
+   "kiem_tra": "check.py TL3 (vòng 3): BCNN(14, 21, 28) = 84 (lcm), ƯCLN = 7, tích 8232, 2.3.7 = 42; duyệt [300; 400] chia hết cho 14, 21, 28 → {336} duy nhất; bội liền dưới 252, liền trên 420. Mọi đáp án sai đôi một khác nhau, khác đáp án đúng. Lời giải ý d: kiểm từng dòng (14 = 2.7; 21 = 3.7; 28 = 2².7; BCNN 84; B(84) đúng; 336 trong khoảng) — 5 dòng đều đúng, chỉ thiếu dòng kết luận sau dòng 5.",
+   "sua_vong": "2 (16/12): ý viết tập BC nói rõ theo định nghĩa (giải mù không rõ có lấy 0); ý tìm lỗi bỏ hẳn dòng kết luận → thiếu kết luận ở khe G5, chỉ thuộc loại 4. 3 (16/12 tự kiểm): đổi số cả bài (trùng chẩn đoán B3-01 và D4): 14, 21, 28 bạn, 300–400 em, đáp số 336, sửa cả lời giải ý tìm lỗi; bỏ ý viết tập BC (mốc 800 tự đặt, đo lỗi trên giấy không bị trừ), dồn 0,25 vào BCNN (0,5); các ý còn a, b, c, d."
   },
   {
    "id": "D2-TL4",
@@ -1779,42 +1673,49 @@
     "nguyen_van": "Bài 4 (2 điểm). Mảnh vườn nhà bác Nam có dạng hình thoi ABCD với cạnh bằng 60m. Ngay bên cạnh, bác Nam đào một cái ao hình thang cân ABEF có chiều cao FH = 40m (hình vẽ bên). a) Tính chu vi của mảnh vườn ABCD. b) Biết đáy EF nhỏ hơn đáy lớn AB là 20m. Tính diện tích của cái ao ABEF. c) Biết rằng cứ 2m² mặt nước thu hoạch được 9kg cá. Hỏi bác Nam thu hoạch được bao nhiêu kg cá trong ao đó.",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "ban_giay": "HDC: a) chu vi hình thoi ABCD = 240 m — 0,5; b) EF = 40 m — 0,5; diện tích ao = 2000 m² — 0,5; c) số cá 9000 kg — 0,5. HDC chỉ ghi kết quả.",
-   "tren_may": "Giữ nguyên đề và số liệu; mỗi dòng biểu điểm một ý gõ số (K1/K2), đơn vị ghi sẵn cạnh ô (gõ kèm đơn vị đúng cũng nhận). Ý b tách đúng như biểu điểm: EF (đọc \"nhỏ hơn … 20 m\" và nhận ra AB là cạnh hình thoi = 60 m) rồi diện tích hình thang. Hình chỉ ghi 60 m (cạnh DC) và 40 m (FH) như đề, không ghi AB, EF. Khác bài chẩn đoán: TB5-01 dùng bài này cho tìm lỗi đơn vị; ở đây em tự tính từng kết quả.",
-   "de_bai": "Mảnh vườn nhà bác Nam có dạng hình thoi ABCD với cạnh bằng 60 m. Ngay bên cạnh, bác Nam đào một cái ao hình thang cân ABEF có chiều cao FH = 40 m (hình vẽ).",
+   "quan_he": "doi-so",
+   "ban_giay": "HDC (đề gốc: cạnh 60 m, FH = 40 m, EF nhỏ hơn AB 20 m): a) chu vi hình thoi ABCD = 240 m — 0,5; b) EF = 40 m — 0,5; diện tích ao = 2000 m² — 0,5; c) số cá 9000 kg — 0,5. HDC chỉ ghi kết quả.",
+   "tren_may": "Đổi số (vòng 3, quyết định 3f: trùng chẩn đoán TB5-01): cạnh hình thoi 50 m, FH = 30 m, EF nhỏ hơn AB 16 m, giữ \"cứ 2 m² thu 9 kg\"; giữ lời văn, cấu trúc và chuỗi bước (chu vi → suy ra EF → diện tích hình thang → sản lượng). Mỗi dòng biểu điểm một ý gõ số (K1/K2), đơn vị ghi sẵn cạnh ô (gõ kèm đơn vị đúng cũng nhận). Ý b tách đúng như biểu điểm: EF (đọc \"nhỏ hơn … 16 m\" và nhận ra AB là cạnh hình thoi = 50 m) rồi diện tích. Hình chỉ ghi 50 m (cạnh DC) và 30 m (FH, nhãn đặt bên phải nét đứt), không ghi AB, EF.",
+   "de_bai": "Mảnh vườn nhà bác Nam có dạng hình thoi ABCD với cạnh bằng 50 m. Ngay bên cạnh, bác Nam đào một cái ao hình thang cân ABEF có chiều cao FH = 30 m (hình vẽ).",
    "hinh": {
-    "mo_ta": "Hình thoi ABCD (cạnh 60 m, nhãn ở cạnh DC) ở dưới; phía trên cạnh AB là ao hình thang cân ABEF, đáy nhỏ FE ở trên, FH ⊥ AB tại H, FH = 40 m. Hình gốc vẽ trên lưới ô vuông; ở đây bỏ lưới (lưới không mang dữ kiện). Không ghi độ dài AB, EF (em suy ra). Bỏ kí hiệu góc vuông ở H (H cách A 10 m nên kí hiệu đè tên A hoặc H); đề đã nói FH là chiều cao.",
+    "mo_ta": "Hình thoi ABCD cạnh 50 m (nhãn ở cạnh DC) ở dưới; phía trên cạnh AB là ao hình thang cân ABEF, đáy nhỏ FE ở trên, FH ⊥ AB tại H, FH = 30 m (nét đứt). Nhãn 30 m gắn điểm ẩn tên n1 bên phải nét đứt, trong lòng hình thang (không đè FH). Không ghi AB, EF (em suy ra). Bỏ lưới ô vuông của hình gốc và kí hiệu góc vuông ở H (H gần A nên kí hiệu đè tên điểm); đề đã nói FH là chiều cao.",
     "diem": {
      "A": [
       0,
       0
      ],
      "B": [
-      60,
+      50,
       0
      ],
      "C": [
-      40,
-      -56.6
+      30,
+      -45.83
      ],
      "D": [
       -20,
-      -56.6
+      -45.83
      ],
      "F": [
-      10,
-      40
+      8,
+      30
      ],
      "E": [
-      50,
-      40
+      42,
+      30
      ],
      "H": [
-      10,
+      8,
       0
+     ],
+     "n1": [
+      18,
+      15
      ]
     },
+    "an_ten": [
+     "n1"
+    ],
     "doan": [
      [
       "B",
@@ -1861,14 +1762,11 @@
        "D",
        "C"
       ],
-      "text": "60 m"
+      "text": "50 m"
      },
      {
-      "giua": [
-       "F",
-       "H"
-      ],
-      "text": "40 m"
+      "diem": "n1",
+      "text": "30 m"
      }
     ],
     "vuong": []
@@ -1880,26 +1778,26 @@
      "diem": 0.5,
      "hoi": "Tính chu vi của mảnh vườn ABCD.",
      "kieu": "ans",
-     "dap_an": "240",
+     "dap_an": "200",
      "chap_nhan": [
-      "240 m",
-      "240m"
+      "200 m",
+      "200m"
      ],
      "don_vi": "m",
      "dap_an_sai": [
       {
-       "dap_an": "120",
+       "dap_an": "100",
        "ma": "QUEN_NHAN_4",
-       "lo_hong": "Lấy hai cạnh (60.2) như nửa chu vi, hoặc dùng công thức chu vi hình chữ nhật với một cạnh."
+       "lo_hong": "Lấy hai cạnh (50.2) như nửa chu vi, hoặc dùng công thức chu vi hình chữ nhật với một cạnh."
       },
       {
-       "dap_an": "3600",
+       "dap_an": "2500",
        "ma": "CANH_NHAN_CANH",
-       "lo_hong": "Nhầm chu vi với diện tích: lấy cạnh nhân cạnh 60.60."
+       "lo_hong": "Nhầm chu vi với diện tích: lấy cạnh nhân cạnh 50.50."
       }
      ],
      "loi_giai": [
-      "Hình thoi có 4 cạnh bằng nhau: 60.4 = 240 (m)."
+      "Hình thoi có 4 cạnh bằng nhau: 50.4 = 200 (m)."
      ],
      "manh": "H4",
      "dang": "chu-vi-hinh-thoi"
@@ -1908,29 +1806,29 @@
      "nhan": "b1",
      "y_goc": "b",
      "diem": 0.5,
-     "hoi": "Biết đáy EF nhỏ hơn đáy lớn AB là 20 m. Tính độ dài đáy EF.",
+     "hoi": "Biết đáy EF nhỏ hơn đáy lớn AB là 16 m. Tính độ dài đáy EF.",
      "kieu": "ans",
-     "dap_an": "40",
+     "dap_an": "34",
      "chap_nhan": [
-      "40 m",
-      "40m"
+      "34 m",
+      "34m"
      ],
      "don_vi": "m",
      "dap_an_sai": [
       {
-       "dap_an": "80",
+       "dap_an": "66",
        "ma": "NHO_HON_THANH_CONG",
-       "lo_hong": "Đọc \"nhỏ hơn 20 m\" mà cộng: 60 + 20."
+       "lo_hong": "Đọc \"nhỏ hơn 16 m\" mà cộng: 50 + 16."
       },
       {
-       "dap_an": "20",
+       "dap_an": "16",
        "ma": "LAY_HIEU_LAM_DAY",
-       "lo_hong": "Lấy luôn 20 m làm độ dài EF (không nhận ra AB là cạnh hình thoi, AB = 60 m)."
+       "lo_hong": "Lấy luôn 16 m làm độ dài EF (không nhận ra AB là cạnh hình thoi, AB = 50 m)."
       }
      ],
      "loi_giai": [
-      "AB là cạnh của hình thoi ABCD nên AB = 60 m.",
-      "EF = 60 − 20 = 40 (m)."
+      "AB là cạnh của hình thoi ABCD nên AB = 50 m.",
+      "EF = 50 − 16 = 34 (m)."
      ],
      "manh": "H5",
      "dang": "hinh-thang-can-ke-hinh-thoi"
@@ -1941,35 +1839,35 @@
      "diem": 0.5,
      "hoi": "Tính diện tích của cái ao ABEF.",
      "kieu": "ans",
-     "dap_an": "2000",
+     "dap_an": "1260",
      "chap_nhan": [
-      "2 000",
-      "2.000",
-      "2000 m²",
-      "2000m²",
-      "2000 m2",
-      "2000m2"
+      "1 260",
+      "1.260",
+      "1260 m²",
+      "1260m²",
+      "1260 m2",
+      "1260m2"
      ],
      "don_vi": "m²",
      "dap_an_sai": [
       {
-       "dap_an": "4000",
+       "dap_an": "2520",
        "ma": "QUEN_CHIA_2",
-       "lo_hong": "Diện tích hình thang quên chia 2: (60 + 40).40."
+       "lo_hong": "Diện tích hình thang quên chia 2: (50 + 34).30."
       },
       {
-       "dap_an": "2400",
+       "dap_an": "1500",
        "ma": "DAY_LON_NHAN_CAO",
-       "lo_hong": "Dùng công thức hình bình hành/chữ nhật: đáy lớn × chiều cao 60.40."
+       "lo_hong": "Dùng công thức hình bình hành/chữ nhật: đáy lớn × chiều cao 50.30."
       },
       {
-       "dap_an": "3000",
+       "dap_an": "2100",
        "ma": "CANH_LAM_CAO",
-       "lo_hong": "Lấy cạnh 60 m làm chiều cao: (60 + 40).60 : 2."
+       "lo_hong": "Lấy cạnh 50 m làm chiều cao: (50 + 34).50 : 2."
       }
      ],
      "loi_giai": [
-      "S = (AB + EF).FH : 2 = (60 + 40).40 : 2 = 2000 (m²)."
+      "S = (AB + EF).FH : 2 = (50 + 34).30 : 2 = 1260 (m²)."
      ],
      "manh": "H4",
      "dang": "dien-tich-hinh-thang"
@@ -1980,47 +1878,48 @@
      "diem": 0.5,
      "hoi": "Biết rằng cứ 2 m² mặt nước thu hoạch được 9 kg cá. Hỏi bác Nam thu hoạch được bao nhiêu ki-lô-gam cá trong ao đó?",
      "kieu": "ans",
-     "dap_an": "9000",
+     "dap_an": "5670",
      "chap_nhan": [
-      "9 000",
-      "9.000",
-      "9000 kg",
-      "9000kg"
+      "5 670",
+      "5.670",
+      "5670 kg",
+      "5670kg"
      ],
      "don_vi": "kg",
      "dap_an_sai": [
       {
-       "dap_an": "36000",
+       "dap_an": "22680",
        "ma": "NHAN_THAY_CHIA",
-       "lo_hong": "Nhân với 2 thay vì chia cho 2: 2000.2.9."
+       "lo_hong": "Nhân với 2 thay vì chia cho 2: 1260.2.9."
       },
       {
-       "dap_an": "18000",
+       "dap_an": "11340",
        "ma": "QUEN_CHIA_2",
-       "lo_hong": "Coi 1 m² được 9 kg: 2000.9 (bỏ qua \"cứ 2 m²\")."
+       "lo_hong": "Coi 1 m² được 9 kg: 1260.9 (bỏ qua \"cứ 2 m²\")."
       },
       {
-       "dap_an": "1000",
+       "dap_an": "630",
        "ma": "QUEN_NHAN_9",
-       "lo_hong": "Chỉ tính số phần 2 m² (2000 : 2), quên nhân 9 kg."
+       "lo_hong": "Chỉ tính số phần 2 m² (1260 : 2), quên nhân 9 kg."
       }
      ],
      "loi_giai": [
-      "Số phần 2 m²: 2000 : 2 = 1000.",
-      "Số cá: 1000.9 = 9000 (kg)."
+      "Số phần 2 m²: 1260 : 2 = 630.",
+      "Số cá: 630.9 = 5670 (kg)."
      ],
      "manh": "H5",
      "dang": "dien-tich-nang-suat"
     }
    ],
    "kieu_hong": [
-    "H1: hình chỉ ghi 60 m và 40 m; AB = 60 m phải suy ra (cạnh chung với hình thoi) — đúng như đề gốc.",
+    "H1: hình chỉ ghi 50 m và 30 m; AB = 50 m phải suy ra (cạnh chung với hình thoi) — đúng như đề gốc.",
     "H3: b1 tách lỗi đọc đề/suy ra đáy (H5) khỏi lỗi công thức diện tích (b2, H4).",
     "H2: đáp số là số, không có phương án; các đáp án sai đều là lỗi hay gặp, đôi một khác nhau.",
     "Không vẽ lưới ô vuông của hình gốc (lưới không chứa dữ kiện; vẽ lưới mà hình không khớp ô thì dễ gây đếm ô)."
    ],
    "phut": 5,
-   "kiem_tra": "check.py TL4: 4.60 = 240; 60 − 20 = 40; (60 + 40).40 : 2 = 2000; 2000 : 2.9 = 9000. Lỗi: 120, 3600; 80, 20; 4000, 2400, 3000; 36000, 18000, 1000 — đôi một khác nhau. Hình (từ TB5-01): AD = √(20² + 56,6²) ≈ 60, AB = 60, FH ⊥ AB."
+   "kiem_tra": "check.py TL4 (vòng 3): 4.50 = 200; 50 − 16 = 34; (50 + 34).30 : 2 = 1260; 1260 : 2.9 = 5670. Lỗi: 100, 2500; 66, 16; 2520, 1500, 2100; 22680, 11340, 630 — đôi một khác nhau, khác đáp án đúng. Hình: AD = √(20² + 45,83²) ≈ 50 = AB; F, E cách A, B 8 m theo phương ngang (34 = 50 − 2.8). Đã xem ảnh /tmp/D2/h4v3.png: nhãn 30 m không đè nét đứt.",
+   "sua_vong": "3 (16/12 tự kiểm): đổi số (trùng chẩn đoán TB5-01): cạnh 50 m, FH = 30 m, EF nhỏ hơn AB 16 m → 200 m; 34 m; 1260 m²; 5670 kg; hình: nhãn 30 m gắn điểm ẩn tên đặt bên phải nét đứt FH (trước đè nét đứt)."
   },
   {
    "id": "D2-TL5",

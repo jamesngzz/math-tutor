@@ -398,6 +398,8 @@
    "dong_loi": 2,
    "thieu_dong": true,
    "loc": [
+    "G0",
+    "L0",
     "G2",
     "L2"
    ],
@@ -408,11 +410,13 @@
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
     "H6 (vòng 2): ba số, thừa số chung là 3 (TB2-02 hai số, thừa số 2 và 3); TB2-01 là bài BC.",
-    "Vòng 4: chấp nhận khe sau dòng 2 (G2) hoặc dòng \"Suy ra x = 9\" (L2). Thứ tự \"tính trước, gọi ẩn sau\" không bị trừ điểm; chỉ thiếu lập luận."
+    "Vòng 4: chấp nhận khe sau dòng 2 (G2) hoặc dòng \"Suy ra x = 9\" (L2). Thứ tự \"tính trước, gọi ẩn sau\" không bị trừ điểm; chỉ thiếu lập luận.",
+    "Vòng 5: nhận thêm khe trước dòng 1 (G0) và dòng 1 (L0): tính ƯCLN mà không nói vì sao cũng là chỗ thiếu lập luận."
    ],
    "phut": 1.5,
    "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: ƯCLN(171, 63, 27) = 9; 171 : 9 = 19; 63 : 9 = 7; 27 : 9 = 3. Lời giải chỉ thiếu dòng lập luận sau dòng gọi ẩn.",
-   "sua_vong": "4 (16/12): đổi vị trí lỗi: tính ƯCLN ở dòng 1, gọi ẩn ở dòng 2, thiếu lập luận ở khe sau dòng 2 (loc G2, L2)."
+   "sua_vong": "5 (16/12 tự kiểm): thêm G0, L0 vào loc (chỗ thiếu lập luận có thể nhìn là trước/tại dòng tính ƯCLN).",
+   "sua_vong_4": "4 (16/12): đổi vị trí lỗi: tính ƯCLN ở dòng 1, gọi ẩn ở dòng 2, thiếu lập luận ở khe sau dòng 2 (loc G2, L2)."
   },
   {
    "id": "TB3-01",
@@ -659,7 +663,7 @@
    },
    "quan_he": "giu-nguyen",
    "da_doi": "Giữ nguyên câu đề. Vòng 4: lời giải đủ các bước đến \"x = 120\" nhưng thiếu hẳn câu kết luận (khe sau dòng cuối); trước đây câu kết luận trả lời BCNN ở dòng cuối, trùng vị trí với TB4-02.",
-   "de_bai": "Một khu dân cư đã làm khoảng từ 100 đến 150 chiếc bánh dày để dâng lễ. Biết số bánh đó nếu xếp vào các khay chứa được 10 bánh, khay chứa được 12 bánh hoặc khay chứa được 20 bánh thì đều vừa đủ. Em hãy tìm số bánh dày khu dân cư đó đã làm.",
+   "de_bai": "Một khu dân cư đã làm khoảng từ 100 đến 150 chiếc bánh dày để dâng lễ. Biết số bánh đó nếu xếp vào các khay chứa được 10 bánh, khay chứa được 12 bánh hoặc khay chứa được 20 bánh thì đều vừa đủ. Tìm số bánh dày khu dân cư đó đã làm.",
    "hinh": null,
    "dong": [
     "Gọi số bánh dày khu dân cư đã làm là x (chiếc, x ∈ N*, 100 ≤ x ≤ 150).",
@@ -685,7 +689,8 @@
    ],
    "phut": 1.5,
    "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script: BCNN(10, 12, 20) = 60; bội của 60 trong [100; 150] chỉ có 120. Lời giải chỉ thiếu câu kết luận.",
-   "sua_vong": "4 (16/12): đổi vị trí lỗi: bỏ câu kết luận (lỗi thành thiếu dòng ở khe sau dòng 5, loc G5, L4) thay cho kết luận trả lời BCNN ở dòng cuối."
+   "sua_vong": "5 (16/12 tự kiểm): bỏ \"Em hãy\" ở đề (câu hỏi không xưng hô).",
+   "sua_vong_4": "4 (16/12): đổi vị trí lỗi: bỏ câu kết luận (lỗi thành thiếu dòng ở khe sau dòng 5, loc G5, L4) thay cho kết luận trả lời BCNN ở dòng cuối."
   },
   {
    "id": "TB5-01",
@@ -873,6 +878,22 @@
      "M": [
       21,
       0
+     ],
+     "L20": [
+      6.6,
+      10
+     ],
+     "L3a": [
+      0.4,
+      -3.8
+     ],
+     "L3b": [
+      20.6,
+      -3.8
+     ],
+     "_p1": [
+      0,
+      -5.2
      ]
     },
     "doan": [
@@ -912,26 +933,23 @@
       "text": "15 m"
      },
      {
-      "giua": [
-       "A",
-       "D"
-      ],
+      "diem": "L20",
       "text": "20 m"
      },
      {
-      "giua": [
-       "N",
-       "D"
-      ],
+      "diem": "L3a",
       "text": "3 m"
      },
      {
-      "giua": [
-       "C",
-       "M"
-      ],
+      "diem": "L3b",
       "text": "3 m"
      }
+    ],
+    "an_ten": [
+     "L20",
+     "L3a",
+     "L3b",
+     "_p1"
     ]
    },
    "dong": [
@@ -961,7 +979,8 @@
    ],
    "phut": 2,
    "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script: 2·(20 + 15) = 70 (m); 3 + 15 + 3 = 21; (15 + 21)·20 : 2 = 360 (m²); 360 : 5 = 72; 72·30 000 = 2 160 000. Chỉ sai đơn vị ở dòng 1–2.",
-   "sua_vong": "4 (16/12): đổi vị trí lỗi: từ ý 2a (dòng 3–4, diện tích ghi m) sang ý 1 (dòng 1–2, chu vi ghi m²); thêm câu \"Vậy\" đúng cho ý 2a."
+   "sua_vong": "5 (16/12 tự kiểm): hình: nhãn \"20 m\" dời vào bên phải nét đứt AD; hai nhãn \"3 m\" đặt dưới đáy, lệch ra ngoài tên D, C; thêm lề dưới (điểm ẩn) để không bị cắt mép khung.",
+   "sua_vong_4": "4 (16/12): đổi vị trí lỗi: từ ý 2a (dòng 3–4, diện tích ghi m) sang ý 1 (dòng 1–2, chu vi ghi m²); thêm câu \"Vậy\" đúng cho ý 2a."
   },
   {
    "id": "TB5-03",
@@ -1108,6 +1127,7 @@
    },
    "dong": [
     "a) Diện tích mảnh đất là: 30.20 = 600 (m²).",
+    "Vậy diện tích mảnh đất là 600 m².",
     "b) Sân bóng có chiều dài 30 − 2 = 28 (m), chiều rộng 20 − 2 = 18 (m).",
     "Diện tích sân bóng là: 28.18 = 504 (m²).",
     "Vậy diện tích sân bóng là 504 m².",
@@ -1116,11 +1136,11 @@
     "Số viên gạch cần dùng là: 960 000 : 2500 = 384 (cm²).",
     "Vậy cần 384 cm² gạch."
    ],
-   "dong_loi": 7,
+   "dong_loi": 8,
    "thieu_dong": false,
    "loc": [
-    "L6",
-    "L7"
+    "L7",
+    "L8"
    ],
    "sua": "960 000 : 2500 = 384 (viên); \"Vậy cần 384 viên gạch\".",
    "vi_sao": "Kết quả phép chia diện tích cho diện tích là số viên, không phải diện tích: ghi cm² ở cả dòng tính lẫn câu trả lời. Số 384 đúng.",
@@ -1130,11 +1150,12 @@
    "kieu_hong": [
     "Vòng 2: lỗi đơn vị ở kết quả cuối, hiện 2 lần.",
     "H6 (vòng 4): ba lời giải loại 5 ở ba vị trí khác nhau: đầu bài (TB5-02, chu vi ghi m²), giữa bài (TB5-01, diện tích ghi m), cuối bài (TB5-03, số viên ghi cm²); mỗi lời giải có câu \"Vậy\" đúng ở ý khác, nên không đoán được bằng cách bấm câu \"Vậy\".",
-    "Chấp nhận bấm dòng 7 hoặc dòng 8."
+    "Chấp nhận bấm dòng 8 hoặc dòng 9."
    ],
    "phut": 2,
-   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: 30·20 = 600; 28·18 = 504; 96 m² = 960 000 cm²; 960 000 : 2500 = 384. Chỉ sai đơn vị ở dòng 7–8.",
-   "sua_vong": "4 (16/12): thêm câu \"Vậy\" đúng cho ý b (dòng 4); lỗi vẫn ở ý c, giờ là dòng 7–8 (loc L6, L7)."
+   "kiem_tra": "Vòng 5 (python): 30·20 = 600; 28·18 = 504; 96 m² = 960 000 cm²; 960 000 : 2500 = 384. Mỗi ý có câu Vậy; chỉ sai đơn vị ở dòng 8–9.",
+   "sua_vong": "5 (16/12 tự kiểm): thêm câu \"Vậy diện tích mảnh đất là 600 m²\" cho ý a (dòng 2) để lời giải chỉ còn đúng một lỗi; lỗi ở dòng 8–9 (loc L7, L8).",
+   "sua_vong_4": "4 (16/12): thêm câu \"Vậy\" đúng cho ý b (dòng 4); lỗi vẫn ở ý c, giờ là dòng 7–8 (loc L6, L7)."
   },
   {
    "id": "TB6-01",

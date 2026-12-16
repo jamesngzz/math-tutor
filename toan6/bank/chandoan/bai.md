@@ -125,7 +125,7 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)](htt
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
 | a | Tìm x: 100 − 2.(1 − x) = 16. | Z7 | `−41` | `41` TIM_SO_TRU |
-| b | Tìm x: (x − 3)(2x − 8) = 0 (gõ các giá trị cách nhau bởi dấu ;). | Z7 | `3; 4` | `3` MOT_NGHIEM; `3; 6` PHEP_NGUOC_SAI; `−3; −4` DOI_DAU |
+| b | Tìm x: (x − 3)(2x − 8) = 0. | Z7 | `3; 4` | `3` MOT_NGHIEM; `3; 6` PHEP_NGUOC_SAI; `−3; −4` DOI_DAU |
 | c | Tìm x: 2(x + 1) − 5(x + 1) = 12. | Z7 | `−5` | `3` SAI_DAU_TSC; `−3` CHUYEN_VE_SAI |
 
 Đổi cho máy: Giữ nguyên ba câu (hai câu Đỗ Ngọc Du, một câu Ngọc Lâm).
@@ -133,6 +133,8 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)](htt
 Kiểu hỏng: A10: ý b không hiện 2 ô; em gõ mọi giá trị cách nhau bằng ;. · Ý a chỉ giữ một mã lỗi chắc chắn (tìm số trừ: x = 42 − 1); các cách bỏ ngoặc sai khác không ra số nguyên hoặc trùng đáp số.
 
 Kiểm tra: Python duyệt x ∈ [−500; 500): a) {−41}, b) {3; 4}, c) {−5}. Mã lỗi: 1 − x = 42 ⇒ x = 41 (sai); 3(x + 1) = 12 ⇒ x = 3; x + 1 = −4 ⇒ x = −3 (sai).
+
+Sửa vòng 5 (16/12 tự kiểm): A10: bỏ "(gõ các giá trị cách nhau bởi dấu ;)" chỉ có ở ý nhiều giá trị (lộ số nghiệm); web có lời nhắc gõ chung ở mọi ô.
 
 ### B2-03 · tim-x-luy-thua (phat-trien, 3 phút)
 
@@ -154,6 +156,8 @@ Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (
 
 Sửa vòng 4 (16/12): ý b đổi 2².3 + 20 thành 2².3 + 52 để x = 1 ≠ 0; viết số mũ bằng <sup> (cả câu c); đáp án sai mới 3, 0, NONE.
 
+Sửa vòng 5 (16/12 tự kiểm): đổi "^" thô trong loi_giai và lo_hong ý b sang <sup>.
+
 ### B2-04 · tim-x-uoc-chung (giu-nguyen, 3 phút)
 
 Nguồn: [Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html) TL2d; [Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html) TL2d; [Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)](https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html) TL3d
@@ -163,14 +167,16 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)](htt
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
 | a | Tìm x: 48 ⋮ x và 36 ⋮ x và x là lớn nhất. | C5 | `12` | `144` UCLN_LAY_MU_LON; `6` UCLN_THIEU |
-| b | Tìm x: 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9 (gõ các giá trị cách nhau bởi dấu ;). | C5 | `2; 3; 6; 9` | `1; 2; 3; 6; 9` QUEN_DK_DUOI; `2; 3; 6` BANG_THANH_NHO; `2; 3; 6; 9; 18` BO_DK_TREN |
-| c | Tìm x: x ∈ Ư(30) và x ≤ 13 (gõ các giá trị cách nhau bởi dấu ;). | C1 | `1; 2; 3; 5; 6; 10` | `2; 3; 5; 6; 10` QUEN_UOC_1; `1; 2; 3; 5; 6; 10; 15; 30` QUEN_DK; `1; 2; 3; 5; 6` THIEU_UOC |
+| b | Tìm x: 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9. | C5 | `2; 3; 6; 9` | `1; 2; 3; 6; 9` QUEN_DK_DUOI; `2; 3; 6` BANG_THANH_NHO; `2; 3; 6; 9; 18` BO_DK_TREN |
+| c | Tìm x: x ∈ Ư(30) và x ≤ 13. | C1 | `1; 2; 3; 5; 6; 10` | `2; 3; 5; 6; 10` QUEN_UOC_1; `1; 2; 3; 5; 6; 10; 15; 30` QUEN_DK; `1; 2; 3; 5; 6` THIEU_UOC |
 
 Đổi cho máy: Giữ nguyên ba câu (Ngọc Lâm, Ái Mộ, Tiên Dương); ba kiểu điều kiện khác nhau: lớn nhất, khoảng 1 < x ≤ 9, x ≤ 13.
 
 Kiểu hỏng: H1: chấm tập hợp không phụ thuộc thứ tự, có/không ngoặc. · H6: ba điều kiện khác nhau.
 
 Kiểm tra: Python: ƯCLN(48,36)=12; ƯC(36,54) ∩ (1;9] = {2,3,6,9}; Ư(30) ∩ [0;13] = {1,2,3,5,6,10}.
+
+Sửa vòng 5 (16/12 tự kiểm): A10: bỏ "(gõ các giá trị cách nhau bởi dấu ;)" chỉ có ở ý nhiều giá trị (lộ số nghiệm); web có lời nhắc gõ chung ở mọi ô.
 
 ### B2-05 · tim-x-boi-chung (giu-nguyen, 3 phút)
 
@@ -181,14 +187,16 @@ Nguồn: [Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
 | a | Tìm x: x ⋮ 10; x ⋮ 16; x ⋮ 32 và 200 < x < 380. | C6 | `320` | `160` BCNN_QUEN_KHOANG; `5120` BCNN_NHAN_TICH; `480` CHON_SAI_BOI |
-| b | Tìm x: x ⋮ 12 và 20 < x ≤ 50 (gõ các giá trị cách nhau bởi dấu ;). | C1 | `24; 36; 48` | `0; 12; 24; 36; 48` QUEN_DK_DUOI; `24; 36` THIEU_BOI |
-| c | Tìm x: x là bội của 17 và 31 ≤ x ≤ 100 (gõ các giá trị cách nhau bởi dấu ;). | C1 | `34; 51; 68; 85` | `17; 34; 51; 68; 85` QUEN_DK_DUOI; `34; 51; 68; 85; 102` QUEN_DK_TREN |
+| b | Tìm x: x ⋮ 12 và 20 < x ≤ 50. | C1 | `24; 36; 48` | `0; 12; 24; 36; 48` QUEN_DK_DUOI; `24; 36` THIEU_BOI |
+| c | Tìm x: x là bội của 17 và 31 ≤ x ≤ 100. | C1 | `34; 51; 68; 85` | `17; 34; 51; 68; 85` QUEN_DK_DUOI; `34; 51; 68; 85; 102` QUEN_DK_TREN |
 
 Đổi cho máy: Giữ nguyên ba câu (Chương Mỹ, Tây Hồ, Phú Diễn).
 
 Kiểu hỏng: H2: ý a không lộ BCNN (đề không nói "tìm BCNN"). · H6: khác B3 (bài lời văn): ở đây đề cho sẵn x ⋮ …, chỉ đo C6/C1, không đo nhận dạng.
 
 Kiểm tra: Python: BCNN(10,16,32)=160; bội trong (200;380) = {320}; bội 12 trong (20;50] = {24,36,48}; bội 17 trong [31;100] = {34,51,68,85}.
+
+Sửa vòng 5 (16/12 tự kiểm): A10: bỏ "(gõ các giá trị cách nhau bởi dấu ;)" chỉ có ở ý nhiều giá trị (lộ số nghiệm); web có lời nhắc gõ chung ở mọi ô.
 
 ### B3-01 · bc-trong-khoang (giu-nguyen, 3 phút)
 
@@ -265,19 +273,21 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)](https://thcs
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Gọi p là một số phần thưởng mà cô Hoa chia được như đề nói (chưa cần là nhiều nhất). Khẳng định nào luôn đúng? | C7 | `p ∈ ƯC(160, 96, 192)` | `p ∈ BC(160, 96, 192)` BC_THAY_UC; `p = ƯCLN(160, 96, 192)` CHI_UCLN; `p = BCNN(160, 96, 192)` BCNN_THAY_UCLN; `p ∈ B(160 + 96 + 192)` GOP_TONG_BOI; `p = 160 + 96 + 192` MOI_PHAN_MOT_MON |
+| a | Cô Hoa chia đều được số vở, bút chì, bút bi vào p phần thưởng khi nào? | C7 | `p ∈ ƯC(160, 96, 192)` | `p ∈ BC(160, 96, 192)` BC_THAY_UC; `p ∈ ƯC(96, 192)` BO_SOT_MOT_LOAI; `p ∈ B(160 + 96 + 192)` GOP_TONG_BOI; `p ∈ BC(96, 192)` BC_BO_SOT |
 | b | Cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng? | C5 | `32` | `960` TINH_BCNN; `64` UCLN_MU_LON; `16` UC_KHONG_LON_NHAT |
 | c | Khi đó mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì, bao nhiêu bút bi? Gõ ba số theo đúng thứ tự vở; bút chì; bút bi, các giá trị cách nhau bởi dấu ;. | C7 | `5; 3; 6` | `10; 6; 12` DUNG_UC_NHO; `5; 6; 3` DAO_THU_TU |
 
-Phương án ý a: `p ∈ BC(160, 96, 192)` · `p = ƯCLN(160, 96, 192)` · `p ∈ ƯC(160, 96, 192)` · `p = BCNN(160, 96, 192)` · `p ∈ B(160 + 96 + 192)` · `p = 160 + 96 + 192`
+Phương án ý a: `p ∈ BC(160, 96, 192)` · `p ∈ ƯC(96, 192)` · `p ∈ ƯC(160, 96, 192)` · `p ∈ B(160 + 96 + 192)` · `p ∈ BC(96, 192)`
 
 Đổi cho máy: Giữ nguyên câu đề (cùng câu có ở đề Chương Mỹ 2024-2025); tách 3 ý.
 
-Kiểu hỏng: H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b. · Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b. · Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn. · H2 (vòng 5): ý a hỏi điều kiện chia đều cụ thể, không có chữ "nhất", 5 phương án viết bằng kí hiệu tập hợp (khác bộ C7-02, B3-05); thử đoán theo hình thức không vượt mức ngẫu nhiên. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): số phần chia được = ƯC(160, 96, 192) = {1; 2; 4; 8; 16; 32} (p = ƯCLN không luôn đúng); không phần tử nào thuộc BC hay B(448); 448 ∉ ƯC; ý b 32; ý c 5; 3; 6. Đoán ý a: đều trượt.
+Kiểm tra: Vòng 5: /tmp/fix6/verify5.py (duyệt k, p, t từ 1 đến 1999) — chỉ phương án đúng tương đương với điều kiện chia đều; phương án sai không tương đương (p = 3; các phương án bội sai chiều); ý b 32. Đoán theo hình thức: đều trượt.
 
 Sửa vòng 4 (16/12): viết lại ý a: hỏi về một số phần thưởng chia được (chưa cần nhiều nhất), 6 khẳng định kí hiệu (p ∈ ƯC / p = ƯCLN / p ∈ BC / p = BCNN / p ∈ B(tổng) / p = tổng), để chữ "nhiều nhất" không chỉ ra ƯCLN; bỏ chú thích.
+
+Sửa vòng 5 (16/12 tự kiểm): viết lại ý a ngắn, cụ thể: "chia đều được … vào p phần thưởng khi nào?", 5 điều kiện kí hiệu tập hợp (ƯC ba số / BC ba số / ƯC bỏ sót vở / BC bỏ sót vở / B của tổng), không có chữ "nhất"; bỏ các phương án "= ƯCLN", "= BCNN", "= tổng".
 
 ### B3-05 · ucln-chia-qua (giu-nguyen, 3 phút)
 
@@ -287,19 +297,21 @@ Nguồn: [Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai](https
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Gọi t là một số túi mà ba bạn chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của t gồm: | C7 | `các ước chung của 84, 72 và 120` | `các số chia hết cho cả 84, 72 và 120` BC_THAY_UC; `chỉ một số là ƯCLN(84, 72, 120)` CHI_UCLN; `chỉ một số là BCNN(84, 72, 120)` BCNN_THAY_UCLN; `các ước của 84 + 72 + 120` GOP_TONG; `các ước của 84 · 72 · 120` NHAN_CAC_SO |
+| a | Ba bạn chia đều được số bóng của mình vào t túi khi nào? | C7 | `khi 84, 72 và 120 đều chia hết cho t` | `khi 72 và 120 đều chia hết cho t` BO_SOT_MOT_LOAI; `khi t chia hết cho cả 84, 72 và 120` BC_THAY_UC; `khi tổng 84 + 72 + 120 chia hết cho t` GOP_TONG; `khi 84 chia hết cho t` CHI_MOT_LOAI |
 | b | Số túi nhiều nhất mà ba bạn chia được là bao nhiêu? | C5 | `12` | `2520` TINH_BCNN; `24` UCLN_MU_LON; `6` UC_KHONG_LON_NHAT |
 | c | Khi đó mỗi túi có bao nhiêu bóng xanh, bóng đỏ, bóng vàng? Gõ ba số theo đúng thứ tự bóng xanh; bóng đỏ; bóng vàng, các giá trị cách nhau bởi dấu ;. | C7 | `7; 6; 10` | `14; 12; 20` DUNG_UC_NHO |
 
-Phương án ý a: `các số chia hết cho cả 84, 72 và 120` · `chỉ một số là ƯCLN(84, 72, 120)` · `các ước chung của 84, 72 và 120` · `chỉ một số là BCNN(84, 72, 120)` · `các ước của 84 + 72 + 120` · `các ước của 84 · 72 · 120`
+Phương án ý a: `khi 72 và 120 đều chia hết cho t` · `khi 84, 72 và 120 đều chia hết cho t` · `khi t chia hết cho cả 84, 72 và 120` · `khi tổng 84 + 72 + 120 chia hết cho t` · `khi 84 chia hết cho t`
 
 Đổi cho máy: Giữ nguyên câu đề; tách 3 ý.
 
-Kiểu hỏng: H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520. · H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520. · H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2. · H2 (vòng 5): ý a hỏi điều kiện chia đều cụ thể bằng lời "… chia hết cho t", không có chữ "nhất" (khác bộ C7-02, B3-04); thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): số túi chia được = ƯC(84, 72, 120) = {1; 2; 3; 4; 6; 12}; khác Ư(276), khác ước của tích (có 8); ý b 12; ý c 7; 6; 10. Đoán ý a: đều trượt.
+Kiểm tra: Vòng 5: /tmp/fix6/verify5.py (duyệt k, p, t từ 1 đến 1999) — chỉ phương án đúng tương đương với điều kiện chia đều; phương án sai không tương đương (t = 8, 23, 7); ý b 12. Đoán theo hình thức: đều trượt.
 
 Sửa vòng 4 (16/12): viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả ba / chỉ ƯCLN / chỉ BCNN / ước của tổng / ước của tích); bỏ chú thích; chữ "nhiều nhất" không chỉ ra đáp án.
+
+Sửa vòng 5 (16/12 tự kiểm): viết lại ý a ngắn, cụ thể: "chia đều được … vào t túi khi nào?", 5 phương án bằng lời "… chia hết cho t" (ba số / bỏ sót bóng xanh / chỉ bóng xanh / tổng / t chia hết cho cả ba), không có chữ "nhất", khác bộ C7-02 (kí hiệu ⋮) và B3-04 (kí hiệu tập hợp).
 
 ### B4-01 · hcn-hinh-binh-hanh-phan-con-lai (doi-so, 3 phút)
 
@@ -309,16 +321,18 @@ Nguồn: [Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn s
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Tính diện tích mảnh đất hình chữ nhật. | H4 | `120` m² | `44` CHU_VI_THAY_DT; `22` NUA_CHU_VI |
-| b | Tính diện tích trồng hoa. | H4 | `40` m² | `20` BH_CHIA_2; `32` BH_DAY_NHAN_CANH_DAI |
-| c | Tính diện tích trồng cỏ. | H5 | `80` m² | `160` CONG_THAY_TRU; `100` THEO_BH_CHIA_2 |
-| d | Tính số tiền cần trả để trồng cỏ. | H5 | `2400000` đồng | `3600000` DUNG_CA_MANH_DAT; `1200000` DUNG_DT_HOA |
+| a | Tính diện tích mảnh đất hình chữ nhật. | H4 | `120` | `44` CHU_VI_THAY_DT; `22` NUA_CHU_VI |
+| b | Tính diện tích trồng hoa. | H4 | `40` | `20` BH_CHIA_2; `32` BH_DAY_NHAN_CANH_DAI |
+| c | Tính diện tích trồng cỏ. | H5 | `80` | `160` CONG_THAY_TRU; `100` THEO_BH_CHIA_2 |
+| d | Tính số tiền cần trả để trồng cỏ. | H5 | `2400000` | `3600000` DUNG_CA_MANH_DAT; `1200000` DUNG_DT_HOA |
 
 Đổi cho máy: Vòng 2: đề gốc chia cạnh 6 m + 6 m nên hoa và cỏ cùng 60 m² (đoán được). Đổi: cạnh trên chia 4 m + 8 m, cạnh dưới 8 m + 4 m, hình bình hành đáy 4 m ⇒ hoa 40 m², cỏ 80 m². Tách ý c đề gốc thành diện tích cỏ và số tiền.
 
 Kiểu hỏng: H2 (vòng 2): hoa 40 m², cỏ 80 m², không còn trùng đáp số. · H3: ý c có mã THEO_BH_CHIA_2 là hệ quả của ý b; máy chỉ gắn lỗi H5 khi ý b đúng. · Hình: nhãn "Trồng hoa"/"Trồng cỏ" đặt ở điểm ẩn bên trong mỗi phần.
 
 Kiểm tra: Python: 12·10 = 120; 4·10 = 40; 120 − 40 = 80; 80·30000 = 2 400 000; AN ∥ MC (cùng véc-tơ (8; −10)).
+
+Sửa vòng 5 (16/12 tự kiểm): hình: bỏ nhãn tổng "12 m" ở cạnh dưới (chồng "8 m", "4 m"; đề đã cho 12 m); nhãn vùng rút thành "Hoa"/"Cỏ" và dời Q(3; 2), R(9; 8) để cách nét ≥ 1 đơn vị.
 
 ### B4-02 · hinh-thang-can-trong-hcn-suy-ra-chieu-cao (doi-so, 3 phút)
 
@@ -330,16 +344,18 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)]
 |---|---|---|---|---|
 | a | Tính chu vi mảnh vườn hình chữ nhật nhà cô An. | H4 | `54` | `27` QUEN_NHAN_2; `170` DT_THAY_CHU_VI |
 | b | Tính chiều cao của hình thang cân (phần trồng hoa). | H4 | `4` | `5` CANH_BEN_LAM_CAO; `6` DOAN_TREN_LAM_CAO; `10` CHIEU_RONG_LAM_CAO |
-| c | Tính diện tích phần đất trồng hoa. | H4 | `24` | `48` QUEN_CHIA_2; `30` CANH_BEN_LAM_CAO; `36` DOAN_TREN_LAM_CAO |
-| d | Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1 m² hoa là 100 000 đồng. | H5 | `2400000` | `17000000` DUNG_CA_VUON; `5400000` NHAN_CHU_VI |
+| c | Tính diện tích phần đất trồng hoa. | H4 | `40` | `80` QUEN_CHIA_2; `50` CANH_BEN_LAM_CAO; `60` DOAN_TREN_LAM_CAO |
+| d | Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1 m² hoa là 100 000 đồng. | H5 | `4000000` | `17000000` DUNG_CA_VUON; `5400000` NHAN_CHU_VI |
 
-Đổi cho máy: Giữ đề Ngô Gia Tự; tách thêm ý "chiều cao hình thang" (hướng dẫn chấm cho 0,25 riêng dòng tính chiều cao) để biết sai ở suy ra chiều cao hay ở công thức. Vòng 4: đổi chiều rộng vườn 9 m thành 10 m, nên đoạn từ cạnh trên xuống đáy nhỏ là 6 m (khác cạnh bên 5 m): hình gốc có hai nhãn "5 m" dễ lấy nhầm; giờ mỗi số đo sai làm chiều cao ra một đáp số riêng (5, 6, 10).
+Đổi cho máy: Giữ đề Ngô Gia Tự; tách thêm ý "chiều cao hình thang" (hướng dẫn chấm cho 0,25 riêng dòng tính chiều cao) để biết sai ở suy ra chiều cao hay ở công thức. Vòng 4: đổi chiều rộng vườn 9 m thành 10 m, nên đoạn từ cạnh trên xuống đáy nhỏ là 6 m (khác cạnh bên 5 m): hình gốc có hai nhãn "5 m" dễ lấy nhầm; giờ mỗi số đo sai làm chiều cao ra một đáp số riêng (5, 6, 10). Vòng 5: hai khoảng hai bên đáy lớn đổi 4 m → 2 m (nhãn 4 m trùng đáp số chiều cao 4 m: lấy nhầm nhãn vẫn được chấm đúng, bài học 4); đáy lớn 13 m, đáy nhỏ 7 m, cạnh bên vẫn 5 m.
 
 Kiểu hỏng: H1: đáy lớn không ghi trên hình (em suy ra 17 − 4 − 4 = 9); nếu hình gốc ghi 9 m thì chị cho ghi thêm. · H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c; vòng 4: cạnh bên (5 m) và đoạn phía trên (6 m) là hai mã riêng.
 
-Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): (17 + 10)·2 = 54; chiều cao 10 − 6 = 4, cạnh bên √(3² + 4²) = 5 khớp hình; đáy lớn 17 − 8 = 9; (9 + 3)·4 : 2 = 24; 24·100 000 = 2 400 000. Sai: 27, 170; 5, 6, 10; 48, 30, 36; 17 000 000, 5 400 000 — khác nhau và khác đáp án.
+Kiểm tra: Vòng 5 (python): (17 + 10)·2 = 54; chiều cao 10 − 6 = 4; cạnh bên √(3² + 4²) = 5; đáy lớn 17 − 2 − 2 = 13, đáy nhỏ 7; (13 + 7)·4 : 2 = 40; 40·100 000 = 4 000 000. Sai: 27, 170; 5, 6, 10; 80, 50, 60; 17 000 000, 5 400 000 — khác nhau, khác đáp án.
 
 Sửa vòng 4 (16/12): đổi chiều rộng vườn 9 → 10 m, đoạn phía trên đáy nhỏ 5 → 6 m (cạnh bên giữ 5 m), để hình không còn hai nhãn 5 m; đáp số mới 54 m, 4 m, 24 m², 2 400 000 đồng; thêm mã DOAN_TREN_LAM_CAO.
+
+Sửa vòng 5 (16/12 tự kiểm): đổi hai khoảng hai bên 4 m → 2 m (E(2; 0), F(15; 0), G(5; 4), H(12; 4)): đáy lớn 13 m, đáy nhỏ 7 m; ý c 40 m² (sai 80, 50, 60), ý d 4 000 000 đồng (sai 17 000 000, 5 400 000); ý a, b không đổi; hình: thêm hai điểm ẩn làm lề để nhãn "2 m", "10 m" không bị cắt mép khung.
 
 ### B4-03 · loi-di-chu-L-tien-lai (giu-nguyen, 3 phút)
 
@@ -349,15 +365,17 @@ Nguồn: [Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai](https
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Tính diện tích mảnh vườn. | H4 | `375` m² | `80` CHU_VI_THAY_DT; `40` NUA_CHU_VI |
-| b | Tính diện tích phần vườn trồng cà chua. | H5 | `299` m² | `295` TRU_TRUNG_GOC; `231` TRU_HAI_PHIA |
-| c | Biết mỗi m² chi phí trồng cà chua hết 15 000 đồng, mỗi m² thu hoạch bán được 25 000 đồng. Tính số tiền lãi bác Hoa thu được từ phần vườn trồng cà chua (tiền lãi là hiệu doanh thu và tổng chi phí). | H5 | `2990000` đồng | `7475000` DOANH_THU; `3750000` DUNG_CA_VUON |
+| a | Tính diện tích mảnh vườn. | H4 | `375` | `80` CHU_VI_THAY_DT; `40` NUA_CHU_VI |
+| b | Tính diện tích phần vườn trồng cà chua. | H5 | `299` | `295` TRU_TRUNG_GOC; `231` TRU_HAI_PHIA |
+| c | Biết mỗi m² chi phí trồng cà chua hết 15 000 đồng, mỗi m² thu hoạch bán được 25 000 đồng. Tính số tiền lãi bác Hoa thu được từ phần vườn trồng cà chua (tiền lãi là hiệu doanh thu và tổng chi phí). | H5 | `2990000` | `7475000` DOANH_THU; `3750000` DUNG_CA_VUON |
 
 Đổi cho máy: Giữ nguyên đề; ba ý như đề.
 
 Kiểu hỏng: H1: hình ghi rõ lối đi chạy dọc cạnh trên và cạnh phải (một dải mỗi chiều), tránh hiểu thành lối đi bao quanh. · H6: lối đi chữ L, khác B4-05 (bồn ở góc) và B4-01 (hình bình hành).
 
 Kiểm tra: Python: 25·15=375; 23·13=299 = 375 − (50+30−4); bẫy 295, 231; lãi 10000·299 = 2 990 000.
+
+Sửa vòng 5 (16/12 tự kiểm): hình: "Cà chua" dời vào giữa phần trồng (11,5; 6,5); thêm hai điểm ẩn làm lề để nhãn "15 m", "2 m" không bị cắt mép khung.
 
 ### B4-04 · lat-gach-doi-don-vi (giu-nguyen, 3 phút)
 
@@ -385,15 +403,17 @@ Nguồn: [Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương](https://thcs.toa
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Tính diện tích của cả mảnh vườn hình chữ nhật. | H4 | `240` m² | `64` CHU_VI; `32` NUA_CHU_VI |
-| b | Tính diện tích phần đất dùng để trồng cỏ. | H5 | `224` m² | `232` BON_CANH_NHAN_2; `236` TRU_MOT_BON |
-| c | Chi phí trồng 1 m² cỏ là 45 000 đồng. Tính tổng số tiền cần dùng để trồng cỏ cho phần đất còn lại đó. | H5 | `10080000` đồng | `10800000` DUNG_CA_VUON |
+| a | Tính diện tích của cả mảnh vườn hình chữ nhật. | H4 | `240` | `64` CHU_VI; `32` NUA_CHU_VI |
+| b | Tính diện tích phần đất dùng để trồng cỏ. | H5 | `224` | `232` BON_CANH_NHAN_2; `236` TRU_MOT_BON |
+| c | Chi phí trồng 1 m² cỏ là 45 000 đồng. Tính tổng số tiền cần dùng để trồng cỏ cho phần đất còn lại đó. | H5 | `10080000` | `10800000` DUNG_CA_VUON |
 
 Đổi cho máy: Giữ nguyên đề.
 
 Kiểu hỏng: H2: đáp án sai 232 (4.2 = 8) gộp lỗi "lấy cạnh nhân 4" và "cạnh nhân 2"; cả hai đều là không bình phương cạnh.
 
 Kiểm tra: Python: 20·12=240; 240−4·4=224; 224·45000 = 10 080 000; bẫy 232, 236, 10 800 000.
+
+Sửa vòng 5 (16/12 tự kiểm): hình: nhãn "2 m" chuyển sang cạnh trên của bồn hoa góc trái (đặt ngoài vườn, không đè bồn); thêm hai điểm ẩn làm lề để "12 m" không bị cắt.
 
 ### B4-06 · rao-coc-nua-chi-phi (doi-so, 3.5 phút) · CHỈ TỰ LUYỆN
 
@@ -481,3 +501,21 @@ Tự giải lại bằng Python: `/tmp/t6/gen_bai.py`, `gen_bai2.py` (97 phép k
 - B4-06: founder chốt chuyển sang tự luyện. Câu vẫn giữ trong `bai.json` với `"chi_tu_luyen": true`; `build.mjs` bỏ qua câu này khi sinh `bank6data.js`. BAI:B4 còn 5 câu (B4-01…05) cho câu đầu và câu hỏi lại.
 - `toan6/web/test.mjs`: số ý `ans` 106 → 102 (đúng 4 ý của B4-06), đã ghi chú trong test.
 
+## Vòng 5 (16/12, tech team tự kiểm: `toan6/review/TU-KIEM-2026-12-16.md`, QUYET-DINH 3f)
+| Câu | Đã sửa |
+|---|---|
+| B2-02 | A10: bỏ "(gõ các giá trị cách nhau bởi dấu ;)" chỉ có ở ý nhiều giá trị (lộ số nghiệm); web có lời nhắc gõ chung ở mọi ô. |
+| B2-03 | đổi "^" thô trong loi_giai và lo_hong ý b sang <sup>. |
+| B2-04 | A10: bỏ "(gõ các giá trị cách nhau bởi dấu ;)" chỉ có ở ý nhiều giá trị (lộ số nghiệm); web có lời nhắc gõ chung ở mọi ô. |
+| B2-05 | A10: bỏ "(gõ các giá trị cách nhau bởi dấu ;)" chỉ có ở ý nhiều giá trị (lộ số nghiệm); web có lời nhắc gõ chung ở mọi ô. |
+| B3-04 | viết lại ý a ngắn, cụ thể: "chia đều được … vào p phần thưởng khi nào?", 5 điều kiện kí hiệu tập hợp (ƯC ba số / BC ba số / ƯC bỏ sót vở / BC bỏ sót vở / B của tổng), không có chữ "nhất"; bỏ các phương án "= ƯCLN", "= BCNN", "= tổng". |
+| B3-05 | viết lại ý a ngắn, cụ thể: "chia đều được … vào t túi khi nào?", 5 phương án bằng lời "… chia hết cho t" (ba số / bỏ sót bóng xanh / chỉ bóng xanh / tổng / t chia hết cho cả ba), không có chữ "nhất", khác bộ C7-02 (kí hiệu ⋮) và B3-04 (kí hiệu tập hợp). |
+| B4-01 | hình: bỏ nhãn tổng "12 m" ở cạnh dưới (chồng "8 m", "4 m"; đề đã cho 12 m); nhãn vùng rút thành "Hoa"/"Cỏ" và dời Q(3; 2), R(9; 8) để cách nét ≥ 1 đơn vị. |
+| B4-02 | đổi hai khoảng hai bên 4 m → 2 m (E(2; 0), F(15; 0), G(5; 4), H(12; 4)): đáy lớn 13 m, đáy nhỏ 7 m; ý c 40 m² (sai 80, 50, 60), ý d 4 000 000 đồng (sai 17 000 000, 5 400 000); ý a, b không đổi; hình: thêm hai điểm ẩn làm lề để nhãn "2 m", "10 m" không bị cắt mép khung. |
+| B4-03 | hình: "Cà chua" dời vào giữa phần trồng (11,5; 6,5); thêm hai điểm ẩn làm lề để nhãn "15 m", "2 m" không bị cắt mép khung. |
+| B4-05 | hình: nhãn "2 m" chuyển sang cạnh trên của bồn hoa góc trái (đặt ngoài vườn, không đè bồn); thêm hai điểm ẩn làm lề để "12 m" không bị cắt. |
+
+- A10: bỏ lời nhắc cách gõ riêng ở ý nhiều giá trị (B2-02, B2-04, B2-05); web có lời nhắc chung ở mọi ô.
+- Ý a Bài 3 (B3-04, B3-05) và C7-02 nay hỏi "chia đều được … khi nào?" với ba bộ phương án khác nhau (kí hiệu ⋮ / kí hiệu tập hợp / lời); thử đoán theo hình thức đều trượt.
+- Hình B4-01, B4-03, B4-05, B4-02: nhãn vùng cách nét ≥ 1 đơn vị, bỏ nhãn tổng chồng nhãn thành phần, thêm điểm ẩn làm lề để nhãn không bị cắt. Đã xem lại bằng figPts + rsvg-convert (/tmp/fix6/render.mjs).
+- Không đổi số các câu chẩn đoán trùng đề luyện (QUYET-DINH 3f: đề luyện sẽ đổi số).

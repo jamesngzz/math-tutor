@@ -2378,13 +2378,18 @@ form .inp {
 }
 .figcell {
   margin: 0;
-  flex: 1 1 160px;
-  max-width: 220px;
+  flex: 1 1 170px;
+  max-width: 240px;
   text-align: center;
 }
 .figcell svg {
   width: 100%;
   height: auto;
+}
+/* 16/12: mỗi ô vẽ trên khung 380 px rồi thu vào ô ≤ 220 px nên chữ 15 px chỉ còn ~8,7 px (tự kiểm lớp 6: KCH-H1-02,
+   KCH-H1-03, KCH-D3-01). Chữ trong ô to hơn theo tỉ lệ thu nhỏ để hiện ~12–13 px. */
+.figcell .fig text {
+  font-size: 22px;
 }
 .figcell figcaption {
   font-weight: 600;

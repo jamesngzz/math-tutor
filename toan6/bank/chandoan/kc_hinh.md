@@ -129,3 +129,12 @@ Các script nằm trong `/tmp/kch6`: `gen1.py`, `gen2.py`, `gen3.py` sinh câu v
 - H1-01: 5 hình, đáp án Hình 4. Hình nhiễu mới (Hình 2) có 6 cạnh, 6 góc bằng nhau nhưng cạnh dài 2-1-1-2-1-1 đoạn ghép, nên phải kiểm cạnh bằng nhau chứ không chỉ đếm cạnh.
 - H3-01: thêm Q(6; 2) — DC = AB = 4 ô nhưng DC thẳng đứng. Kiểm bằng `/tmp/fix6/geo.py`: chỉ N cho hai cặp cạnh đối song song, không tự cắt.
 - H4-03 ý b: 4 đơn vị (m, m², m³, cm²) thay cho 2 — mục "Vấn đề mở" số 2 (ý b chỉ 2 lựa chọn) đã xử lý.
+
+## Vòng 5 (16/12, tech team tự kiểm: `toan6/review/TU-KIEM-2026-12-16.md`, QUYET-DINH 3f)
+| Câu | Đã sửa |
+|---|---|
+| KCH-H4-02 | hình: nhãn "12 cm" dời dưới AB lệch về phía B (không dính tên H); "5 cm" đặt bên phải nét đứt DH. |
+
+- KCH-H4-02: nhãn 12 cm, 5 cm dời sang điểm ẩn (không dính tên H, không đè nét đứt).
+- KCH-H1-02, KCH-H1-03, KCH-D3-01 (chữ quá nhỏ): KHÔNG sửa được bằng dữ liệu. Mỗi ô `cac_hinh` vẽ trên viewBox cố định 380 × 240 rồi thu vào ô rộng tối đa 220 px (CSS `.figcell`), chữ 15 px thành ~8,7 px bất kể toạ độ; đổi khung/đơn vị trong json không đổi tỉ lệ chữ. Cần sửa renderer (viewBox theo kích thước ô, hoặc chữ to hơn trong `.figcell`).
+- Không đổi số các câu chẩn đoán trùng đề luyện (QUYET-DINH 3f: đề luyện sẽ đổi số).

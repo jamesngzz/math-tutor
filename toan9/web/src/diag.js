@@ -925,6 +925,8 @@ export function figPts(h) {
   const cx = X((x0 + x1) / 2),
     cy = Y((y0 + y1) / 2);
   const hide = new Set(h.an_ten || []);
+  let bx0 = 0,
+    bx1 = W; // bề ngang thật của hình kể cả chữ nhãn (nới viewBox khi chữ vượt khung)
   // lớp 6 (16/12): điểm phụ của đường bấm chọn (u_…, v_…) không hiện tên; lưới ô vuông; đường/điểm bấm chọn có nhãn
   (h.chon || []).forEach((c) => (c.duong || []).forEach((k) => hide.add(k)));
   if (h.luoi && h.luoi.tu && h.luoi.den) {
@@ -1027,7 +1029,12 @@ export function figPts(h) {
       // 16/12: nhãn căn giữa tại điểm lệch 14 px thì với cạnh đứng nửa chữ đè lên nét ("|0 m"). Lệch ngang là chủ
       // yếu → neo đầu chữ (start/end) cách cạnh 8 px; lệch dọc → căn giữa, chữ nằm hẳn trên hoặc dưới cạnh.
       if (Math.abs(ux) > 0.6) {
-        g += `<text x="${mx + ux * 8}" y="${my + uy * 8 + 4}" text-anchor="${ux > 0 ? 'start' : 'end'}" class="lab">${esc(n.text)}</text>`;
+        const tx = mx + ux * 8,
+          tw = String(n.text).length * 8.2;
+        // chữ neo ra ngoài có thể vượt khung: nới khung (viewBox) theo bề ngang ước của chữ (16/12: "4 m" bị cắt "4 r")
+        if (ux > 0) bx1 = Math.max(bx1, tx + tw + 4);
+        else bx0 = Math.min(bx0, tx - tw - 4);
+        g += `<text x="${tx}" y="${my + uy * 8 + 4}" text-anchor="${ux > 0 ? 'start' : 'end'}" class="lab">${esc(n.text)}</text>`;
         return;
       }
       x = mx + ux * off;
@@ -1038,9 +1045,12 @@ export function figPts(h) {
       // nét phía trên); điểm có tên hiện: nhãn lên trên điểm như cũ
       y += hide.has(n.diem) ? 4 : -14;
     } else return;
+    const hw = (String(n.text).length * 8.2) / 2 + 4;
+    bx0 = Math.min(bx0, x - hw);
+    bx1 = Math.max(bx1, x + hw);
     g += `<text x="${x}" y="${y}" text-anchor="middle" class="lab">${esc(n.text)}</text>`;
   });
-  return `<svg class="fig" viewBox="0 0 ${W} ${H}" role="img">${g}</svg>`;
+  return `<svg class="fig" viewBox="${bx0} 0 ${bx1 - bx0} ${H}" role="img">${g}</svg>`;
 }
 
 export function fig(f) {

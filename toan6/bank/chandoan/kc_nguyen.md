@@ -113,3 +113,16 @@ Cần chị chốt chọn dạng nào và có cần bảng loại lỗi riêng c
 
 - Z6-03 giữ nguyên (founder chốt 16/12).
 - Z2-04 không đổi; số liệu −102, −114 chỉ còn ở Z2-04.
+
+## Vòng 5 (16/12, tech team tự kiểm: `toan6/review/TU-KIEM-2026-12-16.md`, QUYET-DINH 3f)
+| Câu | Đã sửa |
+|---|---|
+| Z5-04 | bỏ khỏi chẩn đoán (tải đọc quá cao, QUYET-DINH 3f); Z5 còn Z5-01…03. |
+| Z7-01 | A10: bỏ lời nhắc cách gõ riêng trong câu hỏi ("Gõ một số" / "Gõ tất cả giá trị…" lộ số nghiệm); mọi câu Z7 cùng lời "Giá trị của x:", web có lời nhắc gõ chung ở mọi ô. |
+| Z7-02 | A10: bỏ lời nhắc cách gõ riêng trong câu hỏi ("Gõ một số" / "Gõ tất cả giá trị…" lộ số nghiệm); mọi câu Z7 cùng lời "Giá trị của x:", web có lời nhắc gõ chung ở mọi ô. |
+| Z7-03 | A10: bỏ lời nhắc cách gõ riêng trong câu hỏi ("Gõ một số" / "Gõ tất cả giá trị…" lộ số nghiệm); mọi câu Z7 cùng lời "Giá trị của x:", web có lời nhắc gõ chung ở mọi ô. |
+| Z7-04 | A10: bỏ lời nhắc cách gõ riêng trong câu hỏi ("Gõ một số" / "Gõ tất cả giá trị…" lộ số nghiệm); mọi câu Z7 cùng lời "Giá trị của x:", web có lời nhắc gõ chung ở mọi ô. |
+
+- Z5-04 chuyển sang tự luyện (`chi_tu_luyen: true`, build bỏ qua); Z5 còn Z5-01…03. `toan6/web/test.mjs`: số ý multi 16 → 15 (ghi chú trong test).
+- Z7-01…04: lời hỏi chung "Giá trị của x:" (A10).
+- Không đổi số các câu chẩn đoán trùng đề luyện (QUYET-DINH 3f: đề luyện sẽ đổi số).

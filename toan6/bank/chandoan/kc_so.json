@@ -1576,7 +1576,7 @@
    "y": [
     {
      "nhan": "",
-     "hoi": "Mẫu chung nhỏ nhất bằng bao nhiêu? (gõ một số)",
+     "hoi": "Mẫu chung nhỏ nhất bằng bao nhiêu?",
      "kieu": "ans",
      "dap_an": "120",
      "chap_nhan": [
@@ -1622,7 +1622,8 @@
    "ban_giay": "Câu gốc: tìm x, biết x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700 (trình bày). Câu này đo cùng kĩ năng BCNN ba số trong dạng quy đồng mẫu.",
    "tren_may": "Gõ mẫu chung nhỏ nhất (một số hoặc tích).",
    "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): BCNN(8, 12, 15) = 120; tích 1440; số mũ nhỏ nhất 2·3·5 = 30; BCNN(8, 12) = 24; ƯCLN = 1; ba phân số đã tối giản. Đáp án sai khác 120 và khác nhau.",
-   "sua_vong": "4 (16/12): đổi sang biến thể khác của C6: mẫu chung nhỏ nhất khi quy đồng 5/8; 7/12; 4/15 (đáp số 120), để không trùng thao tác \"BC trong khoảng / dưới một số\" với C6-03 và không trùng số với B3-01."
+   "sua_vong": "5 (16/12 tự kiểm): A10: bỏ \"(gõ một số)\" (lời nhắc riêng, lại mâu thuẫn với chap_nhan nhận dạng tích).",
+   "sua_vong_4": "4 (16/12): đổi sang biến thể khác của C6: mẫu chung nhỏ nhất khi quy đồng 5/8; 7/12; 4/15 (đáp số 120), để không trùng thao tác \"BC trong khoảng / dưới một số\" với C6-03 và không trùng số với B3-01."
   },
   {
    "id": "C6-03",
@@ -1811,49 +1812,43 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Gọi k là một số túi quà chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của k gồm:",
+     "hoi": "Lớp chia được 48 lốc sữa và 72 quyển vở đều vào k túi khi nào?",
      "kieu": "choice",
-     "dap_an": "các ước chung của 48 và 72",
+     "dap_an": "48 ⋮ k và 72 ⋮ k",
      "chap_nhan": [],
      "loi_giai": [
-      "Số túi k chia được khi 48 ⋮ k và 72 ⋮ k, nên các giá trị có thể của k là các ước chung của 48 và 72: ƯC(48, 72) = {1; 2; 3; 4; 6; 8; 12; 24}.",
-      "Ư(120) có thêm 5, 10, …; Ư(48) có thêm 16, 48 (72 không chia hết cho 16); ƯCLN chỉ là giá trị lớn nhất (dùng ở ý b)."
+      "Mỗi túi có số lốc sữa như nhau và số quyển vở như nhau khi 48 chia hết cho k và 72 chia hết cho k (k là một ước chung của 48 và 72).",
+      "Chỉ 48 ⋮ k chưa đủ (k = 16: 72 không chia hết cho 16); (48 + 72) ⋮ k chưa đủ (k = 5)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "các số chia hết cho cả 48 và 72",
+       "dap_an": "k ⋮ 48 và k ⋮ 72",
        "ma": "NHAM_BC",
-       "lo_hong": "Nhầm ước chung với bội chung."
+       "lo_hong": "Nhầm ước chung với bội chung (đảo chiều chia hết)."
       },
       {
-       "dap_an": "chỉ một số là ƯCLN(48, 72)",
-       "ma": "CHI_UCLN",
-       "lo_hong": "Nghĩ chỉ chia được đúng ƯCLN túi (nhầm \"một ước chung\" với \"ước chung lớn nhất\")."
+       "dap_an": "48 ⋮ k",
+       "ma": "CHI_MOT_LOAI",
+       "lo_hong": "Chỉ xét chia đều sữa, quên điều kiện chia đều vở."
       },
       {
-       "dap_an": "chỉ một số là BCNN(48, 72)",
-       "ma": "NHAM_BCNN",
-       "lo_hong": "Nhầm bài chia quà thành BCNN."
-      },
-      {
-       "dap_an": "các ước của 48 + 72",
+       "dap_an": "(48 + 72) ⋮ k",
        "ma": "GOP_TONG",
        "lo_hong": "Gộp sữa và vở rồi chia đều tổng 120 món, không giữ điều kiện mỗi loại chia đều."
       },
       {
-       "dap_an": "chỉ các ước của 48",
-       "ma": "CHI_MOT_LOAI",
-       "lo_hong": "Chỉ xét chia đều sữa, quên điều kiện chia đều vở."
+       "dap_an": "k ⋮ 48 hoặc k ⋮ 72",
+       "ma": "BOI_MOT_TRONG_HAI",
+       "lo_hong": "Nhầm sang bội và cho rằng chỉ cần một trong hai loại."
       }
      ],
      "manh": "C7",
      "phuong_an": [
-      "các số chia hết cho cả 48 và 72",
-      "chỉ một số là ƯCLN(48, 72)",
-      "các ước chung của 48 và 72",
-      "chỉ một số là BCNN(48, 72)",
-      "các ước của 48 + 72",
-      "chỉ các ước của 48"
+      "k ⋮ 48 và k ⋮ 72",
+      "48 ⋮ k",
+      "48 ⋮ k và 72 ⋮ k",
+      "(48 + 72) ⋮ k",
+      "k ⋮ 48 hoặc k ⋮ 72"
      ]
     },
     {
@@ -1925,15 +1920,16 @@
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
-    "H2 (vòng 4): bộ phương án riêng cho câu này, câu ngắn cùng độ dài, không chú thích trong ngoặc; ranh giới BCNN / một bội chung (ƯCLN / một ước chung) tách bằng cách hỏi điều luôn đúng về MỘT giá trị (chưa xét \"nhiều nhất/ít nhất\"); thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt.",
+    "H2 (vòng 5): ý a hỏi điều kiện chia hết cụ thể, không có chữ \"nhất\", 5 phương án viết bằng kí hiệu ⋮ (khác bộ phương án B3-04, B3-05); thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) không vượt mức ngẫu nhiên. \"Nhiều nhất\" đo ở ý b.",
     "H3: tách nhận dạng, số túi, câu hỏi phụ.",
     "Ý c chỉ chấm theo đáp số ý b em gõ (sai b mà c đúng theo b thì ghi lỗi ở b, không ở c) — cần bộ chấm hỗ trợ; nếu chưa có thì chấm c theo đáp án chuẩn và ghi chú."
    ],
    "phut": 3,
    "ban_giay": "Bài 3 tự luận 2đ.",
-   "tren_may": "Tách 3 ý. Ý a (vòng 4) hỏi tập các số túi chia được (không xét \"nhiều nhất\"), để chữ \"nhiều nhất\" của đề không chỉ thẳng ra ƯCLN; \"nhiều nhất\" đo ở ý b (24 hay 12). Phần trình bày đo ở Phần 3.",
-   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): các k chia được = {1; 2; 3; 4; 6; 8; 12; 24} = ƯC(48, 72); khác Ư(120), khác Ư(48), khác {24}, {144}; ý b 24, ý c 2 và 3. Đoán theo hình thức: đều trượt.",
-   "sua_vong": "4 (16/12): viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả hai / chỉ ƯCLN / chỉ BCNN / ước của tổng / chỉ ước của 48); bỏ chú thích; từ khoá \"nhiều nhất\" không còn chỉ ra đáp án."
+   "tren_may": "Tách 3 ý. Ý a (vòng 5) hỏi điều kiện để chia đều được k túi, viết bằng kí hiệu chia hết, không có chữ \"nhất\"; \"nhiều nhất\" đo ở ý b (24 hay 12). Phần trình bày đo ở Phần 3.",
+   "kiem_tra": "Vòng 5: /tmp/fix6/verify5.py (duyệt k, p, t từ 1 đến 1999) — chỉ phương án đúng tương đương với điều kiện chia đều; mọi phương án sai không tương đương (k = 16, 5, 48 phản ví dụ); ý b 24, ý c 2 và 3. Đoán theo hình thức: đều trượt.",
+   "sua_vong": "5 (16/12 tự kiểm): viết lại ý a ngắn, cụ thể: \"chia được … đều vào k túi khi nào?\", 5 điều kiện chia hết (48 ⋮ k và 72 ⋮ k / k ⋮ 48 và k ⋮ 72 / 48 ⋮ k / (48 + 72) ⋮ k / k ⋮ 48 hoặc k ⋮ 72), khác bộ của B3-04, B3-05.",
+   "sua_vong_4": "4 (16/12): viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả hai / chỉ ƯCLN / chỉ BCNN / ước của tổng / chỉ ước của 48); bỏ chú thích; từ khoá \"nhiều nhất\" không còn chỉ ra đáp án."
   },
   {
    "id": "C7-03",

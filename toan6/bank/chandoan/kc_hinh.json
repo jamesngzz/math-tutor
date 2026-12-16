@@ -2298,6 +2298,14 @@
      "H": [
       4.899,
       0
+     ],
+     "L12": [
+      8.6,
+      -0.9
+     ],
+     "L5": [
+      6.5,
+      2.5
      ]
     },
     "doan": [
@@ -2328,22 +2336,16 @@
      {
       "giua": [
        "A",
-       "B"
-      ],
-      "text": "12 cm"
-     },
-     {
-      "giua": [
-       "A",
        "D"
       ],
       "text": "7 cm"
      },
      {
-      "giua": [
-       "D",
-       "H"
-      ],
+      "diem": "L12",
+      "text": "12 cm"
+     },
+     {
+      "diem": "L5",
       "text": "5 cm"
      }
     ],
@@ -2353,6 +2355,10 @@
       "tu": "D",
       "den": "B"
      }
+    ],
+    "an_ten": [
+     "L12",
+     "L5"
     ]
    },
    "y": [
@@ -2396,7 +2402,8 @@
     "H1: đề nói rõ DH là chiều cao, H trên AB, không phải đoán."
    ],
    "phut": 1,
-   "kiem_tra": "Script: dựng D = (√24; 5) để AD = 7, chiều cao 5; S = 12·5 = 60; 12·7 = 84; 60/2 = 30; 2(12+7) = 38. Bốn giá trị khác nhau."
+   "kiem_tra": "Script: dựng D = (√24; 5) để AD = 7, chiều cao 5; S = 12·5 = 60; 12·7 = 84; 60/2 = 30; 2(12+7) = 38. Bốn giá trị khác nhau.",
+   "sua_vong": "5 (16/12 tự kiểm): hình: nhãn \"12 cm\" dời dưới AB lệch về phía B (không dính tên H); \"5 cm\" đặt bên phải nét đứt DH."
   },
   {
    "id": "KCH-H4-03",

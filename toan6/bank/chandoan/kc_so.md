@@ -118,3 +118,13 @@ Script cũng kiểm:
 - C6-02, N2-04 giữ `nguon` cũ theo luật vòng 4 (không đổi nguồn); `quan_he` = phat-trien, lý do ghi trong `da_doi`. Dạng mẫu chung nhỏ nhất có trong đề cương Giảng Võ 2 (KIEN-THUC-HK1.md), chưa thấy trong 37 đề đã đọc — chị xem có giữ không.
 - Thử đoán theo hình thức sau khi sửa (`/tmp/fix6/guess.mjs`: giống các phương án khác nhất / dài nhất / lạc nhất / ngắn nhất): C7-01…04, N2-02 đều trượt; N2-03 (lưới 2×2), N2-04, N4-01 (đủ 6 hoán vị) bằng đúng mức ngẫu nhiên.
 - Kiểm tra: `/tmp/fix6/verify.py` giải lại độc lập mọi câu trên; kết quả ghi trong `kiem_tra` từng câu.
+
+## Vòng 5 (16/12, tech team tự kiểm: `toan6/review/TU-KIEM-2026-12-16.md`, QUYET-DINH 3f)
+| Câu | Đã sửa |
+|---|---|
+| C6-02 | A10: bỏ "(gõ một số)" (lời nhắc riêng, lại mâu thuẫn với chap_nhan nhận dạng tích). |
+| C7-02 | viết lại ý a ngắn, cụ thể: "chia được … đều vào k túi khi nào?", 5 điều kiện chia hết (48 ⋮ k và 72 ⋮ k / k ⋮ 48 và k ⋮ 72 / 48 ⋮ k / (48 + 72) ⋮ k / k ⋮ 48 hoặc k ⋮ 72), khác bộ của B3-04, B3-05. |
+
+- C6-02: bỏ "(gõ một số)".
+- C7-02 ý a: 5 điều kiện viết bằng kí hiệu ⋮, không có chữ "nhất".
+- Không đổi số các câu chẩn đoán trùng đề luyện (QUYET-DINH 3f: đề luyện sẽ đổi số).

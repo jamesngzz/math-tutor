@@ -1141,7 +1141,9 @@
    ],
    "phut": 2,
    "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): bỏ ngoặc 2025 − (122 + 2025) + (122 − 325) = 2025 − 122 − 2025 + 122 − 325: dấu đứng trước A, B, D là −; đáp án {A, B, D} không đổi; giá trị −325 khớp.",
-   "sua_vong": "4 (16/12): sửa chữ câu hỏi: hỏi số hạng nào có dấu − đứng ngay trước trong biểu thức sau khi bỏ ngoặc (thay \"mang dấu −\", tránh hiểu thành \"bị đổi dấu\"); đáp án không đổi (A, B, D)."
+   "sua_vong": "5 (16/12 tự kiểm): bỏ khỏi chẩn đoán (tải đọc quá cao, QUYET-DINH 3f); Z5 còn Z5-01…03.",
+   "chi_tu_luyen": true,
+   "sua_vong_4": "4 (16/12): sửa chữ câu hỏi: hỏi số hạng nào có dấu − đứng ngay trước trong biểu thức sau khi bỏ ngoặc (thay \"mang dấu −\", tránh hiểu thành \"bị đổi dấu\"); đáp án không đổi (A, B, D)."
   },
   {
    "id": "Z6-01",
@@ -1437,7 +1439,7 @@
    "y": [
     {
      "nhan": "",
-     "hoi": "x = ? Gõ một số (số âm gõ dấu − hoặc -).",
+     "hoi": "Giá trị của x:",
      "kieu": "ans",
      "dap_an": "−2",
      "chap_nhan": [
@@ -1476,7 +1478,8 @@
     "Đúng lỗi trong manh.json Z7."
    ],
    "phut": 1,
-   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau.",
+   "sua_vong": "5 (16/12 tự kiểm): A10: bỏ lời nhắc cách gõ riêng trong câu hỏi (\"Gõ một số\" / \"Gõ tất cả giá trị…\" lộ số nghiệm); mọi câu Z7 cùng lời \"Giá trị của x:\", web có lời nhắc gõ chung ở mọi ô."
   },
   {
    "id": "Z7-02",
@@ -1499,7 +1502,7 @@
    "y": [
     {
      "nhan": "",
-     "hoi": "x = ? Gõ một số (số âm gõ dấu − hoặc -).",
+     "hoi": "Giá trị của x:",
      "kieu": "ans",
      "dap_an": "99",
      "chap_nhan": [
@@ -1530,7 +1533,8 @@
     "Mã TRU_AM_KHONG_DOI_DAU quy về Z4, không quy Z7: ghi rõ trong lo_hong."
    ],
    "phut": 1,
-   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau.",
+   "sua_vong": "5 (16/12 tự kiểm): A10: bỏ lời nhắc cách gõ riêng trong câu hỏi (\"Gõ một số\" / \"Gõ tất cả giá trị…\" lộ số nghiệm); mọi câu Z7 cùng lời \"Giá trị của x:\", web có lời nhắc gõ chung ở mọi ô."
   },
   {
    "id": "Z7-03",
@@ -1553,7 +1557,7 @@
    "y": [
     {
      "nhan": "",
-     "hoi": "Gõ tất cả giá trị của x, cách nhau bằng dấu ;",
+     "hoi": "Giá trị của x:",
      "kieu": "ans",
      "dap_an": "3; 4",
      "chap_nhan": [
@@ -1601,7 +1605,8 @@
     "Tần suất: tích bằng 0 có ở 8/24 đề cuối HK1 (DE-HK1-HANOI.md); trong de.json thấy ở Cụm 14, Đông Anh, Ngọc Lâm 25–26, Phúc Đồng 25–26, Đỗ Ngọc Du, Ngọc Lâm 24–25, Phan Đình Giót. Giữ; hai thừa số bậc nhất, nghiệm nguyên dương."
    ],
    "phut": 1,
-   "kiem_tra": "Script /tmp/kcng/check.py: duyệt x nguyên từ −300 đến 300 thoả điều kiện, ra đúng tập đáp án; các đáp án sai (dạng tập) khác đáp án đúng và khác nhau."
+   "kiem_tra": "Script /tmp/kcng/check.py: duyệt x nguyên từ −300 đến 300 thoả điều kiện, ra đúng tập đáp án; các đáp án sai (dạng tập) khác đáp án đúng và khác nhau.",
+   "sua_vong": "5 (16/12 tự kiểm): A10: bỏ lời nhắc cách gõ riêng trong câu hỏi (\"Gõ một số\" / \"Gõ tất cả giá trị…\" lộ số nghiệm); mọi câu Z7 cùng lời \"Giá trị của x:\", web có lời nhắc gõ chung ở mọi ô."
   },
   {
    "id": "Z7-04",
@@ -1624,7 +1629,7 @@
    "y": [
     {
      "nhan": "",
-     "hoi": "x = ? Gõ một số (số âm gõ dấu − hoặc -).",
+     "hoi": "Giá trị của x:",
      "kieu": "ans",
      "dap_an": "1",
      "chap_nhan": [
@@ -1667,7 +1672,8 @@
     "H2: đáp số 1 không lộ."
    ],
    "phut": 2,
-   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau.",
+   "sua_vong": "5 (16/12 tự kiểm): A10: bỏ lời nhắc cách gõ riêng trong câu hỏi (\"Gõ một số\" / \"Gõ tất cả giá trị…\" lộ số nghiệm); mọi câu Z7 cùng lời \"Giá trị của x:\", web có lời nhắc gõ chung ở mọi ô."
   },
   {
    "id": "Z9-01",

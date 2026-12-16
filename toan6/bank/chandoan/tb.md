@@ -126,3 +126,13 @@ Vị trí lỗi sau khi sửa (để không bấm theo thói quen):
 - Loại 5: TB5-02 đầu bài (dòng 1–2), TB5-01 giữa bài (dòng 4–5), TB5-03 cuối bài (dòng 7–8); mỗi lời giải có câu "Vậy" đúng ở ý khác.
 - TB1-01, TB1-03 giữ nguyên (founder chốt 16/12).
 
+## Vòng 5 (16/12, tech team tự kiểm: `toan6/review/TU-KIEM-2026-12-16.md`, QUYET-DINH 3f)
+| Câu | Đã sửa |
+|---|---|
+| TB2-03 | thêm G0, L0 vào loc (chỗ thiếu lập luận có thể nhìn là trước/tại dòng tính ƯCLN). |
+| TB4-03 | bỏ "Em hãy" ở đề (câu hỏi không xưng hô). |
+| TB5-02 | hình: nhãn "20 m" dời vào bên phải nét đứt AD; hai nhãn "3 m" đặt dưới đáy, lệch ra ngoài tên D, C; thêm lề dưới (điểm ẩn) để không bị cắt mép khung. |
+| TB5-03 | thêm câu "Vậy diện tích mảnh đất là 600 m²" cho ý a (dòng 2) để lời giải chỉ còn đúng một lỗi; lỗi ở dòng 8–9 (loc L7, L8). |
+
+- TB4-03 bỏ "Em hãy"; TB5-03 thêm câu Vậy cho ý a (lỗi dời sang dòng 8–9); TB2-03 loc thêm G0, L0; TB5-02 nhãn hình 20 m, 3 m dời, thêm lề dưới.
+- Không đổi số các câu chẩn đoán trùng đề luyện (QUYET-DINH 3f: đề luyện sẽ đổi số).

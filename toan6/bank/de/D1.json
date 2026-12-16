@@ -882,10 +882,10 @@
     "do_tin_cay": "nguyen-van",
     "doc_qua": "toan6/research/de.json (nguon_doc = pdf-chu, do_tin_cay = cao); không mở lại được PDF gốc (máy chủ chặn), hình và biểu điểm theo hinh_mo_ta và bieu_diem_trinh_bay trong de.json"
    },
-   "quan_he": "giu-nguyen",
+   "quan_he": "doi-so",
    "ban_giay": "Trả lời ngắn: viết biểu thức sau khi bỏ ngoặc (đáp án gốc 2025 − 5 + 9 − 2026).",
    "tren_may": "Giữ nguyên câu hỏi; em gõ biểu thức số. Chấm theo tập số hạng có dấu (luật chấm và danh sách chap_nhan lấy nguyên từ chandoan Z5-01, cùng câu gốc). Hỏi biểu thức chứ không hỏi giá trị vì giá trị 3 không đo được quy tắc dấu ngoặc.",
-   "de_bai": "Khi bỏ dấu ngoặc trong biểu thức 2025 − (5 − 9 + 2026) ta được biểu thức:",
+   "de_bai": "Khi bỏ dấu ngoặc trong biểu thức 2026 − (8 − 15 + 2027) ta được biểu thức:",
    "hinh": null,
    "y": [
     {
@@ -894,201 +894,199 @@
      "diem": 0.25,
      "hoi": "Gõ biểu thức sau khi bỏ dấu ngoặc (chưa tính ra kết quả).",
      "kieu": "ans",
-     "dap_an": "2025 − 5 + 9 − 2026",
+     "dap_an": "2026 − 8 + 15 − 2027",
      "chap_nhan": [
-      "2025−5+9−2026",
-      "2025 - 5 + 9 - 2026",
-      "2025-5+9-2026",
-      "+2025 − 5 + 9 − 2026",
-      "+2025−5+9−2026",
-      "+2025 - 5 + 9 - 2026",
-      "+2025-5+9-2026",
-      "2025 − 5 − 2026 + 9",
-      "2025−5−2026+9",
-      "2025 - 5 - 2026 + 9",
-      "2025-5-2026+9",
-      "+2025 − 5 − 2026 + 9",
-      "+2025−5−2026+9",
-      "+2025 - 5 - 2026 + 9",
-      "+2025-5-2026+9",
-      "2025 + 9 − 5 − 2026",
-      "2025+9−5−2026",
-      "2025 + 9 - 5 - 2026",
-      "2025+9-5-2026",
-      "+2025 + 9 − 5 − 2026",
-      "+2025+9−5−2026",
-      "+2025 + 9 - 5 - 2026",
-      "+2025+9-5-2026",
-      "2025 + 9 − 2026 − 5",
-      "2025+9−2026−5",
-      "2025 + 9 - 2026 - 5",
-      "2025+9-2026-5",
-      "+2025 + 9 − 2026 − 5",
-      "+2025+9−2026−5",
-      "+2025 + 9 - 2026 - 5",
-      "+2025+9-2026-5",
-      "2025 − 2026 − 5 + 9",
-      "2025−2026−5+9",
-      "2025 - 2026 - 5 + 9",
-      "2025-2026-5+9",
-      "+2025 − 2026 − 5 + 9",
-      "+2025−2026−5+9",
-      "+2025 - 2026 - 5 + 9",
-      "+2025-2026-5+9",
-      "2025 − 2026 + 9 − 5",
-      "2025−2026+9−5",
-      "2025 - 2026 + 9 - 5",
-      "2025-2026+9-5",
-      "+2025 − 2026 + 9 − 5",
-      "+2025−2026+9−5",
-      "+2025 - 2026 + 9 - 5",
-      "+2025-2026+9-5",
-      "−5 + 2025 + 9 − 2026",
-      "−5+2025+9−2026",
-      "-5 + 2025 + 9 - 2026",
-      "-5+2025+9-2026",
-      "−5 + 2025 − 2026 + 9",
-      "−5+2025−2026+9",
-      "-5 + 2025 - 2026 + 9",
-      "-5+2025-2026+9",
-      "−5 + 9 + 2025 − 2026",
-      "−5+9+2025−2026",
-      "-5 + 9 + 2025 - 2026",
-      "-5+9+2025-2026",
-      "−5 + 9 − 2026 + 2025",
-      "−5+9−2026+2025",
-      "-5 + 9 - 2026 + 2025",
-      "-5+9-2026+2025",
-      "−5 − 2026 + 2025 + 9",
-      "−5−2026+2025+9",
-      "-5 - 2026 + 2025 + 9",
-      "-5-2026+2025+9",
-      "−5 − 2026 + 9 + 2025",
-      "−5−2026+9+2025",
-      "-5 - 2026 + 9 + 2025",
-      "-5-2026+9+2025",
-      "9 + 2025 − 5 − 2026",
-      "9+2025−5−2026",
-      "9 + 2025 - 5 - 2026",
-      "9+2025-5-2026",
-      "+9 + 2025 − 5 − 2026",
-      "+9+2025−5−2026",
-      "+9 + 2025 - 5 - 2026",
-      "+9+2025-5-2026",
-      "9 + 2025 − 2026 − 5",
-      "9+2025−2026−5",
-      "9 + 2025 - 2026 - 5",
-      "9+2025-2026-5",
-      "+9 + 2025 − 2026 − 5",
-      "+9+2025−2026−5",
-      "+9 + 2025 - 2026 - 5",
-      "+9+2025-2026-5",
-      "9 − 5 + 2025 − 2026",
-      "9−5+2025−2026",
-      "9 - 5 + 2025 - 2026",
-      "9-5+2025-2026",
-      "+9 − 5 + 2025 − 2026",
-      "+9−5+2025−2026",
-      "+9 - 5 + 2025 - 2026",
-      "+9-5+2025-2026",
-      "9 − 5 − 2026 + 2025",
-      "9−5−2026+2025",
-      "9 - 5 - 2026 + 2025",
-      "9-5-2026+2025",
-      "+9 − 5 − 2026 + 2025",
-      "+9−5−2026+2025",
-      "+9 - 5 - 2026 + 2025",
-      "+9-5-2026+2025",
-      "9 − 2026 + 2025 − 5",
-      "9−2026+2025−5",
-      "9 - 2026 + 2025 - 5",
-      "9-2026+2025-5",
-      "+9 − 2026 + 2025 − 5",
-      "+9−2026+2025−5",
-      "+9 - 2026 + 2025 - 5",
-      "+9-2026+2025-5",
-      "9 − 2026 − 5 + 2025",
-      "9−2026−5+2025",
-      "9 - 2026 - 5 + 2025",
-      "9-2026-5+2025",
-      "+9 − 2026 − 5 + 2025",
-      "+9−2026−5+2025",
-      "+9 - 2026 - 5 + 2025",
-      "+9-2026-5+2025",
-      "−2026 + 2025 − 5 + 9",
-      "−2026+2025−5+9",
-      "-2026 + 2025 - 5 + 9",
-      "-2026+2025-5+9",
-      "−2026 + 2025 + 9 − 5",
-      "−2026+2025+9−5",
-      "-2026 + 2025 + 9 - 5",
-      "-2026+2025+9-5",
-      "−2026 − 5 + 2025 + 9",
-      "−2026−5+2025+9",
-      "-2026 - 5 + 2025 + 9",
-      "-2026-5+2025+9",
-      "−2026 − 5 + 9 + 2025",
-      "−2026−5+9+2025",
-      "-2026 - 5 + 9 + 2025",
-      "-2026-5+9+2025",
-      "−2026 + 9 + 2025 − 5",
-      "−2026+9+2025−5",
-      "-2026 + 9 + 2025 - 5",
-      "-2026+9+2025-5",
-      "−2026 + 9 − 5 + 2025",
-      "−2026+9−5+2025",
-      "-2026 + 9 - 5 + 2025",
-      "-2026+9-5+2025",
-      "2025 + (−5) + 9 + (−2026)",
-      "2025 -5 +9 -2026",
-      "2025- 5+ 9- 2026",
-      "2025 − 5 + 9 − 2 026",
-      "2 025 − 5 + 9 − 2 026",
-      "2025, −5, +9, −2026",
-      "2025; −5; +9; −2026",
-      "2025, -5, 9, -2026",
-      "2025 + −5 + 9 + −2026",
-      "2025 + (-5) + 9 + (-2026)"
+      "+15 + 2026 - 2027 - 8",
+      "+15 + 2026 - 8 - 2027",
+      "+15 + 2026 − 2027 − 8",
+      "+15 + 2026 − 8 − 2027",
+      "+15 - 2027 + 2026 - 8",
+      "+15 - 2027 - 8 + 2026",
+      "+15 - 8 + 2026 - 2027",
+      "+15 - 8 - 2027 + 2026",
+      "+15 − 2027 + 2026 − 8",
+      "+15 − 2027 − 8 + 2026",
+      "+15 − 8 + 2026 − 2027",
+      "+15 − 8 − 2027 + 2026",
+      "+15+2026-2027-8",
+      "+15+2026-8-2027",
+      "+15+2026−2027−8",
+      "+15+2026−8−2027",
+      "+15-2027+2026-8",
+      "+15-2027-8+2026",
+      "+15-8+2026-2027",
+      "+15-8-2027+2026",
+      "+15−2027+2026−8",
+      "+15−2027−8+2026",
+      "+15−8+2026−2027",
+      "+15−8−2027+2026",
+      "+2026 + 15 - 2027 - 8",
+      "+2026 + 15 - 8 - 2027",
+      "+2026 + 15 − 2027 − 8",
+      "+2026 + 15 − 8 − 2027",
+      "+2026 - 2027 + 15 - 8",
+      "+2026 - 2027 - 8 + 15",
+      "+2026 - 8 + 15 - 2027",
+      "+2026 - 8 - 2027 + 15",
+      "+2026 − 2027 + 15 − 8",
+      "+2026 − 2027 − 8 + 15",
+      "+2026 − 8 + 15 − 2027",
+      "+2026 − 8 − 2027 + 15",
+      "+2026+15-2027-8",
+      "+2026+15-8-2027",
+      "+2026+15−2027−8",
+      "+2026+15−8−2027",
+      "+2026-2027+15-8",
+      "+2026-2027-8+15",
+      "+2026-8+15-2027",
+      "+2026-8-2027+15",
+      "+2026−2027+15−8",
+      "+2026−2027−8+15",
+      "+2026−8+15−2027",
+      "+2026−8−2027+15",
+      "-2027 + 15 + 2026 - 8",
+      "-2027 + 15 - 8 + 2026",
+      "-2027 + 2026 + 15 - 8",
+      "-2027 + 2026 - 8 + 15",
+      "-2027 - 8 + 15 + 2026",
+      "-2027 - 8 + 2026 + 15",
+      "-2027+15+2026-8",
+      "-2027+15-8+2026",
+      "-2027+2026+15-8",
+      "-2027+2026-8+15",
+      "-2027-8+15+2026",
+      "-2027-8+2026+15",
+      "-8 + 15 + 2026 - 2027",
+      "-8 + 15 - 2027 + 2026",
+      "-8 + 2026 + 15 - 2027",
+      "-8 + 2026 - 2027 + 15",
+      "-8 - 2027 + 15 + 2026",
+      "-8 - 2027 + 2026 + 15",
+      "-8+15+2026-2027",
+      "-8+15-2027+2026",
+      "-8+2026+15-2027",
+      "-8+2026-2027+15",
+      "-8-2027+15+2026",
+      "-8-2027+2026+15",
+      "15 + 2026 - 2027 - 8",
+      "15 + 2026 - 8 - 2027",
+      "15 + 2026 − 2027 − 8",
+      "15 + 2026 − 8 − 2027",
+      "15 - 2027 + 2026 - 8",
+      "15 - 2027 - 8 + 2026",
+      "15 - 8 + 2026 - 2027",
+      "15 - 8 - 2027 + 2026",
+      "15 − 2027 + 2026 − 8",
+      "15 − 2027 − 8 + 2026",
+      "15 − 8 + 2026 − 2027",
+      "15 − 8 − 2027 + 2026",
+      "15+2026-2027-8",
+      "15+2026-8-2027",
+      "15+2026−2027−8",
+      "15+2026−8−2027",
+      "15-2027+2026-8",
+      "15-2027-8+2026",
+      "15-8+2026-2027",
+      "15-8-2027+2026",
+      "15−2027+2026−8",
+      "15−2027−8+2026",
+      "15−8+2026−2027",
+      "15−8−2027+2026",
+      "2026 + 15 - 2027 - 8",
+      "2026 + 15 - 8 - 2027",
+      "2026 + 15 − 2027 − 8",
+      "2026 + 15 − 8 − 2027",
+      "2026 - 2027 + 15 - 8",
+      "2026 - 2027 - 8 + 15",
+      "2026 - 8 + 15 - 2027",
+      "2026 - 8 - 2027 + 15",
+      "2026 − 2027 + 15 − 8",
+      "2026 − 2027 − 8 + 15",
+      "2026 − 8 − 2027 + 15",
+      "2026+15-2027-8",
+      "2026+15-8-2027",
+      "2026+15−2027−8",
+      "2026+15−8−2027",
+      "2026-2027+15-8",
+      "2026-2027-8+15",
+      "2026-8+15-2027",
+      "2026-8-2027+15",
+      "2026−2027+15−8",
+      "2026−2027−8+15",
+      "2026−8+15−2027",
+      "2026−8−2027+15",
+      "−2027 + 15 + 2026 − 8",
+      "−2027 + 15 − 8 + 2026",
+      "−2027 + 2026 + 15 − 8",
+      "−2027 + 2026 − 8 + 15",
+      "−2027 − 8 + 15 + 2026",
+      "−2027 − 8 + 2026 + 15",
+      "−2027+15+2026−8",
+      "−2027+15−8+2026",
+      "−2027+2026+15−8",
+      "−2027+2026−8+15",
+      "−2027−8+15+2026",
+      "−2027−8+2026+15",
+      "−8 + 15 + 2026 − 2027",
+      "−8 + 15 − 2027 + 2026",
+      "−8 + 2026 + 15 − 2027",
+      "−8 + 2026 − 2027 + 15",
+      "−8 − 2027 + 15 + 2026",
+      "−8 − 2027 + 2026 + 15",
+      "−8+15+2026−2027",
+      "−8+15−2027+2026",
+      "−8+2026+15−2027",
+      "−8+2026−2027+15",
+      "−8−2027+15+2026",
+      "−8−2027+2026+15",
+      "2026 + (−8) + 15 + (−2027)",
+      "2026 + (-8) + 15 + (-2027)",
+      "2026 − 8 + 15 − 2 027",
+      "2 026 − 8 + 15 − 2 027",
+      "2026; −8; +15; −2027",
+      "2026, -8, 15, -2027"
      ],
      "cham": "so-hang",
-     "luat_cham": "Luật chấm (web viết theo luật này, chap_nhan chỉ là danh sách liệt kê sẵn): bỏ khoảng trắng; đổi −, – thành -; bỏ phần từ dấu '=' trở đi; nhận '+(-a)' là '-a', '-(-a)' KHÔNG nhận (còn ngoặc chưa bỏ); sau đó tách thành các số hạng có dấu (số hạng đầu không dấu hoặc '+' là dương) và so như tập có lặp với tập số hạng của đáp án. Thứ tự tự do. Còn ngoặc chứa từ hai số hạng: chưa đúng. Chỉ một số: TINH_LUON. Bổ sung 16/12: bỏ mọi khoảng trắng TRƯỚC khi tách (nên '2 026' = 2026, '2025 -5 +9 -2026' hợp lệ); dấu phẩy hoặc dấu ; nằm giữa hai số hạng mà số hạng sau có dấu +/− đứng ngay trước thì bỏ (nên '2025, −5, +9, −2026' hợp lệ); dấu phẩy/; mà số hạng sau không có dấu thì coi là dấu +. Không nhận dấu chấm làm phân cách nghìn (ở lớp 6 dấu chấm là phép nhân).",
+     "luat_cham": "Như Z5-01 (chandoan/kc_nguyen.json): bỏ mọi khoảng trắng; đổi −, – thành -; bỏ phần từ dấu \"=\" trở đi; nhận \"+(-a)\" là \"-a\", không nhận \"-(-a)\"; tách thành các số hạng có dấu (số hạng đầu không dấu hoặc \"+\" là dương), so như tập có lặp với {2026, −8, 15, −2027}; thứ tự tự do; còn ngoặc chứa từ hai số hạng: chưa đúng; chỉ một số: TINH_LUON (nhắc \"viết biểu thức, chưa tính\"). Dấu phẩy/; giữa hai số hạng có dấu thì bỏ; không nhận dấu chấm làm phân cách nghìn.",
      "dap_an_sai": [
       {
-       "dap_an": "2025 − 5 − 9 + 2026",
+       "dap_an": "2026 − 8 − 15 + 2027",
        "ma": "GIU_DAU",
-       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu trong ngoặc (chỉ số hạng đầu 'ăn' dấu −)."
+       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu trong ngoặc (chỉ số hạng đầu \"ăn\" dấu −)."
       },
       {
-       "dap_an": "2025 − 5 + 9 + 2026",
+       "dap_an": "2026 − 8 + 15 + 2027",
        "ma": "SOT_SO_HANG_CUOI",
        "lo_hong": "Đổi dấu không hết, sót số hạng cuối."
       },
       {
-       "dap_an": "2025 + 5 − 9 − 2026",
+       "dap_an": "2026 + 8 − 15 − 2027",
        "ma": "MAT_DAU_TRU",
-       "lo_hong": "Bỏ luôn dấu − trước ngoặc ở số hạng đầu, chỉ đổi dấu số hạng cuối (kiểu phương án A của Hát Môn: 2009 + 5 – 9 – 2008)."
+       "lo_hong": "Bỏ luôn dấu − trước ngoặc ở số hạng đầu, đổi dấu các số hạng sau."
       },
       {
-       "dap_an": "3",
+       "dap_an": "6",
        "ma": "TINH_LUON",
-       "lo_hong": "Tính ra giá trị thay vì viết biểu thức: KHÔNG kết luận hổng Z5, máy nhắc 'viết biểu thức, chưa tính' và hỏi lại."
+       "lo_hong": "Tính ra giá trị thay vì viết biểu thức: không kết luận hổng Z5, máy nhắc \"viết biểu thức, chưa tính\" và hỏi lại."
       }
      ],
      "loi_giai": [
-      "Trước ngoặc là dấu −: đổi dấu TẤT CẢ số hạng trong ngoặc: +5 → −5, −9 → +9, +2026 → −2026.",
-      "Được 2025 − 5 + 9 − 2026."
+      "Trước ngoặc là dấu −: đổi dấu TẤT CẢ số hạng trong ngoặc: +8 → −8, −15 → +15, +2027 → −2027.",
+      "Được 2026 − 8 + 15 − 2027."
      ],
      "manh": "Z5",
      "dang": "bo-ngoac-tru-ba-so-hang"
     }
    ],
    "kieu_hong": [
-    "Bấm máy tính / tính trong ngoặc trước đều ra 3, nên hỏi biểu thức (như đề gốc).",
-    "H1: thứ tự số hạng tự do, nhận − hoặc -, nhận + (−5).",
-    "H6: trùng câu chẩn đoán Z5-01 (cùng câu gốc). Nếu em vừa làm chẩn đoán thì đã gặp; giữ vì là câu của đề thật."
+    "Bấm máy tính / tính trong ngoặc trước đều ra 6, nên hỏi biểu thức (như đề gốc).",
+    "H1: thứ tự số hạng tự do, nhận − hoặc -, nhận + (−8).",
+    "H6 (vòng 3): đã đổi số, không còn trùng Z5-01."
    ],
    "phut": 1,
-   "kiem_tra": "check.py: số hạng sau khi bỏ ngoặc [2025, −5, 9, −2026], tổng 3 = giá trị biểu thức gốc; bốn đáp án sai có tập số hạng khác đáp án."
+   "kiem_tra": "check.py: số hạng sau khi bỏ ngoặc [2026, −8, 15, −2027], tổng 6 = 2026 − (8 − 15 + 2027); ba đáp án sai có tập số hạng khác đáp án; mọi chap_nhan tách ra đúng tập số hạng {2026, −8, 15, −2027} (verify.py).",
+   "da_doi": "Vòng 3: câu gốc 2025 − (5 − 9 + 2026) trùng nguyên câu chẩn đoán Z5-01 (em làm chẩn đoán trước, đã xem lời giải). Đổi số, giữ lời đề và cấu trúc a − (b − c + d): 2026 − (8 − 15 + 2027). Mỗi lỗi vẫn ra một tập số hạng riêng; giá trị 6 khác mọi số hạng.",
+   "sua_vong": "3 (16/12 tự kiểm): đổi số 2025 − (5 − 9 + 2026) → 2026 − (8 − 15 + 2027) vì trùng câu chẩn đoán Z5-01."
   },
   {
    "id": "D1-TLN7",
@@ -1106,97 +1104,56 @@
    },
    "quan_he": "giu-nguyen",
    "ban_giay": "Trả lời ngắn, chỉ ghi kết quả 4.",
-   "tren_may": "K2: tách hai ô. a) liệt kê các số nguyên x (một ô, không lộ số phần tử, chấm như tập), đo Z2 (đầu mút ≤ / <); b) tổng, đo Z3. Đáp số 4 sai có thể do liệt kê sai đầu mút hoặc do cộng sai; tách thì biết sai ở đâu. Ý a không lộ đáp số ý b.",
+   "tren_may": "K1 như đề gốc (câu trả lời ngắn chỉ hỏi tổng): một ô ans. Không tách ô liệt kê (vòng 3: nặng hơn đề giấy, trái brief \"trả lời ngắn: ans\"). Mỗi lỗi hay gặp vẫn ra một tổng riêng nên vẫn biết lỗi đầu mút (Z2) hay lỗi cộng (Z3).",
    "de_bai": "Tổng tất cả các số nguyên x thỏa mãn −3 ≤ x < 5 là bao nhiêu?",
    "hinh": null,
    "y": [
     {
      "nhan": "a",
      "y_goc": "Câu 7",
-     "diem": 0.125,
-     "hoi": "a) Liệt kê tất cả các số nguyên x thỏa mãn −3 ≤ x < 5.",
-     "kieu": "ans",
-     "dap_an": "−3; −2; −1; 0; 1; 2; 3; 4",
-     "chap_nhan": [
-      "{−3; −2; −1; 0; 1; 2; 3; 4}",
-      "-3; -2; -1; 0; 1; 2; 3; 4",
-      "−3;−2;−1;0;1;2;3;4",
-      "−3, −2, −1, 0, 1, 2, 3, 4",
-      "-3,-2,-1,0,1,2,3,4",
-      "4; 3; 2; 1; 0; −1; −2; −3",
-      "x ∈ {−3; −2; −1; 0; 1; 2; 3; 4}"
-     ],
-     "cham": "tap",
-     "dap_an_sai": [
-      {
-       "dap_an": "−3; −2; −1; 0; 1; 2; 3; 4; 5",
-       "ma": "MUT_PHAI",
-       "lo_hong": "Lấy cả 5 dù dấu là < (đọc < thành ≤)."
-      },
-      {
-       "dap_an": "−2; −1; 0; 1; 2; 3; 4",
-       "ma": "MUT_TRAI",
-       "lo_hong": "Bỏ −3 dù dấu là ≤."
-      },
-      {
-       "dap_an": "0; 1; 2; 3; 4",
-       "ma": "THEO_N",
-       "lo_hong": "Chỉ liệt kê số tự nhiên, quên các số nguyên âm."
-      }
-     ],
-     "loi_giai": [
-      "−3 ≤ x < 5: lấy −3, không lấy 5.",
-      "x ∈ {−3; −2; −1; 0; 1; 2; 3; 4}."
-     ],
-     "manh": "Z2",
-     "dang": "liet-ke-tap-Z-trong-khoang"
-    },
-    {
-     "nhan": "b",
-     "y_goc": "Câu 7",
-     "diem": 0.125,
-     "hoi": "b) Tổng tất cả các số nguyên x đó là:",
+     "diem": 0.25,
+     "hoi": "Tổng tất cả các số nguyên x thỏa mãn −3 ≤ x < 5 là:",
      "kieu": "ans",
      "dap_an": "4",
      "chap_nhan": [
-      "+4",
-      "x = 4"
+      "+4"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "16",
-       "ma": "HAI_AM_RA_DUONG",
-       "lo_hong": "Cộng các số âm ra số dương: (−3) + (−2) + (−1) = 6."
-      },
-      {
        "dap_an": "9",
-       "ma": "HE_QUA_MUT_PHAI",
-       "lo_hong": "Hệ quả ý a lấy thừa 5."
+       "ma": "MUT_PHAI",
+       "lo_hong": "Lấy cả x = 5 dù dấu là < (đọc < thành ≤), mảnh Z2."
       },
       {
        "dap_an": "7",
-       "ma": "HE_QUA_MUT_TRAI",
-       "lo_hong": "Hệ quả ý a bỏ −3."
+       "ma": "MUT_TRAI",
+       "lo_hong": "Bỏ x = −3 dù dấu là ≤, mảnh Z2."
       },
       {
        "dap_an": "10",
-       "ma": "HE_QUA_THEO_N",
-       "lo_hong": "Hệ quả ý a chỉ lấy số tự nhiên."
+       "ma": "THEO_N",
+       "lo_hong": "Chỉ lấy số tự nhiên 0; 1; 2; 3; 4, quên các số nguyên âm, mảnh Z2."
+      },
+      {
+       "dap_an": "16",
+       "ma": "HAI_AM_RA_DUONG",
+       "lo_hong": "Liệt kê đúng nhưng cộng các số âm ra số dương: (−3) + (−2) + (−1) = 6, mảnh Z3."
       }
      ],
      "loi_giai": [
+      "x ∈ {−3; −2; −1; 0; 1; 2; 3; 4} (lấy −3, không lấy 5).",
       "Ghép các cặp số đối: [(−3) + 3] + [(−2) + 2] + [(−1) + 1] + 0 + 4 = 4."
      ],
-     "manh": "Z3",
+     "manh": "Z2",
      "dang": "tong-so-nguyen-trong-khoang"
     }
    ],
    "kieu_hong": [
-    "H3: tách liệt kê (Z2) và cộng (Z3).",
-    "A10: một ô cho cả tập, không báo số phần tử."
+    "Vòng 3: một ô như đề gốc. Mã lỗi đầu mút (Z2) và lỗi cộng (Z3) vẫn tách được vì ra 4 tổng khác nhau; ý gắn mảnh Z2 (lỗi chính của dạng), mã HAI_AM_RA_DUONG chỉ sang Z3 trong lo_hong."
    ],
-   "phut": 1,
-   "kiem_tra": "check.py: duyệt x ∈ [−50; 50) với −3 ≤ x < 5 → 8 số, tổng 4; thừa 5 → 9; bỏ −3 → 7; chỉ số tự nhiên → 10; cộng ba số âm thành +6 → 16. Các đáp án sai đôi một khác nhau và khác 4."
+   "phut": 0.5,
+   "kiem_tra": "check.py: duyệt x ∈ [−50; 50) với −3 ≤ x < 5 → tổng 4; thừa 5 → 9; bỏ −3 → 7; chỉ số tự nhiên → 10; ba số âm cộng thành +6 → 16. Đôi một khác nhau, khác 4.",
+   "sua_vong": "3 (16/12 tự kiểm): bỏ ô liệt kê, về một ô ans hỏi tổng như đề gốc (0,25đ)."
   },
   {
    "id": "D1-TL1a",
@@ -1805,10 +1762,10 @@
     "do_tin_cay": "nguyen-van",
     "doc_qua": "toan6/research/de.json (nguon_doc = pdf-chu, do_tin_cay = cao); không mở lại được PDF gốc (máy chủ chặn), hình và biểu điểm theo hinh_mo_ta và bieu_diem_trinh_bay trong de.json"
    },
-   "quan_he": "giu-nguyen",
-   "ban_giay": "Biểu điểm Cụm 14: \"Nhiệt độ Bắc Kinh lúc 12 giờ là: (−10) + 6 = (−4) (°C) — 0,25; Nhiệt độ Bắc Kinh lúc 20 giờ là: (−4) − 5 = (−9) (°C) — 0,25\".",
+   "quan_he": "doi-so",
+   "ban_giay": "Biểu điểm Cụm 14 (số gốc): \"Nhiệt độ Bắc Kinh lúc 12 giờ là: (−10) + 6 = (−4) (°C) — 0,25; Nhiệt độ Bắc Kinh lúc 20 giờ là: (−4) − 5 = (−9) (°C) — 0,25\".",
    "tren_may": "K2 đúng theo hai dòng biểu điểm: a) nhiệt độ lúc 12 giờ (Z3), b) lúc 20 giờ (Z9: đúng mốc, \"giảm\" là trừ). Đơn vị °C ghi sẵn cạnh ô. Ý a là bước trung gian, không lộ đáp số ý b.",
-   "de_bai": "Bài 3. 1. Trong một ngày, nhiệt độ ở Bắc Kinh lúc 7 giờ là −10 °C, đến 12 giờ tăng thêm 6 °C, và lúc 20 giờ lại giảm 5 °C so với thời điểm 12 giờ. Hỏi nhiệt độ ở Bắc Kinh lúc 20 giờ là bao nhiêu?",
+   "de_bai": "Bài 3. 1. Trong một ngày, nhiệt độ ở Bắc Kinh lúc 7 giờ là −12 °C, đến 12 giờ tăng thêm 7 °C, và lúc 20 giờ lại giảm 8 °C so với thời điểm 12 giờ. Hỏi nhiệt độ ở Bắc Kinh lúc 20 giờ là bao nhiêu?",
    "hinh": null,
    "y": [
     {
@@ -1817,48 +1774,48 @@
      "diem": 0.25,
      "hoi": "a) Nhiệt độ ở Bắc Kinh lúc 12 giờ là:",
      "kieu": "ans",
-     "dap_an": "−4",
+     "dap_an": "−5",
      "chap_nhan": [
-      "-4",
-      "–4",
-      "(−4)",
-      "(-4)",
-      "−4 °C",
-      "−4°C",
-      "-4 °C",
-      "-4°C",
-      "–4 °C",
-      "–4°C",
-      "(−4) °C",
-      "(−4)°C",
-      "(-4) °C",
-      "(-4)°C",
-      "−4 độ",
-      "−4độ",
-      "-4 độ",
-      "-4độ",
-      "–4 độ",
-      "–4độ",
-      "(−4) độ",
-      "(−4)độ",
-      "(-4) độ",
-      "(-4)độ"
+      "-5",
+      "–5",
+      "(−5)",
+      "(-5)",
+      "−5 °C",
+      "−5°C",
+      "-5 °C",
+      "-5°C",
+      "–5 °C",
+      "–5°C",
+      "(−5) °C",
+      "(−5)°C",
+      "(-5) °C",
+      "(-5)°C",
+      "−5 độ",
+      "−5độ",
+      "-5 độ",
+      "-5độ",
+      "–5 độ",
+      "–5độ",
+      "(−5) độ",
+      "(−5)độ",
+      "(-5) độ",
+      "(-5)độ"
      ],
      "don_vi": "°C",
      "dap_an_sai": [
       {
-       "dap_an": "−16",
+       "dap_an": "−19",
        "ma": "KHAC_DAU_CONG_PHAN_SO",
-       "lo_hong": "(−10) + 6 cộng phần số, giữ dấu âm."
+       "lo_hong": "(−12) + 7 cộng phần số, giữ dấu âm."
       },
       {
-       "dap_an": "4",
+       "dap_an": "5",
        "ma": "KHAC_DAU_SAI_DAU",
-       "lo_hong": "(−10) + 6 lấy dấu của số có phần số nhỏ hơn."
+       "lo_hong": "(−12) + 7 lấy dấu của số có phần số nhỏ hơn."
       }
      ],
      "loi_giai": [
-      "(−10) + 6 = −4 (°C)."
+      "(−12) + 7 = −5 (°C)."
      ],
      "manh": "Z3",
      "dang": "nhiet-do-nhieu-moc"
@@ -1869,53 +1826,53 @@
      "diem": 0.25,
      "hoi": "b) Nhiệt độ ở Bắc Kinh lúc 20 giờ là:",
      "kieu": "ans",
-     "dap_an": "−9",
+     "dap_an": "−13",
      "chap_nhan": [
-      "-9",
-      "–9",
-      "(−9)",
-      "(-9)",
-      "−9 °C",
-      "−9°C",
-      "-9 °C",
-      "-9°C",
-      "–9 °C",
-      "–9°C",
-      "(−9) °C",
-      "(−9)°C",
-      "(-9) °C",
-      "(-9)°C",
-      "−9 độ",
-      "−9độ",
-      "-9 độ",
-      "-9độ",
-      "–9 độ",
-      "–9độ",
-      "(−9) độ",
-      "(−9)độ",
-      "(-9) độ",
-      "(-9)độ"
+      "-13",
+      "–13",
+      "(−13)",
+      "(-13)",
+      "−13 °C",
+      "−13°C",
+      "-13 °C",
+      "-13°C",
+      "–13 °C",
+      "–13°C",
+      "(−13) °C",
+      "(−13)°C",
+      "(-13) °C",
+      "(-13)°C",
+      "−13 độ",
+      "−13độ",
+      "-13 độ",
+      "-13độ",
+      "–13 độ",
+      "–13độ",
+      "(−13) độ",
+      "(−13)độ",
+      "(-13) độ",
+      "(-13)độ"
      ],
      "don_vi": "°C",
      "dap_an_sai": [
       {
-       "dap_an": "−15",
+       "dap_an": "−20",
        "ma": "SAI_MOC",
-       "lo_hong": "Giảm 5 °C tính từ mốc 7 giờ: (−10) − 5."
+       "lo_hong": "Giảm 8 °C tính từ mốc 7 giờ: (−12) − 8."
       },
       {
-       "dap_an": "1",
+       "dap_an": "3",
        "ma": "GIAM_THANH_TANG",
-       "lo_hong": "Đặt \"giảm\" thành cộng: (−4) + 5."
+       "lo_hong": "Đặt \"giảm\" thành cộng: (−5) + 8."
       },
       {
-       "dap_an": "−1",
+       "dap_an": "−3",
        "ma": "TRU_SO_AM_SAI",
-       "lo_hong": "(−4) − 5 tính như cộng khác dấu: −(5 − 4) (lỗi Z4)."
+       "lo_hong": "(−5) − 8 tính như cộng khác dấu: −(8 − 5) (lỗi Z4)."
       }
      ],
      "loi_giai": [
-      "(−4) − 5 = −9 (°C)."
+      "(−5) − 8 = −13 (°C)."
      ],
      "manh": "Z9",
      "dang": "nhiet-do-nhieu-moc"
@@ -1923,11 +1880,13 @@
    ],
    "kieu_hong": [
     "H3: tách theo đúng hai dòng biểu điểm.",
-    "H1: nhận −9, -9, −9 °C, -9 độ.",
-    "H6: câu gốc trùng chẩn đoán Z9-02 (ở đó chỉ hỏi đáp số cuối)."
+    "H1: nhận −13, -13, −13 °C, -13 độ.",
+    "H6 (vòng 3): đã đổi số, không còn trùng Z9-02."
    ],
    "phut": 1,
-   "kiem_tra": "check.py: −10 + 6 = −4; −4 − 5 = −9; −16, 4 (ý a) và −15, 1, −1 (ý b) đôi một khác nhau, khác đáp án."
+   "kiem_tra": "check.py: −12 + 7 = −5; −5 − 8 = −13; ý a sai −19, 5; ý b sai −20, 3, −3 — đôi một khác nhau, khác đáp án, không trùng −12, −5.",
+   "da_doi": "Vòng 3: câu gốc (−10 °C, tăng 6 °C, giảm 5 °C) trùng câu chẩn đoán Z9-02. Đổi số, giữ lời đề và ba mốc giờ: 7 giờ −12 °C, đến 12 giờ tăng 7 °C, lúc 20 giờ giảm 8 °C so với 12 giờ. Mỗi lỗi ra một số riêng, không trùng nhiệt độ các mốc khác.",
+   "sua_vong": "3 (16/12 tự kiểm): đổi số (−10; +6; −5) → (−12; +7; −8) vì trùng câu chẩn đoán Z9-02."
   },
   {
    "id": "D1-TL3.2",
@@ -1943,10 +1902,10 @@
     "do_tin_cay": "nguyen-van",
     "doc_qua": "toan6/research/de.json (nguon_doc = pdf-chu, do_tin_cay = cao); không mở lại được PDF gốc (máy chủ chặn), hình và biểu điểm theo hinh_mo_ta và bieu_diem_trinh_bay trong de.json"
    },
-   "quan_he": "giu-nguyen",
-   "ban_giay": "Biểu điểm Cụm 14 (1,5đ): \"Gọi số sách lớp 6A quyên góp được là x (quyển), x ∈ N* — 0,25\"; \"Theo đề bài ta có: x ⋮ 10; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(10,12,15) — 0,25\"; (BCNN(10, 12, 15) = 60, BC = B(60) = {0; 60; 120; 180; 240; …} — 0,5, de.json không chép tách dòng); \"Mà 150 ≤ x ≤ 200 nên x = 180 — 0,25\"; \"Vậy số sách lớp 6A quyên góp được là 180 quyển — 0,25\".",
-   "tren_may": "Theo mẫu B3-01 + TB của chandoan. a) K4 chọn tính chất của số sách (chia hết cho cả ba số / là ước của cả ba / nhỏ nhất chia hết / ước lớn nhất) (= dòng x ∈ BC, 0,25); b) gõ số cần tính ở giữa, câu hỏi nêu cả BCNN lẫn ƯCLN nên không lộ (= dòng BCNN, 0,25); c) đáp số (= dòng BC = B(60) và x = 180, 0,5); d) K6 tìm lỗi trình bày trong lời giải của một bạn (= dòng gọi ẩn và dòng kết luận, 0,5). Lời giải ở d) có đúng một lỗi: dòng gọi ẩn thiếu đơn vị (quyển) — lỗi founder nêu \"hay sai thiếu đơn vị khi gọi ẩn\". Ý d) hiện SAU KHI em đã nộp a, b, c và khoá a, b, c (lời giải của bạn có số 60 và 180) — xem kieu_hong.",
-   "de_bai": "Bài 3. 2. Trong một đợt quyên góp sách để ủng hộ các bạn học sinh nghèo, lớp 6A thu được khoảng từ 150 đến 200 quyển sách. Biết rằng khi xếp số sách đó theo từng bó 10 quyển, 12 quyển hay 15 quyển thì đều vừa đủ bó. Hỏi các bạn học sinh lớp 6A đã quyên góp được bao nhiêu quyển sách?",
+   "quan_he": "doi-so",
+   "ban_giay": "Biểu điểm Cụm 14 (số gốc, 1,5đ): \"Gọi số sách lớp 6A quyên góp được là x (quyển), x ∈ N* — 0,25\"; \"Theo đề bài ta có: x ⋮ 10; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(10,12,15) — 0,25\"; (BCNN, BC = B(BCNN) — 0,5); \"Mà 150 ≤ x ≤ 200 nên x = 180 — 0,25\"; \"Vậy số sách lớp 6A quyên góp được là 180 quyển — 0,25\".",
+   "tren_may": "Theo mẫu B3-01 + TB của chandoan. a) K4 chọn số sách là gì của 8, 12, 15 (một bội chung / một ước chung / BCNN / ƯCLN, cùng khuôn \"là …\") (= dòng x ∈ BC, 0,25); b) gõ số cần tính ở giữa, câu hỏi nêu cả BCNN lẫn ƯCLN nên không lộ (= dòng BCNN, 0,25); c) đáp số (= dòng BC = B(60) và x = 180, 0,5); d) K6 tìm lỗi trình bày trong lời giải của một bạn (= dòng gọi ẩn và dòng kết luận, 0,5). Lời giải ở d) có đúng một lỗi: dòng gọi ẩn thiếu đơn vị (quyển) — lỗi founder nêu \"hay sai thiếu đơn vị khi gọi ẩn\". Ý d) hiện SAU KHI em đã nộp a, b, c và khoá a, b, c (lời giải của bạn có số 120 và 360) — xem kieu_hong.",
+   "de_bai": "Bài 3. 2. Trong một đợt quyên góp sách để ủng hộ các bạn học sinh nghèo, lớp 6A thu được khoảng từ 300 đến 400 quyển sách. Biết rằng khi xếp số sách đó theo từng bó 8 quyển, 12 quyển hay 15 quyển thì đều vừa đủ bó. Hỏi các bạn học sinh lớp 6A đã quyên góp được bao nhiêu quyển sách?",
    "hinh": null,
    "y": [
     {
@@ -1956,33 +1915,33 @@
      "hoi": "a) Theo đề bài, số quyển sách lớp 6A quyên góp được",
      "kieu": "choice",
      "phuong_an": [
-      "chia hết cho cả 10, 12 và 15",
-      "là ước của cả 10, 12 và 15",
-      "là số nhỏ nhất chia hết cho cả 10, 12 và 15",
-      "là ước lớn nhất của cả 10, 12 và 15"
+      "là một bội chung của 8, 12 và 15",
+      "là một ước chung của 8, 12 và 15",
+      "là bội chung nhỏ nhất của 8, 12 và 15",
+      "là ước chung lớn nhất của 8, 12 và 15"
      ],
-     "dap_an": "chia hết cho cả 10, 12 và 15",
+     "dap_an": "là một bội chung của 8, 12 và 15",
      "chap_nhan": [],
      "chon_mot_lan": true,
      "dap_an_sai": [
       {
-       "dap_an": "là ước của cả 10, 12 và 15",
+       "dap_an": "là một ước chung của 8, 12 và 15",
        "ma": "UC_THAY_BC",
-       "lo_hong": "Đảo chiều quan hệ chia hết: số sách là ước (chia đều cho) chứ không phải bội của 10, 12, 15."
+       "lo_hong": "Đảo chiều quan hệ chia hết: cho số sách là ước chung chứ không phải bội chung của 8, 12, 15."
       },
       {
-       "dap_an": "là số nhỏ nhất chia hết cho cả 10, 12 và 15",
+       "dap_an": "là bội chung nhỏ nhất của 8, 12 và 15",
        "ma": "TRA_LOI_BCNN",
-       "lo_hong": "Cho rằng số sách phải là số NHỎ NHẤT chia hết cho cả ba số (BCNN), bỏ điều kiện khoảng 150 đến 200."
+       "lo_hong": "Cho rằng số sách phải là BCNN (số nhỏ nhất), bỏ điều kiện khoảng 300 đến 400."
       },
       {
-       "dap_an": "là ước lớn nhất của cả 10, 12 và 15",
+       "dap_an": "là ước chung lớn nhất của 8, 12 và 15",
        "ma": "UCLN_THAY_BC",
        "lo_hong": "Nhầm bài bó/xếp vừa đủ với bài chia nhiều nhất (ƯCLN)."
       }
      ],
      "loi_giai": [
-      "Xếp theo bó 10, 12 hay 15 quyển đều vừa đủ ⇒ x ⋮ 10; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(10, 12, 15). Đề không nói \"ít nhất\" mà cho khoảng 150 đến 200, nên không nhất thiết là số nhỏ nhất."
+      "Xếp theo bó 8, 12 hay 15 quyển đều vừa đủ ⇒ x ⋮ 8; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(8, 12, 15). Đề không nói \"ít nhất\" mà cho khoảng 300 đến 400, nên không nhất thiết là BCNN."
      ],
      "manh": "C7",
      "dang": "bc-trong-khoang"
@@ -1991,24 +1950,24 @@
      "nhan": "b",
      "y_goc": "2",
      "diem": 0.25,
-     "hoi": "b) Bài này cần tính BCNN hay ƯCLN của 10, 12, 15? Gõ giá trị của số cần tính đó.",
+     "hoi": "b) Bài này cần tính BCNN hay ƯCLN của 8, 12, 15? Gõ giá trị của số cần tính đó.",
      "kieu": "ans",
-     "dap_an": "60",
+     "dap_an": "120",
      "chap_nhan": [
-      "2^2.3.5",
-      "2².3.5",
-      "2²·3·5"
+      "2^3.3.5",
+      "2³.3.5",
+      "2³·3·5"
      ],
      "dap_an_sai": [
       {
        "dap_an": "1",
        "ma": "TINH_UCLN",
-       "lo_hong": "Tính ƯCLN(10, 12, 15) = 1 thay vì BCNN (nhận dạng sai, C7)."
+       "lo_hong": "Tính ƯCLN(8, 12, 15) = 1 thay vì BCNN (nhận dạng sai, C7)."
       },
       {
-       "dap_an": "1800",
+       "dap_an": "1440",
        "ma": "BCNN_NHAN_TICH",
-       "lo_hong": "Nhân các số với nhau: 10.12.15."
+       "lo_hong": "Nhân các số với nhau: 8.12.15."
       },
       {
        "dap_an": "30",
@@ -2017,7 +1976,7 @@
       }
      ],
      "loi_giai": [
-      "10 = 2.5; 12 = 2².3; 15 = 3.5 ⇒ BCNN(10, 12, 15) = 2².3.5 = 60."
+      "8 = 2³; 12 = 2².3; 15 = 3.5 ⇒ BCNN(8, 12, 15) = 2³.3.5 = 120."
      ],
      "manh": "C6",
      "dang": "bc-trong-khoang"
@@ -2028,32 +1987,32 @@
      "diem": 0.5,
      "hoi": "c) Số quyển sách lớp 6A đã quyên góp được là:",
      "kieu": "ans",
-     "dap_an": "180",
+     "dap_an": "360",
      "chap_nhan": [
-      "180 quyển",
-      "180quyển"
+      "360 quyển",
+      "360quyển"
      ],
      "don_vi": "quyển",
      "dap_an_sai": [
       {
-       "dap_an": "60",
+       "dap_an": "120",
        "ma": "TRA_LOI_BCNN",
        "lo_hong": "Trả lời ngay BCNN, không chọn bội trong khoảng."
       },
       {
-       "dap_an": "120",
+       "dap_an": "240",
        "ma": "CHON_BOI_DUOI_KHOANG",
-       "lo_hong": "Chọn bội của 60 nằm dưới khoảng (120 < 150)."
+       "lo_hong": "Chọn bội của 120 nằm dưới khoảng (240 < 300)."
       },
       {
-       "dap_an": "240",
+       "dap_an": "480",
        "ma": "CHON_BOI_TREN_KHOANG",
-       "lo_hong": "Chọn bội ngay sau, vượt khoảng (240 > 200)."
+       "lo_hong": "Chọn bội ngay sau, vượt khoảng (480 > 400)."
       }
      ],
      "loi_giai": [
-      "BC(10, 12, 15) = B(60) = {0; 60; 120; 180; 240; …}.",
-      "Mà 150 ≤ x ≤ 200 nên x = 180."
+      "BC(8, 12, 15) = B(120) = {0; 120; 240; 360; 480; …}.",
+      "Mà 300 ≤ x ≤ 400 nên x = 360."
      ],
      "manh": "C7",
      "dang": "bc-trong-khoang"
@@ -2065,12 +2024,12 @@
      "hoi": "d) Một bạn trình bày lời giải bài toán trên như sau. Lời giải này đủ điểm hay bị trừ điểm? Nếu bị trừ, bấm vào dòng có lỗi (hoặc khe thiếu dòng) và chọn loại lỗi.",
      "kieu": "tb",
      "dong": [
-      "Gọi số sách lớp 6A quyên góp được là x, x ∈ N*, 150 ≤ x ≤ 200.",
-      "Theo đề bài ta có: x ⋮ 10; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(10, 12, 15).",
-      "Ta có 10 = 2.5; 12 = 2².3; 15 = 3.5 ⇒ BCNN(10, 12, 15) = 2².3.5 = 60.",
-      "BC(10, 12, 15) = B(60) = {0; 60; 120; 180; 240; …}.",
-      "Mà 150 ≤ x ≤ 200 nên x = 180.",
-      "Vậy số sách lớp 6A quyên góp được là 180 quyển."
+      "Gọi số sách lớp 6A quyên góp được là x, x ∈ N*, 300 ≤ x ≤ 400.",
+      "Theo đề bài ta có: x ⋮ 8; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(8, 12, 15).",
+      "Ta có 8 = 2³; 12 = 2².3; 15 = 3.5 ⇒ BCNN(8, 12, 15) = 2³.3.5 = 120.",
+      "BC(8, 12, 15) = B(120) = {0; 120; 240; 360; 480; …}.",
+      "Mà 300 ≤ x ≤ 400 nên x = 360.",
+      "Vậy số sách lớp 6A quyên góp được là 360 quyển."
      ],
      "dong_loi": 1,
      "thieu_dong": false,
@@ -2085,8 +2044,8 @@
       ],
       "loai": 1
      },
-     "sua": "Gọi số sách lớp 6A quyên góp được là x (quyển), x ∈ N*, 150 ≤ x ≤ 200.",
-     "vi_sao": "Dòng gọi ẩn có điều kiện nhưng thiếu đơn vị (quyển) của ẩn — loại 1 (ranh giới 1/5 trong tb.json: thiếu đơn vị khi gọi ẩn là loại 1). Mọi dòng khác đúng và đủ theo biểu điểm Cụm 14; đáp số 180 đúng.",
+     "sua": "Gọi số sách lớp 6A quyên góp được là x (quyển), x ∈ N*, 300 ≤ x ≤ 400.",
+     "vi_sao": "Dòng gọi ẩn có điều kiện nhưng thiếu đơn vị (quyển) của ẩn — loại 1 (ranh giới 1/5 trong tb.json: thiếu đơn vị khi gọi ẩn là loại 1). Mọi dòng khác đúng và đủ theo biểu điểm Cụm 14; đáp số 360 đúng.",
      "bieu_diem": "Cụm 14 HK1 2025-2026, Bài 3.2: \"Gọi số sách lớp 6A quyên góp được là x (quyển), x ∈ N* — 0,25\".",
      "dap_an_sai": [
       {
@@ -2113,11 +2072,11 @@
     }
    ],
    "kieu_hong": [
-    "H2 (ý a, vòng 2): bốn phương án viết lời thường, không chú thích, độ dài 26–43 ký tự; lưới 2×2 (bội/ước × bất kỳ/nhỏ nhất-lớn nhất). Phương án đúng KHÔNG dài nhất, không \"giống các phương án khác nhất\" (guess.py: phương án giống nhất là phương án ƯCLN, sai). Bộ phương án riêng của D1 (D2 dùng \"Vì … nên x ∈ BC/ƯC, x = BCNN/ƯCLN\"; D3, D4, chẩn đoán dùng bộ \"Một bội chung … (không nhất thiết …)\").",
+    "H2 (ý a, vòng 3): bốn phương án cùng khuôn \"là … của 8, 12 và 15\", lưới 2×2 (bội/ước × một … chung / nhỏ nhất-lớn nhất), độ dài 32–37 ký tự; phương án đúng không dài nhất. Vòng 2 có phương án đúng là cái duy nhất không bắt đầu bằng \"là\" → đã sửa.",
     "H2 (ý b): câu hỏi nêu cả BCNN và ƯCLN nên không lộ ý a.",
-    "LỘ ĐÁP ÁN nếu không khoá: lời giải ở ý d có BCNN = 60 và x = 180 (đáp án b, c) và dòng x ∈ BC (đáp án a). Web phải hiện ý d sau khi em nộp a, b, c và khoá a, b, c (trường mo_sau_khi_khoa). Nếu web chưa làm được khoá thì bỏ ý d và chuyển 0,5đ của nó vào chua_thiet_ke (vấn đề mở 1 trong D1.md).",
+    "LỘ ĐÁP ÁN nếu không khoá: lời giải ở ý d có BCNN = 120 và x = 360 (đáp án b, c) và dòng x ∈ BC (đáp án a). Web phải hiện ý d sau khi em nộp a, b, c và khoá a, b, c (trường mo_sau_khi_khoa). Nếu web chưa làm được khoá thì bỏ ý d và chuyển 0,5đ của nó vào chua_thiet_ke (vấn đề mở 1 trong D1.md).",
     "Ý d chỉ đo một trong hai dòng trình bày (gọi ẩn); dòng kết luận không đo riêng — một lời giải chỉ được có một lỗi (tb.json).",
-    "H6: cùng câu gốc với TB0-01 của chandoan (ở đó là lời giải đủ điểm); ở đây lời giải có lỗi loại 1, khác đáp án."
+    "H6 (vòng 3): đã đổi số, không còn trùng TB0-01 (10, 12, 15; 180)."
    ],
    "mo_sau_khi_khoa": {
     "y": "d",
@@ -2128,8 +2087,9 @@
     ]
    },
    "phut": 4,
-   "kiem_tra": "check.py: BCNN(10, 12, 15) = 60, ƯCLN = 1, tích 1800, số mũ nhỏ nhất 2.3.5 = 30; bội của 60 trong [150; 200] chỉ có 180; 120 < 150, 240 > 200. Lời giải ý d: kiểm từng dòng (phân tích 10, 12, 15; B(60); 180 ∈ [150; 200]) đúng, chỉ dòng 1 thiếu (quyển).",
-   "sua_vong": "2 (16/12): giải mù báo ý a đoán theo hình thức (phương án đúng dài nhất, có chú thích \"(không nhất thiết là BCNN)\"). Viết lại 4 phương án ngắn, độ dài tương đương, không chú thích, mỗi phương án sai một lỗ hổng. Ý b, c, d giữ nguyên."
+   "kiem_tra": "check.py: BCNN(8, 12, 15) = 120, ƯCLN = 1, tích 1440, số mũ nhỏ nhất 2.3.5 = 30; bội của 120 trong [300; 400] chỉ có 360; 240 < 300, 480 > 400. Lời giải ý d: kiểm từng dòng (phân tích 8, 12, 15; B(120); 360 ∈ [300; 400]) đúng, chỉ dòng 1 thiếu (quyển).",
+   "sua_vong": "2 (16/12): giải mù báo ý a đoán theo hình thức (phương án đúng dài nhất, có chú thích \"(không nhất thiết là BCNN)\"). Viết lại 4 phương án ngắn, độ dài tương đương, không chú thích, mỗi phương án sai một lỗ hổng. Ý b, c, d giữ nguyên. | 3 (16/12 tự kiểm): đổi số (10, 12, 15; 150–200; 180) → (8, 12, 15; 300–400; 360) vì ý d trùng câu chẩn đoán TB0-01; ý a viết lại 4 phương án cùng khuôn \"là … của 8, 12 và 15\".",
+   "da_doi": "Vòng 3: câu gốc (bó 10, 12, 15 quyển; 150 đến 200; đáp số 180) trùng câu chẩn đoán TB0-01 (cùng câu gốc, lời giải đủ điểm có BCNN 60 và 180). Đổi số, giữ lời đề: bó 8, 12, 15 quyển; khoảng 300 đến 400 ⇒ BCNN 120, đáp số 360. Chọn khoảng để đáp số là bội thứ 3 của BCNN, nên \"trả lời BCNN\" (120), \"bội dưới khoảng\" (240), \"bội trên khoảng\" (480) ra ba số khác nhau."
   },
   {
    "id": "D1-TL4",
@@ -2151,7 +2111,7 @@
    "tren_may": "K1 + K2 như B4-01: a) diện tích hình chữ nhật (H4); b) diện tích hình bình hành (H4); c1) diện tích phần còn lại (H5); c2) tiền (H5). Ý c gốc (1,0đ) tách thành c1 + c2 đúng theo hai dòng 0,5 của biểu điểm. Đơn vị ghi sẵn cạnh ô (lỗi đơn vị và câu dẫn đo ở Phần 3 chẩn đoán). Hình SVG chỉ ghi dữ kiện đề cho (đề gốc ghi số đo trên hình).",
    "de_bai": "Bài 4. Một mảnh đất hình chữ nhật có chiều dài là 12 m, chiều rộng 10 m. Người ta chia mảnh đất thành hai khu, một khu trồng hoa và một khu trồng cỏ. Hoa sẽ trồng trong khu vực hình bình hành và cỏ trồng ở phần đất còn lại (như hình vẽ). Giá mỗi mét vuông trồng cỏ là 30 000 đồng.",
    "hinh": {
-    "mo_ta": "Hình chữ nhật 12 m × 10 m; cạnh trên chia 5 m + 7 m (từ trái sang), cạnh dưới chia 7 m + 5 m; hình bình hành trồng hoa AMCN có đáy 5 m nằm trên cạnh trên và cạnh dưới, hai cạnh bên AN ∥ MC; hai tam giác hai bên trồng cỏ. Chữ \"Trồng hoa\", \"Trồng cỏ\" đặt ở điểm ẩn bên trong mỗi phần. Đề gốc chia 6 m + 6 m (xem da_doi).",
+    "mo_ta": "Hình chữ nhật 12 m × 10 m; cạnh trên chia 5 m + 7 m (từ trái sang), cạnh dưới chia 7 m + 5 m; hình bình hành trồng hoa AMCN có đáy 5 m nằm trên cạnh trên và cạnh dưới, hai cạnh bên AN ∥ MC; hai tam giác hai bên trồng cỏ. Chữ \"Trồng hoa\", \"Trồng cỏ\" đặt ở điểm ẩn bên trong mỗi phần, cách mọi nét ≥ 2 đơn vị: P (6; 5) tâm hình bình hành, Q (2,3; 2,5) trong tam giác ADN, R (9,7; 7,5) trong tam giác MBC. Đề gốc chia 6 m + 6 m (xem da_doi).",
     "diem": {
      "A": [
       0,
@@ -2182,12 +2142,12 @@
       5
      ],
      "Q": [
-      2.2,
-      3
+      2.3,
+      2.5
      ],
      "R": [
-      9.8,
-      7
+      9.7,
+      7.5
      ]
     },
     "an_ten": [
@@ -2431,11 +2391,12 @@
    "kieu_hong": [
     "Bài học 4: số gốc làm DUNG_DT_HOA ra đúng đáp số; đã đổi số.",
     "H3: chuỗi 4 ý, mỗi ý một kết quả, một mảnh.",
-    "Hình: chỉ ghi số đo đề cho (5 m, 7 m, 10 m; 12 m có trong lời đề), không ghi diện tích hay chiều cao hình bình hành; chiều cao 10 m em phải tự nhận ra là chiều rộng mảnh đất.",
-    "H6: cùng câu gốc với chandoan B4-01 nhưng khác số (B4-01: 4 m + 8 m)."
+    "H6: cùng câu gốc với chandoan B4-01 nhưng khác số (B4-01: 4 m + 8 m).",
+    "Hình (vòng 3, renderer mới: nhãn điểm vẽ đúng tại điểm, nhãn cạnh neo ra ngoài): P, Q, R cách mọi nét ≥ 2 đơn vị (check_fig.py); không có nhãn tổng (12 m nằm trong lời đề) nên không chồng nhãn thành phần."
    ],
    "phut": 4,
-   "kiem_tra": "check.py: toạ độ A(0;10) M(5;10) B(12;10) C(12;0) N(7;0) D(0;0): AN = MC = (7; −10) ⇒ AMCN là hình bình hành; diện tích (công thức shoelace) AMCN = 50, ADN + MBC = 35 + 35 = 70, hình chữ nhật 120; 70.30000 = 2 100 000; 120.30000 = 3 600 000; 50.30000 = 1 500 000; 95.30000 = 2 850 000. Đề gốc: 6.10.30000 = (120 − 60).30000 (xác nhận lỗi trùng đáp số)."
+   "kiem_tra": "check.py: toạ độ A(0;10) M(5;10) B(12;10) C(12;0) N(7;0) D(0;0): AN = MC = (7; −10) ⇒ AMCN là hình bình hành; diện tích (công thức shoelace) AMCN = 50, ADN + MBC = 35 + 35 = 70, hình chữ nhật 120; 70.30000 = 2 100 000; 120.30000 = 3 600 000; 50.30000 = 1 500 000; 95.30000 = 2 850 000. Đề gốc: 6.10.30000 = (120 − 60).30000 (xác nhận lỗi trùng đáp số).",
+   "sua_vong": "3 (16/12 tự kiểm): chỉ dời điểm nhãn vùng Q (2,2; 3) → (2,3; 2,5), R (9,8; 7) → (9,7; 7,5) để cách mọi nét ≥ 2 đơn vị; số liệu giữ."
   },
   {
    "id": "D1-TL5",
