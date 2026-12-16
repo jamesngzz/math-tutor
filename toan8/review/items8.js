@@ -43,7 +43,9 @@ const titleOf = (v) => {
   if (v.startsWith('KC:')) return `${k} · ${MANH[k.replace(/-\d+$/, '')] || ''}`.trim();
   if (v.startsWith('TB:')) return k === '0' ? 'Lời giải đủ điểm' : `${k}. ${TBL[k] || 'Loại lỗi ' + k}`;
   const first = ITEMS[BY[v][0]];
-  return `${k}${first && first.dang ? ' · ' + first.dang : ''}`;
+  const VT = (RAW.bai && RAW.bai.quy_uoc && RAW.bai.quy_uoc.vi_tri) || {};
+  const nm = (first && first.ten_hien) || (typeof VT[k] === 'string' ? VT[k] : VT[k] && VT[k].ten) || '';
+  return `${k}${nm ? ' · ' + nm : first && first.dang ? ' · ' + first.dang : ''}`;
 };
 const RANK = { kc: 0, bai: 1, tb: 2 };
 export const SLOTS = ORDER.map((v) => ({ id: v, part: partOf(v), k: v, title: titleOf(v), ids: BY[v] })).sort(
@@ -70,6 +72,9 @@ const KIND = {
 };
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+// biểu thức máy chấm viết bằng ^ (x^2y): hiện thành số mũ cho dễ đọc
+const sup = (s) =>
+  String(s).replace(/\^(\d+|\([^)]*\))/g, (_, e) => `<sup>${e.replace(/^\(|\)$/g, '')}</sup>`);
 const txt = (v) =>
   Array.isArray(v) ? v.join(' · ') : typeof v === 'object' && v ? JSON.stringify(v) : String(v ?? '');
 const Yraw = (y) => ({
@@ -136,11 +141,11 @@ export function build(slot, id) {
       skill: yr.skill,
       kind: KIND[yr.kind] || yr.kind,
       fields: [{ path: `y[${i}].hoi`, label: `Ý ${yr.lab || ''}`.trim(), html: yr.ask || '' }],
-      answer: txt(yr.ans) + (yr.unit ? ' ' + yr.unit : ''),
-      acc: yr.acc.map(txt),
+      answer: sup(txt(yr.ans)) + (yr.unit ? ' ' + yr.unit : ''),
+      acc: yr.acc.map(txt).map(sup),
       round: yr.round,
       errs: yr.errs.map(([w, code, note], j) => ({
-        ans: txt(w),
+        ans: sup(txt(w)),
         code,
         note,
         path: `y[${i}].dap_an_sai[${j}]`,

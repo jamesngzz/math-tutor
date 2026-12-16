@@ -138,8 +138,8 @@ function errsTable(slot, seed, errs) {
   return `<table class="errs"><tr><th>Em trả lời sai thế này</th><th>Mã lỗi</th><th>Lỗ hổng (vì sao ra đáp án này)</th></tr>${errs
     .map((r) => {
       const nf = r.path
-        ? fieldInner(slot, seed, { path: r.path, label: 'Lời nhắc', html: esc(r.note || '') })
-        : esc(r.note || '');
+        ? fieldInner(slot, seed, { path: r.path, label: 'Lời nhắc', html: rich(r.note || '') })
+        : rich(r.note || ''); // lỗ hổng có thể có số mũ <sup> (lớp 8)
       return `<tr><td>${rich(r.ans)}</td><td class="code">${esc(r.code)}</td><td>${nf}</td></tr>`;
     })
     .join('')}</table>`;

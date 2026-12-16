@@ -74,7 +74,8 @@ const css =
 const SHIM = fs.readFileSync(R + '/scripts/review-static/shim.js', 'utf8');
 const markup = fs
   .readFileSync(R + '/toan6/review/index.html', 'utf8')
-  .match(/<div id="rv">[\s\S]*<div id="modal" hidden>[\s\S]*?<\/textarea>\s*<\/div>\s*<\/div>/)[0];
+  .match(/<div id="rv">[\s\S]*<div id="modal" hidden>[\s\S]*?<\/textarea>\s*<\/div>\s*<\/div>/)[0]
+  .replace(/Toán 6/g, 'Toán ' + LOP);
 const KEYS = Object.fromEntries(BOARDS.filter((b) => b.key).map((b) => [b.v, b.key]));
 const html = `<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
