@@ -1,0 +1,1666 @@
+{
+ "nhom": "kc_nt",
+ "soan_ngay": "2026-12-16",
+ "pham_vi": "Phần 1 bài chẩn đoán Toán 8 HK1 (KNTT, đề kiểu A), khối phân tích nhân tử và tìm x: KC:P1, KC:P2, KC:P3 (nhóm để có nhân tử chung), KC:P3-2 (nhóm thành hiệu hai bình phương), KC:P4 (tìm x đưa về tích bằng 0)",
+ "nguon_da_doc": [
+  {
+   "ten": "toan8/bank/chandoan/BRIEF.md",
+   "url": "toan8/bank/chandoan/BRIEF.md",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Định dạng, kiểu alg/cham nhan-tu, luật máy tính cầm tay."
+  },
+  {
+   "ten": "toan8/research/DANG.md mục 2 (P1–P4), mục 8, mục 9 + dang.json",
+   "url": "toan8/research/dang.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Lọc khop: P1 16 câu, P2 5, P3.nhom-ntc 13, P3.nhom-hdt 12, P4.ntc 12, P4.hdt 15. Câu gốc chọn theo đề kiểu A trước, ưu tiên đề có hướng dẫn chấm."
+  },
+  {
+   "ten": "toan8/research/de.json (nguyên văn, bieu_diem_trinh_bay)",
+   "url": "toan8/research/de.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Biểu điểm dùng: Lương Thế Vinh 25 (chỉ đặt x hoặc 5 ra ngoài trừ 0,25); Phan Chu Trinh 24 (giải 3 trường hợp 0,25; mỗi bước phân tích 0,25); Giảng Võ 2 24 (thiếu 1 giá trị −0,25)."
+  },
+  {
+   "ten": "toan8/research/manh.json + KIEN-THUC-HK1.md mục 3.1, 4.2",
+   "url": "toan8/research/manh.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Lỗi hay gặp P1–P4; P4: không lấy tập nghiệm làm câu chẩn đoán, hỏi vế trái dạng tích + dòng sai."
+  },
+  {
+   "ten": "Mẫu lớp 6: toan6/bank/chandoan/BRIEF.md, kc_so.json/.md (vòng 1–4)",
+   "url": "toan6/bank/chandoan/kc_so.md",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Bài học: bỏ trắc nghiệm 4 lựa chọn khi gõ được; phương án theo lưới lỗi; ý sau hiện khi đã trả lời ý trước; câu hỏi không xưng hô."
+  }
+ ],
+ "cau": [
+  {
+   "id": "P1-01",
+   "vi_tri": "KC:P1",
+   "dang": "P1.ntc-don-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh",
+    "nam_hoc": "2025–2026",
+    "cau": "Tự luận Bài 1a",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html",
+    "nguyen_van": "II. TỰ LUẬN (8,0 điểm). Bài 1 (1,5 điểm). Phân tích các đa thức sau thành nhân tử: a) 10x + 5x<sup>2</sup>y.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[2] TL1a; dang.json khop: P1.ntc-don-thuc; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đa thức. Hướng dẫn chấm của chính đề này trừ 0,25 khi \"chỉ đặt x hoặc 5 ra ngoài x(10 + 5xy) hoặc 5(x + x<sup>2</sup>y)\": hai dạng đó thành đáp án sai mã CHUA_TRIET_DE (máy tự gắn).",
+   "ban_giay": "Tự luận 0,5 điểm: phân tích 10x + 5x<sup>2</sup>y; chấm cả việc đặt hết nhân tử chung.",
+   "tren_may": "Gõ dạng tích; máy chấm nhân tử kiểm: là tích, bằng đa thức gốc, triệt để. Gõ lại đa thức gốc → CHUA_PHAN_TICH.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 10x + 5x<sup>2</sup>y.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "5x(xy+2)",
+      "5x*(2+xy)",
+      "5.x.(2+xy)",
+      "(2+xy)5x",
+      "−5x(−2 − xy)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "10x + 5x^2y",
+     "dap_an": "5x(2 + xy)",
+     "loi_giai": [
+      "Nhân tử chung của 10x và 5x<sup>2</sup>y: hệ số ƯCLN(10; 5) = 5, phần biến x (số mũ nhỏ nhất) → 5x.",
+      "10x : 5x = 2; 5x<sup>2</sup>y : 5x = xy.",
+      "10x + 5x<sup>2</sup>y = 5x(2 + xy)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "x(10 + 5xy)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt x ra ngoài, quên lấy ƯCLN của hệ số (biểu điểm trừ 0,25)."
+      },
+      {
+       "dap_an": "5(2x + x^2y)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt 5 ra ngoài, quên phần biến chung x (biểu điểm trừ 0,25)."
+      },
+      {
+       "dap_an": "5x(2 + y)",
+       "ma": "CHIA_SAI_LUY_THUA",
+       "lo_hong": "Chia x<sup>2</sup>y cho x ra y (bỏ hết x), sai quy tắc chia lũy thừa cùng cơ số."
+      }
+     ],
+     "manh": "P1",
+     "dang": "P1.ntc-don-thuc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\" ở đầu bài; máy không làm hộ phân tích nhân tử (CALC chỉ giúp thử lại một dạng em đã gõ).",
+    "H2: em có thể dùng CALC thử 5x(2 + xy) với vài giá trị, nhưng phải tự nghĩ ra dạng tích; máy không sinh ra nó."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 10x + 5x<sup>2</sup>y) — đáp án ok; 5 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (CHUA_TRIET_DE, CHUA_TRIET_DE, CHIA_SAI_LUY_THUA)"
+  },
+  {
+   "id": "P1-02",
+   "vi_tri": "KC:P1",
+   "dang": "P1.ntc-don-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ",
+    "nam_hoc": "2025–2026",
+    "cau": "Tự luận Bài 1a",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+    "nguyen_van": "PHẦN II. TỰ LUẬN (8 điểm) Bài 1 (2 điểm) Phân tích đa thức sau thành nhân tử: a) 2x<sup>3</sup>y + 6xy − 2x<sup>2</sup>",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[8] TL1a; dang.json khop: P1.ntc-don-thuc; độ tin cậy đề: trung bình."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Khác P1-01: ba hạng tử, có hạng tử mang dấu trừ và lũy thừa bậc ba; bẫy là dấu của hạng tử thứ ba và chia phần biến.",
+   "ban_giay": "Tự luận: phân tích 2x<sup>3</sup>y + 6xy − 2x<sup>2</sup>.",
+   "tren_may": "Gõ dạng tích, chấm nhân tử.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 2x<sup>3</sup>y + 6xy − 2x<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "2x(x^2y+3y-x)",
+      "2x(x^2y − x + 3y)",
+      "−2x(x − x^2y − 3y)",
+      "(x^2y+3y-x)*2x"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "2x^3y + 6xy − 2x^2",
+     "dap_an": "2x(x^2y + 3y − x)",
+     "loi_giai": [
+      "Nhân tử chung: hệ số ƯCLN(2; 6; 2) = 2; biến chung của cả ba hạng tử là x (hạng tử 2x<sup>2</sup> không có y) → 2x.",
+      "2x<sup>3</sup>y : 2x = x<sup>2</sup>y; 6xy : 2x = 3y; −2x<sup>2</sup> : 2x = −x.",
+      "2x<sup>3</sup>y + 6xy − 2x<sup>2</sup> = 2x(x<sup>2</sup>y + 3y − x)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2x(x^2y + 3y + x)",
+       "ma": "SAI_DAU",
+       "lo_hong": "Mất dấu trừ của hạng tử −2x<sup>2</sup> khi đưa vào trong ngoặc."
+      },
+      {
+       "dap_an": "2x(x^2y + 3xy − x)",
+       "ma": "CHIA_THIEU_BIEN",
+       "lo_hong": "Chỉ chia hệ số 6 : 2, quên chia phần biến x của 6xy."
+      },
+      {
+       "dap_an": "x(2x^2y + 6y − 2x)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt x ra ngoài, quên hệ số chung 2."
+      },
+      {
+       "dap_an": "2(x^3y + 3xy − x^2)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt 2 ra ngoài, quên biến chung x."
+      }
+     ],
+     "manh": "P1",
+     "dang": "P1.ntc-don-thuc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\" ở đầu bài; máy không làm hộ phân tích nhân tử (CALC chỉ giúp thử lại một dạng em đã gõ).",
+    "H3: nếu em lấy 2xy làm nhân tử chung (quên hạng tử 2x<sup>2</sup> không có y) thì không viết ra được tích bằng đa thức gốc → mã X (sai, không rõ lỗi); lỗ hổng vẫn là P1."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 2x<sup>3</sup>y + 6xy − 2x<sup>2</sup>) — đáp án ok; 4 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (SAI_DAU, CHIA_THIEU_BIEN, CHUA_TRIET_DE, CHUA_TRIET_DE)"
+  },
+  {
+   "id": "P1-03",
+   "vi_tri": "KC:P1",
+   "dang": "P1.ntc-don-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Lý Sơn (phường Việt Hưng)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1.1a",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+    "nguyen_van": "Bài 1. (3 điểm) 1. Phân tích các đa thức sau thành nhân tử. a) 12x<sup>2</sup> + 6x",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[6] TL1.1a; dang.json khop: P1.ntc-don-thuc; độ tin cậy đề: cao."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Đề kiểu B (Lý Sơn) nhưng dạng giống hệt kiểu A. Chọn vì hạng tử 6x bằng đúng nhân tử chung: bẫy \"quên số 1\" (6x(2x)) mà P1-01, P1-02 không có.",
+   "ban_giay": "Tự luận: phân tích 12x<sup>2</sup> + 6x.",
+   "tren_may": "Gõ dạng tích, chấm nhân tử. 6x·2x không bằng đa thức gốc nên máy dò ra mã QUEN_SO_1.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 12x<sup>2</sup> + 6x.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "6x(2x+1)",
+      "6x(1+2x)",
+      "(2x+1)6x",
+      "6.x.(2x+1)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "12x^2 + 6x",
+     "dap_an": "6x(2x + 1)",
+     "loi_giai": [
+      "Nhân tử chung: ƯCLN(12; 6) = 6, biến x → 6x.",
+      "12x<sup>2</sup> : 6x = 2x; 6x : 6x = 1 (không phải 0).",
+      "12x<sup>2</sup> + 6x = 6x(2x + 1)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "6x(2x)",
+       "ma": "QUEN_SO_1",
+       "lo_hong": "Rút cả hạng tử 6x ra ngoài rồi để trống (coi 6x : 6x = 0)."
+      },
+      {
+       "dap_an": "6x(2x + 6)",
+       "ma": "KHONG_CHIA_HANG_TU",
+       "lo_hong": "Đặt 6x ra ngoài nhưng chỉ chia hạng tử đầu, giữ nguyên hệ số hạng tử sau."
+      },
+      {
+       "dap_an": "3x(4x + 2)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Lấy ước chung 3 thay vì ƯCLN 6."
+      },
+      {
+       "dap_an": "6(2x^2 + x)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt hệ số 6, quên biến chung x."
+      },
+      {
+       "dap_an": "x(12x + 6)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt x ra ngoài, quên hệ số chung 6."
+      }
+     ],
+     "manh": "P1",
+     "dang": "P1.ntc-don-thuc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\" ở đầu bài; máy không làm hộ phân tích nhân tử (CALC chỉ giúp thử lại một dạng em đã gõ)."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Thêm đáp án sai chưa triệt để x(12x + 6) (mã CHUA_TRIET_DE). Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 12x<sup>2</sup> + 6x) — đáp án ok; 4 cách gõ chấp nhận đều ok; 5 đáp án sai ra đúng mã (QUEN_SO_1, KHONG_CHIA_HANG_TU, CHUA_TRIET_DE, CHUA_TRIET_DE, CHUA_TRIET_DE)"
+  },
+  {
+   "id": "P1-04",
+   "vi_tri": "KC:P1",
+   "dang": "P1.ntc-da-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ",
+    "nam_hoc": "2025–2026",
+    "cau": "Trắc nghiệm Câu 3",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+    "nguyen_van": "Câu 3. Kết quả phân tích đa thức x(x − 3) + 6(3 − x) thành nhân tử là:\nA. (x − 3)(x + 6)   B. (3 − x)(x + 6)   C. (x − 3)(x − 6)   D. (x − 3)(6 − x)",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[8] TN3; dang.json khop: P1.ntc-da-thuc / doi-dau; độ tin cậy đề: trung bình."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đa thức; đổi trắc nghiệm 4 lựa chọn (đoán 25%) sang gõ dạng tích. Ba phương án nhiễu của đề gốc giữ làm mã lỗi đổi dấu: (x − 3)(x + 6), (3 − x)(x + 6), (x − 3)(6 − x). Khác P1-01…03: nhân tử chung là một đa thức và phải đổi dấu.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn, mỗi phương án sai một kiểu đổi dấu.",
+   "tren_may": "Gõ dạng tích. (3 − x)(6 − x) và (x − 3)(x − 6) đều đúng. Dừng ở x(x − 3) − 6(x − 3) → máy tự gắn CHUA_PHAN_TICH.",
+   "de_bai": "Phân tích đa thức thành nhân tử: x(x − 3) + 6(3 − x).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x-3)(x-6)",
+      "(x-6)(x-3)",
+      "(3-x)(6-x)",
+      "(3 − x)(6 − x)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x(x − 3) + 6(3 − x)",
+     "dap_an": "(x − 3)(x − 6)",
+     "loi_giai": [
+      "Đổi dấu: 6(3 − x) = −6(x − 3).",
+      "x(x − 3) + 6(3 − x) = x(x − 3) − 6(x − 3) = (x − 3)(x − 6)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x − 3)(x + 6)",
+       "ma": "KHONG_DOI_DAU",
+       "lo_hong": "Coi (3 − x) là (x − 3), không đổi dấu hệ số 6."
+      },
+      {
+       "dap_an": "(3 − x)(x + 6)",
+       "ma": "DOI_DAU_MOT_NOI",
+       "lo_hong": "Lấy (3 − x) làm nhân tử chung nhưng không đổi dấu phần x(x − 3)."
+      },
+      {
+       "dap_an": "(x − 3)(6 − x)",
+       "ma": "DOI_DAU_HAI_LAN",
+       "lo_hong": "Đổi dấu cả ngoặc lẫn phần còn lại, ra số đối của đa thức gốc."
+      },
+      {
+       "dap_an": "x(x − 3) − 6(x − 3)",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Đổi dấu đúng nhưng dừng ở tổng hai tích, chưa đặt (x − 3) ra ngoài."
+      }
+     ],
+     "manh": "P1",
+     "dang": "P1.ntc-da-thuc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\" ở đầu bài; máy không làm hộ phân tích nhân tử (CALC chỉ giúp thử lại một dạng em đã gõ).",
+    "Đề gốc trung bình tin cậy (ảnh, không HDC) nhưng câu chép đủ cả 4 phương án."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x(x − 3) + 6(3 − x)) — đáp án ok; 4 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (KHONG_DOI_DAU, DOI_DAU_MOT_NOI, DOI_DAU_HAI_LAN, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P2-01",
+   "vi_tri": "KC:P2",
+   "dang": "P2.hdt-truc-tiep",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "Trắc nghiệm Câu 1",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 1: Phân tích đa thức 4x<sup>2</sup> − 1 thành nhân tử ta được kết quả là\nA. (2x − 1)(2x + 1)   B. (4x − 1)<sup>2</sup>   C. (2x − 1)<sup>2</sup>   D. (4x − 1)(4x + 1)",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[5] TN1; dang.json khop: P2.hdt-truc-tiep / hieu-hai-binh-phuong; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Đề gốc 4x<sup>2</sup> − 1 có B = 1 nên không lộ lỗi \"quên khai căn số\" (1<sup>2</sup> = 1). Đổi thành 9x<sup>2</sup> − 4 để hai phía đều phải khai căn: đáp án sai xếp theo lưới 2×2 (khai căn / không khai căn hệ số 9 × số 4), cộng lỗi nhầm sang bình phương một hiệu — đúng các phương án nhiễu (4x − 1)(4x + 1), (2x − 1)<sup>2</sup> của đề gốc.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ dạng tích thay vì chọn (bỏ đoán 25%).",
+   "de_bai": "Phân tích đa thức thành nhân tử: 9x<sup>2</sup> − 4.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(3x-2)(3x+2)",
+      "(3x+2)(3x-2)",
+      "(2+3x)(3x-2)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "9x^2 − 4",
+     "dap_an": "(3x − 2)(3x + 2)",
+     "loi_giai": [
+      "9x<sup>2</sup> = (3x)<sup>2</sup>, 4 = 2<sup>2</sup>.",
+      "9x<sup>2</sup> − 4 = (3x)<sup>2</sup> − 2<sup>2</sup> = (3x − 2)(3x + 2)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(9x − 4)(9x + 4)",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Lấy luôn 9x và 4 làm A, B (không khai căn)."
+      },
+      {
+       "dap_an": "(9x − 2)(9x + 2)",
+       "ma": "KHAI_CAN_THIEU_HE_SO",
+       "lo_hong": "Khai căn số 4 nhưng coi 9x<sup>2</sup> = (9x)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(3x − 4)(3x + 4)",
+       "ma": "KHAI_CAN_THIEU_SO",
+       "lo_hong": "Khai căn 9x<sup>2</sup> nhưng coi 4 là B (không viết 4 = 2<sup>2</sup>)."
+      },
+      {
+       "dap_an": "(3x − 2)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Nhầm A<sup>2</sup> − B<sup>2</sup> với (A − B)<sup>2</sup>."
+      }
+     ],
+     "manh": "P2",
+     "dang": "P2.hdt-truc-tiep"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 9x<sup>2</sup> − 4) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (KHONG_KHAI_CAN, KHAI_CAN_THIEU_HE_SO, KHAI_CAN_THIEU_SO, NHAM_BINH_PHUONG_HIEU)"
+  },
+  {
+   "id": "P2-02",
+   "vi_tri": "KC:P2",
+   "dang": "P2.hdt-truc-tiep",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu 1a",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "II. PHẦN TỰ LUẬN (8,0 điểm) Câu 1. (1,0 điểm) a) Phân tích đa thức sau thành nhân tử: (2x + 1)<sup>2</sup> − x<sup>2</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[21] TL1a; dang.json khop: P2.hdt-truc-tiep / hieu-hai-binh-phuong; độ tin cậy đề: cao."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Khác P2-01: A là một nhị thức (2x + 1); lỗi hay gặp (dang.json) là khai triển ra 3x<sup>2</sup> + 4x + 1 rồi bế tắc.",
+   "ban_giay": "Tự luận 0,5 điểm.",
+   "tren_may": "Gõ dạng tích. (2x + 1 − x)(2x + 1 + x) chưa gộp vẫn là tích đúng, được nhận. Khai triển 3x<sup>2</sup> + 4x + 1 → máy tự gắn CHUA_PHAN_TICH.",
+   "de_bai": "Phân tích đa thức thành nhân tử: (2x + 1)<sup>2</sup> − x<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x+1)(3x+1)",
+      "(2x+1-x)(2x+1+x)",
+      "(3x+1)(x+1)",
+      "(2x + 1 − x)(2x + 1 + x)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "(2x + 1)^2 − x^2",
+     "dap_an": "(x + 1)(3x + 1)",
+     "loi_giai": [
+      "Hiệu hai bình phương với A = 2x + 1, B = x.",
+      "(2x + 1)<sup>2</sup> − x<sup>2</sup> = (2x + 1 − x)(2x + 1 + x) = (x + 1)(3x + 1)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 1)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Viết A<sup>2</sup> − B<sup>2</sup> = (A − B)<sup>2</sup>, ra (2x + 1 − x)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(2x + 1 − x^2)(2x + 1 + x^2)",
+       "ma": "LAY_B_LA_BINH_PHUONG",
+       "lo_hong": "Lấy B = x<sup>2</sup> thay vì B = x."
+      },
+      {
+       "dap_an": "3x^2 + 4x + 1",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Khai triển (2x + 1)<sup>2</sup> rồi thu gọn, không nhận ra dạng A<sup>2</sup> − B<sup>2</sup>."
+      }
+     ],
+     "manh": "P2",
+     "dang": "P2.hdt-truc-tiep"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Em biết tách hạng tử (ngoài yêu cầu cần đạt) có thể phân tích 3x<sup>2</sup> + 4x + 1 = (x + 1)(3x + 1) mà không qua hằng đẳng thức; vẫn đúng."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Không có dạng chưa triệt để cho đa thức bậc hai này (đáp án là tích hai nhân tử bậc nhất); dạng dừng giữa chừng là khai triển 3x<sup>2</sup> + 4x + 1 → CHUA_PHAN_TICH. Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc (2x + 1)<sup>2</sup> − x<sup>2</sup>) — đáp án ok; 4 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (NHAM_BINH_PHUONG_HIEU, LAY_B_LA_BINH_PHUONG, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P2-03",
+   "vi_tri": "KC:P2",
+   "dang": "P2.hdt-truc-tiep",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Tân Triều",
+    "nam_hoc": "2025–2026",
+    "cau": "Câu 2.1b",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+    "nguyen_van": "b) x<sup>2</sup> − 6x + 9 − 4y<sup>2</sup>",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[15] TL2.1b; dang.json khop: P3.nhom-hdt; độ tin cậy đề: cao."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Dạng P2 \"bình phương một hiệu\" không có câu đề riêng (dang.json: biến thể binh-phuong 0 câu), nhưng là bước đầu của câu Tân Triều x<sup>2</sup> − 6x + 9 − 4y<sup>2</sup>. Lấy riêng x<sup>2</sup> − 6x + 9 để đo đúng bước này (lỗi manh.json: (x + 3)<sup>2</sup>, (x − 9)<sup>2</sup>). Không dùng lại câu Tân Triều ở KC:P3-2.",
+   "ban_giay": "Bước trung gian của bài nhóm hạng tử 0,5 điểm.",
+   "tren_may": "Gõ dạng tích; (x − 3)<sup>2</sup>, (x − 3)(x − 3), (3 − x)<sup>2</sup> đều nhận.",
+   "de_bai": "Phân tích đa thức thành nhân tử: x<sup>2</sup> − 6x + 9.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x-3)^2",
+      "(x-3)(x-3)",
+      "(3-x)^2",
+      "(x − 3)(x − 3)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x^2 − 6x + 9",
+     "dap_an": "(x − 3)^2",
+     "loi_giai": [
+      "x<sup>2</sup> − 6x + 9 = x<sup>2</sup> − 2·x·3 + 3<sup>2</sup>.",
+      "= (x − 3)<sup>2</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 3)^2",
+       "ma": "SAI_DAU",
+       "lo_hong": "Bỏ qua dấu của hạng tử −6x."
+      },
+      {
+       "dap_an": "(x − 9)^2",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Lấy B = 9, không viết 9 = 3<sup>2</sup>."
+      },
+      {
+       "dap_an": "(x − 3)(x + 3)",
+       "ma": "NHAM_HIEU_HAI_BINH_PHUONG",
+       "lo_hong": "Nhầm sang hiệu hai bình phương."
+      }
+     ],
+     "manh": "P2",
+     "dang": "P2.hdt-truc-tiep"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Câu không có câu gốc đúng dạng riêng; lấy từ bước đầu của câu nhóm hạng tử (ghi phat-trien)."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> − 6x + 9) — đáp án ok; 4 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (SAI_DAU, KHONG_KHAI_CAN, NHAM_HIEU_HAI_BINH_PHUONG)"
+  },
+  {
+   "id": "P2-04",
+   "vi_tri": "KC:P2",
+   "dang": "P2.hdt-truc-tiep",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phúc Đồng (phường Phúc Lợi) – Mã 801",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1c",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "c) 27x<sup>6</sup> + 64y<sup>3</sup>",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[13] TL1c; dang.json khop: P2.hdt-truc-tiep / tong-lap-phuong; độ tin cậy đề: trung bình."
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Đề gốc 27x<sup>6</sup> + 64y<sup>3</sup> (đề kiểu B) phải nhận (3x<sup>2</sup>)<sup>3</sup>, nặng cho câu 1 phút. Đổi thành 8x<sup>3</sup> − 27: vẫn phải khai căn bậc ba cả hai phía, thêm bẫy dấu của hiệu hai lập phương (manh.json: x<sup>3</sup> − 8 = (x − 2)(x<sup>2</sup> − 2x + 4) hoặc (x − 2)<sup>3</sup>).",
+   "ban_giay": "Tự luận: phân tích tổng hai lập phương.",
+   "tren_may": "Gõ dạng tích.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 8x<sup>3</sup> − 27.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(2x-3)(4x^2+6x+9)",
+      "(4x^2+6x+9)(2x−3)",
+      "(2x-3)(4x^2+9+6x)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "8x^3 − 27",
+     "dap_an": "(2x − 3)(4x^2 + 6x + 9)",
+     "loi_giai": [
+      "8x<sup>3</sup> = (2x)<sup>3</sup>, 27 = 3<sup>3</sup>.",
+      "A<sup>3</sup> − B<sup>3</sup> = (A − B)(A<sup>2</sup> + AB + B<sup>2</sup>): 8x<sup>3</sup> − 27 = (2x − 3)(4x<sup>2</sup> + 6x + 9)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(2x − 3)(4x^2 − 6x + 9)",
+       "ma": "SAI_DAU_BINH_PHUONG_THIEU",
+       "lo_hong": "Nhầm dấu của AB trong ngoặc thứ hai (lẫn với tổng hai lập phương)."
+      },
+      {
+       "dap_an": "(2x − 3)(4x^2 + 12x + 9)",
+       "ma": "NHAM_BINH_PHUONG_DU",
+       "lo_hong": "Viết A<sup>2</sup> + 2AB + B<sup>2</sup> thay vì A<sup>2</sup> + AB + B<sup>2</sup>."
+      },
+      {
+       "dap_an": "(2x − 3)^3",
+       "ma": "NHAM_LAP_PHUONG_HIEU",
+       "lo_hong": "Nhầm A<sup>3</sup> − B<sup>3</sup> với (A − B)<sup>3</sup>."
+      }
+     ],
+     "manh": "P2",
+     "dang": "P2.hdt-truc-tiep"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Có thể chồng với vị trí KC:H4 (H4.nhan-biet, K10 nhan-tu) của nhóm khác: nếu H4 cũng hỏi viết hiệu hai lập phương thành tích thì bỏ câu này ở một trong hai vị trí."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 8x<sup>3</sup> − 27) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (SAI_DAU_BINH_PHUONG_THIEU, NHAM_BINH_PHUONG_DU, NHAM_LAP_PHUONG_HIEU)"
+  },
+  {
+   "id": "P3-01",
+   "vi_tri": "KC:P3",
+   "dang": "P3.nhom-ntc",
+   "nguon": {
+    "de": "Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu 1c",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-truong-thcs-nguyen-cong-tru-ha-noi.html",
+    "nguyen_van": "c) x<sup>2</sup> + 3x − 2xy − 6y",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[25] TL1c; dang.json khop: P3.nhom-ntc / hai-cap; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên đa thức, tách hai ý (K10 + K3 như DANG.md mục 9): (a) gõ kết quả phân tích (em tự tìm cách nhóm), (b) chọn các cách nhóm dùng được. Đa thức có hai hạng tử mang dấu trừ nên cả hai cách nhóm đúng đều gặp chuyện đổi dấu. Phương án ý b xếp theo lưới 3 cặp nhóm × (dấu đúng / dấu sai): 2 đúng, 4 sai, mỗi sai một lỗi.",
+   "ban_giay": "Tự luận: phân tích x<sup>2</sup> + 3x − 2xy − 6y; trên giấy chấm từng bước (nhóm, đặt nhân tử chung, kết quả).",
+   "tren_may": "Ý a gõ dạng tích, chấm nhân tử; dừng ở x(x + 3) − 2y(x + 3) → máy tự gắn CHUA_PHAN_TICH. Ý b hiện sau khi em trả lời ý a: chọn nhiều (không báo trước số cách đúng, A10). Sai ý a mà đúng ý b: biết nhóm, vấp ở đổi dấu/đặt nhân tử chung; sai cả hai: chưa có cách nhóm.",
+   "de_bai": "Phân tích đa thức thành nhân tử: x<sup>2</sup> + 3x − 2xy − 6y.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x+3)(x-2y)",
+      "(x-2y)(x+3)",
+      "(3+x)(x−2y)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x^2 + 3x − 2xy − 6y",
+     "dap_an": "(x + 3)(x − 2y)",
+     "loi_giai": [
+      "x<sup>2</sup> + 3x − 2xy − 6y = (x<sup>2</sup> + 3x) − (2xy + 6y) = x(x + 3) − 2y(x + 3) = (x + 3)(x − 2y)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 3)(x + 2y)",
+       "ma": "QUEN_DOI_DAU",
+       "lo_hong": "Mất dấu trừ trước 2y khi đặt (x + 3) ra ngoài."
+      },
+      {
+       "dap_an": "(x − 2y)(x − 3)",
+       "ma": "DOI_DAU_THUA",
+       "lo_hong": "Nhóm (x<sup>2</sup> − 2xy) − (3x − 6y) rồi đặt nhân tử chung, ra −3 thay vì +3."
+      },
+      {
+       "dap_an": "x(x + 3) − 2y(x + 3)",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Dừng ở tổng hai tích (dang.json: lỗi \"dừng giữa chừng\")."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-ntc"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Chọn tất cả cách nhóm vừa đúng (bằng đa thức đã cho), vừa làm xuất hiện nhân tử chung của hai nhóm.",
+     "kieu": "multi",
+     "phuong_an": [
+      "(x<sup>2</sup> + 3x) − (2xy − 6y)",
+      "(x<sup>2</sup> − 2xy) + (3x − 6y)",
+      "(x<sup>2</sup> − 6y) + (3x − 2xy)",
+      "(x<sup>2</sup> + 3x) − (2xy + 6y)",
+      "(x<sup>2</sup> − 6y) − (3x − 2xy)",
+      "(x<sup>2</sup> − 2xy) − (3x − 6y)"
+     ],
+     "dap_an": [
+      "(x<sup>2</sup> + 3x) − (2xy + 6y)",
+      "(x<sup>2</sup> − 2xy) + (3x − 6y)"
+     ],
+     "chap_nhan": [],
+     "loi_giai": [
+      "(x<sup>2</sup> + 3x) − (2xy + 6y): đúng dấu (đưa −2xy, −6y vào ngoặc có dấu trừ phía trước thì đổi thành +2xy, +6y); = x(x + 3) − 2y(x + 3).",
+      "(x<sup>2</sup> − 2xy) + (3x − 6y): = x(x − 2y) + 3(x − 2y).",
+      "(x<sup>2</sup> − 6y) + (3x − 2xy): bằng đa thức đã cho nhưng x<sup>2</sup> − 6y không có nhân tử chung với 3x − 2xy, không phân tích tiếp được."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x<sup>2</sup> + 3x) − (2xy − 6y)",
+       "ma": "QUEN_DOI_DAU",
+       "lo_hong": "Đưa −6y vào ngoặc có dấu trừ phía trước mà không đổi dấu."
+      },
+      {
+       "dap_an": "(x<sup>2</sup> − 2xy) − (3x − 6y)",
+       "ma": "DOI_DAU_THUA",
+       "lo_hong": "Thêm dấu trừ trước ngoặc (3x − 6y) dù hai hạng tử không đổi dấu."
+      },
+      {
+       "dap_an": "(x<sup>2</sup> − 6y) + (3x − 2xy)",
+       "ma": "NHOM_KHONG_RA_NTC",
+       "lo_hong": "Nhóm đúng dấu nhưng không nhìn trước nhân tử chung sẽ xuất hiện."
+      },
+      {
+       "dap_an": "(x<sup>2</sup> − 6y) − (3x − 2xy)",
+       "ma": "NHOM_SAI_CA_HAI",
+       "lo_hong": "Vừa nhóm không ra nhân tử chung vừa sai dấu."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Vòng 2: đảo thứ tự để ý gõ dạng tích (đo tự tìm cách nhóm) đứng trước, không bị ý chọn cách nhóm gợi ý. Ý b hiện sau, nên đáp án ý a không gợi được ý b ngược lại (ý a đã nộp).",
+    "Chữ \"làm xuất hiện nhân tử chung\" là mô tả mục tiêu của phương pháp nhóm, không nhắc cách nhóm cụ thể."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Đảo thứ tự: ý a gõ dạng tích (em tự tìm cách nhóm) hỏi trước, ý b chọn cách nhóm hỏi sau. Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý a: gradeAlg(nhan-tu, gốc x<sup>2</sup> + 3x − 2xy − 6y) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (QUEN_DOI_DAU, DOI_DAU_THUA, CHUA_PHAN_TICH) · ý b: multi 6 phương án, 2 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: lạc nhất · eqcheck.mjs (khai triển chính xác): 3 cách nhóm có dấu đúng bằng đa thức gốc, 3 cách dấu sai không bằng; trong 3 cách bằng, chỉ cách nhóm (x<sup>2</sup> − 6y)… không có nhân tử chung (x<sup>2</sup> − 6y bất khả quy với 3x − 2xy = x(3 − 2y)). Đoán theo hình thức chỉ trúng 1/2 đáp án nên không đủ điểm ý."
+  },
+  {
+   "id": "P3-02",
+   "vi_tri": "KC:P3",
+   "dang": "P3.nhom-ntc",
+   "nguon": {
+    "de": "Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài II.3",
+    "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+    "nguyen_van": "3) x<sup>2</sup> − 36 + xy + 6y",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[0] TL2.3; dang.json khop: P3.nhom-ntc / co-hdt; độ tin cậy đề: cao."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (đề HK1 2026–2027 duy nhất đã thi). Khác P3-01: một nhóm là hiệu hai bình phương (x<sup>2</sup> − 36), phải phân tích nhóm đó trước mới thấy nhân tử chung (x + 6).",
+   "ban_giay": "Tự luận: phân tích x<sup>2</sup> − 36 + xy + 6y.",
+   "tren_may": "Gõ dạng tích; (x + 6)(x − 6 + y) viết theo thứ tự nào cũng nhận.",
+   "de_bai": "Phân tích đa thức thành nhân tử: x<sup>2</sup> − 36 + xy + 6y.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x+6)(x+y-6)",
+      "(x+y-6)(x+6)",
+      "(x + 6)(x − 6 + y)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x^2 − 36 + xy + 6y",
+     "dap_an": "(x + 6)(x − 6 + y)",
+     "loi_giai": [
+      "x<sup>2</sup> − 36 = (x − 6)(x + 6); xy + 6y = y(x + 6).",
+      "x<sup>2</sup> − 36 + xy + 6y = (x − 6)(x + 6) + y(x + 6) = (x + 6)(x − 6 + y)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 6)(x + y)",
+       "ma": "GOP_THIEU",
+       "lo_hong": "Đặt (x + 6) ra ngoài nhưng phần còn lại chỉ lấy x, bỏ −6 của nhân tử (x − 6)."
+      },
+      {
+       "dap_an": "y(x + 6)(x − 6)",
+       "ma": "NHAN_THAY_CONG",
+       "lo_hong": "Nhân các phần còn lại với nhau thay vì cộng: (x + 6)·[(x − 6)·y]."
+      },
+      {
+       "dap_an": "(x − 6)(x + 6) + y(x + 6)",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Dừng ở tổng hai tích, chưa đặt (x + 6) ra ngoài."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> − 36 + xy + 6y) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (GOP_THIEU, NHAN_THAY_CONG, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P3-03",
+   "vi_tri": "KC:P3",
+   "dang": "P3.nhom-ntc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài II.1c",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "c) x<sup>3</sup> + 2x<sup>2</sup> − x − 2.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[12] TL2.1c; dang.json khop: P3.nhom-ntc / bac-ba; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Khác P3-01, P3-02: bậc ba, sau khi nhóm còn x<sup>2</sup> − 1 phải phân tích tiếp (lỗi chưa triệt để (x + 2)(x<sup>2</sup> − 1) mà dang.json nêu đích danh).",
+   "ban_giay": "Tự luận: phân tích x<sup>3</sup> + 2x<sup>2</sup> − x − 2.",
+   "tren_may": "Gõ dạng tích; (x + 2)(x<sup>2</sup> − 1) → máy tự gắn CHUA_TRIET_DE (ít thừa số hơn đáp án).",
+   "de_bai": "Phân tích đa thức thành nhân tử: x<sup>3</sup> + 2x<sup>2</sup> − x − 2.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x+2)(x-1)(x+1)",
+      "(x-1)(x+1)(x+2)",
+      "(x + 1)(x − 1)(x + 2)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x^3 + 2x^2 − x − 2",
+     "dap_an": "(x + 2)(x − 1)(x + 1)",
+     "loi_giai": [
+      "x<sup>3</sup> + 2x<sup>2</sup> − x − 2 = x<sup>2</sup>(x + 2) − (x + 2) = (x + 2)(x<sup>2</sup> − 1).",
+      "= (x + 2)(x − 1)(x + 1)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 2)(x^2 − 1)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Dừng ở x<sup>2</sup> − 1, chưa phân tích tiếp bằng hiệu hai bình phương."
+      },
+      {
+       "dap_an": "(x + 2)(x^2 + 1)",
+       "ma": "QUEN_DOI_DAU",
+       "lo_hong": "Nhóm −x − 2 thành −(x + 2) nhưng khi đặt (x + 2) ra ngoài lại viết +1."
+      },
+      {
+       "dap_an": "(x + 2)(x − 1)^2",
+       "ma": "NHAM_HANG_DANG_THUC",
+       "lo_hong": "Viết x<sup>2</sup> − 1 = (x − 1)<sup>2</sup>."
+      },
+      {
+       "dap_an": "x^2(x + 2) − (x + 2)",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Dừng ở tổng sau bước nhóm."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Đáp án sai chưa triệt để (x + 2)(x<sup>2</sup> − 1) có mã CHUA_TRIET_DE. Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>3</sup> + 2x<sup>2</sup> − x − 2) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (CHUA_TRIET_DE, QUEN_DOI_DAU, NHAM_HANG_DANG_THUC, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P3-04",
+   "vi_tri": "KC:P3",
+   "dang": "P3.nhom-ntc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THPT chuyên Hà Nội – Amsterdam",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài II.1b",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thpt-chuyen-ha-noi-amsterdam.html",
+    "nguyen_van": "b) B = 4x<sup>3</sup> − xy<sup>2</sup> − 4x<sup>2</sup> + y<sup>2</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[19] TL2.1b; dang.json khop: P3.nhom-ntc / co-hdt; độ tin cậy đề: cao."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (Amsterdam, khó nhất trong bộ). Khác P3-03: hai biến, nhân tử chung sau khi nhóm chính là một hiệu hai bình phương (4x<sup>2</sup> − y<sup>2</sup>) và hạng tử xếp lẫn, phải tự sắp lại để nhóm.",
+   "ban_giay": "Tự luận: phân tích B = 4x<sup>3</sup> − xy<sup>2</sup> − 4x<sup>2</sup> + y<sup>2</sup>.",
+   "tren_may": "Gõ dạng tích, chấm nhân tử; (x − 1)(4x<sup>2</sup> − y<sup>2</sup>) → CHUA_TRIET_DE.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 4x<sup>3</sup> − xy<sup>2</sup> − 4x<sup>2</sup> + y<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x-1)(2x-y)(2x+y)",
+      "(2x+y)(2x-y)(x-1)",
+      "(1-x)(y-2x)(2x+y)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "4x^3 − xy^2 − 4x^2 + y^2",
+     "dap_an": "(x − 1)(2x − y)(2x + y)",
+     "loi_giai": [
+      "(4x<sup>3</sup> − xy<sup>2</sup>) − (4x<sup>2</sup> − y<sup>2</sup>) = x(4x<sup>2</sup> − y<sup>2</sup>) − (4x<sup>2</sup> − y<sup>2</sup>) = (4x<sup>2</sup> − y<sup>2</sup>)(x − 1).",
+      "= (x − 1)(2x − y)(2x + y)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x − 1)(4x^2 − y^2)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Dừng ở 4x<sup>2</sup> − y<sup>2</sup>, chưa phân tích tiếp."
+      },
+      {
+       "dap_an": "(x + 1)(2x − y)(2x + y)",
+       "ma": "QUEN_DOI_DAU",
+       "lo_hong": "Nhóm −4x<sup>2</sup> + y<sup>2</sup> = −(4x<sup>2</sup> − y<sup>2</sup>) nhưng khi đặt nhân tử chung lại viết +1."
+      },
+      {
+       "dap_an": "(x − 1)(2x − y)^2",
+       "ma": "NHAM_HANG_DANG_THUC",
+       "lo_hong": "Viết 4x<sup>2</sup> − y<sup>2</sup> = (2x − y)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(x − 1)(4x − y)(4x + y)",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Coi 4x<sup>2</sup> = (4x)<sup>2</sup>."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Câu đề chuyên (Amsterdam): khó hơn mặt bằng; nên là câu hỏi lại cuối cùng, không phải câu đầu của vị trí."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Đáp án sai chưa triệt để (x − 1)(4x<sup>2</sup> − y<sup>2</sup>) có mã CHUA_TRIET_DE. Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 4x<sup>3</sup> − xy<sup>2</sup> − 4x<sup>2</sup> + y<sup>2</sup>) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (CHUA_TRIET_DE, QUEN_DOI_DAU, NHAM_HANG_DANG_THUC, KHONG_KHAI_CAN)"
+  },
+  {
+   "id": "P32-01",
+   "vi_tri": "KC:P3-2",
+   "dang": "P3.nhom-hdt",
+   "nguon": {
+    "de": "Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài II.2",
+    "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+    "nguyen_van": "2) x<sup>2</sup> + 4x + 4 − y<sup>2</sup>",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[0] TL2.2; dang.json khop: P3.nhom-hdt; độ tin cậy đề: cao."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (đề HK1 2026–2027 Thực Nghiệm). Dạng gốc nhất: ba hạng tử đầu là bình phương của một tổng, trừ y<sup>2</sup>.",
+   "ban_giay": "Tự luận: phân tích x<sup>2</sup> + 4x + 4 − y<sup>2</sup>.",
+   "tren_may": "Gõ dạng tích; dừng ở (x + 2)<sup>2</sup> − y<sup>2</sup> → máy tự gắn CHUA_PHAN_TICH.",
+   "de_bai": "Phân tích đa thức thành nhân tử: x<sup>2</sup> + 4x + 4 − y<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x+2-y)(x+2+y)",
+      "(x-y+2)(x+y+2)",
+      "(x+y+2)(x−y+2)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x^2 + 4x + 4 − y^2",
+     "dap_an": "(x + 2 − y)(x + 2 + y)",
+     "loi_giai": [
+      "x<sup>2</sup> + 4x + 4 − y<sup>2</sup> = (x + 2)<sup>2</sup> − y<sup>2</sup>.",
+      "= (x + 2 − y)(x + 2 + y)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 2 − y)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Viết A<sup>2</sup> − B<sup>2</sup> = (A − B)<sup>2</sup> (dang.json: \"(x + 2)<sup>2</sup> − y<sup>2</sup> = (x + 2 − y)<sup>2</sup>\")."
+      },
+      {
+       "dap_an": "(x − 2 − y)(x − 2 + y)",
+       "ma": "SAI_DAU_BINH_PHUONG",
+       "lo_hong": "Viết x<sup>2</sup> + 4x + 4 = (x − 2)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(x + 2)^2 − y^2",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Nhóm đúng nhưng dừng ở hiệu hai bình phương."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-hdt"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Nhóm sai (x<sup>2</sup> − y<sup>2</sup>) + (4x + 4) rồi bế tắc: em không gõ ra được tích nào bằng đa thức gốc → mã X hoặc CHUA_PHAN_TICH nếu gõ lại tổng."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> + 4x + 4 − y<sup>2</sup>) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (NHAM_BINH_PHUONG_HIEU, SAI_DAU_BINH_PHUONG, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P32-02",
+   "vi_tri": "KC:P3-2",
+   "dang": "P3.nhom-hdt",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Bài II.1b",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ky-1-toan-8-nam-2024-2025-truong-thcs-giang-vo-2-ha-noi.html",
+    "nguyen_van": "b) 4x<sup>2</sup> − 4y<sup>2</sup> + 4x + 1.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[23] TL2.1b; dang.json khop: P3.nhom-hdt; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên đa thức (hạng tử xếp lẫn, có hệ số 4). Thêm ý b (hỏi sau ý gõ kết quả) về bước trung gian \"viết thành (…)<sup>2</sup> − (…)<sup>2</sup>\" (K3 theo DANG.md); phương án ý b theo lưới 2×2: (2x + 1 hay 2x − 1) × (2y hay 4y), đoán theo hình thức chỉ ~25%.",
+   "ban_giay": "Tự luận: phân tích 4x<sup>2</sup> − 4y<sup>2</sup> + 4x + 1.",
+   "tren_may": "Ý a gõ dạng tích, chấm nhân tử (em tự tìm cách nhóm). Ý b hiện sau khi trả lời ý a: chọn cách viết thành hiệu hai bình phương. Sai ý a đúng ý b: nhận ra được bình phương, vấp ở bước hiệu hai bình phương; sai cả hai: chưa nhận ra cách nhóm.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 4x<sup>2</sup> − 4y<sup>2</sup> + 4x + 1.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(2x+1-2y)(2x+1+2y)",
+      "(2x-2y+1)(2x+2y+1)",
+      "(2x+2y+1)(2x−2y+1)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "4x^2 − 4y^2 + 4x + 1",
+     "dap_an": "(2x + 1 − 2y)(2x + 1 + 2y)",
+     "loi_giai": [
+      "(2x + 1)<sup>2</sup> − (2y)<sup>2</sup> = (2x + 1 − 2y)(2x + 1 + 2y)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(2x + 1 − 2y)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Viết A<sup>2</sup> − B<sup>2</sup> = (A − B)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(2x + 1 − 4y)(2x + 1 + 4y)",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Coi 4y<sup>2</sup> = (4y)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(2x − 1 − 2y)(2x − 1 + 2y)",
+       "ma": "SAI_DAU_BINH_PHUONG",
+       "lo_hong": "Viết 4x<sup>2</sup> + 4x + 1 = (2x − 1)<sup>2</sup>."
+      },
+      {
+       "dap_an": "4(x − y)(x + y) + 4x + 1",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Nhóm (4x<sup>2</sup> − 4y<sup>2</sup>) + (4x + 1) rồi bế tắc (dang.json)."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-hdt"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Viết đa thức dưới dạng hiệu hai bình phương.",
+     "kieu": "choice",
+     "phuong_an": [
+      "(2x − 1)<sup>2</sup> − (2y)<sup>2</sup>",
+      "(2x + 1)<sup>2</sup> − (4y)<sup>2</sup>",
+      "(2x + 1)<sup>2</sup> − (2y)<sup>2</sup>",
+      "(2x − 1)<sup>2</sup> − (4y)<sup>2</sup>"
+     ],
+     "dap_an": "(2x + 1)<sup>2</sup> − (2y)<sup>2</sup>",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Nhóm 4x<sup>2</sup> + 4x + 1 = (2x)<sup>2</sup> + 2·2x·1 + 1<sup>2</sup> = (2x + 1)<sup>2</sup>; 4y<sup>2</sup> = (2y)<sup>2</sup>.",
+      "4x<sup>2</sup> − 4y<sup>2</sup> + 4x + 1 = (2x + 1)<sup>2</sup> − (2y)<sup>2</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(2x − 1)<sup>2</sup> − (2y)<sup>2</sup>",
+       "ma": "SAI_DAU_BINH_PHUONG",
+       "lo_hong": "Viết 4x<sup>2</sup> + 4x + 1 = (2x − 1)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(2x + 1)<sup>2</sup> − (4y)<sup>2</sup>",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Coi 4y<sup>2</sup> = (4y)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(2x − 1)<sup>2</sup> − (4y)<sup>2</sup>",
+       "ma": "SAI_DAU_VA_KHAI_CAN",
+       "lo_hong": "Sai cả dấu bình phương lẫn khai căn 4y<sup>2</sup>."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-hdt"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Vòng 2: đảo thứ tự, ý gõ dạng tích đứng trước để không bị bước trung gian gợi ý cách nhóm."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Đảo thứ tự: ý a gõ dạng tích hỏi trước, ý b chọn cách viết thành hiệu hai bình phương hỏi sau. Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý a: gradeAlg(nhan-tu, gốc 4x<sup>2</sup> − 4y<sup>2</sup> + 4x + 1) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (NHAM_BINH_PHUONG_HIEU, KHONG_KHAI_CAN, SAI_DAU_BINH_PHUONG, CHUA_PHAN_TICH) · ý b: choice 4 phương án, 1 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: không · eqcheck.mjs: chỉ (2x + 1)<sup>2</sup> − (2y)<sup>2</sup> bằng đa thức gốc; 3 phương án còn lại khác (khai triển chính xác)."
+  },
+  {
+   "id": "P32-03",
+   "vi_tri": "KC:P3-2",
+   "dang": "P3.nhom-hdt",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1c",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+    "nguyen_van": "c) 9x<sup>2</sup> + y<sup>2</sup> − 6xy − 4z<sup>2</sup>",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[8] TL1c; dang.json khop: P3.nhom-hdt; độ tin cậy đề: trung bình."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Khác P32-01, 02: ba biến; bình phương của một hiệu hai biến (hạng tử −6xy đứng sau y<sup>2</sup>), phải tự sắp lại 9x<sup>2</sup> − 6xy + y<sup>2</sup>.",
+   "ban_giay": "Tự luận: phân tích 9x<sup>2</sup> + y<sup>2</sup> − 6xy − 4z<sup>2</sup>.",
+   "tren_may": "Gõ dạng tích (máy nhận biến z). (y − 3x − 2z)(y − 3x + 2z) cũng đúng.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 9x<sup>2</sup> + y<sup>2</sup> − 6xy − 4z<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(3x-y-2z)(3x-y+2z)",
+      "(y-3x-2z)(y-3x+2z)",
+      "(3x − y + 2z)(3x − y − 2z)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "9x^2 + y^2 − 6xy − 4z^2",
+     "dap_an": "(3x − y − 2z)(3x − y + 2z)",
+     "loi_giai": [
+      "9x<sup>2</sup> − 6xy + y<sup>2</sup> = (3x − y)<sup>2</sup>; 4z<sup>2</sup> = (2z)<sup>2</sup>.",
+      "9x<sup>2</sup> + y<sup>2</sup> − 6xy − 4z<sup>2</sup> = (3x − y)<sup>2</sup> − (2z)<sup>2</sup> = (3x − y − 2z)(3x − y + 2z)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(3x + y − 2z)(3x + y + 2z)",
+       "ma": "SAI_DAU_BINH_PHUONG",
+       "lo_hong": "Viết 9x<sup>2</sup> − 6xy + y<sup>2</sup> = (3x + y)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(3x − y − 2z)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Viết A<sup>2</sup> − B<sup>2</sup> = (A − B)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(3x − y − 4z)(3x − y + 4z)",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Coi 4z<sup>2</sup> = (4z)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(3x − y)^2 − 4z^2",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Dừng ở hiệu hai bình phương."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-hdt"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử.",
+    "Đề gốc trung bình tin cậy (ảnh, không HDC); đa thức chép đủ."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 9x<sup>2</sup> + y<sup>2</sup> − 6xy − 4z<sup>2</sup>) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (SAI_DAU_BINH_PHUONG, NHAM_BINH_PHUONG_HIEU, KHONG_KHAI_CAN, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P32-04",
+   "vi_tri": "KC:P3-2",
+   "dang": "P3.nhom-hdt",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Lý Sơn (phường Việt Hưng)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1.1b",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+    "nguyen_van": "b) x<sup>2</sup> + 6xy + 9y<sup>2</sup> – 25",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[6] TL1.1b; dang.json khop: P3.nhom-hdt; độ tin cậy đề: cao."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (đề kiểu B nhưng dạng giống kiểu A: Thăng Long, Thạch Thất có x<sup>2</sup> + 2xy + y<sup>2</sup> − 25/− 9). Chọn bản có 9y<sup>2</sup> để có thêm bẫy khai căn hạng tử chứa biến. Khác 01–03: phần bị trừ là một số.",
+   "ban_giay": "Tự luận: phân tích x<sup>2</sup> + 6xy + 9y<sup>2</sup> − 25.",
+   "tren_may": "Gõ dạng tích, chấm nhân tử.",
+   "de_bai": "Phân tích đa thức thành nhân tử: x<sup>2</sup> + 6xy + 9y<sup>2</sup> − 25.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x+3y-5)(x+3y+5)",
+      "(x+3y+5)(x+3y-5)",
+      "(3y+x−5)(3y+x+5)"
+     ],
+     "hoi": "Phân tích đa thức thành nhân tử.",
+     "goc": "x^2 + 6xy + 9y^2 − 25",
+     "dap_an": "(x + 3y − 5)(x + 3y + 5)",
+     "loi_giai": [
+      "x<sup>2</sup> + 6xy + 9y<sup>2</sup> = (x + 3y)<sup>2</sup>; 25 = 5<sup>2</sup>.",
+      "x<sup>2</sup> + 6xy + 9y<sup>2</sup> − 25 = (x + 3y)<sup>2</sup> − 5<sup>2</sup> = (x + 3y − 5)(x + 3y + 5)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(x + 3y − 25)(x + 3y + 25)",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Lấy B = 25, không viết 25 = 5<sup>2</sup>."
+      },
+      {
+       "dap_an": "(x + 9y − 5)(x + 9y + 5)",
+       "ma": "SAI_BINH_PHUONG_TONG",
+       "lo_hong": "Viết x<sup>2</sup> + 6xy + 9y<sup>2</sup> = (x + 9y)<sup>2</sup> (không khai căn 9y<sup>2</sup>)."
+      },
+      {
+       "dap_an": "(x + 3y − 5)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Viết A<sup>2</sup> − B<sup>2</sup> = (A − B)<sup>2</sup>."
+      },
+      {
+       "dap_an": "(x + 3y)^2 − 25",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Dừng ở hiệu hai bình phương."
+      }
+     ],
+     "manh": "P3",
+     "dang": "P3.nhom-hdt"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\"; máy không làm hộ phân tích nhân tử."
+   ],
+   "phut": 1,
+   "sua_vong": "2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> + 6xy + 9y<sup>2</sup> − 25) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (KHONG_KHAI_CAN, SAI_BINH_PHUONG_TONG, NHAM_BINH_PHUONG_HIEU, CHUA_PHAN_TICH)"
+  },
+  {
+   "id": "P4-01",
+   "vi_tri": "KC:P4",
+   "dang": "P4.ntc",
+   "nguon": {
+    "de": "Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài I.2b",
+    "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+    "nguyen_van": "b) x(x − 4) + 7(x − 4) = 0",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[0] TL1.2b; dang.json khop: P4.ntc / ntc-da-thuc; độ tin cậy đề: cao."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ phương trình (đề HK1 2026–2027). Đề gốc hỏi tìm x (máy giải ra x = 4; x = −7). Đổi thành (a) phân tích vế trái, (b) tìm dòng sai trong lời giải \"chuyển vế rồi chia hai vế cho x − 4\" làm mất nghiệm x = 4.",
+   "ban_giay": "Tự luận: tìm x biết x(x − 4) + 7(x − 4) = 0; chấm đặt nhân tử chung, xét hai trường hợp, kết luận.",
+   "tren_may": "Hai ý, ý b chỉ hiện sau khi em trả lời ý a. Ý a: gõ vế trái dạng tích, chấm nhân tử. Ý b: chọn dòng sai đầu tiên trong lời giải của một bạn (K6). Mọi dòng đều có chú thích việc làm trong ngoặc theo cùng một kiểu, nên chú thích không chỉ ra dòng sai; luôn có phương án \"Không có dòng nào sai\". Không hỏi tập nghiệm.",
+   "de_bai": "Cho phương trình x(x − 4) + 7(x − 4) = 0.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x-4)(x+7)",
+      "(x+7)(x-4)",
+      "(4-x)(-x-7)"
+     ],
+     "hoi": "Phân tích đa thức ở vế trái thành nhân tử.",
+     "goc": "x(x − 4) + 7(x − 4)",
+     "dap_an": "(x − 4)(x + 7)",
+     "loi_giai": [
+      "Nhân tử chung (x − 4): x(x − 4) + 7(x − 4) = (x − 4)(x + 7)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "7x(x − 4)",
+       "ma": "NHAN_THAY_CONG",
+       "lo_hong": "Gộp x và 7 thành tích 7x thay vì tổng x + 7."
+      },
+      {
+       "dap_an": "(x − 4)(x − 7)",
+       "ma": "SAI_DAU",
+       "lo_hong": "Đổi dấu hệ số 7 khi đặt nhân tử chung."
+      },
+      {
+       "dap_an": "x^2 + 3x − 28",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Khai triển ra tổng thay vì viết thành tích."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.ntc"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Một bạn giải phương trình trên như sau (trong ngoặc là việc bạn làm ở mỗi dòng). Chọn dòng sai đầu tiên (nếu có).",
+     "kieu": "choice",
+     "phuong_an": [
+      "(1) x(x − 4) = −7(x − 4) (chuyển vế)",
+      "(2) x = −7 (chia hai vế cho x − 4)",
+      "(3) Vậy tập nghiệm là {−7} (kết luận)",
+      "Không có dòng nào sai"
+     ],
+     "dap_an": "(2) x = −7 (chia hai vế cho x − 4)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Dòng (1) đúng (chuyển vế, đổi dấu).",
+      "Dòng (2) sai: chia hai vế cho x − 4 khi chưa biết x − 4 ≠ 0, nên mất nghiệm x = 4.",
+      "Đúng: (x − 4)(x + 7) = 0 ⇒ x − 4 = 0 hoặc x + 7 = 0 ⇒ x = 4 hoặc x = −7."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(1) x(x − 4) = −7(x − 4) (chuyển vế)",
+       "ma": "NGHI_NHAM_CHUYEN_VE",
+       "lo_hong": "Không nhận ra phép chia làm mất nghiệm; nghi bước chuyển vế (đúng)."
+      },
+      {
+       "dap_an": "(3) Vậy tập nghiệm là {−7} (kết luận)",
+       "ma": "CHI_THAY_KET_LUAN",
+       "lo_hong": "Thấy kết luận thiếu nghiệm (có thể nhờ máy tính) nhưng không chỉ ra được bước làm mất nghiệm. Câu hỏi là \"dòng sai đầu tiên\" nên dòng kết luận không tính là đúng; giữ mã riêng để tách với lỗi chính."
+      },
+      {
+       "dap_an": "Không có dòng nào sai",
+       "ma": "KHONG_THAY_MAT_NGHIEM",
+       "lo_hong": "Coi chia hai vế cho biểu thức chứa x là hợp lệ (manh.json P4: lỗi chia hai vế)."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Được dùng máy tính cầm tay: SOLVE / giải phương trình bậc 2–3 ra đủ nghiệm, nên câu KHÔNG hỏi tập nghiệm (manh.json P4: \"không lấy tập nghiệm làm câu chẩn đoán\"). Ý a (dạng tích) máy không làm hộ; ý b (dòng sai) máy chỉ giúp thấy kết luận thiếu nghiệm, không chỉ ra được dòng nào sai."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Ý b: mọi dòng có chú thích việc làm trong ngoặc cùng một kiểu, bỏ phép \":\" cho biểu thức chứa ẩn; cụm \"chia hai vế cho …\" nay cũng có ở dòng đúng (P4-03, P4-04) nên không tố giác dòng sai. Ý a hỏi \"Phân tích đa thức ở vế trái thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý a: gradeAlg(nhan-tu, gốc x(x − 4) + 7(x − 4)) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (NHAN_THAY_CONG, SAI_DAU, CHUA_PHAN_TICH) · ý b: choice 4 phương án, 1 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: không · Lời giải ý b: dòng (1) đúng (cộng −7(x − 4) vào hai vế); dòng (2) sai (x = 4 thỏa phương trình gốc nhưng bị mất). Chú thích \"chia hai vế cho …\" cũng xuất hiện ở dòng ĐÚNG của P4-03 (chia cho 6, cho 3) và P4-04 (chia cho 5x khi đã xét x ≠ 0), nên cụm chữ này không phải dấu hiệu dòng sai."
+  },
+  {
+   "id": "P4-02",
+   "vi_tri": "KC:P4",
+   "dang": "P4.ntc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài II.3b",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "b) 2x(x − 5) − x + 5 = 0;",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[12] TL2.3b; dang.json khop: P4.ntc / nhom; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ phương trình (phải nhóm −x + 5 = −(x − 5)). Đổi tìm x thành (a) phân tích vế trái, (b) dòng sai: từ tích bằng 0 chỉ suy ra một thừa số bằng 0 (bỏ trường hợp 2x − 1 = 0). Cùng đề có dòng biểu điểm \"Học sinh làm tắt −0,25\" ở câu tìm x bên cạnh (II.3c, chia trường hợp).",
+   "ban_giay": "Tự luận: tìm x biết 2x(x − 5) − x + 5 = 0.",
+   "tren_may": "Hai ý, ý b chỉ hiện sau khi em trả lời ý a. Ý a: gõ vế trái dạng tích, chấm nhân tử. Ý b: chọn dòng sai đầu tiên trong lời giải của một bạn (K6). Mọi dòng đều có chú thích việc làm trong ngoặc theo cùng một kiểu, nên chú thích không chỉ ra dòng sai; luôn có phương án \"Không có dòng nào sai\". Không hỏi tập nghiệm. Lời giải ý b có dạng tích (x − 5)(2x − 1); vì ý b chỉ hiện sau khi ý a đã nộp nên không lộ ý a.",
+   "de_bai": "Cho phương trình 2x(x − 5) − x + 5 = 0.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "(x-5)(2x-1)",
+      "(2x-1)(x-5)",
+      "(5-x)(1-2x)"
+     ],
+     "hoi": "Phân tích đa thức ở vế trái thành nhân tử.",
+     "goc": "2x(x − 5) − x + 5",
+     "dap_an": "(x − 5)(2x − 1)",
+     "loi_giai": [
+      "−x + 5 = −(x − 5).",
+      "2x(x − 5) − (x − 5) = (x − 5)(2x − 1)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2x(x − 5)",
+       "ma": "QUEN_SO_1",
+       "lo_hong": "Rút cả (x − 5) ra ngoài rồi để trống, quên số 1 (manh.json P1: \"(x − 3)·2x\")."
+      },
+      {
+       "dap_an": "(x − 5)(2x + 1)",
+       "ma": "DOI_DAU_SAI",
+       "lo_hong": "Viết −x + 5 = +(x − 5)."
+      },
+      {
+       "dap_an": "2x(x − 5) − (x − 5)",
+       "ma": "CHUA_PHAN_TICH",
+       "lo_hong": "Nhóm đúng nhưng dừng ở tổng."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.ntc"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Một bạn giải phương trình trên như sau (trong ngoặc là việc bạn làm ở mỗi dòng). Chọn dòng sai đầu tiên (nếu có).",
+     "kieu": "choice",
+     "phuong_an": [
+      "(1) 2x(x − 5) − (x − 5) = 0 (nhóm hạng tử)",
+      "(2) (x − 5)(2x − 1) = 0 (đặt nhân tử chung)",
+      "(3) Suy ra x − 5 = 0 (tích bằng 0)",
+      "(4) x = 5 (cộng 5 vào hai vế)",
+      "(5) Vậy x = 5 (kết luận)",
+      "Không có dòng nào sai"
+     ],
+     "dap_an": "(3) Suy ra x − 5 = 0 (tích bằng 0)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Dòng (1), (2) đúng.",
+      "Dòng (3) sai: từ tích bằng 0 chỉ suy ra x − 5 = 0 HOẶC 2x − 1 = 0; bạn bỏ trường hợp thứ hai nên mất nghiệm x = 1/2. Dòng (4) đúng theo dòng (3).",
+      "Đúng: x = 5 hoặc x = 1/2."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(1) 2x(x − 5) − (x − 5) = 0 (nhóm hạng tử)",
+       "ma": "NGHI_NHAM_DOI_DAU",
+       "lo_hong": "Tưởng −x + 5 = −(x − 5) là sai (chưa vững đổi dấu)."
+      },
+      {
+       "dap_an": "(2) (x − 5)(2x − 1) = 0 (đặt nhân tử chung)",
+       "ma": "NGHI_NHAM_DAT_NTC",
+       "lo_hong": "Tưởng bước đặt nhân tử chung sai (thường do nghĩ phải ra 2x, quên số 1)."
+      },
+      {
+       "dap_an": "(4) x = 5 (cộng 5 vào hai vế)",
+       "ma": "NGHI_NHAM_CHUYEN_VE",
+       "lo_hong": "Nghi bước cộng 5 vào hai vế (đúng theo dòng (3)), không thấy bước bỏ trường hợp."
+      },
+      {
+       "dap_an": "(5) Vậy x = 5 (kết luận)",
+       "ma": "CHI_THAY_KET_LUAN",
+       "lo_hong": "Thấy kết luận thiếu nghiệm (có thể nhờ máy tính) nhưng không chỉ ra được bước làm mất nghiệm. Câu hỏi là \"dòng sai đầu tiên\" nên dòng kết luận không tính là đúng; giữ mã riêng để tách với lỗi chính."
+      },
+      {
+       "dap_an": "Không có dòng nào sai",
+       "ma": "KHONG_XET_DU_TRUONG_HOP",
+       "lo_hong": "Không biết A·B = 0 phải xét cả A = 0 và B = 0."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Được dùng máy tính cầm tay: SOLVE / giải phương trình bậc 2–3 ra đủ nghiệm, nên câu KHÔNG hỏi tập nghiệm (manh.json P4: \"không lấy tập nghiệm làm câu chẩn đoán\"). Ý a (dạng tích) máy không làm hộ; ý b (dòng sai) máy chỉ giúp thấy kết luận thiếu nghiệm, không chỉ ra được dòng nào sai."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Ý b: dòng (3) viết lại thành \"Suy ra x − 5 = 0\", lỗi bỏ trường hợp nằm rõ ở một dòng; tách dòng chuyển vế và dòng kết luận; mọi dòng có chú thích cùng kiểu. Dòng kết luận không nhận là đáp án (câu hỏi là dòng sai ĐẦU TIÊN) nhưng có mã riêng CHI_THAY_KET_LUAN. Ý a hỏi \"Phân tích đa thức ở vế trái thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý a: gradeAlg(nhan-tu, gốc 2x(x − 5) − x + 5) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (QUEN_SO_1, DOI_DAU_SAI, CHUA_PHAN_TICH) · ý b: choice 6 phương án, 1 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: không · Lời giải ý b: (2) khai triển bằng vế trái gốc; dòng (3) tự nó là một khẳng định không suy ra được từ (2) (\"Suy ra\" chỉ một thừa số); x = 1/2 thỏa phương trình gốc (2·½·(−4,5) − ½ + 5 = 0) nên bị mất."
+  },
+  {
+   "id": "P4-03",
+   "vi_tri": "KC:P4",
+   "dang": "P4.ntc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Đông Mỹ (xã Nam Phù)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 2a",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-dong-my-ha-noi.html",
+    "nguyen_van": "Bài 2 (2,0 điểm): Tìm x biết: a) 18x<sup>2</sup> − 6x = 0",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[17] TL2a; dang.json khop: P4.ntc / ntc-don-thuc; độ tin cậy đề: trung bình."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ phương trình. Đổi tìm x thành (a) phân tích vế trái, (b) dòng sai: chia hai vế cho x (lỗi \"x<sup>2</sup> = 3x ⇒ x = 3\" của manh.json). Lời giải có ba phép chia hai vế (cho 6, cho x, cho 3), chỉ phép chia cho x sai: đo đúng quy tắc \"được chia cho số khác 0, không được chia cho biểu thức chứa ẩn\".",
+   "ban_giay": "Tự luận: tìm x biết 18x<sup>2</sup> − 6x = 0.",
+   "tren_may": "Hai ý, ý b chỉ hiện sau khi em trả lời ý a. Ý a: gõ vế trái dạng tích, chấm nhân tử. Ý b: chọn dòng sai đầu tiên trong lời giải của một bạn (K6). Mọi dòng đều có chú thích việc làm trong ngoặc theo cùng một kiểu, nên chú thích không chỉ ra dòng sai; luôn có phương án \"Không có dòng nào sai\". Không hỏi tập nghiệm. Ý a: x(18x − 6), 6(3x<sup>2</sup> − x) bị máy gắn CHUA_TRIET_DE (xem kieu_hong).",
+   "de_bai": "Cho phương trình 18x<sup>2</sup> − 6x = 0.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "6x(3x-1)",
+      "(3x-1)6x",
+      "−6x(1 − 3x)"
+     ],
+     "hoi": "Phân tích đa thức ở vế trái thành nhân tử.",
+     "goc": "18x^2 − 6x",
+     "dap_an": "6x(3x − 1)",
+     "loi_giai": [
+      "Nhân tử chung 6x: 18x<sup>2</sup> − 6x = 6x(3x − 1)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "x(18x − 6)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt x ra ngoài (lỗi P1; nếu giải tiếp vẫn ra đúng nghiệm)."
+      },
+      {
+       "dap_an": "6(3x^2 − x)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt 6 ra ngoài, quên biến chung x."
+      },
+      {
+       "dap_an": "6x·3x",
+       "ma": "QUEN_SO_1",
+       "lo_hong": "Rút cả hạng tử −6x ra ngoài, quên −1."
+      },
+      {
+       "dap_an": "6x(3x − 6)",
+       "ma": "KHONG_CHIA_HANG_TU",
+       "lo_hong": "Không chia hạng tử −6x cho 6x."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.ntc"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Một bạn giải phương trình trên như sau (trong ngoặc là việc bạn làm ở mỗi dòng). Chọn dòng sai đầu tiên (nếu có).",
+     "kieu": "choice",
+     "phuong_an": [
+      "(1) 18x<sup>2</sup> = 6x (chuyển vế)",
+      "(2) 3x<sup>2</sup> = x (chia hai vế cho 6)",
+      "(3) 3x = 1 (chia hai vế cho x)",
+      "(4) x = 1/3 (chia hai vế cho 3)",
+      "(5) Vậy x = 1/3 (kết luận)",
+      "Không có dòng nào sai"
+     ],
+     "dap_an": "(3) 3x = 1 (chia hai vế cho x)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Dòng (1), (2) đúng; dòng (4) đúng theo dòng (3): chia hai vế cho một số khác 0 (6, 3) là được.",
+      "Dòng (3) sai: chia hai vế cho x khi chưa biết x ≠ 0, mất nghiệm x = 0.",
+      "Đúng: 6x(3x − 1) = 0 ⇒ x = 0 hoặc x = 1/3."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(1) 18x<sup>2</sup> = 6x (chuyển vế)",
+       "ma": "NGHI_NHAM_CHUYEN_VE",
+       "lo_hong": "Nghi bước chuyển vế (đúng), không thấy phép chia làm mất nghiệm."
+      },
+      {
+       "dap_an": "(2) 3x<sup>2</sup> = x (chia hai vế cho 6)",
+       "ma": "NGHI_CHIA_CHO_SO",
+       "lo_hong": "Coi mọi phép chia hai vế đều sai, kể cả chia cho số khác 0."
+      },
+      {
+       "dap_an": "(4) x = 1/3 (chia hai vế cho 3)",
+       "ma": "NGHI_CHIA_CHO_SO_SAU",
+       "lo_hong": "Bỏ qua phép chia cho x, nghi phép chia cho số khác 0 ở dòng sau."
+      },
+      {
+       "dap_an": "(5) Vậy x = 1/3 (kết luận)",
+       "ma": "CHI_THAY_KET_LUAN",
+       "lo_hong": "Thấy kết luận thiếu nghiệm (có thể nhờ máy tính) nhưng không chỉ ra được bước làm mất nghiệm. Câu hỏi là \"dòng sai đầu tiên\" nên dòng kết luận không tính là đúng; giữ mã riêng để tách với lỗi chính."
+      },
+      {
+       "dap_an": "Không có dòng nào sai",
+       "ma": "KHONG_THAY_MAT_NGHIEM",
+       "lo_hong": "Coi chia hai vế cho x là hợp lệ."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.ntc"
+    }
+   ],
+   "kieu_hong": [
+    "Được dùng máy tính cầm tay: SOLVE / giải phương trình bậc 2–3 ra đủ nghiệm, nên câu KHÔNG hỏi tập nghiệm (manh.json P4: \"không lấy tập nghiệm làm câu chẩn đoán\"). Ý a (dạng tích) máy không làm hộ; ý b (dòng sai) máy chỉ giúp thấy kết luận thiếu nghiệm, không chỉ ra được dòng nào sai.",
+    "H1 có thể: x(18x − 6) = 0 vẫn giải ra đúng nghiệm, nhưng máy gắn CHUA_TRIET_DE vì đề hỏi \"phân tích thành nhân tử\". Lỗ hổng ghi về P1, không phải P4; xem vấn đề mở trong kc_nt.md."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Ý b: lời giải có ba phép \"chia hai vế cho …\" (cho 6, cho x, cho 3), chỉ chia cho x sai; mọi dòng có chú thích cùng kiểu. Ý a hỏi \"Phân tích đa thức ở vế trái thành nhân tử.\"; thêm 6(3x<sup>2</sup> − x) (CHUA_TRIET_DE). Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý a: gradeAlg(nhan-tu, gốc 18x<sup>2</sup> − 6x) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (CHUA_TRIET_DE, CHUA_TRIET_DE, QUEN_SO_1, KHONG_CHIA_HANG_TU) · ý b: choice 6 phương án, 1 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: không · Lời giải ý b: (1), (2) tương đương phương trình gốc (chia cho 6 ≠ 0); x = 0 thỏa phương trình gốc nên dòng (3) làm mất nghiệm; (4) 3x = 1 ⇒ x = 1/3 đúng."
+  },
+  {
+   "id": "P4-04",
+   "vi_tri": "KC:P4",
+   "dang": "P4.hdt",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu II.2",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "2) 5x<sup>3</sup> − 20x = 0.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "de.json de[24] TL2.2; dang.json khop: P4.hdt / ntc-hdt; độ tin cậy đề: cao; có hướng dẫn chấm."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ phương trình. Hướng dẫn chấm của đề: \"Phân tích cho 0,25; giải 3 trường hợp cho 0,25, trả lời cho 0,25\"; Giảng Võ 2 24 trừ 0,25 khi \"thiếu 1 giá trị\". Đổi thành (a) phân tích vế trái (triệt để là 5x(x − 2)(x + 2)), (b) dòng sai: x<sup>2</sup> = 4 ⇒ x = 2 (thiếu −2). Vòng 2: lời giải ý b đi đường xét x = 0 riêng rồi chia hai vế cho 5x khi x ≠ 0 (đường hợp lệ), không hiện dạng tích nào của vế trái nên không gợi/lộ ý a. Dòng chia cho 5x là bẫy cho em học vẹt \"chia cho x là sai\".",
+   "ban_giay": "Tự luận 0,75 điểm: tìm x biết 5x<sup>3</sup> − 20x = 0.",
+   "tren_may": "Hai ý, ý b chỉ hiện sau khi em trả lời ý a. Ý a: gõ vế trái dạng tích, chấm nhân tử. Ý b: chọn dòng sai đầu tiên trong lời giải của một bạn (K6). Mọi dòng đều có chú thích việc làm trong ngoặc theo cùng một kiểu, nên chú thích không chỉ ra dòng sai; luôn có phương án \"Không có dòng nào sai\". Không hỏi tập nghiệm.",
+   "de_bai": "Cho phương trình 5x<sup>3</sup> − 20x = 0.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "kieu": "alg",
+     "cham": "nhan-tu",
+     "chap_nhan": [
+      "5x(x-2)(x+2)",
+      "5x(x+2)(x-2)",
+      "(x-2)(x+2)5x"
+     ],
+     "hoi": "Phân tích đa thức ở vế trái thành nhân tử.",
+     "goc": "5x^3 − 20x",
+     "dap_an": "5x(x − 2)(x + 2)",
+     "loi_giai": [
+      "5x<sup>3</sup> − 20x = 5x(x<sup>2</sup> − 4) = 5x(x − 2)(x + 2)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "5x(x^2 − 4)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Dừng ở x<sup>2</sup> − 4, chưa dùng hiệu hai bình phương."
+      },
+      {
+       "dap_an": "x(5x^2 − 20)",
+       "ma": "CHUA_TRIET_DE",
+       "lo_hong": "Chỉ đặt x ra ngoài, còn hệ số chung 5 và hiệu hai bình phương."
+      },
+      {
+       "dap_an": "5x(x − 4)(x + 4)",
+       "ma": "KHONG_KHAI_CAN",
+       "lo_hong": "Coi 4 là B (không viết 4 = 2<sup>2</sup>)."
+      },
+      {
+       "dap_an": "5x(x − 2)^2",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "Viết x<sup>2</sup> − 4 = (x − 2)<sup>2</sup>."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.hdt"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Một bạn giải phương trình trên như sau (trong ngoặc là việc bạn làm ở mỗi dòng). Chọn dòng sai đầu tiên (nếu có).",
+     "kieu": "choice",
+     "phuong_an": [
+      "(1) x = 0 thỏa mãn phương trình (thay x = 0 vào)",
+      "(2) Với x ≠ 0: x<sup>2</sup> − 4 = 0 (chia hai vế cho 5x)",
+      "(3) x<sup>2</sup> = 4 (chuyển vế)",
+      "(4) x = 2 (vì 2<sup>2</sup> = 4)",
+      "(5) Vậy x ∈ {0; 2} (kết luận)",
+      "Không có dòng nào sai"
+     ],
+     "dap_an": "(4) x = 2 (vì 2<sup>2</sup> = 4)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Dòng (1) đúng: 5·0<sup>3</sup> − 20·0 = 0.",
+      "Dòng (2) đúng: đã xét riêng x = 0, với x ≠ 0 thì 5x ≠ 0 nên chia được.",
+      "Dòng (3) đúng. Dòng (4) sai: x<sup>2</sup> = 4 ⇒ x = 2 hoặc x = −2; thiếu nghiệm −2.",
+      "Đúng: x ∈ {0; 2; −2}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(1) x = 0 thỏa mãn phương trình (thay x = 0 vào)",
+       "ma": "NGHI_NHAM_THAY_SO",
+       "lo_hong": "Nghi bước thử nghiệm x = 0 (đúng)."
+      },
+      {
+       "dap_an": "(2) Với x ≠ 0: x<sup>2</sup> − 4 = 0 (chia hai vế cho 5x)",
+       "ma": "CHIA_KHI_X_KHAC_0",
+       "lo_hong": "Học vẹt \"không được chia hai vế cho x\": không thấy đã xét riêng x = 0 nên với x ≠ 0 chia được."
+      },
+      {
+       "dap_an": "(3) x<sup>2</sup> = 4 (chuyển vế)",
+       "ma": "NGHI_NHAM_CHUYEN_VE",
+       "lo_hong": "Nghi bước chuyển vế (đúng)."
+      },
+      {
+       "dap_an": "(5) Vậy x ∈ {0; 2} (kết luận)",
+       "ma": "CHI_THAY_KET_LUAN",
+       "lo_hong": "Thấy kết luận thiếu nghiệm (có thể nhờ máy tính) nhưng không chỉ ra được bước làm mất nghiệm. Câu hỏi là \"dòng sai đầu tiên\" nên dòng kết luận không tính là đúng; giữ mã riêng để tách với lỗi chính."
+      },
+      {
+       "dap_an": "Không có dòng nào sai",
+       "ma": "THIEU_NGHIEM_AM",
+       "lo_hong": "Coi x<sup>2</sup> = 4 chỉ có x = 2 (manh.json P4)."
+      }
+     ],
+     "manh": "P4",
+     "dang": "P4.hdt"
+    }
+   ],
+   "kieu_hong": [
+    "Được dùng máy tính cầm tay: SOLVE / giải phương trình bậc 2–3 ra đủ nghiệm, nên câu KHÔNG hỏi tập nghiệm (manh.json P4: \"không lấy tập nghiệm làm câu chẩn đoán\"). Ý a (dạng tích) máy không làm hộ; ý b (dòng sai) máy chỉ giúp thấy kết luận thiếu nghiệm, không chỉ ra được dòng nào sai.",
+    "H1 có thể: cách xét x = 0 riêng rồi chia cho 5x ít gặp hơn cách đặt nhân tử chung; câu hỏi nói rõ \"dòng sai đầu tiên\" và dòng (2) hợp lệ. Nếu chị thấy lạ với lớp 8 thì quay về lời giải đặt nhân tử chung (khi đó ý b sẽ hiện 5x(x<sup>2</sup> − 4))."
+   ],
+   "phut": 1.5,
+   "sua_vong": "2 (16/12 giải mù): Ý b: đổi lời giải sang đường xét x = 0 riêng rồi chia hai vế cho 5x khi x ≠ 0 (hợp lệ), không còn hiện 5x(x<sup>2</sup> − 4) hay dạng tích nào của vế trái. Ý a hỏi \"Phân tích đa thức ở vế trái thành nhân tử.\"; thêm x(5x<sup>2</sup> − 20) (CHUA_TRIET_DE). Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý a: gradeAlg(nhan-tu, gốc 5x<sup>3</sup> − 20x) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (CHUA_TRIET_DE, CHUA_TRIET_DE, KHONG_KHAI_CAN, NHAM_BINH_PHUONG_HIEU) · ý b: choice 6 phương án, 1 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: không · Lời giải ý b: (1) 5·0 − 0 = 0 đúng; (2) với x ≠ 0, chia hai vế 5x<sup>3</sup> − 20x = 0 cho 5x ra x<sup>2</sup> − 4 = 0 đúng; (3) đúng; x = −2 thỏa phương trình gốc (5·(−8) + 40 = 0) nên dòng (4) làm mất nghiệm. Không dòng nào hiện dạng tích của vế trái."
+  }
+ ]
+}

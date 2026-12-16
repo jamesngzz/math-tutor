@@ -1,0 +1,105 @@
+# Nhóm kc_nt · Phần 1 chẩn đoán Toán 8: phân tích nhân tử và tìm x
+
+Soạn 16/12/2026 theo `toan8/bank/chandoan/BRIEF.md` và `toan8/research/DANG.md` mục 9 (vị trí 10–14). Đã sửa vòng 2 sau giải mù (mục 5; mỗi câu có trường `sua_vong`).
+
+File dữ liệu `kc_nt.json` có **20 câu ở 5 vị trí**, mỗi vị trí 4 câu. Mọi câu lấy từ một câu đề Hà Nội thật trong `de.json` (đều chép đủ nguyên văn). Có 1 câu không có câu gốc đúng dạng riêng (P2-03, xem mục 4).
+
+Bài cho dùng máy tính cầm tay. Máy không làm hộ việc phân tích nhân tử, nên KC:P1–P3 hỏi thẳng dạng tích, lời hỏi dùng đúng câu đề "Phân tích đa thức thành nhân tử." (triệt để là mặc định). KC:P4 không hỏi tập nghiệm, vì máy giải ra ngay.
+
+| Vị trí | Dạng | Câu | Câu gốc | Bẫy riêng của từng câu |
+|---|---|---|---|---|
+| KC:P1 | `P1.ntc-don-thuc` (3), `P1.ntc-da-thuc` (1) | P1-01 | Lương Thế Vinh 25, 10x + 5x<sup>2</sup>y | chưa lấy hết nhân tử chung (đúng dòng trừ 0,25 trong hướng dẫn chấm của đề) |
+| | | P1-02 | Nguyễn Trường Tộ 25, 2x<sup>3</sup>y + 6xy − 2x<sup>2</sup> | ba hạng tử, dấu của hạng tử trừ, chia phần biến |
+| | | P1-03 | Lý Sơn 25, 12x<sup>2</sup> + 6x | quên số 1 (6x·2x); ba dạng chưa triệt để |
+| | | P1-04 | Nguyễn Trường Tộ 25 TN3, x(x − 3) + 6(3 − x) | đổi dấu; ba phương án nhiễu của đề gốc thành mã lỗi |
+| KC:P2 | `P2.hdt-truc-tiep` | P2-01 | Hát Môn 25 TN1 (4x<sup>2</sup> − 1), đổi thành 9x<sup>2</sup> − 4 | lưới khai căn hệ số × khai căn số; nhầm sang bình phương một hiệu |
+| | | P2-02 | Chương Mỹ 24, (2x + 1)<sup>2</sup> − x<sup>2</sup> | A là nhị thức; khai triển rồi bế tắc |
+| | | P2-03 | bước đầu của Tân Triều 25 (x<sup>2</sup> − 6x + 9 − 4y<sup>2</sup>) | bình phương một hiệu: (x + 3)<sup>2</sup>, (x − 9)<sup>2</sup> |
+| | | P2-04 | Phúc Đồng 25 (27x<sup>6</sup> + 64y<sup>3</sup>), đổi thành 8x<sup>3</sup> − 27 | dấu trong bình phương thiếu; nhầm với (A − B)<sup>3</sup> |
+| KC:P3 | `P3.nhom-ntc` | P3-01 | Nguyễn Công Trứ 24, x<sup>2</sup> + 3x − 2xy − 6y | (a) gõ kết quả; (b) chọn cách nhóm, lưới 3 cặp × dấu |
+| | | P3-02 | Thực Nghiệm 26, x<sup>2</sup> − 36 + xy + 6y | một nhóm là hiệu hai bình phương |
+| | | P3-03 | Phan Chu Trinh 25, x<sup>3</sup> + 2x<sup>2</sup> − x − 2 | chưa triệt để (x + 2)(x<sup>2</sup> − 1) |
+| | | P3-04 | Amsterdam 25, 4x<sup>3</sup> − xy<sup>2</sup> − 4x<sup>2</sup> + y<sup>2</sup> | nhân tử chung là 4x<sup>2</sup> − y<sup>2</sup>, phải phân tích tiếp (câu khó, nên để cuối) |
+| KC:P3-2 | `P3.nhom-hdt` | P32-01 | Thực Nghiệm 26, x<sup>2</sup> + 4x + 4 − y<sup>2</sup> | dạng gốc |
+| | | P32-02 | Giảng Võ 2 24, 4x<sup>2</sup> − 4y<sup>2</sup> + 4x + 1 | hạng tử xếp lẫn; (a) gõ kết quả; (b) chọn cách viết thành (…)<sup>2</sup> − (…)<sup>2</sup>, lưới 2×2 |
+| | | P32-03 | Nguyễn Trường Tộ 25, 9x<sup>2</sup> + y<sup>2</sup> − 6xy − 4z<sup>2</sup> | ba biến, bình phương một hiệu xếp lẫn |
+| | | P32-04 | Lý Sơn 25, x<sup>2</sup> + 6xy + 9y<sup>2</sup> − 25 | phần bị trừ là một số; khai căn 9y<sup>2</sup> |
+| KC:P4 | `P4.ntc` (3), `P4.hdt` (1) | P4-01 | Thực Nghiệm 26, x(x − 4) + 7(x − 4) = 0 | dòng sai: chia hai vế cho x − 4 |
+| | | P4-02 | Phan Chu Trinh 25, 2x(x − 5) − x + 5 = 0 | dòng sai: "Suy ra x − 5 = 0" (bỏ trường hợp 2x − 1 = 0) |
+| | | P4-03 | Đông Mỹ 25, 18x<sup>2</sup> − 6x = 0 | ba phép chia hai vế (cho 6, cho x, cho 3), chỉ chia cho x sai |
+| | | P4-04 | Phan Chu Trinh 24, 5x<sup>3</sup> − 20x = 0 | lời giải xét x = 0 riêng rồi chia cho 5x (hợp lệ); dòng sai: x<sup>2</sup> = 4 ⇒ x = 2 |
+
+Năm học viết tắt theo năm thi: "25" là năm học 2025–2026. Thực Nghiệm 26 là đề HK1 2026–2027, đề duy nhất của năm nay đã thi.
+
+## 1. Vì sao chọn như vậy
+
+- **KC:P1.** Nhân tử chung là đơn thức có ở 10/14 đề kiểu A. Hướng dẫn chấm Lương Thế Vinh trừ 0,25 khi "chỉ đặt x hoặc 5 ra ngoài", nên lỗi chưa triệt để là lỗi bị chấm thật. P1-04 thêm biến thể đổi dấu: có ở 4 đề kiểu A, toàn ở trắc nghiệm.
+- **KC:P2.** Ít đề thi riêng, nhưng là tiên quyết của P3 và P4. Bốn câu chia đều cho các hằng đẳng thức phải dùng: hiệu hai bình phương với hệ số, hiệu hai bình phương với A là nhị thức, bình phương một hiệu, hiệu hai lập phương.
+- **KC:P3, KC:P3-2.** P3 có ở 14/14 đề kiểu A. Bốn câu của mỗi vị trí khác nhau về cấu trúc, không chỉ khác số:
+  - P3: hai cặp có dấu trừ / một nhóm là hằng đẳng thức / bậc ba phải triệt để / nhân tử chung là hằng đẳng thức.
+  - P3-2: dạng gốc / xếp lẫn có hệ số / ba biến / phần bị trừ là số.
+- **KC:P4.** Ý a gõ vế trái dạng tích. Ý b chọn dòng sai đầu tiên trong lời giải của một bạn. Bốn lời giải sai theo bốn kiểu khác nhau, đúng các lỗi trong manh.json và biểu điểm: chia cho biểu thức x − 4, không xét đủ trường hợp, chia cho x, thiếu nghiệm âm. Dòng sai nằm ở vị trí (2), (3), (3), (4).
+
+## 2. Đổi gì để làm trên máy
+
+- **Mọi ý `alg` dùng `cham: "nhan-tu"` kèm `goc`.**
+  - Chưa triệt để (ví dụ x(10 + 5xy), (x + 2)(x<sup>2</sup> − 1), 5x(x<sup>2</sup> − 4), x(18x − 6)): máy tự gắn `CHUA_TRIET_DE`. Trong `dap_an_sai` ghi đúng mã này.
+  - Dừng ở tổng hoặc khai triển: máy tự gắn `CHUA_PHAN_TICH`. Cũng ghi đúng mã này.
+  - Các lỗi khác (sai dấu, không khai căn, nhầm hằng đẳng thức, quên số 1): máy dò theo biểu thức trong `dap_an_sai`.
+- **Số mũ.**
+  - Mọi chỗ hiển thị (đề, lời hỏi, phương án, lời giải, lỗ hổng, nguyên văn) viết `<sup>`, không còn ký tự số mũ Unicode.
+  - Các trường máy chấm đọc của ý `alg` (`goc`, `dap_an`, `chap_nhan`, `dap_an_sai[].dap_an`) viết `^`, vì `poly8.js` không đọc được `<sup>` (`parseAlg('x<sup>2</sup>')` trả null). Xem vấn đề mở 1.
+- **Bỏ trắc nghiệm 4 lựa chọn** ở P1-04 và P2-01, chuyển sang gõ. Các phương án nhiễu của đề gốc giữ làm mã lỗi.
+- **P3-01, P32-02: ý gõ dạng tích hỏi trước, ý chọn cách nhóm hỏi sau** (vòng 2). Nhờ vậy ý gõ đo việc em tự tìm cách nhóm. Ý chọn hiện sau khi ý gõ đã nộp, nên không gợi ý ngược lại được.
+  - P3-01 ý b: 6 phương án = 3 cách ghép cặp × (dấu đúng / dấu sai), 2 đúng.
+  - P32-02 ý b: lưới 2×2.
+- **P4 ý b.**
+  - Mọi dòng có chú thích việc làm trong ngoặc theo cùng một kiểu. Không còn phép ":" cho biểu thức chứa ẩn.
+  - Cụm "chia hai vế cho …" có ở cả dòng đúng lẫn dòng sai, nên không tố giác dòng sai:
+    - P4-03: chia cho 6 và cho 3 đúng, chia cho x sai;
+    - P4-04: chia cho 5x đúng, vì đã xét riêng x = 0.
+  - Luôn có phương án "Không có dòng nào sai".
+  - Câu hỏi nói rõ "dòng sai đầu tiên". Dòng kết luận thiếu nghiệm có mã riêng `CHI_THAY_KET_LUAN`, không nhận là đáp án (xem mục 5).
+  - Ý b chỉ hiện sau khi ý a đã nộp.
+  - Lời giải P4-04 không hiện dạng tích nào của vế trái.
+- **Đoán theo hình thức** (giống nhất / lạc nhất / dài nhất / ngắn nhất), chạy lại sau vòng 2:
+  - Cả 4 ý b của P4 và P32-02: không trúng.
+  - P3-01 ý b: "lạc nhất" trúng 1 trong 2 phương án đúng, không đủ điểm ý.
+
+## 3. Kiểm tra
+
+- Script `/tmp/t8-nt/build.mjs` dựng file (từ `vitri_*.mjs`) và chấm lại mọi ý `alg` bằng `gradeAlg` của `toan8/web/src/poly8.js`, trên đúng các chuỗi `^` ghi trong file:
+  - đáp án đúng bằng `goc` và `ok:true`;
+  - mọi `chap_nhan` `ok:true`;
+  - mỗi đáp án sai ra đúng `ma`, không cái nào `ok`;
+  - các đáp án sai ngoài nhóm CHUA_* không bằng nhau.
+
+  Kết quả: 20 câu, 0 lỗi. Chi tiết ghi ở `kiem_tra` từng câu.
+- `/tmp/t8-nt/eqcheck.mjs` khai triển chính xác các phương án của P3-01 và P32-02, xác nhận phương án nào bằng đa thức gốc.
+- `/tmp/t8-nt/guess*.mjs`: thử đoán theo hình thức cho các biến thể dòng của P4.
+- Các dòng lời giải P4 đã thử bằng số hữu tỉ chính xác: nghiệm bị mất (4; 1/2; 0; −2) đều thỏa phương trình gốc; các dòng ghi "đúng" tương đương phương trình trước đó.
+- `JSON.parse` chạy được. Không còn ký tự số mũ Unicode trong file.
+
+## 4. Vấn đề mở cho chị
+
+1. **`<sup>` và máy chấm.** `poly8.js` không đọc `<sup>`, nên các trường máy chấm đọc đang dùng `^`. Hướng xử lý: bảng duyệt/web hiển thị `^n` thành số mũ, hoặc `poly8.js` thêm bước đổi `<sup>n</sup>` thành `^n`. Việc này ngoài phần của nhóm; em chưa sửa.
+2. **Chưa triệt để trong câu tìm x (P4-03).** Em gõ x(18x − 6) vẫn giải ra đúng nghiệm, nhưng máy gắn `CHUA_TRIET_DE`. Đề xuất: giữ mã này, nhưng ghi lỗ hổng về P1. Chị chốt giúp em.
+3. **P2-03 không có câu gốc đúng dạng.** Trong 38 đề không có câu nào chỉ phân tích bình phương một hiệu, nên câu này lấy bước đầu của câu Tân Triều (`phat-trien`).
+4. **Hai câu đổi số:**
+   - P2-01: 4x<sup>2</sup> − 1 đổi thành 9x<sup>2</sup> − 4.
+   - P2-04: 27x<sup>6</sup> + 64y<sup>3</sup> đổi thành 8x<sup>3</sup> − 27.
+5. **P4-04 ý b đi đường "xét x = 0 riêng rồi chia cho 5x".** Đường này hợp lệ nhưng ít gặp hơn cách đặt nhân tử chung. Đổi như vậy để không hiện 5x(x<sup>2</sup> − 4). Dòng chia cho 5x là bẫy cho em học vẹt "chia cho x là sai". Nếu chị thấy lạ với lớp 8 thì cần chọn cách khác.
+6. **P2-04 (hiệu hai lập phương) có thể trùng với vị trí KC:H4 của nhóm khác.**
+7. **Ba câu lấy từ đề kiểu B** (P1-03, P32-04, P2-04). Dạng của chúng giống hệt kiểu A. P3-04 là đề chuyên Amsterdam, nên để làm câu hỏi lại cuối.
+8. **P2-02 không có đáp án sai dạng chưa triệt để.** Đa thức bậc hai, đáp án là tích hai nhân tử bậc nhất, nên không có dạng đó. Dạng dừng giữa chừng là khai triển, máy gắn `CHUA_PHAN_TICH`.
+
+## 5. Sửa vòng 2 (16/12, sau giải mù: đáp án khớp hết)
+
+| Mục giải mù | Đã sửa |
+|---|---|
+| P4-02 b: dòng (3) cũ "x − 5 = 0 nên x = 5" tự nó đúng | Viết lại thành "(3) Suy ra x − 5 = 0 (tích bằng 0)", lỗi bỏ trường hợp nằm rõ ở một dòng. Dòng kết luận "(5) Vậy x = 5" không nhận là đáp án, vì câu hỏi là dòng sai **đầu tiên** và (5) chỉ là hệ quả. Dòng này có mã riêng `CHI_THAY_KET_LUAN` (thấy thiếu nghiệm, không chỉ ra được bước). Nếu chị muốn nhận cả dòng kết luận thì chuyển nó vào `chap_nhan`. |
+| P4-01 b, P4-03 b: chú thích và phép ":" chỉ thẳng vào dòng sai | Mọi dòng có chú thích việc làm cùng một kiểu; bỏ ":". P4-03 có ba phép "chia hai vế cho …" (6, x, 3), chỉ một sai; P4-04 có phép chia cho 5x hợp lệ. Thử lại đoán theo hình thức: không trúng. |
+| P4-04: ý b hiện sẵn 5x(x<sup>2</sup> − 4) | Lời giải ý b đổi sang xét x = 0 riêng, rồi chia cho 5x khi x ≠ 0. Không dòng nào hiện dạng tích của vế trái. Lỗi giữ nguyên: x<sup>2</sup> = 4 ⇒ x = 2. |
+| P3-01, P32-02: ý chọn cách nhóm làm lộ ý gõ | Đảo thứ tự: ý a gõ dạng tích, ý b chọn cách nhóm. |
+| Lời hỏi P1-03, P2-02, P3-03, P3-04, P4-04a | Mọi ý gõ của P1–P3 hỏi "Phân tích đa thức thành nhân tử."; ý a của P4 hỏi "Phân tích đa thức ở vế trái thành nhân tử.". Đáp án sai chưa triệt để, mã `CHUA_TRIET_DE`, có ở P1-01, P1-02, P1-03 (thêm x(12x + 6)), P3-03, P3-04, P4-03 (thêm 6(3x<sup>2</sup> − x)), P4-04 (thêm x(5x<sup>2</sup> − 20)). P2-02 không có dạng này (vấn đề mở 8). |
+| Số mũ `<sup>` | Mọi chỗ hiển thị dùng `<sup>`; trường máy chấm đọc dùng `^` (vấn đề mở 1). |

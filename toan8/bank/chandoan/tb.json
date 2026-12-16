@@ -1,0 +1,1594 @@
+{
+ "nhom": "tb",
+ "lop": 8,
+ "soan_ngay": "2026-12-16",
+ "pham_vi": "Đề cuối HK1 kiểu A (Kết nối tri thức); không phân thức. Được dùng máy tính cầm tay: Phần 3 không hỏi con số, chỉ hỏi vị trí và loại lỗi.",
+ "quy_uoc": {
+  "loai": {
+   "0": "Lời giải đủ điểm",
+   "1": "Thiếu nghiệm, không xét đủ trường hợp, hoặc chia hai vế cho biểu thức chứa x",
+   "2": "Phân tích thành nhân tử chưa triệt để",
+   "3": "Thiếu lí do hoặc tên định lí trong chứng minh, hoặc dùng điều \"nhìn hình thấy\"",
+   "4": "Thiếu kết luận \"Vậy …\", hoặc kết luận/kết quả thiếu đơn vị",
+   "5": "Tính toán hoặc biến đổi sai"
+  },
+  "ranh_gioi_cac_loai": [
+   "Loại 1 vs 5: loại 1 = mọi phép biến đổi đúng nhưng MẤT nghiệm (bỏ một thừa số khi chia hai vế cho biểu thức chứa x; quên một trường hợp của tích bằng 0; x² = 4 ⇒ chỉ x = 2). Loại 5 = có một phép tính/biến đổi cho ra biểu thức hay số SAI (phá ngoặc sai, chuyển vế không đổi dấu, cộng sai hệ số, lập sai tỉ số).",
+   "Loại 1 vs 2: trong bài TÌM x không bắt phân tích triệt để; (x + 1)(x² − 4) = 0 rồi giải x² − 4 = 0 là được. Chỉ là loại 1 nếu từ đó mất nghiệm. Loại 2 chỉ dùng cho bài \"Phân tích đa thức thành nhân tử\".",
+   "Loại 2 vs 5: loại 2 = kết quả cuối BẰNG đa thức đã cho nhưng còn nhân tử phân tích tiếp được (chưa đặt hết nhân tử chung, còn x² − 1, còn x² − 4x + 4). Loại 5 = có một dòng KHÔNG bằng dòng trước.",
+   "Loại 3 vs 4: loại 3 = một khẳng định trong chứng minh/lập luận hình không có căn cứ (góc vuông không ghi vì sao, dùng Thalès không nêu hai đường thẳng song song, không gọi tên đường trung bình, \"dễ thấy\", dùng kết quả câu trước mà không dẫn). Loại 4 = mọi lập luận đủ, chỉ thiếu câu trả lời \"Vậy …\" cho câu hỏi của đề, hoặc kết quả có đơn vị mà không ghi.",
+   "Loại 3 vs 5: dùng đúng định lí nhưng viết sai tỉ số (đảo cạnh, đảo tử mẫu) là loại 5; loại 3 là tỉ số đúng nhưng không nêu căn cứ.",
+   "Dòng sau dòng lỗi được tính đúng THEO dòng lỗi (hệ quả); không có lỗi thứ hai độc lập."
+  ],
+  "dong_loi": "Số thứ tự dòng (đếm từ 1) chứa lỗi. Nếu thieu_dong = true thì lỗi là THIẾU HẲN một dòng, nằm ngay sau dòng dong_loi (dong_loi = 0: trước dòng đầu). Lời giải đủ điểm: dong_loi = null.",
+  "loc": "Cùng quy ước toan9/web/src/trinhbay.js: \"Lk\" = dòng thứ k đếm từ 0; \"Gk\" = khe sau dòng thứ k (đếm từ 1; G0 = trước dòng đầu). Liệt kê mọi chỗ bấm được chấp nhận: dòng sai, khe thiếu dòng, và dòng/khe hệ quả mà người đọc hợp lí sẽ chọn (dòng kết luận đã mất nghiệm, khe ngay sau dòng thiếu lí do).",
+  "hinh": "hinh = null hoặc object theo khuôn toan9/bank/chandoan/HINH.md. Hình bài chứng minh không kí hiệu điều cần chứng minh; chỉ kí hiệu góc vuông khi đề cho (tam giác vuông, kẻ vuông góc). Nhãn chỉ ghi số đo đề cho.",
+  "viet": "Tên góc viết \"góc ABC\". Phân số viết a/b bằng chữ thường (chưa dùng <span class=\"fr\">, xem vấn đề mở trong tb.md). Mũ viết ², ³."
+ },
+ "nguon_da_doc": [
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+   "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+   "do_tin_cay": "nguyen-van-anh",
+   "ghi_chu": "HK1 2024-2025, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=anh-de-goc); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình)",
+   "url": "https://thcs.toanmath.com/2024/12/de-hoc-ky-1-toan-8-nam-2024-2025-truong-thcs-giang-vo-2-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh",
+   "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html",
+   "do_tin_cay": "nguyen-van-anh",
+   "ghi_chu": "HK1 2025-2026, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=anh-de-goc); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+   "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện)",
+   "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thach-that-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025, đề kiểu B; đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện)",
+   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thanh-tri-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=pdf-chu); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS Ngô Gia Tự (phường Việt Hưng) – Đề 2",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026, đề kiểu B; đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001",
+   "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-8-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027, đề kiểu GK (chung hai bộ sách); đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, THCS Việt Hưng (phường Việt Hưng) – Đề 01",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-viet-hung-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026, đề kiểu B; đọc qua toan8/research/de.json (nguon_doc=pdf-xem-anh); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  },
+  {
+   "ten": "Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình)",
+   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-truong-thcs-nguyen-cong-tru-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025, đề kiểu A; đọc qua toan8/research/de.json (nguon_doc=pdf-chu); biểu điểm: có (de.json → bieu_diem_trinh_bay)"
+  }
+ ],
+ "sua_vong": "2 (16/12 giải mù: vị trí khớp 19/20): thay TB4-02, TB4-03 bằng câu có dòng đơn vị/kết luận được 0,25 riêng; loc TB1-01, TB3-02, TB4-01 xác nhận nhận cả hai vị trí.",
+ "cau": [
+  {
+   "id": "TB1-01",
+   "vi_tri": "TB:1",
+   "loai": 1,
+   "bai_hn": "TL2 (tìm x)",
+   "manh": "P4",
+   "dang": "P4.tb-thieu-nghiem",
+   "dang_noi_dung": "P4.hdt",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL2.2 (Câu II.2)",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Câu II (1,5 điểm) Tìm x, biết … 2) 5x³ − 20x = 0.",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải theo đúng ba phần của hướng dẫn chấm Phan Chu Trinh (phân tích, giải từng trường hợp, trả lời), nhưng bỏ trường hợp 5x = 0.",
+   "de_bai": "Tìm x, biết: 5x³ − 20x = 0.",
+   "hinh": null,
+   "dong": [
+    "5x³ − 20x = 0",
+    "5x(x² − 4) = 0",
+    "5x(x − 2)(x + 2) = 0",
+    "Trường hợp 1: x − 2 = 0, suy ra x = 2.",
+    "Trường hợp 2: x + 2 = 0, suy ra x = −2.",
+    "Vậy x = 2; x = −2."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": true,
+   "loc": [
+    "G3",
+    "G4",
+    "G5",
+    "L5"
+   ],
+   "sua": "Thêm trường hợp \"5x = 0, suy ra x = 0\" (trước hoặc sau hai trường hợp đã có); kết luận \"Vậy x = 0; x = 2; x = −2.\"",
+   "vi_sao": "Biến thể khe: tích có BA thừa số nhưng chỉ xét hai trường hợp, mất nghiệm x = 0. Mọi dòng có mặt đều đúng. Chấp nhận bấm khe trước, giữa hoặc sau hai trường hợp (G3, G4, G5) và dòng kết luận thiếu nghiệm (L5).",
+   "bieu_diem": "Phan Chu Trinh HK1 2024-2025, Câu II.2: \"5x(x − 2)(x + 2) = 0; *TH1: 5x = 0 … *TH2 … *TH3 … Vậy x = 0; x = 2; x = −2 (Phân tích cho 0,25; giải 3 trường hợp cho 0,25, trả lời cho 0,25)\". Giảng Võ 2 HK1 2024-2025, II.2b: \"thiếu 1 giá trị −0,25 đ\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ba lời giải loại 1 là ba biến thể: TB1-01 thiếu cả một trường hợp (khe), TB1-02 x² = 4 chỉ lấy x = 2 (dòng giữa bài), TB1-03 chia hai vế cho x + 3 (dòng đầu bài).",
+    "Máy tính cầm tay giải ra đủ ba nghiệm, nhưng câu này không hỏi nghiệm: hỏi chỗ lời giải bị trừ điểm."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c1.py (sympy): 5x(x − 2)(x + 2) khai triển bằng 5x³ − 20x; nghiệm {−2; 0; 2}.",
+   "sua_vong": "2 (16/12 giải mù): kiểm lại loc, đã nhận cả hai vị trí hợp lý (G3 / L5); không đổi lời giải."
+  },
+  {
+   "id": "TB1-02",
+   "vi_tri": "TB:1",
+   "loai": 1,
+   "bai_hn": "TL2 (tìm x)",
+   "manh": "P4",
+   "dang": "P4.tb-thieu-nghiem",
+   "dang_noi_dung": "P4.nhieu-buoc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL2.2b (Bài II.2b)",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ky-1-toan-8-nam-2024-2025-truong-thcs-giang-vo-2-ha-noi.html",
+    "nguyen_van": "Bài II. (2,5 điểm) … 2) Tìm các giá trị của x, biết: … b) x³ + x² − 4x − 4 = 0.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải nhóm hạng tử như hướng dẫn chấm, dừng ở (x + 1)(x² − 4) = 0 (được phép trong bài tìm x) rồi giải x² = 4 chỉ được x = 2.",
+   "de_bai": "Tìm các giá trị của x, biết: x³ + x² − 4x − 4 = 0.",
+   "hinh": null,
+   "dong": [
+    "x³ + x² − 4x − 4 = 0",
+    "x²(x + 1) − 4(x + 1) = 0",
+    "(x + 1)(x² − 4) = 0",
+    "Trường hợp 1: x + 1 = 0, suy ra x = −1.",
+    "Trường hợp 2: x² − 4 = 0, suy ra x² = 4, suy ra x = 2.",
+    "Vậy x ∈ {−1; 2}."
+   ],
+   "dong_loi": 5,
+   "thieu_dong": false,
+   "loc": [
+    "L4",
+    "L5"
+   ],
+   "sua": "Dòng 5: \"x² = 4, suy ra x = 2 hoặc x = −2\". Kết luận: \"Vậy x ∈ {−1; 2; −2}.\"",
+   "vi_sao": "Biến thể dòng giữa bài: x² = 4 có hai nghiệm ±2, lời giải chỉ lấy 2. Đúng dòng trừ điểm của Giảng Võ 2 (\"x ∈ {−1; 2; −2} (thiếu 1 giá trị −0,25 đ)\"). Dừng ở x² − 4 không phải lỗi vì đề là tìm x, không phải phân tích (xem ranh giới loại 1 vs 2).",
+   "bieu_diem": "Giảng Võ 2 HK1 2024-2025, Bài II.2b: \"(x + 1)(x − 2)(x + 2) = 0 chia trường hợp tìm x — 0,25; x ∈ {−1; 2; −2} (thiếu 1 giá trị −0,25 đ) — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Chấp nhận dòng 5 (chỗ mất nghiệm) và dòng kết luận (hệ quả).",
+    "Không trùng TB1-01 (khe) và TB1-03 (chia hai vế)."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c1.py (sympy): x²(x + 1) − 4(x + 1) = x³ + x² − 4x − 4; nghiệm {−2; −1; 2}."
+  },
+  {
+   "id": "TB1-03",
+   "vi_tri": "TB:1",
+   "loai": 1,
+   "bai_hn": "TL2 (tìm x)",
+   "manh": "P4",
+   "dang": "P4.tb-thieu-nghiem",
+   "dang_noi_dung": "P4.ntc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2b (Bài 2b)",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html",
+    "nguyen_van": "Bài 2 (1,5 điểm). Tìm tất cả các giá trị x thỏa mãn: … b) 5x(x + 3) − (x + 3)² = 0.",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Hướng dẫn chấm Lương Thế Vinh đặt nhân tử chung (x + 3); lời giải của bạn chuyển vế rồi chia hai vế cho x + 3.",
+   "de_bai": "Tìm tất cả các giá trị x thỏa mãn: 5x(x + 3) − (x + 3)² = 0.",
+   "hinh": null,
+   "dong": [
+    "5x(x + 3) = (x + 3)²",
+    "5x = x + 3",
+    "4x = 3",
+    "x = 3/4",
+    "Vậy x = 3/4."
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L1",
+    "G1",
+    "L4"
+   ],
+   "sua": "Không chia cho x + 3. Viết: (x + 3)[5x − (x + 3)] = 0, tức (x + 3)(4x − 3) = 0, nên x + 3 = 0 hoặc 4x − 3 = 0. Vậy x = −3; x = 3/4.",
+   "vi_sao": "Biến thể dòng đầu bài: dòng 2 chia hai vế cho x + 3 (biểu thức chứa x, có thể bằng 0) nên mất nghiệm x = −3. Các dòng sau tính đúng theo dòng 2. Chấp nhận dòng 2, khe ngay sau (thiếu trường hợp x + 3 = 0) và dòng kết luận.",
+   "bieu_diem": "Lương Thế Vinh HK1 2025-2026, Bài 2 (mỗi ý 0,5, hai dòng 0,25: đưa về tích, tìm đủ nghiệm; ví dụ Bài 2c: \"(x − 4)(x² + x + 15) = 0 — 0,25; Tìm được x = 4 và chỉ ra x² + x + 15 > 0 ∀x — 0,25\"). Giảng Võ 2 HK1 2024-2025: \"thiếu 1 giá trị −0,25 đ\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Dòng 1 (chuyển vế) đúng; lỗi ở dòng 2.",
+    "Không xưng hô; \"chia hai vế cho x + 3\" không ghi ra trong lời giải để em tự nhận ra."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c1.py (sympy): (x + 3)(4x − 3) = 5x(x + 3) − (x + 3)²; nghiệm {−3; 3/4}."
+  },
+  {
+   "id": "TB2-01",
+   "vi_tri": "TB:2",
+   "loai": 2,
+   "bai_hn": "TL2 (phân tích)",
+   "manh": "P1",
+   "dang": "P3.tb-chua-triet-de",
+   "dang_noi_dung": "P1.ntc-don-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1a, TL1b (Bài 1a, 1b)",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html",
+    "nguyen_van": "II. TỰ LUẬN (8,0 điểm). Bài 1 (1,5 điểm). Phân tích các đa thức sau thành nhân tử: a) 10x + 5x²y. b) x² − 4x + 4 − y².",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên hai ý a, b (bỏ ý c). Ý a viết đúng lỗi mà hướng dẫn chấm Lương Thế Vinh nêu tên: \"chỉ đặt x ra ngoài\". Ý b đủ hai bước như hướng dẫn chấm.",
+   "de_bai": "Phân tích các đa thức sau thành nhân tử: a) 10x + 5x²y; b) x² − 4x + 4 − y².",
+   "hinh": null,
+   "dong": [
+    "a) 10x + 5x²y = x(10 + 5xy).",
+    "b) x² − 4x + 4 − y² = (x² − 4x + 4) − y² = (x − 2)² − y²",
+    "= (x − 2 + y)(x − 2 − y)."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": false,
+   "loc": [
+    "L0",
+    "G1"
+   ],
+   "sua": "a) 10x + 5x²y = 5x(2 + xy).",
+   "vi_sao": "Biến thể dòng đầu bài: x(10 + 5xy) bằng đa thức đã cho nhưng trong ngoặc còn nhân tử chung 5. Ý b đúng và đủ. Chấp nhận dòng 1 và khe ngay sau (thiếu bước đặt tiếp 5).",
+   "bieu_diem": "Lương Thế Vinh HK1 2025-2026, Bài 1a: \"10x + 5x²y = 5x(2 + xy) — 0,5; Nếu chỉ đặt x hoặc 5 ra ngoài x(10 + 5xy) hoặc 5(x + x²y) trừ 0,25\". Bài 1b: \"= (x² − 4x + 4) − y² = (x − 2)² − y² — 0,25; = (x − 2 + y)(x − 2 − y) — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Đây đúng là lỗi hướng dẫn chấm thật gọi tên (không phải lỗi tự nghĩ ra)."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c2.py (sympy): x(10 + 5xy) = 5x(2 + xy) = 10x + 5x²y; (x − 2 + y)(x − 2 − y) = x² − 4x + 4 − y²."
+  },
+  {
+   "id": "TB2-02",
+   "vi_tri": "TB:2",
+   "loai": 2,
+   "bai_hn": "TL2 (phân tích)",
+   "manh": "P3",
+   "dang": "P3.tb-chua-triet-de",
+   "dang_noi_dung": "P3.phoi-hop-ntc-hdt",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2.1c (Bài II.1c)",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Bài II (3,5 điểm). 1) Phân tích đa thức thành nhân tử: … c) x³ + 2x² − x − 2.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải nhóm hạng tử đúng, dừng ở (x + 2)(x² − 1).",
+   "de_bai": "Phân tích đa thức thành nhân tử: x³ + 2x² − x − 2.",
+   "hinh": null,
+   "dong": [
+    "x³ + 2x² − x − 2 = (x³ + 2x²) − (x + 2)",
+    "= x²(x + 2) − (x + 2)",
+    "= (x + 2)(x² − 1)."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": true,
+   "loc": [
+    "G3",
+    "L2"
+   ],
+   "sua": "Thêm dòng cuối: \"= (x + 2)(x − 1)(x + 1).\"",
+   "vi_sao": "Biến thể cuối bài: x² − 1 còn phân tích được bằng hiệu hai bình phương. Mọi dòng đều bằng đa thức đã cho (không phải loại 5). Chấp nhận dòng cuối và khe sau dòng cuối.",
+   "bieu_diem": "Phan Chu Trinh HK1 2024-2025, Câu III.1: \"(Mỗi bước phân tích cho 0,25)\"; Lương Thế Vinh HK1 2025-2026, Bài 1a: phân tích chưa triệt để \"trừ 0,25\". Phan Chu Trinh HK1 2025-2026 có hướng dẫn chấm nhưng de.json chỉ chép dòng biểu điểm của Bài I.1, II.3c, III, IV.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Lỗi kinh điển nhất của dạng nhóm hạng tử (dang.json P3: \"Dừng ở x(x² − 1)\")."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c2.py (sympy): ba dòng đều khai triển bằng x³ + 2x² − x − 2; (x + 2)(x − 1)(x + 1) cũng bằng."
+  },
+  {
+   "id": "TB2-03",
+   "vi_tri": "TB:2",
+   "loai": 2,
+   "bai_hn": "TL2 (phân tích)",
+   "manh": "P2",
+   "dang": "P3.tb-chua-triet-de",
+   "dang_noi_dung": "P2.hdt-truc-tiep",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL1a, TL1b, TL1c (Bài 1)",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thach-that-ha-noi.html",
+    "nguyen_van": "II. TỰ LUẬN (7 điểm) Bài 1. (1,5 điểm) Phân tích các đa thức sau thành nhân tử: a) x² − 9 b) x²y − 4xy + 4y c) x² + 2xy + y² − 9",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "B",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba ý. Ý b đặt nhân tử chung y rồi dừng, không nhận ra x² − 4x + 4 = (x − 2)². Đề Thạch Thất là kiểu B nhưng Bài 1 (phân tích nhân tử) chung cho cả hai bộ sách.",
+   "de_bai": "Phân tích các đa thức sau thành nhân tử: a) x² − 9; b) x²y − 4xy + 4y; c) x² + 2xy + y² − 9.",
+   "hinh": null,
+   "dong": [
+    "a) x² − 9 = (x − 3)(x + 3).",
+    "b) x²y − 4xy + 4y = y(x² − 4x + 4).",
+    "c) x² + 2xy + y² − 9 = (x + y)² − 3²",
+    "= (x + y − 3)(x + y + 3)."
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L1",
+    "G2"
+   ],
+   "sua": "b) x²y − 4xy + 4y = y(x² − 4x + 4) = y(x − 2)².",
+   "vi_sao": "Biến thể giữa bài: ý b đã đặt nhân tử chung đúng nhưng trong ngoặc là bình phương của một hiệu. Ý a, c đúng và đủ. Chấp nhận dòng của ý b và khe ngay sau (thiếu bước dùng hằng đẳng thức).",
+   "bieu_diem": "Thạch Thất HK1 2024-2025 có hướng dẫn chấm (Bài 1 mỗi ý 0,5); dòng trừ điểm chưa triệt để: Lương Thế Vinh HK1 2025-2026 Bài 1a \"… trừ 0,25\"; Phan Chu Trinh HK1 2024-2025 Câu III.1 \"(Mỗi bước phân tích cho 0,25)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ba lời giải loại 2 lỗi ở đầu (TB2-01), cuối (TB2-02), giữa (TB2-03); ba kiểu chưa triệt để khác nhau: chưa đặt hết nhân tử chung, còn hiệu hai bình phương, còn bình phương một hiệu."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c2.py (sympy): mọi dòng khai triển bằng đa thức đã cho."
+  },
+  {
+   "id": "TB3-01",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "TL4 (bài hình)",
+   "manh": "T5",
+   "dang": "T8.tb-thieu-ly-do",
+   "dang_noi_dung": "T5.chung-minh-hcn",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4.1a (Bài 4.1a)",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thanh-tri-ha-noi.html",
+    "nguyen_van": "Bài 4 (4 điểm) 1. Cho tam giác DEF vuông tại D có DE > DF, M là điểm bất kì trên cạnh EF (M khác E, khác F). Kẻ MN vuông góc với DE, kẻ MK vuông góc với DF (N thuộc DE, K thuộc DF). Trên tia đối của tia NM lấy điểm H sao cho NH = NM. a) Tứ giác DKMN là hình gì? Vì sao?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý a, bỏ điểm H (chỉ dùng ở ý b). Lời giải đúng bốn dòng của hướng dẫn chấm Thanh Trì (ba góc vuông, mỗi góc 0,25, rồi kết luận), nhưng góc vuông tại D không ghi lí do.",
+   "de_bai": "Cho tam giác DEF vuông tại D có DE > DF, M là điểm bất kì trên cạnh EF (M khác E, khác F). Kẻ MN vuông góc với DE, kẻ MK vuông góc với DF (N thuộc DE, K thuộc DF). Tứ giác DKMN là hình gì? Vì sao?",
+   "hinh": {
+    "mo_ta": "Tam giác DEF vuông tại D (D góc dưới trái, E bên phải, F phía trên). M trên EF; N chân đường vuông góc từ M xuống DE, K chân đường vuông góc từ M xuống DF. Kí hiệu góc vuông ở D, N, K vì đề cho cả ba.",
+    "diem": {
+     "D": [
+      0,
+      0
+     ],
+     "E": [
+      6,
+      0
+     ],
+     "F": [
+      0,
+      4
+     ],
+     "M": [
+      3,
+      2
+     ],
+     "N": [
+      3,
+      0
+     ],
+     "K": [
+      0,
+      2
+     ]
+    },
+    "doan": [
+     [
+      "D",
+      "E"
+     ],
+     [
+      "E",
+      "F"
+     ],
+     [
+      "F",
+      "D"
+     ],
+     [
+      "M",
+      "N"
+     ],
+     [
+      "M",
+      "K"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "D",
+      "tu": "E",
+      "den": "F"
+     },
+     {
+      "dinh": "N",
+      "tu": "M",
+      "den": "E"
+     },
+     {
+      "dinh": "K",
+      "tu": "D",
+      "den": "M"
+     }
+    ]
+   },
+   "dong": [
+    "Xét tứ giác DKMN có:",
+    "góc DKM = 90° (vì MK ⊥ DF tại K);",
+    "góc DNM = 90° (vì MN ⊥ DE tại N);",
+    "góc KDN = 90°.",
+    "Suy ra tứ giác DKMN là hình chữ nhật (tứ giác có ba góc vuông)."
+   ],
+   "dong_loi": 4,
+   "thieu_dong": false,
+   "loc": [
+    "L3",
+    "G4"
+   ],
+   "sua": "Dòng 4: \"góc KDN = 90° (vì tam giác DEF vuông tại D).\"",
+   "vi_sao": "Góc vuông không nêu lí do: hai góc kia ghi lí do trong ngoặc, góc tại D thì không (bạn nhìn hình thấy vuông). Hướng dẫn chấm Thanh Trì cho 0,25 riêng dòng \"KDN = 90° (Tam giác DEF vuông tại D)\". Chấp nhận dòng 4 và khe ngay sau.",
+   "bieu_diem": "Thanh Trì HK1 2024-2025, Bài 4.1a: \"Xét tứ giác DKMN có DKM = 90° (MK vuông góc với DF); DNM = 90° (MN vuông góc với DE); KDN = 90° (Tam giác DEF vuông tại D). Suy ra tứ giác DKMN là hình chữ nhật — 4 × 0,25\". Cùng kiểu: Giang Biên HK1 2025-2026 Bài 5a \"BAC = 90° (ΔABC vuông tại A) …\"; Ngô Gia Tự Bài 5a \"(gt) từng góc\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Góc vuông KHÔNG nêu lí do (brief bắt buộc). Hình có kí hiệu vuông ở D vì đề cho; chính vì nhìn thấy kí hiệu nên bạn quên ghi lí do.",
+    "Không dùng khuôn \"đường cao AH, HM ⊥ AB, HN ⊥ AC\" để khỏi trùng bài Phần 2 TL4."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c3.py: M thuộc EF; MN ⊥ DE; MK ⊥ DF; DE = 6 > DF = 4."
+  },
+  {
+   "id": "TB3-02",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "TL4.2 (Thalès thực tế)",
+   "manh": "L5",
+   "dang": "T8.tb-thieu-ly-do",
+   "dang_noi_dung": "L5.do-khoang-cach",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4.2a (Bài 4.2a)",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thanh-tri-ha-noi.html",
+    "nguyen_van": "2. Để đo khoảng cách AB giữa hai bên bờ sông, người ta dựng ba điểm C, D, E sao cho AD // BC như hình vẽ. Khi đó đo được EA = 50m, ED = 30m, CD = 30m. a) Tính khoảng cách AB.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề, vẽ lại hình theo đề (E, A, B thẳng hàng; E, D, C thẳng hàng). Hướng dẫn chấm Thanh Trì cho 1 điểm cả ý và ghi rõ \"Vì AD // BC (gt) nên áp dụng định lý Talet\"; lời giải của bạn áp dụng Thalès mà không nêu AD // BC.",
+   "de_bai": "Để đo khoảng cách AB giữa hai bên bờ sông, người ta dựng ba điểm C, D, E sao cho AD // BC như hình vẽ. Khi đó đo được EA = 50 m, ED = 30 m, CD = 30 m. Tính khoảng cách AB.",
+   "hinh": {
+    "mo_ta": "E ở dưới trái; E, A, B thẳng hàng (A giữa E và B), E, D, C thẳng hàng (D giữa E và C); AD // BC. Sông chảy giữa A và B (không vẽ). Không đúng tỉ lệ 50 : 30 hoàn toàn nhưng đúng song song và ED = DC.",
+    "diem": {
+     "E": [
+      0,
+      0
+     ],
+     "A": [
+      0,
+      5
+     ],
+     "B": [
+      0,
+      10
+     ],
+     "D": [
+      2.6,
+      1.5
+     ],
+     "C": [
+      5.2,
+      3
+     ]
+    },
+    "doan": [
+     [
+      "E",
+      "B"
+     ],
+     [
+      "E",
+      "C"
+     ],
+     [
+      "A",
+      "D"
+     ],
+     [
+      "B",
+      "C"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "E",
+       "A"
+      ],
+      "text": "50 m"
+     },
+     {
+      "giua": [
+       "E",
+       "D"
+      ],
+      "text": "30 m"
+     },
+     {
+      "giua": [
+       "D",
+       "C"
+      ],
+      "text": "30 m"
+     }
+    ]
+   },
+   "dong": [
+    "Xét tam giác EBC có A thuộc EB, D thuộc EC.",
+    "Áp dụng định lí Thalès, ta có: EA/AB = ED/DC.",
+    "Suy ra 50/AB = 30/30, nên AB = 50.30 : 30 = 50 (m).",
+    "Vậy khoảng cách AB là 50 m."
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L0",
+    "G1",
+    "L1"
+   ],
+   "sua": "Dòng 1–2: \"Xét tam giác EBC có AD // BC (gt), A thuộc EB, D thuộc EC. Áp dụng định lí Thalès, ta có EA/AB = ED/DC.\"",
+   "vi_sao": "Dùng định lí Thalès mà không nêu điều kiện song song: định lí chỉ áp dụng được vì AD // BC. Tỉ số, phép tính, đơn vị, kết luận đều đúng. Chấp nhận dòng 1 (chỗ \"Xét tam giác\" thiếu AD // BC), khe giữa hai dòng và dòng 2.",
+   "bieu_diem": "Thanh Trì HK1 2024-2025, Bài 4.2a: \"Vì AD // BC (gt) nên áp dụng định lý Talet: Tính được: AB = 50m — 1\". Giảng Võ 2 HK1 2024-2025, Bài IV.1: \"Chứng minh: HN // AB — 0,25; Sử dụng định lí Thalès trong tam giác ABC suy ra AN/NC = BH/HC — 0,25\". Phan Chu Trinh HK1 2025-2026, Bài III.1: \"Xét tam giác ABC có DE // BC ⇒ AD/AB = AE/AC\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Thalès không nêu song song (brief bắt buộc).",
+    "Máy tính bấm ra 50 ngay, nhưng câu không hỏi số; đáp số đúng để em không soát lỗi bằng đáp số.",
+    "Chọn Thanh Trì 4.2a, không dùng Tân Triều 4.1 / Chương Mỹ 4A.2 (gốc gợi ý của Phần 2 TL3)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c3.py: E, A, B thẳng hàng; E, D, C thẳng hàng; AD // BC; EA/AB = ED/DC ⇒ AB = 50·30/30 = 50. Ý b của đề (BF = 40 khi DA = 40) vẫn khớp hình.",
+   "sua_vong": "2 (16/12 giải mù): kiểm lại loc, đã nhận cả hai vị trí hợp lý (L0 / L1); không đổi lời giải."
+  },
+  {
+   "id": "TB3-03",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "TL4 (bài hình)",
+   "manh": "L3",
+   "dang": "T8.tb-thieu-ly-do",
+   "dang_noi_dung": "L3.chung-minh",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3a, TL3b (Bài 3a, 3b)",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Bài 3: (2,0 điểm) Cho tam giác ABC vuông cân tại A. Gọi M, N, P lần lượt là trung điểm của AB, BC, AC. a) Chứng minh MN // AC. b) Chứng minh tứ giác AMNP là hình vuông.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý a, b (bỏ ý c). Ý a bỏ câu \"MN là đường trung bình của tam giác ABC\" mà hướng dẫn chấm Hát Môn ghi; ý b viết đủ.",
+   "de_bai": "Cho tam giác ABC vuông cân tại A. Gọi M, N, P lần lượt là trung điểm của AB, BC, AC. a) Chứng minh MN // AC. b) Chứng minh tứ giác AMNP là hình vuông.",
+   "hinh": {
+    "mo_ta": "Tam giác ABC vuông cân tại A (A dưới trái, B trên, C phải). M, N, P trung điểm AB, BC, AC. Kí hiệu góc vuông ở A (đề cho). Không vẽ kí hiệu bằng nhau hay song song.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      0,
+      4
+     ],
+     "C": [
+      4,
+      0
+     ],
+     "M": [
+      0,
+      2
+     ],
+     "N": [
+      2,
+      2
+     ],
+     "P": [
+      2,
+      0
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ],
+     [
+      "M",
+      "N"
+     ],
+     [
+      "N",
+      "P"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "A",
+      "tu": "C",
+      "den": "B"
+     }
+    ]
+   },
+   "dong": [
+    "a) Vì M là trung điểm của AB, N là trung điểm của BC nên MN // AC.",
+    "b) Vì N là trung điểm của BC, P là trung điểm của AC nên NP là đường trung bình của tam giác ABC, do đó NP // AB.",
+    "Tứ giác AMNP có MN // AP (vì MN // AC, P thuộc AC) và NP // AM (vì NP // AB, M thuộc AB) nên AMNP là hình bình hành.",
+    "Hình bình hành AMNP có góc MAP = 90° (vì tam giác ABC vuông cân tại A) nên AMNP là hình chữ nhật.",
+    "Mà AM = AB/2, AP = AC/2 và AB = AC (vì tam giác ABC vuông cân tại A) nên AM = AP.",
+    "Hình chữ nhật AMNP có hai cạnh kề AM = AP nên AMNP là hình vuông."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": false,
+   "loc": [
+    "L0",
+    "G0",
+    "G1"
+   ],
+   "sua": "a) \"Vì M là trung điểm của AB, N là trung điểm của BC nên MN là đường trung bình của tam giác ABC. Do đó MN // AC.\"",
+   "vi_sao": "Thiếu tên định lí: từ hai trung điểm suy thẳng ra song song, bỏ bước \"MN là đường trung bình của tam giác ABC\" (căn cứ của song song). Ý b viết đúng bước đó cho NP. Chấp nhận dòng 1 và khe trước/sau dòng 1.",
+   "bieu_diem": "Hát Môn HK1 2025-2026, Bài 3a: \"Vì M là trung điểm của AB và N là trung điểm của BC nên MN là đường trung bình của tam giác ABC. Do đó MN//AC — 0,75đ (lý do 'vì … nên' bắt buộc)\". Nguyễn Công Trứ HK1 2024-2025, Câu 4.2a: \"Chứng minh: ME là đường trung bình của ΔABC — 0,5; Từ đó suy ra ME // AC — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Thiếu tên định lí đường trung bình, lỗi ở dòng đầu bài; ý b đúng nên lời giải chỉ có một lỗi.",
+    "H1: ý b không dùng điều gì chưa chứng minh (MN // AC lấy từ ý a; AM = AP từ trung điểm và tam giác cân)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c3.py: M, N, P đúng trung điểm; MN // AC, NP // AB; AM = AP = 2."
+  },
+  {
+   "id": "TB3-04",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "TL4 (bài hình)",
+   "manh": "T4",
+   "dang": "T8.tb-thieu-ly-do",
+   "dang_noi_dung": "T4.chung-minh-hbh",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4.2b (Bài IV.2b)",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "2) Cho ΔABC vuông tại A. Gọi M là trung điểm BC. Từ M kẻ MH ⊥ AC tại H và MK ⊥ AB tại K. a) Chứng minh: tứ giác AKMH là hình chữ nhật; b) Gọi I là giao điểm của AM và HK. Từ I kẻ đường thẳng song song với AC, cắt BC tại D. Chứng minh: D là trung điểm của MC. Tứ giác AIDH là hình gì? Tại sao?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý b (ý a cho sẵn là đã chứng minh). Lời giải theo hướng dẫn chấm Phan Chu Trinh, nhưng đúng chỗ có 0,5 điểm (\"Xét tam giác MAC có I là trung điểm AM, ID // AC ⇒ D là trung điểm MC\") thì bạn viết \"Dễ thấy\".",
+   "de_bai": "Cho ΔABC vuông tại A. Gọi M là trung điểm BC. Từ M kẻ MH ⊥ AC tại H và MK ⊥ AB tại K. Biết tứ giác AKMH là hình chữ nhật (câu a). Gọi I là giao điểm của AM và HK. Từ I kẻ đường thẳng song song với AC, cắt BC tại D. Chứng minh: D là trung điểm của MC. Tứ giác AIDH là hình gì? Tại sao?",
+   "hinh": {
+    "mo_ta": "Tam giác ABC vuông tại A (A dưới trái, B trên, C phải). M trung điểm BC; H trên AC, K trên AB; AKMH hình chữ nhật; I giao AM và HK; D trên BC với ID // AC. Kí hiệu góc vuông ở A, H, K (đề cho). Không kí hiệu trung điểm D.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      0,
+      6
+     ],
+     "C": [
+      8,
+      0
+     ],
+     "M": [
+      4,
+      3
+     ],
+     "H": [
+      4,
+      0
+     ],
+     "K": [
+      0,
+      3
+     ],
+     "I": [
+      2,
+      1.5
+     ],
+     "D": [
+      6,
+      1.5
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ],
+     [
+      "M",
+      "H"
+     ],
+     [
+      "M",
+      "K"
+     ],
+     [
+      "A",
+      "M"
+     ],
+     [
+      "H",
+      "K"
+     ],
+     [
+      "I",
+      "D"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "A",
+      "tu": "C",
+      "den": "B"
+     },
+     {
+      "dinh": "H",
+      "tu": "M",
+      "den": "C"
+     },
+     {
+      "dinh": "K",
+      "tu": "A",
+      "den": "M"
+     }
+    ]
+   },
+   "dong": [
+    "Vì AKMH là hình chữ nhật (câu a) nên hai đường chéo AM và HK cắt nhau tại trung điểm của mỗi đường, suy ra I là trung điểm của AM.",
+    "Dễ thấy D là trung điểm của MC.",
+    "Tam giác MAC có I, D lần lượt là trung điểm của MA, MC nên ID là đường trung bình của tam giác MAC, suy ra ID = AC/2.",
+    "Tam giác ABC có M là trung điểm của BC và MH // AB (cùng vuông góc với AC) nên H là trung điểm của AC, suy ra AH = AC/2.",
+    "Do đó ID = AH. Lại có ID // AH (vì ID // AC và H thuộc AC).",
+    "Tứ giác AIDH có ID // AH và ID = AH nên AIDH là hình bình hành."
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L1"
+   ],
+   "sua": "Dòng 2: \"Tam giác MAC có I là trung điểm của AM và ID // AC nên D là trung điểm của MC.\"",
+   "vi_sao": "\"Dễ thấy\" = nhìn hình thấy: D là trung điểm của MC chính là điều đề bắt chứng minh, hướng dẫn chấm cho 0,5 riêng dòng này. Dòng 4 dùng đúng lập luận đó cho H nên em có chỗ đối chiếu. Mọi dòng khác đủ căn cứ.",
+   "bieu_diem": "Phan Chu Trinh HK1 2025-2026, Bài IV.2b: \"Xét tam giác MAC có I là trung điểm AM, ID // AC => D là trung điểm MC — 0,5; Xét tứ giác AIDH có: AH // ID; AH = ID => AIDH là hình bình hành — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Biến thể \"nhìn hình thấy\" (lời giải dùng đúng điều cần chứng minh mà không chứng minh).",
+    "Chỉ chấp nhận dòng 2: lỗi nằm trọn trong một dòng, dòng 3 dùng D là trung điểm là hệ quả."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c3.py: M trung điểm BC, I trung điểm AM và thuộc HK, D thuộc BC, ID // AC, D trung điểm MC, ID = AH = 4."
+  },
+  {
+   "id": "TB3-05",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "TL4 (bài hình)",
+   "manh": "T4",
+   "dang": "T8.tb-thieu-ly-do",
+   "dang_noi_dung": "T4.chung-minh-hbh",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Ngô Gia Tự (phường Việt Hưng) – Đề 2",
+    "nam_hoc": "2025-2026",
+    "cau": "TL5b (Bài 5b)",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 5. (2,5 điểm). Cho tam giác ABC vuông tại A. Gọi I là trung điểm của BC. Kẻ IM vuông góc với AB, kẻ IN vuông góc với AC (M ∈ AB, N ∈ AC) a) Chứng minh tứ giác AMIN là hình chữ nhật. b) Tứ giác MNCI là hình gì? Vì sao?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "B",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý b (ý a cho sẵn là đã chứng minh). Lời giải theo ba dòng 0,25 của hướng dẫn chấm Ngô Gia Tự; dòng \"IM = NA\" không nêu căn cứ (AMIN là hình chữ nhật, câu a). Đề Ngô Gia Tự là kiểu B nhưng bài tứ giác chung cho cả hai bộ sách.",
+   "de_bai": "Cho tam giác ABC vuông tại A. Gọi I là trung điểm của BC. Kẻ IM vuông góc với AB, kẻ IN vuông góc với AC (M ∈ AB, N ∈ AC). Biết tứ giác AMIN là hình chữ nhật (câu a). Tứ giác MNCI là hình gì? Vì sao?",
+   "hinh": {
+    "mo_ta": "Tam giác ABC vuông tại A (A dưới trái, B phải, C trên). I trung điểm BC; M trên AB, N trên AC. Kí hiệu góc vuông ở A, M, N (đề cho). Không kí hiệu IM = NC.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      6,
+      0
+     ],
+     "C": [
+      0,
+      4
+     ],
+     "I": [
+      3,
+      2
+     ],
+     "M": [
+      3,
+      0
+     ],
+     "N": [
+      0,
+      2
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ],
+     [
+      "I",
+      "M"
+     ],
+     [
+      "I",
+      "N"
+     ],
+     [
+      "M",
+      "N"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "A",
+      "tu": "B",
+      "den": "C"
+     },
+     {
+      "dinh": "M",
+      "tu": "I",
+      "den": "B"
+     },
+     {
+      "dinh": "N",
+      "tu": "A",
+      "den": "I"
+     }
+    ]
+   },
+   "dong": [
+    "Vì IM ⊥ AB và AC ⊥ AB (tam giác ABC vuông tại A) nên IM // AC, suy ra IM // CN.",
+    "Tam giác ABC có I là trung điểm của BC và IN // AB (cùng vuông góc với AC) nên N là trung điểm của AC, suy ra NA = NC.",
+    "Ta có IM = NA.",
+    "Suy ra IM = NC.",
+    "Tứ giác MNCI có IM // CN và IM = CN nên MNCI là hình bình hành."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": false,
+   "loc": [
+    "L2",
+    "G2"
+   ],
+   "sua": "Dòng 3: \"Vì AMIN là hình chữ nhật (câu a) nên IM = NA.\"",
+   "vi_sao": "Dùng kết quả câu trước mà không dẫn: IM = NA đúng (cạnh đối của hình chữ nhật AMIN) nhưng lời giải không nói vì sao; người chấm chỉ thấy một khẳng định \"nhìn hình thấy\". Chấp nhận dòng 3 và khe ngay trước nó (thiếu dòng căn cứ).",
+   "bieu_diem": "Ngô Gia Tự HK1 2025-2026, Bài 5b: \"Chứng minh được IM // CN — 0,25; Chứng minh được NA = NC, suy ra được IM = CN — 0,25; Suy ra được: Tứ giác MNCI là hình bình hành — 0,25\". Đức Giang HK1 2025-2026, Bài IV.2b: \"AB // IK (ABIK là hình thoi) … mỗi bước có lý do trong ngoặc\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Năm lời giải loại 3 lỗi ở: dòng 4/5 (TB3-01), dòng 1–2 (TB3-02), dòng 1 (TB3-03), dòng 2 (TB3-04), dòng 3 (TB3-05); năm kiểu căn cứ bị thiếu khác nhau: góc vuông, song song trước Thalès, tên đường trung bình, \"dễ thấy\" điều cần chứng minh, kết quả câu trước."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c3.py: I trung điểm BC; IM ⊥ AB, IN ⊥ AC; IM // CN; IM = NC = 2."
+  },
+  {
+   "id": "TB4-01",
+   "vi_tri": "TB:4",
+   "loai": 4,
+   "bai_hn": "TL4.1 (đường trung bình thực tế)",
+   "manh": "L3",
+   "dang": "L5.tb-thieu-ket-luan",
+   "dang_noi_dung": "L3.thuc-te",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4.1b (Câu IV.1b)",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Câu IV (3,5 điểm) 1) Để đo chiều cao của một cây trong sân trường mà không có thước đủ dài và không thể trèo lên ngọn của cây. Bạn Nam đã chọn một ngày nắng và làm như sau: Coi gốc cây là điểm B, ngọn cây là điểm C, bóng của ngọn cây là điểm A. Lấy M là trung điểm của AB. Tại điểm M dựng một cây sào vuông góc với mặt đất. Đánh dấu điểm N là chỗ bóng của cây cắt qua sào. Bạn Nam đo được độ dài MN là 2,15 mét, rồi tính chiều cao của cây (Hình trên) … b) Chiều cao của cây khoảng bao nhiêu mét?",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý b. Lời giải đủ các dòng lập luận và tính của hướng dẫn chấm Phan Chu Trinh, bỏ câu \"Vậy cây cao khoảng 4,3 mét\" (hướng dẫn chấm cho riêng 0,25).",
+   "de_bai": "Để đo chiều cao của một cây mà không trèo lên được, bạn Nam coi gốc cây là điểm B, ngọn cây là điểm C, bóng của ngọn cây là điểm A. Lấy M là trung điểm của AB. Tại M dựng một cây sào vuông góc với mặt đất; N là chỗ bóng của cây cắt qua sào. Bạn Nam đo được MN = 2,15 m. Chiều cao của cây khoảng bao nhiêu mét?",
+   "hinh": {
+    "mo_ta": "Mặt đất BA nằm ngang, cây BC thẳng đứng tại B, A là bóng ngọn cây. M trung điểm AB (đề cho), sào MN thẳng đứng, N trên AC. Kí hiệu góc vuông ở B và M (cây, sào vuông góc mặt đất). Chỉ ghi nhãn MN = 2,15 m.",
+    "diem": {
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      0,
+      4.3
+     ],
+     "A": [
+      6,
+      0
+     ],
+     "M": [
+      3,
+      0
+     ],
+     "N": [
+      3,
+      2.15
+     ]
+    },
+    "doan": [
+     [
+      "B",
+      "A"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ],
+     [
+      "M",
+      "N"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "B",
+      "tu": "A",
+      "den": "C"
+     },
+     {
+      "dinh": "M",
+      "tu": "A",
+      "den": "N"
+     }
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "M",
+       "N"
+      ],
+      "text": "2,15 m"
+     }
+    ]
+   },
+   "dong": [
+    "Vì sào MN và cây BC cùng vuông góc với mặt đất nên MN // BC.",
+    "Tam giác ABC có M là trung điểm của AB và MN // BC nên N là trung điểm của AC.",
+    "Do đó MN là đường trung bình của tam giác ABC, suy ra BC = 2.MN.",
+    "BC = 2.2,15 = 4,3 (m)."
+   ],
+   "dong_loi": 4,
+   "thieu_dong": true,
+   "loc": [
+    "G4",
+    "L3"
+   ],
+   "sua": "Thêm dòng cuối: \"Vậy cây cao khoảng 4,3 mét.\"",
+   "vi_sao": "Thiếu câu trả lời ở cuối bài: mọi lập luận có căn cứ, phép tính có đơn vị, nhưng chưa trả lời câu hỏi \"chiều cao của cây khoảng bao nhiêu mét?\". Hướng dẫn chấm Phan Chu Trinh cho 0,25 riêng câu \"Vậy\". Chấp nhận khe sau dòng cuối và dòng cuối.",
+   "bieu_diem": "Phan Chu Trinh HK1 2024-2025, Câu IV.1b: \"Trong tam giác ABC có M là trung điểm của AB và MN // BC nên N là trung điểm của AC — 0,25; … BC = 2.MN = 2.2,15 = 4,3 m — 0,25; Vậy cây cao khoảng 4,3 mét — 0,25 (kết luận có điểm riêng)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Loại 4 biến thể \"thiếu Vậy ở cuối bài\".",
+    "Máy tính bấm ra 4,3 ngay; câu không hỏi số."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c4.py: N là trung điểm AC trên hình (toạ độ N = (3; 2,15), C = (0; 4,3)); BC = 2·2,15 = 4,3.",
+   "sua_vong": "2 (16/12 giải mù): kiểm lại loc, đã nhận cả hai vị trí hợp lý (G4 / L3); không đổi lời giải."
+  },
+  {
+   "id": "TB4-02",
+   "vi_tri": "TB:4",
+   "loai": 4,
+   "bai_hn": "TL3 (biểu thức thực tế)",
+   "manh": "D6",
+   "dang": "L5.tb-thieu-ket-luan",
+   "dang_noi_dung": "D6.tinh-gia-tri",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001",
+    "nam_hoc": "2026-2027",
+    "cau": "TL3a, TL3b (Bài III)",
+    "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-8-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+    "nguyen_van": "Bài III (1,5 điểm) Nhân dịp sơ kết học kì I, lớp 8A tổ chức cho lớp đi xem phim. Giá vé ở rạp được niêm yết như sau: * Vé người lớn: 80 000 đồng/vé; * Vé trẻ em: 66000 đồng/vé. Biết lớp 8A mua x vé trẻ em cho học sinh và y vé người lớn cho phụ huynh và các cô giáo đi cùng. a) Hãy viết đa thức biểu thị tổng số tiền mua vé cho học sinh, phụ huynh và các cô giáo của lớp 8A nói trên theo giá niêm yết. b) Rạp chiếu phim có chương trình khuyến mãi: \"Giảm 10% tổng hóa đơn nếu mua từ 50 vé trở lên\". Hãy tính số tiền lớp 8A phải trả nếu lớp có 45 bạn học sinh và có 15 người lớn gồm phụ huynh và các cô giáo cùng đi xem phim.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "kieu_de": "GK (chung hai bộ sách)",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải đúng sáu dòng của hướng dẫn chấm Giảng Võ 2 (mỗi câu dẫn + đơn vị 0,25); dòng trả lời cuối ra số 3753 mà không ghi (nghìn đồng), nên số tiền đọc ra là 3753 đồng, sai 1000 lần.",
+   "de_bai": "Nhân dịp sơ kết học kì I, lớp 8A tổ chức cho lớp đi xem phim. Giá vé ở rạp được niêm yết như sau: vé người lớn 80 000 đồng/vé; vé trẻ em 66 000 đồng/vé. Lớp 8A mua x vé trẻ em cho học sinh và y vé người lớn cho phụ huynh và các cô giáo đi cùng. a) Viết đa thức biểu thị tổng số tiền mua vé theo giá niêm yết. b) Rạp có chương trình khuyến mãi: \"Giảm 10% tổng hóa đơn nếu mua từ 50 vé trở lên\". Tính số tiền lớp 8A phải trả nếu lớp có 45 bạn học sinh và 15 người lớn cùng đi xem phim.",
+   "hinh": null,
+   "dong": [
+    "a) Số tiền mua x vé trẻ em là 66x (nghìn đồng).",
+    "Số tiền mua y vé người lớn là 80y (nghìn đồng).",
+    "Tổng số tiền mua vé theo giá niêm yết là 66x + 80y (nghìn đồng).",
+    "b) Với x = 45, y = 15, tổng số tiền theo giá niêm yết là 66.45 + 80.15 = 4170 (nghìn đồng).",
+    "Lớp mua 45 + 15 = 60 vé (từ 50 vé trở lên) nên được giảm 10%; số tiền được giảm là 4170.10% = 417 (nghìn đồng).",
+    "Số tiền lớp 8A phải trả là 4170 − 417 = 3753."
+   ],
+   "dong_loi": 6,
+   "thieu_dong": false,
+   "loc": [
+    "L5"
+   ],
+   "sua": "Dòng 6: \"Số tiền lớp 8A phải trả là 4170 − 417 = 3753 (nghìn đồng)\" (tức 3 753 000 đồng).",
+   "vi_sao": "Kết quả cuối thiếu đơn vị: mọi dòng trước ghi (nghìn đồng), dòng trả lời câu hỏi thì không, nên \"3753\" đọc thành 3753 đồng. Hướng dẫn chấm cho 0,25 riêng dòng này, ghi rõ kèm đơn vị.",
+   "bieu_diem": "Giảng Võ 2 GK1 2026-2027, Bài III.a: \"Số tiền mua vé của x học sinh là 66x (nghìn đồng) — 0,25; Số tiền vé của y người lớn là 80y (nghìn đồng) — 0,25; Tổng số tiền vé … là 66x + 80y (nghìn đồng) — 0,25 (mỗi câu dẫn + đơn vị 0,25)\"; Bài III.b: \"… 66.45 + 80.15 = 4170 (nghìn đồng) — 0,25; … 4170.10% = 417 (nghìn đồng) — 0,25; Số tiền lớp 8A phải trả là 4170 − 417 = 3753 (nghìn đồng) — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: thay câu cũ (Giảng Võ 2 HK1 24 I.2, thiếu cm² ở biểu thức, hướng dẫn chấm gộp câu dẫn + đơn vị trong 0,5 nên có thể không trừ). Câu mới: thiếu đơn vị làm sai cả độ lớn số tiền, dòng có 0,25 riêng.",
+    "Đề giữa kì nhưng bài \"viết đa thức thực tế\" (D6) có ở cả đề cuối kì; máy tính bấm ra 3753, câu không hỏi số."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c4.py: 66·45 + 80·15 = 4170; 10% = 417; 4170 − 417 = 3753; 60 vé ≥ 50.",
+   "sua_vong": "2 (16/12 giải mù): thay câu Giảng Võ 2 HK1 24 I.2 (thiếu cm² trong biểu thức, lỗi có thể quá nhẹ) bằng Giảng Võ 2 GK1 26 Bài III (kết quả tiền thiếu \"nghìn đồng\", dòng có 0,25 riêng)."
+  },
+  {
+   "id": "TB4-03",
+   "vi_tri": "TB:4",
+   "loai": 4,
+   "bai_hn": "TL1 (biểu thức)",
+   "manh": "D4",
+   "dang": "L5.tb-thieu-ket-luan",
+   "dang_noi_dung": "D4.chung-minh-bieu-thuc",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001",
+    "nam_hoc": "2026-2027",
+    "cau": "TL1.2, TL1.3 (Bài I.2, I.3)",
+    "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ky-1-toan-8-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+    "nguyen_van": "2) Chứng minh giá trị của biểu thức sau không phụ thuộc vào giá trị của biến: A = 19x² − 9y² − (4x − 3y)(4x + 3y) − 3x² + 2. 3) Cho biểu thức B = 9x² + 6x + 1. Tính giá trị của biểu thức B tại x = 333.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "kieu_de": "GK (chung hai bộ sách)",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên hai ý. Ý 2 biến đổi đủ đến A = 2 nhưng không có câu kết luận mà hướng dẫn chấm Giảng Võ 2 cho 0,25 riêng; ý 3 có đủ câu \"Vậy\".",
+   "de_bai": "1) Chứng minh giá trị của biểu thức sau không phụ thuộc vào giá trị của biến: A = 19x² − 9y² − (4x − 3y)(4x + 3y) − 3x² + 2. 2) Cho biểu thức B = 9x² + 6x + 1. Tính giá trị của biểu thức B tại x = 333.",
+   "hinh": null,
+   "dong": [
+    "1) A = 19x² − 9y² − (4x − 3y)(4x + 3y) − 3x² + 2",
+    "A = 19x² − 9y² − (16x² − 9y²) − 3x² + 2",
+    "A = 19x² − 9y² − 16x² + 9y² − 3x² + 2",
+    "A = 2.",
+    "2) B = 9x² + 6x + 1 = (3x + 1)².",
+    "Thay x = 333 vào B ta được B = (3.333 + 1)² = 1000² = 1 000 000.",
+    "Vậy B = 1 000 000 khi x = 333."
+   ],
+   "dong_loi": 4,
+   "thieu_dong": true,
+   "loc": [
+    "G4",
+    "L3"
+   ],
+   "sua": "Thêm sau dòng 4: \"Vậy giá trị của biểu thức A không phụ thuộc vào giá trị của biến.\"",
+   "vi_sao": "Thiếu kết luận giữa bài: đề bắt chứng minh \"không phụ thuộc vào giá trị của biến\", lời giải dừng ở A = 2 mà không nói điều phải chứng minh. Hướng dẫn chấm cho 0,25 riêng câu kết luận này. Ý 2 có câu \"Vậy\" để đối chiếu. Chấp nhận khe sau dòng 4 và dòng 4.",
+   "bieu_diem": "Giảng Võ 2 GK1 2026-2027, Bài I.2: \"… = 2 — 0,25; Vậy giá trị của biểu thức … không phụ thuộc vào giá trị của biến — 0,25 (câu kết luận có điểm riêng)\"; Bài I.3: \"Thay x = 333 vào … (3.333 + 1)² = 1000² = 1000000 — 0,25; Vậy … = 1000000 khi x = 333 — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: thay câu cũ (Phan Chu Trinh 25 Bài III, thiếu \"Vậy chiều cao …\" giữa bài; người giải mù cho \"đủ điểm\" vì dòng AB = 48 (m) đã trả lời ngầm và hướng dẫn chấm không cho điểm riêng câu đó).",
+    "Thiếu kết luận ở đây là thiếu ĐIỀU PHẢI CHỨNG MINH, không chỉ thiếu câu nhắc lại đáp số; hướng dẫn chấm có 0,25 riêng.",
+    "Hướng dẫn chấm gọi biểu thức ở ý 2 là \"B\", đề gọi là A; lời giải theo tên trong đề."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c4.py (sympy): biểu thức ý 1 khai triển bằng 2; 9x² + 6x + 1 = (3x + 1)²; (3·333 + 1)² = 1 000 000.",
+   "sua_vong": "2 (16/12 giải mù): người giải mù cho \"đủ điểm\" câu cũ (Phan Chu Trinh 25 Bài III, thiếu \"Vậy chiều cao …\"); thay bằng Giảng Võ 2 GK1 26 Bài I.2–I.3 (thiếu kết luận \"không phụ thuộc vào giá trị của biến\", dòng có 0,25 riêng)."
+  },
+  {
+   "id": "TB5-01",
+   "vi_tri": "TB:5",
+   "loai": 5,
+   "bai_hn": "TL1 (rút gọn)",
+   "manh": "D3",
+   "dang": "H1.rut-gon",
+   "dang_noi_dung": "H1.rut-gon",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1.1 (Bài I.1)",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Bài I (1,5 điểm). Cho biểu thức A = (1 − 4x)(1 + 4x) + 7(x² + 1) 1) Rút gọn biểu thức A;",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý 1. Lời giải đúng hai dòng của hướng dẫn chấm Phan Chu Trinh (khai triển 0,5, thu gọn 0,25); dòng thu gọn cộng sai hệ số.",
+   "de_bai": "Cho biểu thức A = (1 − 4x)(1 + 4x) + 7(x² + 1). Rút gọn biểu thức A.",
+   "hinh": null,
+   "dong": [
+    "A = (1 − 4x)(1 + 4x) + 7(x² + 1)",
+    "A = 1 − 16x² + 7x² + 7",
+    "A = −23x² + 8."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": false,
+   "loc": [
+    "L2"
+   ],
+   "sua": "Dòng 3: \"A = −9x² + 8\" (−16x² + 7x² = −9x²).",
+   "vi_sao": "Lỗi ở dòng cuối: hằng đẳng thức và phá ngoặc đúng, thu gọn hai hạng tử đồng dạng −16x² + 7x² lại cộng như hai số cùng dấu. Đây là con số sai (loại 5), không phải thiếu trình bày.",
+   "bieu_diem": "Phan Chu Trinh HK1 2025-2026, Bài I.1: \"= 1 − 16x² + 7x² + 7 = −9x² + 8 — 0,5 + 0,25\". Phan Chu Trinh HK1 2024-2025, I.2: \"(Khai triển cho 0,5, rút gọn cho 0,25)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ba lời giải loại 5 sai ở: dòng cuối (TB5-01, thu gọn), dòng 2 (TB5-02, phá ngoặc), dòng 4/5 (TB5-03, dùng tỉ số); ba kiểu sai khác nhau.",
+    "Mảnh bị hổng khi em không nhận ra: D3 (cộng đơn thức đồng dạng)."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c5.py (sympy): dòng 2 bằng A; −9x² + 8 bằng A; −23x² + 8 khác A."
+  },
+  {
+   "id": "TB5-02",
+   "vi_tri": "TB:5",
+   "loai": 5,
+   "bai_hn": "TL2 (tìm x)",
+   "manh": "D4",
+   "dang": "D4.tim-x-thu-gon",
+   "dang_noi_dung": null,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Ngô Gia Tự (phường Việt Hưng) – Đề 2",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2a (Bài 2a)",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 2. (1 điểm). Tìm x biết: a) 3(x − 2) − 2x + 16 = 0",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "B",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải đủ các dòng của hướng dẫn chấm Ngô Gia Tự (mỗi dòng biến đổi 0,25) và có kết luận; dòng phá ngoặc quên nhân 3 với −2. Bài tìm x bậc nhất có ở cả hai kiểu đề.",
+   "de_bai": "Tìm x, biết: 3(x − 2) − 2x + 16 = 0.",
+   "hinh": null,
+   "dong": [
+    "3(x − 2) − 2x + 16 = 0",
+    "3x − 2 − 2x + 16 = 0",
+    "x + 14 = 0",
+    "x = −14",
+    "Vậy x = −14."
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L1"
+   ],
+   "sua": "Dòng 2: \"3x − 6 − 2x + 16 = 0\", rồi x + 10 = 0, x = −10. Vậy x = −10.",
+   "vi_sao": "Lỗi phá ngoặc ở dòng 2 (nhân 3 với x mà quên nhân 3 với −2). Các dòng sau đúng theo dòng 2, có kết luận. Máy tính bấm ra x = −10 nên em có thể soát bằng máy, nhưng phải chỉ ra dòng sai.",
+   "bieu_diem": "Ngô Gia Tự HK1 2025-2026, Bài 2a: \"3(x − 2) − 2x + 16 = 0 ⇒ x + 10 = 0 — 0,25; x = −10 — 0,25 (mỗi dòng biến đổi 0,25)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Mảnh bị hổng khi em không nhận ra: D4 (nhân đơn thức với đa thức)."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c5.py (sympy): nghiệm đúng −10; theo dòng 2 sai thì −14."
+  },
+  {
+   "id": "TB5-03",
+   "vi_tri": "TB:5",
+   "loai": 5,
+   "bai_hn": "TL4.1 (phân giác)",
+   "manh": "L4",
+   "dang": "L4.tinh-doan",
+   "dang_noi_dung": null,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4.1 (Bài IV.1)",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Bài IV (3,5 điểm). 1) Cho tam giác DEF có độ dài các cạnh: DE = 5cm; DF = 8cm, EF = 10cm. Vẽ tia DG là tia phân giác của EDF (G ∈ EF). Tính độ dài GE, GF.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải theo hướng dẫn chấm Phan Chu Trinh (tỉ số phân giác, rồi tính), có lí do, đơn vị, kết luận; dòng tính GE đảo tử và mẫu của 10/13.",
+   "de_bai": "Cho tam giác DEF có độ dài các cạnh: DE = 5 cm; DF = 8 cm, EF = 10 cm. Vẽ tia DG là tia phân giác của góc EDF (G ∈ EF). Tính độ dài GE, GF.",
+   "hinh": {
+    "mo_ta": "Tam giác DEF (E trái, F phải, D trên); DG phân giác góc EDF, G trên EF. Hai cung góc bằng nhau ở D (đề cho phân giác). Nhãn ba cạnh đề cho.",
+    "diem": {
+     "E": [
+      0,
+      0
+     ],
+     "F": [
+      10,
+      0
+     ],
+     "D": [
+      3.05,
+      3.962
+     ],
+     "G": [
+      3.846,
+      0
+     ]
+    },
+    "doan": [
+     [
+      "D",
+      "E"
+     ],
+     [
+      "E",
+      "F"
+     ],
+     [
+      "F",
+      "D"
+     ],
+     [
+      "D",
+      "G"
+     ]
+    ],
+    "goc": [
+     {
+      "dinh": "D",
+      "tu": "E",
+      "den": "G",
+      "text": ""
+     },
+     {
+      "dinh": "D",
+      "tu": "G",
+      "den": "F",
+      "text": ""
+     }
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "D",
+       "E"
+      ],
+      "text": "5 cm"
+     },
+     {
+      "giua": [
+       "D",
+       "F"
+      ],
+      "text": "8 cm"
+     },
+     {
+      "giua": [
+       "E",
+       "F"
+      ],
+      "text": "10 cm"
+     }
+    ]
+   },
+   "dong": [
+    "Vì DG là tia phân giác của góc EDF nên theo tính chất đường phân giác của tam giác, ta có: GE/GF = DE/DF = 5/8.",
+    "Suy ra GE/5 = GF/8 = (GE + GF)/(5 + 8) = EF/13 = 10/13.",
+    "Do đó GE = 5.13/10 = 6,5 (cm).",
+    "GF = EF − GE = 10 − 6,5 = 3,5 (cm).",
+    "Vậy GE = 6,5 cm; GF = 3,5 cm."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": false,
+   "loc": [
+    "L2"
+   ],
+   "sua": "Dòng 3: \"GE = 5.10/13 = 50/13 (cm)\"; dòng 4: \"GF = 10 − 50/13 = 80/13 (cm)\". Vậy GE = 50/13 cm; GF = 80/13 cm.",
+   "vi_sao": "Lỗi tính ở dòng 3: từ GE/5 = 10/13 phải ra GE = 5.10/13, bạn lấy 5.13/10. Tỉ số phân giác (dòng 1), dãy tỉ số (dòng 2) đều đúng; dòng 4 đúng theo dòng 3. Kết quả GE = 6,5 > GF = 3,5 trái với DE < DF: em có thể dùng để soát.",
+   "bieu_diem": "Phan Chu Trinh HK1 2025-2026, Bài IV.1: \"Xét tam giác DEF có DG là đường phân giác của tam giác: DE/DF = GE/GF ⇒ … GE = 50/13 cm, GF = 80/13 cm — 0,25 + 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Chọn câu mà dòng tỉ số có nêu căn cứ (tính chất đường phân giác) để không lẫn với loại 3.",
+    "Mảnh bị hổng khi em không nhận ra: tính từ tỉ lệ thức (nền lớp 7), không phải L4."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c5.py: dựng D(3,05; 3,962) có DE = 5, DF = 8; GE = 50/13 ≈ 3,846, GF = 80/13; theo dòng sai 6,5 và 3,5."
+  },
+  {
+   "id": "TB0-01",
+   "vi_tri": "TB:0",
+   "loai": 0,
+   "bai_hn": "TL2 (tìm x)",
+   "manh": "P4",
+   "dang": "P4.ntc",
+   "dang_noi_dung": null,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Việt Hưng (phường Việt Hưng) – Đề 01",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1a (Bài 1a)",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-viet-hung-ha-noi.html",
+    "nguyen_van": "Bài 1 (1,5 điểm). Tìm x, biết: a) 6x² − 10x = 0",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "B",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải đủ các dòng của hướng dẫn chấm Việt Hưng, xét đủ hai trường hợp (không chia cho x), có kết luận. Đề Việt Hưng là kiểu B nhưng tìm x bằng đặt nhân tử chung chung cho cả hai bộ sách.",
+   "de_bai": "Tìm x, biết: 6x² − 10x = 0.",
+   "hinh": null,
+   "dong": [
+    "6x² − 10x = 0",
+    "2x(3x − 5) = 0",
+    "2x = 0 hoặc 3x − 5 = 0",
+    "x = 0 hoặc x = 5/3",
+    "Vậy x ∈ {0; 5/3}."
+   ],
+   "dong_loi": null,
+   "thieu_dong": false,
+   "loc": [],
+   "sua": "Không có lỗi.",
+   "vi_sao": "Đủ điểm: đưa về tích, xét đủ hai thừa số (giữ x = 0, là chỗ lời giải loại 1 hay mất), kết luận. Không cần ghi \"trường hợp 1, 2\": \"2x = 0 hoặc 3x − 5 = 0\" là đủ.",
+   "bieu_diem": "Việt Hưng HK1 2025-2026, Bài 1a: \"2x(3x − 5) = 0 — 0,25đ; x = 0, x = 5/3 — 0,25đ\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Đủ điểm kiểu tìm x để em không mặc định \"lời giải tìm x ngắn là thiếu\"."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c5.py (sympy): 2x(3x − 5) = 6x² − 10x; nghiệm {0; 5/3}."
+  },
+  {
+   "id": "TB0-02",
+   "vi_tri": "TB:0",
+   "loai": 0,
+   "bai_hn": "TL4 (bài hình)",
+   "manh": "T5",
+   "dang": "T5.chung-minh-hcn",
+   "dang_noi_dung": null,
+   "nguon": {
+    "de": "Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4.2a, TL4.2b (Câu 4.2a, b)",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-truong-thcs-nguyen-cong-tru-ha-noi.html",
+    "nguyen_van": "2) (2,5 điểm) Cho tam giác ABC vuông tại A. Điểm M, E lần lượt là trung điểm của BC, AB. a) Chứng minh rằng: ME // AC b) Kẻ MF ⊥ AC (F ∈ AC). Chứng minh rằng: tứ giác AEMF là hình chữ nhật",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ ý a, b (bỏ ý c). Lời giải theo hướng dẫn chấm Nguyễn Công Trứ (ý a: đường trung bình rồi song song), ý b ba góc vuông, mỗi góc có lí do.",
+   "de_bai": "Cho tam giác ABC vuông tại A. Điểm M, E lần lượt là trung điểm của BC, AB. a) Chứng minh rằng: ME // AC. b) Kẻ MF ⊥ AC (F ∈ AC). Chứng minh rằng: tứ giác AEMF là hình chữ nhật.",
+   "hinh": {
+    "mo_ta": "Tam giác ABC vuông tại A (A dưới trái, B trên, C phải). M trung điểm BC, E trung điểm AB, F chân đường vuông góc từ M xuống AC. Kí hiệu góc vuông ở A và F (đề cho); không kí hiệu ở E (điều cần chứng minh).",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      0,
+      5
+     ],
+     "C": [
+      7,
+      0
+     ],
+     "M": [
+      3.5,
+      2.5
+     ],
+     "E": [
+      0,
+      2.5
+     ],
+     "F": [
+      3.5,
+      0
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ],
+     [
+      "M",
+      "E"
+     ],
+     [
+      "M",
+      "F"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "A",
+      "tu": "C",
+      "den": "B"
+     },
+     {
+      "dinh": "F",
+      "tu": "M",
+      "den": "C"
+     }
+    ]
+   },
+   "dong": [
+    "a) Tam giác ABC có M là trung điểm của BC, E là trung điểm của AB nên ME là đường trung bình của tam giác ABC.",
+    "Suy ra ME // AC.",
+    "b) Vì ME // AC (câu a) và AC ⊥ AB (tam giác ABC vuông tại A) nên ME ⊥ AB, suy ra góc AEM = 90°.",
+    "Góc EAF = 90° (vì tam giác ABC vuông tại A); góc AFM = 90° (vì MF ⊥ AC tại F).",
+    "Tứ giác AEMF có ba góc vuông nên là hình chữ nhật."
+   ],
+   "dong_loi": null,
+   "thieu_dong": false,
+   "loc": [],
+   "sua": "Không có lỗi.",
+   "vi_sao": "Đủ điểm: gọi tên đường trung bình trước khi suy ra song song; mỗi góc vuông có lí do (góc tại E được chứng minh từ câu a, không nhìn hình). Đối chiếu với TB3-01, TB3-03.",
+   "bieu_diem": "Nguyễn Công Trứ HK1 2024-2025, Câu 4.2: \"Vẽ hình hết câu a — 0,25; a) Chứng minh: ME là đường trung bình của ΔABC — 0,5; Từ đó suy ra ME // AC — 0,25\". Ý b: dòng lí do từng góc như Thanh Trì Bài 4.1a, Giang Biên Bài 5a.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Đủ điểm kiểu bài hình, để em không mặc định \"bài hình luôn thiếu lí do\"."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t8-tb/c5.py: M, E là trung điểm; ME // AC; MF ⊥ AC; ME ⊥ AB."
+  },
+  {
+   "id": "TB0-03",
+   "vi_tri": "TB:0",
+   "loai": 0,
+   "bai_hn": "TL2 (phân tích)",
+   "manh": "P3",
+   "dang": "P3.phoi-hop-ntc-hdt",
+   "dang_noi_dung": null,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3.2 (Câu III.2)",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Câu III (1 điểm) Phân tích đa thức sau thành nhân tử … 2) (x³ − 8) − x²(x − 2)",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "kieu_de": "A",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải mỗi bước một dòng như hướng dẫn chấm (\"Mỗi bước phân tích cho 0,25\"), đi đến cùng: đặt nốt thừa số 2 trong 2x + 4.",
+   "de_bai": "Phân tích đa thức sau thành nhân tử: (x³ − 8) − x²(x − 2).",
+   "hinh": null,
+   "dong": [
+    "(x³ − 8) − x²(x − 2) = (x − 2)(x² + 2x + 4) − x²(x − 2)",
+    "= (x − 2)(x² + 2x + 4 − x²)",
+    "= (x − 2)(2x + 4)",
+    "= 2(x − 2)(x + 2)."
+   ],
+   "dong_loi": null,
+   "thieu_dong": false,
+   "loc": [],
+   "sua": "Không có lỗi.",
+   "vi_sao": "Đủ điểm và triệt để: dòng 3 còn 2x + 4 = 2(x + 2) nên dòng 4 đặt tiếp. Dòng cuối là tích của hằng số và hai nhân tử bậc nhất.",
+   "bieu_diem": "Phan Chu Trinh HK1 2024-2025, Câu III.1: \"(Mỗi bước phân tích cho 0,25)\". Lương Thế Vinh HK1 2025-2026, Bài 1a: chưa đặt hết nhân tử chung \"trừ 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 5 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Đủ điểm kiểu phân tích; nếu em bấm dòng 3 là sai thì em hiểu \"triệt để\" quá tay (dòng 3 bằng đa thức, dòng 4 là bước tiếp).",
+    "Lưu ý: hướng dẫn chấm Nguyễn Công Trứ 2024-2025 Câu 1b cho đủ điểm (x − 2)(2x + 2), chưa đặt thừa số 2 — xem vấn đề mở."
+   ],
+   "phut": 1.0,
+   "kiem_tra": "Script /tmp/t8-tb/c5.py (sympy): bốn dòng đều bằng (x³ − 8) − x²(x − 2)."
+  }
+ ]
+}

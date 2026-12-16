@@ -174,6 +174,8 @@ const VARS = 'xyzabt';
  */
 export function parseAlg(src, vars = VARS) {
   let s = String(src ?? '')
+    .replace(/<sup>\s*([^<]*?)\s*<\/sup>/gi, '^($1)') // số mũ viết bằng <sup> như đề hiển thị
+    .replace(/\^\((\d+)\)/g, '^$1')
     .replace(/[−–—]/g, '-')
     .replace(/[×·]/g, '*')
     .replace(/[[{]/g, '(')

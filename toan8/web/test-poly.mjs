@@ -14,6 +14,7 @@ test('đọc nhiều cách gõ', () => {
   same('(x+1)(x−1)', 'x² – 1');
   same('[x + (y - 1)]^2', 'x^2 + 2xy - 2x + y^2 - 2y + 1');
   same('1,5x', '3x/2');
+  same('3x<sup>2</sup>y − x<sup>3</sup>', '3x^2y - x^3');
   same('(1/2)x', 'x/2');
   same('(6x^3y - 4x^2y^2) : 2x^2y', '3x - 2y'); // chia đa thức cho đơn thức
   assert.equal(parseAlg('1/2x'), null, '"1/2x" mơ hồ');
