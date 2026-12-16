@@ -7,7 +7,7 @@
 //    nộp thì khoá (ý tìm lỗi trình bày chứa đáp số các ý trước nên luôn đứng sau và chỉ mở khi các ý trước đã có kết
 //    quả, kể cả khi em bấm "Để sau" — xem de6.js);
 //  - câu Đúng/Sai chùm (vi_tri DS…, mọi ý chọn "Đúng"/"Sai"): chấm như đề gốc theo số ý đúng (0,1 / 0,2 / 0,3 / 0,5).
-// Câu bị chị đánh dấu "bỏ" trên bảng duyệt (toan6/review/data/comments.json, khoá "de:<id>", trạng thái drop) không vào web.
+// Câu bị chị đánh dấu "bỏ" trên bảng duyệt (toan6/review/data/de/comments.json, trạng thái drop) không vào web.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,13 +20,13 @@ const FILES = fs
   .sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
 
 let drop = new Set();
-const CM = path.resolve(HERE, '../../review/data/comments.json');
+const CM = path.resolve(HERE, '../../review/data/de/comments.json'); // bảng duyệt đề: /t6/de.html
 if (fs.existsSync(CM)) {
   const j = JSON.parse(fs.readFileSync(CM, 'utf8'));
   drop = new Set(
     Object.entries(j.items || {})
-      .filter(([k, v]) => v && v.status === 'drop' && k.startsWith('de:'))
-      .map(([k]) => k.slice(3)),
+      .filter(([, v]) => v && v.status === 'drop')
+      .map(([k]) => k),
   );
 }
 

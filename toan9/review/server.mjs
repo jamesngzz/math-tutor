@@ -20,9 +20,17 @@ const T6 = {
   '/t6/': path.join(REPO, 'toan6/review'),
   '/t6bank/': path.join(REPO, 'toan6/bank/chandoan'),
   '/t6res/': path.join(REPO, 'toan6/research'),
+  // đề luyện lớp 6 (16/12): trang /t6/de.html, đề ở /t6de/, bộ chấm của web lớp 6 ở /t6web/
+  '/t6de/': path.join(REPO, 'toan6/bank/de'),
+  '/t6web/': path.join(REPO, 'toan6/web'),
 };
 const store = (k) => {
-  const d = k === '6' ? path.join(REPO, 'toan6/review/data') : DATA;
+  const d =
+    k === '6'
+      ? path.join(REPO, 'toan6/review/data')
+      : k === '6de'
+        ? path.join(REPO, 'toan6/review/data/de')
+        : DATA;
   fs.mkdirSync(path.join(d, 'history'), { recursive: true });
   return { file: path.join(d, 'comments.json'), hist: path.join(d, 'history') };
 };
@@ -91,6 +99,8 @@ const server = http.createServer((req, res) => {
     );
   }
   if (p === '/') p = '/review/index.html';
+  // module lớp 6 import ngược ra toan9 (../../../toan9/web/src/…): đường dẫn tới server thành /toan9/…
+  if (p.startsWith('/toan9/')) p = p.slice('/toan9'.length);
   const f = path.resolve(ROOT, '.' + p);
   if (!f.startsWith(ROOT + path.sep) || f.startsWith(DATA)) return send(res, 403, 'forbidden');
   fs.readFile(f, (err, buf) => {
@@ -101,5 +111,6 @@ const server = http.createServer((req, res) => {
 server.listen(PORT, '127.0.0.1', () => {
   console.log(`Bảng duyệt Toán 9: http://127.0.0.1:${PORT}`);
   console.log(`Bảng duyệt Toán 6: http://127.0.0.1:${PORT}/t6/`);
+  console.log(`Bảng duyệt đề luyện Toán 6: http://127.0.0.1:${PORT}/t6/de.html`);
   console.log(`Chỉnh sửa và comment lưu vào: ${FILE} (lớp 6: toan6/review/data/comments.json)`);
 });
