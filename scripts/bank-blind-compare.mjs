@@ -75,7 +75,8 @@ const normBlind = (y, ans) => {
       // phương án dạng mảng: mã là chính chữ phương án
       return hit ? (Array.isArray(pa) ? hit[1] : hit[0]) : tok.trim();
     };
-    return s.split(/;|\|/).map(toKey).join(';');
+    // trả mảng (không nối bằng ';'): chữ phương án có thể chứa sẵn dấu ';' ("7; 8; 6,5")
+    return s.split(/;|\|/).map(toKey);
   }
   if (y.kieu === 'two') return s.replace(/[^|;]*?:\s*/g, '').replace(/\|/g, ';');
   return s;
