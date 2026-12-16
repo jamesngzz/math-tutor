@@ -31,6 +31,7 @@ export default tseslint.config(
       'toan6/review/**/*.js',
       'toan6/web/src/**/*.js',
       'toan8/web/src/**/*.js',
+      'toan8/review/**/*.js',
       'scripts/review-static/*.js',
     ],
     languageOptions: {

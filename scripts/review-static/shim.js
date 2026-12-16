@@ -31,7 +31,7 @@
   const J = (o) => new Response(JSON.stringify(o), { headers: { 'content-type': 'application/json' } });
   window.fetch = async (u, o = {}) => {
     const s = String(u);
-    const m = s.match(/^\/(t6de|t6bank|t6res)\/([\w.-]+)$/);
+    const m = s.match(/^\/(t6de|t6bank|t6res|t8bank|t8res)\/([\w.-]+)$/);
     if (m) return of('data/' + m[1] + '/' + m[2], { cache: 'no-store' });
     if (s.startsWith('/api/comments')) {
       const k = new URL(s, location.href).searchParams.get('k') || '9';

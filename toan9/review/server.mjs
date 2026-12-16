@@ -23,6 +23,11 @@ const T6 = {
   // đề luyện lớp 6 (16/12): trang /t6/de.html, đề ở /t6de/, bộ chấm của web lớp 6 ở /t6web/
   '/t6de/': path.join(REPO, 'toan6/bank/de'),
   '/t6web/': path.join(REPO, 'toan6/web'),
+  // lớp 8 (16/12): trang /t8/, câu ở /t8bank/, tài liệu /t8res/, bộ chấm /t8web/
+  '/t8/': path.join(REPO, 'toan8/review'),
+  '/t8bank/': path.join(REPO, 'toan8/bank/chandoan'),
+  '/t8res/': path.join(REPO, 'toan8/research'),
+  '/t8web/': path.join(REPO, 'toan8/web'),
 };
 const store = (k) => {
   const d =
@@ -30,7 +35,9 @@ const store = (k) => {
       ? path.join(REPO, 'toan6/review/data')
       : k === '6de'
         ? path.join(REPO, 'toan6/review/data/de')
-        : DATA;
+        : k === '8'
+          ? path.join(REPO, 'toan8/review/data')
+          : DATA;
   fs.mkdirSync(path.join(d, 'history'), { recursive: true });
   return { file: path.join(d, 'comments.json'), hist: path.join(d, 'history') };
 };
@@ -86,6 +93,7 @@ const server = http.createServer((req, res) => {
   // tệp tĩnh trong toan9/ (trang duyệt ở /review/)
   let p = decodeURIComponent(url.pathname);
   if (p === '/t6' || p === '/t6/') p = '/t6/index.html';
+  if (p === '/t8' || p === '/t8/') p = '/t8/index.html';
   const pre = Object.keys(T6).find((k) => p.startsWith(k));
   if (pre) {
     const base = T6[pre];
@@ -112,5 +120,6 @@ server.listen(PORT, '127.0.0.1', () => {
   console.log(`Bảng duyệt Toán 9: http://127.0.0.1:${PORT}`);
   console.log(`Bảng duyệt Toán 6: http://127.0.0.1:${PORT}/t6/`);
   console.log(`Bảng duyệt đề luyện Toán 6: http://127.0.0.1:${PORT}/t6/de.html`);
+  console.log(`Bảng duyệt chẩn đoán Toán 8: http://127.0.0.1:${PORT}/t8/`);
   console.log(`Chỉnh sửa và comment lưu vào: ${FILE} (lớp 6: toan6/review/data/comments.json)`);
 });
