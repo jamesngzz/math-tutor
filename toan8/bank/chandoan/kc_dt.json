@@ -106,7 +106,7 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ 4 đơn thức của đề gốc, thêm −x<sup>2</sup>y (hệ số −1 ẩn, vẫn thu gọn) và 2x<sup>2</sup>y·y; đổi chọn một thành chọn tất cả, không báo trước số đáp án đúng (A10).",
+   "da_doi": "Giữ 4 đơn thức của đề gốc, thêm −x<sup>2</sup>y (hệ số −1 ẩn, vẫn thu gọn) và 2x<sup>2</sup>y·y; đổi chọn một thành chọn tất cả, không báo trước số đáp án đúng (A10). Vòng 3b: đổi 5x·3y thành −5x·3y và 2x<sup>2</sup>y·y thành −2x<sup>2</sup>y·y để dấu trừ không lộ đáp án (4/6 phương án mang dấu trừ, 2 đúng 2 sai).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, 1 đáp án: đơn thức nào là đơn thức thu gọn.",
    "tren_may": "Chọn nhiều (6 phương án, 2 đúng). Đo đúng khái niệm \"thu gọn\" (mỗi biến một lần, một hệ số) mà D1-01 dùng; sai câu tính mà đúng câu này thì lỗ hổng là quy tắc lũy thừa, không phải khái niệm.",
    "de_bai": "Trong các đơn thức sau, những đơn thức nào là đơn thức thu gọn?",
@@ -118,11 +118,11 @@
      "kieu": "multi",
      "phuong_an": [
       "x<sup>3</sup>y<sup>3</sup>x",
-      "5x·3y",
+      "−5x·3y",
       "−5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup>",
       "(1/5)x<sup>2</sup>y<sup>2</sup>xz<sup>3</sup>",
       "−x<sup>2</sup>y",
-      "2x<sup>2</sup>y·y"
+      "−2x<sup>2</sup>y·y"
      ],
      "dap_an": [
       "−5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup>",
@@ -131,7 +131,7 @@
      "chap_nhan": [],
      "loi_giai": [
       "Đơn thức thu gọn: chỉ có một hệ số (số), mỗi biến chỉ xuất hiện một lần với số mũ nguyên dương.",
-      "x<sup>3</sup>y<sup>3</sup>x, (1/5)x<sup>2</sup>y<sup>2</sup>xz<sup>3</sup>: biến x xuất hiện hai lần. 5x·3y: có hai hệ số 5 và 3. 2x<sup>2</sup>y·y: y xuất hiện hai lần.",
+      "x<sup>3</sup>y<sup>3</sup>x, (1/5)x<sup>2</sup>y<sup>2</sup>xz<sup>3</sup>: biến x xuất hiện hai lần. −5x·3y: có hai hệ số −5 và 3. −2x<sup>2</sup>y·y: y xuất hiện hai lần.",
       "−x<sup>2</sup>y có hệ số −1 (không viết số 1) nên vẫn là đơn thức thu gọn."
      ],
      "dap_an_sai": [
@@ -141,9 +141,9 @@
        "lo_hong": "Không để ý biến x xuất hiện hai lần."
       },
       {
-       "dap_an": "chọn 5x·3y",
+       "dap_an": "chọn −5x·3y",
        "ma": "HAI_HE_SO",
-       "lo_hong": "Không để ý có hai hệ số 5 và 3 chưa nhân."
+       "lo_hong": "Không để ý có hai hệ số −5 và 3 chưa nhân."
       },
       {
        "dap_an": "chọn (1/5)x<sup>2</sup>y<sup>2</sup>xz<sup>3</sup>",
@@ -151,7 +151,7 @@
        "lo_hong": "Không để ý biến x xuất hiện hai lần (ở giữa đơn thức)."
       },
       {
-       "dap_an": "chọn 2x<sup>2</sup>y·y",
+       "dap_an": "chọn −2x<sup>2</sup>y·y",
        "ma": "BIEN_LAP",
        "lo_hong": "Không để ý y xuất hiện hai lần."
       },
@@ -166,12 +166,12 @@
     }
    ],
    "kieu_hong": [
-    "H2 (đoán theo hình thức): hai phương án đúng là hai phương án không có dấu · và không lặp chữ: đó chính là kiến thức cần đo, không phải mẹo hình thức. Chọn bừa 2/6: 1/15.",
+    "H2 (đoán theo hình thức): vòng 3b đã bỏ mẹo \"hai phương án duy nhất có dấu trừ\" (nay 4 phương án âm: 2 đúng, 2 sai). Hai phương án đúng vẫn là hai phương án không có dấu · và không lặp chữ: đó chính là kiến thức cần đo. Chọn bừa 2/6: 1/15.",
     "Đề gốc là đề kiểu B (Thạch Thất, Cánh diều) nhưng D1 chung mọi bộ sách."
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (nhận biết đơn thức thu gọn), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "3b (16/12 giải mù): đổi hai phương án sai thành −5x·3y và −2x<sup>2</sup>y·y để dấu trừ không còn lộ hai phương án đúng. | 3 (16/12 dò gốc): gắn mức 1 (nhận biết đơn thức thu gọn), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): chấm thử bằng bộ chấm lớp 6 (/tmp/t8-dt/multi.mjs: toY6, gradeY6, wrongInputs): đáp án ok, mỗi đáp án sai ra đúng mã. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -1431,7 +1431,7 @@
   },
   {
    "id": "H1-04",
-   "sua_vong": "2 (16/12 giải mù): thêm ý b hệ số của y<sup>2</sup> để bắt lỗi hay gặp \"quên bình phương hệ số 2 của 2y\" (mã KHONG_BP_HE_SO_Y). · 3 (16/12 dò gốc): gắn mức 2 (ba hệ số, hai ý): để câu hỏi lại/tự luyện.",
+   "sua_vong": "3b (16/12 giải mù): nhãn ý thống nhất \"a\", \"b\" (ý đầu trước đây để rỗng). | 2 (16/12 giải mù): thêm ý b hệ số của y<sup>2</sup> để bắt lỗi hay gặp \"quên bình phương hệ số 2 của 2y\" (mã KHONG_BP_HE_SO_Y). · 3 (16/12 dò gốc): gắn mức 2 (ba hệ số, hai ý): để câu hỏi lại/tự luyện.",
    "vi_tri": "KC:H1",
    "dang": "H1.khai-trien",
    "nguon": {
@@ -1450,7 +1450,7 @@
    "hinh": null,
    "y": [
     {
-     "nhan": "",
+     "nhan": "a",
      "hoi": "Gõ hệ số của x<sup>2</sup> và hệ số của xy.",
      "kieu": "two",
      "nhan_o": [

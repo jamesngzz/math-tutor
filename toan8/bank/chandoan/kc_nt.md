@@ -111,7 +111,7 @@ Theo `toan8/review/QUYET-DINH.md` (mục cuối) và `do_thi.json`: mỗi mảnh
 | Vị trí | Mức 1 (theo thứ tự hỏi) | Mức 2 |
 |---|---|---|
 | KC:P1 (`can` D4) | P1-03 12x<sup>2</sup> + 6x · P1-01 10x + 5x<sup>2</sup>y | P1-02, P1-04 |
-| KC:P2 (`can` H1, H2) | **P2-05 x<sup>2</sup> − 9 (mới, Thạch Thất 24)** · P2-03 x<sup>2</sup> − 6x + 9 · P2-01 9x<sup>2</sup> − 4 | P2-02; P2-04 (cần H4, ngoài `can`) |
+| KC:P2 (`can` H1, H2) | P2-03 x<sup>2</sup> − 6x + 9 · P2-01 9x<sup>2</sup> − 4 | P2-05 x<sup>2</sup> − 9 (mới, Thạch Thất 24; mức 2 từ vòng 3b vì trùng H2-01); P2-02; P2-04 (cần H4, ngoài `can`) |
 | KC:P3 (`can` P1, P2) | **P3-05 x<sup>2</sup> − 5x + xy − 5y (mới, Nguyễn Trường Tộ 25)** · **P3-06 x<sup>2</sup> − xy + 9x − 9y (mới, Giảng Võ 2 24 TN4, đổi sang gõ)** | P3-02, P3-01, P3-03, P3-04 |
 | KC:P3-2 | **P32-05 x<sup>2</sup> + 2xy + y<sup>2</sup> − 9 (mới, Thạch Thất 24)** · P32-01 x<sup>2</sup> + 4x + 4 − y<sup>2</sup> | P32-04, P32-03, P32-02 |
 | KC:P4 (`can` P1) | **P4-05 chọn tập nghiệm của (x − 4)(x + 7) = 0 (mới, rút gọn câu Thực Nghiệm, `phat-trien`)** · **P4-07 chọn tập nghiệm của 5x(x + 3) − (x + 3)<sup>2</sup> = 0 (mới, Lương Thế Vinh 25 Bài 2b)** | P4-06 x<sup>2</sup> − x = 0 (mới, Nguyễn Công Trứ 24 TN4; mức 2 vì đoán được theo hình thức); P4-01…04 (hai ý; P4-04 còn cần P2) |
@@ -127,3 +127,18 @@ Theo `toan8/review/QUYET-DINH.md` (mục cuối) và `do_thi.json`: mỗi mảnh
 - **Mức 1 của P4 (P4-05, P4-07) chỉ đo "ra đúng kết quả" với em dùng máy tính cầm tay**: máy giải được (SOLVE hoặc CALC thử từng phương án). Phần "đưa về tích" của P4 đo ở câu trình bày **TB:1** và bài **TL2** (BAI:TL2). Không em dùng máy thì từng phương án sai chỉ ra một lỗ hổng: quên một nghiệm (chia hai vế cho thừa số), sai dấu nghiệm, bỏ ngoặc sai dấu.
 - P4-07: phương án theo lưới 2×2 dấu của hai nghiệm, cộng một phương án một nghiệm; đoán theo hình thức không trúng. P4-06 (4 phương án gốc, phương án đúng là "giống nhất") chuyển xuống mức 2.
 - P2-04 (hiệu hai lập phương) để mức 2, vì `can` của P2 chỉ có H1, H2.
+
+## 7. Vòng 3b (16/12, giải mù vòng 3: 162/162 ý khớp đáp án)
+
+| Câu | Đã sửa |
+|---|---|
+| P2-05 | Chuyển sang mức 2, vì x<sup>2</sup> − 9 trùng H2-01: em đi cả hai nhánh sẽ gặp hai lần. Mức 1 của P2 còn P2-03, P2-01. |
+| P32-02 | Bỏ ý chọn bước trung gian "viết thành (…)<sup>2</sup> − (…)<sup>2</sup>". Đặt trước thì lộ cách nhóm cho ý gõ, đặt sau thì thừa. Còn một ý gõ dạng tích, `phut` 1. (Bảng đầu file và mục 2 còn ghi hai ý của vòng 2: nay chỉ còn ý gõ.) |
+| P4-05 | 4 phương án cùng hai phần tử, theo lưới dấu 2×2: {4; −7} đúng, {−4; 7}, {4; 7}, {−4; −7}. Bỏ {4} và {−7} vì là tập con của đáp án. Lỗi quên một nghiệm đo ở P4-07, TB:1. |
+| P4-06 (mức 2) | Phương án: x = 0; x = 1 (đúng), x = 0; x = −1 (sai dấu), x = −1; x = 1 (làm như x<sup>2</sup> = 1), x = −1 (chia hai vế cho x rồi chuyển vế sai dấu). Đáp án không còn là hợp của hai phương án đơn; đoán theo hình thức không trúng. |
+| P4-04 ý a | Lời hỏi: "Phân tích đa thức ở vế trái thành nhân tử (phân tích đến khi không phân tích tiếp được nữa)." Cùng quy ước TL2. |
+
+**Kiểm tra:**
+- `gradeAlg`: 27 câu, 0 lỗi.
+- Đoán theo hình thức: không trúng ở mọi câu mức 1.
+- `node --test toan8/web/test-adapt.mjs`: 6/6 qua.

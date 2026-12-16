@@ -107,7 +107,7 @@ Nguồn: [Đề cuối HK1 Toán 8, THCS Tân Triều](https://thcs.toanmath.com
 | ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
 | a | Phân tích đa thức ở ý a) thành nhân tử. | alg | P3+P2 · P3.nhom-hdt | `(x - 3 - 2y)(x - 3 + 2y)` (nhan-tu, gốc `x^2 - 6x + 9 - 4y^2`) | `(x - 3)^2 - 4y^2` CHUA_PHAN_TICH; `(x - 3 - 4y)(x - 3 + 4y)` CAN_SAI; `(x + 3 - 2y)(x + 3 + 2y)` BP_SAI_DAU |
-| b1 | Viết vế trái của phương trình ở ý b) thành tích. | alg | P4+P2 · P4.hdt | `(x + 2)(3x - 2)` (nhan-tu, gốc `4x^2 - (x - 2)^2`) | `(x - 2)(3x - 2)` BO_NGOAC_KHONG_DOI_DAU; `(3x + 2)(5x - 2)` CAN_SAI; `3x^2 + 4x - 4` CHUA_PHAN_TICH |
+| b1 | Viết vế trái của phương trình ở ý b) thành tích (phân tích đến khi không phân tích tiếp được nữa). | alg | P4+P2 · P4.hdt | `(x + 2)(3x - 2)` (nhan-tu, gốc `4x^2 - (x - 2)^2`) | `(x - 2)(3x - 2)` BO_NGOAC_KHONG_DOI_DAU; `(3x + 2)(5x - 2)` CAN_SAI; `3x^2 + 4x - 4` CHUA_PHAN_TICH |
 | b2 | Tìm x ở ý b). Gõ tất cả các giá trị của x, cách nhau bởi dấu ; | ans | P4+P2 · P4.hdt | −2; 2/3 | `−2` THIEU_NGHIEM; `2; 2/3` HQ_BO_NGOAC; `−2; 3/2` NGHICH_DAO |
 
 Đổi gì: Giữ nguyên ba câu của Câu 2 Tân Triều 2025-2026 (bỏ câu tìm x thu gọn 2.2a). Ý b thêm bước chọn cách nhóm (K3) trước khi gõ kết quả; ý c tách: gõ vế trái dạng tích, rồi gõ tập nghiệm. Vòng 3 (dò gốc): còn hai câu của đề, ý a phân tích (nhóm + hằng đẳng thức), ý b tìm x (vế trái dạng tích + tập nghiệm); bỏ câu đặt nhân tử chung và bước chọn cách nhóm (P1, P3 đã đo ở Phần 1).
@@ -127,7 +127,7 @@ Nguồn: [Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ](https://thcs.t
 | ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
 | a | Phân tích đa thức ở ý a) thành nhân tử. | alg | P3+P2 · P3.nhom-hdt | `(3x - y - 2z)(3x - y + 2z)` (nhan-tu, gốc `9x^2 + y^2 - 6xy - 4z^2`) | `(3x - y)^2 - 4z^2` CHUA_PHAN_TICH; `(3x - y - 4z)(3x - y + 4z)` CAN_SAI; `(9x - y - 2z)(9x - y + 2z)` CAN_SAI_9X2 |
-| b1 | Viết vế trái của phương trình ở ý b) thành tích. | alg | P4+P2+P1 · P4.hdt | `(x - 5)(x + 11)` (nhan-tu, gốc `6(x - 5) + x^2 - 25`) | `(x - 5)(x + 1)` NHAM_HIEU_HAI_BP; `(x - 5)(x + 5)(x + 6)` NHAN_TU_THUA; `x^2 + 6x - 55` CHUA_PHAN_TICH |
+| b1 | Viết vế trái của phương trình ở ý b) thành tích (phân tích đến khi không phân tích tiếp được nữa). | alg | P4+P2+P1 · P4.hdt | `(x - 5)(x + 11)` (nhan-tu, gốc `6(x - 5) + x^2 - 25`) | `(x - 5)(x + 1)` NHAM_HIEU_HAI_BP; `(x - 5)(x + 5)(x + 6)` NHAN_TU_THUA; `x^2 + 6x - 55` CHUA_PHAN_TICH |
 | b2 | Tìm x ở ý b). Gõ tất cả các giá trị của x, cách nhau bởi dấu ; | ans | P4+P2+P1 · P4.hdt | 5; −11 | `5` THIEU_NGHIEM; `5; −1` HQ_NHAM_HIEU_HAI_BP; `−5; 11` DOI_DAU_NGHIEM |
 
 Đổi gì: Giữ nguyên ba câu của Nguyễn Trường Tộ 2025-2026: Bài 1a, 1c (phân tích, có ba biến x, y, z) và Bài 2b (tìm x). Tách như TL2-01. Vòng 3 (dò gốc): còn hai câu của đề, ý a phân tích (nhóm + hằng đẳng thức), ý b tìm x (vế trái dạng tích + tập nghiệm); bỏ câu đặt nhân tử chung và bước chọn cách nhóm (P1, P3 đã đo ở Phần 1).
@@ -147,7 +147,7 @@ Nguồn: [Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh](https://thcs
 | ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
 | a | Phân tích đa thức ở ý a) thành nhân tử. | alg | P3+P2 · P3.nhom-hdt | `(x - 2 - y)(x - 2 + y)` (nhan-tu, gốc `x^2 - 4x + 4 - y^2`) | `(x - 2)^2 - y^2` CHUA_PHAN_TICH; `(x + 2 - y)(x + 2 + y)` BP_SAI_DAU; `(x - 2 - y)(x + 2 + y)` NHOM_SAI_DAU_NGOAC |
-| b1 | Viết vế trái của phương trình ở ý b) thành tích. | alg | P4+P1+P2 · P4.hdt | `2x(x - 3)(x + 3)` (nhan-tu, gốc `2x^3 - 18x`) | `2x(x^2 - 9)` CHUA_TRIET_DE; `x(2x^2 - 18)` CHUA_TRIET_DE; `2x(x - 9)(x + 9)` CAN_SAI; `2x(x - 3)^2` HIEU_BP_THANH_BP |
+| b1 | Viết vế trái của phương trình ở ý b) thành tích (phân tích đến khi không phân tích tiếp được nữa). | alg | P4+P1+P2 · P4.hdt | `2x(x - 3)(x + 3)` (nhan-tu, gốc `2x^3 - 18x`) | `2x(x^2 - 9)` CHUA_TRIET_DE; `x(2x^2 - 18)` CHUA_TRIET_DE; `2x(x - 9)(x + 9)` CAN_SAI; `2x(x - 3)^2` HIEU_BP_THANH_BP |
 | b2 | Tìm x ở ý b). Gõ tất cả các giá trị của x, cách nhau bởi dấu ; | ans | P4+P1+P2 · P4.hdt | 0; 3; −3 | `3; −3` CHIA_HAI_VE_CHO_X; `0; 3` THIEU_NGHIEM_AM; `0; 9` CAN_SAI |
 
 Đổi gì: Cùng đề Lương Thế Vinh 2025-2026: Bài 1a, 1b giữ nguyên; ý c lấy Câu 3 trắc nghiệm '2x³ − 18x = 0' (đề gốc chọn tập nghiệm A/B/C/D, máy giải được) đổi thành gõ vế trái dạng tích + gõ tập nghiệm. Bốn phương án gốc A {0; 3}, B {0; 9}, D {3; −3} giữ làm đáp án sai. Vòng 3 (dò gốc): còn hai câu của đề, ý a phân tích (nhóm + hằng đẳng thức), ý b tìm x (vế trái dạng tích + tập nghiệm); bỏ câu đặt nhân tử chung và bước chọn cách nhóm (P1, P3 đã đo ở Phần 1).
@@ -162,9 +162,9 @@ Kiểm tra: Python: 2x³ − 18x có nghiệm {0; 3; −3}; ba phương án sai 
 
 Nguồn: [Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh](https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html) TL3a, TL3c; [Đề cuối HK1 Toán 8, THCS Tân Triều](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html) TL4.1
 
-Đề trên máy: 1) Chương trình "Tết sẻ chia" là hoạt động thường niên của một trường nhằm mang cái Tết ấm áp đến với trẻ em vùng cao. Biểu đồ cột kép dưới đây thống kê số lượng Bánh chưng (do học sinh tự gói) và Áo ấm (quyên góp) mà nhà trường đã gửi tặng trong 3 năm gần đây. 2) Để đo khoảng cách giữa hai vị trí A và B của một khúc sông, người ta dựng ba điểm C, D, E thẳng hàng và ba điểm C, B, A thẳng hàng; BD // AE (như hình vẽ). Biết CB = 38 m, CD = 32 m, DE = 78 m.
+Đề trên máy: a) Chương trình "Tết sẻ chia" là hoạt động thường niên của một trường nhằm mang cái Tết ấm áp đến với trẻ em vùng cao. Biểu đồ cột kép dưới đây thống kê số lượng Bánh chưng (do học sinh tự gói) và Áo ấm (quyên góp) mà nhà trường đã gửi tặng trong 3 năm gần đây. b) Để đo khoảng cách giữa hai vị trí A và B của một khúc sông, người ta dựng ba điểm C, D, E thẳng hàng và ba điểm C, B, A thẳng hàng; BD // AE (như hình vẽ). Biết CB = 38 m, CD = 32 m, DE = 78 m.
 
-Hình: C ở góc dưới; C, B, A thẳng hàng (đường dọc), sông nằm giữa B và A (chữ 'sông' bên trái đoạn BA); C, D, E thẳng hàng (đường xiên 25°); BD // AE. Toạ độ đúng tỉ lệ số liệu (CA = 130,625, CE = 110, chia 10). Chỉ ghi CB, CD, DE.
+Hình: C ở góc dưới; C, B, A thẳng hàng (đường dọc), sông nằm giữa B và A (chữ 'sông' bên trái đoạn BA); C, D, E thẳng hàng (đường xiên 25°); BD // AE. Toạ độ đúng tỉ lệ số liệu đề cho. Chỉ ghi CB, CD, DE.
 
 Biểu đồ: Số lượng Bánh chưng và Áo ấm gửi tặng; Bánh chưng: 800, 1000, 1200; Áo ấm: 500, 700, 900
 
@@ -185,9 +185,9 @@ Kiểm tra: Python: 900/2100 = 0,4286 → 42,9; 900/1200 = 75; 1200/2100 = 57,1;
 
 Nguồn: [Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)](https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html) TL4A.1a, TL4A.1b, TL4A.2
 
-Đề trên máy: 1) Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau. Biết số học sinh của lớp 8A là 45 học sinh. 2) Để đo khoảng cách giữa hai vị trí A và B bên bờ hồ, Bác Hòa chọn ba vị trí C, D, E nằm trên bờ sao cho ba điểm C, B, A thẳng hàng, ba điểm C, D, E thẳng hàng và BD // AE (như hình vẽ). Sau đó bác Hòa đo được CD = 20 m, DE = 45 m và CB = 30 m.
+Đề trên máy: a) Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau. Biết số học sinh của lớp 8A là 45 học sinh. b) Để đo khoảng cách giữa hai vị trí A và B bên bờ hồ, Bác Hòa chọn ba vị trí C, D, E nằm trên bờ sao cho ba điểm C, B, A thẳng hàng, ba điểm C, D, E thẳng hàng và BD // AE (như hình vẽ). Sau đó bác Hòa đo được CD = 20 m, DE = 45 m và CB = 30 m.
 
-Hình: C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; hồ nằm giữa B và A (chữ 'hồ' bên trái đoạn BA, khớp đề 'bờ hồ'). Toạ độ đúng tỉ lệ (CA = 97,5, CE = 65, chia 10). Chỉ ghi CB, CD, DE.
+Hình: C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; hồ nằm giữa B và A (chữ 'hồ' bên trái đoạn BA, khớp đề 'bờ hồ'). Toạ độ đúng tỉ lệ số liệu đề cho. Chỉ ghi CB, CD, DE.
 
 Bảng: Lớp | 8A | 8B | 8C | 8D — CLB nghệ thuật | 16 | 4 | 8 | 8 ; CLB thể thao | 8 | 12 | 10 | 5
 
@@ -208,7 +208,7 @@ Kiểm tra: Python: 16/45 = 0,3556 → 35,6; 8/45 = 0,1778 → 17,8; 16/24 = 66,
 
 Nguồn: [Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)](https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html) TL3a, TL3c; [Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)](https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html) TL3.1
 
-Đề trên máy: 1) Để chuẩn bị cho Hội khỏe Phù Đổng, lớp trưởng khảo sát các môn thể thao yêu thích của các bạn trong lớp (mỗi bạn chọn một môn) và thu được kết quả trong bảng sau. 2) Để đo chiều cao AB của một tòa nhà, người ta lấy các điểm C, D, E như hình bên. Biết: DE // BC; AE = 1,5 m; EC = 21 m; AD = 3,2 m.
+Đề trên máy: a) Để chuẩn bị cho Hội khỏe Phù Đổng, lớp trưởng khảo sát các môn thể thao yêu thích của các bạn trong lớp (mỗi bạn chọn một môn) và thu được kết quả trong bảng sau. b) Để đo chiều cao AB của một tòa nhà, người ta lấy các điểm C, D, E như hình bên. Biết: DE // BC; AE = 1,5 m; EC = 21 m; AD = 3,2 m.
 
 Hình: Tòa nhà AB dựng đứng (A chân, B đỉnh), C trên mặt đất; D trên AB, E trên AC, DE // BC. Vẽ KHÔNG đúng tỉ lệ số liệu (AD : AB thật là 1 : 15, vẽ 1 : 3 để tên D, E không đè lên A). Ghi AD, AE, EC.
 
@@ -237,12 +237,12 @@ Hình: BC nằm ngang, A phía trên (AB < AC), H chân đường cao; M trên A
 
 | ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
-| a | Chọn dấu hiệu dùng để chứng minh tứ giác AMHN là hình chữ nhật. | choice | T5+T4 · T5.chung-minh-hcn | Tứ giác có ba góc vuông (cũng nhận: Hình bình hành có một góc vuông) | `Tứ giác có hai đường chéo bằng nhau` CHEO_BANG_LA_HCN; `Hình bình hành có hai đường chéo bằng nhau` DUNG_KET_LUAN |
+| a | Chọn dấu hiệu dùng để chứng minh tứ giác AMHN là hình chữ nhật. | choice | T5+T4 · T5.chung-minh-hcn | Tứ giác có ba góc vuông (cũng nhận: Hình bình hành có một góc vuông) | `Tứ giác có hai đường chéo bằng nhau` CHEO_BANG_LA_HCN; `Tứ giác có góc vuông` MOT_GOC_VUONG; `Hình bình hành có hai đường chéo bằng nhau` DUNG_KET_LUAN |
 | b | Sắp xếp các dòng để được lời giải ý a) (dòng nào dùng điều gì thì điều đó phải có ở dòng phía trên). | order | T5+T8 · T5.chung-minh-hcn | q1 → q2 → q3 → q4 → q5 | `q1 · q2 · q5 · q3 · q4` DUNG_KET_LUAN_TRUOC; `q1 · q2 · q4 · q3 · q5` THIEU_GOC_TRUOC_KET_LUAN |
-| c | Chọn dấu hiệu dùng để chứng minh tứ giác AHKC là hình bình hành. | choice | T4+T8 · T4.chung-minh-hbh | Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường | `Tứ giác có các cạnh đối song song` DUNG_KET_LUAN; `Tứ giác có một cặp cạnh đối song song, cặp kia bằng nhau` BAY_HINH_THANG_CAN; `Tứ giác có một cặp cạnh đối song song và bằng nhau` CHUA_CO_DU_KIEN |
+| c | Chọn dấu hiệu dùng để chứng minh tứ giác AHKC là hình bình hành. | choice | T4+T8 · T4.chung-minh-hbh | Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường | `Tứ giác có các cạnh đối song song` DUNG_KET_LUAN; `Tứ giác có một cặp cạnh đối song song, cặp cạnh đối kia bằng nhau` BAY_HINH_THANG_CAN; `Tứ giác có một cặp cạnh đối song song và bằng nhau` CHUA_CO_DU_KIEN |
 
 Ý b chấm theo phụ thuộc: nhận mọi thứ tự hợp lệ (6 thứ tự).
-Dòng ý b: q1) ∠AMH = 90° (HM ⊥ AB) · q2) ∠ANH = 90° (HN ⊥ AC) · q3) ∠MAN = 90° (ΔABC vuông tại A) · q4) Tứ giác AMHN là hình chữ nhật (tứ giác có ba góc vuông) [sau q1, q2, q3] · q5) AH = MN (hai đường chéo của hình chữ nhật) [sau q4]
+Dòng ý b: q1) ∠AMH = 90° (HM ⊥ AB) · q4) Tứ giác AMHN là hình chữ nhật [sau q1, q2, q3] · q3) ∠MAN = 90° (ΔABC vuông tại A) · q5) AH = MN (hai đường chéo của hình chữ nhật) [sau q4] · q2) ∠ANH = 90° (HN ⊥ AC)
 
 Đổi gì: Lý Sơn 2025-2026 Bài 4 (đúng khuôn ΔABC vuông tại A, đường cao AH, HM ⊥ AB, HN ⊥ AC). Ý a giữ nguyên. Ý b gốc 'Chứng minh AC // HK': viết rõ bước trung gian 'tứ giác AHKC là hình bình hành' (cách giải của hướng dẫn) rồi suy ra AC // HK. Bỏ ý c (T8, ý khó). Chuỗi ý: Hộp đồ nghề → dấu hiệu → góc lấy từ đề (bẫy nhìn hình) → Hộp đồ nghề → dấu hiệu → tên hai đường chéo (chọn) → 'Lấy từ đâu' → sắp xếp dòng. Vòng 3: ý a thêm 'từ đó suy ra AH = MN' (như Giảng Võ 2, Cụm 14 cùng khuôn) để bước sắp xếp dòng đo được 'tính chất chỉ dùng sau dấu hiệu'. Vòng 3 (dò gốc): ba ý: chọn dấu hiệu hình chữ nhật, sắp xếp chứng minh hình chữ nhật, chọn dấu hiệu hình bình hành ở ý b. Bỏ Hộp đồ nghề, góc lấy từ đề, tên đường chéo/cặp cạnh, 'Lấy từ đâu', sắp xếp chứng minh ý b.
 
@@ -250,7 +250,7 @@ Trên giấy: Đề 3 điểm cho cả bài; trường không công bố hướn
 
 Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua đủ các mảnh cấu thành (do_thi.json → bai[].can); đo việc GHÉP các kỹ năng, không còn tách bước để tìm mảnh hổng (việc đó Phần 1 làm). · Đề Lý Sơn ghi 'không rõ' bộ sách (có phân thức, hình chóp); phần hình đúng khuôn KNTT. Nếu chị muốn chỉ dùng đề KNTT thì thay bằng Ngọc Lâm Bài 4 (cùng khuôn, cũng không rõ bộ sách) hoặc bỏ. · H2 (đoán): ý a đáp án là phương án ngắn nhất, ý c là phương án dài nhất của danh sách cố định (giống mọi bài, không sửa được từng bài); các bài khác có dấu hiệu hbh khác nên đoán 'dài nhất' trượt ở TL4-02, TL4-03. · ý a chấp nhận hai phương án (ba góc vuông; hình bình hành có một góc vuông): cả hai dẫn tới lời giải đúng.
 
-Kiểm tra: Kiểm hình thức (/tmp/t8-bai/validate.py; đáp án/chấp nhận/đáp án sai nằm trong phương án, không trùng; thử đoán dài nhất/ngắn nhất/chọn hết): a: 4 phương án (danh sách cố định, giống mọi bài), đoán ngắn nhất trúng; b: thứ tự đáp án thoả phụ thuộc, các thứ tự sai đều vi phạm; c: 6 phương án (danh sách cố định, giống mọi bài), đoán dài nhất trúng. Toạ độ kiểm bằng /tmp/t8-bai/geo.py: góc A (D) vuông, AB < AC (DE > DF), M, N là chân đường vuông góc; tứ giác ở ý b có đúng cặp cạnh song song/bằng nhau theo dấu hiệu; khoảng cách nhỏ nhất giữa hai điểm có tên ≥ 1,08 đơn vị (hình rộng 5–6 đơn vị).
+Kiểm tra: Kiểm hình thức (/tmp/t8-bai/validate.py; đáp án/chấp nhận/đáp án sai nằm trong phương án, không trùng; thử đoán dài nhất/ngắn nhất/chọn hết): a: 5 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt; b: thứ tự đáp án thoả phụ thuộc, các thứ tự sai đều vi phạm; c: 6 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt. Toạ độ kiểm bằng /tmp/t8-bai/geo.py: góc A (D) vuông, AB < AC (DE > DF), M, N là chân đường vuông góc; tứ giác ở ý b có đúng cặp cạnh song song/bằng nhau theo dấu hiệu; khoảng cách nhỏ nhất giữa hai điểm có tên ≥ 1,08 đơn vị (hình rộng 5–6 đơn vị).
 
 ### TL4-02 · Hình học · T5.chung-minh-hcn, T4.chung-minh-hbh (phat-trien, 2 phút)
 
@@ -262,12 +262,12 @@ Hình: BC nằm ngang, A phía trên, H chân đường cao; M trên AB, N trên
 
 | ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
-| a | Chọn dấu hiệu dùng để chứng minh tứ giác AMHN là hình chữ nhật. | choice | T5+T4 · T5.chung-minh-hcn | Tứ giác có ba góc vuông (cũng nhận: Hình bình hành có một góc vuông) | `Tứ giác có hai đường chéo bằng nhau` CHEO_BANG_LA_HCN; `Hình bình hành có hai đường chéo bằng nhau` DUNG_KET_LUAN |
+| a | Chọn dấu hiệu dùng để chứng minh tứ giác AMHN là hình chữ nhật. | choice | T5+T4 · T5.chung-minh-hcn | Tứ giác có ba góc vuông (cũng nhận: Hình bình hành có một góc vuông) | `Tứ giác có hai đường chéo bằng nhau` CHEO_BANG_LA_HCN; `Tứ giác có góc vuông` MOT_GOC_VUONG; `Hình bình hành có hai đường chéo bằng nhau` DUNG_KET_LUAN |
 | b | Sắp xếp các dòng để được lời giải ý a) (dòng nào dùng điều gì thì điều đó phải có ở dòng phía trên). | order | T5+T8 · T8.tb-thieu-ly-do | q1 → q2 → q3 → q4 → q5 | `q1 · q2 · q5 · q3 · q4` DUNG_KET_LUAN_TRUOC; `q1 · q2 · q4 · q3 · q5` THIEU_GOC_TRUOC_KET_LUAN |
-| c | Chọn dấu hiệu dùng để chứng minh tứ giác ACEH là hình bình hành. | choice | T4+T8 · T4.chung-minh-hbh | Tứ giác có các cạnh đối song song | `Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường` CHUA_CO_DU_KIEN; `Tứ giác có một cặp cạnh đối song song, cặp kia bằng nhau` BAY_HINH_THANG_CAN; `Tứ giác có các cạnh đối bằng nhau` CHUA_CO_DU_KIEN_2 |
+| c | Chọn dấu hiệu dùng để chứng minh tứ giác ACEH là hình bình hành. | choice | T4+T8 · T4.chung-minh-hbh | Tứ giác có các cạnh đối song song | `Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường` CHUA_CO_DU_KIEN; `Tứ giác có một cặp cạnh đối song song, cặp cạnh đối kia bằng nhau` BAY_HINH_THANG_CAN; `Tứ giác có các cạnh đối bằng nhau` CHUA_CO_DU_KIEN_2 |
 
 Ý b chấm theo phụ thuộc: nhận mọi thứ tự hợp lệ (6 thứ tự).
-Dòng ý b: q1) ∠AMH = 90° (HM ⊥ AB) · q2) ∠ANH = 90° (HN ⊥ AC) · q3) ∠MAN = 90° (ΔABC vuông tại A) · q4) Tứ giác AMHN là hình chữ nhật (tứ giác có ba góc vuông) [sau q1, q2, q3] · q5) AH = MN (hai đường chéo của hình chữ nhật) [sau q4]
+Dòng ý b: q3) ∠MAN = 90° (ΔABC vuông tại A) · q2) ∠ANH = 90° (HN ⊥ AC) · q4) Tứ giác AMHN là hình chữ nhật [sau q1, q2, q3] · q5) AH = MN (hai đường chéo của hình chữ nhật) [sau q4] · q1) ∠AMH = 90° (HM ⊥ AB)
 
 Đổi gì: Giảng Võ 2 giữa HK1 2026-2027 Bài IV (đúng khuôn, KNTT, có hướng dẫn chấm). Ý 1 gốc 'Chứng minh AH = MN' chia hai: chứng minh AMHN là hình chữ nhật (như hướng dẫn chấm) rồi AH = MN (ý a3 sắp xếp dòng). Ý 2 giữ nguyên: ACEH là hình bình hành theo dấu hiệu các cạnh đối song song (cùng vuông góc với đường thứ ba). Bỏ ý 3. Vòng 3 (dò gốc): ba ý: chọn dấu hiệu hình chữ nhật, sắp xếp chứng minh hình chữ nhật, chọn dấu hiệu hình bình hành ở ý b. Bỏ Hộp đồ nghề, góc lấy từ đề, tên đường chéo/cặp cạnh, 'Lấy từ đâu', sắp xếp chứng minh ý b.
 
@@ -275,7 +275,7 @@ Trên giấy: Hướng dẫn chấm IV.1: hình 0,25; 'HM ⊥ AB ⇒ ∠AMH = 90
 
 Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua đủ các mảnh cấu thành (do_thi.json → bai[].can); đo việc GHÉP các kỹ năng, không còn tách bước để tìm mảnh hổng (việc đó Phần 1 làm). · Giữa kì (GK1 2026-2027), không phải cuối kì: khuôn và dấu hiệu giống hệt đề cuối kì; dùng vì có hướng dẫn chấm từng dòng và cho dấu hiệu 'các cạnh đối song song' (khác TL4-01, TL4-03).
 
-Kiểm tra: Kiểm hình thức (/tmp/t8-bai/validate.py; đáp án/chấp nhận/đáp án sai nằm trong phương án, không trùng; thử đoán dài nhất/ngắn nhất/chọn hết): a: 4 phương án (danh sách cố định, giống mọi bài), đoán ngắn nhất trúng; b: thứ tự đáp án thoả phụ thuộc, các thứ tự sai đều vi phạm; c: 6 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt. Toạ độ kiểm bằng /tmp/t8-bai/geo.py: góc A (D) vuông, AB < AC (DE > DF), M, N là chân đường vuông góc; tứ giác ở ý b có đúng cặp cạnh song song/bằng nhau theo dấu hiệu; khoảng cách nhỏ nhất giữa hai điểm có tên ≥ 1,08 đơn vị (hình rộng 5–6 đơn vị).
+Kiểm tra: Kiểm hình thức (/tmp/t8-bai/validate.py; đáp án/chấp nhận/đáp án sai nằm trong phương án, không trùng; thử đoán dài nhất/ngắn nhất/chọn hết): a: 5 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt; b: thứ tự đáp án thoả phụ thuộc, các thứ tự sai đều vi phạm; c: 6 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt. Toạ độ kiểm bằng /tmp/t8-bai/geo.py: góc A (D) vuông, AB < AC (DE > DF), M, N là chân đường vuông góc; tứ giác ở ý b có đúng cặp cạnh song song/bằng nhau theo dấu hiệu; khoảng cách nhỏ nhất giữa hai điểm có tên ≥ 1,08 đơn vị (hình rộng 5–6 đơn vị).
 
 ### TL4-03 · Hình học · T5.chung-minh-hcn, T4.chung-minh-hbh (phat-trien, 2 phút)
 
@@ -287,12 +287,12 @@ Hình: D góc dưới trái, DE nằm ngang (dài hơn), DF dọc; M trên EF; N
 
 | ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
-| a | Chọn dấu hiệu dùng để chứng minh tứ giác DKMN là hình chữ nhật. | choice | T5+T4 · T5.chung-minh-hcn | Tứ giác có ba góc vuông (cũng nhận: Hình bình hành có một góc vuông) | `Tứ giác có hai đường chéo bằng nhau` CHEO_BANG_LA_HCN; `Hình bình hành có hai đường chéo bằng nhau` DUNG_KET_LUAN |
+| a | Chọn dấu hiệu dùng để chứng minh tứ giác DKMN là hình chữ nhật. | choice | T5+T4 · T5.chung-minh-hcn | Tứ giác có ba góc vuông (cũng nhận: Hình bình hành có một góc vuông) | `Tứ giác có hai đường chéo bằng nhau` CHEO_BANG_LA_HCN; `Tứ giác có góc vuông` MOT_GOC_VUONG; `Hình bình hành có hai đường chéo bằng nhau` DUNG_KET_LUAN |
 | b | Sắp xếp các dòng để được lời giải ý a) (dòng nào dùng điều gì thì điều đó phải có ở dòng phía trên). | order | T5+T8 · T5.chung-minh-hcn | q1 → q2 → q3 → q4 → q5 | `q1 · q2 · q5 · q3 · q4` DUNG_KET_LUAN_TRUOC; `q1 · q2 · q4 · q3 · q5` THIEU_GOC_TRUOC_KET_LUAN |
-| c | Chọn dấu hiệu dùng để chứng minh tứ giác DKNH là hình bình hành. | choice | T4+T5 · T4.chung-minh-hbh | Tứ giác có một cặp cạnh đối song song và bằng nhau | `Tứ giác có một cặp cạnh đối song song, cặp kia bằng nhau` BAY_HINH_THANG_CAN; `Tứ giác có các cạnh đối bằng nhau` CHUA_CO_DU_KIEN; `Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường` CHUA_CO_DU_KIEN_2 |
+| c | Chọn dấu hiệu dùng để chứng minh tứ giác DKNH là hình bình hành. | choice | T4+T5 · T4.chung-minh-hbh | Tứ giác có một cặp cạnh đối song song và bằng nhau | `Tứ giác có một cặp cạnh đối song song, cặp cạnh đối kia bằng nhau` BAY_HINH_THANG_CAN; `Tứ giác có các cạnh đối bằng nhau` CHUA_CO_DU_KIEN; `Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường` CHUA_CO_DU_KIEN_2 |
 
 Ý b chấm theo phụ thuộc: nhận mọi thứ tự hợp lệ (6 thứ tự).
-Dòng ý b: q1) ∠DKM = 90° (MK ⊥ DF) · q2) ∠DNM = 90° (MN ⊥ DE) · q3) ∠KDN = 90° (tam giác DEF vuông tại D) · q4) Tứ giác DKMN là hình chữ nhật (tứ giác có ba góc vuông) [sau q1, q2, q3] · q5) DM = KN (hai đường chéo của hình chữ nhật) [sau q4]
+Dòng ý b: q4) Tứ giác DKMN là hình chữ nhật [sau q1, q2, q3] · q2) ∠DNM = 90° (MN ⊥ DE) · q3) ∠KDN = 90° (tam giác DEF vuông tại D) · q5) DM = KN (hai đường chéo của hình chữ nhật) [sau q4] · q1) ∠DKM = 90° (MK ⊥ DF)
 
 Đổi gì: Thanh Trì 2024-2025 Bài 4.1 (đề chung huyện, KNTT, có hướng dẫn chấm). Cùng khuôn tam giác vuông + hai đường vuông góc xuống hai cạnh góc vuông, nhưng M là điểm bất kì trên cạnh huyền (không phải chân đường cao) và tên điểm khác (DEF): giữ nguyên tên của đề. Ý a, b gốc hỏi 'là hình gì? Vì sao?': đổi thành 'Chứng minh … là hình chữ nhật / hình bình hành' (nếu để hỏi nhận dạng thì chuỗi ý dấu hiệu bên dưới lộ đáp án). Bỏ ý c. Vòng 3: ý a thêm 'từ đó suy ra DM = KN' để bước sắp xếp dòng đo được 'tính chất chỉ dùng sau dấu hiệu'; ba dòng góc vuông đúng như hướng dẫn chấm Thanh Trì. Vòng 3 (dò gốc): ba ý: chọn dấu hiệu hình chữ nhật, sắp xếp chứng minh hình chữ nhật, chọn dấu hiệu hình bình hành ở ý b. Bỏ Hộp đồ nghề, góc lấy từ đề, tên đường chéo/cặp cạnh, 'Lấy từ đâu', sắp xếp chứng minh ý b.
 
@@ -300,7 +300,7 @@ Trên giấy: Hướng dẫn chấm 4.1a: hình 0,25; ba góc vuông mỗi góc 
 
 Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua đủ các mảnh cấu thành (do_thi.json → bai[].can); đo việc GHÉP các kỹ năng, không còn tách bước để tìm mảnh hổng (việc đó Phần 1 làm).
 
-Kiểm tra: Kiểm hình thức (/tmp/t8-bai/validate.py; đáp án/chấp nhận/đáp án sai nằm trong phương án, không trùng; thử đoán dài nhất/ngắn nhất/chọn hết): a: 4 phương án (danh sách cố định, giống mọi bài), đoán ngắn nhất trúng; b: thứ tự đáp án thoả phụ thuộc, các thứ tự sai đều vi phạm; c: 6 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt. Toạ độ kiểm bằng /tmp/t8-bai/geo.py: góc A (D) vuông, AB < AC (DE > DF), M, N là chân đường vuông góc; tứ giác ở ý b có đúng cặp cạnh song song/bằng nhau theo dấu hiệu; khoảng cách nhỏ nhất giữa hai điểm có tên ≥ 1,08 đơn vị (hình rộng 5–6 đơn vị).
+Kiểm tra: Kiểm hình thức (/tmp/t8-bai/validate.py; đáp án/chấp nhận/đáp án sai nằm trong phương án, không trùng; thử đoán dài nhất/ngắn nhất/chọn hết): a: 5 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt; b: thứ tự đáp án thoả phụ thuộc, các thứ tự sai đều vi phạm; c: 6 phương án (danh sách cố định, giống mọi bài), đoán dài/ngắn nhất trượt. Toạ độ kiểm bằng /tmp/t8-bai/geo.py: góc A (D) vuông, AB < AC (DE > DF), M, N là chân đường vuông góc; tứ giác ở ý b có đúng cặp cạnh song song/bằng nhau theo dấu hiệu; khoảng cách nhỏ nhất giữa hai điểm có tên ≥ 1,08 đơn vị (hình rộng 5–6 đơn vị).
 
 ## Ý đã bỏ ở vòng 3 (dùng cho tự luyện / đề luyện sau)
 

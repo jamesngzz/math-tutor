@@ -104,7 +104,7 @@
    "ten": "Đề cuối HK1 Toán 8, THCS Đông Mỹ (xã Nam Phù), 2025–2026",
    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-dong-my-ha-noi.html",
    "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TN4, TN5, TN6"
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TN4, TN5, TN6, TN8"
   },
   {
    "ten": "Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình), 2024–2025",
@@ -482,11 +482,11 @@
     "do_tin_cay": "nguyen-van",
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Cùng câu: Nguyễn Bỉnh Khiêm 2025–2026 TN7."
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Đề gốc: \"Hình thang có hai đường chéo bằng nhau là hình gì?\". Đổi chiều hỏi: hình thang ABCD cần thêm điều kiện nào để là hình thang cân; giữ một đáp án đúng, ba bẫy (cạnh bên bằng nhau, đường chéo vuông góc, góc kề cạnh bên).",
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề gốc (một thao tác: nhận dấu hiệu). Vòng 3b: trước đây hỏi \"cần thêm điều kiện nào\" gần trùng T2-01; nay trở về đúng câu hỏi của đề gốc.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Chọn một (4 phương án ngắn cùng khuôn kí hiệu). Câu mức 1: một thao tác (nhận dấu hiệu).",
-   "de_bai": "Cho hình thang ABCD (AB // CD). Cần thêm điều kiện nào để ABCD là hình thang cân?",
+   "tren_may": "Chọn một. Câu mức 1 (dò gốc T2).",
+   "de_bai": "Hình thang có hai đường chéo bằng nhau là",
    "hinh": null,
    "y": [
     {
@@ -494,30 +494,30 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "AC vuông góc với BD",
-      "AD = BC",
-      "AC = BD",
-      "Â = D̂"
+      "Hình bình hành",
+      "Hình thoi",
+      "Hình thang cân",
+      "Hình thang vuông"
      ],
-     "dap_an": "AC = BD",
+     "dap_an": "Hình thang cân",
      "loi_giai": [
       "Hình thang có hai đường chéo bằng nhau là hình thang cân."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "AD = BC",
-       "ma": "CANH_BEN_BANG",
-       "lo_hong": "Coi hai cạnh bên bằng nhau là hình thang cân (hình bình hành cũng có)."
+       "dap_an": "Hình thoi",
+       "ma": "NHAM_HINH_THOI",
+       "lo_hong": "Không nắm dấu hiệu hình thang cân, chọn hình có đường chéo đặc biệt khác."
       },
       {
-       "dap_an": "AC vuông góc với BD",
-       "ma": "CHEO_VUONG_GOC",
-       "lo_hong": "Coi hai đường chéo vuông góc là dấu hiệu hình thang cân."
+       "dap_an": "Hình bình hành",
+       "ma": "NHAM_HBH",
+       "lo_hong": "Lẫn với hình bình hành (đường chéo hình bình hành nói chung không bằng nhau)."
       },
       {
-       "dap_an": "Â = D̂",
-       "ma": "GOC_KE_CANH_BEN",
-       "lo_hong": "Lẫn góc kề cạnh bên với góc kề đáy."
+       "dap_an": "Hình thang vuông",
+       "ma": "NHAM_THANG_VUONG",
+       "lo_hong": "Lẫn với hình thang vuông."
       }
      ],
      "manh": "T2",
@@ -525,12 +525,12 @@
     }
    ],
    "kieu_hong": [
-    "Đoán 25%; mức 1 nên hỏi thêm câu mức 1 thứ hai khi sai."
+    "Đoán 25%; sai thì hỏi T2-05."
    ],
    "phut": 0.5,
-   "kiem_tra": "KNTT Bài 11: hình thang có hai đường chéo bằng nhau là hình thang cân. Phản ví dụ bẫy: hình bình hành (AD = BC), hình thang A(0;2), B(3;2), C(2;−2), D(−5;−2) (AC ⊥ BD, không cân), hình thang vuông (Â = D̂ = 90°).",
+   "kiem_tra": "KNTT Bài 11: hình thang có hai đường chéo bằng nhau là hình thang cân. Độ dài phương án 14/9/14/16: đáp án không dài nhất, không ngắn nhất.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): trở về đúng câu đề gốc (\"hình thang có hai đường chéo bằng nhau là\"), không còn gần trùng T2-01"
   },
   {
    "id": "KC8H-T2-05",
@@ -920,7 +920,7 @@
    "quan_he": "phat-trien",
    "da_doi": "Đề gốc hỏi \"AHDC là hình gì, vì sao?\" (tự luận). Giữ hình ΔABC vuông, M trung điểm BC, D trung điểm MC; định nghĩa H thẳng là trung điểm AM (trong đề gốc H = AM ∩ EF, cũng là trung điểm AM), bỏ E, F không cần cho câu hỏi. Cho sẵn sáu điều đúng trong hình và hỏi dòng nào, chỉ với điều kiện ghi ở dòng đó, đủ để kết luận hình thang cân.",
    "ban_giay": "Tự luận: gọi tên hình và chứng minh.",
-   "tren_may": "Mọi điều nêu ra đều đúng trên hình nên em không loại được bằng cách \"điều này sai\"; phải biết điều kiện nào là dấu hiệu. Ba dòng đúng viết theo ba khuôn khác nhau (kí hiệu; lời \"hình thang có…\"; \"hai góc kề đáy… biết…\"); ba dòng sai cũng khác khuôn.",
+   "tren_may": "Mọi điều nêu ra đều đúng trên hình nên em không loại được bằng cách \"điều này sai\"; phải biết điều kiện nào là dấu hiệu. Vòng 3b: mọi dòng cùng một khuôn \"HD // AC và …\" (cùng có hình thang), chỉ khác điều kiện thứ hai; độ dài không lộ đáp án.",
    "de_bai": "Cho ΔABC vuông tại A, M là trung điểm của BC, H là trung điểm của AM, D là trung điểm của MC. Trong hình này, các điều sau đều đúng: HD // AC; HD = AC/2; AH = DC; AD = HC; góc HAC = góc DCA; góc AHD = góc HDC. Mỗi dòng dưới đây chỉ được dùng riêng các điều kiện ghi ở dòng đó. Chọn mọi dòng đủ để kết luận tứ giác AHDC là hình thang cân.",
    "hinh": {
     "mo_ta": "ΔABC vuông tại A (A dưới trái, B trên, C phải), M trung điểm BC, nối AM; H trung điểm AM; D trung điểm MC; nối HD. Kí hiệu góc vuông ở A. Không kí hiệu song song hay bằng nhau. (Vòng 2: bỏ E, F và đoạn EF của đề gốc vì không cần cho câu hỏi.)",
@@ -999,77 +999,65 @@
      "hoi": "",
      "kieu": "multi",
      "phuong_an": [
-      "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
+      "HD // AC và AD = HC",
       "HD // AC và góc HAC = góc DCA",
-      "HD // AC và hai cạnh bên AH, DC bằng nhau",
-      "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC",
-      "Góc HAC = góc DCA",
-      "HD // AC và HD bằng nửa AC"
+      "HD // AC và AH = DC",
+      "HD // AC và góc AHD = góc HDC",
+      "HD // AC và HD = AC/2"
      ],
      "dap_an": [
-      "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
+      "HD // AC và AD = HC",
       "HD // AC và góc HAC = góc DCA",
-      "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC"
+      "HD // AC và góc AHD = góc HDC"
      ],
      "loi_giai": [
       "HD // AC nên AHDC là hình thang (hai đáy HD, AC).",
       "Hình thang có hai góc kề một đáy bằng nhau (góc HAC = góc DCA kề đáy AC; góc AHD = góc HDC kề đáy HD) hoặc có hai đường chéo bằng nhau (AD = HC) là hình thang cân.",
-      "Hai cạnh bên AH = DC: không đủ (hình bình hành cũng có). \"Góc HAC = góc DCA\" đứng một mình chưa cho biết AHDC là hình thang. HD bằng nửa AC đúng (HD là đường trung bình của ΔAMC) nhưng không phải dấu hiệu hình thang cân."
+      "Hai cạnh bên AH = DC: không đủ (hình bình hành cũng có). HD = AC/2 đúng (HD là đường trung bình của ΔAMC) nhưng không phải dấu hiệu hình thang cân."
      ],
      "dap_an_sai": [
       {
        "dap_an": [
-        "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
+        "HD // AC và AD = HC",
         "HD // AC và góc HAC = góc DCA",
-        "HD // AC và hai cạnh bên AH, DC bằng nhau",
-        "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC"
+        "HD // AC và AH = DC",
+        "HD // AC và góc AHD = góc HDC"
        ],
        "ma": "CANH_BEN_BANG",
        "lo_hong": "Coi hai cạnh bên bằng nhau là đủ để hình thang là hình thang cân."
       },
       {
        "dap_an": [
-        "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
+        "HD // AC và AD = HC",
         "HD // AC và góc HAC = góc DCA",
-        "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC",
-        "Góc HAC = góc DCA"
-       ],
-       "ma": "CHUA_CO_HINH_THANG",
-       "lo_hong": "Dùng dấu hiệu góc kề đáy khi chưa có hai cạnh song song."
-      },
-      {
-       "dap_an": [
-        "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
-        "HD // AC và góc HAC = góc DCA",
-        "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC",
-        "HD // AC và HD bằng nửa AC"
+        "HD // AC và góc AHD = góc HDC",
+        "HD // AC và HD = AC/2"
        ],
        "ma": "DIEU_DUNG_KHONG_DU",
        "lo_hong": "Chọn một điều đúng trên hình (HD là đường trung bình) nhưng không phải dấu hiệu hình thang cân."
       },
       {
        "dap_an": [
-        "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
+        "HD // AC và AD = HC",
         "HD // AC và góc HAC = góc DCA",
-        "HD // AC và hai cạnh bên AH, DC bằng nhau",
-        "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC",
-        "Góc HAC = góc DCA",
-        "HD // AC và HD bằng nửa AC"
+        "HD // AC và AH = DC",
+        "HD // AC và góc AHD = góc HDC",
+        "HD // AC và HD = AC/2"
        ],
        "ma": "DIEU_DUNG_KHONG_DU",
-       "lo_hong": "Chọn mọi điều đúng trên hình, không phân biệt điều kiện đủ."
+       "lo_hong": "Chọn mọi dòng (đều có HD // AC): chưa nắm điều kiện đủ của hình thang cân."
       },
       {
        "dap_an": [
         "HD // AC và góc HAC = góc DCA",
-        "Hai góc kề đáy HD bằng nhau (góc AHD = góc HDC), biết HD // AC"
+        "HD // AC và góc AHD = góc HDC"
        ],
        "ma": "KHONG_BIET_CHEO_BANG",
        "lo_hong": "Không biết dấu hiệu hình thang có hai đường chéo bằng nhau."
       },
       {
        "dap_an": [
-        "AHDC là hình thang (HD // AC) có hai đường chéo AD, HC bằng nhau",
+        "HD // AC và AD = HC",
         "HD // AC và góc HAC = góc DCA"
        ],
        "ma": "CHI_XET_MOT_DAY",
@@ -1081,13 +1069,13 @@
     }
    ],
    "kieu_hong": [
-    "H2: mọi điều trong phương án đều đúng trên hình (đã kiểm toạ độ), nên không loại được nhờ \"thấy sai\"; 3/6 đúng, khuôn câu khác nhau.",
+    "H2: mọi điều trong phương án đều đúng trên hình (đã kiểm toạ độ), nên không loại được nhờ \"thấy sai\"; 3/5 đúng, cùng khuôn.",
     "H3: không bắt chứng minh HD // AC hay AH = DC (mảnh L3, T5); đề cho sẵn."
    ],
    "phut": 1.5,
    "kiem_tra": "Toạ độ A(0;0), B(0;3,6), C(5;0): M(2,5;1,8), H(1,25;0,9), D(3,75;0,9). Assert: HD // AC, HD = AC/2; AH = DC; AD = HC; góc HAC = góc DCA; góc AHD = góc HDC. Chỉ ba dòng có đủ \"hình thang\" + một dấu hiệu hình thang cân là đủ. check_fig: không chữ đè.",
    "muc": 2,
-   "sua_vong": "2 (16/12 giải mù): bỏ E, F, EF (H định nghĩa thẳng là trung điểm AM); ghi rõ \"mỗi dòng chỉ dùng riêng điều kiện ở dòng đó\"; ba phương án đúng viết ba khuôn khác nhau | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "2 (16/12 giải mù): bỏ E, F, EF (H định nghĩa thẳng là trung điểm AM); ghi rõ \"mỗi dòng chỉ dùng riêng điều kiện ở dòng đó\"; ba phương án đúng viết ba khuôn khác nhau | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 3b (16/12 giải mù): mọi phương án cùng khuôn \"HD // AC và …\" (5 phương án, 3 đúng), độ dài không lộ"
   },
   {
    "id": "KC8H-T4-04",
@@ -1114,7 +1102,7 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "Hình thang cân",
+      "Hình thang vuông",
       "Hình chữ nhật",
       "Hình bình hành",
       "Hình thoi"
@@ -1125,9 +1113,9 @@
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Hình thang cân",
+       "dap_an": "Hình thang vuông",
        "ma": "NHAM_HINH_THANG",
-       "lo_hong": "Lẫn hình bình hành với hình thang cân."
+       "lo_hong": "Lẫn hình bình hành với hình thang (vòng 3b: đổi \"thang cân\" thành \"thang vuông\" để đáp án không còn là phương án dài nhất)."
       },
       {
        "dap_an": "Hình chữ nhật",
@@ -1150,7 +1138,7 @@
    "phut": 0.5,
    "kiem_tra": "KNTT Bài 10: định nghĩa hình bình hành (tứ giác có các cạnh đối song song). Hình bình hành không vuông, không có cạnh kề bằng nhau là phản ví dụ cho hình chữ nhật, hình thoi.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): đổi \"Hình thang cân\" thành \"Hình thang vuông\" để đáp án không là phương án dài nhất"
   },
   {
    "id": "KC8H-T4-05",
@@ -1165,11 +1153,11 @@
     "do_tin_cay": "nguyen-van",
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ gần nguyên đề gốc (DEGH, đáp án \"DE = GH và DE // GH\"). Thay \"DE // GH hoặc DH // EG\" bằng bẫy cố định \"DE // GH và DH = EG\" (hình thang cân cũng có).",
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: \"Tứ giác DEGH là hình bình hành nếu…\" (đáp án DE = GH và DE // GH). Vòng 3b: để không gần trùng T4-01 (DEGH, chọn-mọi), đổi điều được hỏi: đã có AB // CD, cần thêm điều kiện nào. Bẫy: AD = BC (cặp kia bằng nhau: hình thang cân), hai đường chéo bằng nhau, vuông góc.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Chọn một. Câu mức 1 thứ hai của T4 (khác khuôn câu T4-04: điều kiện bằng kí hiệu thay vì tên hình).",
-   "de_bai": "Tứ giác DEGH là hình bình hành nếu",
+   "tren_may": "Chọn một; bốn phương án cùng khuôn, cùng độ dài. Câu mức 1 thứ hai của T4.",
+   "de_bai": "Tứ giác ABCD có AB // CD. Cần thêm điều kiện nào để ABCD là hình bình hành?",
    "hinh": null,
    "y": [
     {
@@ -1177,30 +1165,30 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "DE // GH và DH = EG",
-      "DE = GH và DE // GH",
-      "DG = HE",
-      "DE = GH hoặc DH = EG"
+      "AD = BC",
+      "AB = CD",
+      "AC ⊥ BD",
+      "AC = BD"
      ],
-     "dap_an": "DE = GH và DE // GH",
+     "dap_an": "AB = CD",
      "loi_giai": [
-      "Tứ giác có một cặp cạnh đối song song và bằng nhau là hình bình hành."
+      "AB // CD và AB = CD: một cặp cạnh đối song song và bằng nhau ⇒ hình bình hành."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "DE // GH và DH = EG",
+       "dap_an": "AD = BC",
        "ma": "SS_CAP_NAY_BANG_CAP_KIA",
-       "lo_hong": "Coi một cặp cạnh đối song song, cặp kia bằng nhau là hình bình hành."
+       "lo_hong": "Coi một cặp cạnh đối song song, cặp kia bằng nhau là hình bình hành (hình thang cân cũng có)."
       },
       {
-       "dap_an": "DE = GH hoặc DH = EG",
-       "ma": "HOAC_THAY_VA",
-       "lo_hong": "Không phân biệt \"và\" với \"hoặc\"."
-      },
-      {
-       "dap_an": "DG = HE",
+       "dap_an": "AC = BD",
        "ma": "CHEO_BANG_NHAU",
-       "lo_hong": "Coi hai đường chéo bằng nhau là dấu hiệu hình bình hành."
+       "lo_hong": "Coi hai đường chéo bằng nhau là dấu hiệu (hình thang cân cũng có)."
+      },
+      {
+       "dap_an": "AC ⊥ BD",
+       "ma": "CHEO_VUONG_GOC",
+       "lo_hong": "Coi hai đường chéo vuông góc là dấu hiệu hình bình hành."
       }
      ],
      "manh": "T4",
@@ -1211,9 +1199,9 @@
     "Đoán 25%."
    ],
    "phut": 0.5,
-   "kiem_tra": "KNTT Bài 10. Phản ví dụ: hình thang cân (DE // GH, DH = EG; DG = HE).",
+   "kiem_tra": "KNTT Bài 10. Phản ví dụ: hình thang cân (AB // CD, AD = BC, AC = BD); hình thang A(0;2), B(3;2), C(2;−2), D(−5;−2) (AC ⊥ BD).",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): đổi điều được hỏi (đã có AB // CD, cần thêm gì), không còn gần trùng T4-01"
   },
   {
    "id": "KC8H-T4-01",
@@ -1405,9 +1393,9 @@
    "da_doi": "Đề gốc là một ý Đ/S về dấu hiệu viết bằng lời. Đổi thành năm hình có số đo: em phải nhận ra dữ kiện trên hình ứng với dấu hiệu nào. Hai hình bẫy: một cặp cạnh song song và cặp kia bằng nhau (hình thang cân); chỉ một đường chéo bị chia đôi.",
    "ban_giay": "Đúng/Sai một phát biểu (đoán 50%).",
    "tren_may": "Chọn mọi hình chắc chắn là hình bình hành (3/5), mỗi hình một ô (cac_hinh). Vòng 2: năm hình vẽ y hệt nhau (một tứ giác lệch nhẹ) và ghi \"không đúng tỉ lệ\", nên nhìn hình không phân biệt được; chỉ dữ kiện ghi trên hình quyết định.",
-   "de_bai": "Các hình vẽ không đúng tỉ lệ. Trong mỗi hình, số đo ghi trên hình và điều ghi ở tên hình là dữ kiện. Chọn mọi hình mà dữ kiện đủ để kết luận ABCD là hình bình hành.",
+   "de_bai": "Các hình vẽ không đúng tỉ lệ. Ở Hình 2 và Hình 5, O là giao điểm của hai đường chéo AC và BD. Trong mỗi hình, số đo ghi trên hình và điều ghi ở tên hình là dữ kiện. Chọn mọi hình mà dữ kiện đủ để kết luận ABCD là hình bình hành.",
    "hinh": {
-    "mo_ta": "Năm hình ABCD, mỗi hình một ô, CÙNG một tứ giác lệch nhẹ (hình vẽ không đúng tỉ lệ, đề có ghi). Số đo ghi trên hình và \"AB // CD\" ở tên hình là dữ kiện. Hình 1: AB // CD, AD = BC = 3 cm. Hình 2: hai đường chéo cắt nhau (giao điểm không ghi tên), hai đoạn trên AC cùng 2 cm, hai đoạn trên BD cùng 3 cm. Hình 3: góc A = C = 110°, B = D = 70°. Hình 4: AB // CD, AB = CD = 4 cm. Hình 5: chỉ hai đoạn trên AC cùng 2,5 cm.",
+    "mo_ta": "Năm hình ABCD, mỗi hình một ô, CÙNG một tứ giác lệch nhẹ (hình vẽ không đúng tỉ lệ, đề có ghi). Số đo ghi trên hình và \"AB // CD\" ở tên hình là dữ kiện. Hình 1: AB // CD, AD = BC = 3 cm. Hình 2: hai đường chéo cắt nhau tại O (vòng 3b: ghi \"O là giao điểm của AC và BD\" ở tên hình và trong đề; tên O không in trên hình vì mọi cách vẽ thử đều làm chữ O đè nét), OA = OC = 2 cm, OB = OD = 3 cm. Hình 3: góc A = C = 110°, B = D = 70°. Hình 4: AB // CD, AB = CD = 4 cm. Hình 5: O là giao điểm hai đường chéo, chỉ OA = OC = 2,5 cm.",
     "cac_hinh": [
      {
       "ten": "Hình 1 (AB // CD)",
@@ -1467,7 +1455,7 @@
       "an_ten": []
      },
      {
-      "ten": "Hình 2",
+      "ten": "Hình 2 (O là giao điểm của AC và BD)",
       "diem": {
        "A": [
         1.6,
@@ -1684,7 +1672,7 @@
       "an_ten": []
      },
      {
-      "ten": "Hình 5",
+      "ten": "Hình 5 (O là giao điểm của AC và BD)",
       "diem": {
        "A": [
         1.6,
@@ -1854,7 +1842,7 @@
    "phut": 1.5,
    "kiem_tra": "Hình minh hoạ (không đúng tỉ lệ), nên kiểm bằng lí thuyết: Hình 2 (O trung điểm cả hai đường chéo), Hình 3 (góc đối bằng nhau, tổng 360°), Hình 4 (một cặp cạnh đối song song và bằng nhau) là hình bình hành; Hình 1 có phản ví dụ hình thang cân đáy 4 và 1,6, cạnh bên 3; Hình 5 có phản ví dụ tứ giác OA = OC, OB ≠ OD. Dữ kiện mỗi hình tự nhất quán (góc 110 + 70 + 110 + 70 = 360). check_fig từng ô: không chữ đè.",
    "muc": 2,
-   "sua_vong": "2 (16/12 giải mù): năm hình vẽ cùng một tứ giác lệch nhẹ, đề ghi \"hình vẽ không đúng tỉ lệ\": phải dùng dữ kiện ghi trên hình, nhìn không phân biệt được; Hình 3 đổi góc thành 110°/70° | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "2 (16/12 giải mù): năm hình vẽ cùng một tứ giác lệch nhẹ, đề ghi \"hình vẽ không đúng tỉ lệ\": phải dùng dữ kiện ghi trên hình, nhìn không phân biệt được; Hình 3 đổi góc thành 110°/70° | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 3b (16/12 giải mù): Hình 2, Hình 5 ghi rõ \"O là giao điểm của AC và BD\" ở tên hình và trong đề"
   },
   {
    "id": "KC8H-T4-03",
@@ -2094,7 +2082,7 @@
      "phuong_an": [
       "Tứ giác có hai cạnh đối song song và bằng nhau",
       "Tứ giác có bốn góc vuông",
-      "Tứ giác có một góc vuông",
+      "Tứ giác có góc vuông",
       "Tứ giác có hai đường chéo bằng nhau"
      ],
      "dap_an": "Tứ giác có bốn góc vuông",
@@ -2108,7 +2096,7 @@
        "lo_hong": "Coi tứ giác có hai đường chéo bằng nhau là hình chữ nhật."
       },
       {
-       "dap_an": "Tứ giác có một góc vuông",
+       "dap_an": "Tứ giác có góc vuông",
        "ma": "MOT_GOC_VUONG",
        "lo_hong": "Coi một góc vuông là đủ."
       },
@@ -2128,7 +2116,7 @@
    "phut": 0.5,
    "kiem_tra": "KNTT Bài 13 (định nghĩa). Phản ví dụ: hình thang cân (đường chéo bằng nhau), hình thang vuông (một góc vuông), hình bình hành.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): đổi bẫy thành \"Tứ giác có góc vuông\" để đáp án không là phương án ngắn nhất"
   },
   {
    "id": "KC8H-T5-01",
@@ -3469,11 +3457,11 @@
     "do_tin_cay": "nguyen-van",
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề gốc (một thao tác: nhận dấu hiệu \"đường chéo là phân giác\").",
-   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Chọn một. Câu mức 1 (dò gốc T6).",
-   "de_bai": "Hình bình hành có một đường chéo là phân giác của một góc là",
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: \"Hình bình hành có một đường chéo là phân giác của một góc là hình gì\" (đáp án: hình thoi). Vòng 3b: bốn phương án tên hình có độ dài khác nhau (\"Hình thoi\" ngắn nhất là đáp án), nên đổi sang hỏi hệ quả cụ thể với bốn phương án cùng độ dài: AC là phân giác góc BAD ⇒ hình thoi ⇒ AB = AD.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (thang cân, thoi, vuông, chữ nhật).",
+   "tren_may": "Chọn một; bốn phương án cùng khuôn, cùng độ dài. Câu mức 1 (dò gốc T6).",
+   "de_bai": "Cho hình bình hành ABCD có đường chéo AC là tia phân giác của góc BAD. Khẳng định nào chắc chắn đúng?",
    "hinh": null,
    "y": [
     {
@@ -3481,30 +3469,30 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "Hình chữ nhật",
-      "Hình vuông",
-      "Hình thoi",
-      "Hình thang cân"
+      "AC = AB",
+      "AB ⊥ AD",
+      "AB = AD",
+      "AC = BD"
      ],
-     "dap_an": "Hình thoi",
+     "dap_an": "AB = AD",
      "loi_giai": [
-      "Hình bình hành có một đường chéo là phân giác của một góc là hình thoi."
+      "Hình bình hành có một đường chéo là phân giác của một góc là hình thoi, nên AB = AD."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Hình thang cân",
-       "ma": "NHAM_THANG_CAN",
-       "lo_hong": "Lẫn với hình thang cân."
-      },
-      {
-       "dap_an": "Hình vuông",
-       "ma": "THEM_DIEU_KIEN",
-       "lo_hong": "Kết luận quá mức: hình vuông cần thêm góc vuông."
-      },
-      {
-       "dap_an": "Hình chữ nhật",
+       "dap_an": "AC = BD",
        "ma": "NHAM_HINH_CHU_NHAT",
-       "lo_hong": "Lẫn dấu hiệu hình thoi với hình chữ nhật."
+       "lo_hong": "Lẫn sang hình chữ nhật (đường chéo bằng nhau)."
+      },
+      {
+       "dap_an": "AB ⊥ AD",
+       "ma": "NHAM_HINH_VUONG",
+       "lo_hong": "Kết luận quá mức: góc vuông (hình vuông, hình chữ nhật) không suy ra được."
+      },
+      {
+       "dap_an": "AC = AB",
+       "ma": "NHAM_DOAN",
+       "lo_hong": "Lẫn đường chéo với cạnh."
       }
      ],
      "manh": "T6",
@@ -3515,9 +3503,9 @@
     "Đoán 25%; sai thì hỏi T6-05."
    ],
    "phut": 0.5,
-   "kiem_tra": "KNTT Bài 14 (dấu hiệu). Hình thoi góc 60° có đường chéo là phân giác nhưng không vuông.",
+   "kiem_tra": "KNTT Bài 14 (dấu hiệu). Hình thoi góc 60° cạnh 1: AC = √3 ≠ BD = 1, không có góc vuông, AC ≠ AB.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): đổi sang hỏi hệ quả (AB = AD), bốn phương án cùng độ dài"
   },
   {
    "id": "KC8H-T6-05",
@@ -4008,7 +3996,7 @@
    "da_doi": "Đề gốc: chọn khẳng định sai về hình vuông, hình thoi, hình thang cân. Đổi thành một thao tác: hình thoi cần thêm điều kiện gì để là hình vuông; ba bẫy đều là điều hình thoi nào cũng có (gồm bẫy cố định \"hai đường chéo vuông góc\").",
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
    "tren_may": "Chọn một. Câu mức 1 thứ hai của T7.",
-   "de_bai": "Hình thoi cần thêm điều kiện nào để là hình vuông?",
+   "de_bai": "Một hình thoi chắc chắn là hình vuông nếu",
    "hinh": null,
    "y": [
     {
@@ -4016,31 +4004,31 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "Có hai đường chéo cắt nhau tại trung điểm của mỗi đường",
-      "Có một góc vuông",
-      "Có bốn cạnh bằng nhau",
-      "Có hai đường chéo vuông góc"
+      "Hai góc đối của nó bằng nhau",
+      "Một góc của nó là góc vuông",
+      "Bốn cạnh của nó bằng nhau",
+      "Hai đường chéo của nó vuông góc"
      ],
-     "dap_an": "Có một góc vuông",
+     "dap_an": "Một góc của nó là góc vuông",
      "loi_giai": [
       "Hình thoi có một góc vuông là hình vuông.",
       "Ba điều còn lại hình thoi nào cũng có."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Có hai đường chéo vuông góc",
+       "dap_an": "Hai đường chéo của nó vuông góc",
        "ma": "THOI_CHEO_VUONG_GOC",
        "lo_hong": "Chọn bẫy cố định: hình thoi nào cũng có hai đường chéo vuông góc."
       },
       {
-       "dap_an": "Có bốn cạnh bằng nhau",
+       "dap_an": "Bốn cạnh của nó bằng nhau",
        "ma": "BON_CANH_BANG",
        "lo_hong": "Chọn điều hình thoi nào cũng có (bốn cạnh bằng nhau)."
       },
       {
-       "dap_an": "Có hai đường chéo cắt nhau tại trung điểm của mỗi đường",
+       "dap_an": "Hai góc đối của nó bằng nhau",
        "ma": "DIEU_THOI_DA_CO",
-       "lo_hong": "Chọn điều hình thoi nào cũng có (đường chéo cắt nhau tại trung điểm)."
+       "lo_hong": "Chọn điều hình thoi nào cũng có (góc đối bằng nhau)."
       }
      ],
      "manh": "T7",
@@ -4053,7 +4041,7 @@
    "phut": 0.5,
    "kiem_tra": "KNTT Bài 15. Hình thoi A(0;0), B(5;0), C(8;4), D(3;4) có ba điều bẫy mà không có góc vuông.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): viết lại bốn phương án cùng khuôn \"… của nó …\", đáp án không ngắn nhất"
   },
   {
    "id": "KC8H-T7-01",
@@ -4452,67 +4440,67 @@
    "vi_tri": "KC:L1",
    "dang": "L1.tinh-doan",
    "nguon": {
-    "de": "Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình)",
-    "nam_hoc": "2024–2025",
-    "cau": "TN5",
-    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ky-1-toan-8-nam-2024-2025-truong-thcs-giang-vo-2-ha-noi.html",
-    "nguyen_van": "Câu 5. Cho tam giác ABC, DE // BC, AE = 6, EC = 3, AD = 4. Độ dài đoạn thẳng DB là\nA. 2.   B. 3.   C. 4.   D. 5.",
+    "de": "Đề cuối HK1 Toán 8, THCS Đông Mỹ (xã Nam Phù)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN8",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-dong-my-ha-noi.html",
+    "nguyen_van": "Câu 8. Cho hình vẽ, biết MN // HK. Tìm x?\nA. x = 21/5.   B. x = 2,5.   C. x = 7.   D. x = 21/4.",
     "do_tin_cay": "nguyen-van",
-    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Hình gốc: Tam giác ABC, D trên AB, E trên AC, DE // BC; AD = 4, AE = 6, EC = 3."
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Hình gốc: Tam giác SHK, M trên SH, N trên SK, MN // HK; SM = x, MH = 3, SN = 7, NK = 12 (theo hình)."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ hình của đề gốc (DE // BC), bỏ số đo, chỉ hỏi bước nhận định lí: tỉ lệ thức nào đúng. Câu một thao tác cho dò gốc L1.",
-   "ban_giay": "Trắc nghiệm tính DB (4 lựa chọn số).",
-   "tren_may": "Chọn một tỉ lệ thức. Bẫy: lệch cặp (AE/AC), đảo (EC/AE), đưa đoạn song song vào (DE/BC).",
-   "de_bai": "Cho ΔABC có DE // BC (D ∈ AB, E ∈ AC). Tỉ lệ thức nào đúng?",
+   "da_doi": "Đề gốc: MN // HK, tìm x = SM trên hình (4 lựa chọn số). Bỏ số, chỉ hỏi bước nhận định lí: tỉ số SM/MH bằng tỉ số nào. Vòng 3b: đổi tam giác, tên điểm, hướng hình và điều được hỏi (một tỉ số, không phải cả tỉ lệ thức) để không gần trùng L1-01 ý a.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn số.",
+   "tren_may": "Chọn một tỉ số. Bẫy: lệch cặp (SN/SK), đảo (NK/SN), đưa đoạn song song vào (MN/HK).",
+   "de_bai": "Cho ΔSHK có MN // HK (M ∈ SH, N ∈ SK). Tỉ số SM/MH bằng tỉ số nào?",
    "hinh": {
-    "mo_ta": "ΔABC, D trên AB, E trên AC, DE // BC (ghi trong đề). Không ghi số đo.",
+    "mo_ta": "ΔSHK, M trên SH, N trên SK, MN // HK (ghi trong đề). Không ghi số đo; xoay để đỉnh S nằm bên trái.",
     "diem": {
-     "A": [
-      4.812,
-      5.083
+     "S": [
+      5.083,
+      -4.812
      ],
-     "B": [
+     "H": [
       0.0,
       0.0
      ],
-     "C": [
-      8.0,
-      0.0
+     "K": [
+      0.0,
+      -8.0
      ],
-     "D": [
-      1.925,
-      2.033
+     "M": [
+      2.033,
+      -1.925
      ],
-     "E": [
-      6.725,
-      2.033
+     "N": [
+      2.033,
+      -6.725
      ]
     },
     "doan": [
      [
-      "A",
-      "D"
+      "S",
+      "M"
      ],
      [
-      "D",
-      "B"
+      "M",
+      "H"
      ],
      [
-      "A",
-      "E"
+      "S",
+      "N"
      ],
      [
-      "E",
-      "C"
+      "N",
+      "K"
      ],
      [
-      "D",
-      "E"
+      "M",
+      "N"
      ],
      [
-      "B",
-      "C"
+      "H",
+      "K"
      ]
     ],
     "nhan": []
@@ -4523,30 +4511,30 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "AD/DB = AE/AC",
-      "AD/DB = DE/BC",
-      "AD/DB = AE/EC",
-      "AD/DB = EC/AE"
+      "SN/SK",
+      "MN/HK",
+      "SN/NK",
+      "NK/SN"
      ],
-     "dap_an": "AD/DB = AE/EC",
+     "dap_an": "SN/NK",
      "loi_giai": [
-      "Định lí Thalès: DE // BC nên AD/DB = AE/EC."
+      "Định lí Thalès: MN // HK nên SM/MH = SN/NK."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "AD/DB = AE/AC",
+       "dap_an": "SN/SK",
        "ma": "LECH_CAP",
-       "lo_hong": "Lập tỉ lệ lệch cặp: đoạn nhỏ so với cả cạnh."
+       "lo_hong": "Lấy đoạn nhỏ so với cả cạnh SK."
       },
       {
-       "dap_an": "AD/DB = EC/AE",
+       "dap_an": "NK/SN",
        "ma": "DAO_TI_SO",
-       "lo_hong": "Đảo thứ tự đoạn trên AC."
+       "lo_hong": "Đảo tỉ số."
       },
       {
-       "dap_an": "AD/DB = DE/BC",
+       "dap_an": "MN/HK",
        "ma": "DOAN_SONG_SONG",
-       "lo_hong": "Đưa đoạn song song DE/BC vào tỉ lệ của định lí (AD/DB ≠ DE/BC)."
+       "lo_hong": "Đưa đoạn song song vào tỉ số của định lí."
       }
      ],
      "manh": "L1",
@@ -4554,12 +4542,12 @@
     }
    ],
    "kieu_hong": [
-    "Đoán 25%; sai thì hỏi L1-05."
+    "Đoán 25%; phương án cùng độ dài."
    ],
    "phut": 0.5,
-   "kiem_tra": "Toạ độ: D, E chia AB, AC theo 0,6 ⇒ DE // BC (assert); AD/DB = AE/EC = 1,5; AE/AC = 0,6; DE/BC = 0,6 ≠ 1,5.",
+   "kiem_tra": "Toạ độ: M, N chia SH, SK theo 0,6 ⇒ MN // HK (assert); SM/MH = SN/NK = 1,5; SN/SK = 0,6; MN/HK = 0,6.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): đổi tam giác SHK, hướng hình và điều được hỏi (một tỉ số), không còn gần trùng L1-01 ý a"
   },
   {
    "id": "KC8H-L1-05",
@@ -5520,9 +5508,9 @@
    "da_doi": "Đề gốc: ΔABC vuông cân tại A, M, N, P trung điểm AB, BC, AC; chứng minh MN // AC. Đổi tam giác thành tam giác thường có ba cạnh khác nhau (8, 10, 12) để biết em ghép MN với cạnh nào; hỏi (a) MN song song với cạnh nào, (b) độ dài MN. Đoạn MN không \"nằm ngang\" như DE quen thuộc, nên đo được việc nhận ra đường trung bình ở vị trí khác.",
    "ban_giay": "Tự luận chứng minh song song.",
    "tren_may": "Ý a chọn cạnh; ý b gõ số (mỗi lỗi một số: 4; 6; 10; 2,5).",
-   "de_bai": "Cho ΔABC có AB = 8 cm, AC = 10 cm, BC = 12 cm. Gọi M, N, P lần lượt là trung điểm của AB, BC, AC.",
+   "de_bai": "Cho ΔABC có AB = 8 cm, AC = 10 cm, BC = 12 cm. Gọi M, N, P lần lượt là trung điểm của AB, BC, AC. Hình vẽ không đúng tỉ lệ.",
    "hinh": {
-    "mo_ta": "ΔABC (A ở trên), AB = 8 cm, AC = 10 cm, BC = 12 cm chỉ ghi trong đề (nhãn giữa cạnh sẽ trùng tên trung điểm); M, N, P trung điểm AB, BC, AC (ghi trong đề); nối MN.",
+    "mo_ta": "ΔABC (A ở trên), AB = 8 cm, AC = 10 cm, BC = 12 cm chỉ ghi trong đề (nhãn giữa cạnh sẽ trùng tên trung điểm); M, N, P là trung điểm AB, BC, AC theo đề, nhưng hình CỐ Ý vẽ lệch (không đúng tỉ lệ, đề có ghi) để MN trên hình không song song AC: em phải dùng kiến thức, không nhìn hình.",
     "diem": {
      "A": [
       4.5,
@@ -5537,16 +5525,16 @@
       0.0
      ],
      "M": [
-      2.25,
-      3.307
+      2.79,
+      4.101
      ],
      "N": [
-      6.0,
+      5.04,
       0.0
      ],
      "P": [
-      8.25,
-      3.307
+      7.875,
+      3.638
      ]
     },
     "doan": [
@@ -5654,13 +5642,13 @@
     }
    ],
    "kieu_hong": [
-    "Ý a bốn lựa chọn (vòng 2: thêm \"không song song với cạnh nào\"); ý b phải khớp ý a.",
+    "Ý a bốn lựa chọn; vòng 3b: hình vẽ lệch (ghi không đúng tỉ lệ) nên không trả lời ý a bằng mắt được.",
     "Đổi tam giác vuông cân của đề gốc thành tam giác thường để các cạnh khác nhau (không thì lỗi ghép cạnh không lộ ra)."
    ],
    "phut": 1,
-   "kiem_tra": "Toạ độ tam giác 8–10–12, M, N trung điểm AB, BC: MN // AC (assert), MN = 5,000. Đáp số sai 4, 6, 10, 2,5 khác nhau.",
+   "kiem_tra": "Lí thuyết: M, N trung điểm AB, BC ⇒ MN // AC, MN = AC/2 = 5. Hình cố ý vẽ lệch (assert MN không song song AC trên hình). Đáp số sai 4, 6, 10, 2,5 khác nhau.",
    "muc": 2,
-   "sua_vong": "2 (16/12 giải mù): ý a thêm phương án thứ tư \"Không song song với cạnh nào\" | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "2 (16/12 giải mù): ý a thêm phương án thứ tư \"Không song song với cạnh nào\" | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 3b (16/12 giải mù): hình vẽ lệch, đề ghi \"không đúng tỉ lệ\": ý a không trả lời bằng mắt được"
   },
   {
    "id": "KC8H-L4-03",
@@ -6367,7 +6355,7 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc)"
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề gốc (một thao tác: gọi tên phương pháp thu thập).",
+   "da_doi": "Giữ câu hỏi đề gốc (một thao tác: gọi tên phương pháp thu thập). Vòng 3b: viết bốn phương pháp thành cụm động từ dài gần bằng nhau (\"Quan sát\" ngắn nhất từng là đáp án).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
    "tren_may": "Chọn một. Câu mức 1 thứ hai của S1 (khác dạng con với S1-05).",
    "de_bai": "An đứng từ xa quan sát và ghi lại xem bạn nào đi sang đường sử dụng cầu vượt khi tan trường. Phương pháp An thu thập dữ liệu là gì?",
@@ -6378,28 +6366,28 @@
      "hoi": "",
      "kieu": "choice",
      "phuong_an": [
-      "Phỏng vấn",
-      "Lập bảng hỏi",
-      "Quan sát",
-      "Lấy từ nguồn có sẵn"
+      "Phỏng vấn từng bạn",
+      "Phát phiếu hỏi cho bạn",
+      "Quan sát và ghi chép",
+      "Tìm trên Internet"
      ],
-     "dap_an": "Quan sát",
+     "dap_an": "Quan sát và ghi chép",
      "loi_giai": [
       "An tự nhìn và ghi lại, không hỏi ai: thu thập trực tiếp bằng quan sát."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Lập bảng hỏi",
+       "dap_an": "Phát phiếu hỏi cho bạn",
        "ma": "NHAM_PHUONG_PHAP",
        "lo_hong": "Lẫn quan sát với lập bảng hỏi."
       },
       {
-       "dap_an": "Lấy từ nguồn có sẵn",
+       "dap_an": "Tìm trên Internet",
        "ma": "NHAM_TRUC_TIEP_GIAN_TIEP",
-       "lo_hong": "Lẫn thu thập trực tiếp với gián tiếp."
+       "lo_hong": "Lẫn thu thập trực tiếp với lấy từ nguồn có sẵn."
       },
       {
-       "dap_an": "Phỏng vấn",
+       "dap_an": "Phỏng vấn từng bạn",
        "ma": "NHAM_PHUONG_PHAP",
        "lo_hong": "Lẫn quan sát với phỏng vấn."
       }
@@ -6414,7 +6402,7 @@
    "phut": 0.5,
    "kiem_tra": "KNTT Bài 17 (phương pháp thu thập).",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): viết bốn phương pháp thành cụm động từ dài gần bằng nhau"
   },
   {
    "id": "KC8H-S1-01",

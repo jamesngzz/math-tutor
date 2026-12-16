@@ -4,6 +4,7 @@
 - **Vòng 1** (16/12): 34 câu, 10 vị trí.
 - **Vòng 2** (16/12, sửa sau giải mù): đáp án khớp 46/46 ý; các sửa liệt kê ở mục "Vòng 2".
 - **Vòng 3** (16/12 21h, dò gốc): thêm trường `muc` cho mọi câu, thêm 2 câu mức 1 đầu mỗi vị trí, thêm vị trí **KC:T3**.
+- **Vòng 3b** (16/12, giải mù vòng 3): đáp án khớp 59/59 ý; các sửa thiết kế liệt kê ở mục "Vòng 3b".
 
 Mỗi câu ghi lí do sửa ở trường `sua_vong` (dạng "2 (16/12 giải mù): …", "3 (16/12 dò gốc): …").
 
@@ -18,13 +19,13 @@ Theo `do_thi.json`, bài dò từ gốc lên. Ở mỗi mảnh, `adapt8.js` hỏ
 | Vị trí | Mảnh, `can` | Mức 1 (theo thứ tự hỏi) | Mức 2 |
 |---|---|---|---|
 | **KC:T3** (mới) | T3, không cần mảnh nào | T3-01 (Â → B̂, góc kề hay góc đối), T3-02 (OB từ hai đường chéo, bẫy đường chéo bằng nhau) | T3-03 (cạnh từ chu vi) |
-| KC:T2 | T2, không cần mảnh nào | T2-04 (chọn một dấu hiệu), T2-05 (góc hình thang cân) | T2-01, T2-02, T2-03 |
-| KC:T4 | T4, cần T3 | T4-04 (hai cặp cạnh song song là hình gì), T4-05 (DEGH, đề gốc Chương Mỹ) | T4-01, T4-02, T4-03 |
+| KC:T2 | T2, không cần mảnh nào | T2-04 (hình thang có hai đường chéo bằng nhau là hình gì), T2-05 (góc hình thang cân) | T2-01, T2-02, T2-03 |
+| KC:T4 | T4, cần T3 | T4-04 (hai cặp cạnh song song là hình gì), T4-05 (đã có AB // CD, cần thêm điều kiện gì) | T4-01, T4-02, T4-03 |
 | KC:T5 | T5, cần T4 | T5-05 (hình bình hành có đường chéo bằng nhau), T5-06 (định nghĩa hình chữ nhật) | T5-01, T5-02, T5-03, T5-04 |
 | KC:T5-2 | T5 | T5b-01 (AM từ cạnh huyền), T5b-02 (cạnh huyền từ trung tuyến) | T5b-03, T5b-04 |
-| KC:T6 | T6, cần T4 | T6-04 (đường chéo là phân giác), T6-05 (chọn tứ giác là hình thoi) | T6-01, T6-02, T6-03 |
+| KC:T6 | T6, cần T4 | T6-04 (đường chéo là phân giác ⇒ AB = AD), T6-05 (chọn tứ giác là hình thoi) | T6-01, T6-02, T6-03 |
 | KC:T7 | T7, cần T5 và T6 | T7-04 (hình chữ nhật có hai cạnh kề bằng nhau), T7-05 (hình thoi cần thêm gì) | T7-01, T7-02, T7-03 |
-| KC:L1 | L1, không cần mảnh nào | L1-04 (chọn tỉ lệ thức, không số), L1-05 (tỉ số hai đoạn khác đơn vị) | L1-01, L1-02, L1-03 |
+| KC:L1 | L1, không cần mảnh nào | L1-04 (ΔSHK: SM/MH bằng tỉ số nào, không số), L1-05 (tỉ số hai đoạn khác đơn vị) | L1-01, L1-02, L1-03 |
 | KC:L3 | L3, cần L1 và T4 | L3-01 (đường trung bình → cạnh), L3-02 (kệ gỗ: cạnh → đường trung bình) | L3-03, L3-04 |
 | KC:L4 | L4, cần L1 | L4-03 (tỉ số x/y trên hình), L4-04 (chọn tỉ lệ thức, không số) | L4-01, L4-02 |
 | KC:S1 | S1, không cần mảnh nào | S1-05 (số liệu liên tục), S1-06 (phương pháp: quan sát) | S1-01, S1-02, S1-03, S1-04 |
@@ -32,7 +33,7 @@ Theo `do_thi.json`, bài dò từ gốc lên. Ở mỗi mảnh, `adapt8.js` hỏ
 - Trong file, câu mức 1 đứng đầu mỗi vị trí. `build.py` sắp theo `(vị trí, muc)`.
 - T5 có hai vị trí. `itemsFor` hỏi xen kẽ: T5-05 rồi T5b-01, rồi T5-06 rồi T5b-02.
 - Kết quả mô phỏng `node --test toan8/web/test-adapt.mjs` (chạy trên cả ngân hàng lớp 8): **6/6 pass**.
-  - Em vững hết: 28 câu, 23,5 phút.
+  - Em vững hết: 28 câu, 23,8 phút.
   - Em hổng D1: 16 câu, 13 phút.
 
 **Câu mức 1 chỉ đo đúng một mảnh.**
@@ -68,6 +69,22 @@ Gốc của T4, T5, T6. Câu đề thật của T3 chỉ có mô tả (Lê Quý 
 - **T3-01** (mức 1): hình bình hành có Â = 65°, gõ B̂ = 115. Phát triển từ câu tính góc gần nhất (Hát Môn TN6, góc hình thang cân). Đáp án sai: 65 (nhầm góc kề với góc đối), 25 (lấy phụ), 295 (lấy 360° − Â).
 - **T3-02** (mức 1): AC = 10, BD = 6, gõ OB = 3. Nguồn Ngô Sĩ Liên TN6 ý B. Đáp án sai: 5 (coi hai đường chéo bằng nhau), 6 (không chia đôi), 8.
 - **T3-03** (mức 2): mặt kính hình bình hành, AB = 60, chu vi 200, gõ BC = 40. Nguồn Lê Quý Đôn GK, chỉ có mô tả. Đáp án sai: 70 (quên cạnh đối), 50 (chia 4), 140.
+
+## Vòng 3b · sửa sau giải mù vòng 3
+1. **T2-03**: năm phương án cùng một khuôn "HD // AC và …", chỉ khác điều kiện thứ hai. Có 3/5 phương án đúng, và độ dài không còn lộ đáp án.
+2. **T4-02**: tên Hình 2, Hình 5 và đề ghi rõ "O là giao điểm của AC và BD". Chữ O không in trên hình: đã thử 1 600 cách vẽ, cách nào cũng làm chữ O đè nét.
+3. **L3-04**: hình cố ý vẽ lệch, đề ghi "Hình vẽ không đúng tỉ lệ". Trên hình MN không song song AC, nên ý a không trả lời bằng mắt được.
+4. **Câu gần trùng trong cùng vị trí**: hai câu mức 1 của một vị trí không trùng nhau, câu mức 2 không trùng câu mức 1.
+   - T2-04 trở về đúng câu đề gốc ("Hình thang có hai đường chéo bằng nhau là…"), không còn gần trùng T2-01.
+   - T4-05 đổi điều được hỏi: đã có AB // CD, cần thêm điều kiện gì. Bốn phương án cùng độ dài.
+   - L1-04 đổi tam giác (SHK), hướng hình, và hỏi một tỉ số thay vì cả tỉ lệ thức.
+5. **Độ dài phương án mức 1**:
+   - T4-04: "Hình thang cân" đổi thành "Hình thang vuông".
+   - T5-06: bẫy đổi thành "Tứ giác có góc vuông".
+   - T6-04: đổi sang hỏi hệ quả AB = AD, bốn phương án cùng độ dài.
+   - T7-05: bốn phương án viết cùng khuôn "… của nó …".
+   - S1-06: bốn phương pháp viết thành cụm động từ dài gần bằng nhau.
+   - Script đoán theo hình thức giờ không trúng câu nào.
 
 ## Bảng câu (thứ tự như trong file)
 
@@ -106,7 +123,7 @@ Gốc của T4, T5, T6. Câu đề thật của T3 chỉ có mô tả (Lê Quý 
 | KC8H-T7-01 | KC:T7 | 2 | `T7.dau-hieu` | multi | Đông Mỹ (xã Nam Phù) 2025–2026 TN6 | nguyên văn | 1 |
 | KC8H-T7-02 | KC:T7 | 2 | `T7.dau-hieu` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN5 | nguyên văn | 1 |
 | KC8H-T7-03 | KC:T7 | 2 | `T7.dau-hieu` | choice | Hát Môn (xã Hát Môn) 2025–2026 TL3b | nguyên văn | 1 |
-| KC8H-L1-04 | KC:L1 | 1 | `L1.tinh-doan` | choice | Giảng Võ 2 (Ba Đình) 2024–2025 TN5 | nguyên văn | 0,5 |
+| KC8H-L1-04 | KC:L1 | 1 | `L1.tinh-doan` | choice | Đông Mỹ (xã Nam Phù) 2025–2026 TN8 | nguyên văn | 0,5 |
 | KC8H-L1-05 | KC:L1 | 1 | `L1.ti-so-doan` | ans | Hát Môn (xã Hát Môn) 2025–2026 TN4 | nguyên văn | 0,5 |
 | KC8H-L1-01 | KC:L1 | 2 | `L1.tinh-doan` | choice + ans | Giảng Võ 2 (Ba Đình) 2024–2025 TN5 | nguyên văn | 1,5 |
 | KC8H-L1-02 | KC:L1 | 2 | `L1.tinh-doan` | ans + ans | Nguyễn Trường Tộ 2025–2026 TN8 | nguyên văn | 1 |
@@ -138,12 +155,10 @@ URL và nguyên văn câu gốc nằm trong trường `nguon` của mỗi câu; 
 - Thêm bẫy "điều hình nào cũng có".
 - **Câu tính** (T3, T5-2, L1, L3, L4): được dùng máy tính cầm tay. Số liệu được chọn để mỗi lỗi ra một đáp số riêng. L1 và L4 ở mức 2 tách bước chọn tỉ lệ thức khỏi bước tính.
 - **Thứ tự phương án** được xáo bằng seed theo id. Không xáo danh sách "Hình 1…", "Bảng 1…".
-- **Đoán theo hình thức**: script thử lấy phương án dài nhất, ngắn nhất, đầu, cuối.
-  - Các câu chọn-mọi: không cách nào trúng.
-  - 5 câu mức 1 chọn một trong 4 (T4-04, T5-06, T6-04, T7-05, S1-06): đáp án đúng trùng phương án ngắn nhất hoặc dài nhất. Đây là tên hình hoặc tên phương pháp của chính đề gốc, có hai câu (T4-04, T5-06) là do hai phương án bằng độ dài. Đoán mò vẫn chỉ 25%, và em sai câu đầu thì còn câu mức 1 thứ hai.
+- **Đoán theo hình thức**: script thử lấy phương án dài nhất, ngắn nhất, đầu, cuối. Sau vòng 3b, không câu nào trúng đáp án theo cách này.
 
 ## Hình
-- Mọi hình vẽ bằng toạ độ và đúng tỉ lệ, trừ T4-02 (cố ý không đúng tỉ lệ, đề có ghi).
+- Mọi hình vẽ bằng toạ độ và đúng tỉ lệ, trừ T4-02 và L3-04 (cố ý không đúng tỉ lệ, đề có ghi).
 - Đã kiểm bằng assert: song song, trung điểm, chân phân giác, các góc bằng nhau.
 - Nhãn chỉ ghi dữ kiện đề cho. Song song không có kí hiệu trên hình nên luôn ghi bằng chữ.
 - `/tmp/t8-hinh/lib.py` (`check_fig`) mô phỏng đúng `figPts` của `toan9/web/src/diag.js`, rồi kiểm: không tên điểm hay nhãn nào đè nét, đè nhau, đè điểm khác, hay ra ngoài khung. **52 câu: 0 lỗi.**
@@ -173,5 +188,5 @@ URL và nguyên văn câu gốc nằm trong trường `nguon` của mỗi câu; 
    - `T7.dieu-kien-hinh-vuong` không soạn.
 4. **Đáp án sai không hữu hạn** (10/3 ở L4-01, 16/3 ở L1-02): cần quy ước so gần đúng thì máy mới ra mã lỗi.
 5. **Một đáp số sai ứng với hai lỗi** ở L1-01, L1-02, L1-03 (do công thức sai cho đúng số của một đoạn khác). Ý chọn tỉ lệ thức đứng trước tách được hai lỗi.
-6. **T4-02** vẽ cố ý không đúng tỉ lệ. Đây là câu duy nhất như vậy; founder xem có chấp nhận không.
+6. **T4-02 và L3-04** vẽ cố ý không đúng tỉ lệ (đề có ghi), để em không trả lời bằng mắt. Founder xem có chấp nhận không.
 7. **T7-04** giữ lựa chọn "Hình bình hành" của đề gốc. Về lôgic phương án này không sai (hình vuông cũng là hình bình hành), nhưng đề hỏi tên hình cụ thể.

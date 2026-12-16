@@ -126,3 +126,14 @@ Chạy `python3 /tmp/t8-dt/build.py`:
 
 Ý chọn, ý hai ô và ý số chạy qua bộ chấm lớp 6 (`/tmp/t8-dt/multi.mjs`). Kết quả: 0 lỗi. JSON parse được.
 
+
+## Vòng 3b (16/12, giải mù vòng 3; sửa bởi agent kc_nt theo yêu cầu điều phối)
+
+Sửa thẳng `kc_dt.json`, không qua `/tmp/t8-dt/build.py`. Nếu chạy lại build.py thì phải sửa cả `p1_d1.py` và `p5_h1.py`, nếu không sẽ mất hai sửa dưới đây.
+
+| Câu | Đã sửa |
+|---|---|
+| D1-02 | Hai phương án đúng từng là hai phương án duy nhất có dấu trừ. Đổi hai phương án sai: 5x·3y thành −5x·3y, 2x<sup>2</sup>y·y thành −2x<sup>2</sup>y·y. Nay 4/6 phương án âm (2 đúng, 2 sai). Lời giải, lỗ hổng, `kieu_hong` sửa theo. Chấm lại bằng `/tmp/t8-dt/multi.mjs`: đáp án đúng ok, mỗi đáp án sai ra đúng mã. |
+| H1-04 | Nhãn ý thống nhất: "a", "b" (ý đầu trước đây để rỗng). |
+
+Mỗi câu sửa có `sua_vong` bắt đầu bằng "3b (16/12 giải mù): …".
