@@ -48,6 +48,7 @@ document.addEventListener('click', (e) => {
   if (!H || !S || !e.target || !e.target.closest || !e.target.closest('#pause')) return;
   tick();
   save();
+  U0 = null; // làm tiếp thì đếm lại thời gian câu này từ đầu (không tính lúc tạm dừng)
   H.exit();
 });
 // Bấm tab khi đang làm bài: lưu thời gian làm bài trước khi rời màn (pha capture, trước khi tab vẽ màn mới).
@@ -72,11 +73,25 @@ function tick() {
 document.addEventListener('visibilitychange', () =>
   document.visibilityState === 'visible' ? (lastAct = Date.now()) : tick(),
 );
+// Thời gian làm thật của từng câu (cho luật thưởng lượt quay ≥ 4 giây): từ lúc câu hiện tới lúc xong, trừ lúc rời tab.
+// Tạm dừng thì về trang chủ; làm tiếp thì câu hiện lại và đếm lại từ đầu (không tính lúc tạm dừng).
+let HID = 0,
+  hidAt = 0;
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') hidAt = Date.now();
+  else if (hidAt) {
+    HID += Date.now() - hidAt;
+    hidAt = 0;
+  }
+});
+const hidNow = () => HID + (hidAt ? Date.now() - hidAt : 0);
+let U0 = null; // { pos, t, hid } của câu đang hiện
 
-// host = { load(), save(D), code, exit(), onLog?(o), onDone?(summary), onStart?() }
+// host = { load(), save(D), code, exit(), onLog?(o), onDone?(summary), onStart?(), onUnit?({ ms, retry }) }
 // mode: 'intro' (giới thiệu bài) | 'go' (làm tiếp ngay) | 'result'
 export function diag6Mount(host, mode = 'intro') {
   H = host;
+  U0 = null;
   S = H.load();
   if (S && S.plan && !S.done && S.v !== V6) S = null; // bài dở của phiên bản cũ: làm bài mới
   if (mode === 'result' && S && S.done) return result();
@@ -156,6 +171,7 @@ function step() {
     return result();
   }
   const u = S.plan[S.pos];
+  if (!U0 || U0.pos !== S.pos || U0.u !== u) U0 = { pos: S.pos, u, t: Date.now(), hid: hidNow() };
   const P = prg();
   const no = P.done + (u.att ? 0 : 1);
   const prog = Math.round((P.done / P.total) * 100);
@@ -175,7 +191,11 @@ function step() {
   if (u.t === 'bai') return baiUnit(u, head);
   return tbUnit(u, head);
 }
+// host.onUnit({ ms, retry }): một câu vừa xong (không kèm đúng/sai, D-001). retry = câu hỏi lại cùng mảnh.
 const next = () => {
+  const u = S.plan[S.pos];
+  if (U0 && U0.u === u && H.onUnit) H.onUnit({ ms: Date.now() - U0.t - (hidNow() - U0.hid), retry: !!u.att });
+  U0 = null;
   S.pos++;
   save();
   step();

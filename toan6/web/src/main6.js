@@ -2,10 +2,25 @@
 // Tách hẳn khỏi web Toán 7 và Toán 9: cookie riêng t6sid, chỉ gọi /api/t6/*, sự kiện tiền tố t6_.
 // Phần đồng bộ (lưu an toàn lên máy chủ) chép nguyên từ web Toán 9 (toan9/web/src/main.js), chỉ đổi tên API, khoá
 // localStorage, kênh giữa các tab và tiền tố sự kiện: gộp khi 409, bản dự phòng localStorage, keepalive khi rời trang,
-// tín hiệu "đang học", hàng chờ sự kiện theo mã em. Gộp hai bản trạng thái dùng lại mergeT9 (phần chẩn đoán + nlogs).
+// tín hiệu "đang học", hàng chờ sự kiện theo mã em. Gộp hai bản trạng thái: merge6.js (mergeT9 cho phần chẩn đoán +
+// nlogs, mergeGame cho trò chơi "Đội hình trong mơ" ở S.game, port từ lớp 7: game6.js).
 import { ICON, esc } from '../../../toan9/web/src/diag.js';
-import { mergeT9 } from '../../../toan9/web/src/merge9.js';
 import { diag6Mount, diagProgress, PARTS6 } from './diag6.js';
+import { mergeT6 } from './merge6.js';
+import {
+  gameOf,
+  diagUnit,
+  diagFinished,
+  diagLeft,
+  applyGrants,
+  homeCard,
+  squadView,
+  spinOverlay,
+  rewardModal,
+  rulesView,
+  teamRating,
+  GAME6,
+} from './game6.js';
 
 const APP_V = 't6-app-2026-12-16';
 const $ = (id) => document.getElementById(id);
@@ -39,6 +54,8 @@ function syncState(st) {
 }
 // Các tab cùng máy báo nhau khi vừa lưu, để tab kia gộp bản mới (không đè nhau)
 const BC = typeof BroadcastChannel === 'function' ? new BroadcastChannel('t6state') : null;
+// mã các lần chị thưởng đã nằm trong bản trạng thái máy chủ nhận (chỉ báo "đã nhận" những lần này)
+const PUSHED_GRANTS = new Set();
 let saveT = null,
   saving = false,
   again = false,
@@ -65,10 +82,13 @@ const keepInto = (old, neu) => {
 };
 function mergeIn(srv) {
   const mine = (S.nlogs || 0) - BASE_N;
-  S = keepInto(S, mergeT9({ ...S }, srv));
+  S = keepInto(S, mergeT6({ ...S }, srv));
   S.nlogs = Math.max(S.nlogs || 0, ((srv && srv.nlogs) || 0) + Math.max(0, mine));
   BASE_N = (srv && srv.nlogs) || 0;
+  srvGrants(srv);
 }
+// các lần chị thưởng đã có trong bản máy chủ: báo "đã nhận" được
+const srvGrants = (st) => ((st && st.game && st.game.grantIds) || []).forEach((id) => PUSHED_GRANTS.add(id));
 // Bản sao trên trình duyệt (giống Toán 7 giữ trạng thái ở localStorage): mất mạng rồi đóng trang, hoặc hết phiên giữa
 // chừng, lần vào sau gộp bản này với bản máy chủ, không mất phần chưa gửi.
 const LK = () => 't6s:' + ((S && S.code) || '');
@@ -98,11 +118,13 @@ async function push(keep) {
     let tries = 0;
     for (;;) {
       const body = JSON.stringify({ state: S, baseRev: REV });
+      const gids = (S.game && S.game.grantIds) || [];
       // keepalive chỉ khi vừa giới hạn 64KB của trình duyệt; lớn hơn thì gửi thường (bản dự phòng localStorage lo phần còn lại)
       const r = await api('state', { method: 'PUT', keepalive: !!keep && body.length < 60000, body });
       if (r.status === 200) {
         REV = r.body.rev;
         BASE_N = S.nlogs || 0;
+        gids.forEach((id) => PUSHED_GRANTS.add(id));
         if (!dirty) backup(false);
         if (BC) BC.postMessage({ rev: REV });
         syncState(dirty ? 'saving' : 'ok');
@@ -143,6 +165,15 @@ const fp = (x) =>
   JSON.stringify([
     x.nlogs || 0,
     x.diag ? [x.diag.pos || 0, !!x.diag.done, (x.diag.logs || []).length] : null,
+    x.game
+      ? [
+          x.game.got || 0,
+          x.game.used || 0,
+          (x.game.coll || []).length,
+          JSON.stringify(x.game.xi || {}),
+          !!x.game.gift,
+        ]
+      : null,
   ]);
 // Lấy bản máy chủ và gộp vào (khi quay lại tab, khi tab khác vừa lưu): không mất phần nào của hai bên
 async function pull() {
@@ -164,8 +195,9 @@ if (BC) BC.onmessage = (e) => e.data && e.data.rev !== REV && pull();
 // (không làm mất câu đang làm).
 function rerender() {
   const A = app();
-  if (!A || A.querySelector('.q, .cur, #chk')) return;
+  if (!A || A.querySelector('.q, .cur, #chk') || document.querySelector('.ovl')) return;
   if ($('cta')) home();
+  else if ($('pitch')) squad();
 }
 // sự kiện: xếp hàng trong trình duyệt, gửi theo lô, không mất khi mất mạng
 const QK = 't6q';
@@ -314,6 +346,7 @@ async function boot() {
   if (r.status !== 200)
     return login(r.status === 0 ? 'Không kết nối được, em kiểm tra mạng rồi tải lại trang nhé.' : '');
   REV = r.body.rev;
+  srvGrants(r.body.state);
   S = r.body.state || { v: 1, code: r.body.code, created: Date.now(), nlogs: 0 };
   BASE_N = S.nlogs || 0;
   S.code = r.body.code;
@@ -333,8 +366,10 @@ async function boot() {
     save();
   } else if (!r.body.state) save();
   else backup(false);
+  gameOf(S);
   ev('open', { rev: REV });
   home();
+  pullGrants();
 }
 function login(msg = '') {
   S = null;
@@ -406,6 +441,7 @@ window.addEventListener('t6sync', (e) => {
 const TABS = [
   ['home', 'home', 'Trang chủ'],
   ['diag', 'diag', 'Chẩn đoán'],
+  ['squad', 'trophy', 'Đội hình'],
 ];
 function setNav(k) {
   document.querySelectorAll('[data-nav]').forEach((b) => {
@@ -444,7 +480,7 @@ function chrome(on, nav) {
     h.dataset.code = S.code;
     h.innerHTML = `<div class="in">${BRAND}<nav class="tabs" aria-label="Mục chính">${TABS.map(([k, ic, t]) => `<button class="tab" type="button" id="tab-${k}" data-nav="${k}">${ICON(ic, 20)}<span>${t}</span></button>`).join('')}</nav><span class="hright"><span class="who"><span class="lbl">Em: </span><b>${esc(S.code)}</b></span><span class="sync" id="sync" role="status"><span class="sdot"></span><span class="lbl"></span></span><button class="btn sm hbtn" id="lo" aria-label="Đăng xuất" title="Đăng xuất">${ICON('out', 16)}<span class="lbl">Đăng xuất</span></button></span></div>`;
     $('lo').onclick = logout;
-    const GO = { home, diag: () => diag('intro') };
+    const GO = { home, diag: () => diag('intro'), squad };
     h.querySelectorAll('[data-nav]').forEach((b) => (b.onclick = () => GO[b.dataset.nav]()));
   }
   setNav(nav);
@@ -481,8 +517,74 @@ function home() {
    <div class="cta"><div class="ey">Bài chẩn đoán</div><button class="btn gold lg full" id="cta">${cta[0]} ${ICON('next')}</button><p class="small">${cta[1]}</p></div></section>
   <section class="card" aria-labelledby="h-parts"><h2 id="h-parts">Bài gồm ba phần</h2><ol class="feat">${PARTS6.map(([ic, t, dd], i) => `<li><span class="tile" aria-hidden="true">${ICON(ic, 22)}</span><div><div class="eyebrow">Phần ${i + 1}</div><b>${t}</b><p class="small mut">${dd}</p></div></li>`).join('')}</ol>
   <p class="notice">${ICON('alert', 18)} <b>Không dùng máy tính cầm tay.</b> Chưa học phần nào thì bấm "Em chưa học phần này", đừng đoán.</p></section>`;
+  // trò chơi: thẻ "Đội hình trong mơ" cạnh phần giới thiệu bài (dưới 980px xếp 1 cột)
+  const parts = app().querySelector('section.card');
+  const wrap = document.createElement('div');
+  wrap.className = 'g6dash';
+  parts.replaceWith(wrap);
+  wrap.appendChild(parts);
+  wrap.insertAdjacentHTML('beforeend', homeCard(G()));
   $('cta').onclick = () => diag(cta[2]);
+  $('gspin').onclick = () => spinOverlay(GH, home);
+  $('gsquad').onclick = squad;
 }
+
+// ---------- trò chơi "Đội hình trong mơ" (game6.js) ----------
+const G = () => gameOf(S);
+const GH = {
+  g: G,
+  save: () => save(),
+  ev: (k, o) => ev(k, o), // t6_spin, t6_pick, t6_skip, t6_place, t6_gift, t6_wish (cùng tên lớp 7, thêm t6_)
+  toast: (m) => toast(m),
+  app,
+  home: () => home(),
+  squad: () => squad(),
+};
+function squad() {
+  chrome(true, 'squad');
+  window.scrollTo(0, 0);
+  if (!G().introSeen) return rulesView(GH);
+  squadView(GH);
+}
+// nhận lượt: ghi sự kiện, báo nhẹ (toast). Không bao giờ kèm thông tin đúng/sai.
+function gotSpin(n, why) {
+  if (!n) return;
+  ev('award', { n, why });
+  save();
+  toast(`+${n} lượt quay · ${why}`);
+}
+// Chị thưởng lượt quay ở /chi (bảng spin_grants): trang em tự nhận mỗi phút. Chỉ báo "đã nhận" (ack) khi bản trạng
+// thái có mã lần thưởng đó đã lưu lên máy chủ; chưa lưu được thì lần sau nhận lại, g.grantIds chặn cộng 2 lần.
+let grBusy = false;
+async function pullGrants() {
+  if (!S || grBusy) return;
+  grBusy = true;
+  try {
+    const r = await api('grants');
+    const gs = (r.status === 200 && r.body && r.body.grants) || [];
+    if (!gs.length) return;
+    const n = applyGrants(G(), gs);
+    if (n) {
+      ev('award', { n, why: 'Chị thưởng', grants: gs.map((x) => x.id) });
+      toast(`+${n} lượt quay · Chị thưởng: ${gs.map((x) => x.reason).join(', ')}`);
+      clearTimeout(saveT);
+      saveT = null;
+      dirty = true;
+      await push();
+      rerender();
+    }
+    const ids = gs.map((x) => x.id).filter((id) => PUSHED_GRANTS.has(id));
+    if (ids.length) await api('grants/ack', { method: 'POST', body: JSON.stringify({ ids }) });
+  } catch {
+    // thử lại lần sau
+  } finally {
+    grBusy = false;
+  }
+}
+setInterval(pullGrants, 60e3);
+document.addEventListener('visibilitychange', () => {
+  if (S && document.visibilityState === 'visible') pullGrants();
+});
 
 // ---------- bài chẩn đoán ----------
 function diag(mode) {
@@ -500,8 +602,18 @@ function diag(mode) {
       onStart: () => ev('diag_start', {}),
       onRetry: (o) => ev('retry', o),
       onLog: (o) => log({ src: 'diag', ...o }),
+      // trò chơi: câu làm nghiêm túc (≥ 4 giây làm thật) được tính, đủ 6 câu +1 lượt; không phụ thuộc đúng/sai
+      onUnit: (o) => {
+        const n = diagUnit(G(), o);
+        save();
+        if (n) {
+          ev('award', { n, why: GAME6.DIAG_PER + ' câu bài chẩn đoán' });
+          rewardModal(GH);
+        }
+      },
       onDone: (R) => {
         ev('diag_done', { kc: Object.fromEntries(Object.entries(R.kc).map(([k, r]) => [k, r.st])) });
+        gotSpin(diagFinished(G()), 'Làm xong bài chẩn đoán');
         save();
       },
     },
@@ -514,5 +626,9 @@ window.__t6app = {
     return S;
   },
   home,
+  squad,
+  pullGrants,
+  team: () => teamRating(G()),
+  left: () => diagLeft(G()),
 };
 boot();

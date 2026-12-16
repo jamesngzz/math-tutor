@@ -114,7 +114,7 @@ test('Toán 6: làm hết bài chẩn đoán bằng đáp án đúng, tải lạ
   await login6(page, code, password);
   await expect(page.getByRole('heading', { name: `Chào em ${code}` })).toBeVisible();
   await expect(page.locator('#tab-diag')).toBeVisible();
-  expect(await page.locator('.tabs .tab').count()).toBe(2);
+  expect(await page.locator('.tabs .tab').count()).toBe(3);
   expect(await page.locator('a[href]').count()).toBe(0);
   await page.locator('#cta').click();
   await expect(page.getByText('Không dùng máy tính cầm tay.').first()).toBeVisible();
@@ -123,6 +123,8 @@ test('Toán 6: làm hết bài chẩn đoán bằng đáp án đúng, tải lạ
   let reloaded = false;
   for (let i = 0; i < 200; i++) {
     if (await page.getByRole('heading', { name: 'Kết quả bài chẩn đoán' }).isVisible()) break;
+    // máy chậm: câu làm quá 4 giây thì có thể nhận lượt quay giữa bài → "Để sau, làm tiếp"
+    if (await page.locator('#ds').isVisible()) await page.locator('#ds').click();
     await expect(page.locator('#chk, #nx').first()).toBeVisible();
     // D-001: trong bài không có dấu đúng/sai
     expect(await page.locator('.okb, .stp.ok, .stp.no').count()).toBe(0);
@@ -192,4 +194,170 @@ test('Toán 6: chưa đăng nhập thì API /api/t6 từ chối, trang không g�
   await page.goto('/toan6');
   await expect(page.locator('#lf')).toBeVisible();
   expect(api.every((p) => p.startsWith('/api/t6/'))).toBe(true);
+});
+
+// ---------- trò chơi "Đội hình trong mơ" ----------
+type G6 = {
+  spins: number;
+  got: number;
+  coll: string[];
+  xi: Record<string, string>;
+  diagCnt: number;
+  hist: unknown[];
+};
+const game6 = (page: Page) =>
+  page.evaluate(() => (window as unknown as { __t6app: { S: { game: G6 } } }).__t6app.S.game);
+const saved = (page: Page) => expect(page.locator('#sync .lbl')).toHaveText('Đã lưu', { timeout: 15_000 });
+
+test('Toán 6 · trò chơi: làm 6 câu nghiêm túc → nhận 1 lượt → quay thẻ → xếp vào đội; câu quá nhanh không tính', async ({
+  page,
+  browser,
+}) => {
+  test.setTimeout(180_000);
+  const code = `T6-G${Date.now() % 100000}`;
+  const password = await createStudent(browser, code);
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await login6(page, code, password);
+  await expect(page.getByRole('heading', { name: `Chào em ${code}` })).toBeVisible();
+
+  // trang chủ: thẻ Đội hình trong mơ (sân nhỏ, số lượt, nút Quay thẻ) + tab Đội hình
+  const team = page.locator('.teamc');
+  await expect(team.getByRole('heading', { name: 'Đội hình trong mơ' })).toBeVisible();
+  await expect(team.locator('.mpitch span')).toHaveCount(11);
+  await expect(page.locator('#gspins')).toHaveText('0');
+  await expect(page.locator('#gspin')).toBeDisabled();
+  await expect(page.locator('#tab-squad')).toBeVisible();
+
+  await page.locator('#cta').click();
+  await page.locator('#new').click();
+  // câu 1 làm thật nhanh (dưới 4 giây): không được tính
+  await answer(page, await readStep(page));
+  await expect.poll(async () => (await game6(page)).diagCnt).toBe(0);
+  // 6 câu tiếp, mỗi câu làm ≥ 4 giây
+  for (let i = 0; i < 40 && !(await page.locator('.ovl').isVisible()); i++) {
+    await page.waitForTimeout(4200);
+    await answer(page, await readStep(page));
+  }
+  const ov = page.locator('.ovl');
+  await expect(ov.getByRole('heading', { name: 'Em nhận 1 lượt quay!' })).toBeVisible();
+  // D-001: thông báo không nói gì về đúng/sai, không lộ điểm
+  await expect(ov).not.toContainText(/đúng|sai|điểm/i);
+  let g = await game6(page);
+  expect(g.diagCnt).toBe(6);
+  expect(g.got).toBe(1);
+  expect(g.spins).toBe(1);
+
+  // Quay ngay: 3 thẻ, tranh minh hoạ, chọn 1 → vào đội
+  await ov.locator('#qn').click();
+  await expect(page.locator('.ovl [data-pick]')).toHaveCount(3);
+  await expect(page.locator('.ovl')).toContainText('tranh minh hoạ');
+  await page.locator('.ovl [data-pick]').first().click();
+  await expect(page.locator('.ovl h2')).toContainText('Đã chọn');
+  await page.locator('#ok2').click();
+  await expect(page.locator('.ovl')).toHaveCount(0);
+  // vẫn ở câu đang làm, làm tiếp được
+  await expect(page.locator('#chk, #nx').first()).toBeVisible();
+  g = await game6(page);
+  expect(g.spins).toBe(0);
+  expect(g.coll.length).toBe(1);
+  expect(Object.values(g.xi)).toEqual(g.coll);
+  const name = g.coll[0];
+  await saved(page);
+
+  // tab Đội hình: lần đầu xem luật chơi, rồi tới sân
+  await page.locator('#tab-squad').click();
+  await expect(page.getByRole('heading', { name: 'Trò chơi: Đội hình trong mơ' })).toBeVisible();
+  await page.locator('#nx').click();
+  await expect(page.getByRole('heading', { name: 'Cách nhận lượt quay' })).toBeVisible();
+  await page.locator('#nx').click();
+  await expect(page.getByRole('heading', { name: 'Đội hình của em' })).toBeVisible();
+  await expect(page.locator('#pitch .slot')).toHaveCount(11);
+  await expect(page.locator('#pitch [data-card]')).toHaveCount(1);
+  await expect(page.locator('#trate')).not.toHaveText('–');
+  await expect(page.getByText('tranh minh hoạ').first()).toBeVisible();
+  // kéo cầu thủ về ghế dự bị
+  const onPitch = page.locator('#pitch [data-card]');
+  const from = (await onPitch.boundingBox())!;
+  const to = (await page.locator('#bench').boundingBox())!;
+  await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(from.x + 40, from.y + 40, { steps: 4 });
+  await page.mouse.move(to.x + 20, to.y + 20, { steps: 8 });
+  await page.mouse.up();
+  await expect(page.locator('#bench [data-card]')).toHaveCount(1);
+  await expect(page.locator('#pitch [data-card]')).toHaveCount(0);
+  // bấm thẻ rồi bấm vị trí sáng màu: xếp lại vào sân
+  await page.locator('#bench [data-card]').click();
+  await expect(page.locator('#pitch .slot.can').first()).toBeVisible();
+  await page.locator('#pitch .slot.can').first().click();
+  await expect(page.locator(`#pitch [data-card="${name}"]`)).toHaveCount(1);
+  await saved(page);
+
+  // tải lại: đội hình còn nguyên (lưu ở máy chủ, trong state lớp 6)
+  await page.reload();
+  await expect(page.locator('.teamc .mpitch span:not(.e)')).toHaveCount(1);
+  await page.locator('#tab-squad').click();
+  await expect(page.locator(`#pitch [data-card="${name}"]`)).toHaveCount(1);
+  // chỉ dùng khoá localStorage của lớp 6
+  const keys = await page.evaluate(() => Object.keys(localStorage));
+  expect(keys.every((k) => k.startsWith('t6'))).toBe(true);
+  expect(errors, errors.join('\n')).toEqual([]);
+});
+
+test('Toán 6 · trò chơi: chị thưởng lượt ở /chi → em lớp 6 nhận; em lớp 7 không thấy gì của lớp 6', async ({
+  page,
+  browser,
+}) => {
+  test.setTimeout(90_000);
+  const code = `T6-R${Date.now() % 100000}`;
+  const password = await createStudent(browser, code);
+  await login6(page, code, password);
+  await expect(page.locator('#gspins')).toHaveText('0');
+
+  const chi = await browser.newPage();
+  await loginChi(chi);
+  await chi.locator(`[data-s="${code}"]`).click();
+  const answers = ['3', 'Đi học đúng giờ'];
+  chi.on('dialog', (d) => d.accept(answers.shift()));
+  await chi.locator('#gsp').click();
+  await expect(chi.locator('#rm')).toContainText('Đã thưởng +3');
+  await chi.close();
+
+  // trang em tự nhận (mỗi phút, và mỗi lần mở trang): tải lại để không phải đợi
+  await page.reload();
+  await expect(page.locator('#gspins')).toHaveText('3', { timeout: 20_000 });
+  await expect(page.locator('#gspin')).toBeEnabled();
+  await saved(page);
+  // đã báo nhận: không còn lệnh thưởng chờ, tải lại không cộng lần 2
+  await expect
+    .poll(async () => (await (await page.request.get('/api/t6/grants')).json()).grants.length)
+    .toBe(0);
+  await page.reload();
+  await expect(page.locator('#gspins')).toHaveText('3');
+  const g = await game6(page);
+  expect(g.got).toBe(3);
+  expect(g.hist).toEqual([expect.objectContaining({ n: 3, why: 'Chị thưởng: Đi học đúng giờ' })]);
+  // quay ngay từ trang chủ
+  await page.locator('#gspin').click();
+  await page.locator('.ovl [data-pick]').nth(2).click();
+  await page.locator('#ok2').click();
+  await expect(page.locator('#gspins')).toHaveText('2');
+
+  // em lớp 7 (mã TEST, seed): API lớp 6 từ chối, trạng thái lớp 7 không có gì của lớp 6
+  const ctx7 = await browser.newContext();
+  const p7 = await ctx7.newPage();
+  await p7.goto('/s/test-token-local-0001');
+  await expect(p7.locator('#sdot')).toHaveClass(/\bok\b/, { timeout: 20_000 });
+  expect((await p7.request.get('/api/t6/grants')).status()).toBe(401);
+  expect((await p7.request.get('/api/t6/me')).status()).toBe(401);
+  const me7 = await (await p7.request.get('/api/me')).json();
+  expect(JSON.stringify(me7)).not.toContain(code);
+  expect(JSON.stringify(me7)).not.toContain('Đi học đúng giờ');
+  const gr7 = await (await p7.request.get('/api/grants')).json();
+  expect(JSON.stringify(gr7)).not.toContain('Đi học đúng giờ');
+  await ctx7.close();
+  // và ngược lại: phiên lớp 6 không gọi được API lớp 7
+  expect((await page.request.get('/api/grants')).status()).toBe(401);
+  expect((await page.request.get('/api/me')).status()).toBe(401);
 });

@@ -68,4 +68,14 @@ describe('t6Regressions', () => {
     expect(t6Regressions({ ...cur, diag: { done: false } }, cur)).toContain('diag');
     expect(t6Regressions({}, cur).length).toBe(2);
   });
+  it('trò chơi: số lượt đã nhận và số cầu thủ không được giảm (lượt còn, đội hình thì được đổi)', () => {
+    const g = { nlogs: 5, game: { got: 3, spins: 1, coll: ['Messi', 'Pelé'], xi: { ST: 'Pelé' } } };
+    expect(
+      t6Regressions({ nlogs: 5, game: { got: 4, spins: 0, coll: ['Messi', 'Pelé', 'Kane'], xi: {} } }, g),
+    ).toEqual([]);
+    expect(t6Regressions({ nlogs: 5, game: { got: 2, coll: ['Messi', 'Pelé'] } }, g)).toEqual(['game.got']);
+    expect(t6Regressions({ nlogs: 5, game: { got: 3, coll: ['Messi'] } }, g)).toEqual(['game.coll']);
+    expect(t6Regressions({ nlogs: 5 }, g)).toEqual(['game.got', 'game.coll']);
+    expect(t6Regressions(g, { nlogs: 5 })).toEqual([]);
+  });
 });

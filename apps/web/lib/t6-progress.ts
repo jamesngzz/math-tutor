@@ -1,9 +1,15 @@
 /**
  * Chống ghi lùi trạng thái Toán 6 (giống lib/t9-progress.ts): bản mới không được ít câu đã làm hơn,
- * không được làm mất cờ "đã xong" của bài chẩn đoán.
+ * không được làm mất cờ "đã xong" của bài chẩn đoán. Trò chơi "Đội hình trong mơ" (S.game, giống lớp 7 ở
+ * lib/progress.ts): số lượt đã nhận không giảm, số cầu thủ trong bộ sưu tập không giảm.
  */
-type T6State = { nlogs?: number; diag?: { done?: boolean } };
+type T6State = {
+  nlogs?: number;
+  diag?: { done?: boolean };
+  game?: { got?: unknown; coll?: unknown };
+};
 const num = (x: unknown) => (typeof x === 'number' && Number.isFinite(x) ? x : 0);
+const len = (x: unknown) => (Array.isArray(x) ? x.length : 0);
 
 export function t6Regressions(next: unknown, cur: unknown): string[] {
   const n = (next ?? {}) as T6State,
@@ -11,5 +17,7 @@ export function t6Regressions(next: unknown, cur: unknown): string[] {
   const out: string[] = [];
   if (num(n.nlogs) < num(c.nlogs)) out.push('nlogs');
   if (c.diag?.done && !n.diag?.done) out.push('diag');
+  if (num(n.game?.got) < num(c.game?.got)) out.push('game.got');
+  if (len(n.game?.coll) < len(c.game?.coll)) out.push('game.coll');
   return out;
 }
