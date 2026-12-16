@@ -1685,7 +1685,7 @@
       "p ∈ BC(160, 96, 192)",
       "p ∈ ƯC(96, 192)",
       "p ∈ ƯC(160, 96, 192)",
-      "p ∈ B(160 + 96 + 192)",
+      "p ∈ Ư(160 + 96 + 192)",
       "p ∈ BC(96, 192)"
      ],
      "chon_mot_lan": true,
@@ -1705,9 +1705,9 @@
        "lo_hong": "Bỏ sót một loại đồ (vở) khi xét điều kiện chia đều."
       },
       {
-       "dap_an": "p ∈ B(160 + 96 + 192)",
-       "ma": "GOP_TONG_BOI",
-       "lo_hong": "Gộp ba loại đồ thành tổng 448 món và nhầm sang bội."
+       "dap_an": "p ∈ Ư(160 + 96 + 192)",
+       "ma": "GOP_TONG_UOC",
+       "lo_hong": "Gộp tổng số đồ vật rồi lấy ước của tổng, không xét riêng từng loại phải chia hết cho p"
       },
       {
        "dap_an": "p ∈ BC(96, 192)",
@@ -1787,7 +1787,7 @@
    ],
    "phut": 3,
    "kiem_tra": "Vòng 5: /tmp/fix6/verify5.py (duyệt k, p, t từ 1 đến 1999) — chỉ phương án đúng tương đương với điều kiện chia đều; phương án sai không tương đương (p = 3; các phương án bội sai chiều); ý b 32. Đoán theo hình thức: đều trượt.",
-   "sua_vong": "5 (16/12 tự kiểm): viết lại ý a ngắn, cụ thể: \"chia đều được … vào p phần thưởng khi nào?\", 5 điều kiện kí hiệu tập hợp (ƯC ba số / BC ba số / ƯC bỏ sót vở / BC bỏ sót vở / B của tổng), không có chữ \"nhất\"; bỏ các phương án \"= ƯCLN\", \"= BCNN\", \"= tổng\".",
+   "sua_vong": "5 (16/12 tự kiểm): viết lại ý a ngắn, cụ thể: \"chia đều được … vào p phần thưởng khi nào?\", 5 điều kiện kí hiệu tập hợp (ƯC ba số / BC ba số / ƯC bỏ sót vở / BC bỏ sót vở / B của tổng), không có chữ \"nhất\"; bỏ các phương án \"= ƯCLN\", \"= BCNN\", \"= tổng\". | 6 (16/12 giải mù lại): \"B(tổng)\" là phương án duy nhất không cùng khuôn ƯC/BC nên dễ loại; đổi thành \"Ư(tổng)\" để cả 5 phương án cùng khuôn.",
    "sua_vong_4": "4 (16/12): viết lại ý a: hỏi về một số phần thưởng chia được (chưa cần nhiều nhất), 6 khẳng định kí hiệu (p ∈ ƯC / p = ƯCLN / p ∈ BC / p = BCNN / p ∈ B(tổng) / p = tổng), để chữ \"nhiều nhất\" không chỉ ra ƯCLN; bỏ chú thích."
   },
   {

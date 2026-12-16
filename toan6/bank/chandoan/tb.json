@@ -399,6 +399,7 @@
    "thieu_dong": true,
    "loc": [
     "G0",
+    "G1",
     "L0",
     "G2",
     "L2"
@@ -415,7 +416,7 @@
    ],
    "phut": 1.5,
    "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: ƯCLN(171, 63, 27) = 9; 171 : 9 = 19; 63 : 9 = 7; 27 : 9 = 3. Lời giải chỉ thiếu dòng lập luận sau dòng gọi ẩn.",
-   "sua_vong": "5 (16/12 tự kiểm): thêm G0, L0 vào loc (chỗ thiếu lập luận có thể nhìn là trước/tại dòng tính ƯCLN).",
+   "sua_vong": "5 (16/12 tự kiểm): thêm G0, L0 vào loc (chỗ thiếu lập luận có thể nhìn là trước/tại dòng tính ƯCLN). | 6 (16/12 giải mù lại): nhận thêm khe sau dòng 1 (thiếu lập luận đặt ở đâu giữa dòng tính ƯCLN và dòng gọi ẩn đều hợp lý).",
    "sua_vong_4": "4 (16/12): đổi vị trí lỗi: tính ƯCLN ở dòng 1, gọi ẩn ở dòng 2, thiếu lập luận ở khe sau dòng 2 (loc G2, L2)."
   },
   {
