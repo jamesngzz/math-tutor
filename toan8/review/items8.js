@@ -24,6 +24,22 @@ try {
 } catch {
   MANH = {};
 }
+// Cây dò gốc (do_thi.json, founder 16/12 21h): xếp mảnh theo tầng, từ gốc lên; ghi mảnh cần qua trước
+let G = { manh: [], bai: [], trinh_bay: [] };
+try {
+  G = await (await fetch('/t8bank/do_thi.json', { cache: 'no-store' })).json();
+} catch {
+  // chưa có đồ thị
+}
+const GM = Object.fromEntries(G.manh.map((m) => [m.ma, m]));
+const LAYER = {};
+const lay = (k) =>
+  LAYER[k] ?? (LAYER[k] = GM[k] && GM[k].can.length ? 1 + Math.max(...GM[k].can.map(lay)) : 0);
+G.manh.forEach((m) => lay(m.ma));
+const manhOfSlot = (v) => G.manh.find((m) => m.vi_tri.includes(v));
+const canOf = (v) =>
+  (manhOfSlot(v) || G.bai.find((b) => b.vi_tri === v) || G.trinh_bay.find((t) => t.vi_tri === v) || {}).can ||
+  [];
 const ITEMS = {};
 const ORDER = [];
 const BY = {};
@@ -37,7 +53,12 @@ for (const f of FILES)
     BY[c.vi_tri].push(c.id);
   }
 const TBL = (RAW.tb && RAW.tb.quy_uoc && RAW.tb.quy_uoc.loai) || {};
-const partOf = (v) => (v.startsWith('KC:') ? 'kc' : v.startsWith('BAI:') ? 'bai' : 'tb');
+const partOf = (v) => {
+  if (v.startsWith('BAI:')) return 'bai';
+  if (v.startsWith('TB:')) return 'tb';
+  const m = manhOfSlot(v);
+  return m ? 'tang' + LAYER[m.ma] : 'kc';
+};
 const titleOf = (v) => {
   const k = v.split(':')[1];
   if (v.startsWith('KC:')) return `${k} · ${MANH[k.replace(/-\d+$/, '')] || ''}`.trim();
@@ -47,16 +68,40 @@ const titleOf = (v) => {
   const nm = (first && first.ten_hien) || (typeof VT[k] === 'string' ? VT[k] : VT[k] && VT[k].ten) || '';
   return `${k}${nm ? ' · ' + nm : first && first.dang ? ' · ' + first.dang : ''}`;
 };
-const RANK = { kc: 0, bai: 1, tb: 2 };
-export const SLOTS = ORDER.map((v) => ({ id: v, part: partOf(v), k: v, title: titleOf(v), ids: BY[v] })).sort(
-  (a, b) => RANK[a.part] - RANK[b.part],
-);
+const needTxt = (v) => {
+  const c = canOf(v);
+  return c.length ? ` (cần qua: ${c.join(', ')})` : v.startsWith('KC:') ? ' (gốc)' : '';
+};
+const rank = (p) => (p.startsWith('tang') ? +p.slice(4) : p === 'kc' ? 50 : p === 'bai' ? 100 : 200);
+// câu mức 1 (câu dò gốc) lên trước trong mỗi vị trí
+for (const v of ORDER) BY[v].sort((a, b) => (ITEMS[a].muc || 1) - (ITEMS[b].muc || 1));
+export const SLOTS = ORDER.map((v) => ({
+  id: v,
+  part: partOf(v),
+  k: v,
+  title: titleOf(v) + needTxt(v),
+  ids: BY[v],
+})).sort((a, b) => rank(a.part) - rank(b.part));
 export const PARTS = {
-  kc: 'Phần 1 · Kiến thức',
-  bai: 'Phần 2 · Bài kiểu đề',
-  tb: 'Phần 3 · Tìm lỗi trình bày',
+  ...Object.fromEntries(
+    [...new Set(Object.values(LAYER))]
+      .sort((a, b) => a - b)
+      .map((t) => [
+        'tang' + t,
+        t === 0 ? 'Tầng 0 · Mảnh gốc (hỏi trước)' : `Tầng ${t} · chỉ hỏi khi đã qua mảnh tầng dưới`,
+      ]),
+  ),
+  kc: 'Mảnh chưa xếp vào cây',
+  bai: 'Câu dạng đề · chỉ hỏi khi đã qua đủ mảnh cấu thành',
+  tb: 'Tìm lỗi trình bày · ở cuối, nếu còn thời gian',
 };
 export const seedFor = () => 0;
+export const slotNote = (slot, n) =>
+  slot.part.startsWith('tang')
+    ? `${n} câu. Em gặp câu mức 1 đầu tiên; đúng ngay là qua mảnh này. Sai hoặc bấm "chưa làm được" thì hỏi câu mức 1 thứ hai: đúng là "chưa chắc" (vẫn cho lên), sai là GỐC HỔNG và không hỏi các mảnh phía trên cần nó. Câu mức 2 dùng cho câu hỏi lại và tự luyện.`
+    : slot.part === 'bai'
+      ? `${n} bài. Chỉ hỏi khi em đã qua đủ các mảnh cấu thành; đo việc ghép các kỹ năng.`
+      : `${n} lời giải. Ở cuối bài, tối đa 2 câu, chỉ loại lỗi thuộc nhánh em đã qua.`;
 export const variety = (slot) => slot.ids.length;
 
 const KIND = {
@@ -139,7 +184,7 @@ export function build(slot, id) {
     out.ys.push({
       lab: yr.lab,
       skill: yr.skill,
-      kind: KIND[yr.kind] || yr.kind,
+      kind: `${KIND[yr.kind] || yr.kind}${c.muc === 2 ? ' · mức 2 (câu hỏi lại, tự luyện)' : ' · mức 1 (câu dò gốc)'}`,
       fields: [{ path: `y[${i}].hoi`, label: `Ý ${yr.lab || ''}`.trim(), html: yr.ask || '' }],
       answer: sup(txt(yr.ans)) + (yr.unit ? ' ' + yr.unit : ''),
       acc: yr.acc.map(txt).map(sup),

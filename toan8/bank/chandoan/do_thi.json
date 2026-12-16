@@ -1,0 +1,45 @@
+{
+  "_ghi_chu": "Bài chẩn đoán lớp 8 dò gốc thích ứng (founder 16/12 21h): chỉ trong lớp 8, TỪ GỐC LÊN, tối đa 30 phút, tìm lỗi trình bày ở cuối. Một mảnh chỉ được hỏi khi mọi mảnh trong `can` đã qua. Mỗi mảnh: hỏi câu mức 1 đầu tiên; đúng ngay → qua; sai (hoặc 'chưa làm được') → hỏi câu mức 1 thứ hai: đúng → 'chưa chắc' (vẫn cho lên), sai → 'hổng' (dừng: mọi mảnh phía trên cần nó ghi 'chưa đo vì gốc hổng'). Câu dạng đề (BAI) chỉ hỏi khi mọi mảnh trong `can` đã qua; tìm lỗi trình bày (TB) chỉ hỏi loại có nhánh đã qua, khi còn thời gian.",
+  "thoi_gian_toi_da_phut": 30,
+  "du_tru_cuoi_phut": 3,
+  "manh": [
+    { "ma": "D1", "ten": "Đơn thức nhiều biến", "can": [], "vi_tri": ["KC:D1"] },
+    { "ma": "D3", "ten": "Cộng, trừ đa thức", "can": ["D1"], "vi_tri": ["KC:D3"] },
+    { "ma": "D4", "ten": "Nhân đơn thức, nhân đa thức", "can": ["D1"], "vi_tri": ["KC:D4"] },
+    { "ma": "D5", "ten": "Chia đơn thức, chia đa thức cho đơn thức", "can": ["D4"], "vi_tri": ["KC:D5"] },
+    { "ma": "H1", "ten": "Bình phương của một tổng, một hiệu", "can": ["D4", "D3"], "vi_tri": ["KC:H1", "KC:H1-2"] },
+    { "ma": "H2", "ten": "Hiệu hai bình phương", "can": ["D4"], "vi_tri": ["KC:H2"] },
+    { "ma": "H3", "ten": "Lập phương của một tổng, một hiệu", "can": ["H1"], "vi_tri": ["KC:H3"] },
+    { "ma": "H4", "ten": "Tổng, hiệu hai lập phương", "can": ["H3"], "vi_tri": ["KC:H4"] },
+    { "ma": "P1", "ten": "Đặt nhân tử chung", "can": ["D4"], "vi_tri": ["KC:P1"] },
+    { "ma": "P2", "ten": "Phân tích bằng hằng đẳng thức", "can": ["H1", "H2"], "vi_tri": ["KC:P2"] },
+    { "ma": "P3", "ten": "Nhóm hạng tử, phối hợp", "can": ["P1", "P2"], "vi_tri": ["KC:P3", "KC:P3-2"] },
+    { "ma": "P4", "ten": "Tìm x bằng tích bằng 0", "can": ["P1"], "vi_tri": ["KC:P4"] },
+    { "ma": "T3", "ten": "Hình bình hành: tính chất", "can": [], "vi_tri": ["KC:T3"] },
+    { "ma": "T2", "ten": "Hình thang cân", "can": [], "vi_tri": ["KC:T2"] },
+    { "ma": "T4", "ten": "Hình bình hành: dấu hiệu", "can": ["T3"], "vi_tri": ["KC:T4"] },
+    { "ma": "T5", "ten": "Hình chữ nhật (dấu hiệu, trung tuyến ứng cạnh huyền)", "can": ["T4"], "vi_tri": ["KC:T5", "KC:T5-2"] },
+    { "ma": "T6", "ten": "Hình thoi", "can": ["T4"], "vi_tri": ["KC:T6"] },
+    { "ma": "T7", "ten": "Hình vuông", "can": ["T5", "T6"], "vi_tri": ["KC:T7"] },
+    { "ma": "L1", "ten": "Định lí Thalès", "can": [], "vi_tri": ["KC:L1"] },
+    { "ma": "L4", "ten": "Đường phân giác của tam giác", "can": ["L1"], "vi_tri": ["KC:L4"] },
+    { "ma": "L3", "ten": "Đường trung bình của tam giác", "can": ["L1", "T4"], "vi_tri": ["KC:L3"] },
+    { "ma": "S1", "ten": "Thu thập, phân loại dữ liệu", "can": [], "vi_tri": ["KC:S1"] }
+  ],
+  "bai": [
+    { "vi_tri": "BAI:TL1", "ten": "Rút gọn biểu thức", "can": ["H1", "H2", "D3"] },
+    { "vi_tri": "BAI:TL2", "ten": "Phân tích đa thức thành nhân tử, tìm x", "can": ["P3", "P4"] },
+    { "vi_tri": "BAI:TL3", "ten": "Dữ liệu và đo đạc thực tế", "can": ["S1", "L1"] },
+    { "vi_tri": "BAI:TL4", "ten": "Hình học", "can": ["T5", "T4"] }
+  ],
+  "trinh_bay": [
+    { "vi_tri": "TB:1", "can": ["P4"] },
+    { "vi_tri": "TB:2", "can": ["P2"] },
+    { "vi_tri": "TB:3", "can": ["T4"] },
+    { "vi_tri": "TB:4", "can": ["D3"] },
+    { "vi_tri": "TB:5", "can": ["D3"] },
+    { "vi_tri": "TB:0", "can": [] }
+  ],
+  "trinh_bay_toi_da": 2,
+  "thu_tu_hoi": "Xen kẽ các nhánh (đại số, hình, Thalès, dữ liệu) theo vòng, mỗi vòng lên một tầng, để khi hết giờ các nhánh đều đã đo được phần gốc."
+}

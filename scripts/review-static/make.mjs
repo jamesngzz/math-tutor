@@ -30,7 +30,7 @@ if (LOP === '6') {
   copyDir('toan6/bank/chandoan', 't6bank', /^(kc_\w+|bai|tb)\.json$/);
   copyDir('toan6/research', 't6res', /^manh\.json$/);
 } else {
-  copyDir('toan8/bank/chandoan', 't8bank', /^(kc_\w+|bai|tb)\.json$/);
+  copyDir('toan8/bank/chandoan', 't8bank', /^(kc_\w+|bai|tb|do_thi)\.json$/);
   copyDir('toan8/research', 't8res', /^manh\.json$/);
 }
 
@@ -51,8 +51,8 @@ const alias = {
 };
 for (const b of BOARDS.filter((z) => z.items)) {
   const body = rv.replace(
-    "const { SLOTS, PARTS, build } = await import(window.T_ITEMS || './items.js');",
-    `import * as __M from ${JSON.stringify(R + '/' + b.items)};\nconst { SLOTS, PARTS, build } = __M;`,
+    "const __items = await import(window.T_ITEMS || './items.js');",
+    `import * as __items from ${JSON.stringify(R + '/' + b.items)};`,
   );
   if (body === rv) throw new Error('không thay được dòng import của review.js');
   fs.writeFileSync(`${SRC}/review-${b.v}.js`, body);

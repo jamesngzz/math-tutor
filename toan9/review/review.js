@@ -1,7 +1,10 @@
 // Giao diện bảng duyệt. Dữ liệu chị nhập: { slots: { [slotId]: { status, comment, edits: { 'mãCâu|path': {...} } } },
 //   items: { [mãCâu]: { status, comment } } }. Vòng 3 (14/12): mỗi vị trí là các câu soạn sẵn trong ngân hàng.
 // Bảng dùng chung cho nhiều lớp: trang đặt window.T_ITEMS (module câu) và window.T_KEY (nơi lưu comment).
-const { SLOTS, PARTS, build } = await import(window.T_ITEMS || './items.js');
+const __items = await import(window.T_ITEMS || './items.js');
+const { SLOTS, PARTS, build } = __items;
+// mô tả vị trí: module câu có thể tự viết (lớp 8 dò gốc: câu mức 1 hỏi trước, sai mới hỏi câu thứ hai)
+const slotNote = __items.slotNote || null;
 const TK = window.T_KEY || '';
 const CAPI = '/api/comments' + (TK ? '?k=' + TK : '');
 const LSK = 't' + (TK || '9') + 'review';
@@ -285,7 +288,7 @@ function render() {
          `<button data-st="${k}" class="${(sd.status || '') === k ? 'on ' + (k || 'none') : ''}">${t}</button>`,
      )
      .join('')}</div></div>
-   <div class="small mut">${d.vars.length} câu soạn sẵn (mỗi em gặp một câu; sai ở Phần 1 thì được hỏi thêm một câu khác dạng). Trạng thái ở thanh trên là cho cả vị trí; mỗi câu có nút riêng (phím 1/2/3 áp cho câu đang ở giữa màn hình).</div>
+   <div class="small mut">${slotNote ? slotNote(slot, d.vars.length) : `${d.vars.length} câu soạn sẵn (mỗi em gặp một câu; sai ở Phần 1 thì được hỏi thêm một câu khác dạng).`} Trạng thái ở thanh trên là cho cả vị trí; mỗi câu có nút riêng (phím 1/2/3 áp cho câu đang ở giữa màn hình).</div>
    <div class="cbox"><div class="small mut">Comment chung cho vị trí này (độ phủ, thiếu dạng nào…). Sửa chữ: bật "✎ Sửa chữ" rồi gõ thẳng vào đề, ý hỏi, dòng lời giải, lỗ hổng.</div><textarea id="cmt" placeholder="Ví dụ: thiếu dạng …">${esc(sd.comment)}</textarea></div>
    <div class="jump small">${d.vars.map((v) => `<a href="#v-${esc(v.item.id)}" class="${ID(v.item.id).status || ''}">${esc(v.item.id)}</a>`).join(' ')}</div>
    ${d.vars.map((v) => varHTML(slot, v)).join('')}`;
