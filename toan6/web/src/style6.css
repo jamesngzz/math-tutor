@@ -351,7 +351,8 @@
 .pc.sel {
   outline: 3px solid var(--gold);
 }
-.ghost {
+/* hình cầu thủ đang kéo (game6.js). Không đặt tên .ghost: trùng nút .btn.ghost (16/12) */
+.dragghost {
   position: fixed;
   pointer-events: none;
   z-index: 60;

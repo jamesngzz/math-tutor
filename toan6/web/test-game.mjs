@@ -255,3 +255,11 @@ test('gộp trạng thái lớp 6: phần chẩn đoán theo mergeT9, phần tr�
   assert.equal(gameOf(S2).got, 2);
   assert.deepEqual(gameOf(S2).coll, []);
 });
+
+// 16/12: lớp .ghost của hình cầu thủ đang kéo trùng tên nút phụ .btn.ghost → mọi nút "Em chưa học phần này",
+// "Để sau" bị position: fixed + pointer-events: none (trôi khỏi chỗ, không bấm được). Không đặt lại tên này.
+test('CSS lớp 6 không có luật .ghost đứng riêng (trùng nút .btn.ghost)', async () => {
+  const fs = await import('node:fs');
+  const css = fs.readFileSync(new URL('./src/style6.css', import.meta.url), 'utf8');
+  assert.doesNotMatch(css, /(^|[\s,}])\.ghost\s*[{,]/m);
+});

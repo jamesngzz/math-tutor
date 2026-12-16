@@ -975,11 +975,13 @@ export function figPts(h) {
     if (Math.hypot(dx, dy) < 0.3) {
       dx = x - cx;
       dy = y - cy;
-    }
-    // điểm nằm ngay giữa hình (ví dụ tâm), không có đoạn nào đi ra: đặt tên chéo lên trên-phải, không đè lên điểm
-    if (Math.hypot(dx, dy) < 8) {
-      dx = 1;
-      dy = -1;
+      // điểm nằm ngay giữa hình (ví dụ tâm), không có đoạn nào đi ra: đặt tên chéo lên trên-phải, không đè lên điểm.
+      // Phép kiểm < 8 (pixel) chỉ dùng ở nhánh này: dx, dy ở trên là tổng vector đơn vị (gần như luôn < 8), đặt ngoài
+      // nhánh thì mọi tên điểm đều bị đẩy lên trên-phải (lỗi 16/12, agent soạn đề D2 phát hiện).
+      if (Math.hypot(dx, dy) < 8) {
+        dx = 1;
+        dy = -1;
+      }
     }
     const d = Math.hypot(dx, dy) || 1;
     g += `<text x="${x + (dx / d) * 13}" y="${y + (dy / d) * 13 + 4}" text-anchor="middle">${esc(k)}</text>`;
