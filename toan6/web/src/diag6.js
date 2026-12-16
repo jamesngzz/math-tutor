@@ -211,6 +211,7 @@ export const ANS_HELP6 =
   'Có thể gõ: một số (−3, 2/3) · nhiều số cách nhau bởi dấu ; hoặc dấu phẩy (2; 5; 8) · lũy thừa bằng dấu ^ (5^12) · biểu thức sau khi bỏ ngoặc (10 − 4 + 7). Không cần gõ đơn vị.';
 const KEYS6 = ['−', ';', '^', '/'];
 // Giống nhau ở MỌI ô trả lời (A10): ô nhập + "?" + một hàng ký hiệu + nút "Không có giá trị nào".
+// Dùng chung cho luyện đề (de6.js): yInputHTML6, yReader6, yShown6, yMsg6.
 const ansHTML6 = () =>
   `<div class="ansbox"><div class="arow"><input class="inp wide" id="i0" autocomplete="off" placeholder="Đáp án của em" aria-label="Đáp án của em"><button class="btn sm ahelpb" type="button" aria-expanded="false" aria-label="Cách gõ đáp án" title="Cách gõ đáp án">?</button></div><div class="atools"><div class="fix keys" role="group" aria-label="Ký hiệu">${KEYS6.map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="fix chips"><button class="chip tog" type="button" data-b="${NONE}" aria-pressed="false">Không có giá trị nào</button></div></div><div class="ahelp small" hidden>${ANS_HELP6}</div></div>`;
 function wireAns6(root) {
@@ -373,7 +374,7 @@ function wireOrder(root, y) {
 const twoHTML = (y) =>
   `<div class="two">${y.labels.map((l, i) => `<label>${esc(l)} <input class="inp" id="t${i}" autocomplete="off"></label>`).join('')}</div><div class="small mut">${ANS_HELP6}</div>`;
 
-function yInputHTML6(y) {
+export function yInputHTML6(y) {
   if (y.kind === 'ans') return ansHTML6();
   if (y.kind === 'choice') return optHTML(y, false);
   if (y.kind === 'multi') return `<div class="small mut">Chọn mọi phương án đúng.</div>${optHTML(y, true)}`;
@@ -381,7 +382,7 @@ function yInputHTML6(y) {
   if (y.kind === 'order') return orderHTML(y);
   return twoHTML(y);
 }
-function yReader6(card, root, y, hinh) {
+export function yReader6(card, root, y, hinh) {
   if (y.kind === 'ans') return wireAns6(root);
   if (y.kind === 'choice') return wireOne(root, y);
   if (y.kind === 'multi') return wireMulti(root, y);
@@ -393,7 +394,7 @@ const optText = (y, k) => {
   const o = y.opts.find((z) => z.k === k);
   return o ? strip(o.t) : String(k);
 };
-const yShown6 = (y, a) =>
+export const yShown6 = (y, a) =>
   y.kind === 'ans'
     ? a.btn
       ? 'Không có giá trị nào'
@@ -405,7 +406,7 @@ const yShown6 = (y, a) =>
         : y.kind === 'order'
           ? a.map(strip).join(' → ')
           : a.map((z) => String(z).trim()).join('; ');
-const yMsg6 = (y) =>
+export const yMsg6 = (y) =>
   y.kind === 'ans' || y.kind === 'two'
     ? 'Em chưa nhập, hoặc nhập chưa đúng dạng. ' + ANS_HELP6
     : y.kind === 'choice'

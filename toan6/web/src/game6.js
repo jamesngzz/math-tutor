@@ -51,6 +51,8 @@ export const G0 = () => ({
   introSeen: false,
   diagCnt: 0,
   diagDone: 0,
+  deCnt: 0,
+  deDone: {},
   hist: [],
   grantIds: [],
 });
@@ -111,6 +113,23 @@ export function diagFinished(g, now = Date.now()) {
   if (g.diagDone) return 0;
   g.diagDone = now;
   return award(g, 1, 'Làm xong bài chẩn đoán', now);
+}
+/**
+ * Luyện đề (de6.js): cùng luật với bài chẩn đoán (chị chốt 16/12 có thưởng lượt quay khi làm đề, D-001): một ý làm
+ * nghiêm túc (≥ 4 giây làm thật) lần đầu được tính, đủ 6 ý +1 lượt; làm lại ý đã có kết quả không tính; không phụ
+ * thuộc đúng/sai. Đếm riêng với bài chẩn đoán (deCnt).
+ */
+export function deUnit(g, { ms, redo } = {}, now = Date.now()) {
+  if (redo || !(ms >= GAME6.MIN_MS)) return 0;
+  g.deCnt = (g.deCnt || 0) + 1;
+  return g.deCnt % GAME6.DIAG_PER === 0 ? award(g, 1, `${GAME6.DIAG_PER} ý luyện đề`, now) : 0;
+}
+/** Làm xong một đề (mọi ý có kết quả): +1 lượt, mỗi đề một lần. */
+export function deFinished(g, ma, now = Date.now()) {
+  g.deDone = obj(g.deDone);
+  if (g.deDone[ma]) return 0;
+  g.deDone[ma] = now;
+  return award(g, 1, 'Làm xong ' + ma, now);
 }
 /** Chị thưởng (bảng spin_grants): mỗi lần thưởng chỉ cộng một lần, nhớ mã trong g.grantIds (đồng bộ lên máy chủ). */
 export function applyGrants(g, grants, now = Date.now()) {
@@ -259,6 +278,8 @@ export function mergeGame(ga, gb) {
     introSeen: !!(ga.introSeen || gb.introSeen),
     diagCnt: Math.max(ga.diagCnt || 0, gb.diagCnt || 0),
     diagDone: ga.diagDone || gb.diagDone || 0,
+    deCnt: Math.max(ga.deCnt || 0, gb.deCnt || 0),
+    deDone: Object.assign({}, obj(gb.deDone), obj(ga.deDone)),
     grantIds: uniq(ga.grantIds, gb.grantIds),
   });
 }
@@ -454,7 +475,7 @@ export function squadView(host) {
         if (!moved) {
           moved = true;
           gh = el.cloneNode(true);
-          gh.classList.add('ghost');
+          gh.classList.add('dragghost'); // không dùng tên 'ghost': trùng .btn.ghost, làm mọi nút phụ trôi và không bấm được (lỗi 16/12)
           document.body.appendChild(gh);
         }
         gh.style.left = e2.clientX + 'px';

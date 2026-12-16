@@ -38,6 +38,29 @@ Không có dữ liệu học sinh.
 4. Ô số lớp 6 chỉ có nút "Không có giá trị nào" (bỏ "Không xác định").
 5. Z5-02: phương án đổi chỗ số hạng kèm dấu được tính đúng.
 
+## 3b. Vòng giải mù 16/12 chiều (`toan6/review/GIAI-MU-2026-12-16.md`)
+| Mục | Founder chốt (16/12) |
+|---|---|
+| TB1-01, TB1-03 (lỗi dòng gọi ẩn có thể quá nhẹ) | Giữ nguyên |
+| Z6-03 (lũy thừa cơ số âm, chỉ 1 đề thật) | Giữ nguyên |
+| B4-06 (đếm cọc rào khép kín, chỉ 1 đề thật) | Chuyển sang tự luyện, bỏ khỏi bài chẩn đoán |
+| Các lỗi thiết kế còn lại (phương án đoán được, lặp, chữ mơ hồ) | Sửa theo quy trình giải mù, chị duyệt lại trên bảng |
+
+## 3c. Luyện đề, tự luyện (16/12)
+- Không máy tính cầm tay. Mọi câu tự luận đưa về làm được trên web (học cách lớp 7, 9); **không** làm kiểu "làm vào vở". Ý không thiết kế được cho máy thì để lại và nhắc founder (`chua_thiet_ke` trong `toan6/bank/de/*.json`).
+- Có thưởng lượt quay khi làm đề (D-001: theo số ý làm nghiêm túc).
+- **Có tự luyện theo dạng**: luyện những dạng em sai trong bài chẩn đoán. Đi theo cấu trúc: mảnh → dạng chuẩn (`toan6/research/dang.json`) → câu đề thật khớp dạng.
+
+## 3d. Đề luyện sau giải mù (16/12, `toan6/review/GIAI-MU-DE-2026-12-16.md`)
+| Mục | Founder chốt |
+|---|---|
+| D3-TN4 khung đèn (hiểu 2 cách, hình chóp cụt) | Bỏ (chuyển vào `chua_thiet_ke`) |
+| Lỗi "gọi ẩn thiếu đơn vị" trong lời giải tìm lỗi | Giữ là lỗi (biểu điểm trừ 0,25) |
+| Đổi số liệu so với đề thật để mỗi lỗi ra một đáp số riêng (D1-TL4, D3-TL2.1b, 2.2a, D4-Bài 4) | Đồng ý |
+| Câu Đúng/Sai chùm (D1 Câu 5) | Giữ như đề thật |
+| Bài nâng cao 0,5đ trong đề luyện | Giữ |
+| Màn kết quả đề hiện điểm đúng ngay /10 cạnh kết quả theo mảnh | Có |
+
 ## 4. Việc còn mở
 - **Các câu sửa ở vòng 2–3 chưa qua giải mù lần nữa** (chỉ được agent soạn tự giải lại bằng script). Trước khi dùng rộng: chạy `scripts/bank-blind-export.mjs` → agent giải mù → `scripts/bank-blind-compare.mjs`.
 - Đối chiếu cấu trúc đề sau khi có đề HK1 2026–2027 (~05/01/2027).

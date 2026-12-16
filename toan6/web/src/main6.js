@@ -7,11 +7,14 @@
 import { ICON, esc } from '../../../toan9/web/src/diag.js';
 import { diag6Mount, diagProgress, PARTS6 } from './diag6.js';
 import { mergeT6 } from './merge6.js';
+import { de6Mount } from './de6.js';
 import {
   gameOf,
   diagUnit,
   diagFinished,
   diagLeft,
+  deUnit,
+  deFinished,
   applyGrants,
   homeCard,
   squadView,
@@ -406,7 +409,7 @@ async function logout() {
 }
 
 // ---------- khung trang: thanh trên cùng, chấm đồng bộ ----------
-const BRAND = `<span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#f2a900"/><path d="M4.5 14h3l3 6.5 5-15h6" fill="none" stroke="#0c2a1b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toán 6<span class="full"> · Chẩn đoán học kỳ I</span></span></span>`;
+const BRAND = `<span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#f2a900"/><path d="M4.5 14h3l3 6.5 5-15h6" fill="none" stroke="#0c2a1b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toán 6<span class="full"> · Ôn thi học kỳ I</span></span></span>`;
 const SYNC = { ok: 'Đã lưu', saving: 'Đang lưu…', offline: 'Mất mạng', err: 'Chưa lưu được' };
 const SYNC_T = {
   ok: 'Tiến độ đã lưu lên máy chủ',
@@ -441,6 +444,7 @@ window.addEventListener('t6sync', (e) => {
 const TABS = [
   ['home', 'home', 'Trang chủ'],
   ['diag', 'diag', 'Chẩn đoán'],
+  ['de', 'de', 'Luyện đề'],
   ['squad', 'trophy', 'Đội hình'],
 ];
 function setNav(k) {
@@ -471,7 +475,7 @@ function chrome(on, nav) {
     f = document.createElement('footer');
     f.id = 'ftr';
     f.className = 'ftr';
-    f.innerHTML = `<div class="in"><span>Toán 6 · Bài chẩn đoán học kỳ I · sách Kết nối tri thức</span><span id="fsave"></span></div>`;
+    f.innerHTML = `<div class="in"><span>Toán 6 · Ôn thi học kỳ I · sách Kết nối tri thức</span><span id="fsave"></span></div>`;
     app().insertAdjacentElement('afterend', f);
   }
   h.hidden = false;
@@ -480,7 +484,7 @@ function chrome(on, nav) {
     h.dataset.code = S.code;
     h.innerHTML = `<div class="in">${BRAND}<nav class="tabs" aria-label="Mục chính">${TABS.map(([k, ic, t]) => `<button class="tab" type="button" id="tab-${k}" data-nav="${k}">${ICON(ic, 20)}<span>${t}</span></button>`).join('')}</nav><span class="hright"><span class="who"><span class="lbl">Em: </span><b>${esc(S.code)}</b></span><span class="sync" id="sync" role="status"><span class="sdot"></span><span class="lbl"></span></span><button class="btn sm hbtn" id="lo" aria-label="Đăng xuất" title="Đăng xuất">${ICON('out', 16)}<span class="lbl">Đăng xuất</span></button></span></div>`;
     $('lo').onclick = logout;
-    const GO = { home, diag: () => diag('intro'), squad };
+    const GO = { home, diag: () => diag('intro'), de: () => de(), squad };
     h.querySelectorAll('[data-nav]').forEach((b) => (b.onclick = () => GO[b.dataset.nav]()));
   }
   setNav(nav);
@@ -524,6 +528,12 @@ function home() {
   parts.replaceWith(wrap);
   wrap.appendChild(parts);
   wrap.insertAdjacentHTML('beforeend', homeCard(G()));
+  const nde = Object.values(S.de || {}).filter((x) => x && x.done).length;
+  wrap.insertAdjacentHTML(
+    'beforeend',
+    `<section class="card" aria-labelledby="h-de"><h2 id="h-de">${ICON('de', 20)} Luyện đề cuối học kỳ I</h2><p class="small mut">Đề kiểm tra thật của các trường Hà Nội, chia thành từng ý để em làm trên máy.${nde ? ` Em đã xong <b>${nde}</b> đề.` : ''}</p><button class="btn" id="gde">Vào luyện đề ${ICON('next')}</button></section>`,
+  );
+  $('gde').onclick = () => de();
   $('cta').onclick = () => diag(cta[2]);
   $('gspin').onclick = () => spinOverlay(GH, home);
   $('gsquad').onclick = squad;
@@ -621,12 +631,42 @@ function diag(mode) {
   );
 }
 
+// ---------- luyện đề (de6.js) ----------
+function de(ma) {
+  chrome(true, 'de');
+  de6Mount(
+    {
+      load: () => (S.de = S.de && typeof S.de === 'object' ? S.de : {}),
+      save: () => save(),
+      exit: home,
+      ev: (k, o) => ev(k, o),
+      log: (o) => log(o), // o.src = 'de'
+      // trò chơi: ý làm nghiêm túc lần đầu (≥ 4 giây làm thật), đủ 6 ý +1 lượt; không phụ thuộc đúng/sai (D-001)
+      onItem: (o) => {
+        const n = deUnit(G(), o);
+        save();
+        if (n) {
+          ev('award', { n, why: '6 ý luyện đề' });
+          rewardModal(GH);
+        }
+      },
+      onDone: (ma2, sc) => {
+        ev('de_done', { de: ma2, got: sc.got, tot: sc.tot });
+        gotSpin(deFinished(G(), ma2), 'Làm xong một đề');
+        save();
+      },
+    },
+    ma,
+  );
+}
+
 window.__t6app = {
   get S() {
     return S;
   },
   home,
   squad,
+  de,
   pullGrants,
   team: () => teamRating(G()),
   left: () => diagLeft(G()),

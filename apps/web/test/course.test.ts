@@ -68,6 +68,13 @@ describe('t6Regressions', () => {
     expect(t6Regressions({ ...cur, diag: { done: false } }, cur)).toContain('diag');
     expect(t6Regressions({}, cur).length).toBe(2);
   });
+  it('luyện đề: đề đã xong không thành chưa xong; số ý đã làm không giảm', () => {
+    const c = { nlogs: 9, de: { D1: { done: 1, res: { a: {}, b: {} } }, D2: { res: { a: {} } } } };
+    expect(t6Regressions({ nlogs: 9, de: { ...c.de, D2: { res: { a: {}, b: {} } } } }, c)).toEqual([]);
+    expect(t6Regressions({ nlogs: 9, de: { ...c.de, D1: { res: { a: {}, b: {} } } } }, c)).toEqual(['de.D1']);
+    expect(t6Regressions({ nlogs: 9, de: { ...c.de, D2: { res: {} } } }, c)).toEqual(['de.D2.res']);
+    expect(t6Regressions({ nlogs: 9 }, c)).toEqual(['de.D1', 'de.D2.res']);
+  });
   it('trò chơi: số lượt đã nhận và số cầu thủ không được giảm (lượt còn, đội hình thì được đổi)', () => {
     const g = { nlogs: 5, game: { got: 3, spins: 1, coll: ['Messi', 'Pelé'], xi: { ST: 'Pelé' } } };
     expect(

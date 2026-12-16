@@ -1,0 +1,1982 @@
+{
+ "ma_de": "D3",
+ "lop": 6,
+ "soan_ngay": "2026-12-16",
+ "de_goc": {
+  "chi_so_de_json": 8,
+  "ten": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+  "nam_hoc": "2025-2026",
+  "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+  "thoi_gian": 90,
+  "ti_le_tn_tl": "2,0 TN (4 nhiều lựa chọn + 4 trả lời ngắn) / 8,0 TL",
+  "co_bieu_diem": true,
+  "ngay_thi": "22/12/2025",
+  "ghi_chu_nguon": "Đề và biểu điểm đọc qua toan6/research/de.json (nguon_doc = pdf-chu, do_tin_cay = cao). Ngày 16/12/2026 đã thử mở lại trang gốc: trang web chỉ có trích đoạn Bài 3, 4, 5.2; tệp PDF bị chặn (robots/proxy) nên không đọc lại được hình đèn TN4, hình sân vườn Bài 4, hình thảm Sierpinski và các dòng biểu điểm Bài 1, 2 ngoài những dòng đã chép trong de.json."
+ },
+ "khung": "TN 2đ (Câu 1–4 nhiều lựa chọn, Câu 5–8 trả lời ngắn, mỗi câu 0,25) + TL 8đ (Bài 1 thực hiện phép tính 1,5 · Bài 2 tìm x 2,5 · Bài 3 ƯCLN thực tế 1,5 · Bài 4 sân vườn có ba khu hình thoi 2,0 · Bài 5 nâng cao 0,5)",
+ "loi_dan_dau_de": "Không dùng máy tính cầm tay. Thời gian gợi ý 90 phút.",
+ "quy_uoc": {
+  "nhap": "Như toan6/bank/chandoan/bai.json: em chỉ GÕ SỐ hoặc biểu thức số; chỗ cần chữ là choice. ans: một số, hoặc nhiều số cách nhau bằng ; hoặc , (tập hợp có/không có { }, thứ tự tuỳ ý, trừ khi ý ghi cham = theo-thu-tu); số âm chấp nhận − hoặc -; tiền chấp nhận dấu cách/dấu chấm nghìn; đơn vị hiện sẵn cạnh ô (don_vi), gõ kèm đơn vị đúng vẫn được. NONE = nút \"Không có giá trị nào\" (có ở mọi ô số, như web lớp 6 đang chạy). two: hai ô số có nhãn (nhan_o). tb: như toan6/bank/chandoan/tb.json (bảng loại lỗi trong tb.json → quy_uoc.loai).",
+  "diem": "Mỗi ý trên máy có diem; tổng các ý của một ý gốc = điểm ý gốc trong đề. Bài 5 (0,25 mỗi ý gốc) tách hai ý 0,125.",
+  "thu_tu": "Các ý của một câu hiện lần lượt theo thứ tự trong mảng y; ý tb của Bài 3 phải hiện SAU khi đã nộp ý a–c (lời giải của bạn có chứa đáp số)."
+ },
+ "cau": [
+  {
+   "id": "D3-TN1",
+   "vi_tri": "TN1",
+   "tieu_de": "Câu 1 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN1",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 1. Tập hợp các số nguyên tố nhỏ hơn 12 là:\nA. A = {0;1;2;3;4;5;6;7;8;9;10;11}   B. A = {2;3;5;7;11}\nC. A = {2;3;5;7}   D. A = {1;2;3;5;7;11}",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ câu hỏi và phương án đúng B, giữ phương án D (có số 1). Thay A (mọi số tự nhiên < 12, không ứng lỗ hổng nào đáng đo) và C (thiếu 11) bằng hai phương án theo lưới 2×2: (có/không có 1) × (có/không có 2).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn, 0,25 điểm. Phương án gốc xếp lồng nhau C ⊂ B ⊂ D và A là \"mọi số\", nên phương án đúng là phương án \"ở giữa\": đoán theo hình thức dễ trúng hơn 25%.",
+   "tren_may": "K1 + sửa phương án nhiễu theo bài học 1 (lưới 2×2): số 1 có mặt ở đúng 2/4 phương án, số 2 có mặt ở đúng 2/4 phương án, các số 3; 5; 7; 11 có ở mọi phương án. Không còn phương án \"ở giữa\". Mỗi phương án sai ứng một lỗ hổng C3 có trong KIEN-THUC-HK1.md (1 là số nguyên tố; mọi số nguyên tố đều lẻ).",
+   "de_bai": "Tập hợp các số nguyên tố nhỏ hơn 12 là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TN1",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "choice",
+     "chon_mot_lan": true,
+     "phuong_an": [
+      "A = {1; 3; 5; 7; 11}",
+      "A = {2; 3; 5; 7; 11}",
+      "A = {3; 5; 7; 11}",
+      "A = {1; 2; 3; 5; 7; 11}"
+     ],
+     "dap_an": "A = {2; 3; 5; 7; 11}",
+     "dap_an_sai": [
+      {
+       "dap_an": "A = {1; 2; 3; 5; 7; 11}",
+       "ma": "MOT_LA_SNT",
+       "lo_hong": "Coi 1 là số nguyên tố (1 chỉ có một ước)."
+      },
+      {
+       "dap_an": "A = {3; 5; 7; 11}",
+       "ma": "SNT_PHAI_LE",
+       "lo_hong": "Cho rằng số nguyên tố phải là số lẻ nên bỏ 2 (2 là số nguyên tố chẵn duy nhất)."
+      },
+      {
+       "dap_an": "A = {1; 3; 5; 7; 11}",
+       "ma": "SNT_LA_SO_LE",
+       "lo_hong": "Đồng nhất \"số nguyên tố\" với \"số lẻ (trừ 9)\": lấy 1, bỏ 2 (cùng lúc hai lỗi trên; ô thứ tư của lưới 2×2)."
+      }
+     ],
+     "loi_giai": [
+      "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+      "Các số nguyên tố nhỏ hơn 12: 2; 3; 5; 7; 11 (1 không phải số nguyên tố; 2 là số nguyên tố)."
+     ],
+     "manh": "C3",
+     "dang": "liet-ke-so-nguyen-to"
+    }
+   ],
+   "kieu_hong": [
+    "H2: lưới 2×2, đoán theo hình thức 25%; không phương án nào là tập con/tập cha \"ở giữa\".",
+    "H1: phương án viết đủ dấu ; và khoảng cách như nhau, không có phương án dài/ngắn bất thường (5, 5, 4, 6 phần tử)."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "/tmp/D3/check.py: số nguyên tố < 12 = [2, 3, 5, 7, 11]; ba phương án sai đôi một khác nhau, khác đáp án."
+  },
+  {
+   "id": "D3-TN2",
+   "vi_tri": "TN2",
+   "tieu_de": "Câu 2 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN2",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 2. Cho các chữ cái sau: H, M, Z, E. Hình chữ cái không có trục đối xứng là:\nA. Chữ H   B. Chữ M   C. Chữ Z   D. Chữ E",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu hỏi và 4 phương án. Thêm hình bốn chữ cái vẽ bằng nét thẳng theo toạ độ (như KCH-D2-03) để trục đối xứng không phụ thuộc phông chữ trên máy em.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn, 0,25 điểm; đề giấy in chữ bằng phông chữ.",
+   "tren_may": "K7 (chọn trên hình): giữ 4 phương án (đoán 25%, không phương án nào lộ theo hình thức). Chữ vẽ bằng toạ độ: H có trục đứng và trục ngang, M có trục đứng, E có trục ngang, Z không có trục (chỉ có tâm). Mỗi phương án sai ứng một cách xét trục thiếu.",
+   "de_bai": "Cho các chữ cái sau: H, M, Z, E. Hình chữ cái không có trục đối xứng là:",
+   "hinh": {
+    "mo_ta": "Bốn chữ in hoa vẽ bằng nét thẳng, mỗi chữ một ô, tên ở dưới: H, M, Z, E. Chữ E có ba nét ngang, nét giữa ngắn hơn và nằm đúng giữa chiều cao.",
+    "cac_hinh": [
+     {
+      "ten": "H",
+      "diem": {
+       "p0a": [
+        0,
+        0
+       ],
+       "p0b": [
+        0,
+        4
+       ],
+       "p1a": [
+        2.4,
+        0
+       ],
+       "p1b": [
+        2.4,
+        4
+       ],
+       "p2a": [
+        0,
+        2
+       ],
+       "p2b": [
+        2.4,
+        2
+       ]
+      },
+      "an_ten": [
+       "p0a",
+       "p0b",
+       "p1a",
+       "p1b",
+       "p2a",
+       "p2b"
+      ],
+      "doan": [
+       [
+        "p0a",
+        "p0b"
+       ],
+       [
+        "p1a",
+        "p1b"
+       ],
+       [
+        "p2a",
+        "p2b"
+       ]
+      ]
+     },
+     {
+      "ten": "M",
+      "diem": {
+       "p0a": [
+        0,
+        0
+       ],
+       "p0b": [
+        0,
+        4
+       ],
+       "p1a": [
+        0,
+        4
+       ],
+       "p1b": [
+        1.2,
+        1.5
+       ],
+       "p2a": [
+        1.2,
+        1.5
+       ],
+       "p2b": [
+        2.4,
+        4
+       ],
+       "p3a": [
+        2.4,
+        4
+       ],
+       "p3b": [
+        2.4,
+        0
+       ]
+      },
+      "an_ten": [
+       "p0a",
+       "p0b",
+       "p1a",
+       "p1b",
+       "p2a",
+       "p2b",
+       "p3a",
+       "p3b"
+      ],
+      "doan": [
+       [
+        "p0a",
+        "p0b"
+       ],
+       [
+        "p1a",
+        "p1b"
+       ],
+       [
+        "p2a",
+        "p2b"
+       ],
+       [
+        "p3a",
+        "p3b"
+       ]
+      ]
+     },
+     {
+      "ten": "Z",
+      "diem": {
+       "p0a": [
+        0,
+        4
+       ],
+       "p0b": [
+        2.4,
+        4
+       ],
+       "p1a": [
+        2.4,
+        4
+       ],
+       "p1b": [
+        0,
+        0
+       ],
+       "p2a": [
+        0,
+        0
+       ],
+       "p2b": [
+        2.4,
+        0
+       ]
+      },
+      "an_ten": [
+       "p0a",
+       "p0b",
+       "p1a",
+       "p1b",
+       "p2a",
+       "p2b"
+      ],
+      "doan": [
+       [
+        "p0a",
+        "p0b"
+       ],
+       [
+        "p1a",
+        "p1b"
+       ],
+       [
+        "p2a",
+        "p2b"
+       ]
+      ]
+     },
+     {
+      "ten": "E",
+      "diem": {
+       "p0a": [
+        0,
+        0
+       ],
+       "p0b": [
+        0,
+        4
+       ],
+       "p1a": [
+        0,
+        4
+       ],
+       "p1b": [
+        2.4,
+        4
+       ],
+       "p2a": [
+        0,
+        2
+       ],
+       "p2b": [
+        2,
+        2
+       ],
+       "p3a": [
+        0,
+        0
+       ],
+       "p3b": [
+        2.4,
+        0
+       ]
+      },
+      "an_ten": [
+       "p0a",
+       "p0b",
+       "p1a",
+       "p1b",
+       "p2a",
+       "p2b",
+       "p3a",
+       "p3b"
+      ],
+      "doan": [
+       [
+        "p0a",
+        "p0b"
+       ],
+       [
+        "p1a",
+        "p1b"
+       ],
+       [
+        "p2a",
+        "p2b"
+       ],
+       [
+        "p3a",
+        "p3b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TN2",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "choice",
+     "chon_mot_lan": true,
+     "phuong_an": [
+      "Chữ H",
+      "Chữ M",
+      "Chữ Z",
+      "Chữ E"
+     ],
+     "dap_an": "Chữ Z",
+     "dap_an_sai": [
+      {
+       "dap_an": "Chữ M",
+       "ma": "CHI_XET_TRUC_NGANG",
+       "lo_hong": "Chỉ tìm trục nằm ngang (gấp trên xuống dưới); M có trục thẳng đứng nhưng bị bỏ qua."
+      },
+      {
+       "dap_an": "Chữ E",
+       "ma": "CHI_XET_TRUC_DOC",
+       "lo_hong": "Chỉ tìm trục thẳng đứng (gấp trái sang phải); E có trục nằm ngang nhưng bị bỏ qua."
+      },
+      {
+       "dap_an": "Chữ H",
+       "ma": "DOC_NGUOC_YEU_CAU",
+       "lo_hong": "Chọn chữ CÓ trục đối xứng (H có hai trục, dễ thấy nhất) thay vì chữ không có trục; hoặc nhầm tâm đối xứng với trục."
+      }
+     ],
+     "loi_giai": [
+      "H: trục đứng và trục ngang qua giữa chữ. M: trục đứng. E: trục ngang qua nét giữa.",
+      "Z: không có đường nào gấp đôi chữ cho hai nửa trùng nhau (Z chỉ có tâm đối xứng)."
+     ],
+     "manh": "D1",
+     "dang": "chu-cai-truc-doi-xung"
+    }
+   ],
+   "kieu_hong": [
+    "H1: vẽ bằng toạ độ, không phụ thuộc phông (một số phông vẽ chữ E/M lệch làm mất trục).",
+    "H3: em chỉ xét trục ngang thì thấy cả M và Z \"không có trục\"; chỉ xét trục đứng thì thấy cả Z và E. Nên chọn M (hoặc E) là dấu hiệu của lỗi đó, nhưng em có cùng lỗi mà chọn Z vẫn trúng: câu 4 lựa chọn của đề gốc không tách hẳn được, chấp nhận vì giữ dạng đề."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "/tmp/D3/geom.py: phản xạ tập nét của từng chữ qua mọi đường qua tâm khung (bước 1°): H có trục 0° và 90°, M có trục 90°, E có trục 0°, Z không có trục (có tâm)."
+  },
+  {
+   "id": "D3-TN3",
+   "vi_tri": "TN3",
+   "tieu_de": "Câu 3 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN3",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 3. Sắp xếp các số 3; -12; 9; 0; -45; -6; 17 theo thứ tự giảm dần ta được:\nA. 17; 9; 3; 0; -6; -12; -45   B. -45; -12; -6; 0; 3; 9; 17\nC. 17; 9; 3; 0; -45; -12; -6   D. -45; 17; -12; 9; -6; 3; 0",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ câu hỏi, giữ A, B, C. Thay D (xếp xen kẽ, không ứng lỗ hổng nào, ai cũng loại được) bằng \"−6; −12; −45; 0; 3; 9; 17\" để bốn phương án thành lưới 2×2: (chiều giảm/tăng) × (xếp số âm đúng / xếp số âm theo phần số).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn. Với D gốc, em loại ngay D; B là đảo ngược của A nên A là phương án \"có cặp\": đoán theo hình thức dễ trúng.",
+   "tren_may": "K1 + sửa phương án nhiễu (bài học 1): A ↔ B và C ↔ D mới là hai cặp đảo ngược; mỗi chiều (giảm/tăng) có 2 phương án, mỗi cách xếp khối số âm có 2 phương án. Bài chẩn đoán đã đo cùng dãy số bằng kéo thả (Z2-01); trong đề giữ dạng 4 lựa chọn như đề giấy.",
+   "de_bai": "Sắp xếp các số 3; −12; 9; 0; −45; −6; 17 theo thứ tự giảm dần ta được:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TN3",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "choice",
+     "chon_mot_lan": true,
+     "phuong_an": [
+      "17; 9; 3; 0; −6; −12; −45",
+      "−45; −12; −6; 0; 3; 9; 17",
+      "17; 9; 3; 0; −45; −12; −6",
+      "−6; −12; −45; 0; 3; 9; 17"
+     ],
+     "dap_an": "17; 9; 3; 0; −6; −12; −45",
+     "dap_an_sai": [
+      {
+       "dap_an": "17; 9; 3; 0; −45; −12; −6",
+       "ma": "AM_NHU_N",
+       "lo_hong": "So sánh hai số âm như số tự nhiên (coi −45 > −12 > −6 vì 45 > 12 > 6)."
+      },
+      {
+       "dap_an": "−45; −12; −6; 0; 3; 9; 17",
+       "ma": "NGUOC_CHIEU",
+       "lo_hong": "So sánh đúng nhưng xếp theo thứ tự tăng dần: nhầm \"giảm dần\" với \"tăng dần\"."
+      },
+      {
+       "dap_an": "−6; −12; −45; 0; 3; 9; 17",
+       "ma": "AM_NHU_N_NGUOC_CHIEU",
+       "lo_hong": "Xếp tăng dần và xếp khối số âm theo phần số (ô thứ tư của lưới 2×2, cùng lúc hai lỗi trên)."
+      }
+     ],
+     "loi_giai": [
+      "Số dương > 0 > số âm.",
+      "Hai số âm: số nào có phần số nhỏ hơn thì lớn hơn: −6 > −12 > −45.",
+      "Giảm dần: 17; 9; 3; 0; −6; −12; −45."
+     ],
+     "manh": "Z2",
+     "dang": "sap-xep-giam-dan"
+    }
+   ],
+   "kieu_hong": [
+    "H2: lưới 2×2, mỗi phương án có đúng một phương án \"đảo ngược\" nên không còn mẹo \"chọn phương án có cặp\".",
+    "H6: cùng dãy số với Z2-01 của bài chẩn đoán (kéo thả); đề luyện giữ dạng trắc nghiệm của đề gốc. Nếu chị muốn tránh lặp, đổi sang dãy khác của đề khác."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "/tmp/D3/check.py: sorted giảm dần = [17, 9, 3, 0, −6, −12, −45]; xếp âm theo phần số = [17, 9, 3, 0, −45, −12, −6]; tăng dần = [−45, …, 17]; đảo của C = [−6, −12, −45, 0, 3, 9, 17]. Bốn phương án khác nhau."
+  },
+  {
+   "id": "D3-TLN5",
+   "vi_tri": "TLN5",
+   "tieu_de": "Câu 5 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TLN5",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 5. Số đối của số (-21) là: .............",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Trả lời ngắn: em điền số vào chỗ chấm.",
+   "tren_may": "K1: ô số. Chấp nhận 21 và +21.",
+   "de_bai": "Số đối của số (−21) là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TLN5",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "ans",
+     "dap_an": "21",
+     "chap_nhan": [
+      "+21",
+      "21",
+      "(21)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−21",
+       "ma": "SO_DOI_GIU_DAU",
+       "lo_hong": "Cho rằng số đối của một số âm vẫn là chính nó (giữ dấu −)."
+      }
+     ],
+     "loi_giai": [
+      "Số đối của −21 là 21 vì (−21) + 21 = 0."
+     ],
+     "manh": "Z1",
+     "dang": "so-doi"
+    }
+   ],
+   "kieu_hong": [
+    "H1: chấp nhận +21."
+   ],
+   "phut": 0.3,
+   "kiem_tra": "/tmp/D3/check.py: −(−21) = 21."
+  },
+  {
+   "id": "D3-TLN6",
+   "vi_tri": "TLN6",
+   "tieu_de": "Câu 6 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TLN6",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 6. ƯCLN(25, 12) = .............",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (đáp án 1: hai số nguyên tố cùng nhau).",
+   "ban_giay": "Trả lời ngắn.",
+   "tren_may": "K1: ô số, có nút \"Không có giá trị nào\" như mọi ô số lớp 6; bắt lỗi cho rằng không có ƯCLN khi không có thừa số nguyên tố chung.",
+   "de_bai": "ƯCLN(25, 12) =",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TLN6",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "ans",
+     "dap_an": "1",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "300",
+       "ma": "BCNN_THAY_UCLN",
+       "lo_hong": "Tính BCNN (25.12 = 300) thay vì ƯCLN."
+      },
+      {
+       "dap_an": "NONE",
+       "ma": "KHONG_CO_UCLN",
+       "lo_hong": "Cho rằng 25 và 12 không có ước chung (không có thừa số nguyên tố chung) nên không có ƯCLN; quên 1 là ước chung của mọi số."
+      }
+     ],
+     "loi_giai": [
+      "25 = 5²; 12 = 2².3: không có thừa số nguyên tố chung.",
+      "Ước chung duy nhất là 1 nên ƯCLN(25, 12) = 1."
+     ],
+     "manh": "C5",
+     "dang": "tim-ucln"
+    }
+   ],
+   "kieu_hong": [
+    "H2: đáp số 1 khá dễ đoán nếu em biết \"không có thừa số chung\"; đó đúng là kiến thức cần đo."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "/tmp/D3/check.py: gcd(25, 12) = 1; lcm = 300."
+  },
+  {
+   "id": "D3-TLN7",
+   "vi_tri": "TLN7",
+   "tieu_de": "Câu 7 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TLN7",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 7. Nhiệt độ buổi sáng của phòng ướp lạnh là -11°C và nhiệt độ buổi chiều tăng 5°C so với buổi sáng. Nhiệt độ buổi chiều của phòng ướp lạnh là: .............",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Trả lời ngắn, đáp án −6°C.",
+   "tren_may": "K1: ô số, đơn vị °C hiện cạnh ô.",
+   "de_bai": "Nhiệt độ buổi sáng của phòng ướp lạnh là −11°C và nhiệt độ buổi chiều tăng 5°C so với buổi sáng. Nhiệt độ buổi chiều của phòng ướp lạnh là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TLN7",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "ans",
+     "don_vi": "°C",
+     "dap_an": "−6",
+     "chap_nhan": [
+      "-6",
+      "−6°C",
+      "-6°C",
+      "−6 °C",
+      "-6 °C",
+      "-6 độ C"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−16",
+       "ma": "TANG_THANH_TRU",
+       "lo_hong": "Hiểu \"tăng 5°C\" thành phép trừ: −11 − 5 (đặt sai phép tính cho đại lượng thực tế)."
+      },
+      {
+       "dap_an": "6",
+       "ma": "KHAC_DAU_SAI_DAU",
+       "lo_hong": "(−11) + 5: lấy hiệu phần số đúng nhưng lấy dấu của số có phần số nhỏ hơn (lỗi Z3)."
+      },
+      {
+       "dap_an": "16",
+       "ma": "BO_DAU_AM",
+       "lo_hong": "Bỏ dấu âm của nhiệt độ buổi sáng: 11 + 5."
+      }
+     ],
+     "loi_giai": [
+      "Tăng 5°C nghĩa là cộng 5: (−11) + 5 = −(11 − 5) = −6 (°C)."
+     ],
+     "manh": "Z9",
+     "dang": "nhiet-do-so-nguyen"
+    }
+   ],
+   "kieu_hong": [
+    "H3: mã KHAC_DAU_SAI_DAU là lỗi Z3 (cộng khác dấu), ghi rõ trong lo_hong."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "/tmp/D3/check.py: −11 + 5 = −6; −11 − 5 = −16; 11 − 5 = 6; 11 + 5 = 16."
+  },
+  {
+   "id": "D3-TLN8",
+   "vi_tri": "TLN8",
+   "tieu_de": "Câu 8 (0,25 điểm)",
+   "diem": 0.25,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TLN8",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 8. Diện tích của hình vuông có chu vi bằng 40 cm là: .............",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Trả lời ngắn, đáp án 100 cm².",
+   "tren_may": "K1: ô số, đơn vị cm² hiện cạnh ô (đơn vị không đo ở câu này).",
+   "de_bai": "Diện tích của hình vuông có chu vi bằng 40 cm là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "y_goc": "TLN8",
+     "diem": 0.25,
+     "hoi": "",
+     "kieu": "ans",
+     "don_vi": "cm²",
+     "dap_an": "100",
+     "chap_nhan": [
+      "100 cm²",
+      "100cm²",
+      "100 cm2",
+      "100cm2"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "400",
+       "ma": "CANH_LA_NUA_CHU_VI",
+       "lo_hong": "Lấy cạnh = 40 : 2 = 20 (chia 2 như nửa chu vi hình chữ nhật) rồi 20.20."
+      },
+      {
+       "dap_an": "1600",
+       "ma": "CHU_VI_LAM_CANH",
+       "lo_hong": "Dùng luôn chu vi 40 làm cạnh: 40.40."
+      },
+      {
+       "dap_an": "20",
+       "ma": "BINH_PHUONG_NHAN_2",
+       "lo_hong": "Tìm đúng cạnh 10 nhưng tính diện tích 10.2 (bình phương thành nhân 2, lỗi N3)."
+      }
+     ],
+     "loi_giai": [
+      "Cạnh hình vuông: 40 : 4 = 10 (cm).",
+      "Diện tích: 10.10 = 100 (cm²)."
+     ],
+     "manh": "H4",
+     "dang": "dien-tich-hinh-vuong-biet-chu-vi"
+    }
+   ],
+   "kieu_hong": [
+    "H3: ý gộp hai bước (cạnh → diện tích) nhưng mỗi lỗi ra một đáp số riêng nên vẫn biết sai ở bước nào."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "/tmp/D3/check.py: 40 : 4 = 10, 10² = 100; 20² = 400; 40² = 1600; 10.2 = 20."
+  },
+  {
+   "id": "D3-TL1",
+   "vi_tri": "TL1",
+   "tieu_de": "Bài 1 (1,5 điểm)",
+   "diem": 1.5,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1a, TL1b, TL1c",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Bài 1. (1,5 điểm). Thực hiện phép tính:\na) (−141) + (−62) + (−38) + 141\nb) 12.87 + 13.12 + (−1500)\nc) {62.5 − [13 + (10 − 7)³]} : 9 + 2025⁰",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba biểu thức. Mỗi ý gốc 0,5 tách thành một ý cách làm/bước trung gian (0,25) và một ý đáp số cuối (0,25).",
+   "ban_giay": "Mỗi ý 0,5 điểm; em viết các dòng biến đổi. Đáp án: a) −100; b) −300; c) 31. Biểu điểm chi tiết từng dòng của Bài 1 không có trong de.json (PDF không mở lại được).",
+   "tren_may": "Không dùng máy tính cầm tay nên đáp số cuối đo được việc tính (K1). Thêm một ý đo cách làm cho mỗi ý: a) K3 cho sẵn cách nhóm, gõ giá trị hai nhóm (như B1-01, B1-03 đã duyệt); b) K3 viết dưới dạng 12.A, tìm A (nhận ra 13.12 = 12.13 để đặt thừa số chung, như B1-03 ý b); c) K2 giá trị ngoặc nhọn {…} trước, rồi đáp số (tách lỗi trong ngoặc khỏi lỗi 2025⁰ và thứ tự chia/cộng ở ngoài).",
+   "de_bai": "Thực hiện phép tính:\na) (−141) + (−62) + (−38) + 141\nb) 12.87 + 13.12 + (−1500)\nc) {62.5 − [13 + (10 − 7)³]} : 9 + 2025⁰",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a1",
+     "y_goc": "a",
+     "diem": 0.25,
+     "kieu": "two",
+     "hoi": "Ở biểu thức a), nhóm [(−141) + 141] và [(−62) + (−38)]. Gõ giá trị của hai nhóm, theo thứ tự đó.",
+     "nhan_o": [
+      "(−141) + 141",
+      "(−62) + (−38)"
+     ],
+     "dap_an": "0; −100",
+     "chap_nhan": [
+      "0; -100",
+      "0;-100",
+      "0;−100",
+      "0, −100",
+      "0, -100",
+      "0,-100"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "0; 100",
+       "ma": "CUNG_AM_RA_DUONG",
+       "lo_hong": "Cộng hai số âm ra số dương: (−62) + (−38) = 100."
+      },
+      {
+       "dap_an": "0; −24",
+       "ma": "CUNG_DAU_TRU_PHAN_SO",
+       "lo_hong": "Cộng hai số cùng dấu mà lấy hiệu phần số: 62 − 38 = 24 (quy tắc khác dấu dùng nhầm cho cùng dấu)."
+      },
+      {
+       "dap_an": "−282; −100",
+       "ma": "SO_DOI_CONG_PHAN_SO",
+       "lo_hong": "Cộng hai số đối (−141) + 141 mà cộng phần số rồi lấy dấu −: chưa biết tổng hai số đối bằng 0."
+      }
+     ],
+     "loi_giai": [
+      "(−141) + 141 = 0 (hai số đối).",
+      "(−62) + (−38) = −(62 + 38) = −100 (hai số âm: cộng phần số, đặt dấu −)."
+     ],
+     "manh": "Z3",
+     "dang": "tinh-hop-li-so-nguyen"
+    },
+    {
+     "nhan": "a2",
+     "y_goc": "a",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Giá trị của biểu thức a) là:",
+     "dap_an": "−100",
+     "chap_nhan": [
+      "-100"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "100",
+       "ma": "CUNG_AM_RA_DUONG",
+       "lo_hong": "Hệ quả của (−62) + (−38) = 100 (máy chỉ gắn lỗi ở a1)."
+      },
+      {
+       "dap_an": "−24",
+       "ma": "CUNG_DAU_TRU_PHAN_SO",
+       "lo_hong": "Hệ quả của (−62) + (−38) = −24."
+      },
+      {
+       "dap_an": "−382",
+       "ma": "SO_DOI_CONG_PHAN_SO",
+       "lo_hong": "Hệ quả của (−141) + 141 = −282."
+      }
+     ],
+     "loi_giai": [
+      "0 + (−100) = −100."
+     ],
+     "manh": "Z3",
+     "dang": "tinh-hop-li-so-nguyen"
+    },
+    {
+     "nhan": "b1",
+     "y_goc": "b",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Viết 12.87 + 13.12 dưới dạng 12.A. Tìm A.",
+     "dap_an": "100",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "99",
+       "ma": "GIU_NHAM_THUA_SO",
+       "lo_hong": "Đặt 12 ra ngoài nhưng trong ngoặc ghi lại 12 thay cho thừa số còn lại 13: 12.(87 + 12)."
+      }
+     ],
+     "loi_giai": [
+      "13.12 = 12.13 (giao hoán).",
+      "12.87 + 12.13 = 12.(87 + 13) = 12.100, nên A = 100."
+     ],
+     "manh": "N2",
+     "dang": "dat-thua-so-chung"
+    },
+    {
+     "nhan": "b2",
+     "y_goc": "b",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Giá trị của biểu thức b) là:",
+     "dap_an": "−300",
+     "chap_nhan": [
+      "-300"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "300",
+       "ma": "KHAC_DAU_SAI_DAU",
+       "lo_hong": "1200 + (−1500): lấy hiệu phần số 300 nhưng sai dấu (lấy dấu của số có phần số nhỏ hơn)."
+      },
+      {
+       "dap_an": "2700",
+       "ma": "BO_DAU_AM",
+       "lo_hong": "Coi + (−1500) là + 1500."
+      },
+      {
+       "dap_an": "−312",
+       "ma": "GIU_NHAM_THUA_SO",
+       "lo_hong": "Hệ quả của A = 99 ở b1: 12.99 − 1500."
+      }
+     ],
+     "loi_giai": [
+      "12.100 + (−1500) = 1200 + (−1500) = −(1500 − 1200) = −300."
+     ],
+     "manh": "Z3",
+     "dang": "dat-thua-so-chung"
+    },
+    {
+     "nhan": "c1",
+     "y_goc": "c",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Ở biểu thức c), tính giá trị trong ngoặc nhọn: 62.5 − [13 + (10 − 7)³].",
+     "dap_an": "270",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "288",
+       "ma": "LUY_THUA_NHAN_SO_MU",
+       "lo_hong": "Coi 3³ = 3.3 = 9 (nhân cơ số với số mũ, lỗi N3): 310 − 22."
+      },
+      {
+       "dap_an": "324",
+       "ma": "BO_NGOAC_CHI_DOI_DAU_DAU",
+       "lo_hong": "Bỏ ngoặc vuông có dấu − đằng trước mà chỉ đổi dấu số hạng đầu: 310 − 13 + 27 (lỗi Z5)."
+      }
+     ],
+     "loi_giai": [
+      "10 − 7 = 3; 3³ = 27; 13 + 27 = 40.",
+      "62.5 = 310; 310 − 40 = 270."
+     ],
+     "manh": "N4",
+     "dang": "thu-tu-thuc-hien-phep-tinh"
+    },
+    {
+     "nhan": "c2",
+     "y_goc": "c",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Giá trị của biểu thức c) là:",
+     "dap_an": "31",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "30",
+       "ma": "MU_0_BANG_0",
+       "lo_hong": "Coi 2025⁰ = 0 (lỗi N3)."
+      },
+      {
+       "dap_an": "2055",
+       "ma": "MU_0_BANG_CO_SO",
+       "lo_hong": "Coi 2025⁰ = 2025 (lỗi N3)."
+      },
+      {
+       "dap_an": "27",
+       "ma": "CONG_TRUOC_CHIA",
+       "lo_hong": "Làm phép cộng trước phép chia: 270 : (9 + 1)."
+      }
+     ],
+     "loi_giai": [
+      "270 : 9 = 30; 2025⁰ = 1.",
+      "30 + 1 = 31."
+     ],
+     "manh": "N4",
+     "dang": "thu-tu-thuc-hien-phep-tinh"
+    }
+   ],
+   "kieu_hong": [
+    "H2: a1 cho sẵn cách nhóm (như mẫu B1-01 đã duyệt), nên a2 gần như cộng 0 với một số; ý a2 giữ lại vì đề giấy chấm kết quả. Nếu chị thấy thừa, gộp a thành một ý two 0,5.",
+    "H3: lỗi ở a2, b2 do a1, b1 kéo theo được ghi là hệ quả; máy chỉ gắn lỗ hổng ở ý gốc của lỗi.",
+    "H3: c1 có lỗi N3 (3³) và Z5 (bỏ ngoặc); c2 có lỗi N3 (2025⁰) và N4 (thứ tự). Mảnh của ý ghi N4 (dạng bài thứ tự thực hiện), mã lỗi chỉ sang mảnh thật.",
+    "b1: đề cho sẵn thừa số chung 12 (như B1-03 \"dạng 68.A\"); đo việc nhận ra 13.12 = 12.13, không đo việc tự tìm thừa số chung."
+   ],
+   "phut": 5,
+   "kiem_tra": "/tmp/D3/check.py: a) (−141) + 141 = 0, (−62) + (−38) = −100, tổng −100; b) 12.87 + 13.12 = 12.100 = 1200, 1200 − 1500 = −300, 12.99 − 1500 = −312; c) 13 + 3³ = 40, 310 − 40 = 270, 310 − 22 = 288, 310 − 13 + 27 = 324, 270 : 9 + 1 = 31, 270 : 9 + 0 = 30, 30 + 2025 = 2055, 270 : 10 = 27. Mọi đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "D3-TL2",
+   "vi_tri": "TL2",
+   "tieu_de": "Bài 2 (2,5 điểm)",
+   "diem": 2.5,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2.1a, TL2.1b, TL2.2a, TL2.2b, TL2.2c",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Bài 2. (2,5 điểm).\n1. Tìm số nguyên x, biết:\na) x − 16 = 10 + (−5)\nb) 3 + 9(x − 4) = 12\n2. Tìm số tự nhiên x, biết:\na) 80 : 2ˣ − 70 = −30\nb) (x + 1)² = 1³ + 2³ + 3³\nc) x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "doi-so",
+   "duyet": "founder 16/12",
+   "da_doi": "Giữ nguyên 1a, 2b. ĐỔI SỐ ba câu: 1b) 3 + 9(x − 4) = 12 → = 48 và 2a) 80 : 2ˣ − 70 = −30 → = −60 vì tính sai vẫn ra đúng đáp số (bài học 4; với số gốc, lỗi cộng 3 + 9 trước ra x = 5 đúng, lỗi coi 2ˣ là 2.x ra x = 1 đúng); 2c) x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700 → x ⋮ 8, x ⋮ 12, x ⋮ 18 và 200 < x < 250 (vòng 2: số liệu gốc trùng y hệt D4-TL3 và chẩn đoán B3-01/C6-02; bộ mới vẫn sạch: BCNN 72, ƯCLN 2, tích 1728, số mũ nhỏ 6, bội 144/216/288 khác nhau, đúng một bội trong khoảng). 1b, 2c tách hai bước 0,25; 1a, 2a, 2b là một ý 0,5.",
+   "ban_giay": "Mỗi ý 0,5 điểm, chấm từng dòng biến đổi và kết luận. Biểu điểm 2.2c: \"x ⋮ 12, x ⋮ 18, x ⋮ 30 ⇒ x ∈ BC(12,18,30) = {0;180;360;540;720;...} Mà 500 < x < 700 ⇒ x = 540. — 0,5\". Đáp án gốc: 1a) 21; 1b) 5; 2a) 1; 2b) 5; 2c) 540.",
+   "tren_may": "K2 tách bước chỉ ở chỗ bước giữa đo một lỗ hổng riêng: 1b) giá trị x − 4 (bắt lỗi cộng 3 + 9 trước, trừ thay chia) rồi x; 2c) số cần tính BCNN hay ƯCLN rồi x. 1a, 2a, 2b gộp thành một ý gõ x (bước tính vế phải hiển nhiên; mỗi lỗi vẫn ra một đáp số riêng hoặc nút \"Không có giá trị nào\"). Em gõ x trong một ô chung (A10), có nút \"Không có giá trị nào\" ở mọi ô. Không dùng máy tính cầm tay.",
+   "de_bai": "1. Tìm số nguyên x, biết:\na) x − 16 = 10 + (−5)\nb) 3 + 9(x − 4) = 48\n2. Tìm số tự nhiên x, biết:\na) 80 : 2ˣ − 70 = −60\nb) (x + 1)² = 1³ + 2³ + 3³\nc) x ⋮ 8, x ⋮ 12, x ⋮ 18 và 200 < x < 250",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "1a",
+     "y_goc": "1a",
+     "diem": 0.5,
+     "kieu": "ans",
+     "hoi": "Câu 1a). Tìm x.",
+     "dap_an": "21",
+     "chap_nhan": [
+      "x = 21",
+      "x=21"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "11",
+       "ma": "TIM_SO_BI_TRU_BANG_TRU",
+       "lo_hong": "x − 16 = 5 ⇒ x = 16 − 5: tìm số bị trừ mà lấy số trừ trừ hiệu."
+      },
+      {
+       "dap_an": "−11",
+       "ma": "CHUYEN_VE_GIU_DAU",
+       "lo_hong": "x − 16 = 5 ⇒ x = 5 − 16: chuyển −16 sang vế phải mà giữ nguyên dấu."
+      },
+      {
+       "dap_an": "31",
+       "ma": "KHAC_DAU_CONG_PHAN_SO_BO_DAU",
+       "lo_hong": "Tính vế phải 10 + (−5) = 15 (cộng phần số, bỏ dấu âm; lỗi Z3) rồi x = 15 + 16."
+      },
+      {
+       "dap_an": "1",
+       "ma": "KHAC_DAU_CONG_PHAN_SO",
+       "lo_hong": "Tính vế phải 10 + (−5) = −15 (cộng phần số rồi lấy dấu −; lỗi Z3) rồi x = −15 + 16."
+      }
+     ],
+     "loi_giai": [
+      "10 + (−5) = 5, nên x − 16 = 5.",
+      "x = 5 + 16 = 21."
+     ],
+     "manh": "Z7",
+     "dang": "tim-x-mot-lop-hai-lop"
+    },
+    {
+     "nhan": "1b1",
+     "y_goc": "1b",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Câu 1b). Tìm giá trị của x − 4.",
+     "dap_an": "5",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "4",
+       "ma": "CONG_TRUOC_NHAN",
+       "lo_hong": "Cộng 3 + 9 trước: 12(x − 4) = 48 ⇒ x − 4 = 4 (làm phép cộng trước phép nhân, lỗi N4)."
+      },
+      {
+       "dap_an": "36",
+       "ma": "TRU_THAY_CHIA",
+       "lo_hong": "9(x − 4) = 45 rồi lấy 45 − 9 thay vì 45 : 9 (tìm thừa số bằng phép trừ)."
+      }
+     ],
+     "loi_giai": [
+      "9(x − 4) = 48 − 3 = 45.",
+      "x − 4 = 45 : 9 = 5."
+     ],
+     "manh": "N4",
+     "dang": "tim-x-so-nguyen-ngoac-tich"
+    },
+    {
+     "nhan": "1b2",
+     "y_goc": "1b",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Câu 1b). Tìm x.",
+     "dap_an": "9",
+     "chap_nhan": [
+      "x = 9",
+      "x=9"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "1",
+       "ma": "TIM_SO_BI_TRU_BANG_TRU",
+       "lo_hong": "x − 4 = 5 ⇒ x = 5 − 4."
+      },
+      {
+       "dap_an": "8",
+       "ma": "CONG_TRUOC_NHAN",
+       "lo_hong": "Hệ quả của x − 4 = 4 ở 1b1."
+      },
+      {
+       "dap_an": "40",
+       "ma": "TRU_THAY_CHIA",
+       "lo_hong": "Hệ quả của x − 4 = 36 ở 1b1."
+      }
+     ],
+     "loi_giai": [
+      "x = 5 + 4 = 9."
+     ],
+     "manh": "Z7",
+     "dang": "tim-x-so-nguyen-ngoac-tich"
+    },
+    {
+     "nhan": "2a",
+     "y_goc": "2a",
+     "diem": 0.5,
+     "kieu": "ans",
+     "hoi": "Câu 2a). Tìm x.",
+     "dap_an": "3",
+     "chap_nhan": [
+      "x = 3",
+      "x=3"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "4",
+       "ma": "LUY_THUA_THANH_NHAN",
+       "lo_hong": "Coi 2ˣ là 2.x: 2x = 8 ⇒ x = 4 (lỗi N3)."
+      },
+      {
+       "dap_an": "NONE",
+       "ma": "TIM_SO_CHIA_BANG_NHAN",
+       "lo_hong": "80 : 2ˣ = 10 ⇒ 2ˣ = 80.10 = 800 (tìm số chia bằng phép nhân), 800 không là lũy thừa của 2 nên cho rằng không có x. Tính sai vế phải (−60 − 70 = −130, hay −60 + 70 = −10 / 130) cũng dẫn tới \"không có x\": nút này không tách được hai lỗi đó."
+      }
+     ],
+     "loi_giai": [
+      "80 : 2ˣ = −60 + 70 = 10.",
+      "2ˣ = 80 : 10 = 8 = 2³.",
+      "x = 3."
+     ],
+     "manh": "N5",
+     "dang": "tim-x-luy-thua"
+    },
+    {
+     "nhan": "2b",
+     "y_goc": "2b",
+     "diem": 0.5,
+     "kieu": "ans",
+     "hoi": "Câu 2b). Tìm x.",
+     "dap_an": "5",
+     "chap_nhan": [
+      "x = 5",
+      "x=5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "17",
+       "ma": "BINH_PHUONG_NHAN_2",
+       "lo_hong": "Coi (x + 1)² = 2(x + 1): x + 1 = 18."
+      },
+      {
+       "dap_an": "35",
+       "ma": "QUEN_KHAI_LUY_THUA",
+       "lo_hong": "Bỏ quên số mũ 2: x + 1 = 36."
+      },
+      {
+       "dap_an": "7",
+       "ma": "TIM_SO_HANG_BANG_CONG",
+       "lo_hong": "x + 1 = 6 ⇒ x = 6 + 1 (tìm số hạng bằng phép cộng)."
+      },
+      {
+       "dap_an": "NONE",
+       "ma": "TINH_SAI_TONG_LAP_PHUONG",
+       "lo_hong": "Tính sai vế phải (1³ + 2³ + 3³ = 3 + 6 + 9 = 18 hoặc = (1 + 2 + 3)³ = 216; lỗi N3), không số chính phương nào bằng nên cho rằng không có x."
+      }
+     ],
+     "loi_giai": [
+      "1³ + 2³ + 3³ = 1 + 8 + 27 = 36 = 6².",
+      "x là số tự nhiên nên x + 1 = 6, x = 5."
+     ],
+     "manh": "N5",
+     "dang": "tim-x-luy-thua"
+    },
+    {
+     "nhan": "2c1",
+     "y_goc": "2c",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Câu 2c). Cần tính BCNN hay ƯCLN của 8, 12, 18? Gõ giá trị của số cần tính đó.",
+     "dap_an": "72",
+     "chap_nhan": [],
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "TINH_UCLN",
+       "lo_hong": "Tính ƯCLN thay vì BCNN: x ⋮ 8, x ⋮ 12, x ⋮ 18 nghĩa là x là bội chung."
+      },
+      {
+       "dap_an": "1728",
+       "ma": "BCNN_NHAN_TICH",
+       "lo_hong": "Lấy tích 8.12.18 làm BCNN."
+      },
+      {
+       "dap_an": "6",
+       "ma": "BCNN_MU_NHO",
+       "lo_hong": "Lấy đủ các thừa số 2, 3 nhưng với số mũ nhỏ nhất: 2.3."
+      }
+     ],
+     "loi_giai": [
+      "x ⋮ 8, x ⋮ 12, x ⋮ 18 ⇒ x ∈ BC(8, 12, 18).",
+      "8 = 2³; 12 = 2².3; 18 = 2.3² ⇒ BCNN = 2³.3² = 72."
+     ],
+     "manh": "C6",
+     "dang": "tim-x-boi-chung"
+    },
+    {
+     "nhan": "2c2",
+     "y_goc": "2c",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Câu 2c). Tìm x.",
+     "dap_an": "216",
+     "chap_nhan": [
+      "{216}",
+      "x = 216",
+      "x=216"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "72",
+       "ma": "BCNN_QUEN_KHOANG",
+       "lo_hong": "Trả lời luôn BCNN, không đối chiếu điều kiện 200 < x < 250."
+      },
+      {
+       "dap_an": "144",
+       "ma": "CHON_SAI_BOI_DUOI",
+       "lo_hong": "Chọn bội 144 nằm ngoài khoảng (144 < 200)."
+      },
+      {
+       "dap_an": "216; 288",
+       "ma": "CHON_SAI_BOI_TREN",
+       "lo_hong": "Giữ cả 288 > 250: đối chiếu sai đầu trên của khoảng."
+      }
+     ],
+     "loi_giai": [
+      "BC(8, 12, 18) = B(72) = {0; 72; 144; 216; 288; …}.",
+      "200 < x < 250 ⇒ x = 216."
+     ],
+     "manh": "C6",
+     "dang": "tim-x-boi-chung",
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }"
+    }
+   ],
+   "kieu_hong": [
+    "H2 (bài học 4): đã đổi số 1b và 2a để lỗi \"cộng 3 + 9 trước\" và \"2ˣ = 2.x\" ra đáp số khác đáp số đúng.",
+    "H2: câu hỏi bước 1b1 (\"Tìm giá trị của x − 4\") không nói làm phép gì. Ý 2c1 nêu cả BCNN và ƯCLN (như B3-01 đã duyệt) nên không lộ.",
+    "H3: 2a, 2b gộp nên các lỗi tính vế phải chỉ hiện thành nút \"Không có giá trị nào\" (không tách được với lỗi tìm số chia ở 2a); 1a gộp nhưng lỗi vế phải ra 31 / 1, khác lỗi tìm số bị trừ 11 / −11.",
+    "A10: mọi ô x là một ô chung, có nút \"Không có giá trị nào\"; 2c2 đáp án một số nhưng em được gõ nhiều số.",
+    "H6: 2b cùng câu với chẩn đoán B2-03a (giữ nguyên câu đề gốc); 2c đã đổi số (vòng 2) để không trùng D4-TL3, B3-01, C6-02."
+   ],
+   "phut": 7,
+   "sua_vong": "2 (16/12): sau giải mù — 2c đổi số liệu (12, 18, 30; 500–700; 540 → 8, 12, 18; 200–250; 216) vì trùng D4-TL3 và chẩn đoán; gộp bước hiển nhiên 1a, 2a, 2b (10 ý → 7 ý), điểm mỗi ý gốc giữ 0,5.",
+   "kiem_tra": "/tmp/D3/check.py duyệt x: 1a) 10 + (−5) = 5 ⇒ [21]; vế phải 15 ⇒ 31, −15 ⇒ 1; 16 − 5 = 11; 5 − 16 = −11. 1b) gốc (= 12) ⇒ [5] và lỗi (3 + 9)(x − 4) = 12 cũng ⇒ [5] (lý do đổi số); bản đổi (= 48) ⇒ [9], x − 4 = 5, lỗi cộng trước 48 : 12 = 4 ⇒ x = 8, 48 − 3 − 9 = 36 ⇒ 40, 5 − 4 = 1. 2a) gốc ⇒ [1] và lỗi 2.x = 2 cũng ⇒ 1 (lý do đổi số); bản đổi (= −60) ⇒ [3]; 2x = 8 ⇒ 4; 2ˣ = 800, −130, −10, 130 không có x. 2b) 36 ⇒ [5]; 2(x + 1) = 36 ⇒ 17; x + 1 = 36 ⇒ 35; 6 + 1 = 7; (x + 1)² = 18 hoặc 216 không có x. 2c (vòng 2) BCNN(8, 12, 18) = 72, ƯCLN = 2, tích 1728, 2.3 = 6; bội trong (200; 250) = [216]; 144, 288 ngoài khoảng."
+  },
+  {
+   "id": "D3-TL3",
+   "vi_tri": "TL3",
+   "tieu_de": "Bài 3 (1,5 điểm)",
+   "diem": 1.5,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Bài 3. (1,5 điểm). Nhân dịp kỉ niệm ngày thành lập trường, đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề. Tách theo các dòng biểu điểm: lập luận (a), phân tích + ƯCLN (b), câu hỏi phụ (c), gọi ẩn + kết luận (d, tìm lỗi trình bày).",
+   "ban_giay": "1,5 điểm, biểu điểm Ngô Sĩ Liên: Gọi số nhóm hát múa có thể chia là x — 0,25; 24 ⋮ x, 36 ⋮ x, 30 ⋮ x, x lớn nhất ⇒ x ∈ ƯCLN(24; 36; 30) — 0,25; 24 = 2³.3, 36 = 2².3², 30 = 2.3.5 — 0,25; nên x = 2.3 = 6 — 0,25; Vậy có thể chia nhiều nhất thành 6 nhóm hát múa — 0,25; Khi đó mỗi nhóm có số học sinh khối 6 là 24 : 6 = 4 (học sinh) — 0,25.",
+   "tren_may": "a) K4 chọn điều kiện của x, đúng dòng lập luận của biểu điểm (24 ⋮ x, 36 ⋮ x, 30 ⋮ x, x lớn nhất) ↔ 0,25; bốn phương án lưới 2×2 (chiều chia hết × lớn nhất/nhỏ nhất), cùng độ dài, không chú thích. b) K1 số nhóm nhiều nhất ↔ dòng phân tích + x = 6, 0,5. c) K1 số học sinh khối 6 mỗi nhóm ↔ dòng 24 : 6 = 4, 0,25. d) K6 tìm lỗi trình bày: lời giải của một bạn theo đúng các dòng biểu điểm nhưng KHÔNG có dòng gọi ẩn (chữ x dùng luôn) ↔ dòng gọi ẩn 0,25 + kết luận 0,25 (em đọc lại toàn bộ lời giải, trong đó có dòng kết luận đúng mẫu).",
+   "de_bai": "Nhân dịp kỉ niệm ngày thành lập trường, đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "y_goc": "lập luận",
+     "diem": 0.25,
+     "kieu": "choice",
+     "chon_mot_lan": true,
+     "hoi": "Gọi x là số nhóm hát múa (x là số tự nhiên khác 0). Số nhóm nhiều nhất là số x thỏa mãn điều kiện nào?",
+     "phuong_an": [
+      "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x lớn nhất",
+      "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x nhỏ nhất",
+      "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x nhỏ nhất",
+      "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất"
+     ],
+     "dap_an": "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất",
+     "dap_an_sai": [
+      {
+       "dap_an": "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x lớn nhất",
+       "ma": "BC_THAY_UC",
+       "lo_hong": "Nhầm chiều chia hết: viết x chia hết cho 24, 36, 30 (bội chung) trong khi số học sinh mỗi khối phải chia hết cho số nhóm."
+      },
+      {
+       "dap_an": "24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x nhỏ nhất",
+       "ma": "UC_NHO_NHAT",
+       "lo_hong": "Nhận đúng là ước chung nhưng lấy nhỏ nhất, trái với \"nhiều nhất\" (ước chung nhỏ nhất luôn là 1)."
+      },
+      {
+       "dap_an": "x ⋮ 24, x ⋮ 36, x ⋮ 30 và x nhỏ nhất",
+       "ma": "BCNN_THAY_UCLN",
+       "lo_hong": "Nhầm bài chia nhiều nhất (ƯCLN) thành bài BCNN (bội chung nhỏ nhất)."
+      }
+     ],
+     "loi_giai": [
+      "Học sinh mỗi khối chia đều vào x nhóm ⇒ 24 ⋮ x, 36 ⋮ x, 30 ⋮ x (x là ước chung).",
+      "Số nhóm nhiều nhất ⇒ x lớn nhất, tức x = ƯCLN(24, 36, 30)."
+     ],
+     "manh": "C7",
+     "dang": "ucln-chia-qua"
+    },
+    {
+     "nhan": "b",
+     "y_goc": "phân tích, x = 6, trả lời",
+     "diem": 0.5,
+     "kieu": "ans",
+     "hoi": "Ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa?",
+     "don_vi": "nhóm",
+     "dap_an": "6",
+     "chap_nhan": [
+      "6 nhóm"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "360",
+       "ma": "TINH_BCNN",
+       "lo_hong": "Tính BCNN(24, 36, 30) = 360 thay vì ƯCLN."
+      },
+      {
+       "dap_an": "72",
+       "ma": "UCLN_MU_LON",
+       "lo_hong": "Lấy thừa số chung với số mũ lớn nhất: 2³.3² = 72."
+      },
+      {
+       "dap_an": "3",
+       "ma": "UC_KHONG_LON_NHAT",
+       "lo_hong": "Lấy một ước chung chưa lớn nhất (chỉ lấy thừa số 3, bỏ thừa số chung 2)."
+      }
+     ],
+     "loi_giai": [
+      "24 = 2³.3; 36 = 2².3²; 30 = 2.3.5.",
+      "ƯCLN(24, 36, 30) = 2.3 = 6. Chia nhiều nhất 6 nhóm."
+     ],
+     "manh": "C5",
+     "dang": "ucln-chia-qua"
+    },
+    {
+     "nhan": "c",
+     "y_goc": "mỗi nhóm có bao nhiêu học sinh khối 6",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
+     "don_vi": "học sinh",
+     "dap_an": "4",
+     "chap_nhan": [
+      "4 học sinh"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "15",
+       "ma": "TONG_MOI_NHOM",
+       "lo_hong": "Tính tổng số học sinh mỗi nhóm (24 + 36 + 30) : 6 = 15, không trả lời đúng đối tượng \"học sinh khối 6\"."
+      },
+      {
+       "dap_an": "8",
+       "ma": "UC_KHONG_LON_NHAT",
+       "lo_hong": "Hệ quả của số nhóm = 3 ở ý b: 24 : 3."
+      }
+     ],
+     "loi_giai": [
+      "24 : 6 = 4 (học sinh)."
+     ],
+     "manh": "C7",
+     "dang": "ucln-chia-qua"
+    },
+    {
+     "nhan": "d",
+     "y_goc": "gọi ẩn, kết luận",
+     "diem": 0.5,
+     "kieu": "tb",
+     "hoi": "Dưới đây là lời giải của một bạn. Lời giải này đủ điểm hay bị trừ điểm? Nếu bị trừ, bấm vào dòng có lỗi (hoặc chỗ thiếu dòng) và chọn loại lỗi.",
+     "dong": [
+      "Theo đề bài ta có 24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất ⇒ x = ƯCLN(24, 36, 30).",
+      "Ta có 24 = 2³.3; 36 = 2².3²; 30 = 2.3.5.",
+      "Nên x = 2.3 = 6.",
+      "Vậy có thể chia nhiều nhất thành 6 nhóm hát múa.",
+      "Khi đó, mỗi nhóm có số học sinh khối 6 là: 24 : 6 = 4 (học sinh)."
+     ],
+     "dong_loi": 0,
+     "thieu_dong": true,
+     "loc": [
+      "G0",
+      "L0"
+     ],
+     "loai": 1,
+     "dap_an": "Bị trừ: thiếu dòng trước dòng 1 (khe G0, hoặc bấm dòng 1 nơi x xuất hiện lần đầu); loại 1.",
+     "sua": "Thêm dòng đầu: \"Gọi số nhóm hát múa có thể chia là x (nhóm, x ∈ N*).\"",
+     "vi_sao": "Chữ x dùng ngay ở dòng 1 mà chưa nói x là gì. Biểu điểm Ngô Sĩ Liên cho 0,25 riêng dòng \"Gọi số nhóm hát múa có thể chia là x\". Mọi dòng khác (lập luận, phân tích, x = 6, kết luận, câu hỏi phụ) đúng và đủ theo biểu điểm.",
+     "bieu_diem": "Ngô Sĩ Liên HK1 2025-2026, Bài 3: \"Gọi số nhóm hát múa có thể chia là x — 0,25\".",
+     "dap_an_sai": [
+      {
+       "dap_an": "Đủ điểm",
+       "ma": "KHONG_THAY_THIEU_GOI_AN",
+       "lo_hong": "Không nhận ra bài lời văn phải gọi ẩn trước khi dùng chữ x (lỗi T1)."
+      },
+      {
+       "dap_an": "Dòng 1, loại 2",
+       "ma": "NHAM_GOI_AN_VOI_LAP_LUAN",
+       "lo_hong": "Thấy dòng 1 có vấn đề nhưng cho là thiếu lập luận, trong khi lập luận đã đủ; nhầm việc gọi ẩn với lập luận (T1)."
+      },
+      {
+       "dap_an": "Dòng 4 hoặc 5, loại 4",
+       "ma": "NHAM_LOI_KET_LUAN",
+       "lo_hong": "Cho rằng kết luận chưa trả lời câu hỏi dù đã trả lời đủ hai câu hỏi (T1)."
+      }
+     ],
+     "loi_giai": [
+      "Dòng gọi ẩn bị thiếu: phải viết \"Gọi số nhóm hát múa có thể chia là x (nhóm, x ∈ N*)\" trước khi dùng x.",
+      "Các dòng còn lại đủ theo biểu điểm."
+     ],
+     "manh": "T1",
+     "dang": "khong-goi-an-dung-luon-chu"
+    }
+   ],
+   "kieu_hong": [
+    "H2: ý d hiện sau khi đã nộp a–c (lời giải của bạn có đáp số 6 và 4).",
+    "H2 (vòng 2): ý a có bộ phương án riêng (viết bằng kí hiệu ⋮ như dòng biểu điểm), bốn phương án cùng độ dài, lưới 2×2; không còn chung bộ với D1, D4 và không có phương án dài nhất/có chú thích.",
+    "H6: cùng đề với TB4-01 của bài chẩn đoán (lỗi kết luận); ở đây chọn lỗi khác (thiếu gọi ẩn) để không lặp.",
+    "Điểm: ý d (0,5) gánh hai dòng biểu điểm gọi ẩn + kết luận nhưng lời giải chỉ có một lỗi (luật mỗi lời giải đúng một lỗi); dòng kết luận chỉ được đọc, không đo riêng. Biểu điểm gốc không ghi \"x ∈ N*\" ở dòng gọi ẩn nên KHÔNG dùng lỗi \"thiếu điều kiện\" (sẽ chấm oan theo chính biểu điểm này)."
+   ],
+   "phut": 5,
+   "sua_vong": "2 (16/12): sau giải mù — ý a viết bộ phương án riêng (4 điều kiện của x bằng kí hiệu ⋮, lưới chiều chia hết × lớn nhất/nhỏ nhất, cùng độ dài, không chú thích trong ngoặc) thay cho bộ BCNN/bội chung/ƯCLN/ước chung dùng chung với D1, D4.",
+   "kiem_tra": "/tmp/D3/check.py: ƯCLN(24, 36, 30) = 6; BCNN = 360; 2³.3² = 72; 24 : 6 = 4; (24 + 36 + 30) : 6 = 15; 24 : 3 = 8. Lời giải ở ý d: các phép tính trong dòng 2, 3, 5 đúng."
+  },
+  {
+   "id": "D3-TL4",
+   "vi_tri": "TL4",
+   "tieu_de": "Bài 4 (2,0 điểm)",
+   "diem": 2.0,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4a, TL4b, TL4c",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Bài 4. (2,0 điểm). Sân vườn nhà bạn Dũng có dạng hình chữ nhật với chiều rộng 4 m, chiều dài 18 m (hình minh họa).\na) Tính chu vi và diện tích sân vườn.\nb) Trong sân vườn, bố Dũng thiết kế ba khu trồng cỏ dạng hình thoi có kích thước như nhau. Tính diện tích một khu trồng cỏ.\nc) Biết chi phí trồng mỗi mét vuông cỏ là 120 000 đồng. Tính số tiền bố Dũng phải trả để trồng cỏ cho cả ba khu.",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề và số liệu. Hình vẽ lại theo mô tả trong de.json (ba hình thoi giống nhau xếp liền theo chiều dài, đỉnh chạm cạnh hình chữ nhật). Tách b) thành đường chéo + diện tích, c) thành diện tích ba khu + số tiền (đúng hai dòng 0,25 của biểu điểm).",
+   "ban_giay": "2,0 điểm. Biểu điểm: a) Chu vi sân vườn là (18 + 4).2 = 44 (m) — 0,5; Diện tích sân vườn là 18.4 = 72 (m²) — 0,5 (đáp án có ghi đơn vị). b) 0,5 (diện tích một khu 6.4 : 2 = 12 m²; dòng chi tiết không có trong de.json). c) Diện tích ba khu trồng cỏ là 12.3 = 36 (m²) — 0,25; Chi phí trồng cỏ là 120000.36 = 4320000 (đồng) — 0,25.",
+   "tren_may": "K1 cho a; K2 cho b (đường chéo nằm ngang của một khu suy ra từ hình: 18 : 3, rồi diện tích) và c (diện tích ba khu, rồi tiền). Mỗi ý một kết quả, đơn vị hiện sẵn cạnh ô (đơn vị đo ở phần tìm lỗi trình bày của bài chẩn đoán). Hình chỉ ghi 18 m, 4 m và chữ \"cỏ\"; không ghi độ dài đường chéo 6 m.",
+   "de_bai": "Sân vườn nhà bạn Dũng có dạng hình chữ nhật với chiều rộng 4 m, chiều dài 18 m (hình minh họa). Trong sân vườn, bố Dũng thiết kế ba khu trồng cỏ dạng hình thoi có kích thước như nhau. Biết chi phí trồng mỗi mét vuông cỏ là 120 000 đồng.",
+   "hinh": {
+    "mo_ta": "Hình chữ nhật 18 m × 4 m nằm ngang. Bên trong có ba hình thoi giống nhau xếp liền nhau theo chiều dài: mỗi hình thoi có đỉnh trái, phải nằm trên đường giữa (cao 2 m), đỉnh trên chạm cạnh trên, đỉnh dưới chạm cạnh dưới; hai hình thoi kề nhau chung một đỉnh. Chữ \"cỏ\" ở giữa mỗi hình thoi. Đề gốc tô chấm đỏ các hình thoi; khuôn hình chưa tô màu nên ghi chữ.",
+    "diem": {
+     "A": [
+      0,
+      4
+     ],
+     "B": [
+      18,
+      4
+     ],
+     "C": [
+      18,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "L0": [
+      0,
+      2
+     ],
+     "T0": [
+      3,
+      4
+     ],
+     "R0": [
+      6,
+      2
+     ],
+     "U0": [
+      3,
+      0
+     ],
+     "O0": [
+      3,
+      2
+     ],
+     "L1": [
+      6,
+      2
+     ],
+     "T1": [
+      9,
+      4
+     ],
+     "R1": [
+      12,
+      2
+     ],
+     "U1": [
+      9,
+      0
+     ],
+     "O1": [
+      9,
+      2
+     ],
+     "L2": [
+      12,
+      2
+     ],
+     "T2": [
+      15,
+      4
+     ],
+     "R2": [
+      18,
+      2
+     ],
+     "U2": [
+      15,
+      0
+     ],
+     "O2": [
+      15,
+      2
+     ]
+    },
+    "an_ten": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "L0",
+     "T0",
+     "R0",
+     "U0",
+     "O0",
+     "L1",
+     "T1",
+     "R1",
+     "U1",
+     "O1",
+     "L2",
+     "T2",
+     "R2",
+     "U2",
+     "O2"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "L0",
+      "T0"
+     ],
+     [
+      "T0",
+      "R0"
+     ],
+     [
+      "R0",
+      "U0"
+     ],
+     [
+      "U0",
+      "L0"
+     ],
+     [
+      "L1",
+      "T1"
+     ],
+     [
+      "T1",
+      "R1"
+     ],
+     [
+      "R1",
+      "U1"
+     ],
+     [
+      "U1",
+      "L1"
+     ],
+     [
+      "L2",
+      "T2"
+     ],
+     [
+      "T2",
+      "R2"
+     ],
+     [
+      "R2",
+      "U2"
+     ],
+     [
+      "U2",
+      "L2"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "D",
+       "C"
+      ],
+      "text": "18 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "4 m"
+     },
+     {
+      "diem": "O0",
+      "text": "cỏ"
+     },
+     {
+      "diem": "O1",
+      "text": "cỏ"
+     },
+     {
+      "diem": "O2",
+      "text": "cỏ"
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "a1",
+     "y_goc": "a",
+     "diem": 0.5,
+     "kieu": "ans",
+     "hoi": "Tính chu vi sân vườn.",
+     "don_vi": "m",
+     "dap_an": "44",
+     "chap_nhan": [
+      "44 m",
+      "44m"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "22",
+       "ma": "QUEN_NHAN_2",
+       "lo_hong": "Quên nhân 2: 18 + 4."
+      },
+      {
+       "dap_an": "72",
+       "ma": "DT_THAY_CHU_VI",
+       "lo_hong": "Tính diện tích 18.4 thay cho chu vi."
+      }
+     ],
+     "loi_giai": [
+      "(18 + 4).2 = 44 (m)."
+     ],
+     "manh": "H4",
+     "dang": "chu-vi-dien-tich-hcn"
+    },
+    {
+     "nhan": "a2",
+     "y_goc": "a",
+     "diem": 0.5,
+     "kieu": "ans",
+     "hoi": "Tính diện tích sân vườn.",
+     "don_vi": "m²",
+     "dap_an": "72",
+     "chap_nhan": [
+      "72 m²",
+      "72m²",
+      "72 m2",
+      "72m2"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "44",
+       "ma": "CHU_VI_THAY_DT",
+       "lo_hong": "Tính chu vi thay cho diện tích."
+      },
+      {
+       "dap_an": "36",
+       "ma": "HCN_CHIA_2",
+       "lo_hong": "Chia 2 như diện tích hình thoi/tam giác: 18.4 : 2."
+      }
+     ],
+     "loi_giai": [
+      "18.4 = 72 (m²)."
+     ],
+     "manh": "H4",
+     "dang": "chu-vi-dien-tich-hcn"
+    },
+    {
+     "nhan": "b1",
+     "y_goc": "b",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Tính độ dài đường chéo nằm ngang của một khu trồng cỏ.",
+     "don_vi": "m",
+     "dap_an": "6",
+     "chap_nhan": [
+      "6 m",
+      "6m"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "18",
+       "ma": "LAY_CA_CHIEU_DAI",
+       "lo_hong": "Lấy cả chiều dài sân 18 m làm đường chéo một khu (không thấy ba khu xếp liền chia đều chiều dài)."
+      },
+      {
+       "dap_an": "9",
+       "ma": "CHIA_SAI_SO_PHAN",
+       "lo_hong": "Chia chiều dài cho 2 thay vì cho 3 (đếm sai số khu dọc chiều dài)."
+      }
+     ],
+     "loi_giai": [
+      "Ba hình thoi xếp liền nhau phủ hết chiều dài 18 m, nên mỗi đường chéo nằm ngang dài 18 : 3 = 6 (m).",
+      "Đường chéo thẳng đứng bằng chiều rộng sân: 4 m."
+     ],
+     "manh": "H5",
+     "dang": "hinh-thoi-trong-hcn"
+    },
+    {
+     "nhan": "b2",
+     "y_goc": "b",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Tính diện tích một khu trồng cỏ.",
+     "don_vi": "m²",
+     "dap_an": "12",
+     "chap_nhan": [
+      "12 m²",
+      "12m²",
+      "12 m2",
+      "12m2"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "24",
+       "ma": "QUEN_CHIA_2",
+       "lo_hong": "Quên chia 2: 6.4."
+      },
+      {
+       "dap_an": "20",
+       "ma": "CHU_VI_KIEU_HCN",
+       "lo_hong": "Tính (6 + 4).2 như chu vi hình chữ nhật: nhầm chu vi với diện tích."
+      }
+     ],
+     "loi_giai": [
+      "Diện tích hình thoi = tích hai đường chéo : 2 = 6.4 : 2 = 12 (m²)."
+     ],
+     "manh": "H4",
+     "dang": "dien-tich-hinh-thoi"
+    },
+    {
+     "nhan": "c1",
+     "y_goc": "c",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Tính diện tích cả ba khu trồng cỏ.",
+     "don_vi": "m²",
+     "dap_an": "36",
+     "chap_nhan": [
+      "36 m²",
+      "36m²",
+      "36 m2",
+      "36m2"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "12",
+       "ma": "QUEN_NHAN_3",
+       "lo_hong": "Chỉ tính một khu, quên nhân 3."
+      },
+      {
+       "dap_an": "72",
+       "ma": "DUNG_CA_SAN",
+       "lo_hong": "Lấy diện tích cả sân vườn làm diện tích trồng cỏ. (Cũng là hệ quả của 24 ở b2: 24.3 = 72; máy chỉ gắn DUNG_CA_SAN khi b2 đúng.)"
+      }
+     ],
+     "loi_giai": [
+      "12.3 = 36 (m²)."
+     ],
+     "manh": "H5",
+     "dang": "hinh-thoi-trong-hcn"
+    },
+    {
+     "nhan": "c2",
+     "y_goc": "c",
+     "diem": 0.25,
+     "kieu": "ans",
+     "hoi": "Tính số tiền bố Dũng phải trả để trồng cỏ cho cả ba khu.",
+     "don_vi": "đồng",
+     "dap_an": "4320000",
+     "chap_nhan": [
+      "4 320 000",
+      "4.320.000",
+      "4320000 đồng",
+      "4 320 000 đồng",
+      "4.320.000 đồng"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "1440000",
+       "ma": "TIEN_MOT_KHU",
+       "lo_hong": "Nhân đơn giá với diện tích một khu (12 m²)."
+      },
+      {
+       "dap_an": "8640000",
+       "ma": "TIEN_CA_SAN",
+       "lo_hong": "Nhân đơn giá với diện tích cả sân (72 m²)."
+      }
+     ],
+     "loi_giai": [
+      "120 000.36 = 4 320 000 (đồng)."
+     ],
+     "manh": "H5",
+     "dang": "chi-phi-theo-dien-tich"
+    }
+   ],
+   "kieu_hong": [
+    "H1: hình phải cho thấy rõ ba hình thoi phủ kín chiều dài (đỉnh chung) để em suy ra 18 : 3; đã vẽ đỉnh chung tại (6; 2), (12; 2). Không đọc lại được hình gốc (PDF bị chặn) nên toạ độ theo mô tả trong de.json; cần chị đối chiếu hình gốc.",
+    "H2: b1 nói \"đường chéo nằm ngang\" là gợi ý dùng hai đường chéo (công thức). Chấp nhận như B4-02 hỏi chiều cao hình thang trước; nếu chị muốn đo cả việc nhớ công thức thì bỏ b1, để b2 0,5.",
+    "H3: c1 = 72 có hai nguồn (lấy cả sân; hệ quả quên chia 2 ở b2); máy phân biệt bằng kết quả b2.",
+    "Ba khu hình thoi luôn chiếm đúng nửa sân (36 = 72 : 2); em làm 72 : 2 vẫn là cách đúng."
+   ],
+   "phut": 6,
+   "kiem_tra": "/tmp/D3/check.py: (18 + 4).2 = 44; 18.4 = 72; 18 : 3 = 6; 6.4 : 2 = 12; 6.4 = 24; (6 + 4).2 = 20; 12.3 = 36; 120000.36 = 4 320 000; 120000.12 = 1 440 000; 120000.72 = 8 640 000. Toạ độ hình: ba hình thoi đường chéo 6 × 4, đỉnh trên/dưới ở y = 4 / y = 0."
+  },
+  {
+   "id": "D3-TL5",
+   "vi_tri": "TL5",
+   "tieu_de": "Bài 5 (0,5 điểm)",
+   "diem": 0.5,
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL5.1, TL5.2",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Bài 5. (0,5 điểm).\n1. Tìm các số nguyên tố p, q sao cho: 8(2p − 1) + 3q³ = 2(3p + q³ + 25).\n2. Tấm thảm Sierpinski là công trình khoa học nổi tiếng của nhà toán học Waclaw Sierpinski. Đây là loại hình học tự đồng dạng. Tấm thảm Sierpinski được tạo ra như sau: Đầu tiên cho một hình vuông. Ta sẽ chia hình vuông này thành 9 phần bằng nhau, rồi tô đen phần chính giữa. Tiếp theo, ta lại chia 8 phần còn lại, mỗi phần được chia thành 9 phần, rồi lại tô đen phần chính giữa (nhỏ hơn) của chúng. Cứ như thế, ta được tấm thảm Sierpinski.\nBiết rằng ban đầu tấm thảm là hình vuông có cạnh 243 cm. Hỏi rằng khi chia đến lần thứ tư thì tổng diện tích các phần tô đen là bao nhiêu cm² ?",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên hai câu; câu 2 thêm một câu nói rõ cách đếm lần chia (vòng 2, \"lần thứ tư\" của đề gốc chưa rõ đếm từ đâu). Mỗi câu (0,25) tách hai ý 0,125: 5.1 bước biến đổi về a.p + q³ = b (K8) + cặp (p; q); 5.2 số ô tô đen ở lần chia thứ tư + tổng diện tích (K2). Hình bốn bước của thảm Sierpinski chưa vẽ được (khuôn hình chưa tô màu ô vuông) nên dùng lời dẫn.",
+   "ban_giay": "Bài 5.1: \"Biến đổi về 10p + q³ = 58 … Lập luận ra p = 5, q = 2\" — 0,25. Bài 5.2: 0,25 (hướng dẫn chấm không tách dòng). Đáp số: p = 5, q = 2; 22 185 cm².",
+   "tren_may": "5.1: K8 hỏi hệ số a, b sau khi biến đổi (đo khai triển + chuyển vế), rồi gõ p; q (đo lập luận q³ < 58 và không bỏ sót số nguyên tố chẵn 2). 5.2: K2 hỏi số ô tô đen thêm ở lần thứ tư (đo quy luật 1, 8, 64, 512) rồi tổng diện tích (đo cạnh ô ở mỗi lần 81, 27, 9, 3 và cộng dồn). Không dùng máy tính cầm tay: phép tính lớn nhất là 512.9 và tổng bốn số.",
+   "de_bai": "1. Tìm các số nguyên tố p, q sao cho: 8(2p − 1) + 3q³ = 2(3p + q³ + 25).\n2. Tấm thảm Sierpinski là công trình khoa học nổi tiếng của nhà toán học Waclaw Sierpinski. Đây là loại hình học tự đồng dạng. Tấm thảm Sierpinski được tạo ra như sau: Đầu tiên cho một hình vuông. Ta sẽ chia hình vuông này thành 9 phần bằng nhau, rồi tô đen phần chính giữa. Tiếp theo, ta lại chia 8 phần còn lại, mỗi phần được chia thành 9 phần, rồi lại tô đen phần chính giữa (nhỏ hơn) của chúng. Cứ như thế, ta được tấm thảm Sierpinski.\nBiết rằng ban đầu tấm thảm là hình vuông có cạnh 243 cm. Lần chia thứ nhất là chia hình vuông ban đầu thành 9 phần và tô đen phần chính giữa; lần chia thứ hai là chia mỗi phần trong 8 phần còn lại; cứ thế đến lần chia thứ tư. Hỏi sau 4 lần chia thì tổng diện tích các phần tô đen là bao nhiêu cm²?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "1a",
+     "y_goc": "5.1",
+     "diem": 0.125,
+     "kieu": "two",
+     "hoi": "Câu 1. Biến đổi đẳng thức đã cho về dạng a.p + q³ = b (a, b là số tự nhiên). Gõ a và b.",
+     "nhan_o": [
+      "a",
+      "b"
+     ],
+     "dap_an": "10; 58",
+     "chap_nhan": [
+      "10;58",
+      "10, 58",
+      "10,58"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "10; 51",
+       "ma": "PHAN_PHOI_THIEU",
+       "lo_hong": "Nhân phân phối thiếu: 8(2p − 1) = 16p − 1."
+      },
+      {
+       "dap_an": "10; 33",
+       "ma": "PHAN_PHOI_THIEU_2",
+       "lo_hong": "Nhân phân phối thiếu ở vế phải: 2(3p + q³ + 25) = 6p + 2q³ + 25."
+      },
+      {
+       "dap_an": "10; 42",
+       "ma": "CHUYEN_VE_GIU_DAU",
+       "lo_hong": "Chuyển −8 sang vế phải mà giữ dấu: 50 − 8."
+      }
+     ],
+     "loi_giai": [
+      "16p − 8 + 3q³ = 6p + 2q³ + 50.",
+      "16p − 6p + 3q³ − 2q³ = 50 + 8 ⇒ 10p + q³ = 58."
+     ],
+     "manh": "Z5",
+     "dang": "nang-cao-so-nguyen-to-phuong-trinh"
+    },
+    {
+     "nhan": "1b",
+     "y_goc": "5.1",
+     "diem": 0.125,
+     "kieu": "ans",
+     "hoi": "Câu 1. Gõ p và q tìm được, theo thứ tự p; q.",
+     "dap_an": "5; 2",
+     "chap_nhan": [
+      "5;2",
+      "(5; 2)",
+      "(5;2)",
+      "5, 2",
+      "5,2",
+      "p = 5; q = 2",
+      "p=5;q=2",
+      "p = 5, q = 2"
+     ],
+     "cham": "theo-thu-tu: p trước, q sau",
+     "dap_an_sai": [
+      {
+       "dap_an": "NONE",
+       "ma": "SNT_PHAI_LE",
+       "lo_hong": "Chỉ thử số nguyên tố lẻ (q = 3: 10p = 31 không được) nên kết luận không có p, q; bỏ sót q = 2 (lỗi C3). Các biến đổi sai ở 1a cũng dẫn tới \"không có\" (hệ quả)."
+      },
+      {
+       "dap_an": "2; 5",
+       "ma": "DAO_P_Q",
+       "lo_hong": "Đảo vai trò p và q (gõ q trước): kiểm tra lại p = 2, q = 5 thì 10.2 + 125 ≠ 58."
+      }
+     ],
+     "loi_giai": [
+      "q³ < 58 nên q ∈ {2; 3}.",
+      "q = 3: 10p = 31, không có p tự nhiên. q = 2: 10p = 50, p = 5 là số nguyên tố.",
+      "Vậy p = 5, q = 2."
+     ],
+     "manh": "C3",
+     "dang": "nang-cao-so-nguyen-to-phuong-trinh"
+    },
+    {
+     "nhan": "2a",
+     "y_goc": "5.2",
+     "diem": 0.125,
+     "kieu": "ans",
+     "hoi": "Câu 2. Riêng ở lần chia thứ tư, có thêm bao nhiêu ô vuông được tô đen?",
+     "don_vi": "ô",
+     "dap_an": "512",
+     "chap_nhan": [
+      "512 ô"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "4096",
+       "ma": "LECH_MOT_LAN_TREN",
+       "lo_hong": "Tính 8⁴: lần thứ nhất đã nhân 8 (lần thứ nhất chỉ tô 1 ô, lần thứ k tô 8ᵏ⁻¹ ô)."
+      },
+      {
+       "dap_an": "64",
+       "ma": "LECH_MOT_LAN_DUOI",
+       "lo_hong": "Tính 8²: đếm thiếu một lần chia."
+      },
+      {
+       "dap_an": "585",
+       "ma": "CONG_DON_SO_O",
+       "lo_hong": "Cộng dồn số ô cả bốn lần (1 + 8 + 64 + 512) thay vì số ô thêm ở lần thứ tư."
+      }
+     ],
+     "loi_giai": [
+      "Lần 1 tô 1 ô; mỗi lần sau mỗi ô trắng chia 9 và tô 1 ô giữa, số ô tô thêm gấp 8 lần trước: 1; 8; 64; 512."
+     ],
+     "manh": "N3",
+     "dang": "nang-cao-quy-luat-luy-thua"
+    },
+    {
+     "nhan": "2b",
+     "y_goc": "5.2",
+     "diem": 0.125,
+     "kieu": "ans",
+     "hoi": "Câu 2. Sau 4 lần chia, tổng diện tích các phần tô đen là bao nhiêu?",
+     "don_vi": "cm²",
+     "dap_an": "22185",
+     "chap_nhan": [
+      "22 185",
+      "22.185",
+      "22185 cm²",
+      "22 185 cm²",
+      "22185 cm2"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "4608",
+       "ma": "CHI_LAN_CUOI",
+       "lo_hong": "Chỉ tính phần tô đen của lần thứ tư (512.3²), không cộng các lần trước."
+      },
+      {
+       "dap_an": "17577",
+       "ma": "THIEU_MOT_LAN",
+       "lo_hong": "Cộng ba lần đầu (6561 + 5832 + 5184), thiếu lần thứ tư."
+      },
+      {
+       "dap_an": "36864",
+       "ma": "TINH_PHAN_TRANG",
+       "lo_hong": "Tính phần còn trắng (243² − 22 185) thay vì phần tô đen."
+      }
+     ],
+     "loi_giai": [
+      "Cạnh ô ở các lần: 243 : 3 = 81; 27; 9; 3 (cm).",
+      "Diện tích tô đen: 1.81² + 8.27² + 64.9² + 512.3² = 6561 + 5832 + 5184 + 4608 = 22 185 (cm²)."
+     ],
+     "manh": "H5",
+     "dang": "nang-cao-quy-luat-luy-thua"
+    }
+   ],
+   "kieu_hong": [
+    "H2: 1a nói trước dạng a.p + q³ = b là gợi ý hướng biến đổi (K8 của BRIEF cho phép); nếu chị muốn đo cả việc tự nghĩ ra hướng gom p và q³ thì bỏ 1a, để 1b 0,25.",
+    "A10: 1b một ô chung, có nút \"Không có giá trị nào\"; không báo có bao nhiêu cặp.",
+    "H1: hình bốn bước của thảm (đề gốc có) chưa vẽ được vì khuôn hình chưa tô màu ô vuông; lời dẫn đủ để làm nhưng em lớp 6 khó hình dung. Đề xuất thêm kiểu tô ô (\"to\": true cho đa giác) vào khuôn hình.",
+    "H3: 2b có lỗi do 2a kéo theo (ví dụ 4096.9); chỉ ghi các lỗi riêng của 2b.",
+    "Điểm 0,125 mỗi ý là do tách đôi ý gốc 0,25; nếu web chỉ nhận bội của 0,25 thì gộp 1a+1b, 2a+2b."
+   ],
+   "phut": 7,
+   "sua_vong": "2 (16/12): sau giải mù — câu 2 viết rõ cách đếm lần chia (lần thứ nhất = chia hình vuông ban đầu thành 9 phần; hỏi \"sau 4 lần chia\"), ý 2a hỏi \"riêng ở lần chia thứ tư\". Đáp số không đổi (512; 22 185).",
+   "kiem_tra": "/tmp/D3/check.py: đồng nhất 8(2p − 1) + 3q³ − 2(3p + q³ + 25) = 10p + q³ − 58 (kiểm trên lưới p, q ∈ [−5; 5]); duyệt p < 200, q < 50 nguyên tố: [(5, 2)]; 10p + q³ = 51, 33, 42 không có cặp nguyên tố; bỏ q chẵn: không có cặp. Thảm: số ô 1, 8, 64, 512; cạnh 81, 27, 9, 3; tổng 22 185 = 243².(1 − (8/9)⁴); lần 4 riêng 4608; ba lần 17 577; phần trắng 36 864."
+  }
+ ],
+ "chua_thiet_ke": [
+  {
+   "vi_tri": "TN4",
+   "nguyen_van": "Câu 4. Người ta làm một cái đèn gắn tường trang trí có bốn mặt giống nhau, mỗi mặt có dạng hình thang cân (hình minh họa). Trong đó khung của mỗi mặt được cấu tạo bởi các thanh kim loại, thanh kim loại để làm một cạnh đáy lớn dài 18 cm, thanh kim loại để làm một cạnh đáy nhỏ dài 12 cm và thanh kim loại để làm một cạnh bên dài 32 cm. Tổng độ dài của các thanh kim loại dùng làm khung một chiếc đèn là:\nA. 94 cm   B. 376 cm   C. 248 cm   D. 62 cm",
+   "diem": 0.25,
+   "ly_do": "Founder bỏ 16/12: đề hiểu được 2 cách (248/376), hình chóp cụt chưa học lớp 6",
+   "de_xuat": "thay bằng câu TN cùng mảnh từ đề khác nếu cần",
+   "ghi_chu": "Bản đã soạn (hình khung chóp cụt, 4 phương án, đáp án 248 cm theo hướng dẫn chấm) còn trong /tmp/D3/p1_tn.py nếu cần dùng lại."
+  }
+ ],
+ "tong_diem_tren_may": 9.75,
+ "tong_diem_chua_thiet_ke": 0.25
+}
