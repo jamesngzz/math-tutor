@@ -1,0 +1,1088 @@
+{
+  "_ghi_chu": "Cấu trúc kiến thức Toán 8 HK1 (GDPT 2018), ưu tiên SGK Kết nối tri thức (KNTT). yccd trích nguyên văn Chương trình môn Toán 2018 (TT 32/2018/TT-BGDĐT), phần lớp 8, đã đối chiếu từng câu với bản PDF lớp 8 (navi.edu.vn). Founder đã chốt (16/12/2026): được dùng máy tính cầm tay; có bài chẩn đoán độc lập nối sang tự luyện theo dạng lỗ hổng; làm bài chẩn đoán trước. Trường may_tinh_cam_tay ghi máy tính làm hộ phần nào. kieu_cham: bieu-thuc-nhieu-bien:<dang> (thu-gon | bat-ky | dang-luy-thua | phan-thuc), nhan-tu (bộ chấm phân tích nhân tử), so, chon, chon-nhieu, chon-dong-sai, chon-loai-loi, bai-dan (D-017). manh_mo_rong: chỉ dùng nếu trường của em học CTST/CD (phân thức, Pythagore, hình chóp nằm ở HK1). Nguồn và phạm vi: KIEN-THUC-HK1.md. Soạn 16/12/2026.",
+  "chuong": [
+    {
+      "ma": "I",
+      "ten": "Đa thức",
+      "bai_kntt": "Bài 1–5 (Đơn thức; Đa thức; Phép cộng và phép trừ đa thức; Phép nhân đa thức; Phép chia đa thức cho đơn thức)",
+      "ctst": "Chương 1 Biểu thức đại số, Bài 1–2 (tập 1)",
+      "canh_dieu": "Chương I Đa thức nhiều biến, Bài 1–2 (tập 1)",
+      "trong_hk1": "có ở cả 3 bộ; giữa kì thường thi hết phần này",
+      "muc_ct2018": "Đa thức nhiều biến. Các phép toán cộng, trừ, nhân, chia các đa thức nhiều biến"
+    },
+    {
+      "ma": "II",
+      "ten": "Hằng đẳng thức đáng nhớ và ứng dụng",
+      "bai_kntt": "Bài 6–9 (Hiệu hai bình phương. Bình phương của một tổng hay một hiệu; Lập phương của một tổng. Lập phương của một hiệu; Tổng và hiệu hai lập phương; Phân tích đa thức thành nhân tử)",
+      "ctst": "Chương 1, Bài 3–4 (tập 1)",
+      "canh_dieu": "Chương I, Bài 3–4 (tập 1)",
+      "trong_hk1": "có ở cả 3 bộ; mọi đề cương cuối kì 2026–2027 đọc được đều có",
+      "muc_ct2018": "Hằng đẳng thức đáng nhớ"
+    },
+    {
+      "ma": "III",
+      "ten": "Tứ giác",
+      "bai_kntt": "Bài 10–14 (Tứ giác; Hình thang cân; Hình bình hành; Hình chữ nhật; Hình thoi và hình vuông)",
+      "ctst": "Chương 3 Định lí Pythagore. Các loại tứ giác thường gặp, Bài 2–5 (tập 1)",
+      "canh_dieu": "Chương V Tam giác. Tứ giác, Bài 2–7 (tập 1)",
+      "trong_hk1": "có ở cả 3 bộ; câu hình tổng hợp 2,5–3 điểm",
+      "muc_ct2018": "Tứ giác; Tính chất và dấu hiệu nhận biết các tứ giác đặc biệt"
+    },
+    {
+      "ma": "IV",
+      "ten": "Định lí Thalès",
+      "bai_kntt": "Bài 15–17 (Định lí Thalès trong tam giác; Đường trung bình của tam giác; Tính chất đường phân giác của tam giác)",
+      "ctst": "Chương 7, TẬP 2 (HK2)",
+      "canh_dieu": "Chương VIII Bài 1–4, TẬP 2 (HK2)",
+      "trong_hk1": "KNTT: có. CTST, CD: HK2. Thành Công 2026–2027 không ghi phân giác",
+      "muc_ct2018": "Định lí Thalès trong tam giác"
+    },
+    {
+      "ma": "V",
+      "ten": "Dữ liệu và biểu đồ",
+      "bai_kntt": "Bài 18–20 (Thu thập và phân loại dữ liệu; Biểu diễn dữ liệu bằng bảng, biểu đồ; Phân tích số liệu thống kê dựa vào biểu đồ)",
+      "ctst": "Chương 4 Một số yếu tố thống kê, Bài 1–3 (tập 1)",
+      "canh_dieu": "Chương VI, TẬP 2 (HK2)",
+      "trong_hk1": "KNTT, CTST: có. CD: HK2. Thành Công 2026–2027 không ghi",
+      "muc_ct2018": "Thu thập và tổ chức dữ liệu; Mô tả và biểu diễn dữ liệu trên các bảng, biểu đồ; Phân tích và xử lí dữ liệu"
+    }
+  ],
+  "manh": [
+    {
+      "ma": "D1",
+      "ten": "Đơn thức nhiều biến: nhận biết, thu gọn, hệ số, bậc, đơn thức đồng dạng",
+      "chuong": "I",
+      "yccd": "Nhận biết được các khái niệm về đơn thức, đa thức nhiều biến. Thực hiện được việc thu gọn đơn thức, đa thức.",
+      "nen_lop7": "Biểu thức đại số (KNTT 7 Bài 24); đơn thức, đa thức MỘT biến và bậc (Bài 25); nhân hai lũy thừa cùng cơ số (Bài 3).",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Coi biểu thức có biến ở mẫu hoặc có phép cộng là đơn thức (chọn 2/x, x + y); không coi số −5, 0 là đơn thức",
+        "Bậc lấy số mũ lớn nhất hoặc cộng cả số mũ của hệ số: bậc của −3x²y³ là 3 (đúng: 5); bậc của 2⁵xy là 7 (đúng: 2)",
+        "Hệ số bỏ dấu hoặc bỏ số 1 ẩn: hệ số của −x²y là 1 hoặc 0 (đúng: −1)",
+        "Thu gọn tích nhân số mũ hoặc cộng hệ số: 2x²·3x³ = 6x⁶ (đúng: 6x⁵); 2x·3x = 5x²",
+        "Coi hai đơn thức cùng hệ số là đồng dạng (2x²y và 2xy²); coi 3x²y và −x²y không đồng dạng vì khác dấu",
+        "Cộng đơn thức đồng dạng cộng cả số mũ: 3x²y + 2x²y = 5x⁴y²"
+      ],
+      "dang_bai": [
+        "Chọn các biểu thức là đơn thức / đơn thức thu gọn",
+        "Xác định hệ số, phần biến, bậc",
+        "Nhóm các đơn thức đồng dạng",
+        "Thu gọn tích các đơn thức",
+        "Cộng, trừ đơn thức đồng dạng"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ: máy không xử lí biểu thức chữ. Chỉ làm hộ việc tính giá trị đơn thức, nên không dùng câu \"tính giá trị\".",
+      "cach_do_tren_may": "Chọn nhiều (đơn thức nào là đơn thức, đồng dạng), không báo trước số lựa chọn đúng (A10). Gõ bậc, hệ số (số; số liệu chọn để \"số mũ lớn nhất\" ≠ \"tổng số mũ\"). Gõ đơn thức thu gọn: chấm thay số nhiều biến + kiểm dạng \"một đơn thức thu gọn\" (một hệ số, mỗi biến một lần), nếu không em gõ lại nguyên đề vẫn được chấm đúng.",
+      "kieu_cham": [
+        "chon-nhieu",
+        "so",
+        "bieu-thuc-nhieu-bien:thu-gon"
+      ]
+    },
+    {
+      "ma": "D2",
+      "ten": "Đa thức nhiều biến: thu gọn, bậc, giá trị",
+      "chuong": "I",
+      "yccd": "Nhận biết được các khái niệm về đơn thức, đa thức nhiều biến. Tính được giá trị của đa thức khi biết giá trị của các biến. Thực hiện được việc thu gọn đơn thức, đa thức.",
+      "nen_lop7": "Đa thức một biến: thu gọn, sắp xếp, bậc, giá trị (KNTT 7 Bài 25).",
+      "tien_quyet": [
+        "D1"
+      ],
+      "loi_hay_gap": [
+        "Tính bậc trước khi thu gọn: x³y + 2xy − x³y có bậc 4 (đúng: thu gọn còn 2xy, bậc 2)",
+        "Bậc của đa thức = tổng bậc các hạng tử, hoặc = bậc hạng tử đầu tiên",
+        "Gộp hạng tử không đồng dạng: x²y + xy² = 2x²y² hoặc 2x³y³",
+        "Mất dấu khi gom: 5xy − 3x + 2xy − x = 7xy − 2x (đúng: 7xy − 4x)",
+        "Thay số âm không đặt ngoặc: x = −2 thì x² = −4, −x² = 4",
+        "Không thu gọn trước khi tính giá trị nên tính dài và sai"
+      ],
+      "dang_bai": [
+        "Thu gọn đa thức rồi tìm bậc",
+        "Tính giá trị tại x, y cho trước (nên thu gọn trước)",
+        "Chứng minh giá trị biểu thức không phụ thuộc biến"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ HOÀN TOÀN việc tính giá trị (CALC, kể cả hai biến). Câu \"tính giá trị\" chỉ đo việc bấm máy, không dùng làm câu chẩn đoán. Thu gọn, bậc thì máy không làm.",
+      "cach_do_tren_may": "Đo thu gọn: gõ đa thức thu gọn (thay số nhiều biến + kiểm không còn hạng tử đồng dạng, không còn ngoặc). Đo bậc: gõ số, chọn đề để bậc trước và sau thu gọn khác nhau. \"Không phụ thuộc biến\": gõ biểu thức sau thu gọn (là một hằng số), ghi rõ máy tính có thể thử nên chỉ đo phần thu gọn. Tính giá trị: chỉ để ở tự luyện, ghi \"chỉ đo ra đúng kết quả\".",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon",
+        "so"
+      ]
+    },
+    {
+      "ma": "D3",
+      "ten": "Cộng, trừ đa thức nhiều biến",
+      "chuong": "I",
+      "yccd": "Thực hiện được các phép tính: phép cộng, phép trừ, phép nhân các đa thức nhiều biến trong những trường hợp đơn giản.",
+      "nen_lop7": "Cộng, trừ đa thức một biến (KNTT 7 Bài 26); quy tắc dấu ngoặc (lớp 6).",
+      "tien_quyet": [
+        "D2"
+      ],
+      "loi_hay_gap": [
+        "Trừ đa thức chỉ đổi dấu hạng tử đầu: A − (x² − 2xy + y²) viết thành A − x² − 2xy + y²",
+        "Đổi dấu nhầm cả đa thức bị trừ",
+        "Tìm M biết M + A = B lại lấy M = A + B; biết M − A = B lại lấy M = B − A",
+        "Cộng số mũ khi cộng hạng tử đồng dạng: 2x²y + 3x²y = 5x⁴y²"
+      ],
+      "dang_bai": [
+        "Tính A + B, A − B",
+        "Tìm đa thức M thỏa M ± A = B hoặc A − M = B",
+        "Rút gọn biểu thức có ngoặc"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ (máy không ra biểu thức). Em có thể dùng CALC thử kết quả tại một điểm nhưng không sinh được đáp án, nên câu hỏi biểu thức vẫn có ý nghĩa.",
+      "cach_do_tren_may": "Gõ đa thức kết quả; chấm thay nhiều bộ (x, y) + kiểm dạng thu gọn. Đáp án sai có mã: chỉ đổi dấu hạng tử đầu; đảo chiều M = A + B.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon"
+      ]
+    },
+    {
+      "ma": "D4",
+      "ten": "Nhân đơn thức, nhân đơn thức với đa thức, nhân hai đa thức",
+      "chuong": "I",
+      "yccd": "Thực hiện được phép nhân đơn thức với đa thức và phép chia hết một đơn thức cho một đơn thức. Thực hiện được các phép tính: phép cộng, phép trừ, phép nhân các đa thức nhiều biến trong những trường hợp đơn giản.",
+      "nen_lop7": "Nhân đa thức một biến (KNTT 7 Bài 27); aᵐ·aⁿ = aᵐ⁺ⁿ.",
+      "tien_quyet": [
+        "D1",
+        "D3"
+      ],
+      "loi_hay_gap": [
+        "Nhân lũy thừa nhân số mũ: x²·x³ = x⁶; (2x)(3xy) = 6xy hoặc 5x²y (đúng: 6x²y)",
+        "Nhân đơn thức với đa thức bỏ sót hạng tử: 2x(x − 3y + 1) = 2x² − 6xy + 1",
+        "Sai dấu khi nhân với đơn thức âm: −3x(x − 2) = −3x² − 6x",
+        "Nhân hai đa thức chỉ nhân \"đầu với đầu, cuối với cuối\": (x + 2)(x − 3) = x² − 6",
+        "Nhân xong không thu gọn hạng tử đồng dạng, hoặc thu gọn sai dấu",
+        "Trừ một tích mà không để tích trong ngoặc: A − (x + 1)(x − 2) chỉ đổi dấu hạng tử đầu của tích"
+      ],
+      "dang_bai": [
+        "Nhân đơn thức với đa thức",
+        "Nhân hai đa thức",
+        "Rút gọn biểu thức (Bài 1 tự luận)",
+        "Chứng minh biểu thức không phụ thuộc biến",
+        "Tìm x sau khi nhân phá ngoặc (bậc nhất)"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không khai triển được. Riêng \"tìm x\" sau khi rút gọn thì SOLVE ra x ngay, nên không hỏi x mà hỏi biểu thức sau khi rút gọn.",
+      "cach_do_tren_may": "Gõ đa thức đã khai triển, thu gọn. Kiểm dạng: không còn ngoặc, không còn hạng tử đồng dạng (nếu không, em gõ lại nguyên tích vẫn được chấm đúng). Mỗi đáp án sai một mã: thiếu hạng tử, sai dấu, đầu-đầu cuối-cuối, nhân số mũ.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon"
+      ]
+    },
+    {
+      "ma": "D5",
+      "ten": "Chia đơn thức cho đơn thức, chia đa thức cho đơn thức",
+      "chuong": "I",
+      "yccd": "Thực hiện được phép nhân đơn thức với đa thức và phép chia hết một đơn thức cho một đơn thức. Thực hiện được phép chia hết một đa thức cho một đơn thức trong những trường hợp đơn giản.",
+      "nen_lop7": "Chia đa thức một biến (KNTT 7 Bài 28); aᵐ : aⁿ = aᵐ⁻ⁿ.",
+      "tien_quyet": [
+        "D1",
+        "D4"
+      ],
+      "loi_hay_gap": [
+        "Chia lũy thừa chia số mũ: x⁶ : x² = x³",
+        "Hạng tử bằng đúng đơn thức chia cho kết quả 0: (6x²y + 3xy) : 3xy = 2x (đúng: 2x + 1)",
+        "Chỉ chia hạng tử đầu, giữ nguyên các hạng tử sau",
+        "Sai dấu hệ số: (−12x³y²) : (4xy) = 3x²y",
+        "Không nhận ra phép chia không hết: coi 2x³y chia hết cho 4x²y² (số mũ của y ở số chia lớn hơn)"
+      ],
+      "dang_bai": [
+        "Chia đơn thức cho đơn thức",
+        "Chia đa thức cho đơn thức",
+        "Xét đơn thức/đa thức có chia hết cho đơn thức không (tìm n)"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Gõ thương (biểu thức, kiểm dạng thu gọn). Câu \"chia hết hay không\": chọn. Đáp án sai: thiếu \"+ 1\", chia số mũ, sai dấu.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon",
+        "chon"
+      ]
+    },
+    {
+      "ma": "D6",
+      "ten": "Lập đa thức biểu thị đại lượng thực tế (diện tích, thể tích, chi phí)",
+      "chuong": "I",
+      "yccd": "Thực hiện được các phép tính: phép cộng, phép trừ, phép nhân các đa thức nhiều biến trong những trường hợp đơn giản. (Chương trình không có yêu cầu riêng về lập biểu thức; đề vận dụng yêu cầu này qua bài thực tế, ví dụ bộ đề theo CV 7991: \"viết đa thức diện tích/thể tích\".)",
+      "nen_lop7": "Viết biểu thức đại số từ bài toán (KNTT 7 Bài 24); diện tích hình chữ nhật, thể tích hình hộp chữ nhật, hình lập phương (KNTT 7 Bài 36).",
+      "tien_quyet": [
+        "D4",
+        "D3"
+      ],
+      "loi_hay_gap": [
+        "Lối đi rộng x quanh vườn a × b: viết (a + x)(b + x) thay vì (a + 2x)(b + 2x)",
+        "Hộp không nắp cắt bốn góc vuông cạnh x từ tấm a × a: thể tích x(a − x)² thay vì x(a − 2x)²",
+        "Quên trừ phần ao/phần bị cắt, hoặc cộng thay vì trừ",
+        "Viết đúng biểu thức nhưng không thu gọn theo yêu cầu đề"
+      ],
+      "dang_bai": [
+        "Viết đa thức biểu thị diện tích phần còn lại, chu vi, thể tích, chi phí",
+        "Thu gọn đa thức đó",
+        "Tính giá trị tại số liệu cụ thể"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ bước tính giá trị cuối. Không làm bước lập biểu thức.",
+      "cach_do_tren_may": "Ý (a) gõ biểu thức: chấm thay số, CHẤP NHẬN dạng chưa khai triển (đề chỉ hỏi \"viết biểu thức\"). Ý (b) mới hỏi dạng thu gọn (đo D4). Hình có kích thước bằng chữ. Đáp án sai có mã: x thay cho 2x; quên trừ phần bỏ. Bước tính số cuối không dùng làm câu chẩn đoán.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:bat-ky",
+        "bieu-thuc-nhieu-bien:thu-gon"
+      ]
+    },
+    {
+      "ma": "H1",
+      "ten": "Bình phương của một tổng, một hiệu",
+      "chuong": "II",
+      "yccd": "Nhận biết được các khái niệm: đồng nhất thức, hằng đẳng thức. Mô tả được các hằng đẳng thức: bình phương của tổng và hiệu; hiệu hai bình phương; lập phương của tổng và hiệu; tổng và hiệu hai lập phương.",
+      "nen_lop7": "Lũy thừa của số hữu tỉ; nhân đa thức (D4).",
+      "tien_quyet": [
+        "D4"
+      ],
+      "loi_hay_gap": [
+        "(a − b)² = a² − b²; (a + b)² = a² + b² (quên 2ab)",
+        "Hạng tử giữa sai: (x + 3)² = x² + 3x + 9 (thiếu hệ số 2) hoặc x² + 6x + 6",
+        "Không bình phương hệ số: (2x + 3)² = 2x² + 12x + 9",
+        "Sai dấu với (−a + b)², (−a − b)²; (x − 1/2)² = x² − x − 1/4",
+        "Viết ngược sai: x² + 4x + 4 = (x + 4)²; x² + 6x + 9 = (x + 9)²",
+        "Tính nhanh 99² thành 100² − 1"
+      ],
+      "dang_bai": [
+        "Khai triển",
+        "Viết dưới dạng bình phương của một tổng/hiệu",
+        "Điền hạng tử còn thiếu",
+        "Tính nhanh (101², 99²)",
+        "Rút gọn biểu thức có bình phương"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Câu tính nhanh (99², 101²) máy bấm thẳng nên không đo được hằng đẳng thức. Khai triển, viết dạng bình phương thì máy không làm.",
+      "cach_do_tren_may": "Gõ khai triển (kiểm dạng thu gọn, không ngoặc). Viết dạng bình phương: kiểm dạng (…)² và bằng biểu thức gốc. Điền khuyết: gõ hạng tử thiếu, ví dụ (… − 3y)² = 4x² − … + 9y². Đáp án sai có mã: thiếu 2ab; không bình phương hệ số; sai dấu.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon",
+        "bieu-thuc-nhieu-bien:dang-luy-thua"
+      ]
+    },
+    {
+      "ma": "H2",
+      "ten": "Hiệu hai bình phương",
+      "chuong": "II",
+      "yccd": "Nhận biết được các khái niệm: đồng nhất thức, hằng đẳng thức. Mô tả được các hằng đẳng thức: bình phương của tổng và hiệu; hiệu hai bình phương; lập phương của tổng và hiệu; tổng và hiệu hai lập phương.",
+      "nen_lop7": "Lũy thừa; nhân đa thức (D4).",
+      "tien_quyet": [
+        "D4"
+      ],
+      "loi_hay_gap": [
+        "a² − b² = (a − b)²",
+        "(x − 3)(x + 3) = x² − 3 hoặc x² + 9",
+        "Không bình phương hệ số: (2x − 1)(2x + 1) = 2x² − 1",
+        "Coi a² + b² là hằng đẳng thức, viết thành (a + b)(a − b)",
+        "4x² − 9 = (4x − 9)(4x + 9) (không lấy đúng a = 2x, b = 3)"
+      ],
+      "dang_bai": [
+        "Khai triển (a − b)(a + b)",
+        "Viết a² − b² thành tích",
+        "Tính nhanh 102·98, 53² − 47²",
+        "Rút gọn"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Tính nhanh bấm được, không đo. Khai triển, viết thành tích thì máy không làm.",
+      "cach_do_tren_may": "Gõ biểu thức. Đề \"viết thành tích\" chấm bằng bộ chấm nhân tử (xem P1).",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon",
+        "nhan-tu"
+      ]
+    },
+    {
+      "ma": "H3",
+      "ten": "Lập phương của một tổng, một hiệu",
+      "chuong": "II",
+      "yccd": "Nhận biết được các khái niệm: đồng nhất thức, hằng đẳng thức. Mô tả được các hằng đẳng thức: bình phương của tổng và hiệu; hiệu hai bình phương; lập phương của tổng và hiệu; tổng và hiệu hai lập phương.",
+      "nen_lop7": "Lũy thừa bậc ba; nhân đa thức (D4).",
+      "tien_quyet": [
+        "D4",
+        "H1"
+      ],
+      "loi_hay_gap": [
+        "(a + b)³ = a³ + b³",
+        "Quên hệ số 3: (x + 1)³ = x³ + x² + x + 1",
+        "Sai dấu (a − b)³: viết a³ − 3a²b − 3ab² − b³ hoặc a³ − 3a²b + 3ab² + b³",
+        "(2x)³ = 2x³ hoặc 6x³ (đúng: 8x³)",
+        "Không nhận ra x³ − 6x² + 12x − 8 = (x − 2)³"
+      ],
+      "dang_bai": [
+        "Khai triển",
+        "Viết dưới dạng lập phương",
+        "Tính giá trị x³ + 3x² + 3x + 1 tại x = 99"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Câu \"tính giá trị tại x = 99\" máy bấm thẳng, không đo hằng đẳng thức. Hỏi: viết biểu thức dưới dạng lập phương.",
+      "cach_do_tren_may": "Gõ biểu thức; khi đề hỏi viết dạng lập phương thì kiểm dạng (…)³ và bằng biểu thức gốc. Đáp án sai có mã: a³ + b³; thiếu hệ số 3; sai dấu.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon",
+        "bieu-thuc-nhieu-bien:dang-luy-thua"
+      ]
+    },
+    {
+      "ma": "H4",
+      "ten": "Tổng và hiệu hai lập phương",
+      "chuong": "II",
+      "yccd": "Nhận biết được các khái niệm: đồng nhất thức, hằng đẳng thức. Mô tả được các hằng đẳng thức: bình phương của tổng và hiệu; hiệu hai bình phương; lập phương của tổng và hiệu; tổng và hiệu hai lập phương.",
+      "nen_lop7": "Lũy thừa bậc ba; nhân đa thức (D4).",
+      "tien_quyet": [
+        "D4",
+        "H3"
+      ],
+      "loi_hay_gap": [
+        "a³ + b³ = (a + b)³; a³ − b³ = (a − b)³",
+        "Nhầm \"bình phương thiếu\" với bình phương đủ: a³ + b³ = (a + b)(a² − 2ab + b²)",
+        "Sai dấu trong ngoặc thứ hai: a³ − b³ = (a − b)(a² − ab + b²)",
+        "8x³ − 1 = (2x − 1)(4x² + 4x + 1) hoặc (2x − 1)(2x² + 2x + 1)",
+        "Rút gọn (x + 2)(x² − 2x + 4) như (x + 2)³"
+      ],
+      "dang_bai": [
+        "Viết tổng/hiệu hai lập phương thành tích",
+        "Rút gọn (x + 2)(x² − 2x + 4) − x³",
+        "Điền khuyết"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Gõ biểu thức; \"viết thành tích\" chấm bằng bộ chấm nhân tử. Đáp án sai có mã: thành (a ± b)³; bình phương đủ; sai dấu.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:thu-gon",
+        "nhan-tu"
+      ]
+    },
+    {
+      "ma": "P1",
+      "ten": "Phân tích nhân tử: đặt nhân tử chung (kể cả đổi dấu)",
+      "chuong": "II",
+      "yccd": "Vận dụng được các hằng đẳng thức để phân tích đa thức thành nhân tử ở dạng: vận dụng trực tiếp hằng đẳng thức; vận dụng hằng đẳng thức thông qua nhóm hạng tử và đặt nhân tử chung. (Đặt nhân tử chung xuất hiện trong yêu cầu như một bước phối hợp; KNTT Bài 9 dạy riêng.)",
+      "nen_lop7": "Tính chất phân phối; ƯCLN (lớp 6); nhân đơn thức với đa thức (D4).",
+      "tien_quyet": [
+        "D4"
+      ],
+      "loi_hay_gap": [
+        "Mất hạng tử khi rút nhân tử chung bằng đúng một hạng tử: x² + x = x·x hoặc x(x + 0) (đúng: x(x + 1))",
+        "Chưa lấy hết nhân tử chung: 6x²y − 9xy² = 3(2x²y − 3xy²) hoặc 3x(2xy − 3y²)",
+        "Không đổi dấu được: x(y − 1) + 3(1 − y) để nguyên, hoặc đổi sai thành (y − 1)(x + 3)",
+        "Dừng ở dạng tổng: x(x − 2) + 3(x − 2) coi là đã phân tích xong",
+        "Không nhận ra nhân tử chung là một ngoặc: 2x(x − 3) − (x − 3) viết thành (x − 3)·2x"
+      ],
+      "dang_bai": [
+        "Đặt nhân tử chung là đơn thức",
+        "Nhân tử chung là đa thức",
+        "Đổi dấu để có nhân tử chung",
+        "Tính nhanh 37·64 + 37·36"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ phân tích. (Tìm x sau phân tích thì máy giải được, xem P4.)",
+      "cach_do_tren_may": "Gõ dạng tích, chấm bằng BỘ CHẤM NHÂN TỬ: (1) biểu thức là TÍCH (ngoài cùng là phép nhân, ít nhất hai nhân tử khác hằng số, hoặc lũy thừa của một nhân tử khác hằng số); (2) bằng biểu thức gốc (thay số nhiều biến); (3) triệt để: so bộ nhân tử với đáp án (bỏ qua thứ tự, hằng số nhân, đổi dấu cặp nhân tử). Gõ lại khai triển hoặc dừng ở x(x − 2) + 3(x − 2) → mã \"không phải tích\"; 3(2x²y − 3xy²) → mã \"chưa triệt để\".",
+      "kieu_cham": [
+        "nhan-tu"
+      ]
+    },
+    {
+      "ma": "P2",
+      "ten": "Phân tích nhân tử bằng hằng đẳng thức",
+      "chuong": "II",
+      "yccd": "Vận dụng được các hằng đẳng thức để phân tích đa thức thành nhân tử ở dạng: vận dụng trực tiếp hằng đẳng thức; vận dụng hằng đẳng thức thông qua nhóm hạng tử và đặt nhân tử chung.",
+      "nen_lop7": "Lũy thừa, bình phương các số quen (lớp 6–7).",
+      "tien_quyet": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "loi_hay_gap": [
+        "x² − 6x + 9 = (x + 3)² (sai dấu) hoặc (x − 9)²",
+        "4x² − 9 = (4x − 9)(4x + 9)",
+        "x³ − 8 = (x − 2)³ hoặc (x − 2)(x² − 2x + 4)",
+        "Áp hằng đẳng thức cho biểu thức không có dạng đó: x² − 6x − 9 = (x − 3)²; x² + 4 = (x + 2)²",
+        "Không đưa dấu trừ ra ngoài: −x² + 2x − 1 viết thành (x − 1)²",
+        "(x + 1)² − 4 = (x + 1 − 4)(x + 1 + 4)"
+      ],
+      "dang_bai": [
+        "Dùng trực tiếp một hằng đẳng thức",
+        "Hiệu hai bình phương có một vế là bình phương nhị thức",
+        "Tổng/hiệu hai lập phương"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Bộ chấm nhân tử như P1; (x − 3)² và (x − 3)(x − 3) đều nhận. Có câu \"không phân tích được bằng hằng đẳng thức\" dạng chọn để bắt lỗi áp ép.",
+      "kieu_cham": [
+        "nhan-tu",
+        "chon"
+      ]
+    },
+    {
+      "ma": "P3",
+      "ten": "Phân tích nhân tử: nhóm hạng tử, phối hợp nhiều phương pháp",
+      "chuong": "II",
+      "yccd": "Vận dụng được các hằng đẳng thức để phân tích đa thức thành nhân tử ở dạng: vận dụng trực tiếp hằng đẳng thức; vận dụng hằng đẳng thức thông qua nhóm hạng tử và đặt nhân tử chung.",
+      "nen_lop7": "Quy tắc dấu ngoặc (lớp 6).",
+      "tien_quyet": [
+        "P1",
+        "P2"
+      ],
+      "loi_hay_gap": [
+        "Nhóm có dấu trừ phía trước mà không đổi dấu: x² − xy − x + y = (x² − xy) − (x + y)",
+        "Nhóm sai cặp nên không xuất hiện nhân tử chung, rồi bỏ dở",
+        "Chưa triệt để: x³ − x = x(x² − 1); x³ − 4x² + 4x = x(x² − 4x + 4)",
+        "x² − 2xy + y² − 9: nhóm (x² − 2xy) + (y² − 9) thay vì (x − y)² − 9",
+        "Nhóm xong viết kết quả là tổng hai tích"
+      ],
+      "dang_bai": [
+        "Nhóm để có nhân tử chung",
+        "Nhóm để có hằng đẳng thức",
+        "Phối hợp đặt nhân tử chung và hằng đẳng thức (triệt để)"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Bộ chấm nhân tử như P1; mã chính là \"chưa triệt để\". Có thể thêm ý chọn \"cách nhóm đúng\" trước khi gõ kết quả.",
+      "kieu_cham": [
+        "nhan-tu"
+      ]
+    },
+    {
+      "ma": "P4",
+      "ten": "Tìm x bằng cách đưa về tích bằng 0",
+      "chuong": "II",
+      "yccd": "Vận dụng được các hằng đẳng thức để phân tích đa thức thành nhân tử ở dạng: vận dụng trực tiếp hằng đẳng thức; vận dụng hằng đẳng thức thông qua nhóm hạng tử và đặt nhân tử chung. (Chương trình không ghi riêng \"tìm x\"; mọi đề cương HK1 2025–2027 đọc được có dạng \"Tìm x\".)",
+      "nen_lop7": "Quy tắc chuyển vế (KNTT 7 Bài 4); nghiệm của đa thức một biến (Bài 25); tích bằng 0 thì một thừa số bằng 0.",
+      "tien_quyet": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "loi_hay_gap": [
+        "Chia hai vế cho biểu thức chứa x nên mất nghiệm: x² = 3x ⇒ x = 3 (thiếu x = 0)",
+        "x² = 4 ⇒ x = 2 (thiếu x = −2)",
+        "Tích bằng số khác 0 vẫn tách: x(x − 1) = 2 ⇒ x = 2 hoặc x − 1 = 2",
+        "Sai dấu nghiệm: (x − 2)(x + 3) = 0 ⇒ x = −2; x = 3",
+        "Chưa chuyển hết về một vế đã phân tích",
+        "Khai triển sai trước khi tìm x (lỗi D4, H1 kéo theo)"
+      ],
+      "dang_bai": [
+        "Tìm x dạng A·B = 0 sau khi đặt nhân tử chung",
+        "Tìm x dùng hằng đẳng thức (x³ − 4x = 0, (2x − 1)² − 9 = 0)",
+        "Tìm x sau khi rút gọn (bậc nhất)"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ HOÀN TOÀN đáp số: SOLVE và chế độ giải phương trình bậc 2–4 ra đủ nghiệm. Đáp số cuối không còn đo được kiến thức.",
+      "cach_do_tren_may": "Không lấy tập nghiệm làm câu chẩn đoán. Hỏi: (a) gõ vế trái dưới dạng tích (bộ chấm nhân tử) hoặc chọn phép biến đổi đúng đầu tiên; (b) chọn dòng sai trong một lời giải (\"chia hai vế cho x\", \"x(x − 1) = 2 ⇒ x = 2 hoặc x − 1 = 2\"). Tập nghiệm chỉ ở tự luyện, ghi \"chỉ đo ra đúng kết quả\".",
+      "kieu_cham": [
+        "nhan-tu",
+        "chon-dong-sai"
+      ]
+    },
+    {
+      "ma": "T1",
+      "ten": "Tứ giác, tứ giác lồi, tổng các góc 360°",
+      "chuong": "III",
+      "yccd": "Mô tả được tứ giác, tứ giác lồi. Giải thích được định lí về tổng các góc trong một tứ giác lồi bằng 360°.",
+      "nen_lop7": "Tổng ba góc của tam giác 180° (KNTT 7 Bài 12); góc kề bù; góc tạo bởi hai đường thẳng song song (Bài 9–10).",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Tổng các góc tứ giác là 180° (nhớ của tam giác)",
+        "Nhầm góc ngoài với góc trong; quên góc ngoài = 180° − góc trong",
+        "Đặt tên tứ giác không theo thứ tự đỉnh; nhầm đường chéo với cạnh",
+        "Các góc tỉ lệ 1 : 2 : 3 : 4 thì chia 360° cho 4",
+        "Coi tứ giác lõm là tứ giác lồi"
+      ],
+      "dang_bai": [
+        "Tính góc còn lại",
+        "Tính góc ngoài",
+        "Tính các góc theo tỉ lệ",
+        "Gọi tên cạnh đối, góc đối, đường chéo",
+        "Nhận biết tứ giác lồi"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Phép tính đơn giản máy làm được, nhưng phần đo là biết 360° và quan hệ góc; đáp số sai mang mã riêng (dùng 180°, nhầm góc ngoài).",
+      "cach_do_tren_may": "Hình có số đo (không ghi đáp số); gõ số đo góc. Chọn đường chéo/cạnh đối trên hình.",
+      "kieu_cham": [
+        "so",
+        "chon"
+      ]
+    },
+    {
+      "ma": "T2",
+      "ten": "Hình thang, hình thang cân: tính chất và dấu hiệu",
+      "chuong": "III",
+      "yccd": "Giải thích được tính chất về góc kề một đáy, cạnh bên, đường chéo của hình thang cân. Nhận biết được dấu hiệu để một hình thang là hình thang cân (ví dụ: hình thang có hai đường chéo bằng nhau là hình thang cân).",
+      "nen_lop7": "Tam giác cân (KNTT 7 Bài 16); hai tam giác bằng nhau (Bài 13–15); hai góc trong cùng phía bù nhau.",
+      "tien_quyet": [
+        "T1"
+      ],
+      "loi_hay_gap": [
+        "Hình thang có hai cạnh bên bằng nhau là hình thang cân (sai: hình bình hành cũng có)",
+        "Hai góc kề một CẠNH BÊN bằng nhau (đúng: bù nhau); chỉ hai góc kề một ĐÁY mới bằng nhau",
+        "Hình thang cân có Â = 70° thì góc đối Ĉ = 70° (đúng: 110°)",
+        "Hình thang cân có hai đường chéo vuông góc, hoặc đường chéo là phân giác",
+        "Chứng minh hình thang cân chỉ nêu \"có hai cạnh bên bằng nhau\""
+      ],
+      "dang_bai": [
+        "Tính góc của hình thang cân",
+        "Chọn khẳng định đúng/sai",
+        "Chứng minh hình thang là hình thang cân",
+        "Chứng minh đoạn bằng nhau từ tính chất"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Không làm hộ phần đo.",
+      "cach_do_tren_may": "Gõ số đo góc; chọn TẤT CẢ điều kiện đủ để hình thang là hình thang cân (có bẫy \"hai cạnh bên bằng nhau\"). Chứng minh: bài dẫn từng bước (T8).",
+      "kieu_cham": [
+        "so",
+        "chon-nhieu",
+        "bai-dan"
+      ]
+    },
+    {
+      "ma": "T3",
+      "ten": "Hình bình hành: tính chất",
+      "chuong": "III",
+      "yccd": "Giải thích được tính chất về cạnh đối, góc đối, đường chéo của hình bình hành.",
+      "nen_lop7": "Hai tam giác bằng nhau (g.c.g, c.g.c); góc so le trong (KNTT 7).",
+      "tien_quyet": [
+        "T1"
+      ],
+      "loi_hay_gap": [
+        "Hai đường chéo hình bình hành bằng nhau (nhầm với hình chữ nhật)",
+        "Hai góc kề một cạnh bằng nhau (đúng: bù nhau): Â = 70° ⇒ B̂ = 70°",
+        "Đường chéo là phân giác của góc (nhầm với hình thoi)",
+        "Giao điểm hai đường chéo là trung điểm của mỗi CẠNH",
+        "Dùng tính chất trước khi chứng minh tứ giác là hình bình hành"
+      ],
+      "dang_bai": [
+        "Tính góc, cạnh, đoạn trên đường chéo",
+        "Chứng minh trung điểm, đoạn bằng nhau từ hình bình hành",
+        "Chứng minh ba điểm thẳng hàng (trung điểm hai đường chéo trùng nhau, như Phúc Đồng câu c)"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Gõ số (góc, độ dài); chọn nhiều khẳng định đúng về hình bình hành.",
+      "kieu_cham": [
+        "so",
+        "chon-nhieu"
+      ]
+    },
+    {
+      "ma": "T4",
+      "ten": "Hình bình hành: dấu hiệu nhận biết (chứng minh tứ giác là hình bình hành)",
+      "chuong": "III",
+      "yccd": "Nhận biết được dấu hiệu để một tứ giác là hình bình hành (ví dụ: tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường là hình bình hành).",
+      "nen_lop7": "Hai tam giác bằng nhau; hai đường thẳng song song (KNTT 7).",
+      "tien_quyet": [
+        "T3"
+      ],
+      "loi_hay_gap": [
+        "Tứ giác có một cặp cạnh đối song song và cặp cạnh đối KIA bằng nhau là hình bình hành (sai: hình thang cân)",
+        "Tứ giác có hai cạnh đối song song là hình bình hành (thiếu \"và bằng nhau\")",
+        "Hai đường chéo cắt nhau (hoặc vuông góc) là hình bình hành, thiếu \"tại trung điểm của mỗi đường\"",
+        "Chỉ chứng minh trung điểm của một đường chéo",
+        "Lập luận vòng: dùng AB = CD (tính chất hình bình hành) để chứng minh ABCD là hình bình hành",
+        "Dấu hiệu đúng nhưng cặp cạnh nêu ra là cặp cạnh kề (gọi tên đỉnh sai thứ tự)"
+      ],
+      "dang_bai": [
+        "Chứng minh tứ giác là hình bình hành (câu a, b bài hình: điểm đối xứng qua trung điểm, như Phúc Đồng \"tứ giác ABHD là hình bình hành\")",
+        "Chọn điều kiện đủ"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Chọn TẤT CẢ điều kiện đủ để tứ giác là hình bình hành (không báo số lựa chọn; có bẫy hình thang cân). Chứng minh: bài dẫn từng bước (T8) chọn dấu hiệu trong danh sách cố định, gõ cặp cạnh/đỉnh.",
+      "kieu_cham": [
+        "chon-nhieu",
+        "bai-dan"
+      ]
+    },
+    {
+      "ma": "T5",
+      "ten": "Hình chữ nhật: tính chất, dấu hiệu; trung tuyến ứng với cạnh huyền",
+      "chuong": "III",
+      "yccd": "Giải thích được tính chất về hai đường chéo của hình chữ nhật. Nhận biết được dấu hiệu để một hình bình hành là hình chữ nhật (ví dụ: hình bình hành có hai đường chéo bằng nhau là hình chữ nhật). (Tính chất \"trong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng một nửa cạnh huyền\" nằm trong Bài 13 KNTT, theo tóm tắt lí thuyết của vietjack.)",
+      "nen_lop7": "Tam giác vuông, hai tam giác vuông bằng nhau (KNTT 7 Bài 15).",
+      "tien_quyet": [
+        "T3",
+        "T4"
+      ],
+      "loi_hay_gap": [
+        "Tứ giác có hai đường chéo bằng nhau là hình chữ nhật (thiếu \"hình bình hành\" / \"cắt nhau tại trung điểm mỗi đường\")",
+        "Tứ giác có một góc vuông là hình chữ nhật (cần ba góc vuông, hoặc hình bình hành có một góc vuông)",
+        "Hình chữ nhật có hai đường chéo vuông góc",
+        "Trung tuyến ứng với cạnh huyền bằng cạnh huyền, hoặc dùng tính chất này cho tam giác không vuông",
+        "Tính trung tuyến bằng nửa một cạnh góc vuông"
+      ],
+      "dang_bai": [
+        "Chứng minh tứ giác có ba góc vuông là hình chữ nhật (AMHN với HM ⊥ AB, HN ⊥ AC: Cụm 14, Ngọc Thụy)",
+        "Hình bình hành có một góc vuông / hai đường chéo bằng nhau",
+        "AH = MN (hai đường chéo hình chữ nhật)",
+        "Trung tuyến tam giác vuông"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Không làm hộ phần đo. Lưu ý: với KNTT, HK1 chưa học Pythagore (Bài 35, tập 2), nên đề KNTT phải cho sẵn cạnh huyền; câu \"tính BC từ AB = 6, AC = 8\" (Cụm 14) là của trường CTST/CD.",
+      "cach_do_tren_may": "Chọn điều kiện đủ; gõ độ dài trung tuyến (số liệu để \"nửa cạnh góc vuông\" ra số khác). Chứng minh: bài dẫn (T8).",
+      "kieu_cham": [
+        "chon-nhieu",
+        "so",
+        "bai-dan"
+      ]
+    },
+    {
+      "ma": "T6",
+      "ten": "Hình thoi: tính chất, dấu hiệu",
+      "chuong": "III",
+      "yccd": "Giải thích được tính chất về đường chéo của hình thoi. Nhận biết được dấu hiệu để một hình bình hành là hình thoi (ví dụ: hình bình hành có hai đường chéo vuông góc với nhau là hình thoi).",
+      "nen_lop7": "Tam giác cân; đường trung trực (KNTT 7 Bài 16); tia phân giác (Bài 8).",
+      "tien_quyet": [
+        "T3",
+        "T4"
+      ],
+      "loi_hay_gap": [
+        "Tứ giác có hai đường chéo vuông góc là hình thoi (sai: thiếu \"hình bình hành\")",
+        "Hình thoi có hai đường chéo bằng nhau",
+        "Tứ giác có hai cạnh kề bằng nhau là hình thoi",
+        "Quên đường chéo là phân giác các góc nên tính góc sai"
+      ],
+      "dang_bai": [
+        "Chứng minh hình bình hành là hình thoi (đường chéo vuông góc, hai cạnh kề bằng nhau, đường chéo là phân giác; Cụm 14 \"HBED là hình thoi\")",
+        "Chứng minh tứ giác có bốn cạnh bằng nhau",
+        "Tính góc, độ dài"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Chọn điều kiện đủ (bẫy \"tứ giác có hai đường chéo vuông góc\"); gõ số đo góc. Chứng minh: bài dẫn (T8).",
+      "kieu_cham": [
+        "chon-nhieu",
+        "so",
+        "bai-dan"
+      ]
+    },
+    {
+      "ma": "T7",
+      "ten": "Hình vuông: tính chất, dấu hiệu; điều kiện để tứ giác là hình vuông",
+      "chuong": "III",
+      "yccd": "Giải thích được tính chất về hai đường chéo của hình vuông. Nhận biết được dấu hiệu để một hình chữ nhật là hình vuông (ví dụ: hình chữ nhật có hai đường chéo vuông góc với nhau là hình vuông).",
+      "nen_lop7": "Tam giác vuông cân (KNTT 7).",
+      "tien_quyet": [
+        "T5",
+        "T6"
+      ],
+      "loi_hay_gap": [
+        "Hình thoi có hai đường chéo vuông góc là hình vuông (hình thoi nào cũng có)",
+        "Hình chữ nhật có hai đường chéo bằng nhau là hình vuông (hình chữ nhật nào cũng có)",
+        "Tứ giác có bốn cạnh bằng nhau là hình vuông (đó là hình thoi)",
+        "Không thấy hình vuông vừa là hình chữ nhật vừa là hình thoi (sai trong câu phân loại)",
+        "Tìm điều kiện: nêu điều kiện của tứ giác thay vì điều kiện của tam giác ban đầu"
+      ],
+      "dang_bai": [
+        "Tìm điều kiện của tam giác để tứ giác là hình vuông (câu c hay gặp)",
+        "Chứng minh hình chữ nhật/hình thoi là hình vuông",
+        "Câu đúng/sai phân loại tứ giác"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Chọn điều kiện đủ (bẫy \"hình thoi có hai đường chéo vuông góc\"); câu \"tìm điều kiện\" chuyển thành chọn trong danh sách (tam giác vuông cân tại A, AH là phân giác, AB = AC…).",
+      "kieu_cham": [
+        "chon-nhieu",
+        "bai-dan"
+      ]
+    },
+    {
+      "ma": "T8",
+      "ten": "Trình bày chứng minh hình học (căn cứ, thứ tự, không lập luận vòng)",
+      "chuong": "III",
+      "yccd": "Không có yêu cầu riêng trong chương trình; là phần được chấm điểm riêng trong hướng dẫn chấm câu hình (nêu đúng dấu hiệu, nêu căn cứ, đúng thứ tự).",
+      "nen_lop7": "Định lí và chứng minh định lí: giả thiết, kết luận, lập luận (KNTT 7 Bài 11).",
+      "tien_quyet": [
+        "T2",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "L3"
+      ],
+      "loi_hay_gap": [
+        "Dùng điều cần chứng minh làm căn cứ (lập luận vòng)",
+        "Không nêu căn cứ (\"theo dấu hiệu nhận biết…\", \"theo giả thiết\")",
+        "Lấy \"nhìn hình thấy bằng nhau/vuông góc\" làm lí do",
+        "Dùng kết quả của câu sau cho câu trước",
+        "Viết tên tứ giác không theo thứ tự đỉnh nên cặp cạnh đối thành cặp cạnh kề",
+        "Thiếu một nửa điều kiện: chứng minh song song nhưng quên bằng nhau"
+      ],
+      "dang_bai": [
+        "Câu a, b, c của bài hình tổng hợp (2,5–3 điểm mỗi đề)"
+      ],
+      "tren_may": "khong",
+      "may_tinh_cam_tay": "Không liên quan.",
+      "cach_do_tren_may": "Không đo được bài viết tự do. Thay bằng: (1) bài hình dẫn từng bước theo D-017: hướng chứng minh chọn từ Hộp đồ nghề lớp 8 cố định (mục 4.3 của KIEN-THUC-HK1.md), tên tứ giác/cặp đoạn/góc em gõ, lí do chọn từ danh sách \"Lấy từ đâu\" cố định có bẫy \"Nhìn hình thấy\"; (2) Phần 3 bài chẩn đoán: lời giải có đúng một lỗi trình bày, em chọn loại lỗi. Lời giải đầy đủ làm vào vở, chị chấm. Cần chị viết/duyệt từng lời giải.",
+      "kieu_cham": [
+        "bai-dan",
+        "chon-loai-loi"
+      ]
+    },
+    {
+      "ma": "L1",
+      "ten": "Định lí Thalès (thuận): đoạn thẳng tỉ lệ, tính độ dài",
+      "chuong": "IV",
+      "yccd": "Giải thích được định lí Thalès trong tam giác (định lí thuận và đảo). Tính được độ dài đoạn thẳng bằng cách sử dụng định lí Thalès.",
+      "nen_lop7": "Tỉ lệ thức, tính chất tỉ lệ thức, dãy tỉ số bằng nhau (KNTT 7 Bài 20–21); hai đường thẳng song song.",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Lập tỉ lệ lệch cặp: AM/MB = AN/AC (trộn đoạn nhỏ với cả cạnh)",
+        "Đưa đoạn song song vào tỉ lệ của định lí: AM/MB = MN/BC",
+        "Tính ra AN nhưng đề hỏi NC (hoặc ngược lại)",
+        "Tỉ số hai đoạn khác đơn vị không đổi đơn vị (AB = 30 cm, CD = 1,2 m ⇒ 30/1,2)",
+        "Áp định lí khi đề không cho MN // BC",
+        "Nhân chéo sai trong tỉ lệ thức"
+      ],
+      "dang_bai": [
+        "Tỉ số hai đoạn thẳng",
+        "Tính x trên hình (MN // BC)",
+        "Hai đường song song nối tiếp trong một tam giác"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Làm hộ phép nhân chéo, không làm hộ việc chọn đúng cặp đoạn. Chọn số liệu để mỗi tỉ lệ sai ra một đáp số khác nhau và khác đáp số đúng, thì đáp số vẫn mang thông tin.",
+      "cach_do_tren_may": "Gõ độ dài (hình không ghi nhãn đáp số). Ý phụ: chọn tỉ lệ thức đúng, bốn phương án xếp lưới 2×2 lỗi (bài học 1 của playbook). Câu chẩn đoán chỉ dùng tỉ số trên hai cạnh; tỉ số đoạn song song (hệ quả) để tự luyện.",
+      "kieu_cham": [
+        "so",
+        "chon"
+      ]
+    },
+    {
+      "ma": "L2",
+      "ten": "Định lí Thalès đảo: nhận biết, chứng minh hai đường thẳng song song",
+      "chuong": "IV",
+      "yccd": "Giải thích được định lí Thalès trong tam giác (định lí thuận và đảo).",
+      "nen_lop7": "Tỉ lệ thức (KNTT 7 Bài 20); dấu hiệu hai đường thẳng song song (Bài 9).",
+      "tien_quyet": [
+        "L1"
+      ],
+      "loi_hay_gap": [
+        "So sánh sai cặp tỉ số (AM/MB với AN/AC) rồi kết luận",
+        "Kết luận song song chỉ vì AM = AN",
+        "Dùng định lí thuận (giả thiết song song) để chứng minh song song (vòng)",
+        "Rút gọn tỉ số sai nên kết luận \"không song song\""
+      ],
+      "dang_bai": [
+        "Kiểm tra MN có song song BC không",
+        "Chứng minh song song bằng tỉ số",
+        "Kết hợp: chứng minh tứ giác là hình thang"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Máy chỉ giúp so sánh hai tỉ số; không làm hộ việc chọn đúng cặp.",
+      "cach_do_tren_may": "Tách hai ý để không đoán mò 50%: (a) chọn cặp tỉ số dùng để kết luận, (b) chọn có/không song song.",
+      "kieu_cham": [
+        "chon"
+      ]
+    },
+    {
+      "ma": "L3",
+      "ten": "Đường trung bình của tam giác",
+      "chuong": "IV",
+      "yccd": "Mô tả được định nghĩa đường trung bình của tam giác. Giải thích được tính chất đường trung bình của tam giác (đường trung bình của tam giác thì song song với cạnh thứ ba và bằng nửa cạnh đó).",
+      "nen_lop7": "Trung điểm; hai tam giác bằng nhau (KNTT 7).",
+      "tien_quyet": [
+        "L2",
+        "T4"
+      ],
+      "loi_hay_gap": [
+        "Coi đoạn nối trung điểm một cạnh với một điểm bất kì trên cạnh kia là đường trung bình",
+        "Đường trung bình bằng cạnh thứ ba, hoặc bằng nửa cạnh KỀ",
+        "Tính ngược: biết MN = 5 thì BC = 2,5",
+        "Dùng tính chất khi chưa chứng minh đủ hai trung điểm",
+        "Dùng \"đường thẳng qua trung điểm một cạnh và song song cạnh thứ hai\" mà quên điều kiện song song",
+        "Chu vi tam giác tạo bởi ba đường trung bình lấy bằng chu vi tam giác gốc"
+      ],
+      "dang_bai": [
+        "Tính độ dài",
+        "Chứng minh song song, tứ giác là hình thang/hình bình hành dùng đường trung bình",
+        "Tứ giác nối trung điểm các cạnh",
+        "Đo khoảng cách qua hồ bằng trung điểm"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Phép chia đôi máy làm được; phần đo là nhận ra đường trung bình và cạnh tương ứng.",
+      "cach_do_tren_may": "Gõ độ dài (số liệu để \"nửa cạnh kề\" ra số khác); chọn đoạn nào là đường trung bình trên hình có nhiều đoạn (có đoạn bẫy nối trung điểm với điểm thường). Chứng minh: bài dẫn (T8).",
+      "kieu_cham": [
+        "so",
+        "chon",
+        "bai-dan"
+      ]
+    },
+    {
+      "ma": "L4",
+      "ten": "Tính chất đường phân giác của tam giác",
+      "chuong": "IV",
+      "yccd": "Giải thích được tính chất đường phân giác trong của tam giác.",
+      "nen_lop7": "Tia phân giác của góc (KNTT 7 Bài 8); ba đường phân giác đồng quy (Bài 34); tỉ lệ thức, dãy tỉ số bằng nhau (Bài 20–21).",
+      "tien_quyet": [
+        "L1"
+      ],
+      "loi_hay_gap": [
+        "Lập tỉ lệ đảo cạnh: DB/DC = AC/AB",
+        "Coi phân giác chia cạnh đối diện thành hai đoạn bằng nhau (nhầm với trung tuyến)",
+        "Biết DB/DC = AB/AC nhưng tính DB = BC·AB/AC thay vì BC·AB/(AB + AC)",
+        "Áp tính chất cho đường cao hoặc trung tuyến"
+      ],
+      "dang_bai": [
+        "Tính DB, DC biết ba cạnh (Thăng Long: \"Tính độ dài đoạn thẳng BM và MC\")",
+        "Tỉ số diện tích hai tam giác",
+        "Chứng minh đẳng thức tích (Thăng Long: KQ.MC = MB.QN)",
+        "Phân giác kết hợp trung tuyến"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Máy làm phần số; chọn số liệu để hai lỗi lập tỉ lệ (đảo cạnh; quên dãy tỉ số bằng nhau) cho hai đáp số khác nhau.",
+      "cach_do_tren_may": "Gõ độ dài; ý phụ chọn tỉ lệ thức đúng.",
+      "kieu_cham": [
+        "so",
+        "chon"
+      ]
+    },
+    {
+      "ma": "L5",
+      "ten": "Vận dụng định lí Thalès trong thực tế (đo khoảng cách, chiều cao)",
+      "chuong": "IV",
+      "yccd": "Giải quyết được một số vấn đề thực tiễn gắn với việc vận dụng định lí Thalès (ví dụ: tính khoảng cách giữa hai vị trí).",
+      "nen_lop7": "Tỉ lệ thức; đổi đơn vị độ dài.",
+      "tien_quyet": [
+        "L1"
+      ],
+      "loi_hay_gap": [
+        "Không nhận ra cặp đường song song trong hình thực tế (cọc, bóng, bờ sông)",
+        "Ghép sai đoạn tương ứng giữa hình và tỉ lệ thức",
+        "Dùng tỉ số đoạn song song như tỉ số trên cạnh, hoặc ngược lại",
+        "Đổi đơn vị sai; trả lời thiếu đơn vị"
+      ],
+      "dang_bai": [
+        "Đo độ rộng khúc sông (Thăng Long: \"BB' = 30m, CC' = 40m, AC = 90m. Hãy tính độ rộng x của khúc sông?\")",
+        "Khoảng cách qua hồ (Lương Thế Vinh: AM = 2MO, BN = 2NO, MN = 25 m, tính AB)",
+        "Chiều cao cây, cột cờ (Amsterdam)"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ phép tính cuối. Không làm hộ việc lập tỉ lệ thức từ hình thực tế.",
+      "cach_do_tren_may": "(a) Chọn tỉ lệ thức đúng với hình (đo mô hình hoá), (b) gõ đáp số. Đúng (a) sai (b) là lỗi tính; sai (a) là lỗi nhận dạng.",
+      "kieu_cham": [
+        "chon",
+        "so"
+      ]
+    },
+    {
+      "ma": "S1",
+      "ten": "Thu thập, phân loại dữ liệu; tính hợp lí của dữ liệu",
+      "chuong": "V",
+      "yccd": "Thực hiện và lí giải được việc thu thập, phân loại dữ liệu theo các tiêu chí cho trước từ nhiều nguồn khác nhau: văn bản; bảng biểu; kiến thức trong các lĩnh vực giáo dục khác (Địa lí, Lịch sử, Giáo dục môi trường, Giáo dục tài chính,...); phỏng vấn, truyền thông, Internet; thực tiễn (môi trường, tài chính, y tế, giá cả thị trường,...). Chứng tỏ được tính hợp lí của dữ liệu theo các tiêu chí toán học đơn giản (ví dụ: tính hợp lí trong các số liệu điều tra; tính hợp lí của các quảng cáo,...).",
+      "nen_lop7": "Thu thập và phân loại dữ liệu: định tính, định lượng (KNTT 7 Bài 17).",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Nhầm dữ liệu định tính với định lượng (số áo, mã học sinh là định tính)",
+        "Nhầm rời rạc với liên tục (chiều cao, cân nặng là liên tục; số học sinh là rời rạc)",
+        "Không phát hiện số liệu vô lí: tổng tỉ lệ khác 100%, số người lẻ, tổng thành phần lớn hơn tổng",
+        "Coi mẫu khảo sát không đại diện là hợp lí"
+      ],
+      "dang_bai": [
+        "Phân loại dữ liệu",
+        "Chọn phương pháp thu thập phù hợp",
+        "Tìm số liệu không hợp lí trong bảng"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Chọn (một hoặc nhiều, không báo số lựa chọn).",
+      "kieu_cham": [
+        "chon",
+        "chon-nhieu"
+      ]
+    },
+    {
+      "ma": "S2",
+      "ten": "Biểu diễn dữ liệu: lập bảng, chọn và chuyển dạng biểu đồ",
+      "chuong": "V",
+      "yccd": "Mô tả được cách chuyển dữ liệu từ dạng biểu diễn này sang dạng biểu diễn khác. Lựa chọn và biểu diễn được dữ liệu vào bảng, biểu đồ thích hợp ở dạng: bảng thống kê; biểu đồ tranh; biểu đồ dạng cột/cột kép (column chart), biểu đồ hình quạt tròn (cho sẵn) (pie chart); biểu đồ đoạn thẳng (line graph).",
+      "nen_lop7": "Biểu đồ hình quạt tròn (KNTT 7 Bài 18), biểu đồ đoạn thẳng (Bài 19); biểu đồ cột, cột kép (lớp 6).",
+      "tien_quyet": [
+        "S1"
+      ],
+      "loi_hay_gap": [
+        "Chọn biểu đồ hình quạt cho dữ liệu theo thời gian; chọn biểu đồ đoạn thẳng cho cơ cấu phần trăm",
+        "Chuyển bảng sang hình quạt: số đo không tỉ lệ (lấy số lượng thay vì phần trăm)",
+        "Lập bảng từ biểu đồ cột kép: đảo hai dãy số liệu",
+        "Vẽ trục chia không đều, thiếu chú giải"
+      ],
+      "dang_bai": [
+        "Lập bảng thống kê từ biểu đồ (Lương Thế Vinh câu a)",
+        "Chọn dạng biểu đồ phù hợp",
+        "Vẽ biểu đồ cột từ bảng (Amsterdam, Thực Nghiệm)"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Không làm hộ.",
+      "cach_do_tren_may": "Lập bảng: gõ số vào bảng (chấm từng ô). Chọn biểu đồ phù hợp: chọn. Vẽ biểu đồ: không đo được trên máy, làm vào vở.",
+      "kieu_cham": [
+        "so",
+        "chon"
+      ]
+    },
+    {
+      "ma": "S3",
+      "ten": "Phân tích, xử lí số liệu từ bảng, biểu đồ",
+      "chuong": "V",
+      "yccd": "Phát hiện được vấn đề hoặc quy luật đơn giản dựa trên phân tích các số liệu thu được ở dạng: bảng thống kê; biểu đồ tranh; biểu đồ dạng cột/cột kép (column chart), biểu đồ hình quạt tròn (pie chart); biểu đồ đoạn thẳng (line graph). Giải quyết được những vấn đề đơn giản liên quan đến các số liệu thu được ở dạng: bảng thống kê; biểu đồ tranh; biểu đồ dạng cột/cột kép (column chart), biểu đồ hình quạt tròn (pie chart); biểu đồ đoạn thẳng (line graph). Nhận biết được mối liên hệ toán học đơn giản giữa các số liệu đã được biểu diễn. Từ đó, nhận biết được số liệu không chính xác trong những ví dụ đơn giản.",
+      "nen_lop7": "Tỉ số phần trăm (lớp 6); đọc biểu đồ (lớp 6–7).",
+      "tien_quyet": [
+        "S2"
+      ],
+      "loi_hay_gap": [
+        "Tính tăng/giảm bao nhiêu phần trăm mà chia cho năm sau thay vì năm gốc",
+        "Tỉ lệ phần trăm của một phần lấy so với phần khác thay vì so với tổng",
+        "Đọc nhầm dãy trong biểu đồ cột kép",
+        "Làm tròn sai chữ số thập phân",
+        "Kết luận xu hướng từ một điểm số liệu"
+      ],
+      "dang_bai": [
+        "Tăng bao nhiêu so với năm trước (Lương Thế Vinh câu b)",
+        "Tỉ lệ phần trăm, làm tròn (Lương Thế Vinh câu c)",
+        "Nhận xét xu hướng",
+        "Phát hiện số liệu sai trên biểu đồ"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Làm hộ phép chia, phần trăm. Đáp số vẫn đo được việc đọc đúng biểu đồ và chọn đúng \"so với cái gì\" nếu chọn số liệu để mỗi lỗi ra một đáp số khác.",
+      "cach_do_tren_may": "Gõ số (chấp nhận làm tròn theo đề); nhận xét: chọn.",
+      "kieu_cham": [
+        "so",
+        "chon"
+      ]
+    }
+  ],
+  "manh_mo_rong": [
+    {
+      "ma": "F1",
+      "ten": "Phân thức: định nghĩa, điều kiện xác định, giá trị, hai phân thức bằng nhau, rút gọn",
+      "chuong": "VI*",
+      "yccd": "Nhận biết được các khái niệm cơ bản về phân thức đại số: định nghĩa; điều kiện xác định; giá trị của phân thức đại số; hai phân thức bằng nhau. Mô tả được những tính chất cơ bản của phân thức đại số.",
+      "nen_lop7": "Phân số, rút gọn phân số (lớp 6); phân tích nhân tử (P1–P3, lớp 8).",
+      "tien_quyet": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "loi_hay_gap": [
+        "Điều kiện xác định chỉ xét một nhân tử ở mẫu, hoặc xét cả tử",
+        "Rút gọn bằng cách gạch hạng tử: (x + 2)/(x + 5) = 2/5",
+        "Kết luận hai phân thức bằng nhau khi tử bằng tử, không kiểm A·D = B·C",
+        "Rút gọn không đổi dấu: (x − 1)/(1 − x) = 1"
+      ],
+      "dang_bai": [
+        "Tìm điều kiện xác định",
+        "Rút gọn phân thức",
+        "Tính giá trị phân thức"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ việc tính giá trị (CALC). Không làm hộ điều kiện xác định, rút gọn.",
+      "cach_do_tren_may": "Điều kiện xác định: gõ các giá trị x phải khác (một ô, A10). Rút gọn: gõ biểu thức, kiểm dạng \"đã tối giản\".",
+      "kieu_cham": [
+        "so",
+        "bieu-thuc-nhieu-bien:phan-thuc"
+      ],
+      "bo_sach": "CTST Ch. 1 Bài 5; CD Ch. II Bài 1 (tập 1). KNTT: tập 2",
+      "mo_rong": true
+    },
+    {
+      "ma": "F2",
+      "ten": "Cộng, trừ, nhân, chia phân thức",
+      "chuong": "VI*",
+      "yccd": "Thực hiện được các phép tính: phép cộng, phép trừ, phép nhân, phép chia đối với hai phân thức đại số. Vận dụng được các tính chất giao hoán, kết hợp, phân phối của phép nhân đối với phép cộng, quy tắc dấu ngoặc với phân thức đại số trong tính toán.",
+      "nen_lop7": "Cộng, trừ, nhân, chia phân số (lớp 6); quy đồng mẫu.",
+      "tien_quyet": [
+        "F1"
+      ],
+      "loi_hay_gap": [
+        "Cộng tử với tử, mẫu với mẫu",
+        "Trừ phân thức chỉ đổi dấu hạng tử đầu của tử",
+        "Chia mà không nghịch đảo phân thức chia",
+        "Mẫu chung không nhỏ nhất, quy đồng sai nhân tử phụ"
+      ],
+      "dang_bai": [
+        "Thực hiện phép tính",
+        "Rút gọn biểu thức rồi tính giá trị"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ việc tính giá trị tại số; không ra biểu thức.",
+      "cach_do_tren_may": "Gõ phân thức kết quả; chấm thay số (tránh điểm mẫu bằng 0) + kiểm tối giản.",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:phan-thuc"
+      ],
+      "bo_sach": "CTST Ch. 1 Bài 6–7; CD Ch. II Bài 2–3 (tập 1). KNTT: tập 2",
+      "mo_rong": true
+    },
+    {
+      "ma": "F3",
+      "ten": "Viết phân thức biểu thị đại lượng thực tế",
+      "chuong": "VI*",
+      "yccd": "Nhận biết được các khái niệm cơ bản về phân thức đại số: định nghĩa; điều kiện xác định; giá trị của phân thức đại số; hai phân thức bằng nhau.",
+      "nen_lop7": "Quãng đường = vận tốc × thời gian; năng suất; giá tiền (lớp 5–7).",
+      "tien_quyet": [
+        "F1"
+      ],
+      "loi_hay_gap": [
+        "Viết thời gian = vận tốc / quãng đường",
+        "Vận tốc thực tế giảm 10 mà viết 120/x − 10 thay vì 120/(x − 10)",
+        "Không nêu điều kiện của x"
+      ],
+      "dang_bai": [
+        "Viết phân thức biểu thị (Ngô Sĩ Liên, Chu Văn An, Phúc Đồng, Ngọc Thụy 2025–2026)",
+        "Tính giá trị tại số cụ thể"
+      ],
+      "tren_may": "mot-phan",
+      "may_tinh_cam_tay": "Làm hộ bước tính giá trị.",
+      "cach_do_tren_may": "Gõ biểu thức (chấm thay số, chấp nhận dạng tương đương).",
+      "kieu_cham": [
+        "bieu-thuc-nhieu-bien:bat-ky"
+      ],
+      "bo_sach": "CTST, CD (HK1)",
+      "mo_rong": true
+    },
+    {
+      "ma": "Y1",
+      "ten": "Định lí Pythagore",
+      "chuong": "*",
+      "yccd": "Giải thích được định lí Pythagore. Tính được độ dài cạnh trong tam giác vuông bằng cách sử dụng định lí Pythagore. Giải quyết được một số vấn đề thực tiễn gắn với việc vận dụng định lí Pythagore (ví dụ: tính khoảng cách giữa hai vị trí).",
+      "nen_lop7": "Căn bậc hai số học (KNTT 7 Bài 6); tam giác vuông.",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Cộng thay vì trừ khi tìm cạnh góc vuông",
+        "Quên lấy căn",
+        "Áp định lí cho tam giác không vuông"
+      ],
+      "dang_bai": [
+        "Tính cạnh tam giác vuông (Cụm 14: tính BC biết AB = 6, AC = 8)",
+        "Tính chiều cao hình chóp từ trung đoạn (Ngô Sĩ Liên)"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Máy tính căn được; đáp số vẫn đo đúng công thức nếu số liệu để \"cộng thay trừ\" ra số khác.",
+      "cach_do_tren_may": "Gõ độ dài (chấp nhận dạng căn và số thập phân làm tròn theo đề).",
+      "kieu_cham": [
+        "so"
+      ],
+      "bo_sach": "CTST Ch. 3 Bài 1; CD Ch. V Bài 1 (tập 1). KNTT: tập 2 Bài 35",
+      "mo_rong": true
+    },
+    {
+      "ma": "C1",
+      "ten": "Hình chóp tam giác đều, hình chóp tứ giác đều",
+      "chuong": "*",
+      "yccd": "Mô tả (đỉnh, mặt đáy, mặt bên, cạnh bên), tạo lập được hình chóp tam giác đều và hình chóp tứ giác đều. Tính được diện tích xung quanh, thể tích của một hình chóp tam giác đều và hình chóp tứ giác đều.",
+      "nen_lop7": "Hình hộp chữ nhật, lăng trụ đứng (KNTT 7 Bài 36–37).",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Thể tích quên nhân 1/3",
+        "Nhầm chiều cao với trung đoạn",
+        "Diện tích xung quanh dùng chiều cao thay trung đoạn"
+      ],
+      "dang_bai": [
+        "Thể tích kim tự tháp (Cụm 14)",
+        "Khối bê tông hình chóp (Ngô Sĩ Liên)"
+      ],
+      "tren_may": "duoc",
+      "may_tinh_cam_tay": "Máy làm phép tính; chọn số liệu để mỗi lỗi một đáp số.",
+      "cach_do_tren_may": "Gõ số; chọn đỉnh/mặt/cạnh trên hình.",
+      "kieu_cham": [
+        "so",
+        "chon"
+      ],
+      "bo_sach": "CTST Ch. 2; CD Ch. IV (tập 1). KNTT: tập 2 Ch. X",
+      "mo_rong": true
+    }
+  ]
+}
