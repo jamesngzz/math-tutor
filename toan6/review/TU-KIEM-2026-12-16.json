@@ -1,1129 +1,1020 @@
 {
- "ngay": "2026-12-16",
- "nguoi_kiem": "tech team (tự kiểm thay founder, QUYET-DINH 3e)",
- "items": {
-  "D1-TN1": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TN2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TN3": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Bảng HTML rõ.",
-   "de_xuat": ""
-  },
-  "D1-TN4": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn: bốn hình tách ô, tên dưới, không có chữ thừa.",
-   "de_xuat": ""
-  },
-  "D1-DS5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn (O không đè nét). Câu Đúng/Sai chùm giữ theo founder 3d.",
-   "de_xuat": ""
-  },
-  "D1-TLN6": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Trùng nguyên văn chẩn đoán Z5-01 (xem mục founder chốt). Nội dung, chấm theo tập số hạng ổn.",
-   "de_xuat": ""
-  },
-  "D1-TLN7": {
-   "status": "fix",
-   "loai": [
-    "QUA_DAI",
-    "DOAN"
-   ],
-   "comment": "Câu trả lời ngắn gốc 0,25đ chỉ hỏi tổng; trên máy tách thành 2 ô (liệt kê 8 số + tổng), trái BRIEF de (\"câu trả lời ngắn: ans\"), nặng hơn đề giấy. Ý a gõ 8 số dễ sai gõ; ý b chỉ còn cộng các số vừa liệt kê.",
-   "de_xuat": "Một ô ans hỏi tổng như đề gốc. Mã lỗi vẫn tách được vì mỗi lỗi ra một số riêng: 9 (MUT_PHAI), 7 (MUT_TRAI), 10 (THEO_N), 16 (HAI_AM_RA_DUONG). Bỏ ý a."
-  },
-  "D1-TL1a": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL1b": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL1c": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL1d": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL2a": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL2b": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL2c": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D1-TL3.1": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Trùng nguyên văn chẩn đoán Z9-02 (xem mục founder chốt).",
-   "de_xuat": ""
-  },
-  "D1-TL3.2": {
-   "status": "fix",
-   "loai": [
-    "DOAN",
-    "NOI_DUNG"
-   ],
-   "comment": "Ý a: ba phương án sai bắt đầu bằng \"là …\", phương án đúng \"chia hết cho cả …\" không có \"là\" → khác hình thức, đoán được. \"là ước lớn nhất của cả 10, 12 và 15\" không phải cách nói toán học.",
-   "de_xuat": "Viết lại 4 phương án cùng khuôn, lưới 2×2: \"là một bội chung của 10, 12 và 15\" (đúng) / \"là một ước chung của 10, 12 và 15\" / \"là bội chung nhỏ nhất của 10, 12 và 15\" / \"là ước chung lớn nhất của 10, 12 và 15\". Ý b, c, d giữ."
-  },
-  "D1-TL4": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: nhãn \"10 m\" đặt đè lên cạnh phải BC (chữ 1 trùng nét, đọc thành \"|0 m\"); chữ \"Trồng hoa\" chạm cạnh MC của hình bình hành (nhãn kiểu diem bị đẩy lên 14 px).",
-   "de_xuat": "Sửa renderer (xem mục 1.1) hoặc trong dữ liệu: đổi P \"Trồng hoa\" từ (6; 5) xuống (5,6; 4,2) hoặc rút chữ thành \"Hoa\"/\"Cỏ\"; nhãn 10 m dùng điểm riêng (12,9; 5) thay cho giua [B, C]."
-  },
-  "D1-TL5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Phương án a 'Tính 2A rồi 2A − A' khá tự nhiên với cơ số 2 nhưng chấp nhận (bài nâng cao).",
-   "de_xuat": ""
-  },
-  "D2-TN1": {
-   "status": "fix",
-   "loai": [
-    "DOAN"
-   ],
-   "comment": "Đáp án \"280; 1050\" là phương án duy nhất có 2 số và đúng bằng phần chung của cả 4 phương án → chọn \"phần giao\" là trúng mà không cần biết dấu hiệu chia hết (bài học 1).",
-   "de_xuat": "Đổi sang ans: \"Gõ các số chia hết cho cả 2 và 5 trong các số trên\" (chấm tập, không lộ số phần tử). Ba tập sai giữ nguyên làm dap_an_sai (CHI_XET_5, CHI_XET_2, CHU_SO_0_BAT_KI). Nếu muốn giữ 4 lựa chọn: thêm một phương án sai 2 số (ví dụ \"280; 3005\") để đáp án không còn là giao."
-  },
-  "D2-TN2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D2-TN3": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D2-TN4": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D2-TN5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D2-TN6": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D2-TN7": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D2-TN8": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn; hình d (người đi bộ) thân nghiêng, không đối xứng nhưng khá sát — nếu vẽ lại nên cho bước chân/tay vung lệch rõ hơn.",
-   "de_xuat": ""
-  },
-  "D2-TL1": {
-   "status": "fix",
-   "loai": [
-    "LAP",
-    "LO",
-    "QUA_DAI"
-   ],
-   "comment": "6 ý cho 2 điểm. Ba ý cách làm a2, b2, c2 hỏi SAU đáp số: em đã có đáp số (và thấy ✓/✗ của ý trước) nên chỉ cần tính giá trị từng phương án là chọn được; mã lỗi của b2 trùng y hệt b1 (−590/544/438), c2 trùng c1 (TSC_CONG_HAI_LAN). a2 còn lộ tiêu chí trong lời hỏi (\"mỗi nhóm có tổng là số tròn trăm\") → loại ngay 3 phương án.",
-   "de_xuat": "Bỏ a2 và b2 (a1, b1 đã bắt đủ lỗi; a1 0,5đ, b1 0,75đ). Giữ c2 nhưng hỏi TRƯỚC c1 (phương án c2 không chứa đáp số 100) và thêm mã KEO_SO_HANG_KHONG_CHUNG vào c1 (−409500); c2 0,25 + c1 0,5. Còn 4 ý."
-  },
-  "D2-TL2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "7 ý/2đ, mỗi bước gỡ một lớp đúng yêu cầu founder (N5). Ý c gần trùng chẩn đoán B2-03 b (+20/+52).",
-   "de_xuat": ""
-  },
-  "D2-TL3": {
-   "status": "fix",
-   "loai": [
-    "QUA_DAI",
-    "LAP"
-   ],
-   "comment": "Ý c \"Viết tập hợp các bội chung … nhỏ hơn 800 (viết theo định nghĩa bội chung, chưa xét điều kiện của bài toán)\": lời dài, mốc 800 tự đặt, đo lỗi \"quên số 0\" mà trên giấy không bị trừ. Toàn bài trùng nguyên văn chẩn đoán B3-01 và trùng số liệu D4-TL3 (xử lí ở D4-TL3 và mục founder chốt).",
-   "de_xuat": "Bỏ ý c; dồn 0,25đ vào b (BCNN 0,5). Mã CHI_BCNN (180) đã có ở d (TRA_LOI_BCNN)."
-  },
-  "D2-TL4": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: nhãn \"40 m\" (giua F, H) đè lên nét đứt FH và chen giữa AF với FH.",
-   "de_xuat": "Đổi nhãn 40 m thành nhãn theo điểm, đặt bên phải FH trong lòng hình thang, ví dụ (17; 20). Hoặc sửa renderer (mục 1.1)."
-  },
-  "D2-TL5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Ý a gợi hướng (đếm trên một đường chéo) nhưng chấp nhận cho bài 0,5đ.",
-   "de_xuat": ""
-  },
-  "D3-TN1": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D3-TN2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "D3-TN3": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Trùng dãy số chẩn đoán Z2-01 (kéo thả) – đã ghi trong tren_may.",
-   "de_xuat": ""
-  },
-  "D3-TLN5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D3-TLN6": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D3-TLN7": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D3-TLN8": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D3-TL1": {
-   "status": "fix",
-   "loai": [
-    "LAP",
-    "QUA_DAI"
-   ],
-   "comment": "Ý a1 cho sẵn cách nhóm (không đo cách nhóm), a2 chỉ cộng hai số vừa gõ ở a1; mọi đáp án sai của a2 đều là hệ quả của a1 → a2 không đo gì thêm.",
-   "de_xuat": "Gộp a1 + a2 thành một ô \"Giá trị của biểu thức a)\" 0,5đ; dap_an_sai: 100 (CUNG_AM_RA_DUONG), −24 (CUNG_DAU_TRU_PHAN_SO), −382 (SO_DOI_CONG_PHAN_SO). b, c giữ."
-  },
-  "D3-TL2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Ý 2b trùng nguyên văn chẩn đoán B2-03 a (xem mục founder chốt).",
-   "de_xuat": ""
-  },
-  "D3-TL3": {
-   "status": "fix",
-   "loai": [
-    "DOAN",
-    "LO",
-    "NOI_DUNG"
-   ],
-   "comment": "Ý a: lưới \"lớn nhất / nhỏ nhất\" bị chữ \"nhiều nhất\" của đề chỉ thẳng ra \"lớn nhất\" → còn 2 phương án, đoán 50%. Lời dẫn ý a viết sẵn \"Gọi x là số nhóm hát múa (x là số tự nhiên khác 0)\" → gợi đúng dòng bị thiếu ở ý d (lời giải thiếu dòng gọi ẩn). Ý d: dap_an ghi dạng chuỗi, khác D1/D2/D4 (object); build không dùng nên không hỏng chấm, nhưng nên thống nhất.",
-   "de_xuat": "Ý a: 4 phương án cùng có \"và x lớn nhất\", khác nhau ở điều kiện: \"24 ⋮ x, 36 ⋮ x, 30 ⋮ x\" (đúng) / \"x ⋮ 24, x ⋮ 36, x ⋮ 30\" (BC_THAY_UC) / \"(24 + 36 + 30) ⋮ x\" (GOP_TONG) / \"24 ⋮ x\" (CHI_MOT_KHOI). Lời hỏi: \"Số nhóm nhiều nhất x thoả mãn điều kiện nào?\" (bỏ câu gọi ẩn). Ý d: dap_an = {\"dong_loi\": 0, \"thieu_dong\": true, \"loai\": 1, \"loc\": [\"G0\", \"L0\"]}."
-  },
-  "D3-TL4": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: nhãn \"4 m\" (giua B, C) đè cạnh phải, chồng lên đỉnh phải hình thoi thứ ba. Hình cao 68 px trên khung 420 px, chữ \"cỏ\" nhỏ, sát đỉnh trên hình thoi.",
-   "de_xuat": "Đặt nhãn 4 m ra ngoài cạnh phải (điểm (19,2; 2), canh trái). Nhãn \"cỏ\" đặt đúng tâm O0, O1, O2 (renderer đang đẩy lên 14 px). Cân nhắc phóng hình (tỉ lệ 18 × 4 quá dẹt)."
-  },
-  "D3-TL5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Ý 1a cho sẵn dạng a.p + q³ = b (gợi hướng nhẹ) – chấp nhận vì còn phải tự biến đổi và lập luận q = 2. Câu 2 đề dài nhưng là nguyên văn.",
-   "de_xuat": ""
-  },
-  "D4-TN1": {
-   "status": "fix",
-   "loai": [
-    "LAP"
-   ],
-   "comment": "Cùng dãy số (−21; 8; 0; −19; 5; −3; 1) và ĐÚNG 4 phương án như D2-TN3, chỉ đổi tăng dần thành giảm dần: đáp án D4 chính là phương án sai NGUOC_CHIEU của D2. Em làm D2 rồi xem lời giải thì D4 lộ.",
-   "de_xuat": "Đổi dãy số của D4-TN1 (quan_he doi-so đã cho phép), ví dụ 7; −15; 0; −8; 12; −1; 4 → giảm dần 12; 7; 4; 0; −1; −8; −15; giữ lưới 2×2 (chiều × xếp số âm như số tự nhiên)."
-  },
-  "D4-TN2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Gần với D2-TN5 (cùng chủ đề số nguyên âm lớn/nhỏ nhất, −10) nhưng là hai câu đề thật khác nhau; chấp nhận.",
-   "de_xuat": ""
-  },
-  "D4-TN3": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D4-TN4": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "D4-TL1": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Ý b1 cho sẵn cách nhóm nên không đo 'cách nhóm' như tren_may viết; b2 vẫn có lỗi riêng nên giữ. Trùng chẩn đoán B1-02/Z6-04 (biểu thức c, d).",
-   "de_xuat": ""
-  },
-  "D4-TL2": {
-   "status": "ok",
-   "loai": [],
-   "comment": "8 ý/2đ theo yêu cầu tìm x từng bước. Trùng chẩn đoán B2-02 (xem mục founder chốt).",
-   "de_xuat": ""
-  },
-  "D4-TL3": {
-   "status": "fix",
-   "loai": [
-    "LAP",
-    "NOI_DUNG"
-   ],
-   "comment": "Trùng nguyên số liệu D2-TL3 và chẩn đoán B3-01 (12, 18, 30; 500–700; BCNN 180; đáp số 540); giải mù 16/12 đã báo, mới đổi D3, chưa đổi D2/D4. Ý a: phương án đúng \"Một số bất kì chia hết cho cả ba số 12, 18, 30\" sai nghĩa toán (số học sinh không phải \"bất kì\"), em hiểu chữ chính xác sẽ không chọn (H1).",
-   "de_xuat": "Đổi số liệu D4-TL3 (doi-so), ví dụ đội 16, 24, 40 bạn, khoảng 400–500: BCNN 240, đáp số 480; các lỗi ra số riêng: ƯCLN 8, tích 15360, số mũ nhỏ 120, bội dưới 240, bội trên 720 (người soạn tự kiểm lại bằng script, sửa cả lời giải tb ý d). Ý a: \"Một bội chung của 12, 18, 30\" / \"Một ước chung của 12, 18, 30\" / \"BCNN(12, 18, 30)\" / \"ƯCLN(12, 18, 30)\" (lưới 2×2, cùng độ dài)."
-  },
-  "D4-TL4": {
-   "status": "fix",
-   "loai": [
-    "HINH",
-    "NOI_DUNG",
-    "QUA_DAI"
-   ],
-   "comment": "Hình: nhãn \"10 m\" (điểm K (10,6; 4,55)) nằm sát cạnh MN của hình thoi, đọc thành CẠNH hình thoi = 10 m, trong khi 10 m là đường chéo nằm ngang QN → hình không khớp đề. \"Trồng hoa hồng\" ở R1 tràn qua cạnh trái và cạnh trên khung; ở R2 tràn qua cạnh phải; \"Giàn hoa\" đè cạnh QM. Ý a1 \"Chiều rộng mảnh đất\" (16 : 2) hiển nhiên, chỉ một mã lỗi.",
-   "de_xuat": "Toạ độ nhãn: K \"10 m\" → (10,5; 3,3) (ngay dưới đường chéo nét đứt QN, nửa phải); G \"Giàn hoa\" → (9,9; 5,0); R1 → (3,0; 7,0) và R2 → (13,0; 1,0), chữ rút thành \"Hoa hồng\". Gộp a1 vào a2 (diện tích mảnh đất 0,5đ; mã NUA_THANH_GAP_DOI 512 đã có ở a2)."
-  },
-  "D4-TL5": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Sau vòng 2 ổn.",
-   "de_xuat": ""
-  },
-  "N2-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N2-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N2-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N3-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N4-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C6-02": {
-   "status": "fix",
-   "loai": [
-    "HIEN_THI",
-    "A10"
-   ],
-   "comment": "Lời hỏi \"(gõ một số)\" là lời nhắc riêng của câu, trong khi chap_nhan nhận cả tích 2^3.3.5 → vừa khác lời nhắc chung (A10), vừa mâu thuẫn với chấm.",
-   "de_xuat": "Bỏ \"(gõ một số)\": \"Mẫu chung nhỏ nhất bằng bao nhiêu?\"."
-  },
-  "C7-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C7-02": {
-   "status": "fix",
-   "loai": [
-    "QUA_DAI",
-    "NOI_DUNG",
-    "LAP"
-   ],
-   "comment": "Ý a: \"Gọi k là một số túi quà chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của k gồm:\" trừu tượng, nặng cho lớp 6 (comment founder: cognitive load); phương án \"chỉ một số là ƯCLN(48, 72)\", \"các ước của 48 + 72\" đọc khó/mơ hồ. Gần như cùng bộ phương án với B3-05 (cùng Phần chẩn đoán).",
-   "de_xuat": "Hỏi điều kiện chia hết, không có chữ \"nhất\": \"Muốn chia đều, số túi k phải thoả mãn điều kiện nào?\" — \"48 ⋮ k và 72 ⋮ k\" (đúng) / \"k ⋮ 48 và k ⋮ 72\" (NHAM_BC) / \"(48 + 72) ⋮ k\" (GOP_TONG) / \"48 ⋮ k\" (CHI_MOT_LOAI). \"Nhiều nhất\" vẫn đo ở ý b. Viết bộ khác hẳn B3-04, B3-05."
-  },
-  "C7-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Lời ý a hơi dài nhưng rõ; giữ.",
-   "de_xuat": ""
-  },
-  "C7-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z2-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z5-04": {
-   "status": "drop",
-   "loai": [
-    "QUA_DAI"
-   ],
-   "comment": "Lời dẫn đánh dấu [A]–[D] + câu hỏi \"số hạng nào có dấu − đứng ngay trước trong biểu thức mới\" là tải đọc rất cao (comment founder H3 câu 2: cognitive load). Đo cùng quy tắc bỏ ngoặc như Z5-01, Z5-03 (gõ biểu thức) nhưng vòng vèo hơn.",
-   "de_xuat": "Bỏ khỏi chẩn đoán; Z5 còn Z5-01, Z5-02, Z5-03 (đủ một câu đầu + câu hỏi lại khác dạng). Nếu cần giữ biểu thức này: đổi thành ans gõ biểu thức sau khi bỏ ngoặc, chấm so-hang như Z5-01."
-  },
-  "KCH-H1-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình 5 ô rõ, không chữ đè; Hình 4 (lục giác đều) nhỏ hơn các hình khác nhưng không lộ.",
-   "de_xuat": ""
-  },
-  "KCH-H3-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình lưới ổn, Q đúng toạ độ (6; 2).",
-   "de_xuat": ""
-  },
-  "KCH-H4-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B2-03": {
-   "status": "fix",
-   "loai": [
-    "HIEN_THI"
-   ],
-   "comment": "Lời giải ý b dùng \"2^(x + 3)\", \"2^(2(x + 3))\" (dấu ^ thô) trong khi đề và phương án đã đổi sang <sup>; lời giải hiện cho em sau khi sai. Ý a trùng nguyên văn D3-TL2 2b, ý b gần trùng D2-TL2 c (xem mục founder chốt).",
-   "de_xuat": "Đổi các \"^\" trong loi_giai và lo_hong sang <sup> (2<sup>x + 3</sup>)."
-  },
-  "B3-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Trùng nguyên văn D2-TL3 (xem mục founder chốt; D4-TL3 phải đổi số).",
-   "de_xuat": ""
-  },
-  "B3-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B3-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B3-04": {
-   "status": "fix",
-   "loai": [
-    "QUA_DAI",
-    "NOI_DUNG"
-   ],
-   "comment": "Ý a: \"Gọi p là một số phần thưởng … (chưa cần là nhiều nhất). Khẳng định nào luôn đúng?\" cùng kiểu trừu tượng như C7-02; phương án \"p ∈ B(160 + 96 + 192)\", \"p = 160 + 96 + 192\" (mỗi phần một món) là nhiễu không ứng lỗi thật hay gặp.",
-   "de_xuat": "Cùng cách sửa C7-02: hỏi \"Số phần thưởng p phải thoả mãn điều kiện nào?\" với 4 điều kiện chia hết: \"160 ⋮ p, 96 ⋮ p và 192 ⋮ p\" / \"p ⋮ 160, p ⋮ 96 và p ⋮ 192\" / \"(160 + 96 + 192) ⋮ p\" / \"160 ⋮ p và 192 ⋮ p\" (bỏ sót một loại). Bỏ hai phương án tổng."
-  },
-  "B3-05": {
-   "status": "fix",
-   "loai": [
-    "QUA_DAI",
-    "LAP"
-   ],
-   "comment": "Ý a: cùng lời và gần như cùng 6 phương án với C7-02 (\"Tập hợp tất cả các giá trị có thể … gồm\", \"chỉ một số là ƯCLN/BCNN\", \"các ước của tổng\") → trong một bài em có thể gặp hai lần; lời hỏi nặng.",
-   "de_xuat": "Viết như đề xuất ở C7-02 nhưng bộ phương án riêng (ví dụ thêm \"84 ⋮ t và 120 ⋮ t\" – bỏ sót bóng đỏ; \"t ⋮ 84, t ⋮ 72, t ⋮ 120\"; \"(84 + 72 + 120) ⋮ t\")."
-  },
-  "B4-02": {
-   "status": "fix",
-   "loai": [
-    "HINH",
-    "LO"
-   ],
-   "comment": "Hình: \"10 m\" đè cạnh phải; \"6 m\" đè nét đứt KL. Hai nhãn \"4 m\" (hai khoảng hai bên đáy lớn) trùng giá trị với đáp số ý b (chiều cao 4 m): em lấy nhầm nhãn 4 m làm chiều cao vẫn được chấm đúng (bài học 4).",
-   "de_xuat": "Đổi hai khoảng hai bên thành 2 m: E (2; 0), F (15; 0), G (5; 4), H (12; 4) → đáy lớn 13 m, đáy nhỏ 7 m, cạnh bên 5 m, chiều cao 4 m; ý c = (13 + 7).4 : 2 = 40 m²; sai: 80 (quên chia 2), 50 (cạnh bên làm cao), 60 (đoạn 6 m làm cao); ý d = 4 000 000 đồng (sai: 17 000 000; 5 400 000). Nhãn 6 m đặt bên phải nét đứt; 10 m ra ngoài cạnh phải."
-  },
-  "B4-06": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "(Đã chuyển tự luyện, không vào chẩn đoán – đúng build.) Hình: nhãn \"5 m\" (AD) và \"4 m\" (AH) dính nhau thành \"5 m4 m\", \"4 m\" đè cạnh AD.",
-   "de_xuat": "Nhãn 4 m đặt bên phải nét đứt AH, ví dụ điểm (3,9; 2)."
-  },
-  "TB2-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Cùng bài 48 lốc sữa/72 vở với C7-02 trong cùng bài chẩn đoán (khác Phần) — chấp nhận.",
-   "de_xuat": ""
-  },
-  "TB2-03": {
-   "status": "fix",
-   "loai": [
-    "CHAM"
-   ],
-   "comment": "Lời giải tính ƯCLN ngay dòng 1 rồi mới gọi ẩn; chỗ thiếu lập luận có thể nhìn là ngay dòng 1 (\"tính ƯCLN mà không nói vì sao\") hoặc trước dòng 1. loc hiện chỉ nhận G2, L2 → em bấm dòng 1 hoặc khe trước dòng 1 với loại 2 bị chấm sai (H1).",
-   "de_xuat": "Thêm \"L0\", \"G0\" vào loc."
-  },
-  "TB4-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Cùng bài và gần cùng lời giải với D3-TL3 d (xem mục founder chốt).",
-   "de_xuat": ""
-  },
-  "TB4-03": {
-   "status": "fix",
-   "loai": [
-    "NOI_DUNG"
-   ],
-   "comment": "Đề bài có \"Em hãy tìm số bánh dày …\" — câu hỏi xưng hô, trái luật \"câu hỏi không xưng hô, viết như đề thi\" (CLAUDE.md, founder chốt 14/12).",
-   "de_xuat": "\"Tìm số bánh dày khu dân cư đó đã làm.\""
-  },
-  "TB5-01": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: nhãn \"40 m\" đè nét đứt FH, chữ m cắt qua nét (giống D2-TL4).",
-   "de_xuat": "Nhãn 40 m đặt bên phải FH trong lòng hình thang, ví dụ (17; 20)."
-  },
-  "TB5-02": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: \"20 m\" đè cạnh bên NA và nét đứt AD; hai nhãn \"3 m\" bị cắt ở mép dưới khung và chồng lên tên D, C.",
-   "de_xuat": "Nhãn 20 m đặt bên phải nét đứt AD (ví dụ (5,5; 10)); tăng lề dưới khung hình (viewBox) để 3 m nằm trọn dưới đáy, tách khỏi D, C (đặt tên D, C phía trên đáy, bên trong)."
-  },
-  "TB5-03": {
-   "status": "fix",
-   "loai": [
-    "NOI_DUNG",
-    "HINH"
-   ],
-   "comment": "Vòng 4 thêm câu \"Vậy\" cho ý b nhưng ý a vẫn không có câu \"Vậy\" → em kĩ tính có thể bấm thiếu kết luận ở ý a (lời giải có thể bị xem là có 2 lỗi, H1). Hình: nhãn \"1 m\" đè cạnh trên sân bóng (lối đi chỉ rộng ~8 px), \"20 m\" đè cạnh phải.",
-   "de_xuat": "Thêm dòng 2 \"Vậy diện tích mảnh đất là 600 m².\" (loc lỗi dời thành L7, L8). Hình: bỏ nhãn 1 m (đề đã ghi \"rộng 1 m\") hoặc đặt ngoài khung có gạch dẫn; 20 m ra ngoài cạnh phải."
-  },
-  "TB0-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N2-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N3-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N3-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N3-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N4-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N4-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N5-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N5-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N5-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "N5-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C2-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C2-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C2-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C5-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C5-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C5-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C6-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "C6-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z2-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z2-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z2-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z3-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z3-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z3-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z4-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z4-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z4-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z5-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z5-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z5-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z6-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z6-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z6-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z6-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z7-01": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "Z7-02": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "Z7-03": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "Z7-04": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "Z9-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z9-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z9-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "Z9-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "KCH-H1-02": {
-   "status": "fix",
-   "loai": [
-    "HIEN_THI"
-   ],
-   "comment": "Số đo cạnh (3; 2; 2,5; 4) cỡ chữ ~8 px trên khung 420 px, khó đọc trên điện thoại; kí hiệu góc vuông rất nhỏ.",
-   "de_xuat": "Tăng cỡ chữ nhãn số đo trong cac_hinh lên bằng nhãn thường (≥ 12 px); phóng kí hiệu góc vuông."
-  },
-  "KCH-H1-03": {
-   "status": "fix",
-   "loai": [
-    "HIEN_THI"
-   ],
-   "comment": "Như KCH-H1-02: số đo cạnh cỡ ~8 px, khó đọc trên điện thoại.",
-   "de_xuat": "Tăng cỡ chữ nhãn số đo ≥ 12 px."
-  },
-  "KCH-H2-01": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Tên \"O\" đè lên đường chéo BD (renderer đặt tên điểm giữa lên trên-phải, đúng hướng đường chéo của hình chữ nhật).",
-   "de_xuat": "Đặt O ngay bên phải giao điểm (vùng trống giữa OB và OC); sửa renderer: tên điểm giữa đặt theo phân giác của góc trống lớn nhất (mục 1.1)."
-  },
-  "KCH-H2-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-H2-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-H2-04": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Tên \"O\" chạm đường chéo AC (cùng nguyên nhân KCH-H2-01).",
-   "de_xuat": "Đặt O ngay dưới giao điểm (vùng trống giữa OA và OB) hoặc sửa renderer như KCH-H2-01."
-  },
-  "KCH-H3-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "KCH-H4-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-H4-02": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Nhãn \"12 cm\" (AB) dính vào tên H (\"H12 cm\"); \"5 cm\" chạm nét đứt DH.",
-   "de_xuat": "Nhãn 12 cm đặt dưới AB lệch về phía B (khoảng x = 8,5); nhãn 5 cm đặt bên phải DH."
-  },
-  "KCH-H4-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "KCH-D1-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn (nhãn d3 sát đầu nét nhưng đọc được).",
-   "de_xuat": ""
-  },
-  "KCH-D1-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-D1-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-D1-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-D2-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-D2-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-D2-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Hình ổn.",
-   "de_xuat": ""
-  },
-  "KCH-D2-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "KCH-D3-01": {
-   "status": "fix",
-   "loai": [
-    "HIEN_THI"
-   ],
-   "comment": "Nhãn \"d\" của trục chỉ ~7 px, lưới rất mờ; trên điện thoại khó thấy trục d.",
-   "de_xuat": "Nhãn d ≥ 12 px, đậm hơn; tăng độ đậm nét lưới."
-  },
-  "B1-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Trùng nguyên văn D2-TL1 (xem mục founder chốt).",
-   "de_xuat": ""
-  },
-  "B1-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B1-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B1-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B2-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B2-02": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "B2-04": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "B2-05": {
-   "status": "fix",
-   "loai": [
-    "A10",
-    "DOAN"
-   ],
-   "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
-   "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
-  },
-  "B4-01": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: nhãn tổng \"12 m\" ở cạnh dưới chồng giữa \"8 m\" và \"4 m\" (đọc thành 8 m 12 m 4 m); \"10 m\" đè cạnh phải; \"Trồng hoa\" chạm cạnh hình bình hành.",
-   "de_xuat": "Bỏ nhãn 12 m ở cạnh dưới (đã có 4 + 8) hoặc đưa lên trên cạnh trên cách xa hơn; 10 m ra ngoài cạnh phải; \"Trồng hoa\" hạ xuống tâm hình bình hành."
-  },
-  "B4-03": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: chữ \"Cà chua\" cắt qua cạnh trái; nhãn \"2 m\" bên trái bị cắt mép khung; \"15 m\" đè cạnh phải.",
-   "de_xuat": "Đặt \"Cà chua\" giữa phần trong (khoảng (11,5; 6,5)); nhãn 2 m đặt trong dải lối đi phía trên, gần đầu phải (khoảng (21; 14)) hoặc tăng lề trái viewBox; 15 m ra ngoài cạnh phải."
-  },
-  "B4-04": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "B4-05": {
-   "status": "fix",
-   "loai": [
-    "HINH"
-   ],
-   "comment": "Hình: nhãn \"2 m\" đè lên ô bồn hoa góc trên trái; \"12 m\" đè cạnh phải.",
-   "de_xuat": "Nhãn 2 m đặt phía trên cạnh trên của bồn hoa, ngoài khung (khoảng (1; 12,8)) hoặc bên trái ngoài khung; 12 m ra ngoài cạnh phải."
-  },
-  "TB1-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB1-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB1-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB2-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB3-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB3-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB3-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB4-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB6-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB6-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB6-03": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
-  },
-  "TB0-01": {
-   "status": "ok",
-   "loai": [],
-   "comment": "Là bản đủ điểm của đúng lời giải D1-TL3.2 d (D1 chỉ bỏ '(quyển)') – xem mục founder chốt.",
-   "de_xuat": ""
-  },
-  "TB0-02": {
-   "status": "ok",
-   "loai": [],
-   "comment": "",
-   "de_xuat": ""
+  "ngay": "2026-12-16",
+  "nguoi_kiem": "tech team (tự kiểm thay founder, QUYET-DINH 3e)",
+  "items": {
+    "D1-TN1": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TN2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TN3": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Bảng HTML rõ.",
+      "de_xuat": ""
+    },
+    "D1-TN4": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn: bốn hình tách ô, tên dưới, không có chữ thừa.",
+      "de_xuat": ""
+    },
+    "D1-DS5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn (O không đè nét). Câu Đúng/Sai chùm giữ theo founder 3d.",
+      "de_xuat": ""
+    },
+    "D1-TLN6": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Trùng nguyên văn chẩn đoán Z5-01 (xem mục founder chốt). Nội dung, chấm theo tập số hạng ổn.",
+      "de_xuat": ""
+    },
+    "D1-TLN7": {
+      "status": "fix",
+      "loai": ["QUA_DAI", "DOAN"],
+      "comment": "Câu trả lời ngắn gốc 0,25đ chỉ hỏi tổng; trên máy tách thành 2 ô (liệt kê 8 số + tổng), trái BRIEF de (\"câu trả lời ngắn: ans\"), nặng hơn đề giấy. Ý a gõ 8 số dễ sai gõ; ý b chỉ còn cộng các số vừa liệt kê.",
+      "de_xuat": "Một ô ans hỏi tổng như đề gốc. Mã lỗi vẫn tách được vì mỗi lỗi ra một số riêng: 9 (MUT_PHAI), 7 (MUT_TRAI), 10 (THEO_N), 16 (HAI_AM_RA_DUONG). Bỏ ý a."
+    },
+    "D1-TL1a": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL1b": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL1c": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL1d": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL2a": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL2b": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL2c": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D1-TL3.1": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Trùng nguyên văn chẩn đoán Z9-02 (xem mục founder chốt).",
+      "de_xuat": ""
+    },
+    "D1-TL3.2": {
+      "status": "fix",
+      "loai": ["DOAN", "NOI_DUNG"],
+      "comment": "Ý a: ba phương án sai bắt đầu bằng \"là …\", phương án đúng \"chia hết cho cả …\" không có \"là\" → khác hình thức, đoán được. \"là ước lớn nhất của cả 10, 12 và 15\" không phải cách nói toán học.",
+      "de_xuat": "Viết lại 4 phương án cùng khuôn, lưới 2×2: \"là một bội chung của 10, 12 và 15\" (đúng) / \"là một ước chung của 10, 12 và 15\" / \"là bội chung nhỏ nhất của 10, 12 và 15\" / \"là ước chung lớn nhất của 10, 12 và 15\". Ý b, c, d giữ."
+    },
+    "D1-TL4": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: nhãn \"10 m\" đặt đè lên cạnh phải BC (chữ 1 trùng nét, đọc thành \"|0 m\"); chữ \"Trồng hoa\" chạm cạnh MC của hình bình hành (nhãn kiểu diem bị đẩy lên 14 px).",
+      "de_xuat": "Sửa renderer (xem mục 1.1) hoặc trong dữ liệu: đổi P \"Trồng hoa\" từ (6; 5) xuống (5,6; 4,2) hoặc rút chữ thành \"Hoa\"/\"Cỏ\"; nhãn 10 m dùng điểm riêng (12,9; 5) thay cho giua [B, C]."
+    },
+    "D1-TL5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Phương án a 'Tính 2A rồi 2A − A' khá tự nhiên với cơ số 2 nhưng chấp nhận (bài nâng cao).",
+      "de_xuat": ""
+    },
+    "D2-TN1": {
+      "status": "fix",
+      "loai": ["DOAN"],
+      "comment": "Đáp án \"280; 1050\" là phương án duy nhất có 2 số và đúng bằng phần chung của cả 4 phương án → chọn \"phần giao\" là trúng mà không cần biết dấu hiệu chia hết (bài học 1).",
+      "de_xuat": "Đổi sang ans: \"Gõ các số chia hết cho cả 2 và 5 trong các số trên\" (chấm tập, không lộ số phần tử). Ba tập sai giữ nguyên làm dap_an_sai (CHI_XET_5, CHI_XET_2, CHU_SO_0_BAT_KI). Nếu muốn giữ 4 lựa chọn: thêm một phương án sai 2 số (ví dụ \"280; 3005\") để đáp án không còn là giao."
+    },
+    "D2-TN2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D2-TN3": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D2-TN4": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D2-TN5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D2-TN6": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D2-TN7": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D2-TN8": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn; hình d (người đi bộ) thân nghiêng, không đối xứng nhưng khá sát — nếu vẽ lại nên cho bước chân/tay vung lệch rõ hơn.",
+      "de_xuat": ""
+    },
+    "D2-TL1": {
+      "status": "fix",
+      "loai": ["LAP", "LO", "QUA_DAI"],
+      "comment": "6 ý cho 2 điểm. Ba ý cách làm a2, b2, c2 hỏi SAU đáp số: em đã có đáp số (và thấy ✓/✗ của ý trước) nên chỉ cần tính giá trị từng phương án là chọn được; mã lỗi của b2 trùng y hệt b1 (−590/544/438), c2 trùng c1 (TSC_CONG_HAI_LAN). a2 còn lộ tiêu chí trong lời hỏi (\"mỗi nhóm có tổng là số tròn trăm\") → loại ngay 3 phương án.",
+      "de_xuat": "Bỏ a2 và b2 (a1, b1 đã bắt đủ lỗi; a1 0,5đ, b1 0,75đ). Giữ c2 nhưng hỏi TRƯỚC c1 (phương án c2 không chứa đáp số 100) và thêm mã KEO_SO_HANG_KHONG_CHUNG vào c1 (−409500); c2 0,25 + c1 0,5. Còn 4 ý."
+    },
+    "D2-TL2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "7 ý/2đ, mỗi bước gỡ một lớp đúng yêu cầu founder (N5). Ý c gần trùng chẩn đoán B2-03 b (+20/+52).",
+      "de_xuat": ""
+    },
+    "D2-TL3": {
+      "status": "fix",
+      "loai": ["QUA_DAI", "LAP"],
+      "comment": "Ý c \"Viết tập hợp các bội chung … nhỏ hơn 800 (viết theo định nghĩa bội chung, chưa xét điều kiện của bài toán)\": lời dài, mốc 800 tự đặt, đo lỗi \"quên số 0\" mà trên giấy không bị trừ. Toàn bài trùng nguyên văn chẩn đoán B3-01 và trùng số liệu D4-TL3 (xử lí ở D4-TL3 và mục founder chốt).",
+      "de_xuat": "Bỏ ý c; dồn 0,25đ vào b (BCNN 0,5). Mã CHI_BCNN (180) đã có ở d (TRA_LOI_BCNN)."
+    },
+    "D2-TL4": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: nhãn \"40 m\" (giua F, H) đè lên nét đứt FH và chen giữa AF với FH.",
+      "de_xuat": "Đổi nhãn 40 m thành nhãn theo điểm, đặt bên phải FH trong lòng hình thang, ví dụ (17; 20). Hoặc sửa renderer (mục 1.1)."
+    },
+    "D2-TL5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Ý a gợi hướng (đếm trên một đường chéo) nhưng chấp nhận cho bài 0,5đ.",
+      "de_xuat": ""
+    },
+    "D3-TN1": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D3-TN2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "D3-TN3": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Trùng dãy số chẩn đoán Z2-01 (kéo thả) – đã ghi trong tren_may.",
+      "de_xuat": ""
+    },
+    "D3-TLN5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D3-TLN6": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D3-TLN7": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D3-TLN8": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D3-TL1": {
+      "status": "fix",
+      "loai": ["LAP", "QUA_DAI"],
+      "comment": "Ý a1 cho sẵn cách nhóm (không đo cách nhóm), a2 chỉ cộng hai số vừa gõ ở a1; mọi đáp án sai của a2 đều là hệ quả của a1 → a2 không đo gì thêm.",
+      "de_xuat": "Gộp a1 + a2 thành một ô \"Giá trị của biểu thức a)\" 0,5đ; dap_an_sai: 100 (CUNG_AM_RA_DUONG), −24 (CUNG_DAU_TRU_PHAN_SO), −382 (SO_DOI_CONG_PHAN_SO). b, c giữ."
+    },
+    "D3-TL2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Ý 2b trùng nguyên văn chẩn đoán B2-03 a (xem mục founder chốt).",
+      "de_xuat": ""
+    },
+    "D3-TL3": {
+      "status": "fix",
+      "loai": ["DOAN", "LO", "NOI_DUNG"],
+      "comment": "Ý a: lưới \"lớn nhất / nhỏ nhất\" bị chữ \"nhiều nhất\" của đề chỉ thẳng ra \"lớn nhất\" → còn 2 phương án, đoán 50%. Lời dẫn ý a viết sẵn \"Gọi x là số nhóm hát múa (x là số tự nhiên khác 0)\" → gợi đúng dòng bị thiếu ở ý d (lời giải thiếu dòng gọi ẩn). Ý d: dap_an ghi dạng chuỗi, khác D1/D2/D4 (object); build không dùng nên không hỏng chấm, nhưng nên thống nhất.",
+      "de_xuat": "Ý a: 4 phương án cùng có \"và x lớn nhất\", khác nhau ở điều kiện: \"24 ⋮ x, 36 ⋮ x, 30 ⋮ x\" (đúng) / \"x ⋮ 24, x ⋮ 36, x ⋮ 30\" (BC_THAY_UC) / \"(24 + 36 + 30) ⋮ x\" (GOP_TONG) / \"24 ⋮ x\" (CHI_MOT_KHOI). Lời hỏi: \"Số nhóm nhiều nhất x thoả mãn điều kiện nào?\" (bỏ câu gọi ẩn). Ý d: dap_an = {\"dong_loi\": 0, \"thieu_dong\": true, \"loai\": 1, \"loc\": [\"G0\", \"L0\"]}."
+    },
+    "D3-TL4": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: nhãn \"4 m\" (giua B, C) đè cạnh phải, chồng lên đỉnh phải hình thoi thứ ba. Hình cao 68 px trên khung 420 px, chữ \"cỏ\" nhỏ, sát đỉnh trên hình thoi.",
+      "de_xuat": "Đặt nhãn 4 m ra ngoài cạnh phải (điểm (19,2; 2), canh trái). Nhãn \"cỏ\" đặt đúng tâm O0, O1, O2 (renderer đang đẩy lên 14 px). Cân nhắc phóng hình (tỉ lệ 18 × 4 quá dẹt)."
+    },
+    "D3-TL5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Ý 1a cho sẵn dạng a.p + q³ = b (gợi hướng nhẹ) – chấp nhận vì còn phải tự biến đổi và lập luận q = 2. Câu 2 đề dài nhưng là nguyên văn.",
+      "de_xuat": ""
+    },
+    "D4-TN1": {
+      "status": "fix",
+      "loai": ["LAP"],
+      "comment": "Cùng dãy số (−21; 8; 0; −19; 5; −3; 1) và ĐÚNG 4 phương án như D2-TN3, chỉ đổi tăng dần thành giảm dần: đáp án D4 chính là phương án sai NGUOC_CHIEU của D2. Em làm D2 rồi xem lời giải thì D4 lộ.",
+      "de_xuat": "Đổi dãy số của D4-TN1 (quan_he doi-so đã cho phép), ví dụ 7; −15; 0; −8; 12; −1; 4 → giảm dần 12; 7; 4; 0; −1; −8; −15; giữ lưới 2×2 (chiều × xếp số âm như số tự nhiên)."
+    },
+    "D4-TN2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Gần với D2-TN5 (cùng chủ đề số nguyên âm lớn/nhỏ nhất, −10) nhưng là hai câu đề thật khác nhau; chấp nhận.",
+      "de_xuat": ""
+    },
+    "D4-TN3": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D4-TN4": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "D4-TL1": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Ý b1 cho sẵn cách nhóm nên không đo 'cách nhóm' như tren_may viết; b2 vẫn có lỗi riêng nên giữ. Trùng chẩn đoán B1-02/Z6-04 (biểu thức c, d).",
+      "de_xuat": ""
+    },
+    "D4-TL2": {
+      "status": "ok",
+      "loai": [],
+      "comment": "8 ý/2đ theo yêu cầu tìm x từng bước. Trùng chẩn đoán B2-02 (xem mục founder chốt).",
+      "de_xuat": ""
+    },
+    "D4-TL3": {
+      "status": "fix",
+      "loai": ["LAP", "NOI_DUNG"],
+      "comment": "Trùng nguyên số liệu D2-TL3 và chẩn đoán B3-01 (12, 18, 30; 500–700; BCNN 180; đáp số 540); giải mù 16/12 đã báo, mới đổi D3, chưa đổi D2/D4. Ý a: phương án đúng \"Một số bất kì chia hết cho cả ba số 12, 18, 30\" sai nghĩa toán (số học sinh không phải \"bất kì\"), em hiểu chữ chính xác sẽ không chọn (H1).",
+      "de_xuat": "Đổi số liệu D4-TL3 (doi-so), ví dụ đội 16, 24, 40 bạn, khoảng 400–500: BCNN 240, đáp số 480; các lỗi ra số riêng: ƯCLN 8, tích 15360, số mũ nhỏ 120, bội dưới 240, bội trên 720 (người soạn tự kiểm lại bằng script, sửa cả lời giải tb ý d). Ý a: \"Một bội chung của 12, 18, 30\" / \"Một ước chung của 12, 18, 30\" / \"BCNN(12, 18, 30)\" / \"ƯCLN(12, 18, 30)\" (lưới 2×2, cùng độ dài)."
+    },
+    "D4-TL4": {
+      "status": "fix",
+      "loai": ["HINH", "NOI_DUNG", "QUA_DAI"],
+      "comment": "Hình: nhãn \"10 m\" (điểm K (10,6; 4,55)) nằm sát cạnh MN của hình thoi, đọc thành CẠNH hình thoi = 10 m, trong khi 10 m là đường chéo nằm ngang QN → hình không khớp đề. \"Trồng hoa hồng\" ở R1 tràn qua cạnh trái và cạnh trên khung; ở R2 tràn qua cạnh phải; \"Giàn hoa\" đè cạnh QM. Ý a1 \"Chiều rộng mảnh đất\" (16 : 2) hiển nhiên, chỉ một mã lỗi.",
+      "de_xuat": "Toạ độ nhãn: K \"10 m\" → (10,5; 3,3) (ngay dưới đường chéo nét đứt QN, nửa phải); G \"Giàn hoa\" → (9,9; 5,0); R1 → (3,0; 7,0) và R2 → (13,0; 1,0), chữ rút thành \"Hoa hồng\". Gộp a1 vào a2 (diện tích mảnh đất 0,5đ; mã NUA_THANH_GAP_DOI 512 đã có ở a2)."
+    },
+    "D4-TL5": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Sau vòng 2 ổn.",
+      "de_xuat": ""
+    },
+    "N2-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N2-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N2-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N3-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N4-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C6-02": {
+      "status": "fix",
+      "loai": ["HIEN_THI", "A10"],
+      "comment": "Lời hỏi \"(gõ một số)\" là lời nhắc riêng của câu, trong khi chap_nhan nhận cả tích 2^3.3.5 → vừa khác lời nhắc chung (A10), vừa mâu thuẫn với chấm.",
+      "de_xuat": "Bỏ \"(gõ một số)\": \"Mẫu chung nhỏ nhất bằng bao nhiêu?\"."
+    },
+    "C7-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C7-02": {
+      "status": "fix",
+      "loai": ["QUA_DAI", "NOI_DUNG", "LAP"],
+      "comment": "Ý a: \"Gọi k là một số túi quà chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của k gồm:\" trừu tượng, nặng cho lớp 6 (comment founder: cognitive load); phương án \"chỉ một số là ƯCLN(48, 72)\", \"các ước của 48 + 72\" đọc khó/mơ hồ. Gần như cùng bộ phương án với B3-05 (cùng Phần chẩn đoán).",
+      "de_xuat": "Hỏi điều kiện chia hết, không có chữ \"nhất\": \"Muốn chia đều, số túi k phải thoả mãn điều kiện nào?\" — \"48 ⋮ k và 72 ⋮ k\" (đúng) / \"k ⋮ 48 và k ⋮ 72\" (NHAM_BC) / \"(48 + 72) ⋮ k\" (GOP_TONG) / \"48 ⋮ k\" (CHI_MOT_LOAI). \"Nhiều nhất\" vẫn đo ở ý b. Viết bộ khác hẳn B3-04, B3-05."
+    },
+    "C7-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Lời ý a hơi dài nhưng rõ; giữ.",
+      "de_xuat": ""
+    },
+    "C7-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z2-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z5-04": {
+      "status": "drop",
+      "loai": ["QUA_DAI"],
+      "comment": "Lời dẫn đánh dấu [A]–[D] + câu hỏi \"số hạng nào có dấu − đứng ngay trước trong biểu thức mới\" là tải đọc rất cao (comment founder H3 câu 2: cognitive load). Đo cùng quy tắc bỏ ngoặc như Z5-01, Z5-03 (gõ biểu thức) nhưng vòng vèo hơn.",
+      "de_xuat": "Bỏ khỏi chẩn đoán; Z5 còn Z5-01, Z5-02, Z5-03 (đủ một câu đầu + câu hỏi lại khác dạng). Nếu cần giữ biểu thức này: đổi thành ans gõ biểu thức sau khi bỏ ngoặc, chấm so-hang như Z5-01."
+    },
+    "KCH-H1-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình 5 ô rõ, không chữ đè; Hình 4 (lục giác đều) nhỏ hơn các hình khác nhưng không lộ.",
+      "de_xuat": ""
+    },
+    "KCH-H3-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình lưới ổn, Q đúng toạ độ (6; 2).",
+      "de_xuat": ""
+    },
+    "KCH-H4-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B2-03": {
+      "status": "fix",
+      "loai": ["HIEN_THI"],
+      "comment": "Lời giải ý b dùng \"2^(x + 3)\", \"2^(2(x + 3))\" (dấu ^ thô) trong khi đề và phương án đã đổi sang <sup>; lời giải hiện cho em sau khi sai. Ý a trùng nguyên văn D3-TL2 2b, ý b gần trùng D2-TL2 c (xem mục founder chốt).",
+      "de_xuat": "Đổi các \"^\" trong loi_giai và lo_hong sang <sup> (2<sup>x + 3</sup>)."
+    },
+    "B3-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Trùng nguyên văn D2-TL3 (xem mục founder chốt; D4-TL3 phải đổi số).",
+      "de_xuat": ""
+    },
+    "B3-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B3-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B3-04": {
+      "status": "fix",
+      "loai": ["QUA_DAI", "NOI_DUNG"],
+      "comment": "Ý a: \"Gọi p là một số phần thưởng … (chưa cần là nhiều nhất). Khẳng định nào luôn đúng?\" cùng kiểu trừu tượng như C7-02; phương án \"p ∈ B(160 + 96 + 192)\", \"p = 160 + 96 + 192\" (mỗi phần một món) là nhiễu không ứng lỗi thật hay gặp.",
+      "de_xuat": "Cùng cách sửa C7-02: hỏi \"Số phần thưởng p phải thoả mãn điều kiện nào?\" với 4 điều kiện chia hết: \"160 ⋮ p, 96 ⋮ p và 192 ⋮ p\" / \"p ⋮ 160, p ⋮ 96 và p ⋮ 192\" / \"(160 + 96 + 192) ⋮ p\" / \"160 ⋮ p và 192 ⋮ p\" (bỏ sót một loại). Bỏ hai phương án tổng."
+    },
+    "B3-05": {
+      "status": "fix",
+      "loai": ["QUA_DAI", "LAP"],
+      "comment": "Ý a: cùng lời và gần như cùng 6 phương án với C7-02 (\"Tập hợp tất cả các giá trị có thể … gồm\", \"chỉ một số là ƯCLN/BCNN\", \"các ước của tổng\") → trong một bài em có thể gặp hai lần; lời hỏi nặng.",
+      "de_xuat": "Viết như đề xuất ở C7-02 nhưng bộ phương án riêng (ví dụ thêm \"84 ⋮ t và 120 ⋮ t\" – bỏ sót bóng đỏ; \"t ⋮ 84, t ⋮ 72, t ⋮ 120\"; \"(84 + 72 + 120) ⋮ t\")."
+    },
+    "B4-02": {
+      "status": "fix",
+      "loai": ["HINH", "LO"],
+      "comment": "Hình: \"10 m\" đè cạnh phải; \"6 m\" đè nét đứt KL. Hai nhãn \"4 m\" (hai khoảng hai bên đáy lớn) trùng giá trị với đáp số ý b (chiều cao 4 m): em lấy nhầm nhãn 4 m làm chiều cao vẫn được chấm đúng (bài học 4).",
+      "de_xuat": "Đổi hai khoảng hai bên thành 2 m: E (2; 0), F (15; 0), G (5; 4), H (12; 4) → đáy lớn 13 m, đáy nhỏ 7 m, cạnh bên 5 m, chiều cao 4 m; ý c = (13 + 7).4 : 2 = 40 m²; sai: 80 (quên chia 2), 50 (cạnh bên làm cao), 60 (đoạn 6 m làm cao); ý d = 4 000 000 đồng (sai: 17 000 000; 5 400 000). Nhãn 6 m đặt bên phải nét đứt; 10 m ra ngoài cạnh phải."
+    },
+    "B4-06": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "(Đã chuyển tự luyện, không vào chẩn đoán – đúng build.) Hình: nhãn \"5 m\" (AD) và \"4 m\" (AH) dính nhau thành \"5 m4 m\", \"4 m\" đè cạnh AD.",
+      "de_xuat": "Nhãn 4 m đặt bên phải nét đứt AH, ví dụ điểm (3,9; 2)."
+    },
+    "TB2-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Cùng bài 48 lốc sữa/72 vở với C7-02 trong cùng bài chẩn đoán (khác Phần) — chấp nhận.",
+      "de_xuat": ""
+    },
+    "TB2-03": {
+      "status": "fix",
+      "loai": ["CHAM"],
+      "comment": "Lời giải tính ƯCLN ngay dòng 1 rồi mới gọi ẩn; chỗ thiếu lập luận có thể nhìn là ngay dòng 1 (\"tính ƯCLN mà không nói vì sao\") hoặc trước dòng 1. loc hiện chỉ nhận G2, L2 → em bấm dòng 1 hoặc khe trước dòng 1 với loại 2 bị chấm sai (H1).",
+      "de_xuat": "Thêm \"L0\", \"G0\" vào loc."
+    },
+    "TB4-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Cùng bài và gần cùng lời giải với D3-TL3 d (xem mục founder chốt).",
+      "de_xuat": ""
+    },
+    "TB4-03": {
+      "status": "fix",
+      "loai": ["NOI_DUNG"],
+      "comment": "Đề bài có \"Em hãy tìm số bánh dày …\" — câu hỏi xưng hô, trái luật \"câu hỏi không xưng hô, viết như đề thi\" (CLAUDE.md, founder chốt 14/12).",
+      "de_xuat": "\"Tìm số bánh dày khu dân cư đó đã làm.\""
+    },
+    "TB5-01": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: nhãn \"40 m\" đè nét đứt FH, chữ m cắt qua nét (giống D2-TL4).",
+      "de_xuat": "Nhãn 40 m đặt bên phải FH trong lòng hình thang, ví dụ (17; 20)."
+    },
+    "TB5-02": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: \"20 m\" đè cạnh bên NA và nét đứt AD; hai nhãn \"3 m\" bị cắt ở mép dưới khung và chồng lên tên D, C.",
+      "de_xuat": "Nhãn 20 m đặt bên phải nét đứt AD (ví dụ (5,5; 10)); tăng lề dưới khung hình (viewBox) để 3 m nằm trọn dưới đáy, tách khỏi D, C (đặt tên D, C phía trên đáy, bên trong)."
+    },
+    "TB5-03": {
+      "status": "fix",
+      "loai": ["NOI_DUNG", "HINH"],
+      "comment": "Vòng 4 thêm câu \"Vậy\" cho ý b nhưng ý a vẫn không có câu \"Vậy\" → em kĩ tính có thể bấm thiếu kết luận ở ý a (lời giải có thể bị xem là có 2 lỗi, H1). Hình: nhãn \"1 m\" đè cạnh trên sân bóng (lối đi chỉ rộng ~8 px), \"20 m\" đè cạnh phải.",
+      "de_xuat": "Thêm dòng 2 \"Vậy diện tích mảnh đất là 600 m².\" (loc lỗi dời thành L7, L8). Hình: bỏ nhãn 1 m (đề đã ghi \"rộng 1 m\") hoặc đặt ngoài khung có gạch dẫn; 20 m ra ngoài cạnh phải."
+    },
+    "TB0-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N2-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N3-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N3-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N3-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N4-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N4-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N5-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N5-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N5-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "N5-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C2-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C2-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C2-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C5-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C5-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C5-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C6-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "C6-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z2-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z2-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z2-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z3-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z3-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z3-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z4-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z4-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z4-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z5-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z5-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z5-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z6-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z6-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z6-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z6-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z7-01": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "Z7-02": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "Z7-03": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "Z7-04": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "Z9-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z9-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z9-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "Z9-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "KCH-H1-02": {
+      "status": "fix",
+      "loai": ["HIEN_THI"],
+      "comment": "Số đo cạnh (3; 2; 2,5; 4) cỡ chữ ~8 px trên khung 420 px, khó đọc trên điện thoại; kí hiệu góc vuông rất nhỏ.",
+      "de_xuat": "Tăng cỡ chữ nhãn số đo trong cac_hinh lên bằng nhãn thường (≥ 12 px); phóng kí hiệu góc vuông."
+    },
+    "KCH-H1-03": {
+      "status": "fix",
+      "loai": ["HIEN_THI"],
+      "comment": "Như KCH-H1-02: số đo cạnh cỡ ~8 px, khó đọc trên điện thoại.",
+      "de_xuat": "Tăng cỡ chữ nhãn số đo ≥ 12 px."
+    },
+    "KCH-H2-01": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Tên \"O\" đè lên đường chéo BD (renderer đặt tên điểm giữa lên trên-phải, đúng hướng đường chéo của hình chữ nhật).",
+      "de_xuat": "Đặt O ngay bên phải giao điểm (vùng trống giữa OB và OC); sửa renderer: tên điểm giữa đặt theo phân giác của góc trống lớn nhất (mục 1.1)."
+    },
+    "KCH-H2-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-H2-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-H2-04": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Tên \"O\" chạm đường chéo AC (cùng nguyên nhân KCH-H2-01).",
+      "de_xuat": "Đặt O ngay dưới giao điểm (vùng trống giữa OA và OB) hoặc sửa renderer như KCH-H2-01."
+    },
+    "KCH-H3-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "KCH-H4-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-H4-02": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Nhãn \"12 cm\" (AB) dính vào tên H (\"H12 cm\"); \"5 cm\" chạm nét đứt DH.",
+      "de_xuat": "Nhãn 12 cm đặt dưới AB lệch về phía B (khoảng x = 8,5); nhãn 5 cm đặt bên phải DH."
+    },
+    "KCH-H4-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "KCH-D1-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn (nhãn d3 sát đầu nét nhưng đọc được).",
+      "de_xuat": ""
+    },
+    "KCH-D1-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-D1-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-D1-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-D2-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-D2-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-D2-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Hình ổn.",
+      "de_xuat": ""
+    },
+    "KCH-D2-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "KCH-D3-01": {
+      "status": "fix",
+      "loai": ["HIEN_THI"],
+      "comment": "Nhãn \"d\" của trục chỉ ~7 px, lưới rất mờ; trên điện thoại khó thấy trục d.",
+      "de_xuat": "Nhãn d ≥ 12 px, đậm hơn; tăng độ đậm nét lưới."
+    },
+    "B1-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Trùng nguyên văn D2-TL1 (xem mục founder chốt).",
+      "de_xuat": ""
+    },
+    "B1-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B1-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B1-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B2-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B2-02": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "B2-04": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "B2-05": {
+      "status": "fix",
+      "loai": ["A10", "DOAN"],
+      "comment": "Lời nhắc gõ đổi theo số nghiệm: các câu Z7 một nghiệm ghi \"x = ? Gõ một số\" (Z7-01, Z7-02, Z7-04), còn câu nhiều nghiệm ghi \"Gõ tất cả giá trị …, cách nhau bằng dấu ;\" (Z7-03); trong Phần 2, chỉ ý có nhiều giá trị mới kèm \"(gõ các giá trị cách nhau bởi dấu ;)\" (B2-02 b, B2-04 b, c, B2-05 b, c), ý một giá trị thì không → lộ số nghiệm (A10, bài học 2).",
+      "de_xuat": "Một lời nhắc chung cho mọi ô tìm x/tìm tập (ví dụ \"Gõ giá trị của x; nếu có nhiều giá trị, cách nhau bằng dấu ;\") đặt ở đầu bài hoặc nút \"?\", không viết riêng trong câu."
+    },
+    "B4-01": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: nhãn tổng \"12 m\" ở cạnh dưới chồng giữa \"8 m\" và \"4 m\" (đọc thành 8 m 12 m 4 m); \"10 m\" đè cạnh phải; \"Trồng hoa\" chạm cạnh hình bình hành.",
+      "de_xuat": "Bỏ nhãn 12 m ở cạnh dưới (đã có 4 + 8) hoặc đưa lên trên cạnh trên cách xa hơn; 10 m ra ngoài cạnh phải; \"Trồng hoa\" hạ xuống tâm hình bình hành."
+    },
+    "B4-03": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: chữ \"Cà chua\" cắt qua cạnh trái; nhãn \"2 m\" bên trái bị cắt mép khung; \"15 m\" đè cạnh phải.",
+      "de_xuat": "Đặt \"Cà chua\" giữa phần trong (khoảng (11,5; 6,5)); nhãn 2 m đặt trong dải lối đi phía trên, gần đầu phải (khoảng (21; 14)) hoặc tăng lề trái viewBox; 15 m ra ngoài cạnh phải."
+    },
+    "B4-04": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "B4-05": {
+      "status": "fix",
+      "loai": ["HINH"],
+      "comment": "Hình: nhãn \"2 m\" đè lên ô bồn hoa góc trên trái; \"12 m\" đè cạnh phải.",
+      "de_xuat": "Nhãn 2 m đặt phía trên cạnh trên của bồn hoa, ngoài khung (khoảng (1; 12,8)) hoặc bên trái ngoài khung; 12 m ra ngoài cạnh phải."
+    },
+    "TB1-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB1-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB1-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB2-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB3-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB3-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB3-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB4-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB6-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB6-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB6-03": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    },
+    "TB0-01": {
+      "status": "ok",
+      "loai": [],
+      "comment": "Là bản đủ điểm của đúng lời giải D1-TL3.2 d (D1 chỉ bỏ '(quyển)') – xem mục founder chốt.",
+      "de_xuat": ""
+    },
+    "TB0-02": {
+      "status": "ok",
+      "loai": [],
+      "comment": "",
+      "de_xuat": ""
+    }
   }
- }
 }
