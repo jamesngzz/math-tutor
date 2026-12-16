@@ -26,7 +26,7 @@ export async function startStudentSession(
     { studentId: st.id, sessionId: data.id, code: st.code },
     env().SESSION_SECRET,
   );
-  // Cookie theo lớp của mã: mã T9- nhận cookie của web Toán 9, mã khác nhận cookie Toán 7.
+  // Cookie theo lớp của mã: mã T9- nhận cookie của web Toán 9, T6- của web Toán 6, mã khác nhận cookie Toán 7.
   res.cookies.set(cookieOf(courseOf(st.code)), jwt, cookieOptions);
   res.headers.set('Cache-Control', 'no-store');
 }

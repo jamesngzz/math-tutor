@@ -1,0 +1,125 @@
+/* Toán 6: thêm vào sau style.css của web Toán 9 (toan9/web/src/style.css, dùng lại nguyên). */
+
+/* chọn nhiều: ô đánh dấu ở đầu mỗi phương án */
+.opts.multi .opt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.opt .cb {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #9fb5a8;
+  border-radius: 4px;
+  background: #fff;
+}
+.opt.on .cb {
+  border-color: var(--g);
+  background: var(--g)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")
+    center / 14px no-repeat;
+}
+
+/* bấm chọn trên hình: đường/điểm bấm được, bấm thì tô; hàng nút cùng tên ở dưới (dùng được bằng bàn phím) */
+.fig .pickhit {
+  stroke: transparent;
+  stroke-width: 16;
+  fill: transparent;
+  cursor: pointer;
+}
+.fig .pickl.on {
+  stroke: var(--g);
+  stroke-width: 3.4;
+  stroke-dasharray: none;
+}
+.fig .pickp.on {
+  fill: var(--g);
+  stroke: var(--g);
+}
+.pkrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 4px;
+}
+.pkb {
+  min-height: 44px;
+  min-width: 56px;
+}
+.pkrow .btn.pkb.on {
+  border-color: var(--g);
+  background: var(--g2);
+  box-shadow: inset 0 0 0 1px var(--g);
+  font-weight: 700;
+}
+
+/* sắp xếp: mỗi dòng có nút lên/xuống, kéo thả được */
+.ord {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  counter-reset: ord;
+}
+.ordi {
+  counter-increment: ord;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r);
+  background: #fff;
+  padding: 6px 8px 6px 10px;
+  min-height: 48px;
+  cursor: grab;
+}
+.ordi::before {
+  content: counter(ord);
+  font-weight: 700;
+  color: var(--mut);
+  min-width: 1.2em;
+}
+.ordi.drag {
+  opacity: 0.5;
+  border-style: dashed;
+}
+.ordi .grip {
+  color: #a9b8af;
+  letter-spacing: -2px;
+}
+.ordi .ot {
+  font-weight: 600;
+}
+.ordi .sp {
+  flex: 1;
+}
+.ordi .btn.sm {
+  min-width: 40px;
+  min-height: 36px;
+}
+
+/* kết quả: ba cụm cạnh nhau trên laptop, một cột dưới 980px */
+.rgrid.r3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+.card h3.sub {
+  margin: 14px 0 6px;
+  font-size: var(--fs-s);
+  color: var(--mut);
+  text-transform: none;
+}
+.yrow {
+  margin: 6px 0;
+}
+.notice .i {
+  vertical-align: -3px;
+}
+@media (max-width: 979px) {
+  .rgrid.r3 {
+    grid-template-columns: 1fr;
+  }
+}

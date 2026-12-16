@@ -16,7 +16,11 @@ export const GET = route(async (req: NextRequest) => {
     c
       .from('events')
       .select('student_id, kind, ts_client, ts_server, payload')
-      .not('kind', 'in', '(hb,click,screen,t9_hb,t9_idle_start,t9_idle_end,t9_vis)')
+      .not(
+        'kind',
+        'in',
+        '(hb,click,screen,t9_hb,t9_idle_start,t9_idle_end,t9_vis,t6_hb,t6_idle_start,t6_idle_end,t6_vis)',
+      )
       .order('ts_server', { ascending: false })
       .limit(80),
   ]);

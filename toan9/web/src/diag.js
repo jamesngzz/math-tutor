@@ -312,8 +312,11 @@ export function wireAns(root) {
   });
   return () => parseAns(inp.value, btn);
 }
+// Chữ của phương án: thoát mọi thẻ HTML, chỉ giữ lại số mũ/chỉ số và in đậm/nghiêng (lớp 6: 2<sup>5</sup>).
+// Lỗi 16/12: trước đây "(−2)<sup>3</sup>" hiện nguyên chữ "<sup>" cho em.
+export const rich = (s) => esc(s).replace(/&lt;(\/?)(sup|sub|b|i)&gt;/g, '<$1$2>');
 export const choiceHTML = (choices) =>
-  `<div class="opts">${choices.map((c, i) => `<button class="opt" type="button" data-i="${i}">${esc(c)}</button>`).join('')}</div>`;
+  `<div class="opts">${choices.map((c, i) => `<button class="opt" type="button" data-i="${i}">${rich(c)}</button>`).join('')}</div>`;
 export function wireChoice(root, choices) {
   let pick = null;
   root.querySelectorAll('.opt').forEach((b) => {
@@ -973,6 +976,11 @@ export function figPts(h) {
       dx = x - cx;
       dy = y - cy;
     }
+    // điểm nằm ngay giữa hình (ví dụ tâm), không có đoạn nào đi ra: đặt tên chéo lên trên-phải, không đè lên điểm
+    if (Math.hypot(dx, dy) < 8) {
+      dx = 1;
+      dy = -1;
+    }
     const d = Math.hypot(dx, dy) || 1;
     g += `<text x="${x + (dx / d) * 13}" y="${y + (dy / d) * 13 + 4}" text-anchor="middle">${esc(k)}</text>`;
   });
@@ -1004,6 +1012,9 @@ export function figPts(h) {
 
 export function fig(f) {
   if (!f || typeof f === 'string') return ''; // mô tả bằng chữ: chưa vẽ được, không hiện cho em
+  // nhiều hình nhỏ để chọn (Hình 1, Hình 2…): mỗi hình một ô riêng, tỉ lệ riêng, tên ở dưới (lớp 6, 16/12)
+  if (Array.isArray(f.cac_hinh))
+    return `<div class="figrow">${f.cac_hinh.map((h) => `<figure class="figcell">${figPts(h)}<figcaption>${esc(h.ten || '')}</figcaption></figure>`).join('')}</div>`;
   if (f.diem) return figPts(f);
   const W = 360,
     H = 200;

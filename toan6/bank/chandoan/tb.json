@@ -1,0 +1,1381 @@
+{
+ "nhom": "tb",
+ "lop": 6,
+ "soan_ngay": "2026-12-16",
+ "quy_uoc": {
+  "loai": {
+   "1": "Gọi ẩn thiếu đơn vị hoặc điều kiện, hoặc không gọi ẩn mà dùng luôn chữ",
+   "2": "Thiếu lập luận (không viết vì sao x ∈ BC(…) hay x = ƯCLN(…))",
+   "3": "Không đối chiếu với điều kiện (khoảng đề cho, x ∈ N, x > a…)",
+   "4": "Thiếu kết luận, hoặc kết luận chưa trả lời đúng câu hỏi",
+   "5": "Sai đơn vị",
+   "6": "Tính toán hoặc biến đổi sai",
+   "0": "Lời giải đủ điểm"
+  },
+  "ranh_gioi_cac_loai": [
+   "Loại 1 vs 3: loại 1 = lỗi ở DÒNG GỌI ẨN (không có dòng gọi ẩn; hoặc gọi ẩn thiếu đơn vị; hoặc thiếu điều kiện x ∈ N*, khoảng); loại 3 = điều kiện đã có (đề cho hoặc đã viết) nhưng giá trị chọn ra không được kiểm với điều kiện.",
+   "Loại 2 vs 6: loại 2 = thiếu câu căn cứ \"vì … nên x ∈ BC(…) / x = ƯCLN(…)\", mọi phép tính đúng; loại 6 = có một con số/biểu thức sai.",
+   "Loại 3 vs 4: lời giải loại 4 luôn có dòng đối chiếu; chỉ câu \"Vậy …\" thiếu hoặc trả lời sai đối tượng. Nếu kết luận sai VÌ không đối chiếu (giữ nghiệm âm khi đề hỏi số tự nhiên, giữ phần tử ngoài khoảng) thì xếp loại 3.",
+   "Loại 1 vs 5: thiếu đơn vị KHI GỌI ẨN (\"Gọi số học sinh là x\" thiếu \"(học sinh)\") là loại 1. Loại 5 chỉ dùng cho SAI đơn vị ở dòng tính/kết quả (m² thay m, m thay m², cm² thay viên); mỗi lời giải loại 5 sai cùng một đơn vị ở cả dòng tính lẫn câu trả lời của ý.",
+   "Dòng sau dòng lỗi được tính đúng THEO dòng lỗi (hệ quả); không có lỗi thứ hai độc lập."
+  ],
+  "dong_loi": "Số thứ tự dòng (đếm từ 1) chứa lỗi. Nếu thieu_dong = true thì lỗi là THIẾU HẲN một dòng, nằm ngay sau dòng dong_loi (dong_loi = 0: trước dòng đầu). Lời giải đủ điểm: dong_loi = null.",
+  "loc": "Cùng quy ước toan9/web/src/trinhbay.js: \"Lk\" = dòng thứ k đếm từ 0; \"Gk\" = khe sau dòng thứ k (G0 = trước dòng đầu). Liệt kê mọi chỗ bấm được chấp nhận."
+ },
+ "nguon_da_doc": [
+  {
+   "ten": "Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội",
+   "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Lý Sơn (phường Việt Hưng)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+   "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Tân Triều",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (Long Biên)",
+   "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dong-ha-noi.html",
+   "do_tin_cay": "nguyen-van-anh",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=anh-de-goc, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ",
+   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra học kì 1 Toán 6, THCS Ngọc Lâm (Long Biên)",
+   "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.html",
+   "do_tin_cay": "nguyen-van-anh",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=anh-de-goc, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề kiểm tra học kì 1 Toán 6, Trường Ban Mai (Ban Mai School)",
+   "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-ban-mai-school-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra học kì 1 Toán 6, Trường THCS và THPT M.V. Lô-mô-nô-xốp (Nam Từ Liêm)",
+   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-m-v-lomonoxop-ha-noi.html",
+   "do_tin_cay": "nguyen-van-anh",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=anh-de-goc, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề kiểm tra học kì I Toán 6, THCS Phúc Diễn (Bắc Từ Liêm)",
+   "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dien-ha-noi.html",
+   "do_tin_cay": "nguyen-van-anh",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=anh-de-goc, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (phường Tây Hồ)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  }
+ ],
+ "cau": [
+  {
+   "id": "TB1-01",
+   "vi_tri": "TB:1",
+   "loai": 1,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "goi-an-thieu-dieu-kien",
+   "nguon": {
+    "de": "Đề kiểm tra học kì I Toán 6, THCS Phúc Diễn (Bắc Từ Liêm)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dien-ha-noi.html",
+    "nguyen_van": "Bài III (1,5 điểm): Khối 6 của một trường có khoảng 300 đến 400 học sinh. Mỗi lần học sinh đi thăm quan thì xếp 30 học sinh hay 36 học sinh hay 45 học sinh lên một xe đều vừa đủ. Tính số học sinh của khối 6?.",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. Lời giải theo các dòng của hướng dẫn chấm lớp 6 (Lê Ngọc Hân, Đông Anh), bỏ điều kiện ở dòng gọi ẩn; khoảng 300–400 vẫn dùng ở dòng chọn x (lấy từ đề).",
+   "de_bai": "Khối 6 của một trường có khoảng 300 đến 400 học sinh. Mỗi lần học sinh đi thăm quan thì xếp 30 học sinh hay 36 học sinh hay 45 học sinh lên một xe đều vừa đủ. Tính số học sinh của khối 6.",
+   "hinh": null,
+   "dong": [
+    "Gọi số học sinh khối 6 là x (học sinh).",
+    "Vì xếp 30, 36 hay 45 học sinh lên một xe đều vừa đủ nên x ⋮ 30; x ⋮ 36; x ⋮ 45 ⇒ x ∈ BC(30, 36, 45).",
+    "Ta có 30 = 2.3.5; 36 = 2².3²; 45 = 3².5 ⇒ BCNN(30, 36, 45) = 2².3².5 = 180.",
+    "x ∈ BC(30, 36, 45) = B(180) = {0; 180; 360; 540; …}.",
+    "Mà 300 ≤ x ≤ 400 nên x = 360.",
+    "Vậy khối 6 có 360 học sinh."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": false,
+   "loc": [
+    "L0"
+   ],
+   "sua": "Gọi số học sinh khối 6 là x (học sinh, x ∈ N*, 300 ≤ x ≤ 400).",
+   "vi_sao": "Biến thể 1/3 của loại 1: dòng gọi ẩn CÓ đơn vị (học sinh) nhưng không nêu điều kiện x ∈ N*, 300 ≤ x ≤ 400. Mọi dòng khác đúng và đủ; đáp số 360 đúng.",
+   "bieu_diem": "Lê Ngọc Hân HK1 2025-2026, Bài 3: \"Gọi số học sinh của khối 6 trường đó là x(hs) (x ∈ N*) — 0,25\"; Đông Anh Bài 4.1: \"(Điều kiện x ∈ N*, 500 < x < 600) — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ba lời giải loại 1 là ba biến thể của lỗi dòng gọi ẩn: TB1-01 thiếu điều kiện, TB1-02 không gọi ẩn, TB1-03 thiếu đơn vị."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script /tmp/t6/gen_tb.py: BCNN(30,36,45)=180; bội của 180 trong [300; 400] chỉ có 360."
+  },
+  {
+   "id": "TB1-02",
+   "vi_tri": "TB:1",
+   "loai": 1,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "khong-goi-an-dung-luon-chu",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc)",
+    "nam_hoc": "2026-2027",
+    "cau": "TL4.2",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+    "nguyen_van": "2) Để chuẩn bị cho phong trào thi đua chào mừng ngày Nhà giáo Việt Nam 20/11, Liên đội trường THCS Thiên Lộc chuẩn bị các phần quà để thưởng cho các lớp xuất sắc. Cô tổng phụ trách có 120 quyển vở và 90 chiếc bút bi. Cô muốn chia đều số vở và số bút bi đó vào các phần quà (số vở, số bút bi ở mỗi phần quà như nhau, không thừa vở và bút) sao cho số phần quà là nhiều nhất. Hỏi có thể chia được nhiều nhất bao nhiêu phần quà? Khi đó, mỗi phần quà có bao nhiêu quyển vở và bao nhiêu chiếc bút bi?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; lời giải theo hướng dẫn chấm Thiên Lộc nhưng bỏ hẳn dòng gọi ẩn: chữ a xuất hiện ở dòng 1 mà chưa được giới thiệu (vòng 2: bản cũ chỉ thiếu \"a ∈ ℕ*\", quá nhẹ).",
+   "de_bai": "Cô tổng phụ trách có 120 quyển vở và 90 chiếc bút bi. Cô muốn chia đều số vở và số bút bi đó vào các phần quà (số vở, số bút bi ở mỗi phần quà như nhau, không thừa vở và bút) sao cho số phần quà là nhiều nhất. Hỏi có thể chia được nhiều nhất bao nhiêu phần quà? Khi đó, mỗi phần quà có bao nhiêu quyển vở và bao nhiêu chiếc bút bi?",
+   "hinh": null,
+   "dong": [
+    "Vì chia đều số vở và số bút bi vào các phần quà, không thừa, nên 120 ⋮ a; 90 ⋮ a. Mà a lớn nhất nên a = ƯCLN(120, 90).",
+    "Ta có 120 = 2³.3.5; 90 = 2.3².5 ⇒ ƯCLN(120, 90) = 2.3.5 = 30. Suy ra a = 30.",
+    "Vậy chia được nhiều nhất 30 phần quà.",
+    "Khi đó mỗi phần quà có 120 : 30 = 4 (quyển vở) và 90 : 30 = 3 (chiếc bút bi)."
+   ],
+   "dong_loi": 0,
+   "thieu_dong": true,
+   "loc": [
+    "G0",
+    "L0"
+   ],
+   "sua": "Mở đầu: \"Gọi a là số phần quà chia được (a ∈ N*).\"",
+   "vi_sao": "Biến thể 2/3 của loại 1: không có dòng gọi ẩn, chữ a dùng luôn mà không nói a là gì, đơn vị gì, thuộc tập nào. Hướng dẫn chấm Thiên Lộc để dòng \"Gọi a là số phần quà chia được (a ∈ ℕ*)\" trong 0,25 đầu.",
+   "bieu_diem": "Thiên Lộc GK1 2026-2027, Bài 4.2: \"Gọi a là số phần quà chia được (a ∈ ℕ*). Vì chia đều không thừa nên 120 ⋮ a, 90 ⋮ a, và a lớn nhất nên a = ƯCLN (120, 90). (0,25)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: lỗi rõ hơn (thiếu cả dòng gọi ẩn), khác TB1-01 (có gọi ẩn, thiếu điều kiện) và TB1-03.",
+    "Chấp nhận bấm khe G0 hoặc dòng đầu (chỗ a xuất hiện lần đầu)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script: ƯCLN(120, 90) = 30; 120 : 30 = 4; 90 : 30 = 3."
+  },
+  {
+   "id": "TB1-03",
+   "vi_tri": "TB:1",
+   "loai": 1,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "goi-an-thieu-don-vi",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "Bài 3 (1,5 điểm): Trường THCS Ngọc Lâm tổ chức cho học sinh khối 6 đi học tập, tham quan ngoại khóa tại Bảo tàng Đường mòn Hồ Chí Minh và Bản Mường Xanh. Khi tập trung trước lúc xuất phát, học sinh được xếp thành các hàng 10 người, 15 người hoặc 18 người thì đều vừa đủ, không có ai đứng lẻ hàng. Biết rằng số học sinh tham gia chuyến tham quan nằm trong khoảng từ 250 đến 350 học sinh. Hỏi khối 6 có bao nhiêu học sinh tham gia chuyến tham quan?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Vòng 2: thay câu Giang Biên bằng câu Ngọc Lâm, giải bằng cách liệt kê bội của 18. Vòng 3 (chị: \"các em hay sai thiếu đơn vị khi gọi ẩn\"): dòng gọi ẩn có điều kiện nhưng thiếu đơn vị.",
+   "de_bai": "Khi tập trung trước lúc xuất phát, học sinh khối 6 được xếp thành các hàng 10 người, 15 người hoặc 18 người thì đều vừa đủ, không có ai đứng lẻ hàng. Biết rằng số học sinh tham gia chuyến tham quan nằm trong khoảng từ 250 đến 350 học sinh. Hỏi khối 6 có bao nhiêu học sinh tham gia chuyến tham quan?",
+   "hinh": null,
+   "dong": [
+    "Gọi số học sinh khối 6 tham gia chuyến tham quan là a (a ∈ N*, 250 ≤ a ≤ 350).",
+    "Vì xếp hàng 10, 15 hoặc 18 người đều vừa đủ nên a ⋮ 10 ⇒ a ∈ B(10); a ⋮ 15 ⇒ a ∈ B(15); a ⋮ 18 ⇒ a ∈ B(18). Do đó a ∈ BC(10, 15, 18).",
+    "Các bội của 18 trong khoảng từ 250 đến 350 là: 252; 270; 288; 306; 324; 342.",
+    "Trong các số đó, chỉ có 270 chia hết cho cả 10 và 15. Suy ra a = 270.",
+    "Vậy khối 6 có 270 học sinh tham gia chuyến tham quan."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": false,
+   "loc": [
+    "L0"
+   ],
+   "sua": "Gọi số học sinh khối 6 tham gia chuyến tham quan là a (học sinh, a ∈ N*, 250 ≤ a ≤ 350).",
+   "vi_sao": "Biến thể 3/3 của loại 1 (chị nêu vòng 3): dòng gọi ẩn có đủ điều kiện nhưng thiếu đơn vị \"(học sinh)\" của ẩn. Đây là lỗi ở dòng gọi ẩn nên thuộc loại 1, không phải loại 5 (loại 5 là sai đơn vị ở dòng tính/kết quả). Cách làm liệt kê bội của 18 đúng và có đối chiếu khoảng.",
+   "bieu_diem": "Đông Anh HK1 2025-2026, Bài 4.1: \"Gọi số học sinh … là x (học sinh) (Điều kiện x ∈ N*, 500 < x < 600) — 0,25\"; Đỗ Ngọc Du: \"(học sinh, x ∈ N* ; 500 ≤ x ≤ 700) — 0,25\"; Phan Đình Giót: \"a ⋮ 36 ⇒ a ∈ B(36) … ⇒ a ∈ BC(36; 40; 45) — 0,5\". (Lớp 9 Ba Đình ghi rõ: gọi ẩn \"thiếu điều kiện và đơn vị trừ 1 dấu\".)",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ranh giới 1/5 ghi trong quy_uoc: thiếu đơn vị khi gọi ẩn là loại 1.",
+    "H6: khác TB1-01 (thiếu điều kiện) và TB1-02 (không gọi ẩn) cả về biến thể lỗi lẫn cách giải."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Python: bội của 18 trong [250; 350] = {252, 270, 288, 306, 324, 342}; trong đó chia hết cho 30 chỉ có 270; BCNN(10,15,18) = 90 và bội của 90 trong khoảng chỉ có 270."
+  },
+  {
+   "id": "TB2-01",
+   "vi_tri": "TB:2",
+   "loai": 2,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "bc-trong-khoang-thieu-lap-luan",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Bài 3 (1,5 điểm): Khối 6 trường THCS Ái Mộ chuẩn bị đi tham quan di tích lịch sử địa phương ở Đình Lệ Mật. Trong lúc tập trung, nếu xếp thành 10 hàng, 12 hàng, 15 hàng đều vừa đủ. Biết số học sinh khối 6 trong khoảng từ 280 đến 350. Hỏi khối 6 có bao nhiêu học sinh?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; bỏ dòng \"Theo đề bài, ta có x ⋮ 10, x ⋮ 12, x ⋮ 15 ⇒ x ∈ BC(10,12,15)\" (0,25 riêng trong hướng dẫn chấm Ái Mộ).",
+   "de_bai": "Khối 6 trường THCS Ái Mộ chuẩn bị đi tham quan di tích lịch sử địa phương ở Đình Lệ Mật. Trong lúc tập trung, nếu xếp thành 10 hàng, 12 hàng, 15 hàng đều vừa đủ. Biết số học sinh khối 6 trong khoảng từ 280 đến 350. Hỏi khối 6 có bao nhiêu học sinh?",
+   "hinh": null,
+   "dong": [
+    "Gọi số học sinh khối 6 là x (học sinh, x ∈ N*, 280 ≤ x ≤ 350).",
+    "Ta có 10 = 2.5; 12 = 2².3; 15 = 3.5 nên BCNN(10, 12, 15) = 2².3.5 = 60.",
+    "BC(10, 12, 15) = B(60) = {0; 60; 120; 180; 240; 300; 360; …}.",
+    "Mà 280 ≤ x ≤ 350 nên x = 300.",
+    "Vậy khối 6 có 300 học sinh."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": true,
+   "loc": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "sua": "Thêm dòng sau dòng gọi ẩn: \"Theo đề bài, ta có x ⋮ 10, x ⋮ 12, x ⋮ 15 ⇒ x ∈ BC(10, 12, 15).\"",
+   "vi_sao": "Lời giải nhảy thẳng sang tính BCNN rồi chọn x trong B(60) mà không nói vì sao số học sinh là bội chung của 10, 12, 15. Đây là dòng lập luận có 0,25 riêng.",
+   "bieu_diem": "Ái Mộ HK1 2025-2026, Bài 3: \"Theo đề bài, ta có: x ⋮ 10, x ⋮ 12, x ⋮ 15 ⇒ x ∈ BC(10,12,15) — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Chấp nhận bấm khe G1, G2 hoặc G3 (dòng lập luận đặt trước dòng BCNN hoặc trước dòng chọn x đều được chấm).",
+    "H1: mọi dòng khác đủ (có điều kiện, đối chiếu, kết luận)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script: BCNN(10,12,15)=60; bội của 60 trong [280; 350] chỉ có 300."
+  },
+  {
+   "id": "TB2-02",
+   "vi_tri": "TB:2",
+   "loai": 2,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "ucln-thieu-lap-luan",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 3: (2 điểm) Trong đợt ủng hộ các bạn học sinh ở Thái Nguyên bị ảnh hưởng của lũ lụt, lớp 6A của trường THCS Ngô Gia Tự góp được 48 lốc sữa và 72 quyển vở. Cô giáo chủ nhiệm và các bạn học sinh lớp 6A muốn chia ra thành một số túi quà đều nhau về số lượng lốc sữa và quyển vở để gửi tới các bạn học sinh. Hỏi có thể chia nhiều nhất được bao nhiêu túi quà? Khi đó, mỗi túi quà có bao nhiêu lốc sữa, bao nhiêu quyển vở?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; bỏ phần lập luận \"Vì … chia đều … và số túi quà là nhiều nhất nên x = ƯCLN(48, 72)\".",
+   "de_bai": "Lớp 6A góp được 48 lốc sữa và 72 quyển vở. Cô giáo chủ nhiệm và các bạn học sinh lớp 6A muốn chia ra thành một số túi quà đều nhau về số lượng lốc sữa và quyển vở. Hỏi có thể chia nhiều nhất được bao nhiêu túi quà? Khi đó, mỗi túi quà có bao nhiêu lốc sữa, bao nhiêu quyển vở?",
+   "hinh": null,
+   "dong": [
+    "Gọi số túi quà có thể chia nhiều nhất là x (túi, x ∈ N*).",
+    "Ta có 48 = 2⁴.3; 72 = 2³.3² ⇒ ƯCLN(48, 72) = 2³.3 = 24.",
+    "Suy ra x = 24 (thoả mãn). Vậy có thể chia nhiều nhất 24 túi quà.",
+    "Khi đó mỗi túi quà có 48 : 24 = 2 (lốc sữa) và 72 : 24 = 3 (quyển vở)."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": true,
+   "loc": [
+    "G1",
+    "L2"
+   ],
+   "sua": "Thêm: \"Vì 48 ⋮ x, 72 ⋮ x và x lớn nhất nên x = ƯCLN(48, 72).\"",
+   "vi_sao": "Không có lập luận vì sao số túi quà là ƯCLN: tính ƯCLN rồi \"suy ra x = 24\" không có căn cứ. Hướng dẫn chấm Ngô Gia Tự để lập luận này trong 0,5 điểm đầu.",
+   "bieu_diem": "Ngô Gia Tự HK1 2025-2026, Bài 3: \"Gọi số túi quà … là x (túi, x ∈ N*) — Vì 48 lốc sữa và 72 quyển vở được chia đều vào các túi quà và số túi quà là nhiều nhất nên x = ƯCLN(48, 72) — 0,5 đ\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Chấp nhận bấm khe G1 hoặc dòng \"Suy ra x = 24\" (L2)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script: ƯCLN(48,72)=24; 48:24=2; 72:24=3."
+  },
+  {
+   "id": "TB2-03",
+   "vi_tri": "TB:2",
+   "loai": 2,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "ucln-ba-so-thieu-lap-luan",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, Trường Ban Mai (Ban Mai School)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3a, TL3b",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-ban-mai-school-ha-noi.html",
+    "nguyen_van": "Bài 3 (1,5 điểm). Lớp bạn Minh cần chia 171 chiếc bút bi, 63 chiếc bút chì và 27 cục tẩy vào trong các túi quà mang tặng các bạn ở trung tâm trẻ mồ côi sao cho số bút bi, bút chì và cục tẩy ở mỗi túi quà đều như nhau.\na) Tính số lượng túi quà nhiều nhất mà các bạn lớp Minh có thể chia. … b) Khi đó, số lượng của mỗi loại bút bi, bút chì, cục tẩy trong mỗi túi quà là bao nhiêu?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Vòng 2: thay câu tìm x thuần (giáo viên dễ bỏ qua dòng lập luận) bằng bài thực tế Ban Mai: hướng dẫn chấm Ban Mai để lập luận \"Vì chia … như nhau nên x = ƯCLN(171, 63, 27)\" ngay sau gọi ẩn. Lời giải bỏ dòng này.",
+   "de_bai": "Lớp bạn Minh cần chia 171 chiếc bút bi, 63 chiếc bút chì và 27 cục tẩy vào trong các túi quà sao cho số bút bi, bút chì và cục tẩy ở mỗi túi quà đều như nhau. a) Tính số lượng túi quà nhiều nhất mà các bạn lớp Minh có thể chia. b) Khi đó, số lượng của mỗi loại bút bi, bút chì, cục tẩy trong mỗi túi quà là bao nhiêu?",
+   "hinh": null,
+   "dong": [
+    "a) Gọi số túi quà nhiều nhất có thể chia là x (túi quà, x ∈ N*).",
+    "Ta có 171 = 3².19; 63 = 3².7; 27 = 3³ ⇒ ƯCLN(171, 63, 27) = 3² = 9.",
+    "Suy ra x = 9 (thoả mãn). Vậy có thể chia nhiều nhất 9 túi quà.",
+    "b) Mỗi túi quà có 171 : 9 = 19 (bút bi), 63 : 9 = 7 (bút chì), 27 : 9 = 3 (cục tẩy)."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": true,
+   "loc": [
+    "G1",
+    "L2"
+   ],
+   "sua": "Thêm: \"Vì chia 171 bút bi, 63 bút chì, 27 cục tẩy vào các túi như nhau nên 171 ⋮ x, 63 ⋮ x, 27 ⋮ x; mà x lớn nhất nên x = ƯCLN(171, 63, 27).\"",
+   "vi_sao": "Không có câu căn cứ vì sao số túi là ƯCLN; lời giải tính ƯCLN rồi \"suy ra x = 9\".",
+   "bieu_diem": "Ban Mai HK1 2024-2025, Bài 3a (1 điểm): \"Gọi số túi quà nhiều nhất có thể chia là x (túi quà, x ∈ ℕ*) / Vì chia 171 chiếc bút bi, 63 chiếc bút chì và 27 cục tẩy … sao cho … đều như nhau nên x = ƯCLN(171,63,27) … Vậy x = 9 (TM)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H6 (vòng 2): ba số, thừa số chung là 3 (TB2-02 hai số, thừa số 2 và 3); TB2-01 là bài BC.",
+    "Chấp nhận khe G1 hoặc dòng \"Suy ra x = 9\" (L2)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Python: ƯCLN(171,63,27) = 9; 171:9 = 19; 63:9 = 7; 27:9 = 3."
+  },
+  {
+   "id": "TB3-01",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "bc-trong-khoang-khong-doi-chieu",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Tân Triều",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+    "nguyen_van": "Bài 3. (1,5 điểm) Số học sinh của trường THCS Tân Triều khi tham gia đại hội thể thao có khoảng từ 300 đến 400 học sinh. Khi xếp hàng 8, hàng 10, hàng 12 đều vừa đủ. Tính số học sinh của trường tham gia đại hội thể thao?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề (Tân Triều không đăng biểu điểm; các dòng theo hướng dẫn chấm Đỗ Ngọc Du cùng dạng). Bỏ dòng \"Mà 300 ≤ x ≤ 400 nên x = 360\".",
+   "de_bai": "Số học sinh của trường THCS Tân Triều khi tham gia đại hội thể thao có khoảng từ 300 đến 400 học sinh. Khi xếp hàng 8, hàng 10, hàng 12 đều vừa đủ. Tính số học sinh của trường tham gia đại hội thể thao?",
+   "hinh": null,
+   "dong": [
+    "Gọi số học sinh của trường tham gia đại hội thể thao là x (học sinh, x ∈ N*, 300 ≤ x ≤ 400).",
+    "Vì xếp hàng 8, hàng 10, hàng 12 đều vừa đủ nên x ⋮ 8; x ⋮ 10; x ⋮ 12 ⇒ x ∈ BC(8, 10, 12).",
+    "Ta có 8 = 2³; 10 = 2.5; 12 = 2².3 ⇒ BCNN(8, 10, 12) = 2³.3.5 = 120.",
+    "BC(8, 10, 12) = B(120) = {0; 120; 240; 360; 480; …}.",
+    "Vậy trường có 360 học sinh tham gia đại hội thể thao."
+   ],
+   "dong_loi": 4,
+   "thieu_dong": true,
+   "loc": [
+    "G4",
+    "L4"
+   ],
+   "sua": "Thêm trước kết luận: \"Mà 300 ≤ x ≤ 400 nên x = 360.\"",
+   "vi_sao": "Điều kiện 300 ≤ x ≤ 400 đã viết ở dòng gọi ẩn nhưng không dùng: B(120) có nhiều phần tử, lời giải chọn 360 mà không đối chiếu với khoảng. Đây là dòng \"thiếu khoảng điều kiện\" giáo viên hay trừ.",
+   "bieu_diem": "Đỗ Ngọc Du HK1 2025-2026, Bài 3 (cùng dạng): \"Có x ∈ BC (12,18,30) mà 500 ≤ x ≤ 700 nên x = 540 — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ranh giới loại 1/3: dòng gọi ẩn ĐÃ có điều kiện, nên không phải loại 1.",
+    "Chấp nhận khe G4 hoặc dòng kết luận L4."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script: BCNN(8,10,12)=120; bội của 120 trong [300; 400] chỉ có 360."
+  },
+  {
+   "id": "TB3-02",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "Bài 2",
+   "manh": "Z7",
+   "dang": "tich-bang-0-tim-so-tu-nhien",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2c",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+    "nguyen_van": "c) (x + 2)(10 − 5x) = 0",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc hỏi số nguyên x; đổi thành \"Tìm số tự nhiên x\" để nghiệm x = −2 phải bị loại (lỗi \"không đối chiếu tập số\" trong manh.json Z7). Lời giải giữ đúng cách trình bày tích bằng 0 của hướng dẫn chấm Cụm 14.",
+   "de_bai": "Tìm số tự nhiên x, biết: (x + 2)(10 − 5x) = 0.",
+   "hinh": null,
+   "dong": [
+    "(x + 2)(10 − 5x) = 0",
+    "x + 2 = 0 hoặc 10 − 5x = 0",
+    "x = −2 hoặc 5x = 10",
+    "x = −2 hoặc x = 2",
+    "Vậy x ∈ {−2; 2}."
+   ],
+   "dong_loi": 4,
+   "thieu_dong": true,
+   "loc": [
+    "G4",
+    "L4"
+   ],
+   "sua": "Thêm: \"Vì x là số tự nhiên nên loại x = −2.\" Kết luận: \"Vậy x = 2.\"",
+   "vi_sao": "Đề hỏi số tự nhiên x nhưng lời giải giữ cả x = −2. Các bước giải tích bằng 0 đều đúng; chỉ thiếu bước đối chiếu với điều kiện x ∈ N.",
+   "bieu_diem": "Cụm 14 HK1 2025-2026, Bài 2c: \"(x − 1).(3x + 6) = 0 nên x − 1 = 0 hoặc 3x + 6 = 0 … Vậy x ∈ {1; −2} — 0,25 (dòng kết luận có điểm)\" (đề hỏi số nguyên). Ngọc Lâm / Phan Đình Giót chấm \"Không có giá trị x thỏa mãn\" ở trường hợp bị loại.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H1: ranh giới với loại 4: kết luận sai vì THIẾU đối chiếu, nên xếp loại 3; vi_sao ghi rõ. Câu phát triển, cần chị duyệt."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script: nghiệm nguyên của (x+2)(10−5x)=0 là {−2; 2}; trong N chỉ còn 2."
+  },
+  {
+   "id": "TB3-03",
+   "vi_tri": "TB:3",
+   "loai": 3,
+   "bai_hn": "Bài 2",
+   "manh": "T1",
+   "dang": "tim-x-uc-co-dieu-kien",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương",
+    "nam_hoc": "2026-2027",
+    "cau": "TL2d",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+    "nguyen_van": "d) x ∈ ƯC(36, 48) và x > 4",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề và các dòng hướng dẫn chấm Trịnh Thế Xương; bỏ dòng \"Vì x > 4 nên x ∈ {6; 12}\".",
+   "de_bai": "Tìm số tự nhiên x, biết: x ∈ ƯC(36, 48) và x > 4.",
+   "hinh": null,
+   "dong": [
+    "Ta có 36 = 2².3²; 48 = 2⁴.3.",
+    "ƯCLN(36, 48) = 2².3 = 12.",
+    "ƯC(36, 48) = Ư(12) = {1; 2; 3; 4; 6; 12}.",
+    "Vậy x ∈ {1; 2; 3; 4; 6; 12}."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": true,
+   "loc": [
+    "G3",
+    "L3"
+   ],
+   "sua": "Thêm: \"Vì x > 4 nên x ∈ {6; 12}.\" Kết luận: \"Vậy x ∈ {6; 12}.\"",
+   "vi_sao": "Tìm đúng ƯC(36, 48) nhưng không kết hợp điều kiện x > 4 của đề.",
+   "bieu_diem": "Trịnh Thế Xương GK1 2026-2027, Bài 2d: \"ƯC(36, 48) = Ư(12) = {1; 2; 3; 4; 6; 12} 0,25 — Vì x > 4 nên x ∈ {6; 12} 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H6: điều kiện dạng x > a (không phải khoảng của bài thực tế)."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script: ước chung của 36 và 48 là {1,2,3,4,6,12}; lớn hơn 4: {6; 12}."
+  },
+  {
+   "id": "TB4-01",
+   "vi_tri": "TB:4",
+   "loai": 4,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "ucln-thieu-cau-hoi-phu",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Bài 3. (1,5 điểm). Nhân dịp kỉ niệm ngày thành lập trường, đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Vòng 2: bản cũ thiếu hẳn phép tính 24 : 6 (thiếu một ý, lẫn với thiếu bước giải). Bản này đủ mọi phép tính; chỉ câu kết luận \"Vậy x = 6 và 4\" không trả lời hai câu hỏi của đề bằng lời (số nhóm nhiều nhất; số học sinh khối 6 mỗi nhóm).",
+   "de_bai": "Đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
+   "hinh": null,
+   "dong": [
+    "Gọi số nhóm hát múa có thể chia được là x (nhóm, x ∈ N*).",
+    "Theo đề bài ta có 24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất ⇒ x = ƯCLN(24, 36, 30).",
+    "Ta có 24 = 2³.3; 36 = 2².3²; 30 = 2.3.5 ⇒ ƯCLN(24, 36, 30) = 2.3 = 6.",
+    "Số học sinh khối 6 trong mỗi nhóm là: 24 : 6 = 4 (học sinh).",
+    "Vậy x = 6 và 4."
+   ],
+   "dong_loi": 5,
+   "thieu_dong": false,
+   "loc": [
+    "L4"
+   ],
+   "sua": "Vậy có thể chia nhiều nhất 6 nhóm hát múa; khi đó mỗi nhóm có 4 học sinh khối 6.",
+   "vi_sao": "Kết luận chỉ nêu giá trị của ẩn và một con số, không nói 6 là số nhóm nhiều nhất, 4 là số học sinh khối 6 mỗi nhóm. Hướng dẫn chấm Ngô Sĩ Liên cho 0,25 riêng câu \"Vậy có thể chia nhiều nhất thành 6 nhóm hát múa\".",
+   "bieu_diem": "Ngô Sĩ Liên HK1 2025-2026, Bài 3: \"Vậy có thể chia nhiều nhất thành 6 nhóm hát múa. — 0,25; Khi đó, mỗi nhóm có số học sinh khối 6 là: 24 : 6 = 4 (học sinh). — 0,25\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: đã đổi từ \"thiếu một ý trả lời\" sang \"kết luận chưa trả lời câu hỏi\", mọi phép tính có đủ nên chỉ còn loại 4."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Python: ƯCLN(24,36,30) = 6; 24:6 = 4."
+  },
+  {
+   "id": "TB4-02",
+   "vi_tri": "TB:4",
+   "loai": 4,
+   "bai_hn": "Bài 4",
+   "manh": "T1",
+   "dang": "ket-luan-tra-loi-dien-tich-thay-tien",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (phường Tây Hồ)",
+    "nam_hoc": "2026-2027",
+    "cau": "TL5b, TL5c",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+    "nguyen_van": "b) Tính diện tích của khu vườn hình chữ nhật và diện tích bồn hoa hình vuông. … c) Người ta muốn lát gạch phần diện tích còn lại của khu vườn (không tính bồn hoa). Biết chi phí lát gạch cho mỗi mét vuông là 120 000 đồng. Tính tổng chi phí lát gạch cho phần diện tích còn lại đó.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Vòng 2: thay câu tìm x thiếu \"Vậy x = −6\" (quá nhẹ) bằng bài Tây Hồ: tính đủ đến số tiền, nhưng câu kết luận trả lời diện tích.",
+   "de_bai": "Một khu vườn có dạng hình chữ nhật có chiều dài 15 m và chiều rộng 10 m. Trong khu vườn đó, người ta làm một bồn hoa có dạng hình vuông có cạnh 4 m. Người ta muốn lát gạch phần diện tích còn lại của khu vườn (không tính bồn hoa). Biết chi phí lát gạch cho mỗi mét vuông là 120 000 đồng. Tính tổng chi phí lát gạch cho phần diện tích còn lại đó.",
+   "hinh": null,
+   "dong": [
+    "Diện tích khu vườn là: 15.10 = 150 (m²).",
+    "Diện tích bồn hoa là: 4.4 = 16 (m²).",
+    "Diện tích phần còn lại là: 150 − 16 = 134 (m²).",
+    "Chi phí lát gạch là: 134.120 000 = 16 080 000 (đồng).",
+    "Vậy diện tích phần cần lát gạch là 134 m²."
+   ],
+   "dong_loi": 5,
+   "thieu_dong": false,
+   "loc": [
+    "L4"
+   ],
+   "sua": "Vậy tổng chi phí lát gạch cho phần còn lại là 16 080 000 đồng.",
+   "vi_sao": "Đã tính đúng số tiền ở dòng 4, nhưng câu kết luận trả lời diện tích, không trả lời câu hỏi (tổng chi phí).",
+   "bieu_diem": "Tây Hồ GK1 2026-2027, Bài 5c (0,5đ); các hướng dẫn chấm bài 4 lớp 6 (Trịnh Thế Xương: \"Đáp số … 0,25\"; Giang Biên: \"Vậy tổng chi phí … là 574 000 đồng\") có câu trả lời riêng.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H6: bài hình (TB4-01 ƯCLN, TB4-03 BC)."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Python: 150 − 16 = 134; 134·120000 = 16 080 000."
+  },
+  {
+   "id": "TB4-03",
+   "vi_tri": "TB:4",
+   "loai": 4,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "bc-ket-luan-sai-doi-tuong",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, Trường THCS và THPT M.V. Lô-mô-nô-xốp (Nam Từ Liêm)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3.2",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-m-v-lomonoxop-ha-noi.html",
+    "nguyen_van": "2) (1 điểm) Tại lễ hội Đền Hùng, người ta tổ chức hội thi gói bánh chưng, bánh dày để nhớ ơn công lao dựng nước và giữ nước của các Vua Hùng. Trong lễ hội năm nay, một khu dân cư đã làm khoảng từ 100 đến 150 chiếc bánh dày để dâng lễ. Biết số bánh đó nếu xếp vào các khay chứa được 10 bánh, khay chứa được 12 bánh hoặc khay chứa được 20 bánh thì đều vừa đủ. Em hãy tìm số bánh dày khu dân cư đó đã làm.",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; lời giải đủ các bước, chỉ câu \"Vậy …\" trả lời BCNN thay vì số bánh (lỗi C7 \"trả lời ngay BCNN\" hiện ra ở câu kết luận).",
+   "de_bai": "Một khu dân cư đã làm khoảng từ 100 đến 150 chiếc bánh dày để dâng lễ. Biết số bánh đó nếu xếp vào các khay chứa được 10 bánh, khay chứa được 12 bánh hoặc khay chứa được 20 bánh thì đều vừa đủ. Em hãy tìm số bánh dày khu dân cư đó đã làm.",
+   "hinh": null,
+   "dong": [
+    "Gọi số bánh dày khu dân cư đã làm là x (chiếc, x ∈ N*, 100 ≤ x ≤ 150).",
+    "Vì xếp vào khay 10 bánh, 12 bánh hoặc 20 bánh đều vừa đủ nên x ⋮ 10; x ⋮ 12; x ⋮ 20 ⇒ x ∈ BC(10, 12, 20).",
+    "Ta có 10 = 2.5; 12 = 2².3; 20 = 2².5 ⇒ BCNN(10, 12, 20) = 2².3.5 = 60.",
+    "BC(10, 12, 20) = B(60) = {0; 60; 120; 180; …}.",
+    "Mà 100 ≤ x ≤ 150 nên x = 120.",
+    "Vậy BCNN(10, 12, 20) = 60."
+   ],
+   "dong_loi": 6,
+   "thieu_dong": false,
+   "loc": [
+    "L5"
+   ],
+   "sua": "Vậy khu dân cư đã làm 120 chiếc bánh dày.",
+   "vi_sao": "Mọi bước đúng và đã chọn x = 120, nhưng câu kết luận trả lời BCNN chứ không trả lời câu hỏi (số bánh dày).",
+   "bieu_diem": "Mọi hướng dẫn chấm bài BC lớp 6 (Ái Mộ, Lê Ngọc Hân, Đỗ Ngọc Du, Giang Biên) có 0,25 riêng cho câu \"Vậy … có … (đơn vị)\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Ranh giới 3/4: dòng đối chiếu \"Mà 100 ≤ x ≤ 150 nên x = 120\" có đủ, nên không phải loại 3."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Script: BCNN(10,12,20)=60; bội của 60 trong [100;150] chỉ có 120."
+  },
+  {
+   "id": "TB5-01",
+   "vi_tri": "TB:5",
+   "loai": 5,
+   "bai_hn": "Bài 4",
+   "manh": "H4",
+   "dang": "chu-vi-ghi-m2",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4a, TL4b, TL4c",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html",
+    "nguyen_van": "Bài 4 (2 điểm). Mảnh vườn nhà bác Nam có dạng hình thoi ABCD với cạnh bằng 60m. Ngay bên cạnh, bác Nam đào một cái ao hình thang cân ABEF có chiều cao FH = 40m (hình vẽ bên). a) Tính chu vi của mảnh vườn ABCD. … b) Biết đáy EF nhỏ hơn đáy lớn AB là 20m. Tính diện tích của cái ao ABEF. … c) Biết rằng cứ 2m² mặt nước thu hoạch được 9kg cá. Hỏi bác Nam thu hoạch được bao nhiêu kg cá trong ao đó.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; lời giải theo hướng dẫn chấm Lê Ngọc Hân, dòng chu vi ghi đơn vị m².",
+   "de_bai": "Mảnh vườn nhà bác Nam có dạng hình thoi ABCD với cạnh bằng 60 m. Ngay bên cạnh, bác Nam đào một cái ao hình thang cân ABEF có chiều cao FH = 40 m (hình vẽ). a) Tính chu vi của mảnh vườn ABCD. b) Biết đáy EF nhỏ hơn đáy lớn AB là 20 m. Tính diện tích của cái ao ABEF. c) Biết rằng cứ 2 m² mặt nước thu hoạch được 9 kg cá. Hỏi bác Nam thu hoạch được bao nhiêu kg cá trong ao đó?",
+   "hinh": {
+    "mo_ta": "Hình thoi ABCD (cạnh 60 m) ở dưới; phía trên cạnh AB là ao hình thang cân ABEF, đáy nhỏ FE ở trên, FH ⊥ AB, FH = 40 m.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      60,
+      0
+     ],
+     "C": [
+      40,
+      -56.6
+     ],
+     "D": [
+      -20,
+      -56.6
+     ],
+     "F": [
+      10,
+      40
+     ],
+     "E": [
+      50,
+      40
+     ],
+     "H": [
+      10,
+      0
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "A",
+      "F"
+     ],
+     [
+      "F",
+      "E"
+     ],
+     [
+      "E",
+      "B"
+     ]
+    ],
+    "net_dut": [
+     [
+      "F",
+      "H"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "D",
+       "C"
+      ],
+      "text": "60 m"
+     },
+     {
+      "giua": [
+       "F",
+       "H"
+      ],
+      "text": "40 m"
+     }
+    ],
+    "vuong": [
+     {
+      "dinh": "H",
+      "tu": "F",
+      "den": "B"
+     }
+    ]
+   },
+   "dong": [
+    "a) Chu vi mảnh vườn hình thoi ABCD là: 60.4 = 240 (m²).",
+    "Vậy chu vi mảnh vườn ABCD là 240 m².",
+    "b) Độ dài đáy EF là: 60 − 20 = 40 (m).",
+    "Diện tích cái ao ABEF là: (60 + 40).40 : 2 = 2000 (m²).",
+    "c) Số ki-lô-gam cá thu hoạch được là: 2000 : 2 . 9 = 9000 (kg).",
+    "Vậy bác Nam thu hoạch được 9000 kg cá."
+   ],
+   "dong_loi": 1,
+   "thieu_dong": false,
+   "loc": [
+    "L0",
+    "L1"
+   ],
+   "sua": "Chu vi là độ dài: \"60.4 = 240 (m)\" và \"Vậy chu vi mảnh vườn ABCD là 240 m\".",
+   "vi_sao": "Nhầm chu vi với diện tích nên ghi m² cho chu vi, ở cả dòng tính lẫn câu trả lời của ý a (một lỗi hiểu, hiện 2 lần). Số 240 đúng.",
+   "bieu_diem": "Lê Ngọc Hân HK1 2025-2026, Bài 4a: \"Tính đúng chu vi của mảnh đất hình thoi ABCD bằng 240 m — 0,5\"; Thiên Lộc: \"thiếu hoặc sai đơn vị ở kết quả cuối thì trừ 0,25 điểm\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: lỗi đơn vị hiện ở cả dòng tính và câu trả lời, đủ ngưỡng trừ của trường chặt nhất (sai đơn vị từ 2 lần).",
+    "Chấp nhận bấm dòng 1 hoặc dòng 2."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script: 60·4 = 240; (60+40)·40:2 = 2000; 2000:2·9 = 9000."
+  },
+  {
+   "id": "TB5-02",
+   "vi_tri": "TB:5",
+   "loai": 5,
+   "bai_hn": "Bài 4",
+   "manh": "H4",
+   "dang": "dien-tich-ghi-m",
+   "nguon": {
+    "de": "Đề kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (Long Biên)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4.1, TL4.2a, TL4.2b",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "Bài IV (2,5 điểm). Mảnh vườn nhà bà Tư lúc đầu có dạng hình chữ nhật ABCD với chiều dài là 20m, chiều rộng là 15m.\n1) (1 điểm). Tính chu vi của mảnh vườn đó … 2) (1,5 điểm). Bà Tư đã mở rộng mảnh vườn thành hình thang cân ABMN như hình vẽ.\n(HS vẽ lại hình vào bài làm)\na) (1 điểm). Tính diện tích mảnh vườn mới … b) (0,5 điểm). Bà Tư định cứ 5 mét vuông thì trồng một cây quất. Biết một cây quất giống có giá 30 000 đồng. Tính số tiền bà Tư cần để mua đủ số cây giống trồng vào mảnh vườn mới.",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề và các dòng hướng dẫn chấm Phúc Đồng; dòng diện tích ghi đơn vị m.",
+   "de_bai": "Mảnh vườn nhà bà Tư lúc đầu có dạng hình chữ nhật ABCD với chiều dài là 20 m, chiều rộng là 15 m. 1) Tính chu vi của mảnh vườn đó. 2) Bà Tư đã mở rộng mảnh vườn thành hình thang cân ABMN như hình vẽ. a) Tính diện tích mảnh vườn mới. b) Bà Tư định cứ 5 mét vuông thì trồng một cây quất. Biết một cây quất giống có giá 30 000 đồng. Tính số tiền bà Tư cần để mua đủ số cây giống trồng vào mảnh vườn mới.",
+   "hinh": {
+    "mo_ta": "Hình chữ nhật ABCD (AB = 15 m ở trên, AD = 20 m) mở rộng thành hình thang cân ABMN, N, D, C, M thẳng hàng; ND = 3 m, CM = 3 m.",
+    "diem": {
+     "A": [
+      3,
+      20
+     ],
+     "B": [
+      18,
+      20
+     ],
+     "C": [
+      18,
+      0
+     ],
+     "D": [
+      3,
+      0
+     ],
+     "N": [
+      0,
+      0
+     ],
+     "M": [
+      21,
+      0
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "M"
+     ],
+     [
+      "M",
+      "N"
+     ],
+     [
+      "N",
+      "A"
+     ]
+    ],
+    "net_dut": [
+     [
+      "A",
+      "D"
+     ],
+     [
+      "B",
+      "C"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "15 m"
+     },
+     {
+      "giua": [
+       "A",
+       "D"
+      ],
+      "text": "20 m"
+     },
+     {
+      "giua": [
+       "N",
+       "D"
+      ],
+      "text": "3 m"
+     },
+     {
+      "giua": [
+       "C",
+       "M"
+      ],
+      "text": "3 m"
+     }
+    ]
+   },
+   "dong": [
+    "1) Chu vi mảnh vườn ABCD là: 2.(20 + 15) = 70 (m).",
+    "2a) Đáy lớn NM dài: 3 + 15 + 3 = 21 (m).",
+    "Diện tích mảnh vườn mới là: (15 + 21).20 : 2 = 360 (m).",
+    "Vậy diện tích mảnh vườn mới là 360 m.",
+    "2b) Số cây quất giống cần mua là: 360 : 5 = 72 (cây).",
+    "Số tiền cần để mua cây quất giống là: 72.30 000 = 2 160 000 (đồng).",
+    "Vậy bà Tư cần 2 160 000 đồng."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": false,
+   "loc": [
+    "L2",
+    "L3"
+   ],
+   "sua": "(15 + 21).20 : 2 = 360 (m²); \"Vậy diện tích mảnh vườn mới là 360 m²\".",
+   "vi_sao": "Diện tích ghi đơn vị độ dài (m) ở cả dòng tính lẫn câu trả lời của ý 2a. Số 360 đúng.",
+   "bieu_diem": "Phúc Đồng HK1 2024-2025, Bài IV.2a: \"Diện tích mảnh vườn mới là: (15 + 21).20 : 2 = 360 (m²) — 0,75\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: lỗi đơn vị hiện 2 lần trong cùng ý.",
+    "Chấp nhận bấm dòng 3 hoặc dòng 4."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script: 2·(20+15)=70; (15+21)·20:2=360; 360:5=72; 72·30000=2 160 000."
+  },
+  {
+   "id": "TB5-03",
+   "vi_tri": "TB:5",
+   "loai": 5,
+   "bai_hn": "Bài 4",
+   "manh": "H5",
+   "dang": "so-vien-gach-ghi-cm2",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4a, TL4b, TL4c",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Bài 4: (2,0 điểm) Trên mảnh đất dạng hình chữ nhật với chiều dài 30m và chiều rộng 20m, người ta xây dựng một sân bóng hình chữ nhật và bớt ra phần đường đi xung quanh rộng 1m như hình vẽ.\na) Tính diện tích mảnh đất hình chữ nhật đó. … b) Tính diện tích phần sân bóng. … c) Người ta định dùng những viên gạch chống trượt có dạng hình vuông với cạnh là 50cm để lát đường đi. Hỏi cần bao nhiêu viên gạch như thế? (Biết rằng diện tích các mạch vữa và sự hao hụt là không dáng kể).",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Vòng 2: thay câu Ngô Sĩ Liên (tiền ghi m² nhưng kết luận vẫn ghi đồng, quá nhẹ) bằng câu Chương Mỹ: số viên gạch ghi đơn vị diện tích cm² ở cả dòng tính lẫn câu trả lời. Các dòng khác theo hướng dẫn chấm Chương Mỹ (\"Đổi 96m² = 960000cm²\").",
+   "de_bai": "Trên mảnh đất dạng hình chữ nhật với chiều dài 30 m và chiều rộng 20 m, người ta xây dựng một sân bóng hình chữ nhật và bớt ra phần đường đi xung quanh rộng 1 m như hình vẽ. a) Tính diện tích mảnh đất hình chữ nhật đó. b) Tính diện tích phần sân bóng. c) Người ta định dùng những viên gạch chống trượt có dạng hình vuông với cạnh là 50 cm để lát đường đi. Hỏi cần bao nhiêu viên gạch như thế? (Biết rằng diện tích các mạch vữa và sự hao hụt là không đáng kể.)",
+   "hinh": {
+    "mo_ta": "Mảnh đất hình chữ nhật 30 m × 20 m; sân bóng hình chữ nhật bên trong, cách mỗi cạnh 1 m (phần đường đi).",
+    "diem": {
+     "A": [
+      0,
+      20
+     ],
+     "B": [
+      30,
+      20
+     ],
+     "C": [
+      30,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "E": [
+      1,
+      19
+     ],
+     "F": [
+      29,
+      19
+     ],
+     "G": [
+      29,
+      1
+     ],
+     "H": [
+      1,
+      1
+     ],
+     "K": [
+      15,
+      20
+     ],
+     "L": [
+      15,
+      19
+     ],
+     "M": [
+      15,
+      10
+     ]
+    },
+    "an_ten": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H",
+     "K",
+     "L",
+     "M"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "E",
+      "F"
+     ],
+     [
+      "F",
+      "G"
+     ],
+     [
+      "G",
+      "H"
+     ],
+     [
+      "H",
+      "E"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "30 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "20 m"
+     },
+     {
+      "giua": [
+       "K",
+       "L"
+      ],
+      "text": "1 m"
+     },
+     {
+      "diem": "M",
+      "text": "Sân bóng"
+     }
+    ]
+   },
+   "dong": [
+    "a) Diện tích mảnh đất là: 30.20 = 600 (m²).",
+    "b) Sân bóng có chiều dài 30 − 2 = 28 (m), chiều rộng 20 − 2 = 18 (m).",
+    "Diện tích sân bóng là: 28.18 = 504 (m²).",
+    "c) Diện tích đường đi là: 600 − 504 = 96 (m²) = 960 000 (cm²).",
+    "Diện tích một viên gạch là: 50.50 = 2500 (cm²).",
+    "Số viên gạch cần dùng là: 960 000 : 2500 = 384 (cm²).",
+    "Vậy cần 384 cm² gạch."
+   ],
+   "dong_loi": 6,
+   "thieu_dong": false,
+   "loc": [
+    "L5",
+    "L6"
+   ],
+   "sua": "960 000 : 2500 = 384 (viên); \"Vậy cần 384 viên gạch\".",
+   "vi_sao": "Kết quả phép chia diện tích cho diện tích là số viên, không phải diện tích: ghi cm² ở cả dòng tính lẫn câu trả lời. Số 384 đúng.",
+   "bieu_diem": "Chương Mỹ HK1 2024-2025, Bài 4: \"các dòng lời giải đều có câu trả lời và đơn vị (m², m, cm², viên gạch); c) 'Đổi 96m² = 960000cm²'\"; Thiên Lộc: \"thiếu hoặc sai đơn vị ở kết quả cuối thì trừ 0,25 điểm\".",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "Vòng 2: lỗi đơn vị ở kết quả cuối, hiện 2 lần.",
+    "H6: ba lời giải loại 5: chu vi ghi m², diện tích ghi m, số viên ghi cm²."
+   ],
+   "phut": 2,
+   "kiem_tra": "Python: 30·20 = 600; 28·18 = 504; 96 m² = 960 000 cm²; 960 000 : 2500 = 384."
+  },
+  {
+   "id": "TB6-01",
+   "vi_tri": "TB:6",
+   "loai": 6,
+   "bai_hn": "Bài 1",
+   "manh": "Z5",
+   "dang": "bo-ngoac-dau-tru",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1a",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+    "nguyen_van": "Bài 1. (2 điểm) Thực hiện phép tính (tính hợp lý nếu có thể): a) 123 − (123 − 15)",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; lời giải bỏ ngoặc có dấu − đằng trước mà chỉ đổi dấu số hạng đầu (lỗi Z5 trong manh.json, đúng ví dụ này).",
+   "de_bai": "Thực hiện phép tính (tính hợp lý nếu có thể): 123 − (123 − 15)",
+   "hinh": null,
+   "dong": [
+    "123 − (123 − 15)",
+    "= 123 − 123 − 15",
+    "= 0 − 15",
+    "= −15"
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L1"
+   ],
+   "sua": "= 123 − 123 + 15 (bỏ ngoặc có dấu − đằng trước phải đổi dấu mọi số hạng trong ngoặc), kết quả 15.",
+   "vi_sao": "Bỏ ngoặc có dấu − nhưng chỉ đổi dấu 123, giữ nguyên −15. Các dòng sau tính đúng theo dòng sai.",
+   "bieu_diem": "Đỗ Ngọc Du HK1 2025-2026, Bài 1a (0,5đ).",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H6: lỗi quy tắc dấu ngoặc; khác TB6-02 (tìm số trừ) và TB6-03 (BCNN)."
+   ],
+   "phut": 1,
+   "kiem_tra": "Python: 123 − (123 − 15) = 15; dòng sai cho −15."
+  },
+  {
+   "id": "TB6-02",
+   "vi_tri": "TB:6",
+   "loai": 6,
+   "bai_hn": "Bài 2",
+   "manh": "N5",
+   "dang": "tim-so-tru",
+   "nguon": {
+    "de": "Đề kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (Long Biên)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL2b",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "2) (0,5 điểm). 71 − (33 + x) = 26",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; lời giải tìm số trừ như tìm số bị trừ (lỗi N5 trong manh.json).",
+   "de_bai": "Tìm số tự nhiên x, biết: 71 − (33 + x) = 26",
+   "hinh": null,
+   "dong": [
+    "71 − (33 + x) = 26",
+    "33 + x = 71 + 26",
+    "33 + x = 97",
+    "x = 97 − 33",
+    "x = 64",
+    "Vậy x = 64."
+   ],
+   "dong_loi": 2,
+   "thieu_dong": false,
+   "loc": [
+    "L1"
+   ],
+   "sua": "33 + x = 71 − 26 = 45, suy ra x = 12. Vậy x = 12.",
+   "vi_sao": "33 + x là số trừ: số trừ = số bị trừ − hiệu (71 − 26), không phải 71 + 26. Các dòng sau đúng theo dòng sai.",
+   "bieu_diem": "Phúc Đồng HK1 2024-2025, Bài II.2 (0,5đ): \"33 + x = 45\" 0,25; \"x = 12 / Vậy x = 12\" 0,25.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [],
+   "phut": 1,
+   "kiem_tra": "Python: duyệt x ∈ [0;200): 71 − (33 + x) = 26 chỉ có x = 12; lời giải ra 64."
+  },
+  {
+   "id": "TB6-03",
+   "vi_tri": "TB:6",
+   "loai": 6,
+   "bai_hn": "Bài 3",
+   "manh": "C6",
+   "dang": "bcnn-tinh-sai-dap-so-van-dung",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, THCS Ngọc Lâm (Long Biên)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3.1",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "Bài 3 (2,0 điểm)\n3.1 Số học sinh khối 6 của trường A là một số tự nhiên lớn hơn 300 và nhỏ hơn 400, Mỗi khi xếp hàng 12 học sinh, hàng 15 học sinh, hàng 18 học sinh đều thì vừa đủ không thừa ai. Hỏi khối 6 của trường A có bao nhiêu học sinh?",
+    "do_tin_cay": "nguyen-van-anh",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề. BCNN tính sai (lấy số mũ nhỏ của 3: 2².3.5 = 60) nhưng bội của 60 trong khoảng (300; 400) vẫn chỉ có 360, nên đáp số tình cờ đúng: em phải đọc từng dòng, không thể soát bằng đáp số.",
+   "de_bai": "Số học sinh khối 6 của trường A là một số tự nhiên lớn hơn 300 và nhỏ hơn 400. Mỗi khi xếp hàng 12 học sinh, hàng 15 học sinh, hàng 18 học sinh đều thì vừa đủ không thừa ai. Hỏi khối 6 của trường A có bao nhiêu học sinh?",
+   "hinh": null,
+   "dong": [
+    "Gọi số học sinh khối 6 của trường A là x (học sinh, x ∈ N*, 300 < x < 400).",
+    "Vì xếp hàng 12, hàng 15, hàng 18 đều vừa đủ nên x ⋮ 12; x ⋮ 15; x ⋮ 18 ⇒ x ∈ BC(12, 15, 18).",
+    "Ta có 12 = 2².3; 15 = 3.5; 18 = 2.3² ⇒ BCNN(12, 15, 18) = 2².3.5 = 60.",
+    "BC(12, 15, 18) = B(60) = {0; 60; 120; 180; 240; 300; 360; 420; …}.",
+    "Mà 300 < x < 400 nên x = 360.",
+    "Vậy khối 6 của trường A có 360 học sinh."
+   ],
+   "dong_loi": 3,
+   "thieu_dong": false,
+   "loc": [
+    "L2"
+   ],
+   "sua": "BCNN(12, 15, 18) = 2².3².5 = 180; BC(12, 15, 18) = B(180) = {0; 180; 360; 540; …}.",
+   "vi_sao": "Lập BCNN phải lấy mỗi thừa số nguyên tố với số mũ lớn nhất: 3 có số mũ lớn nhất là 2 (trong 18 = 2.3²). Lấy 3¹ là sai (lỗi C6). Dòng 4 là hệ quả của dòng 3. Đáp số 360 tình cờ vẫn đúng vì 360 cũng là bội của 60.",
+   "bieu_diem": "Phúc Diễn / Đỗ Ngọc Du / Giang Biên: dòng \"BCNN(…) = … — 0,25\" và dòng \"BC(…) = B(…) = {…} — 0,25\" chấm riêng.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H2 (đã chặn): đáp số đúng nên em không thể đoán dòng sai bằng cách kiểm đáp số.",
+    "H1: chỉ một dòng sai về toán; dòng 4 là hệ quả."
+   ],
+   "phut": 1.5,
+   "kiem_tra": "Python: BCNN(12,15,18)=180; bội của 180 và bội của 60 trong (300;400) đều chỉ có 360.",
+   "chu_y": "CỐ Ý: BCNN tính sai (60 thay vì 180) nhưng đáp số 360 vẫn đúng, vì bội của 60 và của 180 trong (300; 400) đều chỉ có 360. Mục đích: em không thể tìm dòng sai bằng cách soát đáp số mà phải đọc từng dòng. Giáo viên vẫn trừ dòng BCNN và dòng B(…)."
+  },
+  {
+   "id": "TB0-01",
+   "vi_tri": "TB:0",
+   "loai": 0,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "bc-trong-khoang-du-diem",
+   "nguon": {
+    "de": "Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3.2",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+    "nguyen_van": "2. Trong một đợt quyên góp sách để ủng hộ các bạn học sinh nghèo, lớp 6A thu được khoảng từ 150 đến 200 quyển sách. Biết rằng khi xếp số sách đó theo từng bó 10 quyển, 12 quyển hay 15 quyển thì đều vừa đủ bó. Hỏi các bạn học sinh lớp 6A đã quyên góp được bao nhiêu quyển sách?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề và đủ các dòng hướng dẫn chấm Cụm 14.",
+   "de_bai": "Trong một đợt quyên góp sách để ủng hộ các bạn học sinh nghèo, lớp 6A thu được khoảng từ 150 đến 200 quyển sách. Biết rằng khi xếp số sách đó theo từng bó 10 quyển, 12 quyển hay 15 quyển thì đều vừa đủ bó. Hỏi các bạn học sinh lớp 6A đã quyên góp được bao nhiêu quyển sách?",
+   "hinh": null,
+   "dong": [
+    "Gọi số sách lớp 6A quyên góp được là x (quyển), x ∈ N*, 150 ≤ x ≤ 200.",
+    "Theo đề bài ta có: x ⋮ 10; x ⋮ 12; x ⋮ 15 ⇒ x ∈ BC(10, 12, 15).",
+    "Ta có 10 = 2.5; 12 = 2².3; 15 = 3.5 ⇒ BCNN(10, 12, 15) = 2².3.5 = 60.",
+    "BC(10, 12, 15) = B(60) = {0; 60; 120; 180; 240; …}.",
+    "Mà 150 ≤ x ≤ 200 nên x = 180.",
+    "Vậy số sách lớp 6A quyên góp được là 180 quyển."
+   ],
+   "dong_loi": null,
+   "thieu_dong": false,
+   "loc": [],
+   "sua": "Không có lỗi.",
+   "vi_sao": "Đủ các dòng có điểm trong hướng dẫn chấm: gọi ẩn có đơn vị và điều kiện, lập luận x ∈ BC, BCNN, tập BC, đối chiếu khoảng, kết luận.",
+   "bieu_diem": "Cụm 14 HK1 2025-2026, Bài 3.2 (1,5đ): gọi ẩn 0,25; x ∈ BC 0,25; (BCNN, B(60)); x = 180 0,25; kết luận 0,25.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [],
+   "phut": 1.5,
+   "kiem_tra": "Script: BCNN(10,12,15)=60; bội của 60 trong [150;200] chỉ có 180."
+  },
+  {
+   "id": "TB0-02",
+   "vi_tri": "TB:0",
+   "loai": 0,
+   "bai_hn": "Bài 3",
+   "manh": "T1",
+   "dang": "ucln-du-diem",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)",
+    "nam_hoc": "2026-2027",
+    "cau": "TL4a, TL4b",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+    "nguyen_van": "Bài 4 (2,0 điểm) Hưởng ứng phong trào ủng hộ học sinh có hoàn cảnh khó khăn, lớp 6A quyên góp được 36 quyển vở và 54 chiếc bút bi. Các bạn muốn chia hết số vở và bút bi thành các phần quà sao cho số vở ở mỗi phần bằng nhau, số bút bi ở mỗi phần bằng nhau. a) Có thể chia được nhiều nhất bao nhiêu phần quà? … b) Khi đó, mỗi phần quà có bao nhiêu quyển vở, bao nhiêu chiếc bút bi?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề và đủ các dòng hướng dẫn chấm Tiên Dương.",
+   "de_bai": "Lớp 6A quyên góp được 36 quyển vở và 54 chiếc bút bi. Các bạn muốn chia hết số vở và bút bi thành các phần quà sao cho số vở ở mỗi phần bằng nhau, số bút bi ở mỗi phần bằng nhau. a) Có thể chia được nhiều nhất bao nhiêu phần quà? b) Khi đó, mỗi phần quà có bao nhiêu quyển vở, bao nhiêu chiếc bút bi?",
+   "hinh": null,
+   "dong": [
+    "a) Gọi số phần quà nhiều nhất là x (phần quà, x ∈ N*).",
+    "Vì chia hết số vở và bút bi thành các phần quà như nhau và số phần quà nhiều nhất nên x = ƯCLN(36, 54).",
+    "Ta có 36 = 2².3²; 54 = 2.3³ ⇒ ƯCLN(36, 54) = 2.3² = 18.",
+    "Vậy chia được nhiều nhất 18 phần quà.",
+    "b) Mỗi phần quà có: 36 : 18 = 2 (quyển vở); 54 : 18 = 3 (chiếc bút bi)."
+   ],
+   "dong_loi": null,
+   "thieu_dong": false,
+   "loc": [],
+   "sua": "Không có lỗi.",
+   "vi_sao": "Đủ các dòng của hướng dẫn chấm Tiên Dương (gọi ẩn, lập luận ƯCLN, phân tích, ƯCLN, kết luận, câu hỏi phụ).",
+   "bieu_diem": "Tiên Dương GK1 2026-2027, Bài 4: 'Gọi … x (x ∈ N*) 0,25' — '… nên x là ước chung lớn nhất của 36 và 54. 0,25' — '36 = 2².3²; 54 = 2.3³ 0,25' — 'ƯCLN = 18 0,25' — 'Vậy … 18 phần quà 0,25'; b) 0,25 + 0,25.",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [],
+   "phut": 1.5,
+   "kiem_tra": "Script: ƯCLN(36,54)=18; 36:18=2; 54:18=3."
+  },
+  {
+   "id": "TB0-03",
+   "vi_tri": "TB:0",
+   "loai": 0,
+   "bai_hn": "Bài 2",
+   "manh": "Z7",
+   "dang": "tim-x-du-diem",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Lý Sơn (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2.2b",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+    "nguyen_van": "b) 20 : 4¹ – x = 13",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề (\"Tìm số nguyên x\"); lời giải đủ bước, có kết luận.",
+   "de_bai": "Tìm số nguyên x, biết: 20 : 4¹ − x = 13",
+   "hinh": null,
+   "dong": [
+    "20 : 4¹ − x = 13",
+    "5 − x = 13",
+    "x = 5 − 13",
+    "x = −8",
+    "Vậy x = −8."
+   ],
+   "dong_loi": null,
+   "thieu_dong": false,
+   "loc": [],
+   "sua": "Không có lỗi.",
+   "vi_sao": "Mỗi bước đúng (4¹ = 4, tìm số trừ x = 5 − 13), nghiệm −8 là số nguyên nên không phải loại, có kết luận.",
+   "bieu_diem": "Lý Sơn HK1 2025-2026, Câu 2.2b (không có biểu điểm từng ý); dòng kết luận theo các hướng dẫn chấm tìm x khác (Chương Mỹ, Thiên Lộc).",
+   "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
+   "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
+   "kieu_hong": [
+    "H2: lời giải đủ điểm có nghiệm âm, để em không mặc định \"có số âm là sai\"."
+   ],
+   "phut": 1,
+   "kiem_tra": "Python: 20:4 − x = 13 ⇔ x = −8; thay lại 5 − (−8) = 13."
+  }
+ ],
+ "sua_vong": 3
+}

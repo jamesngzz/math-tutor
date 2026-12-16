@@ -1,0 +1,694 @@
+{
+  "_ghi_chu": "Cấu trúc kiến thức Toán 6 HK1 (GDPT 2018), ưu tiên SGK Kết nối tri thức (KNTT). yccd trích nguyên văn Chương trình môn Toán 2018 (TT 32/2018/TT-BGDĐT). Nguồn và phạm vi: KIEN-THUC-HK1.md. Soạn 15/12/2026.",
+  "chuong": [
+    {
+      "ma": "I",
+      "ten": "Tập hợp các số tự nhiên",
+      "bai_kntt": "Bài 1–7 (Tập hợp; Cách ghi số tự nhiên; Thứ tự trong tập hợp các số tự nhiên; Phép cộng và phép trừ; Phép nhân và phép chia; Lũy thừa với số mũ tự nhiên; Thứ tự thực hiện các phép tính)",
+      "ctst": "Chương 1 Số tự nhiên, Bài 1–5",
+      "canh_dieu": "Chương 1 Số tự nhiên, Bài 1–6",
+      "trong_hk1": "có ở cả 3 bộ; vài trường chỉ ôn từ ƯC trở đi (Giảng Võ 2) vì phần này đã thi giữa kì"
+    },
+    {
+      "ma": "II",
+      "ten": "Tính chia hết trong tập hợp các số tự nhiên",
+      "bai_kntt": "Bài 8–12 (Quan hệ chia hết và tính chất; Dấu hiệu chia hết; Số nguyên tố; Ước chung. Ước chung lớn nhất; Bội chung. Bội chung nhỏ nhất)",
+      "ctst": "gộp trong Chương 1 Số tự nhiên, Bài 6–13",
+      "canh_dieu": "gộp trong Chương 1 Số tự nhiên, Bài 7–13",
+      "trong_hk1": "có ở cả 3 bộ"
+    },
+    {
+      "ma": "III",
+      "ten": "Số nguyên",
+      "bai_kntt": "Bài 13–17 (Tập hợp các số nguyên; Phép cộng và phép trừ số nguyên; Quy tắc dấu ngoặc; Phép nhân số nguyên; Phép chia hết. Ước và bội của một số nguyên)",
+      "ctst": "Chương 2 Số nguyên, Bài 1–4",
+      "canh_dieu": "Chương 2 Số nguyên, Bài 1–6",
+      "trong_hk1": "có ở cả 3 bộ; chiếm nhiều điểm nhất"
+    },
+    {
+      "ma": "IV",
+      "ten": "Một số hình phẳng trong thực tiễn",
+      "bai_kntt": "Bài 18–20 (Hình tam giác đều. Hình vuông. Hình lục giác đều; Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân; Chu vi và diện tích của một số tứ giác đã học)",
+      "ctst": "Chương 3 Hình học trực quan: Các hình phẳng trong thực tiễn, Bài 1–3",
+      "canh_dieu": "Chương 3 Hình học trực quan, Bài 1–4",
+      "trong_hk1": "có ở cả 3 bộ"
+    },
+    {
+      "ma": "V",
+      "ten": "Tính đối xứng của hình phẳng trong tự nhiên",
+      "bai_kntt": "Bài 21–22 (Hình có trục đối xứng; Hình có tâm đối xứng)",
+      "ctst": "Chương 7, ở TẬP 2 (Bài 1–3, có thêm 'Vai trò của tính đối xứng trong thế giới tự nhiên')",
+      "canh_dieu": "Chương 3, Bài 5–7 (có thêm 'Đối xứng trong thực tiễn')",
+      "trong_hk1": "KNTT và Cánh diều: trong HK1. CTST: theo sách là HK2. Có trường bỏ khỏi phạm vi thi cuối HK1 (Cao Bá Quát 2026–2027 chỉ thi Hình học Chương IV)"
+    }
+  ],
+  "manh": [
+    {
+      "ma": "N1",
+      "ten": "Tập hợp; ghi số tự nhiên, số La Mã; thứ tự trong N",
+      "chuong": "I",
+      "yccd": "Sử dụng được thuật ngữ tập hợp, phần tử thuộc (không thuộc) một tập hợp; sử dụng được cách cho tập hợp. Nhận biết được tập hợp các số tự nhiên. Biểu diễn được số tự nhiên trong hệ thập phân. Biểu diễn được các số tự nhiên từ 1 đến 30 bằng cách sử dụng các chữ số La Mã. Nhận biết được (quan hệ) thứ tự trong tập hợp các số tự nhiên; so sánh được hai số tự nhiên cho trước.",
+      "nen_lop5": "Đọc, viết, so sánh số tự nhiên; giá trị của chữ số theo hàng; số liền trước, liền sau.",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Nhầm dấu < với ≤ ở hai đầu khi liệt kê: {x ∈ N | 3 < x ≤ 7} viết thành {3; 4; 5; 6; 7} hoặc {4; 5; 6}",
+        "Quên 0 thuộc N; nhầm N với N* (N* bỏ số 0)",
+        "Đếm số phần tử của dãy cách đều sai: quên cộng 1 trong (số cuối − số đầu) : khoảng cách + 1",
+        "Viết sai số La Mã: IIII thay cho IV, VIIII thay cho IX; đọc XIV thành 16",
+        "Nhầm 'số' với 'chữ số': hỏi số chữ số thì đếm số các số, hoặc ngược lại",
+        "Dùng dấu ∈ cho tập con (viết {1} ∈ A); viết phần tử lặp lại trong tập hợp"
+      ],
+      "dang_bai": [
+        "Viết tập hợp bằng cách liệt kê phần tử từ tính chất đặc trưng (và ngược lại)",
+        "Điền ∈, ∉; chọn khẳng định đúng về phần tử",
+        "Đếm số phần tử của tập hợp cho bởi dãy cách đều",
+        "Đọc, viết số La Mã đến 30; số liền trước, liền sau; sắp xếp số tự nhiên"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Ô gõ tập hợp dạng {a; b; c} có nút { } ; ∈ ∉. Không hiện số ô theo số phần tử (A10). Máy so tập không theo thứ tự, mã lỗi riêng cho thiếu/thừa phần tử ở biên. Số La Mã: gõ chữ cái."
+    },
+    {
+      "ma": "N2",
+      "ten": "Bốn phép tính với số tự nhiên và tính chất (tính nhẩm, tính hợp lí)",
+      "chuong": "I",
+      "yccd": "Thực hiện được các phép tính: cộng, trừ, nhân, chia trong tập hợp số tự nhiên. Vận dụng được các tính chất giao hoán, kết hợp, phân phối của phép nhân đối với phép cộng trong tính toán. Giải quyết được những vấn đề thực tiễn gắn với thực hiện các phép tính (ví dụ: tính tiền mua sắm, tính lượng hàng mua được từ số tiền đã có,...).",
+      "nen_lop5": "Thành thạo cộng, trừ, nhân, chia số tự nhiên nhiều chữ số; tính chất giao hoán, kết hợp; nhân một số với một tổng.",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Đặt thừa số chung khi thừa số không chung: 68.18 + 68.33 + 67.49 vẫn viết 68.(18 + 33 + 49)",
+        "Đặt thừa số chung rồi quên một số hạng: 85.12 + 85.36 + 85.52 = 85.(12 + 36)",
+        "Tính hợp lí nhưng nhóm sai, làm trừ trước khi cộng sai thứ tự trong biểu thức chỉ có + −",
+        "Bài mua sắm: quên phép tính 'tiền thừa' hoặc nhân sai số lượng (thay mới tất cả + lắp thêm)"
+      ],
+      "dang_bai": [
+        "Tính hợp lí: nhóm số tròn trăm, đặt thừa số chung (a.b + a.c)",
+        "Bài toán mua sắm, tính tiền, tiền thừa (trắc nghiệm hoặc tự luận ngắn)"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Đáp số gõ được. 'Tính hợp lí' là cách làm, đáp số không cho biết em có tính hợp lí hay không: đo bằng câu chọn bước biến đổi đúng đầu tiên (ví dụ chọn 68.(18 + 33 + 49) hay các cách nhóm sai), hoặc tìm bước sai trong một lời giải."
+    },
+    {
+      "ma": "N3",
+      "ten": "Lũy thừa với số mũ tự nhiên; nhân, chia hai lũy thừa cùng cơ số",
+      "chuong": "I",
+      "yccd": "Thực hiện được phép tính luỹ thừa với số mũ tự nhiên; thực hiện được các phép nhân và phép chia hai luỹ thừa cùng cơ số với số mũ tự nhiên.",
+      "nen_lop5": "Phép nhân nhiều thừa số bằng nhau; bảng nhân. (Lũy thừa chưa học ở tiểu học.)",
+      "tien_quyet": ["N2"],
+      "loi_hay_gap": [
+        "Lấy cơ số nhân số mũ: 2³ = 6, 5² = 10",
+        "Nhân số mũ khi nhân hai lũy thừa: 2³.2⁴ = 2¹²",
+        "Nhân cả cơ số: 5².5³ = 25⁵",
+        "Chia số mũ khi chia: 3⁸ : 3² = 3⁴",
+        "a⁰ = 0 (đúng là 1); 1ⁿ = n",
+        "Áp dụng quy tắc cho hai cơ số khác nhau: 2³.3² = 6⁵"
+      ],
+      "dang_bai": [
+        "Viết gọn tích thành lũy thừa; tính giá trị lũy thừa",
+        "Viết kết quả phép nhân/chia hai lũy thừa cùng cơ số dưới dạng một lũy thừa",
+        "So sánh hai lũy thừa (nâng cao nhẹ)",
+        "Bài thực tế: cắt giấy, vi khuẩn nhân đôi"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Ô gõ có nút lũy thừa (^). Hỏi 'viết dưới dạng một lũy thừa' thì chấm cả cơ số và số mũ; mã lỗi theo các quy tắc sai ở trên (nhân số mũ, nhân cơ số)."
+    },
+    {
+      "ma": "N4",
+      "ten": "Thứ tự thực hiện các phép tính",
+      "chuong": "I",
+      "yccd": "Nhận biết được thứ tự thực hiện các phép tính. Vận dụng được các tính chất của phép tính (kể cả phép tính luỹ thừa với số mũ tự nhiên) để tính nhẩm, tính nhanh một cách hợp lí.",
+      "nen_lop5": "Biểu thức có ngoặc đơn, nhân chia trước cộng trừ.",
+      "tien_quyet": ["N2", "N3"],
+      "loi_hay_gap": [
+        "Làm từ trái sang phải bỏ qua ưu tiên: 100 − 50 : 2 + 100 tính thành 125 thay vì 175",
+        "Nhân trước chia khi cùng cấp: 80 : 20 . 2 tính thành 2 thay vì 8",
+        "Quên tính lũy thừa trước: 3.2² = 6² = 36 (đúng là 12); 5.2³ tính 10³",
+        "Bình phương một tổng/hiệu thành tổng các bình phương: (a + b)² = a² + b²",
+        "Bỏ ngoặc sai thứ tự (), [], { } trong biểu thức nhiều tầng"
+      ],
+      "dang_bai": [
+        "Thực hiện phép tính có lũy thừa và ngoặc nhiều tầng (có trong mọi đề, thường Bài 1 ý c, d)",
+        "Trắc nghiệm: chọn thứ tự đúng / giá trị đúng của biểu thức"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ đáp số. Số liệu chọn sao cho mỗi quy tắc sai ra một đáp số khác nhau (bắt được bằng mã lỗi). Một câu chỉ có một chỗ dễ sai về thứ tự (A10)."
+    },
+    {
+      "ma": "N5",
+      "ten": "Tìm x trong N (thành phần chưa biết, có ngoặc, có lũy thừa)",
+      "chuong": "I",
+      "yccd": "Thực hiện được các phép tính: cộng, trừ, nhân, chia trong tập hợp số tự nhiên. Thực hiện được phép tính luỹ thừa với số mũ tự nhiên. (Dạng tìm x không có yêu cầu riêng trong chương trình; là dạng bài có trong mọi đề Hà Nội đã xem.)",
+      "nen_lop5": "Tìm thành phần chưa biết của phép tính (số hạng, số bị trừ, số trừ, thừa số, số bị chia, số chia).",
+      "tien_quyet": ["N2", "N3", "N4"],
+      "loi_hay_gap": [
+        "Dùng sai phép ngược: (x − 7) : 4 = 5 suy ra x − 7 = 5 : 4",
+        "Tìm số trừ như tìm số bị trừ: 95 − 8x = 80 suy ra 8x = 95 + 80",
+        "Khai lũy thừa sai: (x − 1)³ = 27 suy ra x − 1 = 9",
+        "Tìm số mũ: 2ˣ = 32 ra x = 16; 2ˣ⁺² − 2ˣ = 96 không biết đặt 2ˣ ra ngoài",
+        "Gỡ lớp ngoài trước khi gỡ lớp trong sai thứ tự (13 + (x − 7) : 4 = 18 mà chia 4 trước)"
+      ],
+      "dang_bai": [
+        "ax + b = c; a(x − b) = c; a + (x − b) : c = d",
+        "Tìm x là số mũ: 2ˣ = 32, 3ˣ⁺¹ = 81",
+        "Tìm x khi biết lũy thừa: (x − 1)³ = 27, (2x + 1)³ = 343",
+        "x thuộc ƯC/BC có điều kiện khoảng (xem C5, C6)"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ x. Khi sai hai lần thì dẫn từng bước (gỡ lớp ngoài cùng trước), mỗi bước gõ một giá trị trung gian, giống 'tìm x từng bước' của Toán 7."
+    },
+    {
+      "ma": "C1",
+      "ten": "Quan hệ chia hết, ước và bội, tính chất chia hết của tổng/hiệu; phép chia có dư",
+      "chuong": "II",
+      "yccd": "Nhận biết được quan hệ chia hết, khái niệm ước và bội. Nhận biết được phép chia có dư, định lí về phép chia có dư.",
+      "nen_lop5": "Phép chia hết và chia có dư; số dư nhỏ hơn số chia.",
+      "tien_quyet": ["N2"],
+      "loi_hay_gap": [
+        "Đảo chiều quan hệ: 'a chia hết cho b' hiểu thành 'a là ước của b'",
+        "Liệt kê ước thiếu 1 hoặc thiếu chính số đó; liệt kê bội quên số 0",
+        "Cho rằng hai số hạng đều không chia hết cho m thì tổng không chia hết cho m (13 + 2 chia hết cho 5)",
+        "Viết số dư lớn hơn hoặc bằng số chia; quên a = b.q + r khi tìm số bị chia",
+        "Đếm bội của m trong một khoảng sai (đếm cả số ngoài khoảng, quên đầu mút)"
+      ],
+      "dang_bai": [
+        "Viết tập Ư(a), B(a) (bội nhỏ hơn một số cho trước)",
+        "Tổng/hiệu có chia hết cho m không, không tính tổng",
+        "Đếm số bội của một số trong dãy cho trước (trắc nghiệm, Giảng Võ GK1)",
+        "Phép chia có dư: tìm số bị chia, số dư"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ tập ước/bội (không lộ số phần tử). Câu 'tổng có chia hết không' cho chọn Có/Không kèm câu hỏi riêng vì sao (chọn tính chất) để tránh đoán 50%."
+    },
+    {
+      "ma": "C2",
+      "ten": "Dấu hiệu chia hết cho 2, 5, 3, 9",
+      "chuong": "II",
+      "yccd": "Vận dụng được dấu hiệu chia hết cho 2, 5, 9, 3 để xác định một số đã cho có chia hết cho 2, 5, 9, 3 hay không.",
+      "nen_lop5": "Số chẵn, số lẻ; tính tổng các chữ số. Lưu ý: theo một nguồn thứ cấp (onthi.app), chương trình 2018 đã đưa dấu hiệu chia hết lên lớp 6, nên lứa này có thể chưa gặp ở tiểu học (chưa xác minh bằng văn bản Bộ).",
+      "tien_quyet": ["C1"],
+      "loi_hay_gap": [
+        "Dùng chữ số tận cùng để xét chia hết cho 3 hoặc 9 (số tận cùng 3 thì chia hết cho 3)",
+        "Cho rằng chia hết cho 3 thì chia hết cho 9",
+        "Chia hết cho cả 2 và 5: chọn cả số tận cùng 5",
+        "Tìm chữ số *: bỏ sót trường hợp (chia hết cho 5 chỉ lấy * = 0 mà quên * = 5; chia hết cho 3 thường có 3–4 giá trị của * mà chỉ tìm một)",
+        "Quên điều kiện chữ số đầu khác 0 khi * ở hàng cao nhất"
+      ],
+      "dang_bai": [
+        "Chọn số chia hết cho cả 2 và 5 / cho cả 2, 3, 5, 9",
+        "Tìm chữ số * để số chia hết cho … (có trong hầu hết đề)",
+        "Tổng/hiệu có chia hết cho 2, 3, 5, 9 không"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Câu tìm chữ số *: em gõ TẤT CẢ giá trị (có thể một hoặc nhiều), giao diện không gợi số đáp án. Đây là chỗ đo được lỗi bỏ sót trường hợp."
+    },
+    {
+      "ma": "C3",
+      "ten": "Số nguyên tố, hợp số",
+      "chuong": "II",
+      "yccd": "Nhận biết được khái niệm số nguyên tố, hợp số.",
+      "nen_lop5": "Bảng cửu chương; tìm các số chia hết một số cho trước.",
+      "tien_quyet": ["C1"],
+      "loi_hay_gap": [
+        "Cho 1 là số nguyên tố; cho 0 hoặc 1 là hợp số",
+        "Cho mọi số nguyên tố đều lẻ (quên 2)",
+        "Cho số lẻ là số nguyên tố: 9, 15, 21, 27, 51, 57, 91",
+        "Nhầm định nghĩa: 'số có 2 ước là hợp số'"
+      ],
+      "dang_bai": [
+        "Chọn số nguyên tố / hợp số trong danh sách",
+        "Chọn khẳng định sai về số nguyên tố, hợp số (gần như đề nào cũng có)",
+        "Nâng cao: tìm số nguyên tố p để p + 10, p + 14 cũng nguyên tố"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Chọn nhiều đáp án từ một danh sách số (không báo trước có bao nhiêu số đúng), danh sách luôn có 1, 2 và một số lẻ là hợp số."
+    },
+    {
+      "ma": "C4",
+      "ten": "Phân tích một số ra thừa số nguyên tố",
+      "chuong": "II",
+      "yccd": "Thực hiện được việc phân tích một số tự nhiên lớn hơn 1 thành tích của các thừa số nguyên tố trong những trường hợp đơn giản.",
+      "nen_lop5": "Phép chia số tự nhiên.",
+      "tien_quyet": ["C3", "N3"],
+      "loi_hay_gap": [
+        "Để lại thừa số hợp số: 12 = 2.6, 36 = 4.9",
+        "Dừng giữa chừng hoặc thiếu một thừa số: 72 = 2³.3",
+        "Viết dạng tổng (12 = 2 + 2 + 2 + 3 + 3)",
+        "Nhầm 1 là thừa số nguyên tố, viết 7 = 1.7"
+      ],
+      "dang_bai": [
+        "Phân tích ra thừa số nguyên tố, viết gọn bằng lũy thừa (trắc nghiệm hoặc bước đầu bài ƯCLN/BCNN)",
+        "Dùng phân tích để liệt kê ước"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ tích có lũy thừa (2^3.3^2), máy chấm không phân biệt thứ tự thừa số; nhận ra 'còn thừa số hợp số' thành mã lỗi riêng."
+    },
+    {
+      "ma": "C5",
+      "ten": "Ước chung, ƯCLN; số nguyên tố cùng nhau; rút gọn về phân số tối giản",
+      "chuong": "II",
+      "yccd": "Xác định được ước chung, ước chung lớn nhất (của hai hoặc ba số tự nhiên); nhận biết được phân số tối giản.",
+      "nen_lop5": "Rút gọn phân số (chia cả tử và mẫu cho cùng một số); phân số tối giản theo cách tiểu học.",
+      "tien_quyet": ["C4", "C1"],
+      "loi_hay_gap": [
+        "Lấy số mũ lớn nhất (thành BCNN): ƯCLN(12, 18) = 2².3² = 36",
+        "Lấy cả thừa số không chung",
+        "Liệt kê ƯC thiếu (chỉ đến ƯCLN mà quên các ước của ƯCLN)",
+        "Không nhận ra ƯCLN(a, b) = a khi b chia hết cho a",
+        "Rút gọn phân số chưa tối giản (chia cho một ước chung không phải ƯCLN rồi dừng)"
+      ],
+      "dang_bai": [
+        "Tìm ƯCLN(a, b) / ƯCLN(a, b, c)",
+        "Tìm x biết 90 ⋮ x, 150 ⋮ x và 5 < x < 30 (tìm ƯC trong khoảng)",
+        "Rút gọn phân số về tối giản; chọn phân số tối giản (Lý Sơn, Giảng Võ 2)",
+        "Nâng cao 0,5 điểm: chứng minh 2n + 3 và 3n + 5 nguyên tố cùng nhau / phân số (4n + 1)/(5n + 1) tối giản"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Tìm ƯCLN, tập ƯC trong khoảng, phân số tối giản: gõ được. Bài chứng minh nguyên tố cùng nhau là trình bày trên giấy, trên máy chỉ đo bằng sắp xếp bước chứng minh hoặc tìm bước sai (nên để nhóm nâng cao, không vào bài chẩn đoán chung)."
+    },
+    {
+      "ma": "C6",
+      "ten": "Bội chung, BCNN; quy đồng mẫu bằng BCNN",
+      "chuong": "II",
+      "yccd": "Xác định được bội chung, bội chung nhỏ nhất của hai hoặc ba số tự nhiên; thực hiện được phép cộng, phép trừ phân số bằng cách sử dụng ước chung lớn nhất, bội chung nhỏ nhất.",
+      "nen_lop5": "Quy đồng mẫu số, cộng trừ phân số khác mẫu (tiểu học dùng mẫu chung là tích hoặc mẫu lớn).",
+      "tien_quyet": ["C4", "C1"],
+      "loi_hay_gap": [
+        "Chỉ lấy thừa số chung (thành ƯCLN)",
+        "Lấy số mũ nhỏ nhất",
+        "Nhân các số với nhau: BCNN(4, 6) = 24",
+        "Liệt kê BC chỉ lấy BCNN, quên các bội khác của BCNN; liệt kê BC quên số 0",
+        "Quy đồng 3/10 và 7/15 lấy mẫu 150 thay vì 30"
+      ],
+      "dang_bai": [
+        "Tìm BCNN(a, b) / BCNN(a, b, c)",
+        "Viết tập BC(a, b) nhỏ hơn một số cho trước",
+        "Mẫu chung nhỏ nhất khi quy đồng hai phân số (trắc nghiệm)"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ số hoặc tập. Chọn số sao cho BCNN khác tích (để bắt lỗi nhân các số) và ƯCLN khác 1."
+    },
+    {
+      "ma": "C7",
+      "ten": "Bài toán thực tế dùng ƯC, ƯCLN, BC, BCNN",
+      "chuong": "II",
+      "yccd": "Vận dụng được kiến thức số học vào giải quyết những vấn đề thực tiễn (ví dụ: tính toán tiền hay lượng hàng hoá khi mua sắm, xác định số đồ vật cần thiết để sắp xếp chúng theo những quy tắc cho trước,...).",
+      "nen_lop5": "Giải toán có lời văn nhiều bước; đọc hiểu đề.",
+      "tien_quyet": ["C5", "C6"],
+      "loi_hay_gap": [
+        "Nhận dạng sai: bài 'chia nhiều nhất thành các phần đều nhau' lại tìm BCNN, bài 'xếp hàng 10, 12, 15 đều vừa đủ' lại tìm ƯCLN",
+        "Trả lời ngay BCNN khi đề cho khoảng (280 đến 350) thay vì chọn bội của BCNN trong khoảng",
+        "Xếp hàng đều thiếu 1 người: lấy BC + 1 thay vì BC − 1 (và ngược lại với thừa)",
+        "Tìm được số phần quà nhưng không trả lời câu hỏi phụ (mỗi phần có bao nhiêu vở, bao nhiêu bút)",
+        "Bài chia có dư (566 chia a dư 34…): quên trừ số dư trước khi tìm ƯC, quên điều kiện a lớn hơn số dư"
+      ],
+      "dang_bai": [
+        "Xếp hàng/bó/vỉ vừa đủ, số lượng trong khoảng → BC trong khoảng (5/6 đề cuối kì đã xem)",
+        "Chia quà/chia đội nhiều nhất → ƯCLN, rồi tính số mỗi loại trong một phần",
+        "Xếp hàng thừa/thiếu r → BC ± r",
+        "Lặp lại cùng lúc (xe buýt, đèn, thay bánh xe) → BCNN"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Tách hai câu: (a) chọn mô hình (ƯCLN / BCNN / BC trong khoảng / ƯC trong khoảng / BC ± r), (b) gõ đáp số. Đúng (a) sai (b) là lỗi tính, sai (a) là lỗi nhận dạng. Phần 'gọi ẩn, điều kiện, kết luận' đo ở T1."
+    },
+    {
+      "ma": "Z1",
+      "ten": "Số nguyên âm, tập Z, số đối, trục số, ý nghĩa thực tế",
+      "chuong": "III",
+      "yccd": "Nhận biết được số nguyên âm, tập hợp các số nguyên. Biểu diễn được số nguyên trên trục số. Nhận biết được số đối của một số nguyên. Nhận biết được ý nghĩa của số nguyên âm trong một số bài toán thực tiễn.",
+      "nen_lop5": "Tia số với số tự nhiên (và phân số, số thập phân). Số nguyên âm chưa học ở tiểu học.",
+      "tien_quyet": ["N1"],
+      "loi_hay_gap": [
+        "Số đối của −a viết là −a (số đối của −496 chọn −496); số đối của 5 chọn 1/5",
+        "Cho 0 không phải số nguyên, hoặc 0 là số nguyên dương",
+        "Cho N* gồm cả số 0 khi nói 'số nguyên dương'",
+        "Độ sâu 1200 m viết là 1200 m (quên dấu âm khi biểu diễn độ cao)",
+        "Đọc trục số sai: đếm vạch từ 0 sang trái mà vẫn ghi số dương"
+      ],
+      "dang_bai": [
+        "Tìm số đối (gần như đề nào cũng có câu trắc nghiệm này)",
+        "Biểu diễn tình huống bằng số nguyên: độ cao, độ sâu, nhiệt độ dưới 0, nợ",
+        "Điểm trên trục số biểu diễn số nào; vẽ trục số"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ số (có nút −). Trục số: hình vẽ sẵn, em bấm chọn điểm hoặc gõ số ứng với điểm."
+    },
+    {
+      "ma": "Z2",
+      "ten": "Thứ tự, so sánh số nguyên; liệt kê tập số nguyên trong khoảng",
+      "chuong": "III",
+      "yccd": "Nhận biết được thứ tự trong tập hợp các số nguyên. So sánh được hai số nguyên cho trước.",
+      "nen_lop5": "So sánh số tự nhiên.",
+      "tien_quyet": ["Z1"],
+      "loi_hay_gap": [
+        "So sánh hai số âm như số tự nhiên: −8 > −3",
+        "Sắp xếp giảm dần mà đặt số âm có phần số lớn lên trước (−21 trước −3)",
+        "Liệt kê {x ∈ Z | −3 ≤ x < 1} thiếu −3 hoặc thừa 1; liệt kê theo N thay vì Z",
+        "Số nguyên âm lớn nhất có hai chữ số chọn −99 (đúng là −10); cho rằng số nguyên âm nhỏ nhất là −1 (Đỗ Ngọc Du hỏi đúng ý này)",
+        "Tìm nhiệt độ thấp nhất trong bảng: chọn số âm có phần số nhỏ nhất"
+      ],
+      "dang_bai": [
+        "Sắp xếp tăng/giảm dần một dãy có số âm (có trong hầu hết đề)",
+        "Liệt kê tập {x ∈ Z | a ≤ x < b}",
+        "Chọn khẳng định đúng khi so sánh; thời điểm lạnh nhất trong bảng nhiệt độ"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Kéo thả để sắp xếp (máy chấm cả thứ tự, mã lỗi khi đảo khối số âm). Liệt kê tập: gõ như N1."
+    },
+    {
+      "ma": "Z3",
+      "ten": "Cộng hai số nguyên (cùng dấu, khác dấu)",
+      "chuong": "III",
+      "yccd": "Thực hiện được các phép tính: cộng, trừ, nhân, chia (chia hết) trong tập hợp các số nguyên.",
+      "nen_lop5": "Cộng, trừ số tự nhiên.",
+      "tien_quyet": ["Z1"],
+      "loi_hay_gap": [
+        "Cộng hai số khác dấu mà cộng phần số: (−12) + 7 = −19",
+        "Lấy dấu sai: (−12) + 7 = 5 (lấy dấu của số có phần số nhỏ hơn)",
+        "Cộng hai số âm ra số dương: (−39) + (−51) = 90",
+        "Bài nhiệt độ: −9 °C tăng 4 °C ra −13 °C"
+      ],
+      "dang_bai": [
+        "Tính tổng hai số nguyên (trắc nghiệm); tổng nhiều số, nhóm các số đối",
+        "Nhiệt độ tăng/giảm, độ cao thay đổi"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ số. Mỗi câu một cặp dấu (cùng dấu âm hoặc khác dấu), số liệu để ba lỗi trên ra ba đáp số khác nhau."
+    },
+    {
+      "ma": "Z4",
+      "ten": "Trừ số nguyên (a − b = a + (−b)), nhất là trừ số âm",
+      "chuong": "III",
+      "yccd": "Thực hiện được các phép tính: cộng, trừ, nhân, chia (chia hết) trong tập hợp các số nguyên.",
+      "nen_lop5": "Phép trừ số tự nhiên (số bị trừ lớn hơn số trừ).",
+      "tien_quyet": ["Z3"],
+      "loi_hay_gap": [
+        "Số âm trừ số âm: (−5) − (−3) = −8 (cộng phần số, giữ dấu âm)",
+        "Trừ số âm mà không đổi dấu: 7 − (−3) = 4",
+        "Số nhỏ trừ số lớn ra số dương: 3 − 7 = 4",
+        "Khoảng cách máy bay (5000 m) và tàu ngầm (−1200 m): lấy 5000 − 1200"
+      ],
+      "dang_bai": [
+        "Tính hiệu hai số nguyên; biểu thức + − hỗn hợp",
+        "Chênh lệch nhiệt độ, khoảng cách theo chiều thẳng đứng"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ số; tách riêng câu 'âm trừ âm' và 'dương trừ âm' để biết em hổng chỗ nào."
+    },
+    {
+      "ma": "Z5",
+      "ten": "Quy tắc dấu ngoặc",
+      "chuong": "III",
+      "yccd": "Vận dụng được các tính chất giao hoán, kết hợp, phân phối của phép nhân đối với phép cộng, quy tắc dấu ngoặc trong tập hợp các số nguyên trong tính toán (tính viết và tính nhẩm, tính nhanh một cách hợp lí).",
+      "nen_lop5": "Trừ một số cho một tổng/hiệu (a − (b + c) = a − b − c) ở mức tính nhẩm.",
+      "tien_quyet": ["Z4"],
+      "loi_hay_gap": [
+        "Bỏ ngoặc có dấu − đằng trước mà chỉ đổi dấu số hạng đầu: 123 − (123 − 15) = 123 − 123 − 15",
+        "Bỏ ngoặc có dấu − mà không đổi dấu số hạng nào",
+        "Đổi dấu cả số hạng nằm ngoài ngoặc",
+        "Bỏ ngoặc lồng nhau sai lớp: x − {[x − (x − 3)]}"
+      ],
+      "dang_bai": [
+        "Tính hợp lí có ngoặc: (−2021) − (27 − 2021), (237 − 158) − (137 − 58 + 40)",
+        "Tìm x có ngoặc: x − 215 = −15 − x − (150 − x)",
+        "Đúng/sai: bỏ ngoặc, rút gọn biểu thức chứa chữ (đề theo CV 7991)"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Đáp số cuối thường vẫn đúng nếu em tính trong ngoặc trước, nên đáp số không đo được quy tắc. Đo bằng câu 'bỏ ngoặc': cho biểu thức, em gõ hoặc chọn dạng sau khi bỏ ngoặc (chưa tính), hoặc chọn bước sai trong lời giải."
+    },
+    {
+      "ma": "Z6",
+      "ten": "Nhân, chia hết số nguyên; dấu của tích và lũy thừa số âm",
+      "chuong": "III",
+      "yccd": "Thực hiện được các phép tính: cộng, trừ, nhân, chia (chia hết) trong tập hợp các số nguyên.",
+      "nen_lop5": "Nhân, chia số tự nhiên.",
+      "tien_quyet": ["Z3", "N3"],
+      "loi_hay_gap": [
+        "Âm nhân âm ra âm: (−4).(−5) = −20",
+        "Tích nhiều thừa số âm: đếm sai số thừa số âm nên sai dấu",
+        "Nhầm (−2)² với −2²; (−1)²⁰²⁵ = 1",
+        "Đặt thừa số chung sai dấu: 35.(−17) + (−35).83 = 35.(−17 + 83)",
+        "Chia số âm cho số âm ra số âm"
+      ],
+      "dang_bai": [
+        "Tính tích/thương; tính hợp lí bằng tính chất phân phối với số âm (15.(−73) + 73.15)",
+        "Biểu thức hỗn hợp có lũy thừa của số âm",
+        "Tìm x: (x − 28) : (−12) = 5; −12 − 7x = 2"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ số. Câu riêng cho dấu của tích (chọn 'âm/dương/bằng 0' rồi gõ giá trị) để tách lỗi dấu khỏi lỗi tính."
+    },
+    {
+      "ma": "Z7",
+      "ten": "Tìm x trong Z (kể cả có ngoặc, tích bằng 0)",
+      "chuong": "III",
+      "yccd": "Thực hiện được các phép tính trong tập hợp các số nguyên; vận dụng quy tắc dấu ngoặc. (Dạng tìm x không có yêu cầu riêng trong chương trình; có trong mọi đề đã xem.)",
+      "nen_lop5": "Tìm thành phần chưa biết của phép tính.",
+      "tien_quyet": ["N5", "Z4", "Z5", "Z6"],
+      "loi_hay_gap": [
+        "Như N5 nhưng thêm lỗi dấu: x − 3 = −5 ra x = −8",
+        "17 − x = 6 tính x = 6 − 17 = −11 (đúng là 11)",
+        "3.(x − 9) = 45: chia 45 cho 3 rồi trừ 9 thay vì cộng 9",
+        "Tích bằng 0: (x + 2)(10 − 5x) = 0 chỉ lấy một nghiệm",
+        "Bài 'tìm số tự nhiên x' nhưng giữ nghiệm âm (không đối chiếu tập số)"
+      ],
+      "dang_bai": [
+        "x + a = b; a − x = b; a(x − b) = c; a + (x − b) : c = d với số âm",
+        "Tích bằng 0: (x − a)(bx + c) = 0",
+        "Tìm x có ngoặc nhiều lớp (nâng cao trong đề cương)"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ x; câu tích bằng 0 không hiện 2 ô (A10), em gõ tất cả giá trị cách nhau bằng dấu ;. Câu 'tìm số tự nhiên x' có nghiệm âm để bắt lỗi không đối chiếu."
+    },
+    {
+      "ma": "Z8",
+      "ten": "Ước và bội trong Z",
+      "chuong": "III",
+      "yccd": "Nhận biết được quan hệ chia hết, khái niệm ước và bội trong tập hợp các số nguyên.",
+      "nen_lop5": "Không có.",
+      "tien_quyet": ["Z6", "C1"],
+      "loi_hay_gap": [
+        "Liệt kê ước của −12 chỉ gồm ước dương",
+        "Cho rằng ước của số âm đều âm",
+        "Ước nguyên âm bé nhất của 36 nói là −1",
+        "Nâng cao: tìm x để 2x − 1 là ước của 4x + 3, quên các ước âm hoặc quên kiểm x nguyên"
+      ],
+      "dang_bai": [
+        "Viết tập ước nguyên của một số; bội nguyên trong khoảng",
+        "Khẳng định đúng/sai về ước nguyên",
+        "Nâng cao 0,5 điểm: tìm x nguyên để (ax + b) chia hết cho (cx + d)"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ tập ước (không lộ số phần tử). Bài nâng cao chỉ lấy đáp số tập x; nên để ngoài bài chẩn đoán chung."
+    },
+    {
+      "ma": "Z9",
+      "ten": "Bài toán thực tế với số nguyên",
+      "chuong": "III",
+      "yccd": "Giải quyết được những vấn đề thực tiễn gắn với thực hiện các phép tính về số nguyên (ví dụ: tính lỗ lãi khi buôn bán,...).",
+      "nen_lop5": "Giải toán có lời văn nhiều bước.",
+      "tien_quyet": ["Z3", "Z4", "Z6"],
+      "loi_hay_gap": [
+        "Đặt dấu sai cho đại lượng (lỗ ghi dương, giảm nhiệt độ ghi cộng)",
+        "Nhiều mốc thời gian: tính giảm so với mốc đầu thay vì mốc trước đó",
+        "Trả lời thiếu đơn vị hoặc không nói lãi hay lỗ"
+      ],
+      "dang_bai": [
+        "Nhiệt độ qua nhiều mốc (Sa Pa, Mát-xcơ-va)",
+        "Lãi lỗ của cửa hàng qua các tháng",
+        "Máy bay và tàu ngầm; thang máy lên xuống tầng hầm; điểm cộng/trừ trong trò chơi"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Gõ đáp số có dấu và chọn 'lãi/lỗ'. Có thể hỏi thêm một bước 'viết phép tính' (chọn trong các phép tính) để tách lỗi đặt dấu khỏi lỗi tính."
+    },
+    {
+      "ma": "H1",
+      "ten": "Tam giác đều, hình vuông, lục giác đều: nhận dạng và yếu tố cơ bản",
+      "chuong": "IV",
+      "yccd": "Nhận dạng được tam giác đều, hình vuông, lục giác đều. Mô tả được một số yếu tố cơ bản (cạnh, góc, đường chéo) của: tam giác đều (ba cạnh bằng nhau, ba góc bằng nhau); hình vuông (bốn cạnh bằng nhau, mỗi góc là góc vuông, hai đường chéo bằng nhau); lục giác đều (sáu cạnh bằng nhau, sáu góc bằng nhau, ba đường chéo chính bằng nhau). Tạo lập được lục giác đều thông qua việc lắp ghép các tam giác đều.",
+      "nen_lop5": "Nhận biết hình vuông, hình tam giác, góc vuông; dùng ê ke.",
+      "tien_quyet": [],
+      "loi_hay_gap": [
+        "Không nhận ra hình vuông khi bị xoay 45° (gọi là hình thoi), hoặc gọi hình thoi bất kì là hình vuông",
+        "Lục giác đều: cho đường chéo chính bằng cạnh (đúng là gấp đôi cạnh); đếm sai số tam giác đều ghép thành (6)",
+        "Nhận dạng hình qua ảnh thực tế sai (tổ ong, gạch lát, biển báo)"
+      ],
+      "dang_bai": [
+        "Chọn hình là tam giác đều / lục giác đều / hình vuông trong ảnh thực tế",
+        "Khẳng định đúng/sai về cạnh, góc, đường chéo",
+        "Lục giác đều ghép từ 6 tam giác đều: tính chu vi, độ dài đường chéo chính"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Chọn hình trên hình vẽ SVG (có hình xoay, hình gần giống làm bẫy); câu đúng/sai tách thành từng ý riêng."
+    },
+    {
+      "ma": "H2",
+      "ten": "Hình chữ nhật, hình thoi, hình bình hành, hình thang cân: yếu tố cơ bản",
+      "chuong": "IV",
+      "yccd": "Mô tả được một số yếu tố cơ bản (cạnh, góc, đường chéo) của hình chữ nhật, hình thoi, hình bình hành, hình thang cân.",
+      "nen_lop5": "Nhận biết hình chữ nhật, hình bình hành, hình thoi, hình thang; công thức diện tích hình thang (lớp 5).",
+      "tien_quyet": ["H1"],
+      "loi_hay_gap": [
+        "Hình chữ nhật có bốn cạnh bằng nhau (Lý Sơn hỏi đúng ý này)",
+        "Hình thoi có hai đường chéo bằng nhau; hình bình hành có hai đường chéo vuông góc",
+        "Hình thang cân có hai đáy bằng nhau hoặc hai đường chéo không bằng nhau",
+        "Nhầm cạnh bên với đường cao trong hình thang cân, hình bình hành"
+      ],
+      "dang_bai": [
+        "Đúng/sai về cạnh, góc, đường chéo (gần như đề nào cũng có)",
+        "Chọn hình thang cân / hình bình hành trong nhiều hình",
+        "Kể tên các hình thang cân, hình chữ nhật trong một hình ghép"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Mỗi tính chất là một câu Đúng/Sai riêng, có hình kèm; bẫy chính là tính chất của hình 'anh em' (thoi ↔ chữ nhật, bình hành ↔ thoi)."
+    },
+    {
+      "ma": "H3",
+      "ten": "Vẽ hình bằng dụng cụ học tập",
+      "chuong": "IV",
+      "yccd": "Vẽ được tam giác đều, hình vuông bằng dụng cụ học tập. Vẽ được hình chữ nhật, hình thoi, hình bình hành bằng các dụng cụ học tập. (Chương trình không yêu cầu vẽ hình thang cân, lục giác đều.)",
+      "nen_lop5": "Dùng thước kẻ, ê ke vẽ góc vuông, hình chữ nhật, hình vuông.",
+      "tien_quyet": ["H1", "H2"],
+      "loi_hay_gap": [
+        "Vẽ hình bình hành mà hai cạnh đối không song song/không bằng nhau",
+        "Vẽ hình thoi bằng compa sai khẩu độ (không giữ cạnh bằng nhau)",
+        "Đặt tên đỉnh không theo thứ tự (ABCD đi chéo)",
+        "Vẽ tam giác đều bằng ước lượng thay vì compa"
+      ],
+      "dang_bai": [
+        "Vẽ hình bình hành/hình chữ nhật biết hai cạnh rồi nêu các đường chéo (Lý Sơn)",
+        "Vẽ hình vuông, tam giác đều biết cạnh"
+      ],
+      "tren_may": "khong",
+      "cach_do_tren_may": "Không đo được việc vẽ tay. Thay bằng: (1) sắp xếp các bước vẽ (thứ tự dùng thước, compa, ê ke); (2) trên lưới ô vuông, bấm chọn đỉnh thứ tư để được hình bình hành/hình chữ nhật/hình thoi; (3) chọn bước sai trong một mô tả cách vẽ; (4) gọi tên đường chéo sau khi đặt tên đỉnh. Phần vẽ thật giao về vở, chị chấm."
+    },
+    {
+      "ma": "H4",
+      "ten": "Chu vi và diện tích các tứ giác đã học (công thức)",
+      "chuong": "IV",
+      "yccd": "Giải quyết được một số vấn đề thực tiễn gắn với việc tính chu vi và diện tích của các hình đặc biệt nói trên.",
+      "nen_lop5": "Chu vi, diện tích hình chữ nhật, hình vuông; diện tích hình tam giác, hình thang; đổi đơn vị đo độ dài và diện tích (m, cm, m², cm²).",
+      "tien_quyet": ["H2", "N2"],
+      "loi_hay_gap": [
+        "Nhầm chu vi với diện tích; ghi đơn vị m cho diện tích (hoặc m² cho chu vi)",
+        "Hình bình hành: lấy đáy nhân cạnh bên thay vì nhân chiều cao",
+        "Hình thoi: quên chia 2 (d1.d2) hoặc lấy cạnh nhân cạnh",
+        "Hình thang cân: quên chia 2; chu vi quên một cạnh bên",
+        "Từ diện tích hình vuông 64 m² suy ra cạnh 16 m (chia 4) hoặc 32 m (chia 2)",
+        "Biết chu vi hình chữ nhật, tìm chiều dài: quên chia 2 trước (nửa chu vi)"
+      ],
+      "dang_bai": [
+        "Tính chu vi, diện tích khi cho đủ số đo (trắc nghiệm, trả lời ngắn)",
+        "Bài ngược: biết diện tích/chu vi tìm cạnh",
+        "So sánh chu vi hình vuông và hình chữ nhật (Giảng Võ GK1)"
+      ],
+      "tren_may": "duoc",
+      "cach_do_tren_may": "Gõ số và chọn đơn vị riêng (m, m², cm, cm²) để đo lỗi đơn vị tách khỏi lỗi tính. Hình cho thêm số đo thừa (cạnh bên khi cần chiều cao) để bắt lỗi chọn sai số đo."
+    },
+    {
+      "ma": "H5",
+      "ten": "Bài toán thực tế chu vi, diện tích (lát gạch, rào, lối đi, chi phí)",
+      "chuong": "IV",
+      "yccd": "Giải quyết được một số vấn đề thực tiễn gắn với việc tính chu vi và diện tích của các hình đặc biệt nói trên (ví dụ: tính chu vi hoặc diện tích của một số đối tượng có dạng đặc biệt nói trên,...).",
+      "nen_lop5": "Đổi đơn vị diện tích (1 m² = 10 000 cm²); nhân, chia số thập phân; giải toán nhiều bước.",
+      "tien_quyet": ["H4"],
+      "loi_hay_gap": [
+        "Không đổi cùng đơn vị (viên gạch 50 cm, sân tính theo m)",
+        "Số thùng gạch/số cây làm tròn xuống, hoặc không làm tròn (phải làm tròn lên khi không bán lẻ)",
+        "Phần còn lại: quên trừ phần ao/lối đi/giàn hoa",
+        "Hàng rào để chừa cổng: quên trừ độ rộng cổng; số cọc trên đường khép kín lấy chu vi : khoảng cách + 1",
+        "Tiền = diện tích × đơn giá nhưng nhân nhầm chu vi"
+      ],
+      "dang_bai": [
+        "Mảnh vườn hình chữ nhật có lối đi hình bình hành / phần trồng hoa hình thang cân, hình thoi: tính diện tích phần còn lại và chi phí (6/6 đề cuối kì đã xem có bài kiểu này)",
+        "Lát nền: số viên gạch, số thùng",
+        "Rào xung quanh: số cọc, tiền vật liệu",
+        "Ao hình vuông giữa vườn hình bình hành"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Đáp số gõ được nhưng một bài gồm nhiều bước; tách thành chuỗi câu nhỏ (đổi đơn vị → diện tích một viên → số viên → số thùng), mỗi câu đo một lỗi. Hình vẽ sẵn bằng SVG, không để hình lộ số đo cần tính."
+    },
+    {
+      "ma": "D1",
+      "ten": "Hình có trục đối xứng",
+      "chuong": "V",
+      "yccd": "Nhận biết được trục đối xứng của một hình phẳng. Nhận biết được những hình phẳng trong tự nhiên có trục đối xứng (khi quan sát trên hình ảnh 2 chiều).",
+      "nen_lop5": "Không có kiến thức tiểu học trực tiếp; cần nhận dạng các hình ở H1, H2.",
+      "tien_quyet": ["H1", "H2"],
+      "loi_hay_gap": [
+        "Cho đường chéo của hình chữ nhật là trục đối xứng",
+        "Cho hình bình hành có trục đối xứng",
+        "Đếm sai số trục: hình vuông 2 trục (đúng 4), hình thoi 4 trục (đúng 2), tam giác đều 1 trục (đúng 3), lục giác đều 3 trục (đúng 6), hình thang cân 2 trục (đúng 1)",
+        "Đoạn thẳng có 1 trục (đúng là 2: đường trung trực và chính đường thẳng chứa nó) hoặc 'vô số'",
+        "Chữ cái, biển báo: bỏ sót trục ngang (chữ B, C, D, E, K)"
+      ],
+      "dang_bai": [
+        "Hình nào có / không có trục đối xứng (trắc nghiệm, có trong hầu hết đề)",
+        "Đếm số trục đối xứng của một hình",
+        "Chữ cái, biển báo, logo, hoa lá có trục đối xứng"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Trên hình vẽ sẵn có nhiều đường ứng viên (gồm đường chéo hình chữ nhật, đường chéo hình bình hành làm bẫy), em bấm chọn mọi đường là trục; số đường đúng không báo trước. Đếm trục: gõ số. Hình ảnh tự nhiên phải là tranh vẽ (luật: không ảnh thật)."
+    },
+    {
+      "ma": "D2",
+      "ten": "Hình có tâm đối xứng",
+      "chuong": "V",
+      "yccd": "Nhận biết được tâm đối xứng của một hình phẳng. Nhận biết được những hình phẳng trong thế giới tự nhiên có tâm đối xứng (khi quan sát trên hình ảnh 2 chiều).",
+      "nen_lop5": "Không có.",
+      "tien_quyet": ["H1", "H2"],
+      "loi_hay_gap": [
+        "Nhầm trục với tâm: cho chữ A, M, tam giác đều có tâm đối xứng",
+        "Cho hình thang cân có tâm đối xứng",
+        "Không nhận ra hình bình hành có tâm (giao hai đường chéo) dù không có trục",
+        "Chữ N, S, Z: cho là không có tâm vì không có trục"
+      ],
+      "dang_bai": [
+        "Hình nào có / không có tâm đối xứng; điểm O là tâm của hình nào",
+        "Chữ cái có tâm đối xứng (H, N, O, S, X, Z)",
+        "Hình vừa có trục vừa có tâm đối xứng"
+      ],
+      "tren_may": "mot-phan",
+      "cach_do_tren_may": "Chọn hình có tâm; trên hình vẽ có nhiều điểm đánh dấu, bấm chọn điểm là tâm (hoặc 'không có tâm'). Một câu chỉ hỏi tâm, không trộn với trục (A10)."
+    },
+    {
+      "ma": "D3",
+      "ten": "Hoàn thiện hình đối xứng, gấp cắt giấy",
+      "chuong": "V",
+      "yccd": "Nhận biết được trục đối xứng, tâm đối xứng của một hình phẳng (dạng vận dụng trong đề cương: vẽ thêm để được hình nhận d làm trục đối xứng; tô màu để hình nhận cả d1, d2 làm trục).",
+      "nen_lop5": "Vẽ trên giấy kẻ ô.",
+      "tien_quyet": ["D1", "D2"],
+      "loi_hay_gap": [
+        "Lấy đối xứng sai khoảng cách tới trục (lệch ô)",
+        "Lấy đối xứng qua trục nhưng vẽ thành phép tịnh tiến (không lật hình)",
+        "Gấp giấy cắt hình: đoán sai hình khi mở ra"
+      ],
+      "dang_bai": [
+        "Vẽ thêm vào hình trên lưới để được hình nhận d làm trục (Giảng Võ 2)",
+        "Tô thêm ô để hình nhận cả d1 và d2 làm trục",
+        "Hình nhận được sau khi gấp/cắt; tính diện tích hình nhận được"
+      ],
+      "tren_may": "khong",
+      "cach_do_tren_may": "Bản chất là vẽ trên giấy. Đo được trên máy bằng lưới ô vuông: em bấm tô ô để hoàn thiện hình (chấm theo tập ô, không cần vẽ tay), hoặc chọn hình đúng khi mở tờ giấy gấp. Cần làm thành phần giao diện lưới riêng."
+    },
+    {
+      "ma": "T1",
+      "ten": "Trình bày lời giải (bài thực tế ƯC/BC, tìm x, tính hợp lí)",
+      "chuong": "II",
+      "yccd": "Không có yêu cầu riêng trong chương trình; là phần được chấm điểm riêng trong hướng dẫn chấm (gọi ẩn, điều kiện, lập luận, kết luận).",
+      "nen_lop5": "Trình bày bài toán có lời văn (lời giải, phép tính, đáp số).",
+      "tien_quyet": ["C7", "N5", "Z7"],
+      "loi_hay_gap": [
+        "Gọi ẩn không nêu điều kiện (x ∈ N*, 280 ≤ x ≤ 350)",
+        "Không viết lập luận 'vì xếp hàng 10, 12, 15 đều vừa đủ nên x ∈ BC(10, 12, 15)'",
+        "Chọn giá trị trong BC nhưng không đối chiếu điều kiện khoảng",
+        "Thiếu câu kết luận, hoặc kết luận không trả lời đúng câu hỏi (hỏi mỗi túi có bao nhiêu vở mà chỉ trả lời số túi)",
+        "Tính hợp lí nhưng viết tắt bước, chấm mất điểm"
+      ],
+      "dang_bai": [
+        "Mọi bài tự luận C7 (1–2 điểm mỗi đề)",
+        "Tìm x, thực hiện phép tính (biểu điểm 0,25 cho từng dòng)"
+      ],
+      "tren_may": "khong",
+      "cach_do_tren_may": "Giống Phần 3 của Toán 9: cho một lời giải đúng đáp số nhưng có đúng một lỗi trình bày, em chọn loại lỗi (thiếu điều kiện / thiếu lập luận / không đối chiếu / thiếu kết luận / tính sai); hoặc sắp xếp các dòng lời giải đúng thứ tự. Cần chị viết hoặc duyệt từng lời giải, máy không sinh tự động."
+    }
+  ]
+}

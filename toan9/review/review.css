@@ -408,3 +408,7 @@ ol.sol {
   margin: 0;
   padding-left: 20px;
 }
+
+table.errs td.code {
+  word-break: break-all;
+}

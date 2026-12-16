@@ -1,0 +1,2091 @@
+{
+ "nhom": "kc_so",
+ "soan_ngay": "2026-12-16",
+ "pham_vi": "Phần 1 bài chẩn đoán Toán 6 HK1, cụm Số tự nhiên + Chia hết (N2, N3, N4, N5, C2, C5, C6, C7)",
+ "nguon_da_doc": [
+  {
+   "ten": "toan6/research/de.json (37 đề Hà Nội, trích nguyên văn từng câu)",
+   "url": "toan6/research/de.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Lọc mọi câu gắn N1–N5, C1–C7: N1 28, N2 50, N3 18, N4 42, N5 60, C1 20, C2 28, C3 24, C4 7, C5 28, C6 18, C7 32 câu."
+  },
+  {
+   "ten": "toan6/research/KIEN-THUC-HK1.md + manh.json",
+   "url": "toan6/research/manh.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Lỗi hay gặp, cách đo trên máy từng mảnh."
+  },
+  {
+   "ten": "toan6/research/DE-HK1-HANOI.md",
+   "url": "toan6/research/DE-HK1-HANOI.md",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Đếm dạng: Bài 3 ƯCLN/BCNN 24/24 đề; BCNN luôn kèm khoảng 13/13; thừa/thiếu 4 đề; chu kì gặp lại 0 đề cuối kì, có trong đề cương Giảng Võ 2, Archimedes."
+  },
+  {
+   "ten": "Đề cương ôn tập HK1 Toán 6 THCS Giảng Võ 2, 2026–2027 (PDF có chữ)",
+   "url": "https://thcs.toanmath.com/thcs-pdf/on-tap-hoc-ky-1-toan-6-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.pdf",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Câu 15 Đ/S đèn nháy Noel (C7-03); Bài 10 thừa 2 chai, Bài 11 thiếu 3 bánh (C7-04)."
+  },
+  {
+   "ten": "Đề cương HK1 Toán 6 Archimedes Đông Anh, 2026–2027 (PDF có chữ)",
+   "url": "https://thcs.toanmath.com/thcs-pdf/de-cuong-hoc-ki-1-toan-6-nam-2026-2027-truong-archimedes-dong-anh-ha-noi.pdf",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Bài 9–23: 9 bài thừa/thiếu/dư, Bài 15 ba đèn tín hiệu (chu kì). Dùng làm bằng chứng dạng, chưa lấy câu."
+  }
+ ],
+ "cau": [
+  {
+   "id": "N2-01",
+   "vi_tri": "KC:N2",
+   "dang": "nhom-so-hang-tron-tram",
+   "nguon": {
+    "de": "Đề giữa HK1, Trường TH và THCS Tây Hồ",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài 2b",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+    "nguyen_van": "Bài 2 (2,0 điểm): Thực hiện phép tính (tính hợp lý nếu có thể): … b) 135 + 274 + 65 + 126",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên biểu thức, đổi câu hỏi từ 'tính' sang 'chọn cách nhóm'. chỉ người biết tìm cặp tròn trăm mới chọn đúng.",
+   "de_bai": "Để tính hợp lí 135 + 274 + 65 + 126, nên nhóm các số hạng theo cách nào?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn cách nhóm.",
+     "kieu": "choice",
+     "dap_an": "(135 + 65) + (274 + 126)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "135 + 65 = 200; 274 + 126 = 400 (cùng tròn trăm).",
+      "600."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "(135 + 274) + (65 + 126)",
+       "ma": "CONG_LAN_LUOT",
+       "lo_hong": "Nhóm theo thứ tự xuất hiện, không tìm cặp có tổng tròn trăm."
+      },
+      {
+       "dap_an": "(135 + 126) + (274 + 65)",
+       "ma": "GHEP_SAI_CAP",
+       "lo_hong": "Ghép cặp nhưng không kiểm tra chữ số hàng đơn vị, chục để tổng tròn (261, 339)."
+      },
+      {
+       "dap_an": "(135 + 65) + 274 + 126",
+       "ma": "CHUA_GHEP_HET",
+       "lo_hong": "Chỉ thấy một cặp tròn trăm, phần còn lại vẫn cộng lần lượt."
+      }
+     ],
+     "manh": "N2",
+     "phuong_an": [
+      "(135 + 274) + (65 + 126)",
+      "(135 + 65) + (274 + 126)",
+      "(135 + 126) + (274 + 65)",
+      "(135 + 65) + 274 + 126"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H2 (đoán): 25%; phương án đúng không đứng ở vị trí cố định.",
+    "H1: phương án 4 cũng 'có nhóm' nhưng chưa hợp lí hết; nếu chị thấy chấm sai là khắt khe thì gộp mã CHUA_GHEP_HET thành 'đúng một phần'."
+   ],
+   "phut": 1,
+   "ban_giay": "Tính hợp lí 135 + 274 + 65 + 126, chấm cả cách nhóm (0,25–0,5đ).",
+   "tren_may": "Đổi thành chọn cách nhóm; mọi phương án cùng giá trị nên đo đúng cách làm.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): true · 4 phương án cùng 600. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N2-02",
+   "vi_tri": "KC:N2",
+   "dang": "dat-thua-so-chung-an-so-1",
+   "nguon": {
+    "de": "Đề giữa HK1, Trường TH và THCS Tây Hồ",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài 2c",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+    "nguyen_van": "c) 38 · 64 + 38 · 37 − 38",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên biểu thức; hỏi bước đặt thừa số chung thay vì đáp số. Bẫy của đề gốc: số hạng −38 phải viết thành −38·1.",
+   "de_bai": "Khi tính hợp lí 38 · 64 + 38 · 37 − 38, bước đặt thừa số chung đúng là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn bước đúng.",
+     "kieu": "choice",
+     "dap_an": "38 · (64 + 37 − 1)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "38 = 38 · 1 nên 38·64 + 38·37 − 38·1 = 38·(64 + 37 − 1).",
+      "= 38 · 100 = 3800."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "38 · (64 + 37)",
+       "ma": "QUEN_SO_HANG",
+       "lo_hong": "Bỏ mất số hạng −38 khi đặt thừa số chung."
+      },
+      {
+       "dap_an": "38 · (64 + 37 − 38)",
+       "ma": "GIU_THUA_SO_TRONG_NGOAC",
+       "lo_hong": "Đã đưa 38 ra ngoài nhưng vẫn để nguyên 38 trong ngoặc (không hiểu 38 = 38·1)."
+      },
+      {
+       "dap_an": "38 · (64 + 37 − 0)",
+       "ma": "CHIA_RA_0",
+       "lo_hong": "Cho 38 : 38 = 0 khi lấy 38 ra khỏi số hạng −38."
+      }
+     ],
+     "manh": "N2",
+     "phuong_an": [
+      "38 · (64 + 37 − 38)",
+      "38 · (64 + 37)",
+      "38 · (64 + 37 − 1)",
+      "38 · (64 + 37 − 0)"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "Phương án 2 và 4 cùng giá trị (3838) nhưng là hai lỗ hổng khác nhau, máy vẫn gắn được mã vì chấm theo phương án đã chọn."
+   ],
+   "phut": 1,
+   "ban_giay": "Thực hiện phép tính (tính hợp lí nếu có thể): 38·64 + 38·37 − 38.",
+   "tren_may": "Đổi đáp số thành chọn bước đặt thừa số chung, để đo đúng chỗ hay sai (số hạng ẩn ·1).",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, true, true] · đúng=3800; sai 3838, 2394. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N2-03",
+   "vi_tri": "KC:N2",
+   "dang": "thua-so-chung-an-hai-buoc",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS & THPT Lương Thế Vinh",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài 1b",
+    "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-luong-the-vinh-ha-noi.html",
+    "nguyen_van": "b) 25.32 − 48.15 + 16.25",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên biểu thức, hỏi chuỗi biến đổi. Khác N2-02 (số hạng ẩn ·1) và N2-04 (số hạng không có thừa số chung): ở đây không có thừa số chung nào chung cho cả ba số hạng; phải gộp 25·32 + 16·25 = 25·48 trước rồi mới thấy thừa số chung 48.",
+   "de_bai": "Để tính hợp lí 25 · 32 − 48 · 15 + 16 · 25, cách biến đổi nào đúng?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn cách biến đổi đúng.",
+     "kieu": "choice",
+     "dap_an": "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 − 15)",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Gộp hai số hạng có thừa số 25: 25·32 + 16·25 = 25·(32 + 16) = 25·48.",
+      "25·48 − 48·15 = 48·(25 − 15) = 480."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "25 · (32 − 48 + 16) · 15",
+       "ma": "GOP_KHONG_CHUNG",
+       "lo_hong": "Coi cả ba số hạng có chung thừa số, gộp tuỳ tiện cả 25 và 15 ra ngoài."
+      },
+      {
+       "dap_an": "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 + 15)",
+       "ma": "MAT_DAU_TRU",
+       "lo_hong": "Đặt thừa số chung 48 nhưng đổi dấu trừ thành cộng."
+      },
+      {
+       "dap_an": "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · 25 − 15",
+       "ma": "QUEN_NGOAC",
+       "lo_hong": "Đặt thừa số chung nhưng quên ngoặc, chỉ nhân 48 với 25."
+      }
+     ],
+     "manh": "N2",
+     "phuong_an": [
+      "25 · (32 − 48 + 16) · 15",
+      "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 + 15)",
+      "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 − 15)",
+      "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · 25 − 15"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H2 (hình thức): ba phương án dài cùng mở đầu giống nhau, chỉ khác bước cuối, nên không đoán được theo độ dài."
+   ],
+   "phut": 2,
+   "ban_giay": "Thực hiện phép tính 25.32 − 48.15 + 16.25, chấm từng dòng.",
+   "tren_may": "Đổi đáp số thành chọn chuỗi biến đổi.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, 0, 1920, 1185] · đúng 480; sai 0, 1920, 1185. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N2-04",
+   "vi_tri": "KC:N2",
+   "dang": "dat-thua-so-khong-chung",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì I, Phòng GD&ĐT huyện Chương Mỹ",
+    "nam_hoc": "2024–2025",
+    "cau": "Bài 1a",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Bài 1. (1,5 điểm): Thực hiện phép tính (tính nhanh nếu có thể): a) 37·52 + 37·48 − 115",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên biểu thức; hỏi bước đầu tiên. Đo đúng lỗi 'đặt thừa số chung cho cả số hạng không có thừa số đó' (manh.json N2).",
+   "de_bai": "Khi tính nhanh 37 · 52 + 37 · 48 − 115, bước biến đổi đúng là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn bước đúng.",
+     "kieu": "choice",
+     "dap_an": "37 · (52 + 48) − 115",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Chỉ hai số hạng đầu có thừa số 37: 37·(52 + 48) − 115.",
+      "= 3700 − 115 = 3585."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "37 · (52 + 48 − 115)",
+       "ma": "THUA_SO_KHONG_CHUNG",
+       "lo_hong": "Đặt 37 ra ngoài cả số hạng 115 vốn không có thừa số 37."
+      },
+      {
+       "dap_an": "(37 + 37) · (52 + 48) − 115",
+       "ma": "CONG_THUA_SO_CHUNG",
+       "lo_hong": "Cộng cả hai thừa số chung thay vì viết một lần."
+      },
+      {
+       "dap_an": "37 · 52 + 48 − 115",
+       "ma": "MAT_THUA_SO",
+       "lo_hong": "Bỏ mất thừa số 37 ở số hạng thứ hai."
+      }
+     ],
+     "manh": "N2",
+     "phuong_an": [
+      "37 · (52 + 48 − 115)",
+      "37 · (52 + 48) − 115",
+      "(37 + 37) · (52 + 48) − 115",
+      "37 · 52 + 48 − 115"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "Phương án 4 là lỗi chép/biến đổi; nếu chị thấy không phải lỗi hay gặp thì thay bằng 37 · (52 + 48) − 37 · 115."
+   ],
+   "phut": 1,
+   "ban_giay": "Tính nhanh 37·52 + 37·48 − 115.",
+   "tren_may": "Đổi đáp số thành chọn bước biến đổi đầu tiên.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, -555, 7285, 1857] · đúng 3585. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N3-01",
+   "vi_tri": "KC:N3",
+   "dang": "nhan-luy-thua-an-co-so",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS Văn Yên",
+    "nam_hoc": "2026–2027",
+    "cau": "TN Câu 6",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-van-yen-ha-noi.html",
+    "nguyen_van": "Câu 6. Viết kết quả của phép tính 5¹⁰.25 dưới dạng một luỹ thừa A. 5¹² B. 5²⁰ C. 5⁸ D. 5³⁵",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ phép tính, bỏ 4 lựa chọn (đoán 25%) sang gõ lũy thừa, ghi rõ cơ số 5 (vì 5¹² = 25⁶ cũng là một lũy thừa). Bẫy chính: 25 = 5² bị ẩn.",
+   "de_bai": "Viết kết quả phép tính 5<sup>10</sup> · 25 dưới dạng một lũy thừa của 5.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả (gõ cơ số, nút ^, rồi số mũ).",
+     "kieu": "ans",
+     "dap_an": "5<sup>12</sup>",
+     "chap_nhan": [
+      "5^12",
+      "5¹²",
+      "5^(12)",
+      "5 ^ 12"
+     ],
+     "loi_giai": [
+      "25 = 5².",
+      "5¹⁰·5² = 5¹⁰⁺² = 5¹²."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "5<sup>20</sup>",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Nhân hai số mũ (10·2) thay vì cộng."
+      },
+      {
+       "dap_an": "125<sup>10</sup>",
+       "ma": "NHAN_CO_SO",
+       "lo_hong": "Nhân hai cơ số 5·25 và giữ số mũ."
+      },
+      {
+       "dap_an": "5<sup>35</sup>",
+       "ma": "DUNG_25_LAM_SO_MU",
+       "lo_hong": "Không đổi 25 thành 5², lấy 10 + 25."
+      },
+      {
+       "dap_an": "244140625",
+       "ma": "KHONG_VIET_LUY_THUA",
+       "lo_hong": "Tính ra giá trị số thay vì viết một lũy thừa (chưa chắc biết quy tắc). Web chỉ báo 'xem lại', không kết luận hổng ngay."
+      }
+     ],
+     "manh": "N3"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H1: nhận 5¹² và 5^12; giao diện cần nút ^."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Đổi sang gõ lũy thừa (bỏ đoán 25%); giá trị số không được nhận.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, 244140625]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N3-02",
+   "vi_tri": "KC:N3",
+   "dang": "chia-luy-thua",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Tân Triều",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 2",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+    "nguyen_van": "Câu 2. Thực hiện phép tính 6¹⁵ : 6⁵ ta được kết quả là: A. 6³ B. 6¹⁰ C. 6²⁰ D. 10²⁰",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ phép tính, đổi sang gõ lũy thừa, ghi rõ cơ số 6 (6¹⁰ = 36⁵ cũng đúng). Thêm bẫy số mũ 1 ẩn không có ở đây; bẫy của câu này là trừ/chia/cộng số mũ.",
+   "de_bai": "Viết kết quả phép tính 6<sup>15</sup> : 6<sup>5</sup> dưới dạng một lũy thừa của 6.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả (gõ cơ số, nút ^, rồi số mũ).",
+     "kieu": "ans",
+     "dap_an": "6<sup>10</sup>",
+     "chap_nhan": [
+      "6^10",
+      "6¹⁰"
+     ],
+     "loi_giai": [
+      "6¹⁵ : 6⁵ = 6¹⁵⁻⁵ = 6¹⁰."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "6<sup>3</sup>",
+       "ma": "CHIA_SO_MU",
+       "lo_hong": "Chia hai số mũ (15 : 5)."
+      },
+      {
+       "dap_an": "6<sup>20</sup>",
+       "ma": "CONG_SO_MU",
+       "lo_hong": "Cộng số mũ như phép nhân."
+      },
+      {
+       "dap_an": "1<sup>10</sup>",
+       "ma": "CHIA_CO_SO",
+       "lo_hong": "Chia cả hai cơ số 6 : 6."
+      }
+     ],
+     "manh": "N3"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12)."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ lũy thừa thay vì chọn.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N3-03",
+   "vi_tri": "KC:N3",
+   "dang": "gia-tri-luy-thua",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 1",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.html",
+    "nguyen_van": "Câu 1. Kết quả của 3⁴ là: A. 12 B. 81 C. 64 D. 7",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Thay câu cũ (9⁴ : 9, trùng kiểu với N3-02). Câu này đo lỗi gốc của lũy thừa: lấy cơ số nhân số mũ (3⁴ = 12), cộng (7), đảo cơ số và số mũ (4³ = 64). Bỏ 4 lựa chọn, gõ số.",
+   "de_bai": "Tính giá trị của 3<sup>4</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "3⁴ = ?",
+     "kieu": "ans",
+     "dap_an": "81",
+     "chap_nhan": [],
+     "loi_giai": [
+      "3⁴ = 3·3·3·3 = 81."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "12",
+       "ma": "NHAN_CO_SO_SO_MU",
+       "lo_hong": "Lấy cơ số nhân số mũ (3·4)."
+      },
+      {
+       "dap_an": "7",
+       "ma": "CONG_CO_SO_SO_MU",
+       "lo_hong": "Cộng cơ số với số mũ."
+      },
+      {
+       "dap_an": "64",
+       "ma": "DAO_CO_SO_SO_MU",
+       "lo_hong": "Đảo cơ số và số mũ (4³)."
+      }
+     ],
+     "manh": "N3"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12)."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ số thay vì chọn.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [81, 12, 7, 64] · 81; sai 12, 7, 64. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N3-04",
+   "vi_tri": "KC:N3",
+   "dang": "quy-tac-luy-thua",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS & THPT Lương Thế Vinh",
+    "nam_hoc": "2026–2027",
+    "cau": "TN Câu 5",
+    "url": "https://thcs.toanmath.com/2026/10/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-luong-the-vinh-ha-noi.html",
+    "nguyen_van": "Câu 5: Trong các khẳng định sau, khẳng định SAI là: A. 2³.2⁴ = 2⁷. B. 10⁰ = 1. C. 2⁶ : 2² = 4². D. 0³ = 1.",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ ý 'chọn khẳng định về quy tắc lũy thừa' bằng số cụ thể như đề gốc. Đổi 'chọn một khẳng định SAI' (đoán 25%) thành 'chọn tất cả đẳng thức đúng', không báo số đáp án đúng; mỗi đẳng thức sai là một quy tắc sai hay gặp. Bỏ 2⁶ : 2² = 4² (đúng nhưng đòi đổi cơ số, đo việc khác) và 0³ = 1.",
+   "de_bai": "Chọn tất cả các đẳng thức đúng.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn tất cả đẳng thức đúng.",
+     "kieu": "multi",
+     "dap_an": [
+      "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup>",
+      "1<sup>5</sup> = 1"
+     ],
+     "chap_nhan": [],
+     "loi_giai": [
+      "Nhân cùng cơ số: cộng số mũ (3 + 4 = 7).",
+      "1 lũy thừa bao nhiêu cũng bằng 1.",
+      "Chia cùng cơ số: trừ số mũ (2⁶ : 2² = 2⁴); 10⁰ = 1; 2³·3² = 8·9 = 72, không gộp hai cơ số khác nhau."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2<sup>6</sup> : 2<sup>2</sup> = 2<sup>3</sup>",
+       "ma": "CHIA_SO_MU",
+       "lo_hong": "Chia hai số mũ khi chia lũy thừa."
+      },
+      {
+       "dap_an": "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>12</sup>",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Nhân hai số mũ khi nhân lũy thừa."
+      },
+      {
+       "dap_an": "10<sup>0</sup> = 0",
+       "ma": "A_MU_0",
+       "lo_hong": "Cho a⁰ = 0."
+      },
+      {
+       "dap_an": "2<sup>3</sup> · 3<sup>2</sup> = 6<sup>5</sup>",
+       "ma": "KHAC_CO_SO",
+       "lo_hong": "Áp quy tắc cùng cơ số cho hai cơ số khác nhau."
+      }
+     ],
+     "manh": "N3",
+     "phuong_an": [
+      "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup>",
+      "2<sup>6</sup> : 2<sup>2</sup> = 2<sup>3</sup>",
+      "10<sup>0</sup> = 0",
+      "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>12</sup>",
+      "1<sup>5</sup> = 1",
+      "2<sup>3</sup> · 3<sup>2</sup> = 6<sup>5</sup>"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "A10: không báo có bao nhiêu đẳng thức đúng; bỏ sót đẳng thức đúng thì chỉ chấm 'chưa đủ', không gắn mã.",
+    "H2: chọn nhiều 6 phương án, đoán trúng đúng tập rất thấp."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm chọn khẳng định sai.",
+   "tren_may": "Chọn nhiều thay vì chọn một.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[true, true], [16, 8], [128, 4096], 1, [72, 7776]] · 2 đẳng thức đúng; 4 đẳng thức sai đều sai thật. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N4-01",
+   "vi_tri": "KC:N4",
+   "dang": "thu-tu-ngoac",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì I, Phòng GD&ĐT huyện Chương Mỹ",
+    "nam_hoc": "2024–2025",
+    "cau": "TN Câu 4",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Câu 4: Đối với các biểu thức có dấu ngoặc, thứ tự thực hiện phép tính là: A. { } → [ ] → ( ) B. ( ) → [ ] → { } C. { } → ( ) → [ ]. D. ( ) → { } → [ ]",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (Vân Canh GK1 2026–2027 TN3 cũng hỏi đúng câu này).",
+   "de_bai": "Đối với các biểu thức có dấu ngoặc, thứ tự thực hiện phép tính là:",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn thứ tự đúng.",
+     "kieu": "choice",
+     "dap_an": "( ) → [ ] → { }",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Làm ngoặc tròn trước, rồi ngoặc vuông, cuối cùng ngoặc nhọn."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "{ } → [ ] → ( )",
+       "ma": "NGOAC_NGOAI_TRUOC",
+       "lo_hong": "Làm từ ngoặc ngoài vào trong."
+      },
+      {
+       "dap_an": "{ } → ( ) → [ ]",
+       "ma": "NGOAC_LON_XON",
+       "lo_hong": "Không nắm thứ tự ba loại ngoặc."
+      },
+      {
+       "dap_an": "( ) → { } → [ ]",
+       "ma": "NGOAC_LON_XON",
+       "lo_hong": "Không nắm thứ tự ba loại ngoặc."
+      }
+     ],
+     "manh": "N4",
+     "phuong_an": [
+      "{ } → [ ] → ( )",
+      "( ) → [ ] → { }",
+      "{ } → ( ) → [ ]",
+      "( ) → { } → [ ]"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H2 (đoán): 25%; câu dễ, dùng làm câu đầu. Sai câu này thì hỏi lại N4-02/N4-03."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Giữ nguyên:",
+   "kiem_tra": "Câu hỏi quy tắc (không có phép tính): đối chiếu SGK KNTT Toán 6 Bài 7 (thứ tự thực hiện phép tính). Đã kiểm đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N4-02",
+   "vi_tri": "KC:N4",
+   "dang": "uu-tien-nhan-chia-va-trai-sang-phai",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Phúc Đồng (phường Phúc Lợi)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "Câu 3. Kết quả phép tính 100 − 50 : 2 + 10⁰ là A. 26 B. 74 C. 76 D. 85",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Đổi 10⁰ thành 10 để câu chỉ đo thứ tự thực hiện (10⁰ là mảnh N3, nếu giữ thì sai 10⁰ = 0 bị quy nhầm cho N4). Bỏ 4 lựa chọn, gõ số. Mỗi cách làm sai ra một số khác nhau.",
+   "de_bai": "Tính giá trị của biểu thức 100 − 50 : 2 + 10.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Giá trị của biểu thức là bao nhiêu?",
+     "kieu": "ans",
+     "dap_an": "85",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Chia trước: 50 : 2 = 25.",
+      "Cộng, trừ từ trái sang phải: 100 − 25 + 10 = 85."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "35",
+       "ma": "TRAI_SANG_PHAI",
+       "lo_hong": "Làm từ trái sang phải, bỏ qua ưu tiên chia: (100 − 50) : 2 + 10."
+      },
+      {
+       "dap_an": "65",
+       "ma": "CONG_TRUOC_TRU",
+       "lo_hong": "Chia đúng nhưng cộng trước trừ: 100 − (25 + 10)."
+      }
+     ],
+     "manh": "N4"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: bỏ 10⁰ để không lẫn mảnh N3."
+   ],
+   "phut": 1,
+   "ban_giay": "Tính giá trị (trắc nghiệm).",
+   "tren_may": "Gõ số thay 4 lựa chọn.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [85, 35, 65] · 85; sai 35, 65. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N4-03",
+   "vi_tri": "KC:N4",
+   "dang": "luy-thua-truoc-nhan",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS Giảng Võ",
+    "nam_hoc": "2026–2027",
+    "cau": "TN Câu 1",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ky-1-toan-6-nam-2026-2027-truong-thcs-giang-vo-ha-noi.html",
+    "nguyen_van": "Câu 1. Kết quả của phép tính 100 − (7 + 3.2²) là: A. 91 B. 81 C. 60 D. 57",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên biểu thức, bỏ 4 lựa chọn, gõ số. Hai đáp án nhiễu của đề gốc chính là hai lỗi thứ tự: 57 (3.2² = 6²) và 60 ((7 + 3).2²).",
+   "de_bai": "Tính giá trị của biểu thức 100 − (7 + 3 · 2<sup>2</sup>).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Giá trị của biểu thức là bao nhiêu?",
+     "kieu": "ans",
+     "dap_an": "81",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Lũy thừa: 2² = 4.",
+      "Nhân: 3·4 = 12.",
+      "Trong ngoặc: 7 + 12 = 19.",
+      "100 − 19 = 81."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "57",
+       "ma": "NHAN_TRUOC_LUY_THUA",
+       "lo_hong": "Nhân trước rồi mới lũy thừa: 3.2² = 6² = 36."
+      },
+      {
+       "dap_an": "60",
+       "ma": "CONG_TRUOC_NHAN",
+       "lo_hong": "Cộng trước nhân: (7 + 3).2² = 40."
+      }
+     ],
+     "manh": "N4"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "Một chỗ dễ sai về thứ tự (lũy thừa trước nhân, nhân trước cộng)."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ số.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [81, 57, 60] · 81; sai 57, 60 (khớp đáp án nhiễu đề gốc). Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N5-01",
+   "vi_tri": "KC:N5",
+   "dang": "tim-x-so-tru-co-ngoac",
+   "nguon": {
+    "de": "Đề giữa HK1, Trường TH và THCS Vân Canh",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài 2b",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-th-thcs-van-canh-ha-noi.html",
+    "nguyen_van": "Bài 2 (2 điểm): Tìm số tự nhiên x, biết: … b) 124 − 4.(x − 5) = 76",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên phương trình, tách thành 3 bước theo 3 lớp phép tính bọc x (tìm số trừ → tìm thừa số → tìm số bị trừ). Câu làm từng bước như 'tìm x từng bước' của lớp 7: mỗi ý hiện sau khi em trả lời ý trước, kèm dòng biến đổi đúng của ý trước (em sai vẫn đi tiếp được, và mỗi bước sai được ghi riêng). Mỗi ý gõ một số.",
+   "de_bai": "Tìm số tự nhiên x, biết: 124 − 4 · (x − 5) = 76.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Bước 1. Từ 124 − 4 · (x − 5) = 76, tính 4 · (x − 5) = ?",
+     "kieu": "ans",
+     "dap_an": "48",
+     "chap_nhan": [],
+     "loi_giai": [
+      "4·(x − 5) là số trừ: số trừ = số bị trừ − hiệu = 124 − 76 = 48."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "200",
+       "ma": "SO_TRU_BANG_CONG",
+       "lo_hong": "Tìm số trừ bằng cách cộng 124 + 76."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bước 2. Từ 4 · (x − 5) = 48, tính x − 5 = ?",
+     "kieu": "ans",
+     "dap_an": "12",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x − 5 là thừa số: 48 : 4 = 12."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "192",
+       "ma": "NHAN_THAY_CHIA",
+       "lo_hong": "Tìm thừa số bằng cách nhân 48 · 4."
+      },
+      {
+       "dap_an": "44",
+       "ma": "TRU_THAY_CHIA",
+       "lo_hong": "Lấy 48 − 4."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Bước 3. Từ x − 5 = 12, tính x = ?",
+     "kieu": "ans",
+     "dap_an": "17",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x là số bị trừ: 12 + 5 = 17."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "7",
+       "ma": "TRU_THAY_CONG",
+       "lo_hong": "Tìm số bị trừ bằng cách trừ 12 − 5."
+      }
+     ],
+     "manh": "N5"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: tách 3 bước nên biết em sai ở quy tắc nào."
+   ],
+   "phut": 3,
+   "ban_giay": "Tìm x, trình bày từng dòng (0,25đ/dòng).",
+   "tren_may": "Tách thành chuỗi 3 ý gõ số.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[48, 12, 17], [17]] · bước 48 → 12 → 17; vét cạn x = [17]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N5-02",
+   "vi_tri": "KC:N5",
+   "dang": "tim-x-so-chia-long-ngoac",
+   "nguon": {
+    "de": "Đề kiểm tra học kì I, THCS Phúc Diễn",
+    "nam_hoc": "2024–2025",
+    "cau": "Bài II b",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dien-ha-noi.html",
+    "nguyen_van": "Bài II (2 điểm) Tìm x biết: … b) 214 − (423 − 2x) : 5 = 139",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Bốn lớp phép tính bọc x nên 4 bước (số trừ → số bị chia → số trừ → thừa số); khác N5-01 ở bước số bị chia (đảo nhân/chia). Câu làm từng bước như 'tìm x từng bước' của lớp 7: mỗi ý hiện sau khi em trả lời ý trước, kèm dòng biến đổi đúng của ý trước (em sai vẫn đi tiếp được, và mỗi bước sai được ghi riêng). Mỗi ý gõ một số.",
+   "de_bai": "Tìm số tự nhiên x, biết: 214 − (423 − 2x) : 5 = 139.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Bước 1. Từ 214 − (423 − 2x) : 5 = 139, tính (423 − 2x) : 5 = ?",
+     "kieu": "ans",
+     "dap_an": "75",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Số trừ = 214 − 139 = 75."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "353",
+       "ma": "SO_TRU_BANG_CONG",
+       "lo_hong": "Tìm số trừ bằng cách cộng."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bước 2. Từ (423 − 2x) : 5 = 75, tính 423 − 2x = ?",
+     "kieu": "ans",
+     "dap_an": "375",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Số bị chia = thương · số chia = 75 · 5 = 375."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "15",
+       "ma": "CHIA_THAY_NHAN",
+       "lo_hong": "Tìm số bị chia bằng cách chia 75 : 5."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Bước 3. Từ 423 − 2x = 375, tính 2x = ?",
+     "kieu": "ans",
+     "dap_an": "48",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Số trừ = 423 − 375 = 48."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "798",
+       "ma": "SO_TRU_BANG_CONG",
+       "lo_hong": "Tìm số trừ bằng cách cộng."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "d",
+     "hoi": "Bước 4. Từ 2x = 48, tính x = ?",
+     "kieu": "ans",
+     "dap_an": "24",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x = 48 : 2 = 24."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "96",
+       "ma": "NHAN_THAY_CHIA",
+       "lo_hong": "Nhân thay vì chia."
+      },
+      {
+       "dap_an": "46",
+       "ma": "TRU_THAY_CHIA",
+       "lo_hong": "Lấy 48 − 2 (coi 2x là 2 + x)."
+      }
+     ],
+     "manh": "N5"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: tách 4 bước."
+   ],
+   "phut": 4,
+   "ban_giay": "Tìm x, trình bày.",
+   "tren_may": "Tách thành chuỗi 4 ý gõ số.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[75, 375, 48, 24], [24]] · bước 75 → 375 → 48 → 24; vét cạn [24]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N5-03",
+   "vi_tri": "KC:N5",
+   "dang": "tim-x-co-so-luy-thua",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1, THCS và THPT M.V. Lô-mô-nô-xốp",
+    "nam_hoc": "2024–2025",
+    "cau": "Bài II.2",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-m-v-lomonoxop-ha-noi.html",
+    "nguyen_van": "2) (0,75 điểm) (x + 2)³ − 15 = 12;",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Ba bước: tìm số bị trừ (N5) → tìm cơ số từ lập phương (N3) → tìm số hạng (N5). Bước 2 tách riêng để biết em sai do lũy thừa hay do quy tắc tìm x. Câu làm từng bước như 'tìm x từng bước' của lớp 7: mỗi ý hiện sau khi em trả lời ý trước, kèm dòng biến đổi đúng của ý trước (em sai vẫn đi tiếp được, và mỗi bước sai được ghi riêng). Mỗi ý gõ một số.",
+   "de_bai": "Tìm số tự nhiên x, biết: (x + 2)<sup>3</sup> − 15 = 12.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Bước 1. Từ (x + 2)<sup>3</sup> − 15 = 12, tính (x + 2)<sup>3</sup> = ?",
+     "kieu": "ans",
+     "dap_an": "27",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Số bị trừ = 12 + 15 = 27."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3",
+       "ma": "TRU_NGUOC",
+       "lo_hong": "Lấy 15 − 12 (tìm số bị trừ bằng cách trừ)."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bước 2. Từ (x + 2)<sup>3</sup> = 27, tính x + 2 = ?",
+     "kieu": "ans",
+     "dap_an": "3",
+     "chap_nhan": [],
+     "loi_giai": [
+      "27 = 3³ nên x + 2 = 3."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "9",
+       "ma": "CHIA_SO_MU",
+       "lo_hong": "Lấy 27 : 3 thay vì tìm số có lập phương bằng 27."
+      },
+      {
+       "dap_an": "27",
+       "ma": "BO_LUY_THUA",
+       "lo_hong": "Bỏ qua số mũ."
+      }
+     ],
+     "manh": "N3"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Bước 3. Từ x + 2 = 3, tính x = ?",
+     "kieu": "ans",
+     "dap_an": "1",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x = 3 − 2 = 1."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "5",
+       "ma": "CONG_THAY_TRU",
+       "lo_hong": "Tìm số hạng bằng cách cộng."
+      }
+     ],
+     "manh": "N5"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: bước 2 đo N3 (khai lập phương), bước 1 và 3 đo N5."
+   ],
+   "phut": 3,
+   "ban_giay": "Tìm x, trình bày.",
+   "tren_may": "Tách thành chuỗi 3 ý gõ số.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[27, 3, 1], [1]] · bước 27 → 3 → 1; vét cạn [1]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "N5-04",
+   "vi_tri": "KC:N5",
+   "dang": "tim-x-o-so-mu",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS Giảng Võ",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài II.1b",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ky-1-toan-6-nam-2026-2027-truong-thcs-giang-vo-ha-noi.html",
+    "nguyen_van": "Bài II. (2,5 điểm) 1) Tìm số tự nhiên x, biết: … b) 3ˣ − 23 = 58",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Hai bước: tìm số bị trừ (N5) → tìm số mũ (N3). Khác N5-03: ẩn ở số mũ. Câu làm từng bước như 'tìm x từng bước' của lớp 7: mỗi ý hiện sau khi em trả lời ý trước, kèm dòng biến đổi đúng của ý trước (em sai vẫn đi tiếp được, và mỗi bước sai được ghi riêng). Mỗi ý gõ một số.",
+   "de_bai": "Tìm số tự nhiên x, biết: 3<sup>x</sup> − 23 = 58.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Bước 1. Từ 3<sup>x</sup> − 23 = 58, tính 3<sup>x</sup> = ?",
+     "kieu": "ans",
+     "dap_an": "81",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Số bị trừ = 58 + 23 = 81."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "35",
+       "ma": "TRU_THAY_CONG",
+       "lo_hong": "Lấy 58 − 23."
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bước 2. Từ 3<sup>x</sup> = 81, tính x = ?",
+     "kieu": "ans",
+     "dap_an": "4",
+     "chap_nhan": [],
+     "loi_giai": [
+      "81 = 3⁴ nên x = 4."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "27",
+       "ma": "LUY_THUA_THANH_NHAN",
+       "lo_hong": "Coi 3ˣ là 3·x: x = 81 : 3."
+      },
+      {
+       "dap_an": "78",
+       "ma": "TRU_CO_SO",
+       "lo_hong": "Lấy 81 − 3."
+      }
+     ],
+     "manh": "N3"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: bước 2 đo N3 (nhận ra 81 = 3⁴)."
+   ],
+   "phut": 2,
+   "ban_giay": "Tìm x, trình bày.",
+   "tren_may": "Tách thành chuỗi 2 ý gõ số.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[81, [4]], [4]] · bước 81 → 4; vét cạn [4]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C2-01",
+   "vi_tri": "KC:C2",
+   "dang": "tim-chu-so-chia-het-3-nhieu-gia-tri",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS Thiên Lộc",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài 4.1b",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+    "nguyen_van": "b) Tìm tất cả các chữ số x để số tự nhiên 23x5 (gồm bốn chữ số 2; 3; x; 5 viết theo thứ tự đó) chia hết cho 3.",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Đề có 3 giá trị; ô gõ chung không báo số giá trị (A10), nên đo được lỗi bỏ sót.",
+   "de_bai": "Tìm tất cả các chữ số x để số tự nhiên <span style=\"text-decoration:overline\">23x5</span> chia hết cho 3.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Các giá trị của x (cách nhau bằng dấu ;).",
+     "kieu": "ans",
+     "dap_an": "2; 5; 8",
+     "chap_nhan": [
+      "{2; 5; 8}",
+      "2;5;8",
+      "2,5,8",
+      "2, 5, 8",
+      "8; 5; 2",
+      "5 ;2; 8",
+      "x ∈ {2; 5; 8}"
+     ],
+     "loi_giai": [
+      "Tổng các chữ số 2 + 3 + x + 5 = 10 + x chia hết cho 3.",
+      "x là chữ số nên 10 + x ∈ {12; 15; 18}, x ∈ {2; 5; 8}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "THIEU_TRUONG_HOP",
+       "lo_hong": "Tìm được một giá trị rồi dừng, bỏ sót các giá trị khác."
+      },
+      {
+       "dap_an": "0; 3; 6; 9",
+       "ma": "XET_RIENG_X",
+       "lo_hong": "Chỉ xét chữ số x chia hết cho 3, không xét tổng các chữ số."
+      },
+      {
+       "dap_an": "NONE",
+       "ma": "KHONG_CO_GIA_TRI",
+       "lo_hong": "Xét chữ số tận cùng 5 nên kết luận không chia hết cho 3 (bấm 'không có giá trị nào')."
+      }
+     ],
+     "manh": "C2"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "A10: một ô chung, không báo 3 giá trị.",
+    "Thứ tự gõ không quan trọng; máy so tập."
+   ],
+   "phut": 2,
+   "ban_giay": "Tìm tất cả chữ số x, trình bày.",
+   "tren_may": "Gõ tập giá trị trong một ô; cần nút 'không có giá trị nào'.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[2, 5, 8]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C2-02",
+   "vi_tri": "KC:C2",
+   "dang": "tim-chu-so-chia-het-9",
+   "nguon": {
+    "de": "Đề giữa HK1, Trường TH và THCS Tây Hồ",
+    "nam_hoc": "2026–2027",
+    "cau": "Câu 11 (trả lời ngắn)",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+    "nguyen_van": "Câu 11: Để số 2x5 (có gạch trên) chia hết cho 9 thì chữ số x bằng: ………………..",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đổi 'chữ số x bằng' (gợi ý một giá trị) thành 'tìm tất cả các chữ số x' để câu không lộ số đáp án và cùng khung với C2-01; bẫy khác C2-01: nhầm dấu hiệu 9 với dấu hiệu 3.",
+   "de_bai": "Tìm tất cả các chữ số x để số <span style=\"text-decoration:overline\">2x5</span> chia hết cho 9.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Các giá trị của x (cách nhau bằng dấu ;).",
+     "kieu": "ans",
+     "dap_an": "2",
+     "chap_nhan": [
+      "{2}",
+      "x = 2",
+      "x=2",
+      " 2 "
+     ],
+     "loi_giai": [
+      "2 + x + 5 = 7 + x chia hết cho 9.",
+      "x là chữ số (0 đến 9) nên 7 + x = 9, x = 2."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2; 5; 8",
+       "ma": "DUNG_DAU_HIEU_3",
+       "lo_hong": "Dùng điều kiện chia hết cho 3 thay cho chia hết cho 9."
+      },
+      {
+       "dap_an": "0; 9",
+       "ma": "XET_RIENG_X",
+       "lo_hong": "Chỉ xét chữ số x chia hết cho 9."
+      },
+      {
+       "dap_an": "2; 11",
+       "ma": "QUEN_X_LA_CHU_SO",
+       "lo_hong": "Quên x là chữ số (0 đến 9), lấy cả 7 + x = 18."
+      }
+     ],
+     "manh": "C2"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "A10: hỏi 'tất cả' giống C2-01 nên không lộ việc chỉ có một giá trị."
+   ],
+   "phut": 1,
+   "ban_giay": "Trả lời ngắn một chữ số.",
+   "tren_may": "Gõ tập giá trị trong một ô (như C2-01).",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[2]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C2-03",
+   "vi_tri": "KC:C2",
+   "dang": "tim-hai-chu-so-chia-het-2-3-5",
+   "nguon": {
+    "de": "Đề giữa HK1, THCS Giảng Võ",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài II.2",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ky-1-toan-6-nam-2026-2027-truong-thcs-giang-vo-ha-noi.html",
+    "nguyen_van": "2) Tìm các chữ số x; y sao cho số \\overline{4x5y} chia hết cho cả 2; 3 và 5.",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Khác C2-01/02: phải kết hợp hai dấu hiệu (2 và 5 cho chữ số tận cùng, 3 cho tổng). Hai ô có nhãn x, y (theo thứ tự đề) vì đề có hai chữ số cần tìm; mỗi ô vẫn gõ tất cả giá trị.",
+   "de_bai": "Tìm các chữ số x, y sao cho số <span style=\"text-decoration:overline\">4x5y</span> chia hết cho cả 2; 3 và 5.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Gõ tất cả giá trị của x, rồi tất cả giá trị của y (mỗi ô các giá trị cách nhau bằng dấu ;).",
+     "kieu": "two",
+     "dap_an": [
+      "0; 3; 6; 9",
+      "0"
+     ],
+     "chap_nhan": [
+      [
+       "0,3,6,9",
+       "0"
+      ],
+      [
+       "9; 6; 3; 0",
+       "0"
+      ],
+      [
+       "0, 3, 6, 9",
+       "0"
+      ],
+      [
+       "{0; 3; 6; 9}",
+       "{0}"
+      ]
+     ],
+     "loi_giai": [
+      "Chia hết cho 2 và 5 nên y = 0.",
+      "4 + x + 5 + 0 = 9 + x chia hết cho 3, x ∈ {0; 3; 6; 9}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "1; 4; 7",
+        "0; 5"
+       ],
+       "ma": "CHON_CA_5",
+       "lo_hong": "Chia hết cho 5 lấy cả y = 5, quên điều kiện chia hết cho 2 (với y = 5 thì x ∈ {1; 4; 7})."
+      },
+      {
+       "dap_an": [
+        "3; 6; 9",
+        "0"
+       ],
+       "ma": "QUEN_X_0",
+       "lo_hong": "Bỏ x = 0 vì nghĩ chữ số 0 không được dùng (x không đứng đầu nên được)."
+      },
+      {
+       "dap_an": [
+        "0; 9",
+        "0"
+       ],
+       "ma": "DUNG_DAU_HIEU_9",
+       "lo_hong": "Dùng điều kiện chia hết cho 9 thay cho 3."
+      }
+     ],
+     "manh": "C2",
+     "nhan_o": [
+      "x =",
+      "y ="
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "A10: hai ô là hai chữ số đề yêu cầu, không phải số nghiệm; mỗi ô không báo số giá trị.",
+    "Chấm từng ô: ô y có 5 và ô x khớp với y = 5 thì gắn CHON_CA_5."
+   ],
+   "phut": 2,
+   "ban_giay": "Tìm x, y, trình bày.",
+   "tren_may": "Hai ô có nhãn x, y; mỗi ô gõ tập.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[[0, 0], [3, 0], [6, 0], [9, 0]], [1, 4, 7]] · cặp (x, y); với y = 5 thì x ∈ {1;4;7}. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C5-01",
+   "vi_tri": "KC:C5",
+   "dang": "uc-trong-khoang",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Ái Mộ",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 2d",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "d) 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Đo ba lỗi: chỉ trả lời ƯCLN, sai đầu khoảng, lấy ước của một số.",
+   "de_bai": "Tìm số tự nhiên x, biết: 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Các giá trị của x (cách nhau bằng dấu ;).",
+     "kieu": "ans",
+     "dap_an": "2; 3; 6; 9",
+     "chap_nhan": [
+      "{2; 3; 6; 9}",
+      "2;3;6;9",
+      "2,3,6,9",
+      "2, 3, 6, 9",
+      "6; 9 ; 2; 3",
+      "9,6,3,2",
+      "x ∈ {2; 3; 6; 9}"
+     ],
+     "loi_giai": [
+      "x ∈ ƯC(36, 54). ƯCLN(36, 54) = 18.",
+      "ƯC(36, 54) = Ư(18) = {1; 2; 3; 6; 9; 18}.",
+      "Với 1 < x ≤ 9: x ∈ {2; 3; 6; 9}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "18",
+       "ma": "CHI_UCLN",
+       "lo_hong": "Trả lời ƯCLN, không liệt kê ước chung trong khoảng."
+      },
+      {
+       "dap_an": "1; 2; 3; 6; 9",
+       "ma": "SAI_DAU_KHOANG",
+       "lo_hong": "Lấy cả x = 1 (đọc 1 < x thành 1 ≤ x)."
+      },
+      {
+       "dap_an": "2; 3; 6",
+       "ma": "SAI_DAU_KHOANG",
+       "lo_hong": "Bỏ x = 9 (đọc x ≤ 9 thành x < 9)."
+      },
+      {
+       "dap_an": "2; 3; 4; 6; 9",
+       "ma": "UOC_MOT_SO",
+       "lo_hong": "Lấy ước của 36 (có 4) mà không kiểm tra là ước của 54."
+      }
+     ],
+     "manh": "C5"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "A10: một ô chung."
+   ],
+   "phut": 2,
+   "ban_giay": "Tìm x, trình bày.",
+   "tren_may": "Gõ tập x.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[2, 3, 6, 9]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C5-02",
+   "vi_tri": "KC:C5",
+   "dang": "ucln-tu-dang-phan-tich",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Phúc Đồng (phường Phúc Lợi)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 5",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "Câu 5. Cho a = 2⁴.3; b = 2.3.7. Khi đó ƯCLN(a, b) bằng A. 2.3 B. 2⁴.3 C. 2.3.7 D. 2⁴.3.7",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ dữ kiện, bỏ 4 lựa chọn sang gõ số. Ba lựa chọn sai của đề gốc đúng là ba lỗi quy tắc, giữ làm mã lỗi.",
+   "de_bai": "Cho a = 2<sup>4</sup> · 3; b = 2 · 3 · 7. Tìm ƯCLN(a, b).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "ƯCLN(a, b) = ? (gõ một số hoặc tích, ví dụ 12 hoặc 2^2.3)",
+     "kieu": "ans",
+     "dap_an": "6",
+     "chap_nhan": [
+      "2.3",
+      "2·3",
+      "2 . 3",
+      "3.2"
+     ],
+     "loi_giai": [
+      "Thừa số chung: 2 và 3.",
+      "Lấy số mũ nhỏ nhất: 2¹·3¹ = 6."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "336",
+       "ma": "LAY_BCNN",
+       "lo_hong": "Lấy mọi thừa số với số mũ lớn nhất (thành BCNN)."
+      },
+      {
+       "dap_an": "48",
+       "ma": "MU_LON_NHAT",
+       "lo_hong": "Lấy thừa số chung nhưng với số mũ lớn nhất (2⁴·3)."
+      },
+      {
+       "dap_an": "42",
+       "ma": "LAY_CA_KHONG_CHUNG",
+       "lo_hong": "Lấy cả thừa số không chung (7)."
+      }
+     ],
+     "manh": "C5"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12)."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ số; nhận cả dạng tích lũy thừa.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [6, 336]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C5-03",
+   "vi_tri": "KC:C5",
+   "dang": "rut-gon-toi-gian",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Lý Sơn",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 4",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+    "nguyen_van": "Câu 4. Rút gọn phân số 75/150 ta được kết quả: A. 15/30 B. 1/2 C. 25/50 B. 5/10",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Thay câu cũ (ƯC có điều kiện, trùng kiểu với C5-01). Giữ dạng 'rút gọn về tối giản' (dùng ƯCLN), đổi 75/150 thành 84/126 vì 75/150 nhẩm ra 1/2 ngay. Với 84/126 (ƯCLN = 42), em chia cho một ước chung nhỏ (2, 3, 6, 7) rồi dừng sẽ ra phân số chưa tối giản. Gõ phân số thay 4 lựa chọn.",
+   "de_bai": "Rút gọn phân số <sup>84</sup>/<sub>126</sub> về phân số tối giản.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Phân số tối giản (gõ dạng a/b).",
+     "kieu": "ans",
+     "dap_an": "2/3",
+     "chap_nhan": [
+      "2 / 3"
+     ],
+     "loi_giai": [
+      "ƯCLN(84, 126) = 42.",
+      "84 : 42 = 2; 126 : 42 = 3. Kết quả 2/3."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "42/63",
+       "ma": "CHUA_TOI_GIAN",
+       "lo_hong": "Chia cho ước chung 2 rồi dừng."
+      },
+      {
+       "dap_an": "28/42",
+       "ma": "CHUA_TOI_GIAN",
+       "lo_hong": "Chia cho ước chung 3 rồi dừng."
+      },
+      {
+       "dap_an": "14/21",
+       "ma": "CHUA_TOI_GIAN",
+       "lo_hong": "Chia cho ước chung 6 rồi dừng."
+      },
+      {
+       "dap_an": "12/18",
+       "ma": "CHUA_TOI_GIAN",
+       "lo_hong": "Chia cho ước chung 7 rồi dừng."
+      },
+      {
+       "dap_an": "3/2",
+       "ma": "DAO_TU_MAU",
+       "lo_hong": "Đảo tử và mẫu."
+      }
+     ],
+     "manh": "C5"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "Các đáp án chưa tối giản cùng mã (một lỗ hổng), khác giá trị."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ phân số; đổi số để không nhẩm ra ngay.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[2, 3], 42, [[42, 63], [28, 42], [14, 21], [12, 18]]] · 2/3. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C6-01",
+   "vi_tri": "KC:C6",
+   "dang": "bcnn-tu-dang-phan-tich",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1, THCS và THPT M.V. Lô-mô-nô-xốp",
+    "nam_hoc": "2024–2025",
+    "cau": "TN Câu 5",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-m-v-lomonoxop-ha-noi.html",
+    "nguyen_van": "Câu 5. Cho a = 2⁴·3; b = 2·3·7. Khi đó BCNN (a, b) bằng: A. 2·3 B. 2⁴·3·7; C. 2·3·7; D. 2⁴·3.",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Đổi a, b (a = 2³·3; b = 2·3²·5) để không trùng dữ kiện với C5-02 (đề gốc dùng cùng cặp cho cả ƯCLN và BCNN, nếu giữ thì em thấy C5-02 rồi đoán được). Thêm thừa số 3 có số mũ khác nhau để phân biệt 'mũ lớn nhất' với 'chỉ thừa số chung'. Gõ số thay 4 lựa chọn.",
+   "de_bai": "Cho a = 2<sup>3</sup> · 3; b = 2 · 3<sup>2</sup> · 5. Tìm BCNN(a, b).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "BCNN(a, b) = ? (gõ một số hoặc tích)",
+     "kieu": "ans",
+     "dap_an": "360",
+     "chap_nhan": [
+      "2^3.3^2.5",
+      "2³.3².5",
+      "2³·3²·5",
+      "2^3·3^2·5"
+     ],
+     "loi_giai": [
+      "Lấy mọi thừa số nguyên tố 2, 3, 5 với số mũ lớn nhất: 2³·3²·5 = 360."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "6",
+       "ma": "LAY_UCLN",
+       "lo_hong": "Lấy thừa số chung với số mũ nhỏ nhất (thành ƯCLN)."
+      },
+      {
+       "dap_an": "72",
+       "ma": "CHI_THUA_SO_CHUNG",
+       "lo_hong": "Chỉ lấy thừa số chung (2, 3), quên thừa số riêng 5."
+      },
+      {
+       "dap_an": "30",
+       "ma": "MU_NHO_NHAT",
+       "lo_hong": "Lấy đủ thừa số nhưng với số mũ nhỏ nhất."
+      },
+      {
+       "dap_an": "2160",
+       "ma": "NHAN_HAI_SO",
+       "lo_hong": "Nhân a·b = 24·90."
+      }
+     ],
+     "manh": "C6"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "Bốn đáp số sai khác nhau và khác 360."
+   ],
+   "phut": 1,
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ số; đổi số để không lộ chéo với C5-02.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [360, 6, 2160]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C6-02",
+   "vi_tri": "KC:C6",
+   "dang": "bc-trong-khoang",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 2.2c",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "c) x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Đo lỗi trả lời ngay BCNN mà không chọn bội trong khoảng.",
+   "de_bai": "Tìm số tự nhiên x, biết: x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Các giá trị của x (cách nhau bằng dấu ;).",
+     "kieu": "ans",
+     "dap_an": "540",
+     "chap_nhan": [
+      "{540}",
+      "x = 540",
+      "x=540"
+     ],
+     "loi_giai": [
+      "BCNN(12, 18, 30) = 2²·3²·5 = 180.",
+      "BC = {0; 180; 360; 540; 720; …}.",
+      "500 < x < 700: x = 540."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "180",
+       "ma": "BCNN_KHONG_KHOANG",
+       "lo_hong": "Trả lời BCNN, không chọn bội nằm trong khoảng."
+      },
+      {
+       "dap_an": "6",
+       "ma": "LAY_UCLN",
+       "lo_hong": "Tìm ƯCLN thay vì BCNN."
+      },
+      {
+       "dap_an": "6480",
+       "ma": "NHAN_CAC_SO",
+       "lo_hong": "Lấy tích 12·18·30 làm BCNN rồi không đối chiếu khoảng."
+      }
+     ],
+     "manh": "C6"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "A10: ô chung, không báo có một giá trị."
+   ],
+   "phut": 2,
+   "ban_giay": "Tìm x, trình bày.",
+   "tren_may": "Gõ tập x.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[540]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C6-03",
+   "vi_tri": "KC:C6",
+   "dang": "viet-tap-bc",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Lý Sơn",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1c",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ly-son-ha-noi.html",
+    "nguyen_van": "c) Viết tập hợp B các số tự nhiên là bội chung của 15 và 20 nhỏ hơn 150.",
+    "do_tin_cay": "dung-lai"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ số liệu, thêm 'khác 0' để hết mơ hồ (sách KNTT tính 0 là bội chung; nhiều giáo viên không tính). Vì vậy câu không còn đo lỗi quên số 0; thay bằng lỗi tính BCNN lấy số mũ nhỏ nhất (ra 30) và lỗi chỉ ghi BCNN.",
+   "de_bai": "Viết tập hợp B các số tự nhiên khác 0 là bội chung của 15 và 20 và nhỏ hơn 150.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Các phần tử của B (cách nhau bằng dấu ;).",
+     "kieu": "ans",
+     "dap_an": "60; 120",
+     "chap_nhan": [
+      "{60; 120}",
+      "{60;120}",
+      "60,120",
+      "60, 120",
+      "120; 60",
+      "120 ,60",
+      "B = {60; 120}"
+     ],
+     "loi_giai": [
+      "15 = 3·5; 20 = 2²·5; BCNN(15, 20) = 2²·3·5 = 60.",
+      "Bội chung khác 0 nhỏ hơn 150: {60; 120}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "60",
+       "ma": "CHI_BCNN",
+       "lo_hong": "Chỉ ghi BCNN, quên các bội khác."
+      },
+      {
+       "dap_an": "30; 60; 90; 120",
+       "ma": "MU_NHO_NHAT",
+       "lo_hong": "Tính BCNN lấy số mũ nhỏ nhất (2·3·5 = 30)."
+      },
+      {
+       "dap_an": "0; 60; 120",
+       "ma": "LAY_CA_0",
+       "lo_hong": "Không đọc điều kiện khác 0."
+      }
+     ],
+     "manh": "C6"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H1: đã ghi 'khác 0' nên không còn hai cách hiểu."
+   ],
+   "phut": 2,
+   "ban_giay": "Viết tập hợp, trình bày.",
+   "tren_may": "Gõ tập.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[60, 120], [30, 60, 90, 120]] · {60;120}; sai MU_NHO_NHAT = bội của 30. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C7-01",
+   "vi_tri": "KC:C7",
+   "dang": "bc-trong-khoang-xep-hang",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Ái Mộ",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Bài 3 (1,5 điểm): Khối 6 trường THCS Ái Mộ chuẩn bị đi tham quan di tích lịch sử địa phương ở Đình Lệ Mật. Trong lúc tập trung, nếu xếp thành 10 hàng, 12 hàng, 15 hàng đều vừa đủ. Biết số học sinh khối 6 trong khoảng từ 280 đến 350. Hỏi khối 6 có bao nhiêu học sinh?",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên lời văn (bỏ tên trường). Tách hai ý: (a) nhận dạng mô hình, (b) đáp số. Đúng (a) sai (b) là lỗi tính; sai (a) là lỗi nhận dạng.",
+   "de_bai": "Khối 6 một trường chuẩn bị đi tham quan. Trong lúc tập trung, nếu xếp thành 10 hàng, 12 hàng, 15 hàng đều vừa đủ. Biết số học sinh khối 6 trong khoảng từ 280 đến 350. Hỏi khối 6 có bao nhiêu học sinh?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "kieu": "choice",
+     "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Nhận dạng mô hình từ lời văn."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "BCNN của các số đã cho",
+       "ma": "BCNN_KHONG_KHOANG",
+       "lo_hong": "Nhận ra bội chung nhưng nghĩ phải là BCNN, bỏ qua điều kiện khoảng."
+      },
+      {
+       "dap_an": "ƯCLN của các số đã cho",
+       "ma": "NHAM_UCLN",
+       "lo_hong": "Nhầm bài bội chung thành ƯCLN."
+      },
+      {
+       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+       "ma": "NHAM_UC",
+       "lo_hong": "Nhầm bội chung với ước chung."
+      },
+      {
+       "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
+       "ma": "THEM_THUA_THIEU",
+       "lo_hong": "Thấy chữ 'xếp hàng' là nghĩ tới thừa thiếu dù đề nói vừa đủ."
+      }
+     ],
+     "manh": "C7",
+     "phuong_an": [
+      "ƯCLN của các số đã cho",
+      "BCNN của các số đã cho",
+      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Số học sinh khối 6 là bao nhiêu?",
+     "kieu": "ans",
+     "dap_an": "300",
+     "chap_nhan": [
+      "300 học sinh",
+      "300 hs"
+     ],
+     "loi_giai": [
+      "Số học sinh x ∈ BC(10, 12, 15), 280 ≤ x ≤ 350.",
+      "BCNN(10, 12, 15) = 60; BC = {0; 60; …; 240; 300; 360; …}.",
+      "x = 300."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "60",
+       "ma": "BCNN_KHONG_KHOANG",
+       "lo_hong": "Trả lời BCNN, không chọn bội trong khoảng."
+      },
+      {
+       "dap_an": "1",
+       "ma": "LAY_UCLN",
+       "lo_hong": "Tìm ƯCLN(10, 12, 15) = 1."
+      },
+      {
+       "dap_an": "1800",
+       "ma": "NHAN_CAC_SO",
+       "lo_hong": "Lấy tích 10·12·15."
+      }
+     ],
+     "manh": "C7"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: tách (a) nhận dạng khỏi (b) tính.",
+    "H2 (đoán ý a): 5 phương án, 20%; danh sách giống hệt nhau ở mọi câu C7 và viết theo khái niệm (ƯCLN / BCNN / bội chung / ước chung / bội chung rồi cộng trừ), không dùng lại chữ của đề (khoảng, thừa, thiếu, nhiều nhất), nên không bắt từ khoá được.",
+    "H1: ý b nhận cả '300 học sinh'."
+   ],
+   "phut": 3,
+   "ban_giay": "Bài 3 tự luận 1,5đ: gọi ẩn, lập luận BC, đối chiếu khoảng, kết luận.",
+   "tren_may": "Tách (a) chọn mô hình, (b) gõ đáp số. Phần trình bày (gọi ẩn, kết luận) đo ở Phần 3.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[300]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C7-02",
+   "vi_tri": "KC:C7",
+   "dang": "ucln-chia-qua",
+   "nguon": {
+    "de": "Đề cuối HK1, THCS Ngô Gia Tự",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 3: (2 điểm) Trong đợt ủng hộ các bạn học sinh ở Thái Nguyên bị ảnh hưởng của lũ lụt, lớp 6A của trường THCS Ngô Gia Tự góp được 48 lốc sữa và 72 quyển vở. Cô giáo chủ nhiệm và các bạn học sinh lớp 6A muốn chia ra thành một số túi quà đều nhau về số lượng lốc sữa và quyển vở để gửi tới các bạn học sinh. Hỏi có thể chia nhiều nhất được bao nhiêu túi quà? Khi đó, mỗi túi quà có bao nhiêu lốc sữa, bao nhiêu quyển vở?",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên số liệu, rút gọn phần dẫn. Tách (a) mô hình, (b) số túi, (c) mỗi túi bao nhiêu (đo lỗi không trả lời câu hỏi phụ).",
+   "de_bai": "Lớp 6A góp được 48 lốc sữa và 72 quyển vở. Lớp muốn chia ra thành một số túi quà đều nhau về số lượng lốc sữa và quyển vở. Hỏi có thể chia nhiều nhất được bao nhiêu túi quà? Khi đó, mỗi túi quà có bao nhiêu lốc sữa, bao nhiêu quyển vở?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "kieu": "choice",
+     "dap_an": "ƯCLN của các số đã cho",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Nhận dạng mô hình từ lời văn."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "BCNN của các số đã cho",
+       "ma": "NHAM_BCNN",
+       "lo_hong": "Nhầm bài chia quà nhiều nhất thành BCNN."
+      },
+      {
+       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+       "ma": "UC_KHONG_LON_NHAT",
+       "lo_hong": "Nhận ra ước chung nhưng không nhận ra 'nhiều nhất' là ƯCLN."
+      },
+      {
+       "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+       "ma": "NHAM_BC",
+       "lo_hong": "Nhầm ước chung với bội chung."
+      },
+      {
+       "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
+       "ma": "THEM_THUA_THIEU",
+       "lo_hong": "Chọn mô hình thừa thiếu dù đề chia đều."
+      }
+     ],
+     "manh": "C7",
+     "phuong_an": [
+      "ƯCLN của các số đã cho",
+      "BCNN của các số đã cho",
+      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Số túi quà nhiều nhất là bao nhiêu?",
+     "kieu": "ans",
+     "dap_an": "24",
+     "chap_nhan": [
+      "24 túi"
+     ],
+     "loi_giai": [
+      "Số túi là ƯCLN(48, 72) = 24."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "144",
+       "ma": "LAY_BCNN",
+       "lo_hong": "Tính BCNN(48, 72)."
+      },
+      {
+       "dap_an": "12",
+       "ma": "UC_KHONG_LON_NHAT",
+       "lo_hong": "Lấy một ước chung không lớn nhất."
+      },
+      {
+       "dap_an": "3456",
+       "ma": "NHAN_CAC_SO",
+       "lo_hong": "Nhân 48·72."
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Khi đó mỗi túi có bao nhiêu lốc sữa, bao nhiêu quyển vở?",
+     "kieu": "two",
+     "dap_an": [
+      "2",
+      "3"
+     ],
+     "chap_nhan": [],
+     "loi_giai": [
+      "48 : 24 = 2 lốc sữa; 72 : 24 = 3 quyển vở."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "3",
+        "2"
+       ],
+       "ma": "DAO_THU_TU",
+       "lo_hong": "Đảo số sữa và số vở."
+      },
+      {
+       "dap_an": [
+        "24",
+        "24"
+       ],
+       "ma": "TRA_LOI_SO_TUI",
+       "lo_hong": "Lấy số túi làm số đồ trong mỗi túi."
+      }
+     ],
+     "manh": "C7",
+     "nhan_o": [
+      "Lốc sữa",
+      "Quyển vở"
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: tách nhận dạng, số túi, câu hỏi phụ.",
+    "Ý c chỉ chấm theo đáp số ý b em gõ (sai b mà c đúng theo b thì ghi lỗi ở b, không ở c) — cần bộ chấm hỗ trợ; nếu chưa có thì chấm c theo đáp án chuẩn và ghi chú."
+   ],
+   "phut": 3,
+   "ban_giay": "Bài 3 tự luận 2đ.",
+   "tren_may": "Tách 3 ý. Phần trình bày đo ở Phần 3.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [24, 2, 3, 144]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C7-03",
+   "vi_tri": "KC:C7",
+   "dang": "bcnn-chu-ki-den-nhay",
+   "nguon": {
+    "de": "Đề cương ôn tập HK1 Toán 6, THCS Giảng Võ 2",
+    "nam_hoc": "2026–2027",
+    "cau": "Câu 15 (Đúng – Sai)",
+    "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-6-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+    "nguyen_van": "Câu 15. Trên một cây thông Noel có ba loại đèn nháy: đèn xanh cứ 12 giây sáng một lần, đèn đỏ cứ 18 giây sáng một lần, đèn vàng cứ 30 giây sáng một lần. Lúc 20 giờ, ba loại đèn cùng sáng. Lần tiếp theo ba loại đèn cùng sáng là lúc 20 giờ 6 phút.",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đổi số 12, 18, 30 thành 10, 12, 16 (bộ 12, 18, 30 trùng C6-02). Dạng mới (chu kì gặp lại, có trong đề cương Giảng Võ 2 và Archimedes Đông Anh 2026–2027, chưa có trong đề cuối kì nào đã xem). Bỏ dạng Đúng/Sai (đoán 50%, và đo luôn việc đổi giây ra phút). Hỏi số giây để chỉ đo C6/C7, không đo đổi đơn vị thời gian.",
+   "de_bai": "Trên một cây thông Noel có ba loại đèn nháy: đèn xanh cứ 10 giây sáng một lần, đèn đỏ cứ 12 giây sáng một lần, đèn vàng cứ 16 giây sáng một lần. Lúc 20 giờ, ba loại đèn cùng sáng. Hỏi sau ít nhất bao nhiêu giây thì ba loại đèn lại cùng sáng?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "kieu": "choice",
+     "dap_an": "BCNN của các số đã cho",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Nhận dạng mô hình từ lời văn."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "ƯCLN của các số đã cho",
+       "ma": "NHAM_UCLN",
+       "lo_hong": "Nhầm bài lặp lại cùng lúc thành ƯCLN."
+      },
+      {
+       "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+       "ma": "KHONG_NHO_NHAT",
+       "lo_hong": "Không nhận ra 'ít nhất' là bội chung nhỏ nhất."
+      },
+      {
+       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+       "ma": "NHAM_UC",
+       "lo_hong": "Nhầm với ước chung."
+      },
+      {
+       "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
+       "ma": "THEM_THUA_THIEU",
+       "lo_hong": "Chọn mô hình thừa thiếu."
+      }
+     ],
+     "manh": "C7",
+     "phuong_an": [
+      "ƯCLN của các số đã cho",
+      "BCNN của các số đã cho",
+      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Sau ít nhất bao nhiêu giây?",
+     "kieu": "ans",
+     "dap_an": "240",
+     "chap_nhan": [
+      "240 giây",
+      "240 s",
+      "4 phút"
+     ],
+     "loi_giai": [
+      "Thời gian cần tìm là BCNN(10, 12, 16).",
+      "10 = 2·5; 12 = 2²·3; 16 = 2⁴; BCNN = 2⁴·3·5 = 240 (giây)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "LAY_UCLN",
+       "lo_hong": "Tính ƯCLN(10, 12, 16)."
+      },
+      {
+       "dap_an": "1920",
+       "ma": "NHAN_CAC_SO",
+       "lo_hong": "Nhân 10·12·16."
+      },
+      {
+       "dap_an": "60",
+       "ma": "BCNN_THIEU_SO",
+       "lo_hong": "Chỉ lấy BCNN(10, 12), bỏ 16."
+      }
+     ],
+     "manh": "C7"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: hỏi số giây, không bắt đổi ra giờ phút (đổi đơn vị là kỹ năng khác).",
+    "H1: nhận '4 phút'.",
+    "Nguồn là đề cương, không phải đề thi; ghi rõ trong .md."
+   ],
+   "phut": 2,
+   "ban_giay": "Câu Đúng/Sai: 'lần tiếp theo là 20 giờ 6 phút' (sai, đúng là 20 giờ 3 phút).",
+   "tren_may": "Bỏ Đ/S (đoán 50%); tách (a) mô hình, (b) gõ số giây.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [240, 2, 1920, 60] · 240; sai 2, 1920, 60. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "C7-04",
+   "vi_tri": "KC:C7",
+   "dang": "bc-tru-phan-thieu",
+   "nguon": {
+    "de": "Đề cương ôn tập HK1 Toán 6, THCS Giảng Võ 2",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài 11",
+    "url": "https://thcs.toanmath.com/2026/12/on-tap-hoc-ky-1-toan-6-nam-2026-2027-truong-thcs-giang-vo-2-ha-noi.html",
+    "nguyen_van": "Bài 11. Một tiệm bánh làm được một mẻ bánh mà nếu xếp vào các hộp, mỗi hộp 12 chiếc, 15 chiếc hoặc 18 chiếc thì hộp cuối cùng đều còn thiếu 3 chiếc mới đầy. Hỏi mẻ bánh đó có bao nhiêu chiếc? Biết số chiếc bánh nhiều hơn 300 và ít hơn 400 chiếc.",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Dạng thừa/thiếu (4 đề cuối kì có theo DE-HK1-HANOI.md; Archimedes Đông Anh có 9 bài). Bẫy: thiếu thì cộng vào để chia hết (x + 3 ∈ BC), không phải trừ.",
+   "de_bai": "Một tiệm bánh làm được một mẻ bánh mà nếu xếp vào các hộp, mỗi hộp 12 chiếc, 15 chiếc hoặc 18 chiếc thì hộp cuối cùng đều còn thiếu 3 chiếc mới đầy. Hỏi mẻ bánh đó có bao nhiêu chiếc? Biết số chiếc bánh nhiều hơn 300 và ít hơn 400 chiếc.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "kieu": "choice",
+     "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Nhận dạng mô hình từ lời văn."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+       "ma": "BO_QUA_THIEU",
+       "lo_hong": "Không thấy phần thiếu, coi như xếp vừa đủ."
+      },
+      {
+       "dap_an": "BCNN của các số đã cho",
+       "ma": "BCNN_KHONG_KHOANG",
+       "lo_hong": "Chỉ tìm BCNN."
+      },
+      {
+       "dap_an": "ƯCLN của các số đã cho",
+       "ma": "NHAM_UCLN",
+       "lo_hong": "Nhầm sang ƯCLN."
+      },
+      {
+       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+       "ma": "NHAM_UC",
+       "lo_hong": "Nhầm sang ước chung."
+      }
+     ],
+     "manh": "C7",
+     "phuong_an": [
+      "ƯCLN của các số đã cho",
+      "BCNN của các số đã cho",
+      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Mẻ bánh có bao nhiêu chiếc?",
+     "kieu": "ans",
+     "dap_an": "357",
+     "chap_nhan": [
+      "357 chiếc",
+      "357 cái"
+     ],
+     "loi_giai": [
+      "Gọi x là số bánh; thêm 3 chiếc thì vừa đủ: x + 3 ∈ BC(12, 15, 18).",
+      "BCNN(12, 15, 18) = 180; 303 < x + 3 < 403 nên x + 3 = 360.",
+      "x = 357."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "363",
+       "ma": "CONG_THAY_TRU",
+       "lo_hong": "Thiếu mà lấy BC + 3 (đảo chiều thừa/thiếu)."
+      },
+      {
+       "dap_an": "360",
+       "ma": "QUEN_PHAN_THIEU",
+       "lo_hong": "Tìm đúng bội chung trong khoảng nhưng quên trừ 3."
+      },
+      {
+       "dap_an": "177",
+       "ma": "KHONG_DOI_CHIEU_KHOANG",
+       "lo_hong": "Lấy BCNN − 3 mà không đối chiếu khoảng."
+      }
+     ],
+     "manh": "C7"
+    }
+   ],
+   "kieu_hong": [
+    "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H3: tách mô hình và đáp số.",
+    "Nguồn là đề cương."
+   ],
+   "phut": 3,
+   "ban_giay": "Bài tự luận: gọi ẩn, lập luận x + 3 ∈ BC, đối chiếu, kết luận.",
+   "tren_may": "Tách (a) mô hình, (b) đáp số.",
+   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[357], 180]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+  }
+ ]
+}

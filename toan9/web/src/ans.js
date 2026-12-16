@@ -32,6 +32,11 @@ const FLIP = { '<': '>', '>': '<', '≤': '≥', '≥': '≤' };
 //        | { t: NONE } | { t: UNDEF } | null
 export function parseAns(raw, btn) {
   if (btn === NONE || btn === UNDEF) return { t: btn };
+  // danh sách số em gõ bằng dấu phẩy (16/12, chị comment): "2,3,6,9" hoặc "2, 3" là danh sách; "2,5" vẫn là số thập phân.
+  // Không đụng tới điều kiện "x ≥ 0, x ≠ 4" (đã có chữ x) và cặp "(a; b)".
+  const r0 = String(raw || '');
+  if (!/[x;(]/i.test(r0) && ((r0.match(/,/g) || []).length >= 2 || /\d\s*,\s+\d/.test(r0)))
+    raw = r0.replace(/,/g, ';');
   let s = String(raw || '')
     .trim()
     .replace(/[−–]/g, '-')
@@ -111,7 +116,7 @@ export function parseAns(raw, btn) {
     .map((z) => z.replace(/^x=/i, ''))
     .filter(Boolean);
   const v = parts.map(parseNum);
-  return v.length && v.every(Boolean) ? { t: 'nums', v } : null;
+  return v.length && v.every(Boolean) ? { t: 'nums', v, raw: String(raw).trim() } : null;
 }
 
 // Danh sách điều kiện về dạng chuẩn: bỏ trùng; "x ≥ a" và "x ≠ a" cùng lúc là "x > a"; sắp xếp để so sánh.
@@ -201,6 +206,18 @@ const sameAns = (key, a) => {
 // Chấm: { ok, e: [mã], note }. errs: [[đáp án sai ở dạng chuẩn, mã, ghi chú]].
 export function gradeAns(key, a, errs = []) {
   if (sameAns(key, a)) return { ok: true, e: [] };
+  // "2,3" khi đáp án là tập số nguyên: em gõ danh sách bằng dấu phẩy, không phải số thập phân 2,3
+  if (
+    key.t === 'set' &&
+    a &&
+    a.t === 'nums' &&
+    a.v.length === 1 &&
+    key.v.every((z) => z.d === 1) &&
+    /^-?\d+,\d+$/.test(String(a.raw || ''))
+  ) {
+    const b = parseAns(String(a.raw).replace(',', ';'));
+    if (sameAns(key, b)) return { ok: true, e: [] };
+  }
   for (const [w, code, note] of errs) if (sameAns(w, a)) return { ok: false, e: [code], note };
   if (key.t === 'cond') {
     // em chỉ gõ số bị loại (thói quen "x khác số nào"): coi như ghi x ≠ … và thiếu điều kiện căn

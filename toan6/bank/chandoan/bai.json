@@ -1,0 +1,3270 @@
+{
+ "nhom": "bai",
+ "lop": 6,
+ "soan_ngay": "2026-12-16",
+ "quy_uoc": {
+  "vi_tri": {
+   "B1": "Bài 1 · Thực hiện phép tính, tính hợp lí (6/6 đề)",
+   "B2": "Bài 2 · Tìm x (6/6 đề)",
+   "B3": "Bài 3 · Bài thực tế BC trong khoảng (5/6) / ƯCLN chia quà (1/6)",
+   "B4": "Bài 4 · Vườn, lát gạch, rào, chi phí (6/6)"
+  },
+  "nguyen_tac": "Bài chẩn đoán đo KIẾN THỨC (mảnh nào hổng), không luyện dạng: mỗi ý gắn đúng một mảnh (trường manh của ý); bài nhiều bước được tách để biết hổng ở bước nào. Mã lỗi đáp án sai có thể chỉ sang mảnh khác (ghi trong lo_hong).",
+  "nhap": "Chị chốt vòng 3: em chỉ GÕ SỐ; mọi ý cần chữ/biểu thức là choice. ans: một số, hoặc nhiều số cách nhau bằng ; hoặc , (tập hợp chấp nhận có/không có { }, thứ tự tuỳ ý), số âm chấp nhận − hoặc -; tiền chấp nhận dấu cách/dấu chấm nghìn; two: hai ô số có nhãn (nhan_o); choice: chọn một (chon_mot_lan nếu có); NONE = nút \"Không có giá trị nào\" (bấm nút, không gõ; phải hiện ở mọi câu tìm x).",
+  "may_tinh": "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị chốt vòng 2)."
+ },
+ "nguon_da_doc": [
+  {
+   "ten": "Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội",
+   "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề HK1 Toán 6, xã Đông Anh (Phòng Văn hóa - Xã hội)",
+   "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-6-nam-2025-2026-xa-dong-anh-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+   "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ngọc Thụy (phường Bồ Đề)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+   "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai",
+   "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ",
+   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề kiểm tra học kì 1 Toán 6, THCS Phan Đình Giót (Thanh Xuân)",
+   "url": "https://thcs.toanmath.com/2025/01/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phan-dinh-giot-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, THCS Phú Diễn – Phân hiệu 2 (phường Phú Diễn)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-phu-dien-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (phường Tây Hồ)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  },
+  {
+   "ten": "Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)",
+   "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có"
+  }
+ ],
+ "cau": [
+  {
+   "id": "B1-01",
+   "vi_tri": "BAI:B1",
+   "dang": "tinh-hop-li-so-nguyen",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1a, TL1b, TL1c",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html",
+    "nguyen_van": "Bài 1(2 điểm). Tính hợp lý nếu có thể a) 45 + (−128) + 55 + 28 … b) (−53 − 23) − (567 + 53) … c) 65.37 + 65.63 − 4³.10²",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ ba biểu thức của Bài 1 Lê Ngọc Hân; không hỏi kết quả cuối (máy tính làm hộ) mà hỏi bước trung gian của cách làm hợp lí. Ý c chỉ lấy phần lũy thừa 4³.10² của biểu thức 65.37 + 65.63 − 4³.10².",
+   "de_bai": "Bài 1. Tính hợp lí nếu có thể: a) 45 + (−128) + 55 + 28; b) (−53 − 23) − (567 + 53); c) 65.37 + 65.63 − 4³.10².",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Ở biểu thức a), nhóm hai số dương với nhau và hai số còn lại với nhau: (45 + 55) + [(−128) + 28]. Gõ giá trị của hai nhóm, theo thứ tự đó.",
+     "kieu": "two",
+     "dap_an": "100; −100",
+     "chap_nhan": [
+      "100; -100",
+      "(100; −100)",
+      "100, −100",
+      "100, -100",
+      "100,−100",
+      "100,-100"
+     ],
+     "loi_giai": [
+      "45 + 55 = 100",
+      "(−128) + 28 = −(128 − 28) = −100 (hai số khác dấu: lấy hiệu phần số, dấu của số có phần số lớn hơn)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "100; −156",
+       "ma": "KHAC_DAU_CONG_PHAN_SO",
+       "lo_hong": "Cộng hai số khác dấu mà cộng phần số rồi lấy dấu âm: (−128) + 28 = −156"
+      },
+      {
+       "dap_an": "100; 100",
+       "ma": "KHAC_DAU_SAI_DAU",
+       "lo_hong": "Lấy hiệu phần số nhưng sai dấu (dấu của số nhỏ hơn)"
+      }
+     ],
+     "manh": "Z3",
+     "nhan_o": [
+      "45 + 55",
+      "(−128) + 28"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bỏ dấu ngoặc trong biểu thức b) (chưa tính), ta được:",
+     "kieu": "choice",
+     "dap_an": "−53 − 23 − 567 − 53",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Ngoặc thứ nhất có dấu − ở trước nhưng là số hạng đầu: giữ nguyên −53 − 23.",
+      "Ngoặc thứ hai có dấu − đằng trước: đổi dấu mọi số hạng trong ngoặc: −567 − 53."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−53 − 23 − 567 + 53",
+       "ma": "CHI_DOI_DAU_DAU",
+       "lo_hong": "Bỏ ngoặc có dấu − chỉ đổi dấu số hạng đầu trong ngoặc"
+      },
+      {
+       "dap_an": "−53 − 23 + 567 + 53",
+       "ma": "KHONG_DOI_DAU",
+       "lo_hong": "Bỏ ngoặc có dấu − mà không đổi dấu số hạng nào"
+      },
+      {
+       "dap_an": "−53 − 23 + 567 − 53",
+       "ma": "DOI_DAU_SAI_CHO",
+       "lo_hong": "Đổi dấu sai số hạng (chỉ đổi số hạng cuối)"
+      }
+     ],
+     "manh": "Z5",
+     "phuong_an": [
+      "−53 − 23 − 567 + 53",
+      "−53 − 23 + 567 + 53",
+      "−53 − 23 − 567 − 53",
+      "−53 − 23 + 567 − 53"
+     ]
+    },
+    {
+     "nhan": "c",
+     "hoi": "Trong biểu thức c), tính 4³.10².",
+     "kieu": "ans",
+     "dap_an": "6400",
+     "chap_nhan": [],
+     "loi_giai": [
+      "4³ = 64; 10² = 100",
+      "64.100 = 6400"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "1200",
+       "ma": "LUY_THUA_NHAN_SO_MU",
+       "lo_hong": "Coi 4³ = 4.3 = 12 (nhân cơ số với số mũ)"
+      },
+      {
+       "dap_an": "1280",
+       "ma": "LUY_THUA_NHAN_SO_MU_2",
+       "lo_hong": "Coi 10² = 10.2 = 20"
+      },
+      {
+       "dap_an": "240",
+       "ma": "LUY_THUA_NHAN_CA_HAI",
+       "lo_hong": "Nhân cơ số với số mũ ở cả hai lũy thừa: 12.20"
+      }
+     ],
+     "manh": "N3"
+    }
+   ],
+   "ban_giay": "Trên giấy em viết các bước nhóm/bỏ ngoặc; giáo viên chấm cách làm, kết quả cuối a) 0, b) −696, c) 100.",
+   "tren_may": "Chị đã chốt: bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài, nên giữ biểu thức như đề thật. Vẫn tách ý để mỗi ý gắn một mảnh: tổng sau khi nhóm, biểu thức sau khi bỏ ngoặc, thừa số trong ngoặc sau khi đặt thừa số chung, một lũy thừa / một ngoặc.",
+   "kieu_hong": [
+    "H2: ý b có 4 phương án theo lưới 2×2 (dấu của 567 × dấu của 53), đoán theo hình thức trúng 25%.",
+    "H2 (đoán): ý b có 4 phương án theo lưới 2×2 (dấu của 567 × dấu của 53), đoán theo hình thức trúng 25%.",
+    "H3: mỗi ý một mảnh (Z3 cộng khác dấu, Z5 dấu ngoặc, N3 lũy thừa)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: 45+55=100; −128+28=−100; (−53−23)−(567+53) = −53−23−567−53 = −696; 4³·10² = 6400; các đáp án sai đôi một khác nhau và khác đáp án đúng."
+  },
+  {
+   "id": "B1-02",
+   "vi_tri": "BAI:B1",
+   "dang": "dat-thua-so-chung-so-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1c, TL1d",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+    "nguyen_van": "c) 35.(−17) + (−35).83 … d) 18 + 50 : (−2) − 1²⁰²⁵",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ hai biểu thức của Bài 1 Đỗ Ngọc Du. Ý a hỏi thừa số trong ngoặc sau khi đặt 35 làm thừa số chung (đo đúng lỗi Z6 \"đặt thừa số chung sai dấu\" với chính biểu thức này). Ý b giữ hỏi kết quả vì lỗi cần đo là thứ tự phép tính và dấu của thương.",
+   "de_bai": "Bài 1. Thực hiện phép tính: a) 35.(−17) + (−35).83; b) 18 + 50 : (−2) − 1²⁰²⁵.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Viết biểu thức a) dưới dạng 35.A. Tìm A.",
+     "kieu": "ans",
+     "dap_an": "−100",
+     "chap_nhan": [
+      "-100"
+     ],
+     "loi_giai": [
+      "(−35).83 = 35.(−83)",
+      "35.(−17) + 35.(−83) = 35.(−17 − 83) = 35.(−100)",
+      "A = −100"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "66",
+       "ma": "DAT_TSC_SAI_DAU",
+       "lo_hong": "Coi (−35).83 như 35.83 khi đặt thừa số chung: 35.(−17 + 83)"
+      },
+      {
+       "dap_an": "100",
+       "ma": "MAT_DAU_AM",
+       "lo_hong": "Bỏ cả hai dấu âm: 35.(17 + 83)"
+      },
+      {
+       "dap_an": "−66",
+       "ma": "DAT_TSC_SAI_DAU_2",
+       "lo_hong": "Đổi dấu nhầm số hạng đầu: 35.(17 − 83)"
+      }
+     ],
+     "manh": "Z6"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tính giá trị biểu thức b).",
+     "kieu": "ans",
+     "dap_an": "−8",
+     "chap_nhan": [
+      "-8"
+     ],
+     "loi_giai": [
+      "Chia trước: 50 : (−2) = −25; 1²⁰²⁵ = 1",
+      "18 + (−25) − 1 = −8"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−35",
+       "ma": "TRAI_SANG_PHAI",
+       "lo_hong": "Làm từ trái sang phải: (18 + 50) : (−2) − 1"
+      },
+      {
+       "dap_an": "−2032",
+       "ma": "LUY_THUA_1",
+       "lo_hong": "Coi 1²⁰²⁵ = 2025"
+      },
+      {
+       "dap_an": "42",
+       "ma": "CHIA_SAI_DAU",
+       "lo_hong": "50 : (−2) = 25 (chia khác dấu ra dương)"
+      }
+     ],
+     "manh": "N4"
+    }
+   ],
+   "ban_giay": "Trên giấy chấm từng dòng; kết quả a) −3500, b) −8.",
+   "tren_may": "Chị đã chốt: bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài, nên giữ biểu thức như đề thật. Vẫn tách ý để mỗi ý gắn một mảnh: tổng sau khi nhóm, biểu thức sau khi bỏ ngoặc, thừa số trong ngoặc sau khi đặt thừa số chung, một lũy thừa / một ngoặc.",
+   "kieu_hong": [
+    "H3: đáp án sai 42 ở ý b là lỗi dấu (Z6), không phải thứ tự; mã CHIA_SAI_DAU ghi rõ để không đổ cho N4."
+   ],
+   "phut": 2.5,
+   "kiem_tra": "Python: 35·(−17) + (−35)·83 = −3500 = 35·(−100); 18 + 50:(−2) − 1 = −8; (18+50):(−2) − 1 = −35; 18 − 25 − 2025 = −2032; 18 + 25 − 1 = 42."
+  },
+  {
+   "id": "B1-03",
+   "vi_tri": "BAI:B1",
+   "dang": "nhom-so-hang-thua-so-chung-ngoac-nhieu-tang",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1b, TL1c, TL1d",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "b) – 36 + 95 + 136 + (– 95) … c) 68. 18 + 68. 33 + 68. 49 … d) 80 : [(63 − 5.3²).2 + 4⁶ : 4⁵]",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Giữ ba biểu thức của Bài 1 Ngô Gia Tự. Ý a, b hỏi tổng sau khi nhóm / tổng trong ngoặc sau khi đặt thừa số chung; ý c hỏi giá trị ngoặc vuông thay cho kết quả cuối. Vòng 2: đổi 68.49 thành 68.39 ở biểu thức b) để A = 90, không trùng A = 100 của B1-04 và không còn đáp số tròn trăm dễ đoán.",
+   "de_bai": "Bài 1. Thực hiện phép tính: a) –36 + 95 + 136 + (–95); b) 68.18 + 68.33 + 68.39; c) 80 : [(63 − 5.3²).2 + 4⁶ : 4⁵].",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Ở biểu thức a), ghép [(−36) + 136] và [95 + (−95)]. Gõ giá trị của hai nhóm, theo thứ tự đó.",
+     "kieu": "two",
+     "dap_an": "100; 0",
+     "chap_nhan": [
+      "100; 0",
+      "100, 0",
+      "100,0"
+     ],
+     "loi_giai": [
+      "(−36) + 136 = 136 − 36 = 100",
+      "95 + (−95) = 0 (hai số đối)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−172; 0",
+       "ma": "KHAC_DAU_CONG_PHAN_SO",
+       "lo_hong": "Cộng hai số khác dấu mà cộng phần số rồi lấy dấu âm"
+      },
+      {
+       "dap_an": "100; 190",
+       "ma": "SO_DOI",
+       "lo_hong": "95 + (−95) tính thành 190 (bỏ dấu âm)"
+      }
+     ],
+     "manh": "Z3",
+     "nhan_o": [
+      "(−36) + 136",
+      "95 + (−95)"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Viết biểu thức b) dưới dạng 68.A. Tìm A.",
+     "kieu": "ans",
+     "dap_an": "90",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Ba số hạng có chung thừa số 68: 68.(18 + 33 + 39)",
+      "A = 18 + 33 + 39 = 90"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "51",
+       "ma": "QUEN_SO_HANG",
+       "lo_hong": "Đặt thừa số chung rồi quên số hạng cuối: 68.(18 + 33)"
+      },
+      {
+       "dap_an": "72",
+       "ma": "QUEN_SO_HANG_DAU",
+       "lo_hong": "Quên số hạng đầu: 68.(33 + 39)"
+      }
+     ],
+     "manh": "N2"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Ở biểu thức c), tính giá trị trong ngoặc vuông: (63 − 5.3²).2 + 4⁶ : 4⁵.",
+     "kieu": "ans",
+     "dap_an": "40",
+     "chap_nhan": [],
+     "loi_giai": [
+      "3² = 9; 5.9 = 45; 63 − 45 = 18; 18.2 = 36",
+      "4⁶ : 4⁵ = 4",
+      "36 + 4 = 40 (kết quả cả biểu thức 80 : 40 = 2)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "70",
+       "ma": "LUY_THUA_NHAN_SO_MU",
+       "lo_hong": "Coi 3² = 6 (lỗi N3)"
+      },
+      {
+       "dap_an": "1048",
+       "ma": "TRU_TRUOC_NHAN",
+       "lo_hong": "Trừ trước rồi mới nhân: (63 − 5).3²"
+      }
+     ],
+     "manh": "N4"
+    }
+   ],
+   "ban_giay": "Trên giấy chấm cách nhóm và từng dòng; kết quả a) 100, b) 6120, c) 2.",
+   "tren_may": "Chị đã chốt: bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài, nên giữ biểu thức như đề thật. Vẫn tách ý để mỗi ý gắn một mảnh: tổng sau khi nhóm, biểu thức sau khi bỏ ngoặc, thừa số trong ngoặc sau khi đặt thừa số chung, một lũy thừa / một ngoặc.",
+   "kieu_hong": [
+    "H3: ý c có đáp án sai 70 thuộc mảnh N3; mã ghi rõ.",
+    "H6 (vòng 2): A = 90, khác A = 100 ở B1-04."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: −36+136 = 100; 95−95 = 0; 68·(18+33+39) = 6120 = 68·90; (63−5·9)·2 + 4⁶:4⁵ = 40; (63−5·6)·2+4 = 70; (63−5)·9·2+4 = 1048."
+  },
+  {
+   "id": "B1-04",
+   "vi_tri": "BAI:B1",
+   "dang": "bo-ngoac-thua-so-an-luy-thua",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngọc Thụy (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1b, TL1c, TL1d",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+    "nguyen_van": "b) 2025 − (122 + 2025) + (122 − 325) … c) 63.79 + 79.38 − 79 … d) [137 − 12.(2026 − 2025)¹⁷] − 5¹² : 5¹⁰",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": false
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ ba biểu thức của Câu 1 Ngọc Thụy. Ý a hỏi biểu thức sau khi bỏ hai ngoặc (một ngoặc có dấu −, một ngoặc có dấu +); ý b đo việc nhận ra −79 = −79.1 khi đặt thừa số chung; ý c lấy phép chia hai lũy thừa cùng cơ số trong biểu thức d). Vòng 2: đánh lại nhãn biểu thức a), b), c) cho khớp với ý a, b, c (trong đề gốc là b), c), d)).",
+   "de_bai": "Câu 1. Thực hiện phép tính (tính hợp lí nếu có thể): a) 2025 − (122 + 2025) + (122 − 325); b) 63.79 + 79.38 − 79; c) [137 − 12.(2026 − 2025)¹⁷] − 5¹² : 5¹⁰.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Bỏ các dấu ngoặc trong biểu thức a) (chưa tính), ta được:",
+     "kieu": "choice",
+     "dap_an": "2025 − 122 − 2025 + 122 − 325",
+     "chap_nhan": [],
+     "loi_giai": [
+      "Ngoặc có dấu − đằng trước: đổi dấu mọi số hạng: −122 − 2025",
+      "Ngoặc có dấu + đằng trước: giữ nguyên: +122 − 325"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2025 − 122 + 2025 + 122 − 325",
+       "ma": "CHI_DOI_DAU_DAU",
+       "lo_hong": "Ngoặc có dấu −: chỉ đổi dấu số hạng đầu"
+      },
+      {
+       "dap_an": "2025 + 122 + 2025 + 122 − 325",
+       "ma": "KHONG_DOI_DAU",
+       "lo_hong": "Ngoặc có dấu −: không đổi dấu số hạng nào"
+      },
+      {
+       "dap_an": "2025 − 122 − 2025 − 122 + 325",
+       "ma": "DOI_DAU_NGOAC_CONG",
+       "lo_hong": "Đổi dấu cả các số hạng trong ngoặc có dấu + đằng trước"
+      }
+     ],
+     "manh": "Z5",
+     "phuong_an": [
+      "2025 − 122 + 2025 + 122 − 325",
+      "2025 − 122 − 2025 + 122 − 325",
+      "2025 + 122 + 2025 + 122 − 325",
+      "2025 − 122 − 2025 − 122 + 325"
+     ]
+    },
+    {
+     "nhan": "b",
+     "hoi": "Viết biểu thức b) dưới dạng 79.A. Tìm A.",
+     "kieu": "ans",
+     "dap_an": "100",
+     "chap_nhan": [],
+     "loi_giai": [
+      "79 = 79.1",
+      "63.79 + 79.38 − 79.1 = 79.(63 + 38 − 1) = 79.100",
+      "A = 100"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "101",
+       "ma": "QUEN_SO_HANG_79",
+       "lo_hong": "Không coi −79 là −79.1, bỏ quên số hạng này: 79.(63 + 38)"
+      },
+      {
+       "dap_an": "102",
+       "ma": "SAI_DAU_79",
+       "lo_hong": "Viết −79 thành +1 trong ngoặc: 79.(63 + 38 + 1)"
+      }
+     ],
+     "manh": "N2"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Trong biểu thức c), tính 5¹² : 5¹⁰.",
+     "kieu": "ans",
+     "dap_an": "25",
+     "chap_nhan": [
+      "5^2",
+      "5²"
+     ],
+     "loi_giai": [
+      "Chia hai lũy thừa cùng cơ số: trừ số mũ: 5¹² : 5¹⁰ = 5² = 25"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "1",
+       "ma": "CHIA_CO_SO",
+       "lo_hong": "Chia cơ số cho nhau: 5¹² : 5¹⁰ = 1¹²⁻¹⁰ = 1"
+      },
+      {
+       "dap_an": "10",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Coi 5² = 5.2 = 10"
+      }
+     ],
+     "manh": "N3"
+    }
+   ],
+   "ban_giay": "Trên giấy chấm từng dòng; kết quả b) −325, c) 7900, d) 100.",
+   "tren_may": "Chị đã chốt: bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài, nên giữ biểu thức như đề thật. Vẫn tách ý để mỗi ý gắn một mảnh: tổng sau khi nhóm, biểu thức sau khi bỏ ngoặc, thừa số trong ngoặc sau khi đặt thừa số chung, một lũy thừa / một ngoặc.",
+   "kieu_hong": [
+    "H6: ý a khác B1-01b: có cả ngoặc có dấu + (bẫy đổi dấu thừa), các số hạng triệt tiêu được.",
+    "H2: ý b đáp số 100 dễ đoán; đáp án sai 101 bắt đúng lỗi quên −79.1."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: 2025−(122+2025)+(122−325) = −325 = 2025−122−2025+122−325; 63·79+79·38−79 = 7900 = 79·100; 5¹²:5¹⁰ = 25."
+  },
+  {
+   "id": "B2-01",
+   "vi_tri": "BAI:B2",
+   "dang": "tim-x-mot-lop-hai-lop",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2a, TL2b, TL2c",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 2: (1,5 điểm) Tìm số nguyên x, biết: a) x – 3 = –5 … b) 3.(x – 9) = 45 … c) 13 + (x – 7) : 4 = 18",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba câu.",
+   "de_bai": "Bài 2. Tìm số nguyên x, biết: a) x – 3 = –5; b) 3.(x – 9) = 45; c) 13 + (x – 7) : 4 = 18.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tìm x: x – 3 = –5.",
+     "kieu": "ans",
+     "dap_an": "−2",
+     "chap_nhan": [
+      "-2"
+     ],
+     "loi_giai": [
+      "x = −5 + 3 = −2"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−8",
+       "ma": "CHUYEN_VE_SAI_DAU",
+       "lo_hong": "x = −5 − 3"
+      },
+      {
+       "dap_an": "2",
+       "ma": "MAT_DAU",
+       "lo_hong": "Bỏ dấu âm: x = 5 − 3"
+      }
+     ],
+     "manh": "Z7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tìm x: 3.(x – 9) = 45.",
+     "kieu": "ans",
+     "dap_an": "24",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x − 9 = 45 : 3 = 15",
+      "x = 15 + 9 = 24"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "6",
+       "ma": "PHEP_NGUOC_SAI",
+       "lo_hong": "x − 9 = 15 rồi trừ 9: x = 15 − 9"
+      },
+      {
+       "dap_an": "12",
+       "ma": "GO_SAI_THU_TU",
+       "lo_hong": "Gỡ lớp trong trước: 45 − 9 = 36, x = 36 : 3"
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tìm x: 13 + (x – 7) : 4 = 18.",
+     "kieu": "ans",
+     "dap_an": "27",
+     "chap_nhan": [],
+     "loi_giai": [
+      "(x − 7) : 4 = 18 − 13 = 5",
+      "x − 7 = 5.4 = 20",
+      "x = 27"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "12",
+       "ma": "QUEN_NHAN",
+       "lo_hong": "Bỏ sót phép chia 4: x − 7 = 5"
+      },
+      {
+       "dap_an": "66",
+       "ma": "GO_SAI_THU_TU",
+       "lo_hong": "Nhân 4 trước khi trừ 13: 13 + (x − 7) = 72"
+      }
+     ],
+     "manh": "N5"
+    }
+   ],
+   "ban_giay": "Trên giấy chấm từng dòng và dòng kết luận.",
+   "tren_may": "Em gõ x (một số hoặc nhiều số cách nhau bằng ;), không hiện số ô theo số nghiệm (A10). Mỗi ý là một câu tìm x của đề, gắn một mảnh; số liệu giữ như đề vì mỗi lỗi hay gặp ra một đáp số khác nhau. Máy tính cầm tay không giải hộ được dạng này (phải thử).",
+   "kieu_hong": [
+    "H3: ý a đo dấu (Z7), ý b, c đo thứ tự gỡ và phép ngược (N5)."
+   ],
+   "phut": 2.5,
+   "kiem_tra": "Python duyệt x ∈ [−500; 500): a) {−2}, b) {24}, c) {27}."
+  },
+  {
+   "id": "B2-02",
+   "vi_tri": "BAI:B2",
+   "dang": "tim-x-so-nguyen-ngoac-tich",
+   "nguon": [
+    {
+     "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+     "nam_hoc": "2025-2026",
+     "cau": "TL2b, TL2d",
+     "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+     "nguyen_van": "b) 100 − 2.(1 − x) = 16 … d) 2(x + 1) − 5(x + 1) = 12",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": true
+    },
+    {
+     "de": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+     "nam_hoc": "2025-2026",
+     "cau": "TL2c",
+     "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+     "nguyen_van": "c) (x − 3)(2x − 8) = 0",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": false
+    }
+   ],
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba câu (hai câu Đỗ Ngọc Du, một câu Ngọc Lâm).",
+   "de_bai": "Tìm số nguyên x, biết: a) 100 − 2.(1 − x) = 16; b) (x − 3)(2x − 8) = 0; c) 2(x + 1) − 5(x + 1) = 12.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tìm x: 100 − 2.(1 − x) = 16.",
+     "kieu": "ans",
+     "dap_an": "−41",
+     "chap_nhan": [
+      "-41"
+     ],
+     "loi_giai": [
+      "2.(1 − x) = 100 − 16 = 84",
+      "1 − x = 42",
+      "x = 1 − 42 = −41"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "41",
+       "ma": "TIM_SO_TRU",
+       "lo_hong": "1 − x = 42 rồi x = 42 − 1 (tìm số trừ như số hạng)"
+      }
+     ],
+     "manh": "Z7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tìm x: (x − 3)(2x − 8) = 0 (gõ các giá trị cách nhau bởi dấu ;).",
+     "kieu": "ans",
+     "dap_an": "3; 4",
+     "chap_nhan": [
+      "3;4",
+      "4; 3",
+      "4;3",
+      "{3; 4}",
+      "{4; 3}",
+      "3, 4",
+      "{3, 4}",
+      "3,4",
+      "{3,4}",
+      "4, 3",
+      "{4, 3}",
+      "4,3",
+      "{4,3}"
+     ],
+     "loi_giai": [
+      "x − 3 = 0 hoặc 2x − 8 = 0",
+      "x = 3 hoặc x = 4"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3",
+       "ma": "MOT_NGHIEM",
+       "lo_hong": "Chỉ xét một thừa số bằng 0"
+      },
+      {
+       "dap_an": "3; 6",
+       "ma": "PHEP_NGUOC_SAI",
+       "lo_hong": "2x = 8 ⇒ x = 8 − 2"
+      },
+      {
+       "dap_an": "−3; −4",
+       "ma": "DOI_DAU",
+       "lo_hong": "Lấy số đối của nghiệm"
+      }
+     ],
+     "manh": "Z7",
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, dấu − hoặc -"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tìm x: 2(x + 1) − 5(x + 1) = 12.",
+     "kieu": "ans",
+     "dap_an": "−5",
+     "chap_nhan": [
+      "-5"
+     ],
+     "loi_giai": [
+      "(x + 1).(2 − 5) = 12",
+      "−3.(x + 1) = 12",
+      "x + 1 = −4, x = −5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3",
+       "ma": "SAI_DAU_TSC",
+       "lo_hong": "2 − 5 = 3 (sai dấu): 3(x + 1) = 12"
+      },
+      {
+       "dap_an": "−3",
+       "ma": "CHUYEN_VE_SAI",
+       "lo_hong": "x + 1 = −4 ⇒ x = −4 + 1"
+      }
+     ],
+     "manh": "Z7"
+    }
+   ],
+   "ban_giay": "Trên giấy chấm từng dòng; ý b có 0,25 riêng cho dòng kết luận x ∈ {3; 4}.",
+   "tren_may": "Em gõ x (một số hoặc nhiều số cách nhau bằng ;), không hiện số ô theo số nghiệm (A10). Mỗi ý là một câu tìm x của đề, gắn một mảnh; số liệu giữ như đề vì mỗi lỗi hay gặp ra một đáp số khác nhau. Máy tính cầm tay không giải hộ được dạng này (phải thử).",
+   "kieu_hong": [
+    "A10: ý b không hiện 2 ô; em gõ mọi giá trị cách nhau bằng ;.",
+    "Ý a chỉ giữ một mã lỗi chắc chắn (tìm số trừ: x = 42 − 1); các cách bỏ ngoặc sai khác không ra số nguyên hoặc trùng đáp số."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python duyệt x ∈ [−500; 500): a) {−41}, b) {3; 4}, c) {−5}. Mã lỗi: 1 − x = 42 ⇒ x = 41 (sai); 3(x + 1) = 12 ⇒ x = 3; x + 1 = −4 ⇒ x = −3 (sai)."
+  },
+  {
+   "id": "B2-03",
+   "vi_tri": "BAI:B2",
+   "dang": "tim-x-luy-thua",
+   "nguon": [
+    {
+     "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+     "nam_hoc": "2025-2026",
+     "cau": "TL2.2b",
+     "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+     "nguyen_van": "b) (x + 1)² = 1³ + 2³ + 3³",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": true
+    },
+    {
+     "de": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
+     "nam_hoc": "2025-2026",
+     "cau": "TL2c",
+     "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html",
+     "nguyen_van": "c) 2ˣ⁺³.2² = 2².3 + 20",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": true
+    },
+    {
+     "de": "Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)",
+     "nam_hoc": "2026-2027",
+     "cau": "TL3c",
+     "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+     "nguyen_van": "c) 5ˣ − 19 = 106.",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "GK1",
+     "co_bieu_diem": true
+    }
+   ],
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba câu (Ngô Sĩ Liên, Lê Ngọc Hân, Tiên Dương). Câu Lê Ngọc Hân có nghiệm x = 0: bắt lỗi cho rằng \"không có x\".",
+   "de_bai": "Tìm số tự nhiên x, biết: a) (x + 1)² = 1³ + 2³ + 3³; b) 2ˣ⁺³.2² = 2².3 + 20; c) 5ˣ − 19 = 106.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tìm x: (x + 1)² = 1³ + 2³ + 3³.",
+     "kieu": "ans",
+     "dap_an": "5",
+     "chap_nhan": [],
+     "loi_giai": [
+      "1³ + 2³ + 3³ = 1 + 8 + 27 = 36 = 6²",
+      "x + 1 = 6, x = 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "17",
+       "ma": "BINH_PHUONG_NHAN_2",
+       "lo_hong": "Coi (x + 1)² = 2(x + 1): x + 1 = 18"
+      },
+      {
+       "dap_an": "35",
+       "ma": "QUEN_KHAI",
+       "lo_hong": "Quên khai lũy thừa: x + 1 = 36"
+      }
+     ],
+     "manh": "N5"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tìm x: 2ˣ⁺³.2² = 2².3 + 20.",
+     "kieu": "ans",
+     "dap_an": "0",
+     "chap_nhan": [
+      "x = 0"
+     ],
+     "loi_giai": [
+      "2².3 + 20 = 32 = 2⁵",
+      "2ˣ⁺³.2² = 2ˣ⁺⁵ ⇒ x + 5 = 5 ⇒ x = 0"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "QUEN_THUA_SO_2MU2",
+       "lo_hong": "Bỏ quên 2²: 2ˣ⁺³ = 2⁵"
+      },
+      {
+       "dap_an": "NONE",
+       "ma": "NHAN_SO_MU_HOAC_BO_X0",
+       "lo_hong": "Cho rằng không có số tự nhiên x (nhân số mũ 2(x + 3) = 5, hoặc không nhận x = 0 là nghiệm)"
+      }
+     ],
+     "manh": "N3"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tìm x: 5ˣ − 19 = 106.",
+     "kieu": "ans",
+     "dap_an": "3",
+     "chap_nhan": [],
+     "loi_giai": [
+      "5ˣ = 125 = 5³",
+      "x = 3"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "25",
+       "ma": "LUY_THUA_THANH_NHAN",
+       "lo_hong": "Coi 5ˣ là 5.x: 5x = 125"
+      }
+     ],
+     "manh": "N5"
+    }
+   ],
+   "ban_giay": "Trên giấy chấm từng dòng và kết luận.",
+   "tren_may": "Em gõ x (một số hoặc nhiều số cách nhau bằng ;), không hiện số ô theo số nghiệm (A10). Mỗi ý là một câu tìm x của đề, gắn một mảnh; số liệu giữ như đề vì mỗi lỗi hay gặp ra một đáp số khác nhau. Máy tính cầm tay không giải hộ được dạng này (phải thử).",
+   "kieu_hong": [
+    "H1: ý b có đáp án đúng x = 0; em biết làm sẽ gõ 0. Cần nút \"Không có giá trị nào\" cho mọi câu (không chỉ câu vô nghiệm) để không lộ.",
+    "Ý b: mã NHAN_SO_MU thường dẫn tới \"không có x\" chứ không ra số; ghi mã cho nút \"Không có\" thay vì −1."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: a) duyệt x ∈ [0;100): {5}; b) {0}; c) {3}."
+  },
+  {
+   "id": "B2-04",
+   "vi_tri": "BAI:B2",
+   "dang": "tim-x-uoc-chung",
+   "nguon": [
+    {
+     "de": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+     "nam_hoc": "2025-2026",
+     "cau": "TL2d",
+     "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+     "nguyen_van": "d) 48 ⋮ x và 36 ⋮ x và x là lớn nhất",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": false
+    },
+    {
+     "de": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+     "nam_hoc": "2025-2026",
+     "cau": "TL2d",
+     "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+     "nguyen_van": "d) 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": true
+    },
+    {
+     "de": "Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)",
+     "nam_hoc": "2026-2027",
+     "cau": "TL3d",
+     "url": "https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html",
+     "nguyen_van": "d) x ∈ Ư(30) và x ≤ 13.",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "GK1",
+     "co_bieu_diem": true
+    }
+   ],
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba câu (Ngọc Lâm, Ái Mộ, Tiên Dương); ba kiểu điều kiện khác nhau: lớn nhất, khoảng 1 < x ≤ 9, x ≤ 13.",
+   "de_bai": "Tìm số tự nhiên x, biết: a) 48 ⋮ x và 36 ⋮ x và x là lớn nhất; b) 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9; c) x ∈ Ư(30) và x ≤ 13.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tìm x: 48 ⋮ x và 36 ⋮ x và x là lớn nhất.",
+     "kieu": "ans",
+     "dap_an": "12",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x = ƯCLN(48, 36)",
+      "48 = 2⁴.3; 36 = 2².3² ⇒ ƯCLN = 2².3 = 12"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "144",
+       "ma": "UCLN_LAY_MU_LON",
+       "lo_hong": "Lấy số mũ lớn nhất (thành BCNN): 2⁴.3²"
+      },
+      {
+       "dap_an": "6",
+       "ma": "UCLN_THIEU",
+       "lo_hong": "Lấy thiếu thừa số: 2.3"
+      }
+     ],
+     "manh": "C5"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tìm x: 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9 (gõ các giá trị cách nhau bởi dấu ;).",
+     "kieu": "ans",
+     "dap_an": "2; 3; 6; 9",
+     "chap_nhan": [
+      "2;3;6;9",
+      "9; 6; 3; 2",
+      "9;6;3;2",
+      "{2; 3; 6; 9}",
+      "{9; 6; 3; 2}",
+      "2, 3, 6, 9",
+      "{2, 3, 6, 9}",
+      "2,3,6,9",
+      "{2,3,6,9}",
+      "9, 6, 3, 2",
+      "{9, 6, 3, 2}",
+      "9,6,3,2",
+      "{9,6,3,2}"
+     ],
+     "loi_giai": [
+      "ƯCLN(36, 54) = 18; ƯC(36, 54) = Ư(18) = {1; 2; 3; 6; 9; 18}",
+      "Kết hợp 1 < x ≤ 9: x ∈ {2; 3; 6; 9}"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "1; 2; 3; 6; 9",
+       "ma": "QUEN_DK_DUOI",
+       "lo_hong": "Không loại x = 1 (1 < x)"
+      },
+      {
+       "dap_an": "2; 3; 6",
+       "ma": "BANG_THANH_NHO",
+       "lo_hong": "Đọc x ≤ 9 thành x < 9"
+      },
+      {
+       "dap_an": "2; 3; 6; 9; 18",
+       "ma": "BO_DK_TREN",
+       "lo_hong": "Bỏ điều kiện x ≤ 9"
+      }
+     ],
+     "manh": "C5",
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, dấu − hoặc -"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tìm x: x ∈ Ư(30) và x ≤ 13 (gõ các giá trị cách nhau bởi dấu ;).",
+     "kieu": "ans",
+     "dap_an": "1; 2; 3; 5; 6; 10",
+     "chap_nhan": [
+      "10; 6; 5; 3; 2; 1",
+      "10;6;5;3;2;1",
+      "1;2;3;5;6;10",
+      "{10; 6; 5; 3; 2; 1}",
+      "{1; 2; 3; 5; 6; 10}",
+      "1, 2, 3, 5, 6, 10",
+      "{1, 2, 3, 5, 6, 10}",
+      "1,2,3,5,6,10",
+      "{1,2,3,5,6,10}",
+      "10, 6, 5, 3, 2, 1",
+      "{10, 6, 5, 3, 2, 1}",
+      "10,6,5,3,2,1",
+      "{10,6,5,3,2,1}"
+     ],
+     "loi_giai": [
+      "Ư(30) = {1; 2; 3; 5; 6; 10; 15; 30}",
+      "x ≤ 13: x ∈ {1; 2; 3; 5; 6; 10}"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2; 3; 5; 6; 10",
+       "ma": "QUEN_UOC_1",
+       "lo_hong": "Quên 1 là ước của mọi số"
+      },
+      {
+       "dap_an": "1; 2; 3; 5; 6; 10; 15; 30",
+       "ma": "QUEN_DK",
+       "lo_hong": "Không kết hợp điều kiện x ≤ 13"
+      },
+      {
+       "dap_an": "1; 2; 3; 5; 6",
+       "ma": "THIEU_UOC",
+       "lo_hong": "Liệt kê ước thiếu 10"
+      }
+     ],
+     "manh": "C1",
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, dấu − hoặc -"
+    }
+   ],
+   "ban_giay": "Trên giấy: lập luận x = ƯCLN / x ∈ ƯC, phân tích, liệt kê, kết hợp điều kiện, kết luận.",
+   "tren_may": "Em gõ x (một số hoặc nhiều số cách nhau bằng ;), không hiện số ô theo số nghiệm (A10). Mỗi ý là một câu tìm x của đề, gắn một mảnh; số liệu giữ như đề vì mỗi lỗi hay gặp ra một đáp số khác nhau. Máy tính cầm tay không giải hộ được dạng này (phải thử). Tập hợp chấp nhận có hoặc không có ngoặc { }, thứ tự tuỳ ý.",
+   "kieu_hong": [
+    "H1: chấm tập hợp không phụ thuộc thứ tự, có/không ngoặc.",
+    "H6: ba điều kiện khác nhau."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: ƯCLN(48,36)=12; ƯC(36,54) ∩ (1;9] = {2,3,6,9}; Ư(30) ∩ [0;13] = {1,2,3,5,6,10}."
+  },
+  {
+   "id": "B2-05",
+   "vi_tri": "BAI:B2",
+   "dang": "tim-x-boi-chung",
+   "nguon": [
+    {
+     "de": "Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ",
+     "nam_hoc": "2024-2025",
+     "cau": "TL2c",
+     "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+     "nguyen_van": "c) x ⋮ 10; x ⋮ 16; x ⋮ 32 và 200 < x < 380",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "HK1",
+     "co_bieu_diem": true
+    },
+    {
+     "de": "Đề giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (phường Tây Hồ)",
+     "nam_hoc": "2026-2027",
+     "cau": "TL3d",
+     "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html",
+     "nguyen_van": "d) x ⋮ 12 và 20 < x ≤ 50",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "GK1",
+     "co_bieu_diem": true
+    },
+    {
+     "de": "Đề giữa HK1 Toán 6, THCS Phú Diễn – Phân hiệu 2 (phường Phú Diễn)",
+     "nam_hoc": "2026-2027",
+     "cau": "TL2d",
+     "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-phu-dien-ha-noi.html",
+     "nguyen_van": "d) x là bội của 17 và 31 ≤ x ≤ 100",
+     "do_tin_cay": "nguyen-van",
+     "loai_de": "GK1",
+     "co_bieu_diem": true
+    }
+   ],
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên ba câu (Chương Mỹ, Tây Hồ, Phú Diễn).",
+   "de_bai": "Tìm số tự nhiên x, biết: a) x ⋮ 10; x ⋮ 16; x ⋮ 32 và 200 < x < 380; b) x ⋮ 12 và 20 < x ≤ 50; c) x là bội của 17 và 31 ≤ x ≤ 100.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tìm x: x ⋮ 10; x ⋮ 16; x ⋮ 32 và 200 < x < 380.",
+     "kieu": "ans",
+     "dap_an": "320",
+     "chap_nhan": [],
+     "loi_giai": [
+      "x ∈ BC(10, 16, 32); BCNN = 2⁵.5 = 160",
+      "BC = {0; 160; 320; 480; …}; 200 < x < 380 ⇒ x = 320"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "160",
+       "ma": "BCNN_QUEN_KHOANG",
+       "lo_hong": "Trả lời BCNN, không đối chiếu khoảng"
+      },
+      {
+       "dap_an": "5120",
+       "ma": "BCNN_NHAN_TICH",
+       "lo_hong": "Nhân các số: 10.16.32"
+      },
+      {
+       "dap_an": "480",
+       "ma": "CHON_SAI_BOI",
+       "lo_hong": "Chọn sai bội (ngoài khoảng)"
+      }
+     ],
+     "manh": "C6"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tìm x: x ⋮ 12 và 20 < x ≤ 50 (gõ các giá trị cách nhau bởi dấu ;).",
+     "kieu": "ans",
+     "dap_an": "24; 36; 48",
+     "chap_nhan": [
+      "24;36;48",
+      "48; 36; 24",
+      "48;36;24",
+      "{24; 36; 48}",
+      "{48; 36; 24}",
+      "24, 36, 48",
+      "{24, 36, 48}",
+      "24,36,48",
+      "{24,36,48}",
+      "48, 36, 24",
+      "{48, 36, 24}",
+      "48,36,24",
+      "{48,36,24}"
+     ],
+     "loi_giai": [
+      "B(12) = {0; 12; 24; 36; 48; 60; …}",
+      "20 < x ≤ 50: x ∈ {24; 36; 48}"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "0; 12; 24; 36; 48",
+       "ma": "QUEN_DK_DUOI",
+       "lo_hong": "Không loại các bội ≤ 20"
+      },
+      {
+       "dap_an": "24; 36",
+       "ma": "THIEU_BOI",
+       "lo_hong": "Liệt kê bội thiếu 48"
+      }
+     ],
+     "manh": "C1",
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, dấu − hoặc -"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tìm x: x là bội của 17 và 31 ≤ x ≤ 100 (gõ các giá trị cách nhau bởi dấu ;).",
+     "kieu": "ans",
+     "dap_an": "34; 51; 68; 85",
+     "chap_nhan": [
+      "34;51;68;85",
+      "85; 68; 51; 34",
+      "85;68;51;34",
+      "{34; 51; 68; 85}",
+      "{85; 68; 51; 34}",
+      "34, 51, 68, 85",
+      "{34, 51, 68, 85}",
+      "34,51,68,85",
+      "{34,51,68,85}",
+      "85, 68, 51, 34",
+      "{85, 68, 51, 34}",
+      "85,68,51,34",
+      "{85,68,51,34}"
+     ],
+     "loi_giai": [
+      "B(17) = {0; 17; 34; 51; 68; 85; 102; …}",
+      "31 ≤ x ≤ 100: x ∈ {34; 51; 68; 85}"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "17; 34; 51; 68; 85",
+       "ma": "QUEN_DK_DUOI",
+       "lo_hong": "Không loại 17 < 31"
+      },
+      {
+       "dap_an": "34; 51; 68; 85; 102",
+       "ma": "QUEN_DK_TREN",
+       "lo_hong": "Giữ 102 > 100"
+      }
+     ],
+     "manh": "C1",
+     "cham": "tap-hop: thứ tự tuỳ ý, có hoặc không có { }, dấu − hoặc -"
+    }
+   ],
+   "ban_giay": "Trên giấy: x ∈ BC / x ∈ B(…), liệt kê, kết hợp điều kiện, kết luận.",
+   "tren_may": "Em gõ x (một số hoặc nhiều số cách nhau bằng ;), không hiện số ô theo số nghiệm (A10). Mỗi ý là một câu tìm x của đề, gắn một mảnh; số liệu giữ như đề vì mỗi lỗi hay gặp ra một đáp số khác nhau. Máy tính cầm tay không giải hộ được dạng này (phải thử).",
+   "kieu_hong": [
+    "H2: ý a không lộ BCNN (đề không nói \"tìm BCNN\").",
+    "H6: khác B3 (bài lời văn): ở đây đề cho sẵn x ⋮ …, chỉ đo C6/C1, không đo nhận dạng."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: BCNN(10,16,32)=160; bội trong (200;380) = {320}; bội 12 trong (20;50] = {24,36,48}; bội 17 trong [31;100] = {34,51,68,85}."
+  },
+  {
+   "id": "B3-01",
+   "vi_tri": "BAI:B3",
+   "dang": "bc-trong-khoang",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html",
+    "nguyen_van": "Bài 3 (1,5 điểm). Khối 6 của một trường THCS đi tham quan dã ngoại. Nếu chia số học sinh thành các đội sao cho mỗi đội có 12 bạn, 18 bạn và 30 bạn thì đều vừa đủ không thừa bạn nào. Biết số học sinh khối 6 trong khoảng từ 500 đến 700 em. Tính số học sinh khối 6 của trường đó đi tham quan dã ngoại.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; tách 3 ý.",
+   "de_bai": "Khối 6 của một trường THCS đi tham quan dã ngoại. Nếu chia số học sinh thành các đội sao cho mỗi đội có 12 bạn, 18 bạn và 30 bạn thì đều vừa đủ không thừa bạn nào. Biết số học sinh khối 6 trong khoảng từ 500 đến 700 em. Tính số học sinh khối 6 của trường đó đi tham quan dã ngoại.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Số học sinh khối 6 đi tham quan là gì của các số 12, 18, 30?",
+     "kieu": "choice",
+     "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+     "chap_nhan": [],
+     "phuong_an": [
+      "Bội chung nhỏ nhất (BCNN) của các số đó",
+      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+      "Ước chung lớn nhất (ƯCLN) của các số đó",
+      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+     ],
+     "chon_mot_lan": true,
+     "loi_giai": [
+      "Xếp/bó/khay … đều vừa đủ ⇒ số đó chia hết cho từng số ⇒ là một bội chung; đề cho khoảng nên không nhất thiết là BCNN."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng đáp số luôn là BCNN (bỏ điều kiện khoảng của đề)"
+      },
+      {
+       "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+       "ma": "UCLN_THAY_BC",
+       "lo_hong": "Nhầm bài xếp hàng/bó vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)"
+      },
+      {
+       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "ma": "UC_THAY_BC",
+       "lo_hong": "Nhầm bội chung với ước chung"
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bài này cần tính BCNN hay ƯCLN của 12, 18, 30? Gõ giá trị của số cần tính đó.",
+     "kieu": "ans",
+     "dap_an": "180",
+     "chap_nhan": [],
+     "loi_giai": [
+      "BCNN = 180"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "6",
+       "ma": "TINH_UCLN",
+       "lo_hong": "Tính ƯCLN thay vì BCNN (nhận dạng sai, C7)"
+      },
+      {
+       "dap_an": "6480",
+       "ma": "BCNN_NHAN_TICH",
+       "lo_hong": "Nhân các số với nhau"
+      },
+      {
+       "dap_an": "30",
+       "ma": "BCNN_MU_NHO",
+       "lo_hong": "Lấy đủ các thừa số nhưng với số mũ nhỏ nhất"
+      }
+     ],
+     "manh": "C6"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Trả lời câu hỏi của bài toán (gõ số).",
+     "kieu": "ans",
+     "dap_an": "540",
+     "chap_nhan": [],
+     "loi_giai": [
+      "BC = B(180) = {0; 180; 360; …}; số trong khoảng: 540"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "180",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Trả lời ngay BCNN, không chọn bội trong khoảng"
+      },
+      {
+       "dap_an": "360",
+       "ma": "CHON_SAI_BOI",
+       "lo_hong": "Chọn bội gần khoảng nhưng nằm ngoài khoảng"
+      },
+      {
+       "dap_an": "720",
+       "ma": "CHON_SAI_BOI_TREN",
+       "lo_hong": "Chọn bội ngay sau, vượt khoảng"
+      }
+     ],
+     "manh": "C7"
+    }
+   ],
+   "ban_giay": "Trên giấy: gọi ẩn, x ∈ BC(12, 18, 30), BCNN = 180, BC = {0; 180; 360; 540; 720; …}, x = 540, kết luận (1,5 điểm).",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "kieu_hong": [
+    "H6: cùng số liệu với Đỗ Ngọc Du Bài 3; không dùng câu đó ở Phần 3.",
+    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: BCNN(12,18,30)=180; bội trong [500;700] = {540}; ƯCLN = 6; tích 6480; số mũ nhỏ 2.3.5 = 30. Vòng 2: BCNN = 180, ƯCLN = 6; mọi đáp án sai khác đáp án đúng."
+  },
+  {
+   "id": "B3-02",
+   "vi_tri": "BAI:B3",
+   "dang": "bc-trong-khoang",
+   "nguon": {
+    "de": "Đề HK1 Toán 6, xã Đông Anh (Phòng Văn hóa - Xã hội)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4.1",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-6-nam-2025-2026-xa-dong-anh-ha-noi.html",
+    "nguyen_van": "Bài 4. (2,0 điểm)\n1) Học sinh của một trường THCS đồng diễn thể dục thể thao. Biết số học sinh của trường khi xếp thành 12 hàng, 18 hàng, 28 hàng đều vừa đủ. Hỏi trường đó có bao nhiêu học sinh? Biết số học sinh trong khoảng từ 500 đến 600 em.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề (khoảng 500 đến 600, đáp số 504 sát cận dưới).",
+   "de_bai": "Học sinh của một trường THCS đồng diễn thể dục thể thao. Biết số học sinh của trường khi xếp thành 12 hàng, 18 hàng, 28 hàng đều vừa đủ. Hỏi trường đó có bao nhiêu học sinh? Biết số học sinh trong khoảng từ 500 đến 600 em.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Số học sinh của trường là gì của các số 12, 18, 28?",
+     "kieu": "choice",
+     "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+     "chap_nhan": [],
+     "phuong_an": [
+      "Bội chung nhỏ nhất (BCNN) của các số đó",
+      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+      "Ước chung lớn nhất (ƯCLN) của các số đó",
+      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+     ],
+     "chon_mot_lan": true,
+     "loi_giai": [
+      "Xếp/bó/khay … đều vừa đủ ⇒ số đó chia hết cho từng số ⇒ là một bội chung; đề cho khoảng nên không nhất thiết là BCNN."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng đáp số luôn là BCNN (bỏ điều kiện khoảng của đề)"
+      },
+      {
+       "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+       "ma": "UCLN_THAY_BC",
+       "lo_hong": "Nhầm bài xếp hàng/bó vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)"
+      },
+      {
+       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "ma": "UC_THAY_BC",
+       "lo_hong": "Nhầm bội chung với ước chung"
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bài này cần tính BCNN hay ƯCLN của 12, 18, 28? Gõ giá trị của số cần tính đó.",
+     "kieu": "ans",
+     "dap_an": "252",
+     "chap_nhan": [],
+     "loi_giai": [
+      "BCNN = 252"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "TINH_UCLN",
+       "lo_hong": "Tính ƯCLN thay vì BCNN (nhận dạng sai, C7)"
+      },
+      {
+       "dap_an": "6048",
+       "ma": "BCNN_NHAN_TICH",
+       "lo_hong": "Nhân các số với nhau"
+      },
+      {
+       "dap_an": "42",
+       "ma": "BCNN_MU_NHO",
+       "lo_hong": "Lấy đủ các thừa số nhưng với số mũ nhỏ nhất"
+      }
+     ],
+     "manh": "C6"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Trả lời câu hỏi của bài toán (gõ số).",
+     "kieu": "ans",
+     "dap_an": "504",
+     "chap_nhan": [],
+     "loi_giai": [
+      "BC = B(252) = {0; 252; 504; …}; số trong khoảng: 504"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "252",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Trả lời ngay BCNN, không chọn bội trong khoảng"
+      },
+      {
+       "dap_an": "756",
+       "ma": "CHON_SAI_BOI_TREN",
+       "lo_hong": "Chọn bội ngay sau, vượt khoảng"
+      }
+     ],
+     "manh": "C7"
+    }
+   ],
+   "ban_giay": "Trên giấy (Đông Anh, 1,5 điểm): gọi ẩn có điều kiện 500 < x < 600; x ∈ BC(12, 18, 28); BCNN = 252; B(252) = {0; 252; 504; 756; …}; x = 504; kết luận.",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "kieu_hong": [
+    "H1: \"xếp thành 12 hàng\" (số hàng, không phải số người mỗi hàng) vẫn cho x ⋮ 12; hướng dẫn chấm cũng hiểu như vậy.",
+    "H2: BCNN 252 không đẹp, khó đoán.",
+    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: BCNN(12,18,28)=252; bội trong (500;600) = {504}. Vòng 2: BCNN = 252, ƯCLN = 2; mọi đáp án sai khác đáp án đúng."
+  },
+  {
+   "id": "B3-03",
+   "vi_tri": "BAI:B3",
+   "dang": "bc-trong-khoang-them-phep-chia",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, THCS Phan Đình Giót (Thanh Xuân)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2025/01/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phan-dinh-giot-ha-noi.html",
+    "nguyen_van": "Bài 3 (2,5 điểm)\nMột trường THCS tổ chức cho học sinh đi tham quan bằng ô tô. Khi xếp lên các xe 36 chỗ ngồi, xe 40 chỗ ngồi hay xe 45 chỗ ngồi thì các xe đều vừa đủ chỗ. Tính số học sinh đi tham quan của trường đó? Biết rằng số học sinh của trường đó khoảng 1000 đến 1100 học sinh. Nếu cả trường cùng đi xe 45 chỗ ngồi thì cần bao nhiêu xe để xếp đủ học sinh?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; tách 4 ý (thêm ý số xe của đề).",
+   "de_bai": "Một trường THCS tổ chức cho học sinh đi tham quan bằng ô tô. Khi xếp lên các xe 36 chỗ ngồi, xe 40 chỗ ngồi hay xe 45 chỗ ngồi thì các xe đều vừa đủ chỗ. Tính số học sinh đi tham quan của trường đó? Biết rằng số học sinh của trường đó khoảng 1000 đến 1100 học sinh. Nếu cả trường cùng đi xe 45 chỗ ngồi thì cần bao nhiêu xe để xếp đủ học sinh?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Số học sinh đi tham quan là gì của các số 36, 40, 45?",
+     "kieu": "choice",
+     "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+     "chap_nhan": [],
+     "phuong_an": [
+      "Bội chung nhỏ nhất (BCNN) của các số đó",
+      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+      "Ước chung lớn nhất (ƯCLN) của các số đó",
+      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+     ],
+     "chon_mot_lan": true,
+     "loi_giai": [
+      "Xếp/bó/khay … đều vừa đủ ⇒ số đó chia hết cho từng số ⇒ là một bội chung; đề cho khoảng nên không nhất thiết là BCNN."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng đáp số luôn là BCNN (bỏ điều kiện khoảng của đề)"
+      },
+      {
+       "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+       "ma": "UCLN_THAY_BC",
+       "lo_hong": "Nhầm bài xếp hàng/bó vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)"
+      },
+      {
+       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "ma": "UC_THAY_BC",
+       "lo_hong": "Nhầm bội chung với ước chung"
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Bài này cần tính BCNN hay ƯCLN của 36, 40, 45? Gõ giá trị của số cần tính đó.",
+     "kieu": "ans",
+     "dap_an": "360",
+     "chap_nhan": [],
+     "loi_giai": [
+      "BCNN = 360"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "1",
+       "ma": "TINH_UCLN",
+       "lo_hong": "Tính ƯCLN thay vì BCNN (nhận dạng sai, C7)"
+      },
+      {
+       "dap_an": "64800",
+       "ma": "BCNN_NHAN_TICH",
+       "lo_hong": "Nhân các số với nhau"
+      },
+      {
+       "dap_an": "180",
+       "ma": "BCNN_MU_NHO",
+       "lo_hong": "Lấy đủ các thừa số nhưng với số mũ nhỏ nhất"
+      }
+     ],
+     "manh": "C6"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Trả lời câu hỏi của bài toán (gõ số).",
+     "kieu": "ans",
+     "dap_an": "1080",
+     "chap_nhan": [],
+     "loi_giai": [
+      "BC = B(360) = {0; 360; 720; …}; số trong khoảng: 1080"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "360",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Trả lời ngay BCNN, không chọn bội trong khoảng"
+      },
+      {
+       "dap_an": "720",
+       "ma": "CHON_SAI_BOI",
+       "lo_hong": "Chọn bội gần khoảng nhưng nằm ngoài khoảng"
+      },
+      {
+       "dap_an": "1440",
+       "ma": "CHON_SAI_BOI_TREN",
+       "lo_hong": "Chọn bội ngay sau, vượt khoảng"
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "d",
+     "hoi": "Nếu cả trường cùng đi xe 45 chỗ ngồi thì cần bao nhiêu xe?",
+     "kieu": "ans",
+     "dap_an": "24",
+     "chap_nhan": [],
+     "loi_giai": [
+      "1080 : 45 = 24 (xe)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "8",
+       "ma": "DUNG_BCNN",
+       "lo_hong": "Chia BCNN thay vì số học sinh: 360 : 45"
+      },
+      {
+       "dap_an": "30",
+       "ma": "CHIA_NHAM_SO",
+       "lo_hong": "Chia cho 36 thay vì 45"
+      }
+     ],
+     "manh": "N2"
+    }
+   ],
+   "ban_giay": "Trên giấy (Phan Đình Giót, 2,5 điểm): như bài BC trong khoảng + dòng \"1080 : 45 = 24 (xe)\" 0,5.",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "kieu_hong": [
+    "H3: ý d tách riêng phép chia cuối (N2), sai ý d mà đúng ý c là lỗi đọc câu hỏi phụ.",
+    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+   ],
+   "phut": 3.5,
+   "kiem_tra": "Python: BCNN(36,40,45)=360; bội trong [1000;1100] = {1080}; 1080:45 = 24. Vòng 2: BCNN = 360, ƯCLN = 1; mọi đáp án sai khác đáp án đúng."
+  },
+  {
+   "id": "B3-04",
+   "vi_tri": "BAI:B3",
+   "dang": "ucln-chia-qua",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Bài 2. (1,5 điểm) Cô Hoa muốn chia 160 quyển vở, 96 chiếc bút chì và 192 chiếc bút bi thành một số phần thưởng như nhau để trao trong dịp tổng kết học kì I. Hỏi cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng? Khi chi được số phần thưởng nhiều nhất thì mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì và bao nhiêu bút bi?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề (cùng câu có ở đề Chương Mỹ 2024-2025); tách 3 ý.",
+   "de_bai": "Cô Hoa muốn chia 160 quyển vở, 96 chiếc bút chì và 192 chiếc bút bi thành một số phần thưởng như nhau để trao trong dịp tổng kết học kì I. Hỏi cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng? Khi chia được số phần thưởng nhiều nhất thì mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì và bao nhiêu bút bi?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Số phần thưởng nhiều nhất là gì của các số 160, 96, 192?",
+     "kieu": "choice",
+     "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+     "chap_nhan": [],
+     "phuong_an": [
+      "Bội chung nhỏ nhất (BCNN) của các số đó",
+      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+      "Ước chung lớn nhất (ƯCLN) của các số đó",
+      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+     ],
+     "chon_mot_lan": true,
+     "loi_giai": [
+      "Chia đều mọi loại vào các phần ⇒ số phần là ước chung; số phần nhiều nhất ⇒ ước chung lớn nhất."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
+       "ma": "BCNN_THAY_UCLN",
+       "lo_hong": "Nhầm bài chia nhiều nhất thành bài bội chung"
+      },
+      {
+       "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+       "ma": "BC_THAY_UC",
+       "lo_hong": "Nhầm bài chia đều nhiều nhất (ƯCLN) thành bài xếp vừa đủ (bội chung)"
+      },
+      {
+       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "ma": "UC_BO_NHIEU_NHAT",
+       "lo_hong": "Nhận dạng đúng là ước chung nhưng bỏ chữ \"nhiều nhất\""
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng?",
+     "kieu": "ans",
+     "dap_an": "32",
+     "chap_nhan": [],
+     "loi_giai": [
+      "160 = 2⁵.5; 96 = 2⁵.3; 192 = 2⁶.3",
+      "ƯCLN = 2⁵ = 32"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "960",
+       "ma": "TINH_BCNN",
+       "lo_hong": "Tính BCNN thay vì ƯCLN (nhận dạng sai, C7)"
+      },
+      {
+       "dap_an": "64",
+       "ma": "UCLN_MU_LON",
+       "lo_hong": "Lấy thừa số chung 2 với số mũ lớn nhất: 2⁶"
+      },
+      {
+       "dap_an": "16",
+       "ma": "UC_KHONG_LON_NHAT",
+       "lo_hong": "Lấy một ước chung chưa lớn nhất"
+      }
+     ],
+     "manh": "C5"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Khi đó mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì, bao nhiêu bút bi? Gõ ba số theo đúng thứ tự vở; bút chì; bút bi, các giá trị cách nhau bởi dấu ;.",
+     "kieu": "ans",
+     "dap_an": "5; 3; 6",
+     "chap_nhan": [
+      "5;3;6",
+      "(5; 3; 6)",
+      "{5; 3; 6}",
+      "5, 3, 6",
+      "5,3,6"
+     ],
+     "loi_giai": [
+      "160 : 32 = 5; 96 : 32 = 3; 192 : 32 = 6"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "10; 6; 12",
+       "ma": "DUNG_UC_NHO",
+       "lo_hong": "Chia cho 16 (ước chung chưa lớn nhất)"
+      },
+      {
+       "dap_an": "5; 6; 3",
+       "ma": "DAO_THU_TU",
+       "lo_hong": "Đảo thứ tự bút chì và bút bi"
+      }
+     ],
+     "manh": "C7",
+     "cham": "theo-thu-tu: ba số đúng thứ tự đề nêu"
+    }
+   ],
+   "ban_giay": "Trên giấy (Hát Môn, 1,5 điểm): gọi ẩn, 160 ⋮ x; 96 ⋮ x; 192 ⋮ x, x lớn nhất nên x = ƯCLN, phân tích, x = 32, chia từng loại.",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "kieu_hong": [
+    "H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b.",
+    "Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn.",
+    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: ƯCLN(160,96,192)=32; 160:32=5; 96:32=3; 192:32=6. Vòng 2: BCNN = 960, ƯCLN = 32; mọi đáp án sai khác đáp án đúng."
+  },
+  {
+   "id": "B3-05",
+   "vi_tri": "BAI:B3",
+   "dang": "ucln-chia-qua",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai",
+    "nam_hoc": "2024-2025",
+    "cau": "TL4",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "nguyen_van": "Bài 4 (1,5 điểm)\nBạn Hùng có 84 quả bóng màu xanh, bạn Dũng có 72 quả bóng màu đỏ và bạn Mạnh có 120 quả bóng màu vàng. Ba bạn muốn chia đều và chia hết số bóng của mình vào các túi (các túi có số bóng xanh bằng nhau, số bóng đỏ bằng nhau và số bóng vàng bằng nhau). Tìm số túi nhiều nhất mà ba bạn chia được? Khi đó mỗi túi có bao nhiêu bóng xanh, bao nhiêu bóng đỏ và bao nhiêu bóng vàng?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu đề; tách 3 ý.",
+   "de_bai": "Bạn Hùng có 84 quả bóng màu xanh, bạn Dũng có 72 quả bóng màu đỏ và bạn Mạnh có 120 quả bóng màu vàng. Ba bạn muốn chia đều và chia hết số bóng của mình vào các túi (các túi có số bóng xanh bằng nhau, số bóng đỏ bằng nhau và số bóng vàng bằng nhau). Tìm số túi nhiều nhất mà ba bạn chia được? Khi đó mỗi túi có bao nhiêu bóng xanh, bao nhiêu bóng đỏ và bao nhiêu bóng vàng?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Số túi nhiều nhất là gì của các số 84, 72, 120?",
+     "kieu": "choice",
+     "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+     "chap_nhan": [],
+     "phuong_an": [
+      "Bội chung nhỏ nhất (BCNN) của các số đó",
+      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+      "Ước chung lớn nhất (ƯCLN) của các số đó",
+      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+     ],
+     "chon_mot_lan": true,
+     "loi_giai": [
+      "Chia đều mọi loại vào các phần ⇒ số phần là ước chung; số phần nhiều nhất ⇒ ước chung lớn nhất."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
+       "ma": "BCNN_THAY_UCLN",
+       "lo_hong": "Nhầm bài chia nhiều nhất thành bài bội chung"
+      },
+      {
+       "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+       "ma": "BC_THAY_UC",
+       "lo_hong": "Nhầm bài chia đều nhiều nhất (ƯCLN) thành bài xếp vừa đủ (bội chung)"
+      },
+      {
+       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "ma": "UC_BO_NHIEU_NHAT",
+       "lo_hong": "Nhận dạng đúng là ước chung nhưng bỏ chữ \"nhiều nhất\""
+      }
+     ],
+     "manh": "C7"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Số túi nhiều nhất mà ba bạn chia được là bao nhiêu?",
+     "kieu": "ans",
+     "dap_an": "12",
+     "chap_nhan": [],
+     "loi_giai": [
+      "84 = 2².3.7; 72 = 2³.3²; 120 = 2³.3.5",
+      "ƯCLN = 2².3 = 12"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2520",
+       "ma": "TINH_BCNN",
+       "lo_hong": "Tính BCNN thay vì ƯCLN (nhận dạng sai, C7)"
+      },
+      {
+       "dap_an": "24",
+       "ma": "UCLN_MU_LON",
+       "lo_hong": "Lấy thừa số chung với số mũ lớn nhất: 2³.3"
+      },
+      {
+       "dap_an": "6",
+       "ma": "UC_KHONG_LON_NHAT",
+       "lo_hong": "Lấy một ước chung chưa lớn nhất"
+      }
+     ],
+     "manh": "C5"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Khi đó mỗi túi có bao nhiêu bóng xanh, bóng đỏ, bóng vàng? Gõ ba số theo đúng thứ tự bóng xanh; bóng đỏ; bóng vàng, các giá trị cách nhau bởi dấu ;.",
+     "kieu": "ans",
+     "dap_an": "7; 6; 10",
+     "chap_nhan": [
+      "7;6;10",
+      "(7; 6; 10)",
+      "{7; 6; 10}",
+      "7, 6, 10",
+      "7,6,10"
+     ],
+     "loi_giai": [
+      "84 : 12 = 7; 72 : 12 = 6; 120 : 12 = 10"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "14; 12; 20",
+       "ma": "DUNG_UC_NHO",
+       "lo_hong": "Chia cho 6 (ước chung chưa lớn nhất)"
+      }
+     ],
+     "manh": "C7",
+     "cham": "theo-thu-tu: ba số đúng thứ tự đề nêu"
+    }
+   ],
+   "ban_giay": "Trên giấy (Quốc Oai, 1,5 điểm): gọi ẩn x ∈ N*, x ∈ ƯC(84, 72, 120), phân tích, ƯCLN = 12, kết luận, số bóng mỗi loại.",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "kieu_hong": [
+    "H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520.",
+    "H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2.",
+    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: ƯCLN(84,72,120)=12; BCNN=2520; 84:12=7; 72:12=6; 120:12=10. Vòng 2: BCNN = 2520, ƯCLN = 12; mọi đáp án sai khác đáp án đúng."
+  },
+  {
+   "id": "B4-01",
+   "vi_tri": "BAI:B4",
+   "dang": "hcn-hinh-binh-hanh-phan-con-lai",
+   "nguon": {
+    "de": "Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4a, TL4b, TL4c",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+    "nguyen_van": "Bài 4. (2,0 điểm) Một mảnh đất hình chữ nhật có chiều dài là 12m, chiều rộng 10m. Người ta chia mảnh đất thành hai khu, một khu trồng hoa và một khu trồng cỏ. Hoa sẽ trồng trong khu vực hình bình hành và cỏ trồng ở phần đất còn lại (như hình vẽ).\na) Tính diện tích mảnh đất hình chữ nhật. … b) Tính diện tích trồng hoa. … c) Tính số tiền cần trả để trồng cỏ, biết giá mỗi mét vuông trồng cỏ là 30 000 đồng?",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Vòng 2: đề gốc chia cạnh 6 m + 6 m nên hoa và cỏ cùng 60 m² (đoán được). Đổi: cạnh trên chia 4 m + 8 m, cạnh dưới 8 m + 4 m, hình bình hành đáy 4 m ⇒ hoa 40 m², cỏ 80 m². Tách ý c đề gốc thành diện tích cỏ và số tiền.",
+   "de_bai": "Một mảnh đất hình chữ nhật có chiều dài là 12 m, chiều rộng 10 m. Người ta chia mảnh đất thành hai khu, một khu trồng hoa và một khu trồng cỏ. Hoa sẽ trồng trong khu vực hình bình hành và cỏ trồng ở phần đất còn lại (như hình vẽ). Giá mỗi mét vuông trồng cỏ là 30 000 đồng.",
+   "hinh": {
+    "mo_ta": "Hình chữ nhật 12 m × 10 m; cạnh trên chia 4 m + 8 m, cạnh dưới chia 8 m + 4 m; hình bình hành trồng hoa có đáy 4 m trên cạnh trên và cạnh dưới; hai tam giác hai bên trồng cỏ. Chữ \"Trồng hoa\", \"Trồng cỏ\" đặt bên trong các phần.",
+    "diem": {
+     "A": [
+      0,
+      10
+     ],
+     "M": [
+      4,
+      10
+     ],
+     "B": [
+      12,
+      10
+     ],
+     "C": [
+      12,
+      0
+     ],
+     "N": [
+      8,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "P": [
+      6,
+      5
+     ],
+     "Q": [
+      2,
+      3
+     ],
+     "R": [
+      10,
+      7
+     ]
+    },
+    "an_ten": [
+     "A",
+     "M",
+     "B",
+     "C",
+     "N",
+     "D",
+     "P",
+     "Q",
+     "R"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "A",
+      "N"
+     ],
+     [
+      "M",
+      "C"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "M"
+      ],
+      "text": "4 m"
+     },
+     {
+      "giua": [
+       "M",
+       "B"
+      ],
+      "text": "8 m"
+     },
+     {
+      "giua": [
+       "D",
+       "N"
+      ],
+      "text": "8 m"
+     },
+     {
+      "giua": [
+       "N",
+       "C"
+      ],
+      "text": "4 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "10 m"
+     },
+     {
+      "giua": [
+       "D",
+       "C"
+      ],
+      "text": "12 m"
+     },
+     {
+      "diem": "P",
+      "text": "Trồng hoa"
+     },
+     {
+      "diem": "Q",
+      "text": "Trồng cỏ"
+     },
+     {
+      "diem": "R",
+      "text": "Trồng cỏ"
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tính diện tích mảnh đất hình chữ nhật.",
+     "kieu": "ans",
+     "dap_an": "120",
+     "chap_nhan": [
+      "120 m²"
+     ],
+     "loi_giai": [
+      "12.10 = 120 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "44",
+       "ma": "CHU_VI_THAY_DT",
+       "lo_hong": "Tính chu vi (12 + 10).2"
+      },
+      {
+       "dap_an": "22",
+       "ma": "NUA_CHU_VI",
+       "lo_hong": "Cộng hai cạnh 12 + 10"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tính diện tích trồng hoa.",
+     "kieu": "ans",
+     "dap_an": "40",
+     "chap_nhan": [
+      "40 m²"
+     ],
+     "loi_giai": [
+      "Hình bình hành có đáy 4 m, chiều cao 10 m (bằng chiều rộng mảnh đất)",
+      "4.10 = 40 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "20",
+       "ma": "BH_CHIA_2",
+       "lo_hong": "Chia 2 như tam giác: 4.10 : 2"
+      },
+      {
+       "dap_an": "32",
+       "ma": "BH_DAY_NHAN_CANH_DAI",
+       "lo_hong": "Lấy đáy nhân cạnh 8 m: 4.8"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tính diện tích trồng cỏ.",
+     "kieu": "ans",
+     "dap_an": "80",
+     "chap_nhan": [
+      "80 m²"
+     ],
+     "loi_giai": [
+      "120 − 40 = 80 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "160",
+       "ma": "CONG_THAY_TRU",
+       "lo_hong": "Cộng thay vì trừ phần trồng hoa"
+      },
+      {
+       "dap_an": "100",
+       "ma": "THEO_BH_CHIA_2",
+       "lo_hong": "Trừ theo diện tích hoa tính sai 20 (hệ quả của BH_CHIA_2)"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "d",
+     "hoi": "Tính số tiền cần trả để trồng cỏ.",
+     "kieu": "ans",
+     "dap_an": "2400000",
+     "chap_nhan": [
+      "2 400 000",
+      "2.400.000",
+      "2 400 000 đồng",
+      "2400000 đồng",
+      "2400000"
+     ],
+     "loi_giai": [
+      "80.30 000 = 2 400 000 (đồng)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3600000",
+       "ma": "DUNG_CA_MANH_DAT",
+       "lo_hong": "Nhân đơn giá với cả mảnh đất 120 m²"
+      },
+      {
+       "dap_an": "1200000",
+       "ma": "DUNG_DT_HOA",
+       "lo_hong": "Nhân đơn giá với diện tích hoa 40 m²"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "đồng"
+    }
+   ],
+   "ban_giay": "Trên giấy 2,0 điểm (đề gốc): a) 0,5; b) 0,5; c) 1,0, mỗi dòng có câu dẫn và đơn vị.",
+   "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
+   "kieu_hong": [
+    "H2 (vòng 2): hoa 40 m², cỏ 80 m², không còn trùng đáp số.",
+    "H3: ý c có mã THEO_BH_CHIA_2 là hệ quả của ý b; máy chỉ gắn lỗi H5 khi ý b đúng.",
+    "Hình: nhãn \"Trồng hoa\"/\"Trồng cỏ\" đặt ở điểm ẩn bên trong mỗi phần."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: 12·10 = 120; 4·10 = 40; 120 − 40 = 80; 80·30000 = 2 400 000; AN ∥ MC (cùng véc-tơ (8; −10))."
+  },
+  {
+   "id": "B4-02",
+   "vi_tri": "BAI:B4",
+   "dang": "hinh-thang-can-trong-hcn-suy-ra-chieu-cao",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL4.1, TL4.2a, TL4.2b",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 4: (2 điểm) Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17m, chiều rộng là 9m. 1) Tính chu vi mảnh vườn hình chữ nhật nhà cô An. … 2) Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ. a) Tính diện tích phần đất trồng hoa. … b) Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1m² hoa là 100 000 đồng.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề; tách thêm ý \"chiều cao hình thang\" (hướng dẫn chấm cho 0,25 riêng dòng 9 − 5 = 4) để biết sai ở suy ra chiều cao hay ở công thức. Hình có cạnh bên 5 m làm bẫy chọn sai số đo (đúng hình gốc).",
+   "de_bai": "Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17 m, chiều rộng là 9 m. Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ.",
+   "hinh": {
+    "mo_ta": "Vườn hình chữ nhật 17 m × 9 m; ở cạnh dưới có phần trồng hoa hình thang cân: đáy lớn nằm trên cạnh dưới (hai bên còn 4 m và 4 m), đáy nhỏ 3 m, cạnh bên 5 m; khoảng cách từ cạnh trên xuống đáy nhỏ 5 m.",
+    "diem": {
+     "A": [
+      0,
+      9
+     ],
+     "B": [
+      17,
+      9
+     ],
+     "C": [
+      17,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "E": [
+      4,
+      0
+     ],
+     "F": [
+      13,
+      0
+     ],
+     "G": [
+      7,
+      4
+     ],
+     "H": [
+      10,
+      4
+     ],
+     "K": [
+      8.5,
+      9
+     ],
+     "L": [
+      8.5,
+      4
+     ]
+    },
+    "an_ten": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H",
+     "K",
+     "L"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "E",
+      "G"
+     ],
+     [
+      "G",
+      "H"
+     ],
+     [
+      "H",
+      "F"
+     ]
+    ],
+    "net_dut": [
+     [
+      "K",
+      "L"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "17 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "9 m"
+     },
+     {
+      "giua": [
+       "D",
+       "E"
+      ],
+      "text": "4 m"
+     },
+     {
+      "giua": [
+       "F",
+       "C"
+      ],
+      "text": "4 m"
+     },
+     {
+      "giua": [
+       "G",
+       "H"
+      ],
+      "text": "3 m"
+     },
+     {
+      "giua": [
+       "E",
+       "G"
+      ],
+      "text": "5 m"
+     },
+     {
+      "giua": [
+       "K",
+       "L"
+      ],
+      "text": "5 m"
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tính chu vi mảnh vườn hình chữ nhật nhà cô An.",
+     "kieu": "ans",
+     "dap_an": "52",
+     "chap_nhan": [
+      "52 m",
+      "52m"
+     ],
+     "loi_giai": [
+      "(17 + 9).2 = 52 (m)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "26",
+       "ma": "QUEN_NHAN_2",
+       "lo_hong": "Quên nhân 2: 17 + 9"
+      },
+      {
+       "dap_an": "153",
+       "ma": "DT_THAY_CHU_VI",
+       "lo_hong": "Tính diện tích 17.9"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tính chiều cao của hình thang cân (phần trồng hoa).",
+     "kieu": "ans",
+     "dap_an": "4",
+     "chap_nhan": [
+      "4 m",
+      "4m"
+     ],
+     "loi_giai": [
+      "Chiều rộng vườn 9 m, khoảng cách từ cạnh trên đến đáy nhỏ 5 m",
+      "Chiều cao = 9 − 5 = 4 (m)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "5",
+       "ma": "CANH_BEN_LAM_CAO",
+       "lo_hong": "Lấy cạnh bên (hoặc đoạn 5 m phía trên) làm chiều cao"
+      },
+      {
+       "dap_an": "9",
+       "ma": "CHIEU_RONG_LAM_CAO",
+       "lo_hong": "Lấy cả chiều rộng vườn làm chiều cao"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tính diện tích phần đất trồng hoa.",
+     "kieu": "ans",
+     "dap_an": "24",
+     "chap_nhan": [
+      "24 m²",
+      "24m²"
+     ],
+     "loi_giai": [
+      "Đáy lớn = 17 − 4 − 4 = 9 (m), đáy nhỏ 3 m, chiều cao 4 m",
+      "(9 + 3).4 : 2 = 24 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "48",
+       "ma": "QUEN_CHIA_2",
+       "lo_hong": "Quên chia 2"
+      },
+      {
+       "dap_an": "30",
+       "ma": "CANH_BEN_LAM_CAO",
+       "lo_hong": "Dùng cạnh bên 5 m làm chiều cao: (9 + 3).5 : 2"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "d",
+     "hoi": "Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1 m² hoa là 100 000 đồng.",
+     "kieu": "ans",
+     "dap_an": "2400000",
+     "chap_nhan": [
+      "2 400 000",
+      "2.400.000",
+      "2 400 000 đồng",
+      "2400000 đồng",
+      "2400000"
+     ],
+     "loi_giai": [
+      "24.100 000 = 2 400 000 (đồng)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "15300000",
+       "ma": "DUNG_CA_VUON",
+       "lo_hong": "Nhân với diện tích cả vườn 153 m²"
+      },
+      {
+       "dap_an": "5200000",
+       "ma": "NHAN_CHU_VI",
+       "lo_hong": "Nhân với chu vi 52"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "đồng"
+    }
+   ],
+   "ban_giay": "Trên giấy: 1) chu vi 1,0; 2a) chiều cao 0,25 + diện tích 0,25; 2b) tiền 0,5.",
+   "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
+   "kieu_hong": [
+    "H1: đáy lớn không ghi trên hình (em suy ra 17 − 4 − 4 = 9); nếu hình gốc ghi 9 m thì chị cho ghi thêm.",
+    "H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: (17+9)·2=52; 9−5=4; 17−8=9; (9+3)·4:2=24; 24·100000=2 400 000; (9+3)·5:2=30."
+  },
+  {
+   "id": "B4-03",
+   "vi_tri": "BAI:B4",
+   "dang": "loi-di-chu-L-tien-lai",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai",
+    "nam_hoc": "2024-2025",
+    "cau": "TL5a, TL5b, TL5c",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "nguyen_van": "Bài 5 (2 điểm)\nNhà bác Hoa có một mảnh vườn hình chữ nhật có chiều dài 25m, chiều rộng 15m. Bác làm lối đi rộng 2m như hình vẽ. Phần đất còn lại bác Hoa để trồng cà chua.\na/ Tính diện tích mảnh vườn? … b/ Tính diện tích phần vườn trồng cà chua? … c/ Biết mỗi m² (mét vuông) chi phí trồng cà chua hết 15 000 đồng (bao gồm tiền cây giống, phân bón và nhân công). Mỗi m² trồng cà chua thu hoạch và bán được 25 000 đồng. Tính số tiền lãi mà bác Hoa đã thu được từ phần vườn trồng cà chua? Biết tiền lãi là hiệu doanh thu và tổng chi phí.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề; ba ý như đề.",
+   "de_bai": "Nhà bác Hoa có một mảnh vườn hình chữ nhật có chiều dài 25 m, chiều rộng 15 m. Bác làm lối đi rộng 2 m như hình vẽ. Phần đất còn lại bác Hoa để trồng cà chua.",
+   "hinh": {
+    "mo_ta": "Vườn hình chữ nhật 25 m × 15 m; lối đi rộng 2 m chạy dọc cạnh trên và cạnh phải (hình chữ L); phần trồng cà chua ở góc dưới trái.",
+    "diem": {
+     "A": [
+      0,
+      15
+     ],
+     "B": [
+      25,
+      15
+     ],
+     "C": [
+      25,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "P": [
+      0,
+      13
+     ],
+     "Q": [
+      23,
+      13
+     ],
+     "R": [
+      23,
+      0
+     ]
+    },
+    "an_ten": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "P",
+     "Q",
+     "R"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "P",
+      "Q"
+     ],
+     [
+      "Q",
+      "R"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "25 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "15 m"
+     },
+     {
+      "giua": [
+       "A",
+       "P"
+      ],
+      "text": "2 m"
+     },
+     {
+      "giua": [
+       "R",
+       "C"
+      ],
+      "text": "2 m"
+     },
+     {
+      "diem": "D",
+      "text": "Cà chua"
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tính diện tích mảnh vườn.",
+     "kieu": "ans",
+     "dap_an": "375",
+     "chap_nhan": [
+      "375 m²",
+      "375m²"
+     ],
+     "loi_giai": [
+      "25.15 = 375 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "80",
+       "ma": "CHU_VI_THAY_DT",
+       "lo_hong": "Tính chu vi"
+      },
+      {
+       "dap_an": "40",
+       "ma": "NUA_CHU_VI",
+       "lo_hong": "Cộng 25 + 15"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tính diện tích phần vườn trồng cà chua.",
+     "kieu": "ans",
+     "dap_an": "299",
+     "chap_nhan": [
+      "299 m²",
+      "299m²"
+     ],
+     "loi_giai": [
+      "Chiều dài 25 − 2 = 23 (m), chiều rộng 15 − 2 = 13 (m)",
+      "23.13 = 299 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "295",
+       "ma": "TRU_TRUNG_GOC",
+       "lo_hong": "Trừ hai dải lối đi 25.2 và 15.2, ô vuông ở góc bị trừ hai lần"
+      },
+      {
+       "dap_an": "231",
+       "ma": "TRU_HAI_PHIA",
+       "lo_hong": "Trừ lối đi ở cả hai phía mỗi chiều: 21.11"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Biết mỗi m² chi phí trồng cà chua hết 15 000 đồng, mỗi m² thu hoạch bán được 25 000 đồng. Tính số tiền lãi bác Hoa thu được từ phần vườn trồng cà chua (tiền lãi là hiệu doanh thu và tổng chi phí).",
+     "kieu": "ans",
+     "dap_an": "2990000",
+     "chap_nhan": [
+      "2 990 000",
+      "2.990.000",
+      "2 990 000 đồng",
+      "2990000 đồng",
+      "2990000"
+     ],
+     "loi_giai": [
+      "Lãi mỗi m²: 25 000 − 15 000 = 10 000 (đồng)",
+      "10 000.299 = 2 990 000 (đồng)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "7475000",
+       "ma": "DOANH_THU",
+       "lo_hong": "Trả lời doanh thu 25 000.299"
+      },
+      {
+       "dap_an": "3750000",
+       "ma": "DUNG_CA_VUON",
+       "lo_hong": "Nhân lãi mỗi m² với cả vườn 375 m²"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "đồng"
+    }
+   ],
+   "ban_giay": "Trên giấy: a) 0,5; b) chiều dài, chiều rộng phần còn lại 0,25 + diện tích 0,25; c) 0,25 + 0,25.",
+   "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
+   "kieu_hong": [
+    "H1: hình ghi rõ lối đi chạy dọc cạnh trên và cạnh phải (một dải mỗi chiều), tránh hiểu thành lối đi bao quanh.",
+    "H6: lối đi chữ L, khác B4-05 (bồn ở góc) và B4-01 (hình bình hành)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: 25·15=375; 23·13=299 = 375 − (50+30−4); bẫy 295, 231; lãi 10000·299 = 2 990 000."
+  },
+  {
+   "id": "B4-04",
+   "vi_tri": "BAI:B4",
+   "dang": "lat-gach-doi-don-vi",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc)",
+    "nam_hoc": "2026-2027",
+    "cau": "TL5a, TL5b, TL5c",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html",
+    "nguyen_van": "Bài 5 (2,5 điểm)\nMột nền nhà hình chữ nhật có chiều dài 24 m và chiều rộng kém chiều dài 16 m.\na) Tính chiều rộng, chu vi và diện tích của nền nhà. … b) Người ta lát nền nhà bằng những viên gạch hoa hình vuông cạnh 4 dm. Hỏi cần dùng bao nhiêu viên gạch để lát kín nền nhà? (Coi diện tích mạch nối giữa các viên gạch không đáng kể.) … c) Biết giá mỗi viên gạch là 40 000 đồng. Tính số tiền mua gạch để lát nền nhà đó.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề; ý a chỉ hỏi diện tích (chiều rộng, chu vi bỏ vì không đo thêm mảnh mới). Đề không có hình.",
+   "de_bai": "Một nền nhà hình chữ nhật có chiều dài 24 m và chiều rộng kém chiều dài 16 m. Người ta lát nền nhà bằng những viên gạch hoa hình vuông cạnh 4 dm (coi diện tích mạch nối giữa các viên gạch không đáng kể). Giá mỗi viên gạch là 40 000 đồng.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tính diện tích nền nhà.",
+     "kieu": "ans",
+     "dap_an": "192",
+     "chap_nhan": [
+      "192 m²",
+      "192m²"
+     ],
+     "loi_giai": [
+      "Chiều rộng: 24 − 16 = 8 (m)",
+      "Diện tích: 24.8 = 192 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "384",
+       "ma": "CHIEU_RONG_LA_16",
+       "lo_hong": "Lấy 16 m làm chiều rộng"
+      },
+      {
+       "dap_an": "64",
+       "ma": "CHU_VI",
+       "lo_hong": "Tính chu vi (24 + 8).2"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Cần dùng bao nhiêu viên gạch để lát kín nền nhà?",
+     "kieu": "ans",
+     "dap_an": "1200",
+     "chap_nhan": [
+      "1200 viên",
+      "1200viên"
+     ],
+     "loi_giai": [
+      "Diện tích một viên: 4.4 = 16 (dm²)",
+      "192 m² = 19 200 dm²",
+      "19 200 : 16 = 1200 (viên)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "12",
+       "ma": "KHONG_DOI_DON_VI",
+       "lo_hong": "Không đổi đơn vị: 192 : 16"
+      },
+      {
+       "dap_an": "4800",
+       "ma": "DT_VIEN_BANG_CANH",
+       "lo_hong": "Chia cho cạnh 4 thay vì diện tích viên 16 dm²"
+      },
+      {
+       "dap_an": "120",
+       "ma": "DOI_SAI_M2_DM2",
+       "lo_hong": "Đổi 1 m² = 10 dm²"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "viên"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Tính số tiền mua gạch để lát nền nhà đó.",
+     "kieu": "ans",
+     "dap_an": "48000000",
+     "chap_nhan": [
+      "48 000 000",
+      "48.000.000",
+      "48 000 000 đồng",
+      "48000000 đồng",
+      "48000000"
+     ],
+     "loi_giai": [
+      "1200.40 000 = 48 000 000 (đồng)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "7680000",
+       "ma": "NHAN_DIEN_TICH",
+       "lo_hong": "Nhân giá một viên với diện tích 192"
+      }
+     ],
+     "manh": "N2",
+     "don_vi": "đồng"
+    }
+   ],
+   "ban_giay": "Trên giấy 2,5 điểm; Thiên Lộc trừ 0,25 nếu thiếu/sai đơn vị ở kết quả cuối.",
+   "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
+   "kieu_hong": [
+    "H3: ý b là bước có hai lỗi hay gặp (đổi m² sang dm², diện tích viên gạch); ba mã lỗi ra ba đáp số khác nhau.",
+    "Số thập phân là HK2, nên chọn đề này (cạnh 4 dm, đổi sang dm² ra số nguyên) thay cho đề gạch 50 cm (phải dùng 0,25 m²)."
+   ],
+   "phut": 3,
+   "kiem_tra": "Python: 24−16=8; 24·8=192; 19200:16=1200; 1200·40000 = 48 000 000; bẫy 12, 4800, 120, 7 680 000."
+  },
+  {
+   "id": "B4-05",
+   "vi_tri": "BAI:B4",
+   "dang": "bon-hoa-goc-tru-phan-con-lai",
+   "nguon": {
+    "de": "Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương",
+    "nam_hoc": "2026-2027",
+    "cau": "TL4a, TL4b, TL4c",
+    "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html",
+    "nguyen_van": "Bài 4. (2,0 điểm) Một mảnh vườn hình chữ nhật có chiều dài 20 m và chiều rộng 12 m. Người ta xây 4 bồn hoa hình vuông bằng nhau ở 4 góc vườn, mỗi bồn hoa có cạnh dài 2 m. Phần đất còn lại dùng để trồng cỏ. a) Tính diện tích của cả mảnh vườn hình chữ nhật. … b) Tính diện tích phần đất dùng để trồng cỏ. … c) Chi phí trồng 1 m² cỏ là 45000 đồng. Tính tổng số tiền cần dùng để trồng cỏ cho phần đất còn lại đó.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "GK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề.",
+   "de_bai": "Một mảnh vườn hình chữ nhật có chiều dài 20 m và chiều rộng 12 m. Người ta xây 4 bồn hoa hình vuông bằng nhau ở 4 góc vườn, mỗi bồn hoa có cạnh dài 2 m. Phần đất còn lại dùng để trồng cỏ.",
+   "hinh": {
+    "mo_ta": "Vườn hình chữ nhật 20 m × 12 m, bốn bồn hoa hình vuông cạnh 2 m ở bốn góc.",
+    "diem": {
+     "A": [
+      0,
+      12
+     ],
+     "B": [
+      20,
+      12
+     ],
+     "C": [
+      20,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "a1": [
+      2,
+      12
+     ],
+     "a2": [
+      2,
+      10
+     ],
+     "a3": [
+      0,
+      10
+     ],
+     "b1": [
+      18,
+      12
+     ],
+     "b2": [
+      18,
+      10
+     ],
+     "b3": [
+      20,
+      10
+     ],
+     "c1": [
+      20,
+      2
+     ],
+     "c2": [
+      18,
+      2
+     ],
+     "c3": [
+      18,
+      0
+     ],
+     "d1": [
+      2,
+      0
+     ],
+     "d2": [
+      2,
+      2
+     ],
+     "d3": [
+      0,
+      2
+     ]
+    },
+    "an_ten": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "a1",
+     "a2",
+     "a3",
+     "b1",
+     "b2",
+     "b3",
+     "c1",
+     "c2",
+     "c3",
+     "d1",
+     "d2",
+     "d3"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ],
+     [
+      "a1",
+      "a2"
+     ],
+     [
+      "a2",
+      "a3"
+     ],
+     [
+      "b1",
+      "b2"
+     ],
+     [
+      "b2",
+      "b3"
+     ],
+     [
+      "c1",
+      "c2"
+     ],
+     [
+      "c2",
+      "c3"
+     ],
+     [
+      "d1",
+      "d2"
+     ],
+     [
+      "d2",
+      "d3"
+     ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "20 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "12 m"
+     },
+     {
+      "giua": [
+       "a1",
+       "a2"
+      ],
+      "text": "2 m"
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tính diện tích của cả mảnh vườn hình chữ nhật.",
+     "kieu": "ans",
+     "dap_an": "240",
+     "chap_nhan": [
+      "240 m²",
+      "240m²"
+     ],
+     "loi_giai": [
+      "20.12 = 240 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "64",
+       "ma": "CHU_VI",
+       "lo_hong": "Tính chu vi"
+      },
+      {
+       "dap_an": "32",
+       "ma": "NUA_CHU_VI",
+       "lo_hong": "Cộng 20 + 12"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tính diện tích phần đất dùng để trồng cỏ.",
+     "kieu": "ans",
+     "dap_an": "224",
+     "chap_nhan": [
+      "224 m²",
+      "224m²"
+     ],
+     "loi_giai": [
+      "Một bồn: 2.2 = 4 (m²); bốn bồn: 16 m²",
+      "240 − 16 = 224 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "232",
+       "ma": "BON_CANH_NHAN_2",
+       "lo_hong": "Coi diện tích một bồn là 2 m² (lấy cạnh × 1, không bình phương cạnh): trừ 4.2 = 8"
+      },
+      {
+       "dap_an": "236",
+       "ma": "TRU_MOT_BON",
+       "lo_hong": "Chỉ trừ một bồn hoa"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Chi phí trồng 1 m² cỏ là 45 000 đồng. Tính tổng số tiền cần dùng để trồng cỏ cho phần đất còn lại đó.",
+     "kieu": "ans",
+     "dap_an": "10080000",
+     "chap_nhan": [
+      "10 080 000",
+      "10.080.000",
+      "10 080 000 đồng",
+      "10080000 đồng",
+      "10080000"
+     ],
+     "loi_giai": [
+      "224.45 000 = 10 080 000 (đồng)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "10800000",
+       "ma": "DUNG_CA_VUON",
+       "lo_hong": "Nhân với cả vườn 240 m²"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "đồng"
+    }
+   ],
+   "ban_giay": "Trên giấy 2,0 điểm: a) 0,75; b) 0,75; c) 0,5, mỗi dòng có câu dẫn (0,25) và phép tính.",
+   "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
+   "kieu_hong": [
+    "H2: đáp án sai 232 (4.2 = 8) gộp lỗi \"lấy cạnh nhân 4\" và \"cạnh nhân 2\"; cả hai đều là không bình phương cạnh."
+   ],
+   "phut": 2.5,
+   "kiem_tra": "Python: 20·12=240; 240−4·4=224; 224·45000 = 10 080 000; bẫy 232, 236, 10 800 000."
+  },
+  {
+   "id": "B4-06",
+   "vi_tri": "BAI:B4",
+   "dang": "rao-coc-nua-chi-phi",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL5.1, TL5.2",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html",
+    "nguyen_van": "Bài 5. (1,5 điểm)\nMột miếng đất có dạng hình thang cân, với các kích thước được cho như trong hình vẽ.\n1. Tính diện tích miếng đất hình thang cân đó. … 2. Người ta dự định rào xung quanh miếng đất bằng cách đóng cọc cách nhau 1 mét và đan nứa giữa các cọc để làm hàng rào. Biết rằng mỗi mét hàng rào cần 3 cây nứa. Giá 1 cây nứa là 3000 đồng. Giá 1 cọc rào là 5000 đồng.\nTính tổng chi phí mua cọc và đan nứa để rào quanh miếng đất.",
+    "do_tin_cay": "nguyen-van",
+    "loai_de": "HK1",
+    "co_bieu_diem": true
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Vòng 2: đề gốc Giang Biên (đáy 10 m, 15 m, cạnh bên 8 m, cao 6 m) không nhất quán (cạnh bên đúng ra 6,5 m). Đổi số: đáy nhỏ 10 m, đáy lớn 16 m, cao 4 m, cạnh bên 5 m (3² + 4² = 5²). Ghi rõ cách đóng cọc (có cọc ở mỗi đỉnh, cọc cách đều 1 m dọc hàng rào khép kín) để chỉ có một cách đếm. Giữ đơn giá của đề. Tách chu vi → số cọc → tổng chi phí.",
+   "de_bai": "Một miếng đất có dạng hình thang cân, đáy nhỏ 10 m, đáy lớn 16 m, mỗi cạnh bên 5 m, chiều cao 4 m (hình vẽ). Người ta rào kín xung quanh miếng đất: đóng một cọc ở mỗi đỉnh, các cọc dọc hàng rào cách đều nhau 1 m, và đan nứa giữa các cọc. Biết rằng mỗi mét hàng rào cần 3 cây nứa. Giá 1 cây nứa là 3000 đồng. Giá 1 cọc rào là 5000 đồng.",
+   "hinh": {
+    "mo_ta": "Hình thang cân: đáy nhỏ 10 m ở trên, đáy lớn 16 m, cạnh bên 5 m, đường cao 4 m (nét đứt).",
+    "diem": {
+     "A": [
+      3,
+      4
+     ],
+     "B": [
+      13,
+      4
+     ],
+     "C": [
+      16,
+      0
+     ],
+     "D": [
+      0,
+      0
+     ],
+     "H": [
+      3,
+      0
+     ]
+    },
+    "an_ten": [
+     "H"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ]
+    ],
+    "net_dut": [
+     [
+      "A",
+      "H"
+     ]
+    ],
+    "vuong": [
+     {
+      "dinh": "H",
+      "tu": "A",
+      "den": "C"
+     }
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "10 m"
+     },
+     {
+      "giua": [
+       "D",
+       "C"
+      ],
+      "text": "16 m"
+     },
+     {
+      "giua": [
+       "B",
+       "C"
+      ],
+      "text": "5 m"
+     },
+     {
+      "giua": [
+       "A",
+       "D"
+      ],
+      "text": "5 m"
+     },
+     {
+      "giua": [
+       "A",
+       "H"
+      ],
+      "text": "4 m"
+     }
+    ]
+   },
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Tính diện tích miếng đất.",
+     "kieu": "ans",
+     "dap_an": "52",
+     "chap_nhan": [
+      "52 m²"
+     ],
+     "loi_giai": [
+      "(10 + 16).4 : 2 = 52 (m²)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "104",
+       "ma": "QUEN_CHIA_2",
+       "lo_hong": "Quên chia 2"
+      },
+      {
+       "dap_an": "65",
+       "ma": "CANH_BEN_LAM_CAO",
+       "lo_hong": "Dùng cạnh bên 5 m làm chiều cao"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m²"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Tính chu vi miếng đất.",
+     "kieu": "ans",
+     "dap_an": "36",
+     "chap_nhan": [
+      "36 m"
+     ],
+     "loi_giai": [
+      "10 + 16 + 5 + 5 = 36 (m)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "31",
+       "ma": "QUEN_CANH_BEN",
+       "lo_hong": "Quên một cạnh bên"
+      },
+      {
+       "dap_an": "26",
+       "ma": "CHI_HAI_DAY",
+       "lo_hong": "Chỉ cộng hai đáy"
+      }
+     ],
+     "manh": "H4",
+     "don_vi": "m"
+    },
+    {
+     "nhan": "c",
+     "hoi": "Cần bao nhiêu cọc rào?",
+     "kieu": "ans",
+     "dap_an": "36",
+     "chap_nhan": [
+      "36 cọc"
+     ],
+     "loi_giai": [
+      "Hàng rào khép kín dài 36 m, cọc cách đều 1 m: số cọc bằng số khoảng = 36 (cọc)",
+      "(Đếm theo từng cạnh: mỗi cạnh có số khoảng = độ dài; cọc ở đỉnh dùng chung cho hai cạnh nên không cộng thêm)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "37",
+       "ma": "COC_DUONG_HO",
+       "lo_hong": "Cộng thêm 1 như trồng cây trên đường thẳng không khép kín"
+      },
+      {
+       "dap_an": "40",
+       "ma": "COC_DINH_DEM_HAI_LAN",
+       "lo_hong": "Đếm từng cạnh có thêm 1 cọc (11 + 17 + 6 + 6), cọc ở 4 đỉnh bị đếm hai lần"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "cọc"
+    },
+    {
+     "nhan": "d",
+     "hoi": "Tính tổng chi phí mua cọc và nứa để rào quanh miếng đất.",
+     "kieu": "ans",
+     "dap_an": "504000",
+     "chap_nhan": [
+      "504 000",
+      "504.000",
+      "504 000 đồng",
+      "504000 đồng",
+      "504000"
+     ],
+     "loi_giai": [
+      "Tiền cọc: 36.5000 = 180 000 (đồng)",
+      "Tiền nứa: 36.3.3000 = 324 000 (đồng)",
+      "Tổng: 504 000 (đồng)"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "288000",
+       "ma": "QUEN_3_CAY_NUA",
+       "lo_hong": "Quên mỗi mét cần 3 cây nứa: 36.3000"
+      },
+      {
+       "dap_an": "180000",
+       "ma": "QUEN_TIEN_NUA",
+       "lo_hong": "Chỉ tính tiền cọc"
+      }
+     ],
+     "manh": "H5",
+     "don_vi": "đồng"
+    }
+   ],
+   "ban_giay": "Trên giấy (Giang Biên, số liệu gốc): 1) diện tích 0,5; 2) chu vi 0,25, tiền cọc 0,25, tiền nứa 0,25, tổng 0,25.",
+   "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
+   "kieu_hong": [
+    "H1 (vòng 2): số liệu nhất quán (3-4-5); đề nói rõ có cọc ở mỗi đỉnh và cọc cách đều 1 m dọc hàng rào khép kín, nên chỉ có một cách đếm (36).",
+    "H6: rào/cọc, khác các bài diện tích còn lại."
+   ],
+   "phut": 3.5,
+   "kiem_tra": "Python: (16−10)/2 = 3, 3² + 4² = 5²; (10+16)·4:2 = 52; chu vi 36; số cọc trên đường khép kín = 36 : 1 = 36; 36·5000 + 36·3·3000 = 504 000; bẫy 104, 65, 31, 26, 37, 40, 288 000, 180 000."
+  }
+ ],
+ "sua_vong": 3
+}

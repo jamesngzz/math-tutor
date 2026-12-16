@@ -9,6 +9,7 @@ docs/
 *.md
 .env.example
 toan9/web/src/bankdata.js
+toan6/web/src/bank6data.js
 toan6/review/data/
 toan6/bank/
 toan6/research/

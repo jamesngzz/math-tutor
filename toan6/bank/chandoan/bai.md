@@ -1,0 +1,439 @@
+# Phần 2 · Bài kiểu đề (nhóm bai) · Toán 6 HK1 Hà Nội
+
+Soạn 16/12/2026. File gốc `bai.json`. Theo chị chốt: bài chẩn đoán đo **kiến thức** (mảnh nào hổng), không luyện dạng. Khung bài giữ như tự luận Hà Nội (Bài 1–4), nhưng **mỗi ý gắn đúng một mảnh** (trường `manh` của ý) và bài nhiều bước được tách để biết hổng ở bước nào.
+
+## Vị trí đề xuất
+
+| Vị trí | Dạng đề HN (DE-HK1-HANOI.md §1.3, 24 đề cuối HK1) | Số bài | Số ý | Mảnh được đo |
+|---|---|---|---|---|
+| B1 | Bài 1 · Thực hiện phép tính, tính hợp lí (6/6 đề) | 4 | 11 | Z3×2, Z5×2, N3×2, N4×2, N2×2, Z6×1 |
+| B2 | Bài 2 · Tìm x (6/6 đề) | 5 | 15 | Z7×4, N5×4, C1×3, C5×2, N3×1, C6×1 |
+| B3 | Bài 3 · Bài thực tế BC trong khoảng (5/6) / ƯCLN chia quà (1/6) | 5 | 16 | C7×10, C6×3, C5×2, N2×1 |
+| B4 | Bài 4 · Vườn, lát gạch, rào, chi phí (6/6) | 6 | 21 | H4×10, H5×10, N2×1 |
+
+Tổng 20 bài, 63 ý. Mỗi bài chẩn đoán lấy 1 bài ở mỗi vị trí (khoảng 11–13 phút cho Phần 2); câu hỏi lại khi sai lấy bài khác cùng vị trí.
+
+## Vì sao chọn các mảnh này
+- **B1** đo Z3 (cộng khác dấu), Z5 (dấu ngoặc), Z6 (dấu khi đặt thừa số chung), N2 (đặt thừa số chung, quên số hạng), N3 (lũy thừa), N4 (thứ tự phép tính): đúng các lỗi hay gặp trong manh.json, mỗi lỗi ra một đáp số khác nhau.
+- **B2** đo Z7 (dấu khi chuyển vế, tích bằng 0), N5 (thứ tự gỡ, phép ngược, lũy thừa), N3 (nhân hai lũy thừa cùng cơ số, x = 0), C5 (ƯCLN, ƯC có điều kiện), C1/C6 (bội, BC có điều kiện).
+- **B3** tách nhận dạng (C7, ý a chọn cách làm) khỏi cách tính (C6 BCNN / C5 ƯCLN, ý b) và chọn trong khoảng / chia lại (C7, ý c). Đúng a sai b là hổng cách tính; sai a là hổng nhận dạng.
+- **B4** tách công thức (H4: diện tích, chu vi, chiều cao suy ra) khỏi bài thực tế (H5: phần còn lại, đổi đơn vị, số viên, số cọc, chi phí).
+
+## Đổi gì cho máy (tóm tắt)
+- **B1 tính hợp lí:** chị chốt bài chẩn đoán ghi "không dùng máy tính cầm tay", nên giữ biểu thức như đề thật. Mỗi ý hỏi một chỗ gắn một mảnh: tổng từng nhóm, biểu thức sau khi bỏ ngoặc (chọn trong lưới 2×2), thừa số A trong 68.A / 35.A / 79.A, một lũy thừa hoặc một ngoặc; B1-02b hỏi kết quả (thứ tự phép tính có số âm).
+- **B2 tìm x:** gõ x, không hiện số ô (A10). Câu nhiều giá trị ghi "gõ các giá trị cách nhau bởi dấu ;"; chấm tập hợp không theo thứ tự, có/không { } (trường `cham`, `chap_nhan`). Cần nút "Không có giá trị nào" ở mọi câu (B2-03b có đáp án x = 0).
+- **B3:** ý a chọn một lần: số cần tìm là gì của các số trong đề (BCNN / một bội chung / ƯCLN / một ước chung; lưới 2×2, không nhắc "khoảng", dùng chung mọi bài). Ý b không lộ: bài BC hỏi "cần tính BCNN hay ƯCLN? gõ giá trị" (nêu cả hai tên); bài ƯCLN hỏi đúng câu hỏi của đề. Ý c đáp số; ba số mỗi loại chấm theo thứ tự đề nêu.
+- **B4:** đơn vị ghi sẵn cạnh ô (lỗi đơn vị đo ở Phần 3), tiền chấp nhận dấu cách/dấu chấm nghìn. Hình theo khuôn HINH.md, chỉ ghi dữ kiện đề cho.
+
+## Danh sách bài
+
+### B1-01 · tinh-hop-li-so-nguyen (phat-trien, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân](https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html) TL1a, TL1b, TL1c
+
+Đề: Bài 1. Tính hợp lí nếu có thể: a) 45 + (−128) + 55 + 28; b) (−53 − 23) − (567 + 53); c) 65.37 + 65.63 − 4³.10².
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Ở biểu thức a), nhóm hai số dương với nhau và hai số còn lại với nhau: (45 + 55) + [(−128) + 28]. Gõ giá trị của hai nhóm, theo thứ tự đó. | Z3 | `100; −100` | `100; −156` KHAC_DAU_CONG_PHAN_SO; `100; 100` KHAC_DAU_SAI_DAU |
+| b | Bỏ dấu ngoặc trong biểu thức b) (chưa tính), ta được: | Z5 | `−53 − 23 − 567 − 53` | `−53 − 23 − 567 + 53` CHI_DOI_DAU_DAU; `−53 − 23 + 567 + 53` KHONG_DOI_DAU; `−53 − 23 + 567 − 53` DOI_DAU_SAI_CHO |
+| c | Trong biểu thức c), tính 4³.10². | N3 | `6400` | `1200` LUY_THUA_NHAN_SO_MU; `1280` LUY_THUA_NHAN_SO_MU_2; `240` LUY_THUA_NHAN_CA_HAI |
+
+Đổi cho máy: Giữ ba biểu thức của Bài 1 Lê Ngọc Hân; không hỏi kết quả cuối (máy tính làm hộ) mà hỏi bước trung gian của cách làm hợp lí. Ý c chỉ lấy phần lũy thừa 4³.10² của biểu thức 65.37 + 65.63 − 4³.10².
+
+Kiểu hỏng: H2: ý b có 4 phương án theo lưới 2×2 (dấu của 567 × dấu của 53), đoán theo hình thức trúng 25%. · H2 (đoán): ý b có 4 phương án theo lưới 2×2 (dấu của 567 × dấu của 53), đoán theo hình thức trúng 25%. · H3: mỗi ý một mảnh (Z3 cộng khác dấu, Z5 dấu ngoặc, N3 lũy thừa).
+
+Kiểm tra: Python: 45+55=100; −128+28=−100; (−53−23)−(567+53) = −53−23−567−53 = −696; 4³·10² = 6400; các đáp án sai đôi một khác nhau và khác đáp án đúng.
+
+### B1-02 · dat-thua-so-chung-so-am (phat-trien, 2.5 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html) TL1c, TL1d
+
+Đề: Bài 1. Thực hiện phép tính: a) 35.(−17) + (−35).83; b) 18 + 50 : (−2) − 1²⁰²⁵.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Viết biểu thức a) dưới dạng 35.A. Tìm A. | Z6 | `−100` | `66` DAT_TSC_SAI_DAU; `100` MAT_DAU_AM; `−66` DAT_TSC_SAI_DAU_2 |
+| b | Tính giá trị biểu thức b). | N4 | `−8` | `−35` TRAI_SANG_PHAI; `−2032` LUY_THUA_1; `42` CHIA_SAI_DAU |
+
+Đổi cho máy: Giữ hai biểu thức của Bài 1 Đỗ Ngọc Du. Ý a hỏi thừa số trong ngoặc sau khi đặt 35 làm thừa số chung (đo đúng lỗi Z6 "đặt thừa số chung sai dấu" với chính biểu thức này). Ý b giữ hỏi kết quả vì lỗi cần đo là thứ tự phép tính và dấu của thương.
+
+Kiểu hỏng: H3: đáp án sai 42 ở ý b là lỗi dấu (Z6), không phải thứ tự; mã CHIA_SAI_DAU ghi rõ để không đổ cho N4.
+
+Kiểm tra: Python: 35·(−17) + (−35)·83 = −3500 = 35·(−100); 18 + 50:(−2) − 1 = −8; (18+50):(−2) − 1 = −35; 18 − 25 − 2025 = −2032; 18 + 25 − 1 = 42.
+
+### B1-03 · nhom-so-hang-thua-so-chung-ngoac-nhieu-tang (doi-so, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html) TL1b, TL1c, TL1d
+
+Đề: Bài 1. Thực hiện phép tính: a) –36 + 95 + 136 + (–95); b) 68.18 + 68.33 + 68.39; c) 80 : [(63 − 5.3²).2 + 4⁶ : 4⁵].
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Ở biểu thức a), ghép [(−36) + 136] và [95 + (−95)]. Gõ giá trị của hai nhóm, theo thứ tự đó. | Z3 | `100; 0` | `−172; 0` KHAC_DAU_CONG_PHAN_SO; `100; 190` SO_DOI |
+| b | Viết biểu thức b) dưới dạng 68.A. Tìm A. | N2 | `90` | `51` QUEN_SO_HANG; `72` QUEN_SO_HANG_DAU |
+| c | Ở biểu thức c), tính giá trị trong ngoặc vuông: (63 − 5.3²).2 + 4⁶ : 4⁵. | N4 | `40` | `70` LUY_THUA_NHAN_SO_MU; `1048` TRU_TRUOC_NHAN |
+
+Đổi cho máy: Giữ ba biểu thức của Bài 1 Ngô Gia Tự. Ý a, b hỏi tổng sau khi nhóm / tổng trong ngoặc sau khi đặt thừa số chung; ý c hỏi giá trị ngoặc vuông thay cho kết quả cuối. Vòng 2: đổi 68.49 thành 68.39 ở biểu thức b) để A = 90, không trùng A = 100 của B1-04 và không còn đáp số tròn trăm dễ đoán.
+
+Kiểu hỏng: H3: ý c có đáp án sai 70 thuộc mảnh N3; mã ghi rõ. · H6 (vòng 2): A = 90, khác A = 100 ở B1-04.
+
+Kiểm tra: Python: −36+136 = 100; 95−95 = 0; 68·(18+33+39) = 6120 = 68·90; (63−5·9)·2 + 4⁶:4⁵ = 40; (63−5·6)·2+4 = 70; (63−5)·9·2+4 = 1048.
+
+### B1-04 · bo-ngoac-thua-so-an-luy-thua (phat-trien, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Ngọc Thụy (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html) TL1b, TL1c, TL1d
+
+Đề: Câu 1. Thực hiện phép tính (tính hợp lí nếu có thể): a) 2025 − (122 + 2025) + (122 − 325); b) 63.79 + 79.38 − 79; c) [137 − 12.(2026 − 2025)¹⁷] − 5¹² : 5¹⁰.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Bỏ các dấu ngoặc trong biểu thức a) (chưa tính), ta được: | Z5 | `2025 − 122 − 2025 + 122 − 325` | `2025 − 122 + 2025 + 122 − 325` CHI_DOI_DAU_DAU; `2025 + 122 + 2025 + 122 − 325` KHONG_DOI_DAU; `2025 − 122 − 2025 − 122 + 325` DOI_DAU_NGOAC_CONG |
+| b | Viết biểu thức b) dưới dạng 79.A. Tìm A. | N2 | `100` | `101` QUEN_SO_HANG_79; `102` SAI_DAU_79 |
+| c | Trong biểu thức c), tính 5¹² : 5¹⁰. | N3 | `25` | `1` CHIA_CO_SO; `10` NHAN_SO_MU |
+
+Đổi cho máy: Giữ ba biểu thức của Câu 1 Ngọc Thụy. Ý a hỏi biểu thức sau khi bỏ hai ngoặc (một ngoặc có dấu −, một ngoặc có dấu +); ý b đo việc nhận ra −79 = −79.1 khi đặt thừa số chung; ý c lấy phép chia hai lũy thừa cùng cơ số trong biểu thức d). Vòng 2: đánh lại nhãn biểu thức a), b), c) cho khớp với ý a, b, c (trong đề gốc là b), c), d)).
+
+Kiểu hỏng: H6: ý a khác B1-01b: có cả ngoặc có dấu + (bẫy đổi dấu thừa), các số hạng triệt tiêu được. · H2: ý b đáp số 100 dễ đoán; đáp án sai 101 bắt đúng lỗi quên −79.1.
+
+Kiểm tra: Python: 2025−(122+2025)+(122−325) = −325 = 2025−122−2025+122−325; 63·79+79·38−79 = 7900 = 79·100; 5¹²:5¹⁰ = 25.
+
+### B2-01 · tim-x-mot-lop-hai-lop (giu-nguyen, 2.5 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html) TL2a, TL2b, TL2c
+
+Đề: Bài 2. Tìm số nguyên x, biết: a) x – 3 = –5; b) 3.(x – 9) = 45; c) 13 + (x – 7) : 4 = 18.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tìm x: x – 3 = –5. | Z7 | `−2` | `−8` CHUYEN_VE_SAI_DAU; `2` MAT_DAU |
+| b | Tìm x: 3.(x – 9) = 45. | N5 | `24` | `6` PHEP_NGUOC_SAI; `12` GO_SAI_THU_TU |
+| c | Tìm x: 13 + (x – 7) : 4 = 18. | N5 | `27` | `12` QUEN_NHAN; `66` GO_SAI_THU_TU |
+
+Đổi cho máy: Giữ nguyên ba câu.
+
+Kiểu hỏng: H3: ý a đo dấu (Z7), ý b, c đo thứ tự gỡ và phép ngược (N5).
+
+Kiểm tra: Python duyệt x ∈ [−500; 500): a) {−2}, b) {24}, c) {27}.
+
+### B2-02 · tim-x-so-nguyen-ngoac-tich (giu-nguyen, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html) TL2b, TL2d; [Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html) TL2c
+
+Đề: Tìm số nguyên x, biết: a) 100 − 2.(1 − x) = 16; b) (x − 3)(2x − 8) = 0; c) 2(x + 1) − 5(x + 1) = 12.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tìm x: 100 − 2.(1 − x) = 16. | Z7 | `−41` | `41` TIM_SO_TRU |
+| b | Tìm x: (x − 3)(2x − 8) = 0 (gõ các giá trị cách nhau bởi dấu ;). | Z7 | `3; 4` | `3` MOT_NGHIEM; `3; 6` PHEP_NGUOC_SAI; `−3; −4` DOI_DAU |
+| c | Tìm x: 2(x + 1) − 5(x + 1) = 12. | Z7 | `−5` | `3` SAI_DAU_TSC; `−3` CHUYEN_VE_SAI |
+
+Đổi cho máy: Giữ nguyên ba câu (hai câu Đỗ Ngọc Du, một câu Ngọc Lâm).
+
+Kiểu hỏng: A10: ý b không hiện 2 ô; em gõ mọi giá trị cách nhau bằng ;. · Ý a chỉ giữ một mã lỗi chắc chắn (tìm số trừ: x = 42 − 1); các cách bỏ ngoặc sai khác không ra số nguyên hoặc trùng đáp số.
+
+Kiểm tra: Python duyệt x ∈ [−500; 500): a) {−41}, b) {3; 4}, c) {−5}. Mã lỗi: 1 − x = 42 ⇒ x = 41 (sai); 3(x + 1) = 12 ⇒ x = 3; x + 1 = −4 ⇒ x = −3 (sai).
+
+### B2-03 · tim-x-luy-thua (giu-nguyen, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)](https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html) TL2.2b; [Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân](https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html) TL2c; [Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)](https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html) TL3c
+
+Đề: Tìm số tự nhiên x, biết: a) (x + 1)² = 1³ + 2³ + 3³; b) 2ˣ⁺³.2² = 2².3 + 20; c) 5ˣ − 19 = 106.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tìm x: (x + 1)² = 1³ + 2³ + 3³. | N5 | `5` | `17` BINH_PHUONG_NHAN_2; `35` QUEN_KHAI |
+| b | Tìm x: 2ˣ⁺³.2² = 2².3 + 20. | N3 | `0` | `2` QUEN_THUA_SO_2MU2; `NONE` NHAN_SO_MU_HOAC_BO_X0 |
+| c | Tìm x: 5ˣ − 19 = 106. | N5 | `3` | `25` LUY_THUA_THANH_NHAN |
+
+Đổi cho máy: Giữ nguyên ba câu (Ngô Sĩ Liên, Lê Ngọc Hân, Tiên Dương). Câu Lê Ngọc Hân có nghiệm x = 0: bắt lỗi cho rằng "không có x".
+
+Kiểu hỏng: H1: ý b có đáp án đúng x = 0; em biết làm sẽ gõ 0. Cần nút "Không có giá trị nào" cho mọi câu (không chỉ câu vô nghiệm) để không lộ. · Ý b: mã NHAN_SO_MU thường dẫn tới "không có x" chứ không ra số; ghi mã cho nút "Không có" thay vì −1.
+
+Kiểm tra: Python: a) duyệt x ∈ [0;100): {5}; b) {0}; c) {3}.
+
+### B2-04 · tim-x-uoc-chung (giu-nguyen, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html) TL2d; [Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html) TL2d; [Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)](https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html) TL3d
+
+Đề: Tìm số tự nhiên x, biết: a) 48 ⋮ x và 36 ⋮ x và x là lớn nhất; b) 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9; c) x ∈ Ư(30) và x ≤ 13.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tìm x: 48 ⋮ x và 36 ⋮ x và x là lớn nhất. | C5 | `12` | `144` UCLN_LAY_MU_LON; `6` UCLN_THIEU |
+| b | Tìm x: 36 ⋮ x, 54 ⋮ x và 1 < x ≤ 9 (gõ các giá trị cách nhau bởi dấu ;). | C5 | `2; 3; 6; 9` | `1; 2; 3; 6; 9` QUEN_DK_DUOI; `2; 3; 6` BANG_THANH_NHO; `2; 3; 6; 9; 18` BO_DK_TREN |
+| c | Tìm x: x ∈ Ư(30) và x ≤ 13 (gõ các giá trị cách nhau bởi dấu ;). | C1 | `1; 2; 3; 5; 6; 10` | `2; 3; 5; 6; 10` QUEN_UOC_1; `1; 2; 3; 5; 6; 10; 15; 30` QUEN_DK; `1; 2; 3; 5; 6` THIEU_UOC |
+
+Đổi cho máy: Giữ nguyên ba câu (Ngọc Lâm, Ái Mộ, Tiên Dương); ba kiểu điều kiện khác nhau: lớn nhất, khoảng 1 < x ≤ 9, x ≤ 13.
+
+Kiểu hỏng: H1: chấm tập hợp không phụ thuộc thứ tự, có/không ngoặc. · H6: ba điều kiện khác nhau.
+
+Kiểm tra: Python: ƯCLN(48,36)=12; ƯC(36,54) ∩ (1;9] = {2,3,6,9}; Ư(30) ∩ [0;13] = {1,2,3,5,6,10}.
+
+### B2-05 · tim-x-boi-chung (giu-nguyen, 3 phút)
+
+Nguồn: [Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ](https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html) TL2c; [Đề giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (phường Tây Hồ)](https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html) TL3d; [Đề giữa HK1 Toán 6, THCS Phú Diễn – Phân hiệu 2 (phường Phú Diễn)](https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-phu-dien-ha-noi.html) TL2d
+
+Đề: Tìm số tự nhiên x, biết: a) x ⋮ 10; x ⋮ 16; x ⋮ 32 và 200 < x < 380; b) x ⋮ 12 và 20 < x ≤ 50; c) x là bội của 17 và 31 ≤ x ≤ 100.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tìm x: x ⋮ 10; x ⋮ 16; x ⋮ 32 và 200 < x < 380. | C6 | `320` | `160` BCNN_QUEN_KHOANG; `5120` BCNN_NHAN_TICH; `480` CHON_SAI_BOI |
+| b | Tìm x: x ⋮ 12 và 20 < x ≤ 50 (gõ các giá trị cách nhau bởi dấu ;). | C1 | `24; 36; 48` | `0; 12; 24; 36; 48` QUEN_DK_DUOI; `24; 36` THIEU_BOI |
+| c | Tìm x: x là bội của 17 và 31 ≤ x ≤ 100 (gõ các giá trị cách nhau bởi dấu ;). | C1 | `34; 51; 68; 85` | `17; 34; 51; 68; 85` QUEN_DK_DUOI; `34; 51; 68; 85; 102` QUEN_DK_TREN |
+
+Đổi cho máy: Giữ nguyên ba câu (Chương Mỹ, Tây Hồ, Phú Diễn).
+
+Kiểu hỏng: H2: ý a không lộ BCNN (đề không nói "tìm BCNN"). · H6: khác B3 (bài lời văn): ở đây đề cho sẵn x ⋮ …, chỉ đo C6/C1, không đo nhận dạng.
+
+Kiểm tra: Python: BCNN(10,16,32)=160; bội trong (200;380) = {320}; bội 12 trong (20;50] = {24,36,48}; bội 17 trong [31;100] = {34,51,68,85}.
+
+### B3-01 · bc-trong-khoang (giu-nguyen, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân](https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html) TL3
+
+Đề: Khối 6 của một trường THCS đi tham quan dã ngoại. Nếu chia số học sinh thành các đội sao cho mỗi đội có 12 bạn, 18 bạn và 30 bạn thì đều vừa đủ không thừa bạn nào. Biết số học sinh khối 6 trong khoảng từ 500 đến 700 em. Tính số học sinh khối 6 của trường đó đi tham quan dã ngoại.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Số học sinh khối 6 đi tham quan là gì của các số 12, 18, 30? | C7 | `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` | `Bội chung nhỏ nhất (BCNN) của các số đó` TRA_LOI_BCNN; `Ước chung lớn nhất (ƯCLN) của các số đó` UCLN_THAY_BC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_THAY_BC |
+| b | Bài này cần tính BCNN hay ƯCLN của 12, 18, 30? Gõ giá trị của số cần tính đó. | C6 | `180` | `6` TINH_UCLN; `6480` BCNN_NHAN_TICH; `30` BCNN_MU_NHO |
+| c | Trả lời câu hỏi của bài toán (gõ số). | C7 | `540` | `180` TRA_LOI_BCNN; `360` CHON_SAI_BOI; `720` CHON_SAI_BOI_TREN |
+
+Đổi cho máy: Giữ nguyên câu đề; tách 3 ý.
+
+Kiểu hỏng: H6: cùng số liệu với Đỗ Ngọc Du Bài 3; không dùng câu đó ở Phần 3. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+
+Kiểm tra: Python: BCNN(12,18,30)=180; bội trong [500;700] = {540}; ƯCLN = 6; tích 6480; số mũ nhỏ 2.3.5 = 30. Vòng 2: BCNN = 180, ƯCLN = 6; mọi đáp án sai khác đáp án đúng.
+
+### B3-02 · bc-trong-khoang (giu-nguyen, 3 phút)
+
+Nguồn: [Đề HK1 Toán 6, xã Đông Anh (Phòng Văn hóa - Xã hội)](https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-6-nam-2025-2026-xa-dong-anh-ha-noi.html) TL4.1
+
+Đề: Học sinh của một trường THCS đồng diễn thể dục thể thao. Biết số học sinh của trường khi xếp thành 12 hàng, 18 hàng, 28 hàng đều vừa đủ. Hỏi trường đó có bao nhiêu học sinh? Biết số học sinh trong khoảng từ 500 đến 600 em.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Số học sinh của trường là gì của các số 12, 18, 28? | C7 | `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` | `Bội chung nhỏ nhất (BCNN) của các số đó` TRA_LOI_BCNN; `Ước chung lớn nhất (ƯCLN) của các số đó` UCLN_THAY_BC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_THAY_BC |
+| b | Bài này cần tính BCNN hay ƯCLN của 12, 18, 28? Gõ giá trị của số cần tính đó. | C6 | `252` | `2` TINH_UCLN; `6048` BCNN_NHAN_TICH; `42` BCNN_MU_NHO |
+| c | Trả lời câu hỏi của bài toán (gõ số). | C7 | `504` | `252` TRA_LOI_BCNN; `756` CHON_SAI_BOI_TREN |
+
+Đổi cho máy: Giữ nguyên câu đề (khoảng 500 đến 600, đáp số 504 sát cận dưới).
+
+Kiểu hỏng: H1: "xếp thành 12 hàng" (số hàng, không phải số người mỗi hàng) vẫn cho x ⋮ 12; hướng dẫn chấm cũng hiểu như vậy. · H2: BCNN 252 không đẹp, khó đoán. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+
+Kiểm tra: Python: BCNN(12,18,28)=252; bội trong (500;600) = {504}. Vòng 2: BCNN = 252, ƯCLN = 2; mọi đáp án sai khác đáp án đúng.
+
+### B3-03 · bc-trong-khoang-them-phep-chia (giu-nguyen, 3.5 phút)
+
+Nguồn: [Đề kiểm tra học kì 1 Toán 6, THCS Phan Đình Giót (Thanh Xuân)](https://thcs.toanmath.com/2025/01/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phan-dinh-giot-ha-noi.html) TL3
+
+Đề: Một trường THCS tổ chức cho học sinh đi tham quan bằng ô tô. Khi xếp lên các xe 36 chỗ ngồi, xe 40 chỗ ngồi hay xe 45 chỗ ngồi thì các xe đều vừa đủ chỗ. Tính số học sinh đi tham quan của trường đó? Biết rằng số học sinh của trường đó khoảng 1000 đến 1100 học sinh. Nếu cả trường cùng đi xe 45 chỗ ngồi thì cần bao nhiêu xe để xếp đủ học sinh?
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Số học sinh đi tham quan là gì của các số 36, 40, 45? | C7 | `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` | `Bội chung nhỏ nhất (BCNN) của các số đó` TRA_LOI_BCNN; `Ước chung lớn nhất (ƯCLN) của các số đó` UCLN_THAY_BC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_THAY_BC |
+| b | Bài này cần tính BCNN hay ƯCLN của 36, 40, 45? Gõ giá trị của số cần tính đó. | C6 | `360` | `1` TINH_UCLN; `64800` BCNN_NHAN_TICH; `180` BCNN_MU_NHO |
+| c | Trả lời câu hỏi của bài toán (gõ số). | C7 | `1080` | `360` TRA_LOI_BCNN; `720` CHON_SAI_BOI; `1440` CHON_SAI_BOI_TREN |
+| d | Nếu cả trường cùng đi xe 45 chỗ ngồi thì cần bao nhiêu xe? | N2 | `24` | `8` DUNG_BCNN; `30` CHIA_NHAM_SO |
+
+Đổi cho máy: Giữ nguyên câu đề; tách 4 ý (thêm ý số xe của đề).
+
+Kiểu hỏng: H3: ý d tách riêng phép chia cuối (N2), sai ý d mà đúng ý c là lỗi đọc câu hỏi phụ. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+
+Kiểm tra: Python: BCNN(36,40,45)=360; bội trong [1000;1100] = {1080}; 1080:45 = 24. Vòng 2: BCNN = 360, ƯCLN = 1; mọi đáp án sai khác đáp án đúng.
+
+### B3-04 · ucln-chia-qua (giu-nguyen, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html) TL2
+
+Đề: Cô Hoa muốn chia 160 quyển vở, 96 chiếc bút chì và 192 chiếc bút bi thành một số phần thưởng như nhau để trao trong dịp tổng kết học kì I. Hỏi cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng? Khi chia được số phần thưởng nhiều nhất thì mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì và bao nhiêu bút bi?
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Số phần thưởng nhiều nhất là gì của các số 160, 96, 192? | C7 | `Ước chung lớn nhất (ƯCLN) của các số đó` | `Bội chung nhỏ nhất (BCNN) của các số đó` BCNN_THAY_UCLN; `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` BC_THAY_UC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_BO_NHIEU_NHAT |
+| b | Cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng? | C5 | `32` | `960` TINH_BCNN; `64` UCLN_MU_LON; `16` UC_KHONG_LON_NHAT |
+| c | Khi đó mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì, bao nhiêu bút bi? Gõ ba số theo đúng thứ tự vở; bút chì; bút bi, các giá trị cách nhau bởi dấu ;. | C7 | `5; 3; 6` | `10; 6; 12` DUNG_UC_NHO; `5; 6; 3` DAO_THU_TU |
+
+Đổi cho máy: Giữ nguyên câu đề (cùng câu có ở đề Chương Mỹ 2024-2025); tách 3 ý.
+
+Kiểu hỏng: H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b. · Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+
+Kiểm tra: Python: ƯCLN(160,96,192)=32; 160:32=5; 96:32=3; 192:32=6. Vòng 2: BCNN = 960, ƯCLN = 32; mọi đáp án sai khác đáp án đúng.
+
+### B3-05 · ucln-chia-qua (giu-nguyen, 3 phút)
+
+Nguồn: [Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai](https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html) TL4
+
+Đề: Bạn Hùng có 84 quả bóng màu xanh, bạn Dũng có 72 quả bóng màu đỏ và bạn Mạnh có 120 quả bóng màu vàng. Ba bạn muốn chia đều và chia hết số bóng của mình vào các túi (các túi có số bóng xanh bằng nhau, số bóng đỏ bằng nhau và số bóng vàng bằng nhau). Tìm số túi nhiều nhất mà ba bạn chia được? Khi đó mỗi túi có bao nhiêu bóng xanh, bao nhiêu bóng đỏ và bao nhiêu bóng vàng?
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Số túi nhiều nhất là gì của các số 84, 72, 120? | C7 | `Ước chung lớn nhất (ƯCLN) của các số đó` | `Bội chung nhỏ nhất (BCNN) của các số đó` BCNN_THAY_UCLN; `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` BC_THAY_UC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_BO_NHIEU_NHAT |
+| b | Số túi nhiều nhất mà ba bạn chia được là bao nhiêu? | C5 | `12` | `2520` TINH_BCNN; `24` UCLN_MU_LON; `6` UC_KHONG_LON_NHAT |
+| c | Khi đó mỗi túi có bao nhiêu bóng xanh, bóng đỏ, bóng vàng? Gõ ba số theo đúng thứ tự bóng xanh; bóng đỏ; bóng vàng, các giá trị cách nhau bởi dấu ;. | C7 | `7; 6; 10` | `14; 12; 20` DUNG_UC_NHO |
+
+Đổi cho máy: Giữ nguyên câu đề; tách 3 ý.
+
+Kiểu hỏng: H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520. · H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+
+Kiểm tra: Python: ƯCLN(84,72,120)=12; BCNN=2520; 84:12=7; 72:12=6; 120:12=10. Vòng 2: BCNN = 2520, ƯCLN = 12; mọi đáp án sai khác đáp án đúng.
+
+### B4-01 · hcn-hinh-binh-hanh-phan-con-lai (doi-so, 3 phút)
+
+Nguồn: [Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội](https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html) TL4a, TL4b, TL4c
+
+Đề: Một mảnh đất hình chữ nhật có chiều dài là 12 m, chiều rộng 10 m. Người ta chia mảnh đất thành hai khu, một khu trồng hoa và một khu trồng cỏ. Hoa sẽ trồng trong khu vực hình bình hành và cỏ trồng ở phần đất còn lại (như hình vẽ). Giá mỗi mét vuông trồng cỏ là 30 000 đồng.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tính diện tích mảnh đất hình chữ nhật. | H4 | `120` m² | `44` CHU_VI_THAY_DT; `22` NUA_CHU_VI |
+| b | Tính diện tích trồng hoa. | H4 | `40` m² | `20` BH_CHIA_2; `32` BH_DAY_NHAN_CANH_DAI |
+| c | Tính diện tích trồng cỏ. | H5 | `80` m² | `160` CONG_THAY_TRU; `100` THEO_BH_CHIA_2 |
+| d | Tính số tiền cần trả để trồng cỏ. | H5 | `2400000` đồng | `3600000` DUNG_CA_MANH_DAT; `1200000` DUNG_DT_HOA |
+
+Đổi cho máy: Vòng 2: đề gốc chia cạnh 6 m + 6 m nên hoa và cỏ cùng 60 m² (đoán được). Đổi: cạnh trên chia 4 m + 8 m, cạnh dưới 8 m + 4 m, hình bình hành đáy 4 m ⇒ hoa 40 m², cỏ 80 m². Tách ý c đề gốc thành diện tích cỏ và số tiền.
+
+Kiểu hỏng: H2 (vòng 2): hoa 40 m², cỏ 80 m², không còn trùng đáp số. · H3: ý c có mã THEO_BH_CHIA_2 là hệ quả của ý b; máy chỉ gắn lỗi H5 khi ý b đúng. · Hình: nhãn "Trồng hoa"/"Trồng cỏ" đặt ở điểm ẩn bên trong mỗi phần.
+
+Kiểm tra: Python: 12·10 = 120; 4·10 = 40; 120 − 40 = 80; 80·30000 = 2 400 000; AN ∥ MC (cùng véc-tơ (8; −10)).
+
+### B4-02 · hinh-thang-can-trong-hcn-suy-ra-chieu-cao (giu-nguyen, 3 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html) TL4.1, TL4.2a, TL4.2b
+
+Đề: Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17 m, chiều rộng là 9 m. Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tính chu vi mảnh vườn hình chữ nhật nhà cô An. | H4 | `52` m | `26` QUEN_NHAN_2; `153` DT_THAY_CHU_VI |
+| b | Tính chiều cao của hình thang cân (phần trồng hoa). | H4 | `4` m | `5` CANH_BEN_LAM_CAO; `9` CHIEU_RONG_LAM_CAO |
+| c | Tính diện tích phần đất trồng hoa. | H4 | `24` m² | `48` QUEN_CHIA_2; `30` CANH_BEN_LAM_CAO |
+| d | Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1 m² hoa là 100 000 đồng. | H5 | `2400000` đồng | `15300000` DUNG_CA_VUON; `5200000` NHAN_CHU_VI |
+
+Đổi cho máy: Giữ nguyên đề; tách thêm ý "chiều cao hình thang" (hướng dẫn chấm cho 0,25 riêng dòng 9 − 5 = 4) để biết sai ở suy ra chiều cao hay ở công thức. Hình có cạnh bên 5 m làm bẫy chọn sai số đo (đúng hình gốc).
+
+Kiểu hỏng: H1: đáy lớn không ghi trên hình (em suy ra 17 − 4 − 4 = 9); nếu hình gốc ghi 9 m thì chị cho ghi thêm. · H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c.
+
+Kiểm tra: Python: (17+9)·2=52; 9−5=4; 17−8=9; (9+3)·4:2=24; 24·100000=2 400 000; (9+3)·5:2=30.
+
+### B4-03 · loi-di-chu-L-tien-lai (giu-nguyen, 3 phút)
+
+Nguồn: [Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai](https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html) TL5a, TL5b, TL5c
+
+Đề: Nhà bác Hoa có một mảnh vườn hình chữ nhật có chiều dài 25 m, chiều rộng 15 m. Bác làm lối đi rộng 2 m như hình vẽ. Phần đất còn lại bác Hoa để trồng cà chua.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tính diện tích mảnh vườn. | H4 | `375` m² | `80` CHU_VI_THAY_DT; `40` NUA_CHU_VI |
+| b | Tính diện tích phần vườn trồng cà chua. | H5 | `299` m² | `295` TRU_TRUNG_GOC; `231` TRU_HAI_PHIA |
+| c | Biết mỗi m² chi phí trồng cà chua hết 15 000 đồng, mỗi m² thu hoạch bán được 25 000 đồng. Tính số tiền lãi bác Hoa thu được từ phần vườn trồng cà chua (tiền lãi là hiệu doanh thu và tổng chi phí). | H5 | `2990000` đồng | `7475000` DOANH_THU; `3750000` DUNG_CA_VUON |
+
+Đổi cho máy: Giữ nguyên đề; ba ý như đề.
+
+Kiểu hỏng: H1: hình ghi rõ lối đi chạy dọc cạnh trên và cạnh phải (một dải mỗi chiều), tránh hiểu thành lối đi bao quanh. · H6: lối đi chữ L, khác B4-05 (bồn ở góc) và B4-01 (hình bình hành).
+
+Kiểm tra: Python: 25·15=375; 23·13=299 = 375 − (50+30−4); bẫy 295, 231; lãi 10000·299 = 2 990 000.
+
+### B4-04 · lat-gach-doi-don-vi (giu-nguyen, 3 phút)
+
+Nguồn: [Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc)](https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html) TL5a, TL5b, TL5c
+
+Đề: Một nền nhà hình chữ nhật có chiều dài 24 m và chiều rộng kém chiều dài 16 m. Người ta lát nền nhà bằng những viên gạch hoa hình vuông cạnh 4 dm (coi diện tích mạch nối giữa các viên gạch không đáng kể). Giá mỗi viên gạch là 40 000 đồng.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tính diện tích nền nhà. | H4 | `192` m² | `384` CHIEU_RONG_LA_16; `64` CHU_VI |
+| b | Cần dùng bao nhiêu viên gạch để lát kín nền nhà? | H5 | `1200` viên | `12` KHONG_DOI_DON_VI; `4800` DT_VIEN_BANG_CANH; `120` DOI_SAI_M2_DM2 |
+| c | Tính số tiền mua gạch để lát nền nhà đó. | N2 | `48000000` đồng | `7680000` NHAN_DIEN_TICH |
+
+Đổi cho máy: Giữ nguyên đề; ý a chỉ hỏi diện tích (chiều rộng, chu vi bỏ vì không đo thêm mảnh mới). Đề không có hình.
+
+Kiểu hỏng: H3: ý b là bước có hai lỗi hay gặp (đổi m² sang dm², diện tích viên gạch); ba mã lỗi ra ba đáp số khác nhau. · Số thập phân là HK2, nên chọn đề này (cạnh 4 dm, đổi sang dm² ra số nguyên) thay cho đề gạch 50 cm (phải dùng 0,25 m²).
+
+Kiểm tra: Python: 24−16=8; 24·8=192; 19200:16=1200; 1200·40000 = 48 000 000; bẫy 12, 4800, 120, 7 680 000.
+
+### B4-05 · bon-hoa-goc-tru-phan-con-lai (giu-nguyen, 2.5 phút)
+
+Nguồn: [Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương](https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html) TL4a, TL4b, TL4c
+
+Đề: Một mảnh vườn hình chữ nhật có chiều dài 20 m và chiều rộng 12 m. Người ta xây 4 bồn hoa hình vuông bằng nhau ở 4 góc vườn, mỗi bồn hoa có cạnh dài 2 m. Phần đất còn lại dùng để trồng cỏ.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tính diện tích của cả mảnh vườn hình chữ nhật. | H4 | `240` m² | `64` CHU_VI; `32` NUA_CHU_VI |
+| b | Tính diện tích phần đất dùng để trồng cỏ. | H5 | `224` m² | `232` BON_CANH_NHAN_2; `236` TRU_MOT_BON |
+| c | Chi phí trồng 1 m² cỏ là 45 000 đồng. Tính tổng số tiền cần dùng để trồng cỏ cho phần đất còn lại đó. | H5 | `10080000` đồng | `10800000` DUNG_CA_VUON |
+
+Đổi cho máy: Giữ nguyên đề.
+
+Kiểu hỏng: H2: đáp án sai 232 (4.2 = 8) gộp lỗi "lấy cạnh nhân 4" và "cạnh nhân 2"; cả hai đều là không bình phương cạnh.
+
+Kiểm tra: Python: 20·12=240; 240−4·4=224; 224·45000 = 10 080 000; bẫy 232, 236, 10 800 000.
+
+### B4-06 · rao-coc-nua-chi-phi (doi-so, 3.5 phút)
+
+Nguồn: [Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html) TL5.1, TL5.2
+
+Đề: Một miếng đất có dạng hình thang cân, đáy nhỏ 10 m, đáy lớn 16 m, mỗi cạnh bên 5 m, chiều cao 4 m (hình vẽ). Người ta rào kín xung quanh miếng đất: đóng một cọc ở mỗi đỉnh, các cọc dọc hàng rào cách đều nhau 1 m, và đan nứa giữa các cọc. Biết rằng mỗi mét hàng rào cần 3 cây nứa. Giá 1 cây nứa là 3000 đồng. Giá 1 cọc rào là 5000 đồng.
+
+| ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|
+| a | Tính diện tích miếng đất. | H4 | `52` m² | `104` QUEN_CHIA_2; `65` CANH_BEN_LAM_CAO |
+| b | Tính chu vi miếng đất. | H4 | `36` m | `31` QUEN_CANH_BEN; `26` CHI_HAI_DAY |
+| c | Cần bao nhiêu cọc rào? | H5 | `36` cọc | `37` COC_DUONG_HO; `40` COC_DINH_DEM_HAI_LAN |
+| d | Tính tổng chi phí mua cọc và nứa để rào quanh miếng đất. | H5 | `504000` đồng | `288000` QUEN_3_CAY_NUA; `180000` QUEN_TIEN_NUA |
+
+Đổi cho máy: Vòng 2: đề gốc Giang Biên (đáy 10 m, 15 m, cạnh bên 8 m, cao 6 m) không nhất quán (cạnh bên đúng ra 6,5 m). Đổi số: đáy nhỏ 10 m, đáy lớn 16 m, cao 4 m, cạnh bên 5 m (3² + 4² = 5²). Ghi rõ cách đóng cọc (có cọc ở mỗi đỉnh, cọc cách đều 1 m dọc hàng rào khép kín) để chỉ có một cách đếm. Giữ đơn giá của đề. Tách chu vi → số cọc → tổng chi phí.
+
+Kiểu hỏng: H1 (vòng 2): số liệu nhất quán (3-4-5); đề nói rõ có cọc ở mỗi đỉnh và cọc cách đều 1 m dọc hàng rào khép kín, nên chỉ có một cách đếm (36). · H6: rào/cọc, khác các bài diện tích còn lại.
+
+Kiểm tra: Python: (16−10)/2 = 3, 3² + 4² = 5²; (10+16)·4:2 = 52; chu vi 36; số cọc trên đường khép kín = 36 : 1 = 36; 36·5000 + 36·3·3000 = 504 000; bẫy 104, 65, 31, 26, 37, 40, 288 000, 180 000.
+
+## Nguồn đã đọc
+
+- [Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội](https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề HK1 Toán 6, xã Đông Anh (Phòng Văn hóa - Xã hội)](https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-6-nam-2025-2026-xa-dong-anh-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân](https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)](https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không
+- [Đề cuối HK1 Toán 6, THCS Ngọc Thụy (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=trung-binh); biểu điểm: không
+- [Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)](https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html) · nguyen-van · HK1 2025-2026; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai](https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html) · nguyen-van · HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ](https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html) · nguyen-van · HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề kiểm tra học kì 1 Toán 6, THCS Phan Đình Giót (Thanh Xuân)](https://thcs.toanmath.com/2025/01/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phan-dinh-giot-ha-noi.html) · nguyen-van · HK1 2024-2025; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề giữa HK1 Toán 6, THCS Phú Diễn – Phân hiệu 2 (phường Phú Diễn)](https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-phu-dien-ha-noi.html) · nguyen-van · GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc)](https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-thcs-thien-loc-ha-noi.html) · nguyen-van · GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề giữa HK1 Toán 6, THCS Trịnh Thế Xương](https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-6-nam-2026-2027-truong-thcs-trinh-the-xuong-ha-noi.html) · nguyen-van · GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (phường Tây Hồ)](https://thcs.toanmath.com/2026/11/de-giua-hoc-ki-1-toan-6-nam-2026-2027-truong-th-thcs-tay-ho-ha-noi.html) · nguyen-van · GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+- [Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)](https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html) · nguyen-van · GK1 2026-2027; đọc qua toan6/research/de.json (nguon_doc=pdf-chu, do_tin_cay=cao); biểu điểm: có
+
+Mọi câu trích nguyên văn qua `toan6/research/de.json` (37 đề, chép từ PDF/ảnh toanmath); `nguyen-van-anh` = đề ảnh được chép lại (de.json ghi tin cậy trung bình). Số đếm dạng bài: `toan6/research/DE-HK1-HANOI.md` §1.3 (24 đề cuối HK1: Bài 1 24/24, Bài 2 23/24, Bài 3 24/24 gồm ƯCLN 11 và BCNN 13 luôn kèm khoảng, Bài 4 23/24). Không đọc lại URL trong đợt này.
+
+## Kiểm tra
+Tự giải lại bằng Python: `/tmp/t6/gen_bai.py`, `gen_bai2.py` (97 phép kiểm vòng 1) và `patch_bai.py` (vòng 2: hình học 3-4-5, số cọc, diện tích, BCNN/ƯCLN, A khác nhau). Mọi đáp án sai khác đáp án đúng và khác nhau; phương án choice chứa đáp án. Không có câu đề nào dùng chung giữa bai và tb. Kiểm tra chéo giải mù (vòng 1): đáp án Phần 2 khớp hết.
+
+## Vòng 2 (sau kiểm tra chéo giải mù)
+| Vấn đề | Sửa |
+|---|---|
+| B4-06 số liệu không nhất quán (cạnh bên phải là 6,5 m); số cọc 41/42 | Đổi số: đáy 10 m, 16 m, cao 4 m, cạnh bên 5 m; đề ghi "đóng một cọc ở mỗi đỉnh, các cọc dọc hàng rào cách đều 1 m": 36 cọc; bẫy 37 (đường hở), 40 (đếm cọc ở đỉnh hai lần) |
+| B3 lộ: ý b gọi tên BCNN/ƯCLN; phương án có chữ "khoảng" bị loại ở bài ƯCLN | Ý a lưới 2×2 bội/ước × nhỏ nhất-lớn nhất/không nhất thiết, không nhắc khoảng; ý b bài BC nêu cả hai tên, thêm mã TINH_UCLN |
+| B4-01 hoa và cỏ cùng 60 m²; nhãn "Trồng hoa" trên cạnh | Đổi số (đáy hình bình hành 4 m): hoa 40, cỏ 80, tiền 2 400 000; nhãn đặt ở điểm ẩn trong hình |
+| B1-04 nhãn biểu thức lệch | Đánh lại a), b), c) |
+| B1-03b và B1-04b cùng A = 100 | B1-03b: 68.49 → 68.39, A = 90 |
+| Ô nhiều giá trị | Ghi rõ "cách nhau bởi dấu ;", chap_nhan đủ |
+| Máy tính cầm tay ở B1 | Chị chốt: đề ghi không dùng máy tính; giữ như đề thật |
+
+## Vấn đề mở (cần chị chốt)
+1. B4-01, B4-06, B1-03 nay là `doi-so` (đề gốc trùng đáp số / lệch số liệu).
+2. B3 ý c (ba số theo thứ tự) có thể đổi sang ba ô có nhãn nếu giao diện hỗ trợ.
+3. Giao diện cần: nút "Không có giá trị nào" ở mọi câu tìm x; ô `two` có nhãn; chấm tập hợp không theo thứ tự.
+4. Phần 2 và Phần 3 (tb) không dùng chung câu đề.
+
+## Vòng 3 (chị duyệt: Phần 2 không có comment)
+- Chị chốt em chỉ gõ số. Rà lại cả 63 ý: mọi ý `ans`/`two` có đáp án là số; mọi ý cần chữ hoặc biểu thức (bỏ ngoặc, chọn cách làm Bài 3) đã là `choice`. B2-03b dùng nút "Không có giá trị nào" (bấm, không gõ).
+- 9 ý nhiều số (B1-01a, B1-03a, B2-02b, B2-04b/c, B2-05b/c, B3-04c, B3-05c) thêm vào `chap_nhan` dạng gõ bằng dấu phẩy ("24, 36, 48", "24,36,48", có/không { } với tập hợp).

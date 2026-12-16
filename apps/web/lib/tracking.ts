@@ -51,7 +51,7 @@ export type SessionStat = {
 
 export type Tracking = ReturnType<typeof computeTracking>;
 
-const TIMELINE_SKIP = new Set(['click', 'hb', 'screen', 'check', 't9_hb']);
+const TIMELINE_SKIP = new Set(['click', 'hb', 'screen', 'check', 't9_hb', 't6_hb']);
 const MAX_TIMELINE = 400;
 
 /** Tổng độ dài phần hợp của các khoảng, cắt trong [lo, hi] (rời tab và ngồi im có thể chồng nhau: không trừ 2 lần). */

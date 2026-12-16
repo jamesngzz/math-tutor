@@ -7,6 +7,8 @@ const CAPI = '/api/comments' + (TK ? '?k=' + TK : '');
 const LSK = 't' + (TK || '9') + 'review';
 
 const $ = (id) => document.getElementById(id);
+// như rich() của web: giữ số mũ/chỉ số khi hiện phương án, đáp án
+const rich = (s) => esc(s).replace(/&lt;(\/?)(sup|sub|b|i)&gt;/g, '<$1$2>');
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const ST = { '': 'Chưa xem', ok: 'Ổn', fix: 'Cần sửa', drop: 'Bỏ câu' };
@@ -138,7 +140,7 @@ function errsTable(slot, seed, errs) {
       const nf = r.path
         ? fieldInner(slot, seed, { path: r.path, label: 'Lời nhắc', html: esc(r.note || '') })
         : esc(r.note || '');
-      return `<tr><td>${esc(r.ans)}</td><td class="code">${esc(r.code)}</td><td>${nf}</td></tr>`;
+      return `<tr><td>${rich(r.ans)}</td><td class="code">${esc(r.code)}</td><td>${nf}</td></tr>`;
     })
     .join('')}</table>`;
 }
@@ -208,8 +210,8 @@ function varHTML(slot, v) {
   for (const y of v.ys) {
     h += `<div class="yb">${y.fields.map((f) => fieldHTML(slot, v.seed, f)).join('')}`;
     if (y.choices)
-      h += `<div class="fl"><div class="lb">Phương án</div><ol class="small">${y.choices.map((z) => `<li>${esc(z)}</li>`).join('')}</ol></div>`;
-    h += `<div class="fl"><div class="lb">Đáp án</div><div><span class="ans">${esc(y.answer)}</span> <span class="small mut">· ${esc(y.kind)}${y.round ? ' · làm tròn ' + esc(y.round) : ''} · mảnh ${esc(y.skill || '')}</span>${y.acc.length ? `<div class="small mut">Cũng chấp nhận: ${y.acc.map(esc).join(' · ')}</div>` : ''}</div></div>`;
+      h += `<div class="fl"><div class="lb">Phương án</div><ol class="small">${y.choices.map((z) => `<li>${rich(z)}</li>`).join('')}</ol></div>`;
+    h += `<div class="fl"><div class="lb">Đáp án</div><div><span class="ans">${rich(y.answer)}</span> <span class="small mut">· ${esc(y.kind)}${y.round ? ' · làm tròn ' + esc(y.round) : ''} · mảnh ${esc(y.skill || '')}</span>${y.acc.length ? `<div class="small mut">Cũng chấp nhận: ${y.acc.map(rich).join(' · ')}</div>` : ''}</div></div>`;
     if (y.errs.length)
       h += `<div class="fl"><div class="lb">Sai thường gặp</div><div>${errsTable(slot, v.seed, y.errs)}</div></div>`;
     if (y.sol.length)

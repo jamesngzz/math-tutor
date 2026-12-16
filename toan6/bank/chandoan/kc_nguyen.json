@@ -1,0 +1,1957 @@
+{
+ "nhom": "kc_nguyen",
+ "soan_ngay": "2026-12-16",
+ "phan": "Phần 1 · Kiến thức · cụm Số nguyên (Z)",
+ "vi_tri": [
+  "KC:Z2",
+  "KC:Z3",
+  "KC:Z4",
+  "KC:Z5",
+  "KC:Z6",
+  "KC:Z7",
+  "KC:Z9"
+ ],
+ "quy_uoc_cham": {
+  "ans_so": "Một số nguyên: nhận − (U+2212), - , –; nhận '(−5)', 'x = −5'; bỏ khoảng trắng.",
+  "tap": "Nhiều giá trị cách nhau ';': chấm như tập hợp, thứ tự tự do, có/không { }, 'x =', 'hoặc'.",
+  "so-hang": "Biểu thức sau khi bỏ ngoặc: tách thành các số hạng có dấu (số đầu không dấu là +), so như tập có lặp, thứ tự tự do; nhận '+ (−5)' như '− 5'; còn ngoặc chứa từ hai số hạng trở lên thì chấm chưa đúng; chỉ có một số thì là TINH_LUON (nhắc lại yêu cầu, không gắn mã); bỏ phần sau dấu '='.",
+  "order": "Chấm đúng nguyên thứ tự.",
+  "multi": "Đúng khi chọn đúng tập; mã lỗi gắn theo từng phương án chọn thừa/bỏ sót."
+ },
+ "nguon_da_doc": [
+  {
+   "ten": "toan6/research/de.json (37 đề, 24 đề cuối HK1)",
+   "url": null,
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Đã lọc mọi câu gắn Z1–Z9 (~130 câu)."
+  },
+  {
+   "ten": "toan6/research/DE-HK1-HANOI.md",
+   "url": null,
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "Đếm dạng; lãi/lỗ 0 đề thật."
+  },
+  {
+   "ten": "Đề cương HK1 Toán 6 TH&THCS Tân Khai 2026–2027",
+   "url": "https://thcs.toanmath.com/thcs-pdf/de-cuong-hoc-ki-1-toan-6-nam-2026-2027-truong-ththcs-tan-khai-ha-noi.pdf",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "PDF chữ; công thức bị mất khi trích (Câu 11, 12, 14, 15), đọc được Câu 13 (lãi/lỗ), Câu 16 (quy tắc bỏ ngoặc), Bài 4–6 (cá chuồn, thẻ tín dụng, tủ đông)."
+  }
+ ],
+ "cau": [
+  {
+   "id": "Z2-01",
+   "vi_tri": "KC:Z2",
+   "dang": "sap-xep-giam-dan",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN3",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 3. Sắp xếp các số 3; -12; 9; 0; -45; -6; 17 theo thứ tự giảm dần ta được:\nA. 17; 9; 3; 0; -6; -12; -45   B. -45; -12; -6; 0; 3; 9; 17\nC. 17; 9; 3; 0; -45; -12; -6   D. -45; 17; -12; 9; -6; 3; 0",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên dãy số; bỏ 4 phương án, em kéo thả 7 thẻ số.",
+   "ban_giay": "Trắc nghiệm 4 phương án: em nhìn rồi khoanh; có thể loại trừ (A là phương án duy nhất bắt đầu bằng 17 và có −6 đứng trước −12).",
+   "tren_may": "Đổi sang kéo thả 7 thẻ, không cho phương án. Đo được trực tiếp lỗi xếp khối số âm theo phần số.",
+   "de_bai": "Sắp xếp các số sau theo thứ tự giảm dần: 3; −12; 9; 0; −45; −6; 17.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kéo các thẻ số để được thứ tự giảm dần (số lớn nhất đứng đầu).",
+     "kieu": "order",
+     "dap_an": [
+      "17",
+      "9",
+      "3",
+      "0",
+      "−6",
+      "−12",
+      "−45"
+     ],
+     "dong": [
+      "3",
+      "−12",
+      "9",
+      "0",
+      "−45",
+      "−6",
+      "17"
+     ],
+     "loi_giai": [
+      "Số dương lớn hơn 0, 0 lớn hơn mọi số âm.",
+      "Trong các số âm, số nào có phần số nhỏ hơn thì lớn hơn: −6 > −12 > −45.",
+      "Giảm dần: 17; 9; 3; 0; −6; −12; −45."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "17; 9; 3; 0; −45; −12; −6",
+       "ma": "AM_NHU_N",
+       "lo_hong": "So sánh hai số âm như số tự nhiên (coi −45 > −6 vì 45 > 6)."
+      },
+      {
+       "dap_an": "−45; −12; −6; 0; 3; 9; 17",
+       "ma": "NGUOC_CHIEU",
+       "lo_hong": "Xếp đúng thứ tự nhưng theo chiều tăng dần: chưa phân biệt 'giảm dần'/'tăng dần'."
+      }
+     ],
+     "manh": "Z2"
+    }
+   ],
+   "kieu_hong": [
+    "H2: bỏ 4 phương án (đoán 25%); thứ tự kéo thả có 5040 cách nên không đoán được.",
+    "H1: chỉ chấm thứ tự thẻ, không có lỗi gõ số âm.",
+    "Lỗi AM_NHU_N chỉ phụ thuộc khối số âm: máy so riêng đoạn cuối (sau số 0) để gắn mã ngay cả khi phần dương sai."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: tính giá trị/so sánh từng phương án độc lập (eval, sorted), tập/thứ tự đúng khớp dap_an."
+  },
+  {
+   "id": "Z2-02",
+   "vi_tri": "KC:Z2",
+   "dang": "liet-ke-tap-Z-trong-khoang",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN2",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Câu 2. Cho tập hợp A = {x ∈ Z | −2 < x ≤ 3}. Hãy viết tập hợp A bằng cách liệt kê các phần tử.\nA. A = {−2;−1;0;1;2;3}   B. A = {−2;−1;0;1;2}\nC. A = {−1;0;1;2}   D. A = {−1;0;1;2;3}",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên tập hợp; bỏ 4 phương án, em tự gõ các phần tử (không báo số phần tử).",
+   "ban_giay": "Trắc nghiệm 4 phương án, mỗi phương án là một cách xử lý đầu mút.",
+   "tren_may": "Em gõ tập hợp; bốn lỗi đầu mút/thiếu số âm thành bốn mã riêng.",
+   "de_bai": "Viết tập hợp A = {x ∈ ℤ | −2 < x ≤ 3} bằng cách liệt kê các phần tử.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Gõ các phần tử của A, cách nhau bằng dấu ; (có thể có hoặc không có ngoặc { }).",
+     "kieu": "ans",
+     "dap_an": "−1; 0; 1; 2; 3",
+     "chap_nhan": [
+      "{−1; 0; 1; 2; 3}",
+      "{-1;0;1;2;3}",
+      "-1;0;1;2;3",
+      "A = {−1; 0; 1; 2; 3}",
+      "A={-1;0;1;2;3}",
+      "3; 2; 1; 0; −1"
+     ],
+     "cham": "tap",
+     "loi_giai": [
+      "−2 < x nên không lấy −2; x ≤ 3 nên lấy 3.",
+      "A = {−1; 0; 1; 2; 3}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−2; −1; 0; 1; 2; 3",
+       "ma": "MUT_TRAI",
+       "lo_hong": "Lấy cả −2 dù dấu là < (đọc < như ≤ ở đầu âm)."
+      },
+      {
+       "dap_an": "−1; 0; 1; 2",
+       "ma": "MUT_PHAI",
+       "lo_hong": "Bỏ 3 dù dấu là ≤."
+      },
+      {
+       "dap_an": "−2; −1; 0; 1; 2",
+       "ma": "DAO_MUT",
+       "lo_hong": "Đảo cả hai đầu mút: lấy −2, bỏ 3."
+      },
+      {
+       "dap_an": "0; 1; 2; 3",
+       "ma": "THEO_N",
+       "lo_hong": "Chỉ liệt kê số tự nhiên, quên các số nguyên âm (−1)."
+      }
+     ],
+     "manh": "Z2"
+    }
+   ],
+   "kieu_hong": [
+    "H2: không hiện số ô (A10); phương án gốc cho sẵn khung đầu/cuối nên dễ loại trừ.",
+    "H1: chấm như tập hợp (thứ tự tự do, có/không { }, − hoặc -, có/không 'A =')."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: duyệt x nguyên từ −300 đến 300 thoả điều kiện, ra đúng tập đáp án; các đáp án sai (dạng tập) khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z2-03",
+   "vi_tri": "KC:Z2",
+   "dang": "khang-dinh-so-sanh",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN2",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+    "nguyen_van": "Câu 2. Trong các khẳng định sau, khẳng định sai là: A. Số đối của (−5) là 5  B. Ước nguyên âm bé nhất của 36 là −36  C. Số nguyên âm nhỏ nhất là −1  D. Số nguyên âm lớn nhất có hai chữ số là −10.",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Gộp các khẳng định so sánh của Đỗ Ngọc Du (TN2), Ngô Gia Tự 25–26 (TN2: \"– 8 < 1; 0 < – 1; – 3 < – 8\") và Ngô Sĩ Liên 24–25 (TN3: \"Số nguyên âm lớn nhất có hai chữ số là -99\"); bỏ khẳng định về ước (mảnh Z8) và số đối (Z1) để câu chỉ đo so sánh. Đổi thành chọn nhiều, không báo số khẳng định đúng. Bỏ cặp khẳng định '−10' / '−99' cùng là 'số âm lớn nhất có hai chữ số' (mâu thuẫn nhau nên suy ra được bằng logic phương án); thay (f) bằng −99 < −100.",
+   "ban_giay": "Trắc nghiệm 'chọn khẳng định sai', mỗi câu gốc chỉ 4 khẳng định, trộn số đối, ước, so sánh.",
+   "tren_may": "Gộp 6 khẳng định chỉ về thứ tự trong Z, chọn tất cả cái đúng.",
+   "de_bai": "Chọn tất cả các khẳng định đúng.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn mọi khẳng định đúng (có thể nhiều hơn một).",
+     "kieu": "multi",
+     "dap_an": [
+      "a",
+      "d",
+      "e"
+     ],
+     "phuong_an": {
+      "a": "−8 < 1",
+      "b": "−3 < −8",
+      "c": "Số nguyên âm nhỏ nhất là −1.",
+      "d": "Số nguyên âm lớn nhất có hai chữ số là −10.",
+      "e": "−102 > −114",
+      "f": "−99 < −100"
+     },
+     "loi_giai": [
+      "(a) −8 < 1: số âm nhỏ hơn số dương. Đúng.",
+      "(b) −3 < −8: sai, vì −3 > −8.",
+      "(c) Số nguyên âm nhỏ nhất là −1: sai, không có số nguyên âm nhỏ nhất; −1 là số nguyên âm LỚN nhất.",
+      "(d) Số nguyên âm lớn nhất có hai chữ số là −10: đúng.",
+      "(e) −102 > −114: đúng.",
+      "(f) −99 < −100: sai, vì −99 > −100."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "chọn b",
+       "ma": "AM_NHU_N",
+       "lo_hong": "So sánh hai số âm như số tự nhiên (8 > 3 nên −8 > −3)."
+      },
+      {
+       "dap_an": "chọn c",
+       "ma": "NHO_NHAT_LON_NHAT",
+       "lo_hong": "Nhầm 'nhỏ nhất' với 'lớn nhất' trong số âm (−1 gần 0 nên tưởng nhỏ)."
+      },
+      {
+       "dap_an": "chọn f",
+       "ma": "AM_NHU_N",
+       "lo_hong": "Số âm có phần số lớn hơn thì tưởng lớn hơn (−100 > −99)."
+      },
+      {
+       "dap_an": "bỏ e",
+       "ma": "AM_NHU_N",
+       "lo_hong": "Không nhận ra −102 > −114."
+      }
+     ],
+     "manh": "Z2"
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều, 3/6 đúng, không báo số đáp án đúng: đoán trúng hẳn 1/64.",
+    "H3: bỏ khẳng định về ước, số đối để không lẫn mảnh Z1/Z8.",
+    "Mã AM_NHU_N xuất hiện ở b, f, bỏ e: cùng một lỗ hổng, máy cộng dồn bằng chứng.",
+    "Các khẳng định độc lập nhau, không cặp nào loại trừ lẫn nhau."
+   ],
+   "phut": 2,
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z2-04",
+   "vi_tri": "KC:Z2",
+   "dang": "nhiet-do-thap-nhat",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Phúc Đồng (phường Phúc Lợi)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN2",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "Câu 2. Cho biết nhiệt độ nóng chảy của 4 chất như sau\n[Bảng] Chất: Oxygen | Rượu | Thủy Ngân | Chlorine; Nhiệt độ (°C): −219°C | −114°C | −39°C | −102°C\nChất có nhiệt độ nóng chảy thấp nhất là\nA. Oxygen  B. Rượu  C. Thủy Ngân  D. Chlorine",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ bảng; đổi câu hỏi thành sắp xếp 4 chất từ nhiệt độ cao nhất đến thấp nhất, để thấy em đặt các số âm thế nào (câu gốc chỉ hỏi một chất, đoán 25%).",
+   "ban_giay": "Chọn một chất thấp nhất trong 4.",
+   "tren_may": "Xếp cả 4 chất; khác Z2-01 ở bối cảnh và toàn số âm (không có số dương/0 làm mốc).",
+   "de_bai": "Nhiệt độ nóng chảy của bốn chất: Oxygen −219 °C; Rượu −114 °C; Thủy ngân −39 °C; Chlorine −102 °C.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kéo thả để xếp bốn chất theo nhiệt độ nóng chảy từ CAO nhất đến THẤP nhất.",
+     "kieu": "order",
+     "dap_an": [
+      "Thủy ngân",
+      "Chlorine",
+      "Rượu",
+      "Oxygen"
+     ],
+     "dong": [
+      "Oxygen",
+      "Rượu",
+      "Thủy ngân",
+      "Chlorine"
+     ],
+     "loi_giai": [
+      "Số âm có phần số nhỏ hơn thì lớn hơn: −39 > −102 > −114 > −219."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Oxygen; Rượu; Chlorine; Thủy ngân",
+       "ma": "AM_NHU_N",
+       "lo_hong": "Xếp theo phần số (219 > 114 > 102 > 39) như số tự nhiên."
+      }
+     ],
+     "manh": "Z2"
+    }
+   ],
+   "kieu_hong": [
+    "H2: 24 thứ tự, đoán trúng 1/24; câu gốc đoán 25%.",
+    "Chữ 'CAO nhất đến THẤP nhất' in đậm để không nhầm chiều."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: tính giá trị/so sánh từng phương án độc lập (eval, sorted), tập/thứ tự đúng khớp dap_an."
+  },
+  {
+   "id": "Z3-01",
+   "vi_tri": "KC:Z3",
+   "dang": "cong-khac-dau-am-lon-hon",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TN4",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Câu 4. Kết quả của phép tính (-12) + 7 là:\nA. - 19   B. 19   C. 5   D. - 5",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên phép tính; bỏ phương án, em gõ đáp số. Bốn phương án gốc đúng là bốn lỗi cần đo.",
+   "ban_giay": "Trắc nghiệm 4 phương án.",
+   "tren_may": "Gõ đáp số; ba phương án sai cũ thành ba mã lỗi.",
+   "de_bai": "Tính: (−12) + 7",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−5",
+     "chap_nhan": [
+      "−5",
+      "-5",
+      "–5",
+      "(−5)",
+      "(-5)",
+      "x = −5",
+      "x=-5"
+     ],
+     "loi_giai": [
+      "Hai số khác dấu: lấy 12 − 7 = 5, dấu của số có phần số lớn hơn (−12): −5."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−19",
+       "ma": "CONG_PHAN_SO",
+       "lo_hong": "Cộng hai số khác dấu mà cộng phần số rồi giữ dấu âm."
+      },
+      {
+       "dap_an": "5",
+       "ma": "DAU_SAI",
+       "lo_hong": "Trừ phần số đúng nhưng lấy dấu của số có phần số nhỏ hơn."
+      },
+      {
+       "dap_an": "19",
+       "ma": "CONG_PHAN_SO_DUONG",
+       "lo_hong": "Bỏ qua dấu, cộng 12 + 7."
+      }
+     ],
+     "manh": "Z3"
+    }
+   ],
+   "kieu_hong": [
+    "H2: gõ số, không đoán từ phương án.",
+    "Máy tính cầm tay: chị đã chốt bài chẩn đoán ghi 'không dùng máy tính cầm tay' ở đầu bài, giữ câu như đề thật."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z3-02",
+   "vi_tri": "KC:Z3",
+   "dang": "cong-hai-so-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1a",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 1: (2 điểm) Thực hiện phép tính: a) (– 39) + (– 51)",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Tự luận một ý, chấm kết quả.",
+   "tren_may": "Gõ đáp số.",
+   "de_bai": "Tính: (−39) + (−51)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−90",
+     "chap_nhan": [
+      "−90",
+      "-90",
+      "–90",
+      "(−90)",
+      "(-90)",
+      "x = −90",
+      "x=-90"
+     ],
+     "loi_giai": [
+      "Hai số âm: cộng phần số 39 + 51 = 90, đặt dấu −: −90."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "90",
+       "ma": "HAI_AM_RA_DUONG",
+       "lo_hong": "Cộng hai số âm ra số dương (lẫn với quy tắc 'âm nhân âm')."
+      },
+      {
+       "dap_an": "−12",
+       "ma": "TRU_PHAN_SO",
+       "lo_hong": "Dùng quy tắc khác dấu (51 − 39) cho hai số cùng dấu, giữ dấu âm."
+      },
+      {
+       "dap_an": "12",
+       "ma": "TRU_PHAN_SO_DUONG",
+       "lo_hong": "Lấy 51 − 39, bỏ dấu."
+      }
+     ],
+     "manh": "Z3"
+    }
+   ],
+   "kieu_hong": [
+    "Phân biệt với Z3-01 (khác dấu) và Z3-03 (khác dấu, dương lớn hơn): ba câu ba cặp dấu.",
+    "Máy tính cầm tay: chị đã chốt bài chẩn đoán ghi 'không dùng máy tính cầm tay' ở đầu bài, giữ câu như đề thật."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z3-03",
+   "vi_tri": "KC:Z3",
+   "dang": "cong-khac-dau-duong-lon-hon",
+   "nguon": {
+    "de": "Đề kiểm tra học kì I Toán 6, THCS Phúc Diễn (Bắc Từ Liêm)",
+    "nam_hoc": "2024-2025",
+    "cau": "TN3",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dien-ha-noi.html",
+    "nguyen_van": "Câu 3. Kết quả của phép tính 52 + (−29) bằng\nA. 81.  B. −81.  C. 23.  D. −23.",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên phép tính; bỏ phương án.",
+   "ban_giay": "Trắc nghiệm 4 phương án.",
+   "tren_may": "Gõ đáp số.",
+   "de_bai": "Tính: 52 + (−29)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "23",
+     "chap_nhan": [
+      "23",
+      "+23",
+      "x = 23",
+      "x=23"
+     ],
+     "loi_giai": [
+      "Khác dấu: 52 − 29 = 23, dấu của 52 (dương): 23."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "81",
+       "ma": "CONG_PHAN_SO_DUONG",
+       "lo_hong": "Cộng phần số, bỏ dấu."
+      },
+      {
+       "dap_an": "−23",
+       "ma": "DAU_SAI",
+       "lo_hong": "Trừ đúng nhưng lấy dấu âm vì 'có số âm thì kết quả âm'."
+      },
+      {
+       "dap_an": "−81",
+       "ma": "CONG_PHAN_SO",
+       "lo_hong": "Cộng phần số, lấy dấu âm."
+      }
+     ],
+     "manh": "Z3"
+    }
+   ],
+   "kieu_hong": [
+    "Bắt lỗi 'có số âm là ra âm' (−23) mà Z3-01 không bắt được (ở đó đáp số đúng là âm)."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z4-01",
+   "vi_tri": "KC:Z4",
+   "dang": "am-tru-am",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, THCS Ngọc Lâm (Long Biên)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL1d",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "d) [126 + (−38)] − [−38 − (−126)]",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Lấy riêng ngoặc thứ hai −38 − (−126): bài gốc có đáp số 0 (đoán được) và trộn cộng, bỏ ngoặc; tách ra để chỉ đo trừ số âm cho số âm.",
+   "ban_giay": "Một ý trong bài tính có hai ngoặc vuông.",
+   "tren_may": "Chỉ giữ phép trừ âm − âm, gõ đáp số.",
+   "de_bai": "Tính: −38 − (−126)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "88",
+     "chap_nhan": [
+      "88",
+      "+88",
+      "x = 88",
+      "x=88"
+     ],
+     "loi_giai": [
+      "Trừ một số là cộng với số đối: −38 − (−126) = −38 + 126 = 88."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−164",
+       "ma": "AM_TRU_AM",
+       "lo_hong": "Cộng phần số rồi giữ dấu âm (kiểu (−5) − (−3) = −8)."
+      },
+      {
+       "dap_an": "−88",
+       "ma": "DAU_HIEU_SAI",
+       "lo_hong": "Đổi được thành phép cộng phần số nhưng lấy dấu âm."
+      }
+     ],
+     "manh": "Z4"
+    }
+   ],
+   "kieu_hong": [
+    "H2: đáp số 88 không tròn.",
+    "Máy tính cầm tay: chị đã chốt bài chẩn đoán ghi 'không dùng máy tính cầm tay' ở đầu bài, giữ câu như đề thật."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z4-02",
+   "vi_tri": "KC:Z4",
+   "dang": "nho-tru-lon",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2a",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html",
+    "nguyen_van": "Bài 2. (2 điểm) Thực hiện phép tính, tính hợp lý nếu có thể:\na) 76 − 88",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Tự luận một ý.",
+   "tren_may": "Gõ đáp số.",
+   "de_bai": "Tính: 76 − 88",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−12",
+     "chap_nhan": [
+      "−12",
+      "-12",
+      "–12",
+      "(−12)",
+      "(-12)",
+      "x = −12",
+      "x=-12"
+     ],
+     "loi_giai": [
+      "76 − 88 = 76 + (−88) = −(88 − 76) = −12."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "12",
+       "ma": "NHO_TRU_LON",
+       "lo_hong": "Lấy số lớn trừ số nhỏ, bỏ dấu (thói quen lớp 5: luôn trừ được)."
+      },
+      {
+       "dap_an": "−164",
+       "ma": "TRU_THANH_CONG_AM",
+       "lo_hong": "Viết 76 + (−88) rồi cộng phần số như hai số cùng dấu."
+      }
+     ],
+     "manh": "Z4"
+    }
+   ],
+   "kieu_hong": [
+    "Lỗi chính (12) là lỗi nền lớp 5 kéo sang; tách khỏi Z4-01 để biết em hổng 'nhỏ trừ lớn' hay 'trừ số âm'."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z4-03",
+   "vi_tri": "KC:Z4",
+   "dang": "duong-tru-am",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, THCS Ngọc Lâm (Long Biên)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL1d",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "d) [126 + (−38)] − [−38 − (−126)]",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Không có đề nào hỏi riêng 'dương trừ âm' dạng thuần; lấy cùng phép trừ số âm của Ngọc Lâm, đổi số bị trừ thành số dương (64) để tách lỗi 7 − (−3) = 4 khỏi lỗi âm − âm (Z4-01).",
+   "ban_giay": "(Không có câu gốc riêng.)",
+   "tren_may": "Gõ đáp số.",
+   "de_bai": "Tính: 64 − (−79)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "143",
+     "chap_nhan": [
+      "143",
+      "+143",
+      "x = 143",
+      "x=143"
+     ],
+     "loi_giai": [
+      "64 − (−79) = 64 + 79 = 143."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−15",
+       "ma": "KHONG_DOI_DAU",
+       "lo_hong": "Trừ số âm mà không đổi thành cộng: tính như 64 − 79."
+      },
+      {
+       "dap_an": "15",
+       "ma": "KHONG_DOI_DAU_BO_DAU",
+       "lo_hong": "Bỏ dấu âm của −79 rồi lấy 79 − 64."
+      },
+      {
+       "dap_an": "−143",
+       "ma": "DAU_SAI",
+       "lo_hong": "Đổi được thành cộng phần số nhưng lấy dấu âm."
+      }
+     ],
+     "manh": "Z4"
+    }
+   ],
+   "kieu_hong": [
+    "Không có câu gốc nguyên dạng; ghi rõ quan hệ phát triển."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z5-01",
+   "vi_tri": "KC:Z5",
+   "dang": "bo-ngoac-tru-ba-so-hang",
+   "nguon": {
+    "de": "Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội",
+    "nam_hoc": "2025-2026",
+    "cau": "TLN6",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+    "nguyen_van": "Câu 6. Khi bỏ dấu ngoặc trong biểu thức: 2025 − (5 − 9 + 2026) ta được biểu thức:\nTrả lời:",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên (câu trả lời ngắn của đề đã hỏi đúng biểu thức sau khi bỏ ngoặc).",
+   "ban_giay": "Trả lời ngắn: em viết biểu thức sau khi bỏ ngoặc.",
+   "tren_may": "Giữ cách hỏi; em gõ biểu thức. Máy chấm theo các số hạng có dấu chứ không theo giá trị.",
+   "de_bai": "Bỏ dấu ngoặc trong biểu thức: 2025 − (5 − 9 + 2026)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Viết biểu thức sau khi bỏ dấu ngoặc, CHƯA tính ra kết quả. Gõ các số hạng kèm dấu + hoặc −, ví dụ: 10 − 4 + 7.",
+     "kieu": "ans",
+     "dap_an": "2025 − 5 + 9 − 2026",
+     "chap_nhan": [
+      "2025−5+9−2026",
+      "2025 - 5 + 9 - 2026",
+      "2025-5+9-2026",
+      "+2025 − 5 + 9 − 2026",
+      "+2025−5+9−2026",
+      "+2025 - 5 + 9 - 2026",
+      "+2025-5+9-2026",
+      "2025 − 5 − 2026 + 9",
+      "2025−5−2026+9",
+      "2025 - 5 - 2026 + 9",
+      "2025-5-2026+9",
+      "+2025 − 5 − 2026 + 9",
+      "+2025−5−2026+9",
+      "+2025 - 5 - 2026 + 9",
+      "+2025-5-2026+9",
+      "2025 + 9 − 5 − 2026",
+      "2025+9−5−2026",
+      "2025 + 9 - 5 - 2026",
+      "2025+9-5-2026",
+      "+2025 + 9 − 5 − 2026",
+      "+2025+9−5−2026",
+      "+2025 + 9 - 5 - 2026",
+      "+2025+9-5-2026",
+      "2025 + 9 − 2026 − 5",
+      "2025+9−2026−5",
+      "2025 + 9 - 2026 - 5",
+      "2025+9-2026-5",
+      "+2025 + 9 − 2026 − 5",
+      "+2025+9−2026−5",
+      "+2025 + 9 - 2026 - 5",
+      "+2025+9-2026-5",
+      "2025 − 2026 − 5 + 9",
+      "2025−2026−5+9",
+      "2025 - 2026 - 5 + 9",
+      "2025-2026-5+9",
+      "+2025 − 2026 − 5 + 9",
+      "+2025−2026−5+9",
+      "+2025 - 2026 - 5 + 9",
+      "+2025-2026-5+9",
+      "2025 − 2026 + 9 − 5",
+      "2025−2026+9−5",
+      "2025 - 2026 + 9 - 5",
+      "2025-2026+9-5",
+      "+2025 − 2026 + 9 − 5",
+      "+2025−2026+9−5",
+      "+2025 - 2026 + 9 - 5",
+      "+2025-2026+9-5",
+      "−5 + 2025 + 9 − 2026",
+      "−5+2025+9−2026",
+      "-5 + 2025 + 9 - 2026",
+      "-5+2025+9-2026",
+      "−5 + 2025 − 2026 + 9",
+      "−5+2025−2026+9",
+      "-5 + 2025 - 2026 + 9",
+      "-5+2025-2026+9",
+      "−5 + 9 + 2025 − 2026",
+      "−5+9+2025−2026",
+      "-5 + 9 + 2025 - 2026",
+      "-5+9+2025-2026",
+      "−5 + 9 − 2026 + 2025",
+      "−5+9−2026+2025",
+      "-5 + 9 - 2026 + 2025",
+      "-5+9-2026+2025",
+      "−5 − 2026 + 2025 + 9",
+      "−5−2026+2025+9",
+      "-5 - 2026 + 2025 + 9",
+      "-5-2026+2025+9",
+      "−5 − 2026 + 9 + 2025",
+      "−5−2026+9+2025",
+      "-5 - 2026 + 9 + 2025",
+      "-5-2026+9+2025",
+      "9 + 2025 − 5 − 2026",
+      "9+2025−5−2026",
+      "9 + 2025 - 5 - 2026",
+      "9+2025-5-2026",
+      "+9 + 2025 − 5 − 2026",
+      "+9+2025−5−2026",
+      "+9 + 2025 - 5 - 2026",
+      "+9+2025-5-2026",
+      "9 + 2025 − 2026 − 5",
+      "9+2025−2026−5",
+      "9 + 2025 - 2026 - 5",
+      "9+2025-2026-5",
+      "+9 + 2025 − 2026 − 5",
+      "+9+2025−2026−5",
+      "+9 + 2025 - 2026 - 5",
+      "+9+2025-2026-5",
+      "9 − 5 + 2025 − 2026",
+      "9−5+2025−2026",
+      "9 - 5 + 2025 - 2026",
+      "9-5+2025-2026",
+      "+9 − 5 + 2025 − 2026",
+      "+9−5+2025−2026",
+      "+9 - 5 + 2025 - 2026",
+      "+9-5+2025-2026",
+      "9 − 5 − 2026 + 2025",
+      "9−5−2026+2025",
+      "9 - 5 - 2026 + 2025",
+      "9-5-2026+2025",
+      "+9 − 5 − 2026 + 2025",
+      "+9−5−2026+2025",
+      "+9 - 5 - 2026 + 2025",
+      "+9-5-2026+2025",
+      "9 − 2026 + 2025 − 5",
+      "9−2026+2025−5",
+      "9 - 2026 + 2025 - 5",
+      "9-2026+2025-5",
+      "+9 − 2026 + 2025 − 5",
+      "+9−2026+2025−5",
+      "+9 - 2026 + 2025 - 5",
+      "+9-2026+2025-5",
+      "9 − 2026 − 5 + 2025",
+      "9−2026−5+2025",
+      "9 - 2026 - 5 + 2025",
+      "9-2026-5+2025",
+      "+9 − 2026 − 5 + 2025",
+      "+9−2026−5+2025",
+      "+9 - 2026 - 5 + 2025",
+      "+9-2026-5+2025",
+      "−2026 + 2025 − 5 + 9",
+      "−2026+2025−5+9",
+      "-2026 + 2025 - 5 + 9",
+      "-2026+2025-5+9",
+      "−2026 + 2025 + 9 − 5",
+      "−2026+2025+9−5",
+      "-2026 + 2025 + 9 - 5",
+      "-2026+2025+9-5",
+      "−2026 − 5 + 2025 + 9",
+      "−2026−5+2025+9",
+      "-2026 - 5 + 2025 + 9",
+      "-2026-5+2025+9",
+      "−2026 − 5 + 9 + 2025",
+      "−2026−5+9+2025",
+      "-2026 - 5 + 9 + 2025",
+      "-2026-5+9+2025",
+      "−2026 + 9 + 2025 − 5",
+      "−2026+9+2025−5",
+      "-2026 + 9 + 2025 - 5",
+      "-2026+9+2025-5",
+      "−2026 + 9 − 5 + 2025",
+      "−2026+9−5+2025",
+      "-2026 + 9 - 5 + 2025",
+      "-2026+9-5+2025",
+      "2025 + (−5) + 9 + (−2026)",
+      "2025 -5 +9 -2026",
+      "2025- 5+ 9- 2026",
+      "2025 − 5 + 9 − 2 026",
+      "2 025 − 5 + 9 − 2 026",
+      "2025, −5, +9, −2026",
+      "2025; −5; +9; −2026",
+      "2025, -5, 9, -2026",
+      "2025 + −5 + 9 + −2026",
+      "2025 + (-5) + 9 + (-2026)"
+     ],
+     "cham": "so-hang",
+     "loi_giai": [
+      "Trước ngoặc là dấu −: đổi dấu TẤT CẢ số hạng trong ngoặc: +5 → −5, −9 → +9, +2026 → −2026.",
+      "Được 2025 − 5 + 9 − 2026."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2025 − 5 − 9 + 2026",
+       "ma": "GIU_DAU",
+       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu trong ngoặc (chỉ số hạng đầu 'ăn' dấu −)."
+      },
+      {
+       "dap_an": "2025 − 5 + 9 + 2026",
+       "ma": "SOT_SO_HANG_CUOI",
+       "lo_hong": "Đổi dấu không hết, sót số hạng cuối."
+      },
+      {
+       "dap_an": "2025 + 5 − 9 − 2026",
+       "ma": "MAT_DAU_TRU",
+       "lo_hong": "Bỏ luôn dấu − trước ngoặc ở số hạng đầu, chỉ đổi dấu số hạng cuối (kiểu phương án A của Hát Môn: 2009 + 5 – 9 – 2008)."
+      },
+      {
+       "dap_an": "3",
+       "ma": "TINH_LUON",
+       "lo_hong": "Tính ra giá trị thay vì viết biểu thức: KHÔNG kết luận hổng Z5, máy nhắc 'viết biểu thức, chưa tính' và hỏi lại."
+      }
+     ],
+     "manh": "Z5",
+     "luat_cham": "Luật chấm (web viết theo luật này, chap_nhan chỉ là danh sách liệt kê sẵn): bỏ khoảng trắng; đổi −, – thành -; bỏ phần từ dấu '=' trở đi; nhận '+(-a)' là '-a', '-(-a)' KHÔNG nhận (còn ngoặc chưa bỏ); sau đó tách thành các số hạng có dấu (số hạng đầu không dấu hoặc '+' là dương) và so như tập có lặp với tập số hạng của đáp án. Thứ tự tự do. Còn ngoặc chứa từ hai số hạng: chưa đúng. Chỉ một số: TINH_LUON. Bổ sung 16/12: bỏ mọi khoảng trắng TRƯỚC khi tách (nên '2 026' = 2026, '2025 -5 +9 -2026' hợp lệ); dấu phẩy hoặc dấu ; nằm giữa hai số hạng mà số hạng sau có dấu +/− đứng ngay trước thì bỏ (nên '2025, −5, +9, −2026' hợp lệ); dấu phẩy/; mà số hạng sau không có dấu thì coi là dấu +. Không nhận dấu chấm làm phân cách nghìn (ở lớp 6 dấu chấm là phép nhân)."
+    }
+   ],
+   "kieu_hong": [
+    "Bấm máy tính: đáp số 3 không đo được quy tắc (tính trong ngoặc trước cũng ra 3), nên hỏi biểu thức sau khi bỏ ngoặc; máy tính không làm hộ được.",
+    "H1: chấm theo tập số hạng có dấu, thứ tự tự do, nhận − hoặc -, nhận cách viết + (−5); nếu em gõ thêm '= 3' thì bỏ phần sau dấu =.",
+    "Nếu em gõ một biểu thức đúng giá trị nhưng không phải dạng bỏ ngoặc (ví dụ 2025 − 2030) thì chấm 'chưa đúng yêu cầu', không gắn mã.",
+    "chap_nhan đã liệt kê đủ hoán vị số hạng × (− / -) × (có/không khoảng trắng) × ('+' đầu); luật chấm ghi ở y.luat_cham."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: tách đáp án thành các số hạng có dấu, so với biểu thức bỏ ngoặc viết lại độc lập và so giá trị với biểu thức gốc (eval): khớp; mọi chap_nhan cùng tập số hạng; mọi đáp án sai khác tập số hạng của đáp án đúng."
+  },
+  {
+   "id": "Z5-02",
+   "vi_tri": "KC:Z5",
+   "dang": "bo-ngoac-dung-sai",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "DS8",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "Câu 8: Khi bỏ dấu ngoặc trong biểu thức: 37 − (−163 + 84) − 116 ta được: a) 37 − 163 − 84 − 116  b) 37 + 163 − 84 − 116",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ biểu thức; câu Đúng/Sai 2 ý (đoán 50%/ý) thành chọn nhiều 5 cách viết, trong đó có một cách đúng đã đổi chỗ số hạng (để thấy em hiểu bỏ ngoặc, không chỉ so mẫu).",
+   "ban_giay": "Đúng/Sai 2 ý.",
+   "tren_may": "Chọn nhiều 5 cách viết, mỗi cách sai đúng một lỗi bỏ ngoặc.",
+   "de_bai": "Cho biểu thức: 37 − (−163 + 84) − 116",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn TẤT CẢ các biểu thức nhận được từ biểu thức trên khi bỏ dấu ngoặc đúng quy tắc (đổi chỗ các số hạng kèm theo dấu của chúng vẫn tính là đúng).",
+     "kieu": "multi",
+     "dap_an": [
+      "b",
+      "e"
+     ],
+     "phuong_an": {
+      "a": "37 − 163 − 84 − 116",
+      "b": "37 + 163 − 84 − 116",
+      "c": "37 + 163 + 84 − 116",
+      "d": "37 + 163 − 84 + 116",
+      "e": "37 − 116 + 163 − 84"
+     },
+     "loi_giai": [
+      "−(−163 + 84) = +163 − 84.",
+      "Biểu thức: 37 + 163 − 84 − 116 (b); đổi chỗ các số hạng kèm dấu vẫn đúng: 37 − 116 + 163 − 84 (e)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "chọn a",
+       "ma": "GIU_DAU",
+       "lo_hong": "Giữ nguyên dấu trong ngoặc."
+      },
+      {
+       "dap_an": "chọn c",
+       "ma": "SOT_SO_HANG_CUOI",
+       "lo_hong": "Đổi dấu số hạng đầu, sót số hạng cuối trong ngoặc."
+      },
+      {
+       "dap_an": "chọn d",
+       "ma": "DOI_CA_NGOAI",
+       "lo_hong": "Đổi dấu cả số hạng nằm ngoài ngoặc (−116 thành +116)."
+      },
+      {
+       "dap_an": "bỏ e",
+       "ma": "GHI_NHAN_GIAO_HOAN",
+       "lo_hong": "Không nhận ra e là b đổi chỗ số hạng kèm dấu. Chỉ ghi nhận (tính chất giao hoán), không kết luận hổng Z5 nếu đã chọn đúng b và không chọn a, c, d."
+      }
+     ],
+     "manh": "Z5"
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều, không báo số đáp án đúng (2/5).",
+    "Bấm máy tính: em có thể bấm từng phương án so giá trị (= 0); chấp nhận rủi ro vì phải bấm 6 biểu thức. Ghi rõ: câu này đo nhận ra, Z5-01/03/04 đo tự viết.",
+    "Đã quyết: e (= b đổi chỗ số hạng kèm dấu) TÍNH LÀ ĐÚNG, và câu hỏi nói rõ điều này để không chấm oan em chỉ chọn theo mẫu. Chấm Z5 chủ yếu theo a, b, c, d; e chỉ ghi nhận."
+   ],
+   "phut": 2,
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z5-03",
+   "vi_tri": "KC:Z5",
+   "dang": "bo-ngoac-dau-tru-dau-bieu-thuc",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, THCS Ngọc Lâm (Long Biên)",
+    "nam_hoc": "2024-2025",
+    "cau": "TN6",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "Câu 6. Bỏ dấu ngoặc của biểu thức −(−3 + 5 − 7), ta được biểu thức nào dưới đây?\nA. −3 + 5 + 7.   B. −3 + 5 − 7.   C. 3 − 5 − 7.   D. 3 − 5 + 7.",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ biểu thức; bỏ 4 phương án, em gõ biểu thức. Khác Z5-01: dấu − đứng đầu, số hạng đầu trong ngoặc đã âm (trừ của trừ).",
+   "ban_giay": "Trắc nghiệm 4 phương án.",
+   "tren_may": "Gõ biểu thức sau khi bỏ ngoặc; 3 phương án sai cũ thành 3 mã.",
+   "de_bai": "Bỏ dấu ngoặc trong biểu thức: −(−3 + 5 − 7)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Viết biểu thức sau khi bỏ dấu ngoặc, CHƯA tính ra kết quả. Gõ các số hạng kèm dấu + hoặc −, ví dụ: 10 − 4 + 7.",
+     "kieu": "ans",
+     "dap_an": "3 − 5 + 7",
+     "chap_nhan": [
+      "3−5+7",
+      "3 - 5 + 7",
+      "3-5+7",
+      "+3 − 5 + 7",
+      "+3−5+7",
+      "+3 - 5 + 7",
+      "+3-5+7",
+      "3 + 7 − 5",
+      "3+7−5",
+      "3 + 7 - 5",
+      "3+7-5",
+      "+3 + 7 − 5",
+      "+3+7−5",
+      "+3 + 7 - 5",
+      "+3+7-5",
+      "−5 + 3 + 7",
+      "−5+3+7",
+      "-5 + 3 + 7",
+      "-5+3+7",
+      "−5 + 7 + 3",
+      "−5+7+3",
+      "-5 + 7 + 3",
+      "-5+7+3",
+      "7 + 3 − 5",
+      "7+3−5",
+      "7 + 3 - 5",
+      "7+3-5",
+      "+7 + 3 − 5",
+      "+7+3−5",
+      "+7 + 3 - 5",
+      "+7+3-5",
+      "7 − 5 + 3",
+      "7−5+3",
+      "7 - 5 + 3",
+      "7-5+3",
+      "+7 − 5 + 3",
+      "+7−5+3",
+      "+7 - 5 + 3",
+      "+7-5+3",
+      "3 + (−5) + 7",
+      "3 -5 +7",
+      "3- 5+ 7",
+      "3, −5, +7",
+      "3; −5; +7",
+      "3, -5, 7",
+      "+3, −5, +7",
+      "3 + −5 + 7",
+      "3 + (-5) + 7"
+     ],
+     "cham": "so-hang",
+     "loi_giai": [
+      "Đổi dấu mọi số hạng: −3 → 3, +5 → −5, −7 → +7.",
+      "Được 3 − 5 + 7."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−3 + 5 − 7",
+       "ma": "GIU_DAU",
+       "lo_hong": "Bỏ ngoặc và dấu − mà không đổi dấu số hạng nào."
+      },
+      {
+       "dap_an": "3 − 5 − 7",
+       "ma": "SOT_SO_HANG_CUOI",
+       "lo_hong": "Sót số hạng cuối."
+      },
+      {
+       "dap_an": "−3 + 5 + 7",
+       "ma": "CHI_DOI_CUOI",
+       "lo_hong": "Chỉ đổi dấu số hạng cuối."
+      },
+      {
+       "dap_an": "5",
+       "ma": "TINH_LUON",
+       "lo_hong": "Tính ra giá trị: nhắc lại yêu cầu, không gắn mã."
+      }
+     ],
+     "manh": "Z5",
+     "luat_cham": "Luật chấm (web viết theo luật này, chap_nhan chỉ là danh sách liệt kê sẵn): bỏ khoảng trắng; đổi −, – thành -; bỏ phần từ dấu '=' trở đi; nhận '+(-a)' là '-a', '-(-a)' KHÔNG nhận (còn ngoặc chưa bỏ); sau đó tách thành các số hạng có dấu (số hạng đầu không dấu hoặc '+' là dương) và so như tập có lặp với tập số hạng của đáp án. Thứ tự tự do. Còn ngoặc chứa từ hai số hạng: chưa đúng. Chỉ một số: TINH_LUON. Bổ sung 16/12: bỏ mọi khoảng trắng TRƯỚC khi tách (nên '2 026' = 2026, '2025 -5 +9 -2026' hợp lệ); dấu phẩy hoặc dấu ; nằm giữa hai số hạng mà số hạng sau có dấu +/− đứng ngay trước thì bỏ (nên '2025, −5, +9, −2026' hợp lệ); dấu phẩy/; mà số hạng sau không có dấu thì coi là dấu +. Không nhận dấu chấm làm phân cách nghìn (ở lớp 6 dấu chấm là phép nhân)."
+    }
+   ],
+   "kieu_hong": [
+    "Như Z5-01.",
+    "chap_nhan đã liệt kê đủ hoán vị số hạng × (− / -) × (có/không khoảng trắng) × ('+' đầu); luật chấm ghi ở y.luat_cham."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: tách đáp án thành các số hạng có dấu, so với biểu thức bỏ ngoặc viết lại độc lập và so giá trị với biểu thức gốc (eval): khớp; mọi chap_nhan cùng tập số hạng; mọi đáp án sai khác tập số hạng của đáp án đúng."
+  },
+  {
+   "id": "Z5-04",
+   "vi_tri": "KC:Z5",
+   "dang": "dau-tung-so-hang-hai-ngoac",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngọc Thụy (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1b",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+    "nguyen_van": "b) 2025 − (122 + 2025) + (122 − 325)",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Bài gốc là tính hợp lí. Để khác thật Z5-01 (gõ cả biểu thức một ngoặc sau dấu −), câu này cho hai ngoặc (một sau dấu −, một sau dấu +) và hỏi dấu của TỪNG số hạng trong ngoặc sau khi bỏ ngoặc: chọn các số hạng mang dấu −. Đo riêng lỗi 'đổi dấu cả ngoặc đứng sau dấu +' mà Z5-01, Z5-03 không đo.",
+   "ban_giay": "Tính hợp lí (chấm cách nhóm).",
+   "tren_may": "Chọn nhiều: các số hạng (A–D) mang dấu − sau khi bỏ ngoặc; mỗi tổ hợp sai khớp một lỗi.",
+   "de_bai": "Cho biểu thức: 2025 − (122 + 2025) + (122 − 325). Bỏ hai dấu ngoặc. Các số hạng trong ngoặc được đánh dấu: ngoặc thứ nhất có [A] 122 và [B] 2025; ngoặc thứ hai có [C] 122 và [D] 325.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Sau khi bỏ hai dấu ngoặc đúng quy tắc, những số hạng nào mang dấu −? Chọn tất cả.",
+     "kieu": "multi",
+     "phuong_an": {
+      "A": "[A] 122 (ngoặc thứ nhất)",
+      "B": "[B] 2025 (ngoặc thứ nhất)",
+      "C": "[C] 122 (ngoặc thứ hai)",
+      "D": "[D] 325 (ngoặc thứ hai)"
+     },
+     "dap_an": [
+      "A",
+      "B",
+      "D"
+     ],
+     "loi_giai": [
+      "−(122 + 2025) = −122 − 2025: A, B mang dấu −.",
+      "+(122 − 325) = +122 − 325: C mang dấu +, D mang dấu − (giữ nguyên dấu).",
+      "Biểu thức: 2025 − 122 − 2025 + 122 − 325."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "A; D",
+       "ma": "GIU_DAU",
+       "lo_hong": "Ngoặc sau dấu − chỉ đổi dấu số hạng đầu, giữ +2025."
+      },
+      {
+       "dap_an": "A; B; C",
+       "ma": "DOI_CA_NGOAC_CONG",
+       "lo_hong": "Thấy ngoặc là đổi dấu, kể cả ngoặc đứng sau dấu + (C thành −, D thành +)."
+      },
+      {
+       "dap_an": "A; B; C; D",
+       "ma": "DOI_CA_NGOAC_CONG_1",
+       "lo_hong": "Ngoặc sau dấu +: gán dấu − cho cả hai số hạng (không biết giữ nguyên dấu)."
+      },
+      {
+       "dap_an": "D",
+       "ma": "KHONG_DOI_DAU",
+       "lo_hong": "Bỏ ngoặc mà không đổi dấu số hạng nào của ngoặc sau dấu − (coi 122 dương... chỉ còn −325)."
+      }
+     ],
+     "manh": "Z5"
+    }
+   ],
+   "kieu_hong": [
+    "Khác Z5-01: hỏi dấu của từng số hạng, có ngoặc sau dấu +.",
+    "H2: 16 cách chọn, không báo số đáp án; đoán trúng 1/16 (A10: không gợi ý số dấu −).",
+    "Bấm máy tính: không làm hộ được vì hỏi dấu từng số hạng, không hỏi giá trị."
+   ],
+   "phut": 2,
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z6-01",
+   "vi_tri": "KC:Z6",
+   "dang": "am-nhan-am",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai",
+    "nam_hoc": "2024-2025",
+    "cau": "TL1b",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "nguyen_van": "b) 3⁵ : 3² + (−25).(−4)",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Chỉ giữ tích (−25).(−4) để câu chỉ đo quy tắc dấu của tích (phần 3<sup>5</sup> : 3<sup>2</sup> là mảnh N3).",
+   "ban_giay": "Một ý trong biểu thức có luỹ thừa.",
+   "tren_may": "Tách riêng tích hai số âm, gõ đáp số.",
+   "de_bai": "Tính: (−25).(−4)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "100",
+     "chap_nhan": [
+      "100",
+      "+100",
+      "x = 100",
+      "x=100"
+     ],
+     "loi_giai": [
+      "Âm nhân âm ra dương: 25.4 = 100."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−100",
+       "ma": "AM_NHAN_AM_RA_AM",
+       "lo_hong": "Âm nhân âm ra âm."
+      },
+      {
+       "dap_an": "−29",
+       "ma": "NHAN_THANH_CONG",
+       "lo_hong": "Cộng thay vì nhân (lẫn với Z3)."
+      }
+     ],
+     "manh": "Z6"
+    }
+   ],
+   "kieu_hong": [
+    "Đáp số tròn 100 nhưng đối thủ duy nhất cũng tròn (−100) nên không lộ.",
+    "Máy tính cầm tay: chị đã chốt bài chẩn đoán ghi 'không dùng máy tính cầm tay' ở đầu bài, giữ câu như đề thật."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z6-02",
+   "vi_tri": "KC:Z6",
+   "dang": "chia-duong-cho-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1d",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+    "nguyen_van": "d) 18 + 50 : (−2) − 1²⁰²⁵",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Chỉ giữ phép chia 50 : (−2) của bài gốc; bỏ 18 + (thứ tự phép tính, N4) và bỏ 1<sup>2025</sup> (luỹ thừa, đã đo ở Z6-03) để câu chỉ đo dấu của thương.",
+   "ban_giay": "Một ý trong bài tính dài.",
+   "tren_may": "Tách riêng phép chia khác dấu, gõ đáp số.",
+   "de_bai": "Tính: 50 : (−2)",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Kết quả là bao nhiêu? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−25",
+     "chap_nhan": [
+      "−25",
+      "-25",
+      "–25",
+      "(−25)",
+      "(-25)",
+      "x = −25",
+      "x=-25"
+     ],
+     "loi_giai": [
+      "Chia hai số khác dấu: thương âm, 50 : 2 = 25 → −25."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "25",
+       "ma": "CHIA_KHAC_DAU_RA_DUONG",
+       "lo_hong": "Thương hai số khác dấu ghi dương."
+      },
+      {
+       "dap_an": "48",
+       "ma": "CHIA_THANH_CONG",
+       "lo_hong": "Cộng 50 + (−2) thay vì chia (lẫn phép tính)."
+      }
+     ],
+     "manh": "Z6"
+    }
+   ],
+   "kieu_hong": [
+    "Câu đơn: chỉ đo dấu của thương; luỹ thừa số âm ở Z6-03.",
+    "Máy tính cầm tay: chị đã chốt bài chẩn đoán ghi 'không dùng máy tính cầm tay' ở đầu bài, giữ câu như đề thật."
+   ],
+   "phut": 1,
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z6-03",
+   "vi_tri": "KC:Z6",
+   "dang": "dau-cua-tich-va-luy-thua",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ",
+    "nam_hoc": "2024-2025",
+    "cau": "TL1c",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "c) 245 − 2[150 + (−145)]² + (−1)²⁰²⁴",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc có (−1)<sup>2024</sup> trong bài tính dài. Đổi thành câu chọn nhiều 'biểu thức nào có giá trị âm', không cần tính giá trị, chỉ cần quy tắc dấu (luỹ thừa chẵn/lẻ, số thừa số âm, có thừa số 0).",
+   "ban_giay": "Một ý (−1)<sup>2024</sup> trong bài tính.",
+   "tren_may": "Chọn nhiều, không cần tính.",
+   "de_bai": "Chọn tất cả các biểu thức có giá trị là số âm.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn mọi biểu thức có giá trị âm (có thể nhiều hơn một).",
+     "kieu": "multi",
+     "dap_an": [
+      "b",
+      "c",
+      "e"
+     ],
+     "phuong_an": {
+      "a": "(−2)<sup>4</sup>",
+      "b": "(−2)<sup>3</sup>",
+      "c": "(−1)<sup>2025</sup>",
+      "d": "(−1)<sup>2024</sup>",
+      "e": "(−3).(−5).(−7)",
+      "f": "(−4).(−25)",
+      "g": "0.(−7).(−9).(−11)"
+     },
+     "loi_giai": [
+      "(a) (−2)<sup>4</sup> = 16 > 0.",
+      "(b) (−2)<sup>3</sup> = −8 < 0.",
+      "(c) (−1)<sup>2025</sup> = −1 < 0.",
+      "(d) (−1)<sup>2024</sup> = 1 > 0.",
+      "(e) (−3).(−5).(−7): 3 thừa số âm → âm (−105).",
+      "(f) (−4).(−25) = 100 > 0.",
+      "(g) 0.(−7).(−9).(−11) = 0, không âm."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "chọn a",
+       "ma": "MU_CHAN_AM",
+       "lo_hong": "Luỹ thừa của số âm luôn âm."
+      },
+      {
+       "dap_an": "chọn d",
+       "ma": "MU_CHAN_AM",
+       "lo_hong": "Luỹ thừa của số âm luôn âm."
+      },
+      {
+       "dap_an": "bỏ e",
+       "ma": "DEM_THUA_SO_AM",
+       "lo_hong": "Đếm sai số thừa số âm (hoặc nghĩ 'âm nhân âm ra dương' áp cho mọi tích)."
+      },
+      {
+       "dap_an": "bỏ b hoặc c",
+       "ma": "MU_LE_RA_DUONG",
+       "lo_hong": "Nghĩ luỹ thừa số âm luôn dương."
+      },
+      {
+       "dap_an": "chọn f",
+       "ma": "AM_NHAN_AM_RA_AM",
+       "lo_hong": "Âm nhân âm ra âm."
+      },
+      {
+       "dap_an": "chọn g",
+       "ma": "QUEN_THUA_SO_0",
+       "lo_hong": "Chỉ đếm thừa số âm, quên tích có thừa số 0 bằng 0."
+      }
+     ],
+     "manh": "Z6"
+    }
+   ],
+   "kieu_hong": [
+    "H2: 3/7 đúng, không báo số.",
+    "Không dùng −2<sup>4</sup> (không có (−a) ngoài ngoặc trong đề lớp 6 đã xem, dễ báo hổng oan).",
+    "Bấm máy tính được từng biểu thức; câu vẫn đo quy tắc nếu không dùng máy."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script /tmp/kcng/check.py: tính giá trị/so sánh từng phương án độc lập (eval, sorted), tập/thứ tự đúng khớp dap_an."
+  },
+  {
+   "id": "Z6-04",
+   "vi_tri": "KC:Z6",
+   "dang": "dat-thua-so-chung-co-so-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Đỗ Ngọc Du (xã Đại Thanh)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL1c",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-do-ngoc-du-ha-noi.html",
+    "nguyen_van": "c) 35.(−17) + (−35).83",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Bài gốc là tính hợp lí; trên máy đáp số −3500 bấm máy ra ngay. Hỏi 'cách viết nào đúng sau khi đặt thừa số chung' để đo xử lý dấu khi hai thừa số chung đối nhau.",
+   "ban_giay": "Tính hợp lí, chấm cách đặt thừa số chung.",
+   "tren_may": "Chọn nhiều các cách viết sau khi đặt thừa số chung.",
+   "de_bai": "Cho biểu thức: 35.(−17) + (−35).83",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Chọn TẤT CẢ các cách viết bằng biểu thức trên.",
+     "kieu": "multi",
+     "dap_an": [
+      "b",
+      "d"
+     ],
+     "phuong_an": {
+      "a": "35.(−17 + 83)",
+      "b": "35.(−17 − 83)",
+      "c": "35.(17 + 83)",
+      "d": "(−35).(17 + 83)",
+      "e": "(−35).(17 − 83)"
+     },
+     "loi_giai": [
+      "(−35).83 = 35.(−83).",
+      "35.(−17) + 35.(−83) = 35.(−17 − 83) (b).",
+      "Cũng = (−35).17 + (−35).83 = (−35).(17 + 83) (d)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "chọn a",
+       "ma": "DAT_TSC_SAI_DAU",
+       "lo_hong": "Coi 35 và −35 là cùng thừa số, bỏ dấu: 35.(−17 + 83)."
+      },
+      {
+       "dap_an": "chọn c",
+       "ma": "BO_DAU_AM",
+       "lo_hong": "Bỏ hết dấu âm: 35.(17 + 83)."
+      },
+      {
+       "dap_an": "chọn e",
+       "ma": "DAT_TSC_SAI_DAU",
+       "lo_hong": "Đặt −35 ra ngoài nhưng chỉ đổi dấu một số hạng: (−35).(17 − 83)."
+      },
+      {
+       "dap_an": "bỏ b và d",
+       "ma": "—",
+       "lo_hong": "Không nhận ra cách đúng nào: hổng đặt thừa số chung (mảnh N2) hoặc Z6, hỏi thêm."
+      }
+     ],
+     "manh": "Z6"
+    }
+   ],
+   "kieu_hong": [
+    "Bấm máy tính: em có thể bấm từng phương án (a, e = 2310; c = 3500); vẫn phải biết so với −3500. Đo được nếu không dùng máy.",
+    "Lỗi DAT_TSC_SAI_DAU đúng lỗi ghi trong manh.json Z6."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script /tmp/kcng/check.py: tính giá trị/so sánh từng phương án độc lập (eval, sorted), tập/thứ tự đúng khớp dap_an."
+  },
+  {
+   "id": "Z7-01",
+   "vi_tri": "KC:Z7",
+   "dang": "x-tru-a-bang-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2a",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html",
+    "nguyen_van": "Bài 2: (1,5 điểm) Tìm số nguyên x, biết: a) x – 3 = –5",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Tự luận, chấm cả dòng biến đổi.",
+   "tren_may": "Gõ x.",
+   "de_bai": "Tìm số nguyên x, biết: x − 3 = −5",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "x = ? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−2",
+     "chap_nhan": [
+      "−2",
+      "-2",
+      "–2",
+      "(−2)",
+      "(-2)",
+      "x = −2",
+      "x=-2"
+     ],
+     "loi_giai": [
+      "x = −5 + 3 = −2."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−8",
+       "ma": "CHUYEN_VE_GIU_DAU",
+       "lo_hong": "Tìm số bị trừ mà trừ thay vì cộng: x = −5 − 3."
+      },
+      {
+       "dap_an": "2",
+       "ma": "DAU_SAI",
+       "lo_hong": "Cộng ra 2 (lỗi dấu khi cộng −5 + 3, Z3)."
+      },
+      {
+       "dap_an": "8",
+       "ma": "BO_DAU",
+       "lo_hong": "Bỏ dấu âm: x = 5 + 3."
+      }
+     ],
+     "manh": "Z7"
+    }
+   ],
+   "kieu_hong": [
+    "Đúng lỗi trong manh.json Z7."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z7-02",
+   "vi_tri": "KC:Z7",
+   "dang": "a-tru-x-bang-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngọc Thụy (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2a",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+    "nguyen_van": "Câu 2 (2,0 điểm). Tìm x, biết\na) 75 − x = −24",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Tự luận.",
+   "tren_may": "Gõ x.",
+   "de_bai": "Tìm số nguyên x, biết: 75 − x = −24",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "x = ? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "99",
+     "chap_nhan": [
+      "99",
+      "+99",
+      "x = 99",
+      "x=99"
+     ],
+     "loi_giai": [
+      "x là số trừ: x = 75 − (−24) = 99."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−99",
+       "ma": "TIM_SO_TRU_SAI",
+       "lo_hong": "Tìm số trừ bằng 'hiệu trừ số bị trừ': x = −24 − 75."
+      },
+      {
+       "dap_an": "51",
+       "ma": "TRU_AM_KHONG_DOI_DAU",
+       "lo_hong": "Đúng cách (x = 75 − (−24)) nhưng tính 75 − 24 (lỗi Z4)."
+      }
+     ],
+     "manh": "Z7"
+    }
+   ],
+   "kieu_hong": [
+    "Mã TRU_AM_KHONG_DOI_DAU quy về Z4, không quy Z7: ghi rõ trong lo_hong."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z7-03",
+   "vi_tri": "KC:Z7",
+   "dang": "tich-bang-0",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ngọc Lâm (phường Bồ Đề)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL2c",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.html",
+    "nguyen_van": "c) (x − 3)(2x − 8) = 0",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Một ô, không báo số nghiệm (A10).",
+   "ban_giay": "Tự luận, có điểm riêng cho dòng kết luận.",
+   "tren_may": "Một ô gõ tất cả nghiệm.",
+   "de_bai": "Tìm số nguyên x, biết: (x − 3)(2x − 8) = 0",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Gõ tất cả giá trị của x, cách nhau bằng dấu ;",
+     "kieu": "ans",
+     "dap_an": "3; 4",
+     "chap_nhan": [
+      "3;4",
+      "4; 3",
+      "{3; 4}",
+      "x = 3; x = 4",
+      "x = 3 hoặc x = 4",
+      "x ∈ {3; 4}"
+     ],
+     "cham": "tap",
+     "loi_giai": [
+      "Tích bằng 0 khi một thừa số bằng 0.",
+      "x − 3 = 0 → x = 3; 2x − 8 = 0 → x = 4.",
+      "x ∈ {3; 4}."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3",
+       "ma": "THIEU_NGHIEM",
+       "lo_hong": "Chỉ lấy một thừa số bằng 0."
+      },
+      {
+       "dap_an": "4",
+       "ma": "THIEU_NGHIEM",
+       "lo_hong": "Chỉ lấy một thừa số bằng 0."
+      },
+      {
+       "dap_an": "3; 6",
+       "ma": "TIM_X_SAI",
+       "lo_hong": "2x − 8 = 0 → x = 8 − 2 (lỗi tìm thừa số, mảnh N5)."
+      },
+      {
+       "dap_an": "−3; −4",
+       "ma": "DAU_SAI",
+       "lo_hong": "Lấy x bằng số đối (x − 3 = 0 → x = −3)."
+      }
+     ],
+     "manh": "Z7"
+    }
+   ],
+   "kieu_hong": [
+    "H2: một ô cho mọi nghiệm.",
+    "H1: nhận thứ tự bất kì, có/không { }, 'hoặc'.",
+    "Tần suất: tích bằng 0 có ở 8/24 đề cuối HK1 (DE-HK1-HANOI.md); trong de.json thấy ở Cụm 14, Đông Anh, Ngọc Lâm 25–26, Phúc Đồng 25–26, Đỗ Ngọc Du, Ngọc Lâm 24–25, Phan Đình Giót. Giữ; hai thừa số bậc nhất, nghiệm nguyên dương."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script /tmp/kcng/check.py: duyệt x nguyên từ −300 đến 300 thoả điều kiện, ra đúng tập đáp án; các đáp án sai (dạng tập) khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z7-04",
+   "vi_tri": "KC:Z7",
+   "dang": "tim-x-co-ngoac-sau-dau-tru",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, THCS Phan Đình Giót (Thanh Xuân)",
+    "nam_hoc": "2024-2025",
+    "cau": "TL2a",
+    "url": "https://thcs.toanmath.com/2025/01/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phan-dinh-giot-ha-noi.html",
+    "nguyen_van": "Bài 2 (2,0 điểm). Tìm số nguyên x, biết:\na) 24 − (30 + x) = −7",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Thay câu (x<sup>2</sup> + 9)(x − 2) = 0 cũ (chỉ 1/24 đề, đòi lập luận x<sup>2</sup> + 9 > 0, ngoài trọng tâm). Dạng tìm x có ngoặc, chuyển vế có ở 18/24 đề.",
+   "ban_giay": "Tự luận, chấm các dòng biến đổi.",
+   "tren_may": "Gõ x; mỗi cách biến đổi sai ra một số khác.",
+   "de_bai": "Tìm số nguyên x, biết: 24 − (30 + x) = −7",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "x = ? Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "1",
+     "chap_nhan": [
+      "1",
+      "+1",
+      "x = 1",
+      "x=1"
+     ],
+     "loi_giai": [
+      "30 + x là số trừ: 30 + x = 24 − (−7) = 31.",
+      "x = 31 − 30 = 1."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−13",
+       "ma": "TRU_AM_KHONG_DOI_DAU",
+       "lo_hong": "30 + x = 24 − (−7) tính thành 24 − 7 = 17 (lỗi Z4, không quy Z7)."
+      },
+      {
+       "dap_an": "−61",
+       "ma": "TIM_SO_TRU_SAI",
+       "lo_hong": "Tìm số trừ bằng 'hiệu trừ số bị trừ': 30 + x = −7 − 24."
+      },
+      {
+       "dap_an": "−1",
+       "ma": "GIU_DAU_NGOAC",
+       "lo_hong": "Bỏ ngoặc giữ dấu: 24 − 30 + x = −7 (lỗi Z5, không quy Z7)."
+      },
+      {
+       "dap_an": "61",
+       "ma": "TIM_SO_HANG_SAI",
+       "lo_hong": "Tìm số hạng bằng cách cộng: x = 31 + 30."
+      }
+     ],
+     "manh": "Z7"
+    }
+   ],
+   "kieu_hong": [
+    "Mỗi đáp án sai một bước sai; mã thuộc Z4/Z5 ghi rõ để không quy oan Z7.",
+    "H2: đáp số 1 không lộ."
+   ],
+   "phut": 2,
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+  },
+  {
+   "id": "Z9-01",
+   "vi_tri": "KC:Z9",
+   "dang": "chenh-lech-do-cao-tau-ngam",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Phúc Đồng (phường Phúc Lợi)",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3.1a–b",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "1) Một tàu ngầm đang ở độ sâu 150m dưới mực nước biển.\na) Em hãy viết số nguyên âm biểu thị độ cao của tàu so với mực nước biển.\nb) Fansipan là đỉnh núi có độ cao là 3143 m. ... Tính độ chênh lệch độ cao giữa đỉnh núi Fansipan và tàu ngầm?",
+    "do_tin_cay": "trung-binh"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Gộp ý a vào ý b: không hỏi riêng 'viết số nguyên âm' (ý a lộ dấu), chỉ hỏi chênh lệch; em phải tự đặt −150. Bỏ đoạn giới thiệu Fansipan.",
+   "ban_giay": "Hai ý: viết số âm, rồi tính chênh lệch.",
+   "tren_may": "Một ý; lỗi đặt dấu cho độ sâu hiện thẳng trong đáp số.",
+   "de_bai": "Đỉnh núi Fansipan có độ cao 3143 m. Một tàu ngầm đang ở độ sâu 150 m dưới mực nước biển. Đỉnh Fansipan cao hơn tàu ngầm bao nhiêu mét?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Gõ số mét.",
+     "kieu": "ans",
+     "dap_an": "3293",
+     "chap_nhan": [
+      "3293",
+      "+3293",
+      "x = 3293",
+      "x=3293",
+      "3293 m",
+      "+3293 m",
+      "x = 3293 m",
+      "3293m",
+      "+3293m",
+      "x = 3293m"
+     ],
+     "loi_giai": [
+      "Độ cao tàu ngầm: −150 m.",
+      "3143 − (−150) = 3293 (m)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2993",
+       "ma": "QUEN_DAU_AM",
+       "lo_hong": "Coi độ sâu 150 m là độ cao 150 m: 3143 − 150."
+      },
+      {
+       "dap_an": "−3293",
+       "ma": "SAI_THU_TU",
+       "lo_hong": "Lấy độ cao tàu trừ độ cao núi (−150 − 3143)."
+      }
+     ],
+     "manh": "Z9"
+    }
+   ],
+   "kieu_hong": [
+    "H2: không hỏi trước 'viết số nguyên âm' để không lộ dấu.",
+    "H1: nhận có/không đơn vị m."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z9-02",
+   "vi_tri": "KC:Z9",
+   "dang": "nhiet-do-nhieu-moc",
+   "nguon": {
+    "de": "Đề HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên môn số 14 Hà Nội",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3.1",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-6-nam-2025-2026-cum-chuyen-mon-so-14-ha-noi.html",
+    "nguyen_van": "1. Trong một ngày nhiệt độ Bắc Kinh lúc 7 giờ là -10°C, đến 12 giờ tăng thêm 6°C, và lúc 20 giờ lại giảm 5°C so với thời điểm 12 giờ. Hỏi nhiệt độ ở Bắc Kinh lúc 20 giờ là bao nhiêu?",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên.",
+   "ban_giay": "Tự luận có lời giải.",
+   "tren_may": "Gõ đáp số; mỗi cách đặt phép tính sai ra một số khác.",
+   "de_bai": "Trong một ngày, nhiệt độ ở Bắc Kinh lúc 7 giờ là −10 °C, đến 12 giờ tăng thêm 6 °C, và lúc 20 giờ lại giảm 5 °C so với thời điểm 12 giờ. Hỏi nhiệt độ ở Bắc Kinh lúc 20 giờ là bao nhiêu độ C?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Gõ số độ C. Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−9",
+     "chap_nhan": [
+      "−9",
+      "-9",
+      "–9",
+      "(−9)",
+      "(-9)",
+      "x = −9",
+      "x=-9",
+      "−9 °C",
+      "-9 °C",
+      "–9 °C",
+      "−9°C",
+      "-9°C",
+      "–9°C",
+      "−9°C",
+      "-9 độ"
+     ],
+     "loi_giai": [
+      "12 giờ: −10 + 6 = −4 (°C).",
+      "20 giờ: −4 − 5 = −9 (°C)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−15",
+       "ma": "SAI_MOC",
+       "lo_hong": "Giảm 5 °C tính từ mốc 7 giờ (−10 − 5)."
+      },
+      {
+       "dap_an": "1",
+       "ma": "GIAM_THANH_TANG",
+       "lo_hong": "Đặt 'giảm' thành cộng: −4 + 5."
+      },
+      {
+       "dap_an": "−21",
+       "ma": "CONG_SAI_DAU",
+       "lo_hong": "−10 + 6 = −16 (lỗi Z3), rồi −16 − 5."
+      }
+     ],
+     "manh": "Z9"
+    }
+   ],
+   "kieu_hong": [
+    "H1: nhận '−9', '−9 °C', '-9 độ'."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z9-03",
+   "vi_tri": "KC:Z9",
+   "dang": "nhiet-do-theo-gio",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai",
+    "nam_hoc": "2024-2025",
+    "cau": "TL3",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "nguyen_van": "Bài 3 (1 điểm)\nNhiệt độ lúc 2 giờ sáng tại Thủ đô Moskva nước Nga là -10⁰C. Biết từ lúc 2 giờ đến lúc 6 giờ sáng, mỗi giờ nhiệt độ lại giảm 2⁰C. Từ lúc 6 giờ sáng đến lúc 9 giờ sáng, mỗi giờ nhiệt độ lại tăng 1⁰C. Hỏi lúc 9 giờ sáng, nhiệt độ tại Thủ đô Moskva là bao nhiêu độ?",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên. Khác Z9-02: thay đổi theo mỗi giờ (cần nhân).",
+   "ban_giay": "Tự luận.",
+   "tren_may": "Gõ đáp số.",
+   "de_bai": "Nhiệt độ lúc 2 giờ sáng tại Moskva là −10 °C. Từ 2 giờ đến 6 giờ sáng, mỗi giờ nhiệt độ giảm 2 °C. Từ 6 giờ đến 9 giờ sáng, mỗi giờ nhiệt độ tăng 1 °C. Hỏi lúc 9 giờ sáng nhiệt độ tại Moskva là bao nhiêu độ C?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Gõ số độ C. Gõ một số (số âm gõ dấu − hoặc -).",
+     "kieu": "ans",
+     "dap_an": "−15",
+     "chap_nhan": [
+      "−15",
+      "-15",
+      "–15",
+      "(−15)",
+      "(-15)",
+      "x = −15",
+      "x=-15",
+      "−15 °C",
+      "-15 °C",
+      "–15 °C",
+      "−15°C",
+      "-15°C",
+      "–15°C",
+      "−15°C"
+     ],
+     "loi_giai": [
+      "2 giờ → 6 giờ: 4 giờ, giảm 4.2 = 8: −10 − 8 = −18.",
+      "6 giờ → 9 giờ: 3 giờ, tăng 3: −18 + 3 = −15."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−11",
+       "ma": "QUEN_NHAN_SO_GIO",
+       "lo_hong": "Chỉ giảm 2 và tăng 1 một lần."
+      },
+      {
+       "dap_an": "−16",
+       "ma": "DEM_GIO_THUA",
+       "lo_hong": "Đếm cả hai đầu: 5 giờ và 4 giờ (−10 − 10 + 4)."
+      },
+      {
+       "dap_an": "−5",
+       "ma": "DAO_DAU",
+       "lo_hong": "Đặt giảm là cộng, tăng là trừ: −10 + 8 − 3."
+      },
+      {
+       "dap_an": "−21",
+       "ma": "TANG_THANH_GIAM",
+       "lo_hong": "Giảm cả hai đoạn: −10 − 8 − 3."
+      }
+     ],
+     "manh": "Z9"
+    }
+   ],
+   "kieu_hong": [
+    "Mã DEM_GIO_THUA không phải lỗi số nguyên (đếm khoảng): ghi nhận, không kết luận hổng Z9."
+   ],
+   "phut": 2,
+   "kiem_tra": "Script /tmp/kcng/check.py: eval biểu thức gốc (hoặc duyệt x) ra đúng dap_an; mỗi đáp án sai tính lại bằng đúng bước sai tương ứng, không trùng đáp án đúng, không trùng nhau."
+  },
+  {
+   "id": "Z9-04",
+   "vi_tri": "KC:Z9",
+   "dang": "lai-lo (dạng mới đề cương)",
+   "nguon": {
+    "de": "Đề cương ôn tập học kì 1 Toán 6, TH&THCS Tân Khai (Hà Nội)",
+    "nam_hoc": "2026-2027",
+    "cau": "Trắc nghiệm Câu 13",
+    "url": "https://thcs.toanmath.com/2026/12/de-cuong-hoc-ki-1-toan-6-nam-2026-2027-truong-ththcs-tan-khai-ha-noi.html",
+    "nguyen_van": "Câu 13. Kết quả kinh doanh của một công ty sau 3 tháng đầu năm như sau: Hai tháng đầu công ty lỗ 225 triệu đồng, tháng thứ ba công ty lãi 362 triệu đồng. Hỏi sau 3 tháng đầu năm, công ty lỗ hay lãi bao nhiêu tiền?\nA. Lãi 137 triệu đồng B. Lãi 86 triệu đồng C. Lỗ 109 triệu đồng D. Lỗ 88 triệu đồng",
+    "do_tin_cay": "nguyen-van"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Câu gốc mơ hồ: 'Hai tháng đầu công ty lỗ 225 triệu' đọc được là tổng hai tháng (ra lãi 137, phương án A) hoặc mỗi tháng (ra lỗ 88, phương án D). Viết lại rõ 'mỗi tháng'. Tách hai ô: chọn lãi/lỗ và gõ số tiền.",
+   "ban_giay": "Trắc nghiệm 4 phương án.",
+   "tren_may": "Ý a chọn Lãi / Lỗ / Không lãi không lỗ (không phải gõ chữ có dấu); ý b gõ số tiền.",
+   "de_bai": "Kết quả kinh doanh của một công ty trong 3 tháng đầu năm: tháng thứ nhất và tháng thứ hai, mỗi tháng công ty lỗ 225 triệu đồng; tháng thứ ba công ty lãi 362 triệu đồng. Sau 3 tháng đầu năm, công ty lãi hay lỗ, bao nhiêu triệu đồng?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "a",
+     "hoi": "Sau 3 tháng đầu năm, công ty lãi hay lỗ?",
+     "kieu": "choice",
+     "phuong_an": [
+      "Lãi",
+      "Lỗ",
+      "Không lãi không lỗ"
+     ],
+     "dap_an": "Lỗ",
+     "loi_giai": [
+      "Lỗ ghi số âm: (−225).2 + 362 = −450 + 362 = −88 < 0 nên lỗ."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Lãi",
+       "ma": "DAT_DAU_SAI",
+       "lo_hong": "Đặt dấu sai (chỉ tính một tháng lỗ, hoặc ghi lãi là âm/không gắn dấu âm với lỗ). Kết hợp với ý b để biết lỗi nào."
+      }
+     ],
+     "manh": "Z9"
+    },
+    {
+     "nhan": "b",
+     "hoi": "Công ty lãi (hoặc lỗ) bao nhiêu triệu đồng? Gõ số tiền, không ghi dấu.",
+     "kieu": "ans",
+     "dap_an": "88",
+     "chap_nhan": [
+      "88 triệu",
+      "88 triệu đồng",
+      "88.000.000",
+      "88 000 000"
+     ],
+     "loi_giai": [
+      "|−88| = 88 (triệu đồng)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "137",
+       "ma": "QUEN_NHAN_2",
+       "lo_hong": "Chỉ tính một tháng lỗ: −225 + 362 = 137 (thường đi với 'Lãi')."
+      },
+      {
+       "dap_an": "812",
+       "ma": "CONG_PHAN_SO",
+       "lo_hong": "Ghi cả lãi là số âm hoặc cộng hết phần số: 450 + 362."
+      }
+     ],
+     "manh": "Z9",
+     "ghi_chu_cham": "Cặp (Lãi, 88) = tính đúng 88 nhưng đọc sai dấu kết quả: mã DOC_DAU_KET_QUA."
+    }
+   ],
+   "kieu_hong": [
+    "H1: câu gốc mơ hồ (tổng hai tháng hay mỗi tháng): đã viết rõ.",
+    "H2: tách ô lãi/lỗ và ô số, không cho phương án.",
+    "Dạng mới: 0 đề thật; có trong đề cương Tân Khai (và Giảng Võ 2 có lợi nhuận −5 triệu/tháng)."
+   ],
+   "phut": 2,
+   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+  }
+ ]
+}

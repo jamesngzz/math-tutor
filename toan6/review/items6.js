@@ -114,7 +114,8 @@ export function build(slot, id) {
     text: id,
   };
   try {
-    if (c.hinh && typeof c.hinh === 'object' && c.hinh.diem) out.figHtml = fig(c.hinh);
+    if (c.hinh && typeof c.hinh === 'object' && (c.hinh.diem || Array.isArray(c.hinh.cac_hinh)))
+      out.figHtml = fig(c.hinh);
     else if (c.hinh) checks.push({ lvl: 'warn', m: 'Hình mới có lời mô tả, chưa có toạ độ để vẽ' });
   } catch (e) {
     checks.push({ lvl: 'err', m: 'Vẽ hình lỗi: ' + e.message });
