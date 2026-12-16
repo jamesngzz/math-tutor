@@ -1,10 +1,9 @@
 // Bảng duyệt bài chẩn đoán Toán 6 (16/12): đọc toan6/bank/chandoan/*.json, dùng chung giao diện review.js của lớp 9.
 // Mỗi câu hiện: đề, hình, từng ý (đáp án, cách gõ chấp nhận, đáp án sai + lỗ hổng, lời giải), câu gốc trên giấy,
-// đã đổi gì cho máy, kiểu hỏng đã chặn. Ý gõ số / chọn một được máy chấm thử; ý chọn nhiều / sắp xếp / bấm trên hình
-// chưa có máy chấm (web lớp 6 chưa dựng) nên chỉ hiện đáp án.
-import { gradeY, fig } from '/web/src/diag.js';
-import { toY } from '/web/src/bank.js';
-import { parseAns, parseNum, numVal } from '/web/src/ans.js';
+// đã đổi gì cho máy, kiểu hỏng đã chặn. Máy chấm thử bằng ĐÚNG bộ chấm của web lớp 6 (toan6/web/src/bank6.js, 16/12;
+// trước đó dùng bộ chấm lớp 9 nên báo lỗi giả ở các kiểu ý của lớp 6).
+import { fig } from '/web/src/diag.js';
+import { toY6, gradeY6, wrongInputs, NONE } from '/t6web/src/bank6.js';
 
 const FILES = ['kc_so', 'kc_nguyen', 'kc_hinh', 'bai', 'tb'];
 const RAW = {};
@@ -68,7 +67,6 @@ const KIND = {
   round: 'số đã làm tròn',
   int: 'số nguyên',
 };
-const GRADED = new Set(['ans', 'choice', 'two', 'round', 'int']);
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const txt = (v) =>
@@ -86,17 +84,12 @@ const Yraw = (y) => ({
   round: y.lam_tron || '',
   skill: y.manh,
 });
-const readAs = (y, s) =>
+const accIn = (y) =>
   y.kind === 'ans'
-    ? parseAns(s, /^NONE$/.test(s) ? 'NONE' : /^UNDEF$/.test(s) ? 'UNDEF' : null)
+    ? [y.ans, ...y.acc].map((s) => (s === 'NONE' ? { btn: NONE } : { raw: s }))
     : y.kind === 'two'
-      ? String(s)
-          .replace(/^\(|\)$/g, '')
-          .split(';')
-          .map((z) => parseNum(z.replace(/^[a-z]\s*=\s*/i, '')))
-      : y.kind === 'num'
-        ? numVal(s)
-        : s;
+      ? y.acc
+      : [y.ans];
 
 export function build(slot, id) {
   const c = ITEMS[id];
@@ -160,33 +153,38 @@ export function build(slot, id) {
           : Object.entries(yr.choices).map(([k, v]) => `${k}: ${txt(v)}`),
     });
     const YC = (m, l = 'err') => checks.push({ lvl: l, m: `Ý ${yr.lab || '(duy nhất)'}: ${m}` });
-    if (!GRADED.has(yr.kind))
-      return YC(`kiểu "${KIND[yr.kind] || yr.kind}": web lớp 6 chưa có máy chấm, chỉ hiện đáp án`, 'info');
     let y;
     try {
-      y = toY(yr);
+      y = toY6({
+        ...yr,
+        ...(raw.dong && !raw.phuong_an ? { items: raw.dong } : {}),
+        ...(raw.cham
+          ? {
+              cham: String(raw.cham)
+                .split(':')[0]
+                .replace(/^tap-hop$/, 'tap'),
+            }
+          : {}),
+      });
     } catch (e) {
       return YC('Không đổi được sang dạng chấm: ' + e.message);
     }
-    if (y.kind === 'ans' && !y.key)
-      return YC(`đáp án "${txt(yr.ans)}" chưa đọc được bằng ô trả lời của lớp 9 (cần kiểu chấm mới)`, 'warn');
-    const tryG = (a) => {
+    for (const a of accIn(y)) {
+      let g = null;
       try {
-        return gradeY(y, a);
+        g = gradeY6(y, a);
       } catch {
-        return null;
+        g = null;
       }
-    };
-    for (const s of [yr.ans, ...yr.acc]) {
-      const g = tryG(readAs(y, s));
-      if (!g) YC(`Gõ "${s}" thì máy không đọc được`);
-      else if (!g.ok) YC(`Gõ đáp án "${s}" vẫn bị chấm sai (mã ${g.e})`);
+      if (!g) YC(`Gõ ${JSON.stringify(a)} thì máy không đọc được`);
+      else if (!g.ok) YC(`Gõ đáp án ${JSON.stringify(a)} vẫn bị chấm sai (mã ${g.e})`);
     }
-    for (const [w, code] of yr.errs) {
-      const g = tryG(readAs(y, w));
-      if (!g) YC(`Đáp án sai "${w}" (${code}) không gõ ra được`, 'warn');
-      else if (g.ok) YC(`Đáp án sai "${w}" (${code}) lại được chấm ĐÚNG`);
-      else if (g.e[0] !== code) YC(`Gõ "${w}" ghi mã ${g.e[0]}, không phải ${code}`, 'warn');
+    for (const [a, code, again] of wrongInputs(y)) {
+      if (again) continue;
+      const g = gradeY6(y, a);
+      if (!g) YC(`Đáp án sai (${code}) không gõ ra được`, 'warn');
+      else if (g.ok) YC(`Đáp án sai (${code}) lại được chấm ĐÚNG`);
+      else if (g.e[0] !== code) YC(`Đáp án sai ra mã ${g.e[0]}, không phải ${code}`, 'warn');
     }
   });
   return out;
