@@ -64,6 +64,13 @@ Không có dữ liệu học sinh.
 ## 3e. Ai duyệt (16/12, 17h)
 - Founder **chỉ duyệt lớp 8**. Lớp 6 (đề luyện + bài chẩn đoán vòng 4) do tech team **tự kiểm**: giải mù, đối chiếu tiêu chí founder đã dùng ở các vòng trước (mục 2, 3b, 3d và `toan9/review/THIET-KE-LAI-CHAN-DOAN.md`), soát từng hình. Kết quả tự kiểm ghi ở `toan6/review/TU-KIEM-2026-12-16.md`.
 
+## 3f. Tech team tự chốt khi tự kiểm (16/12 tối, founder giao lớp 6)
+| Mục | Chốt | Vì sao |
+|---|---|---|
+| Đề luyện trùng câu chẩn đoán (13 cặp, `TU-KIEM-2026-12-16.md` mục 1.3) | **Đổi số ở đề luyện** (`quan_he: doi-so`), giữ nguyên câu chẩn đoán | Câu chẩn đoán founder đã duyệt; em làm chẩn đoán trước, đã xem lời giải, sang đề gặp lại đúng số là đo trí nhớ (H6). Đề luyện giữ cấu trúc và lời văn đề thật, chỉ đổi số. |
+| Z5-04 (tải đọc quá cao) | Bỏ khỏi chẩn đoán (`chi_tu_luyen`), Z5 còn 3 câu | Cùng kiểu comment founder H3 câu 2 (cognitive load) |
+| Hàm vẽ hình đặt nhãn đè nét | Sửa renderer chung (`f2a312f`) | 14 hình cùng nguyên nhân |
+
 ## 4. Việc còn mở
 - **Các câu sửa ở vòng 2–3 chưa qua giải mù lần nữa** (chỉ được agent soạn tự giải lại bằng script). Trước khi dùng rộng: chạy `scripts/bank-blind-export.mjs` → agent giải mù → `scripts/bank-blind-compare.mjs`.
 - Đối chiếu cấu trúc đề sau khi có đề HK1 2026–2027 (~05/01/2027).
