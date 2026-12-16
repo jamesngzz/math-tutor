@@ -972,6 +972,27 @@ export function figPts(h) {
     });
     let dx = -sx,
       dy = -sy;
+    // điểm ở giao các đường (tâm hình chữ nhật, giao hai đường chéo): các hướng triệt tiêu nhau → chọn trong 8 hướng
+    // hướng xa mọi đoạn đi ra nhất (trước 16/12 đặt chéo lên trên-phải, đúng hướng đường chéo nên tên đè lên nét)
+    const dirs = [];
+    segs.forEach(([a, b]) => {
+      const o = a === k ? b : b === k ? a : null;
+      if (o && P[o]) dirs.push(unit(k, o));
+    });
+    if (Math.hypot(dx, dy) < 0.3 && dirs.length >= 2) {
+      let best = null,
+        bd = -2;
+      for (let i = 0; i < 8; i++) {
+        const a = (i * Math.PI) / 4 + Math.PI / 8,
+          c = [Math.cos(a), Math.sin(a)];
+        const m = Math.min(...dirs.map((u) => 1 - (u[0] * c[0] + u[1] * c[1])));
+        if (m > bd + 1e-9) {
+          bd = m;
+          best = c;
+        }
+      }
+      [dx, dy] = best;
+    }
     if (Math.hypot(dx, dy) < 0.3) {
       dx = x - cx;
       dy = y - cy;
@@ -1001,11 +1022,21 @@ export function figPts(h) {
         ny = -ny;
       }
       const off = Math.hypot(bx - ax, by - ay) < 40 ? 26 : 14; // đoạn ngắn: đặt nhãn xa hơn cho khỏi đè tên điểm
-      x = mx + (nx / d) * off;
-      y = my + (ny / d) * off + 4;
+      const ux = nx / d,
+        uy = ny / d;
+      // 16/12: nhãn căn giữa tại điểm lệch 14 px thì với cạnh đứng nửa chữ đè lên nét ("|0 m"). Lệch ngang là chủ
+      // yếu → neo đầu chữ (start/end) cách cạnh 8 px; lệch dọc → căn giữa, chữ nằm hẳn trên hoặc dưới cạnh.
+      if (Math.abs(ux) > 0.6) {
+        g += `<text x="${mx + ux * 8}" y="${my + uy * 8 + 4}" text-anchor="${ux > 0 ? 'start' : 'end'}" class="lab">${esc(n.text)}</text>`;
+        return;
+      }
+      x = mx + ux * off;
+      y = my + uy * off + (uy < 0 ? 0 : 8);
     } else if (n.diem && P[n.diem]) {
       [x, y] = pt(n.diem);
-      y -= 14;
+      // điểm ẩn tên = nhãn của một vùng ("Trồng hoa"): đặt chữ đúng giữa điểm (trước 16/12 dời lên 14 px nên chạm
+      // nét phía trên); điểm có tên hiện: nhãn lên trên điểm như cũ
+      y += hide.has(n.diem) ? 4 : -14;
     } else return;
     g += `<text x="${x}" y="${y}" text-anchor="middle" class="lab">${esc(n.text)}</text>`;
   });
