@@ -218,7 +218,7 @@ function varHTML(slot, v) {
     if (y.errs.length)
       h += `<div class="fl"><div class="lb">Sai thường gặp</div><div>${errsTable(slot, v.seed, y.errs)}</div></div>`;
     if (y.sol.length)
-      h += `<div class="fl"><div class="lb">Lời giải</div><ol class="small sol">${y.sol.map((z) => `<li>${esc(z)}</li>`).join('')}</ol></div>`;
+      h += `<div class="fl"><div class="lb">Lời giải</div><ol class="small sol">${y.sol.map((z) => `<li>${rich(z)}</li>`).join('')}</ol></div>`;
     h += '</div>';
   }
   h += srcHTML(c);

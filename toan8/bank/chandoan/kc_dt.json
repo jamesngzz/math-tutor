@@ -25,7 +25,7 @@
  "cau": [
   {
    "id": "D1-01",
-   "sua_vong": "2 (16/12 giải mù): máy chấm đã sửa, tích chưa nhân bị CHUA_THU_GON; đã chạy lại gradeAlg; số mũ viết <sup> trong lời giải. · 3 (16/12 dò gốc): gắn mức 1 (một thao tác (nhân hai đơn thức)), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "2 (16/12 giải mù): máy chấm đã sửa, tích chưa nhân bị CHUA_THU_GON; đã chạy lại gradeAlg; số mũ viết <sup> trong lời giải. · 3 (16/12 dò gốc): gắn mức 1 (một thao tác (nhân hai đơn thức)), phut ≤ 0.75, đặt đầu vị trí. | 3c (16/12 founder): lời dẫn giữ đúng cách đề Hát Môn hỏi (\"Kết quả sau khi thu gọn của đơn thức … là\"), chỉ đổi trắc nghiệm thành gõ.",
    "vi_tri": "KC:D1",
    "dang": "D1.thu-gon-tich",
    "nguon": {
@@ -40,12 +40,12 @@
    "da_doi": "Giữ nguyên đơn thức; bỏ 4 phương án, em gõ kết quả. Ba phương án nhiễu của đề gốc (2x<sup>6</sup>y<sup>2</sup>, 2x<sup>5</sup>y<sup>3</sup>, −2x<sup>5</sup>y<sup>2</sup>) giữ làm mã lỗi, thêm mã cộng hệ số.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn: chọn kết quả thu gọn của (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>.",
    "tren_may": "Gõ đơn thức thu gọn (chấm thu-gon). Không còn đoán 25%; mỗi lỗi (nhân số mũ, quên số mũ 1, sai dấu, cộng hệ số) ra một đơn thức riêng.",
-   "de_bai": "Thu gọn đơn thức (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>.",
+   "de_bai": "Kết quả sau khi thu gọn của đơn thức (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup> là gì?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Gõ kết quả đã thu gọn. Lũy thừa gõ bằng ^ (ví dụ x^5).",
+     "hoi": "Gõ kết quả. Lũy thừa gõ bằng ^ (ví dụ x^5).",
      "kieu": "alg",
      "cham": "thu-gon",
      "dap_an": "−2x^5y^3",
