@@ -3,6 +3,7 @@
 import { mkRng } from '../../generators/core.js';
 import {
   diagMount,
+  diagProgress,
   ansHTML,
   wireAns,
   choiceHTML,
@@ -14,6 +15,7 @@ import {
   FMT,
   esc,
   strip,
+  ICON,
 } from './diag.js';
 import { SKILLS, SKILL, CHUONG, DIAG_MAP } from './skills.js';
 import { CARDS } from './cards.js';
@@ -22,7 +24,7 @@ import { makeDe, deItems, DE9_N } from './de9.js';
 import { showAns, parseNum as numOf } from './ans.js';
 import { mergeT9 } from './merge9.js';
 import { runSteps } from './steps9.js';
-import { runGuide9, GUIDES9, GUIDE9_IDS } from './guide9.js';
+import { runGuide9, GUIDES9, GUIDE9_IDS, guideFig9 } from './guide9.js';
 
 const APP_V = 't9-app-2026-12-14';
 const $ = (id) => document.getElementById(id);
@@ -63,13 +65,42 @@ let saveT = null,
 // số câu đã làm lúc trạng thái máy này khớp máy chủ lần cuối: khi gộp, số câu = bên máy chủ + phần máy này làm thêm
 // (lấy số lớn hơn thì hai máy cùng làm thêm 1 câu chỉ ra 1, lệch so với thật)
 let BASE_N = 0;
+// Gộp VÀO CHÍNH object S (giữ nguyên các object con): màn đang làm câu/đề giữ tham chiếu tới learn, sk[id], de[n];
+// nếu thay bằng object mới thì phần ghi sau khi gộp rơi vào object cũ và mất (lỗi soát 15/12).
+const keepInto = (old, neu) => {
+  if (
+    !old ||
+    !neu ||
+    typeof old !== 'object' ||
+    typeof neu !== 'object' ||
+    Array.isArray(old) ||
+    Array.isArray(neu)
+  )
+    return neu;
+  if (old === neu) return old;
+  for (const k of Object.keys(old)) if (!(k in neu)) delete old[k];
+  for (const [k, v] of Object.entries(neu)) old[k] = keepInto(old[k], v);
+  return old;
+};
 function mergeIn(srv) {
   const mine = (S.nlogs || 0) - BASE_N;
-  S = mergeT9(S, srv);
+  S = keepInto(S, mergeT9({ ...S }, srv));
   S.nlogs = Math.max(S.nlogs || 0, ((srv && srv.nlogs) || 0) + Math.max(0, mine));
   BASE_N = (srv && srv.nlogs) || 0;
 }
+// Bản sao trên trình duyệt (giống Toán 7 giữ trạng thái ở localStorage): mất mạng rồi đóng trang, hoặc hết phiên giữa
+// chừng, lần vào sau gộp bản này với bản máy chủ, không mất phần chưa gửi.
+const LK = () => 't9s:' + ((S && S.code) || '');
+function backup(pending) {
+  if (!S || !S.code) return;
+  try {
+    localStorage.setItem(LK(), JSON.stringify({ pending, base: BASE_N, s: S }));
+  } catch {
+    // bộ nhớ đầy: vẫn chạy, chỉ không có bản dự phòng
+  }
+}
 function save() {
+  backup(true);
   dirty = true;
   syncState('saving');
   clearTimeout(saveT);
@@ -85,14 +116,13 @@ async function push(keep) {
   try {
     let tries = 0;
     for (;;) {
-      const r = await api('state', {
-        method: 'PUT',
-        keepalive: !!keep,
-        body: JSON.stringify({ state: S, baseRev: REV }),
-      });
+      const body = JSON.stringify({ state: S, baseRev: REV });
+      // keepalive chỉ khi vừa giới hạn 64KB của trình duyệt; lớn hơn thì gửi thường (bản dự phòng localStorage lo phần còn lại)
+      const r = await api('state', { method: 'PUT', keepalive: !!keep && body.length < 60000, body });
       if (r.status === 200) {
         REV = r.body.rev;
         BASE_N = S.nlogs || 0;
+        if (!dirty) backup(false);
         if (BC) BC.postMessage({ rev: REV });
         syncState(dirty ? 'saving' : 'ok');
         break;
@@ -106,8 +136,10 @@ async function push(keep) {
         continue;
       }
       if (r.status === 401) {
+        // hết phiên (ví dụ chị vừa tạo link mới): bản trên máy này đã giữ ở localStorage, đăng nhập lại là gộp lên
         syncState('err');
-        return login();
+        backup(true);
+        return login('Phiên đăng nhập đã hết. Em đăng nhập lại nhé, phần vừa làm vẫn còn trên máy này.');
       }
       syncState(r.status === 0 ? 'offline' : 'err');
       dirty = true;
@@ -190,6 +222,7 @@ function ev(k, o = {}) {
     ...(part !== undefined ? { part } : {}),
     ...(at !== undefined ? { at } : {}),
     k: 't9_' + k,
+    _c: S ? S.code : null,
     t: Date.now(),
     cid: `${SID}-${Date.now().toString(36)}-${cidN++}`,
     sid: SID,
@@ -197,23 +230,34 @@ function ev(k, o = {}) {
   });
   qsave();
 }
+let flushing = false;
 async function flush(keep) {
-  if (!Q.length || !S) return;
-  const batch = Q.slice(0, 200);
+  if (!Q.length || !S || (flushing && !keep)) return;
+  // keepalive: trình duyệt giới hạn 64KB cho mọi yêu cầu đang chờ, nên gửi ít (Toán 7: 30 sự kiện)
+  // chỉ gửi sự kiện của em đang đăng nhập (máy dùng chung: không gửi sự kiện của em trước dưới phiên em sau)
+  const mine = Q.filter((e) => !e._c || e._c === S.code);
+  if (!mine.length) return;
+  const batch = mine.slice(0, keep ? 30 : 200);
+  flushing = true;
   try {
     const r = await fetch('/api/t9/events', {
       method: 'POST',
       credentials: 'same-origin',
       keepalive: !!keep,
       headers: { 'content-type': 'application/json', 'x-app-version': APP_V },
-      body: JSON.stringify({ events: batch }),
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars -- _c chỉ để lọc trong máy, không gửi
+      body: JSON.stringify({ events: batch.map(({ _c, ...e }) => e) }),
     });
     if (r.ok) {
-      Q.splice(0, batch.length);
+      // chỉ xoá đúng các sự kiện vừa gửi (theo cid), không xoá sự kiện mới vào hàng chờ trong lúc gửi
+      const sent = new Set(batch.map((e) => e.cid));
+      Q = Q.filter((e) => !sent.has(e.cid));
       qsave();
     }
   } catch {
     // thử lại lần sau
+  } finally {
+    flushing = false;
   }
 }
 setInterval(flush, 4000);
@@ -256,6 +300,7 @@ let idle = false;
     () => {
       if (idle && S) ev('idle_end', { ms: Date.now() - lastAct });
       idle = false;
+      lastAct = Date.now(); // cuộn chuột cũng là đang hoạt động (soát 15/12: trước đây bật/tắt "ngồi im" liên tục)
     },
     { passive: true, capture: true },
   ),
@@ -311,7 +356,22 @@ async function boot() {
   S = r.body.state || { v: 1, code: r.body.code, created: Date.now(), nlogs: 0 };
   BASE_N = S.nlogs || 0;
   S.code = r.body.code;
-  if (!r.body.state) save();
+  let local = null;
+  try {
+    local = JSON.parse(localStorage.getItem(LK()) || 'null');
+  } catch {
+    local = null;
+  }
+  if (local && local.pending && local.s && local.s.code === S.code) {
+    // còn phần chưa gửi từ lần trước (mất mạng, hết phiên): gộp với bản máy chủ rồi gửi lên
+    const srv = S;
+    S = local.s;
+    BASE_N = local.base || 0;
+    mergeIn(srv);
+    ev('restore_local', { nlogs: S.nlogs });
+    save();
+  } else if (!r.body.state) save();
+  else backup(false);
   ev('open', { rev: REV });
   home();
 }
@@ -319,15 +379,15 @@ function login(msg = '') {
   S = null;
   chrome(false);
   app().dataset.w = '';
-  app().innerHTML = `<div class="auth"><div class="side">${BRAND}
-  <p>Ôn đúng phần em còn hổng trước bài kiểm tra cuối học kỳ I.</p>
-  <ol><li><span class="ic">1</span><span><b>Bài chẩn đoán</b><br><span class="small">Khoảng 40 phút, biết em chắc dạng nào, hổng dạng nào.</span></span></li>
-  <li><span class="ic">2</span><span><b>Tự luyện theo dạng</b><br><span class="small">${SKILLS.length} dạng của học kỳ I, mỗi câu là câu mới.</span></span></li>
-  <li><span class="ic">3</span><span><b>Luyện đề kiểu Hà Nội</b><br><span class="small">${DE9_N} đề theo khung đề chung của Sở.</span></span></li></ol></div>
-  <div class="form"><h1>Ôn thi học kỳ I · Toán 9</h1><p class="mut">Em đăng nhập bằng mã và mật khẩu chị gửi.</p>
+  app().innerHTML = `<div class="auth"><div class="side"><div class="sin">${BRAND}
+  <h2>Ôn đúng phần em còn hổng trước bài kiểm tra cuối học kỳ I.</h2>
+  <ol><li><span class="tile">${ICON('diag', 20)}</span><span><b>Bài chẩn đoán</b><span class="small">Khoảng 40 phút, biết em chắc dạng nào, hổng dạng nào.</span></span></li>
+  <li><span class="tile">${ICON('luyen', 20)}</span><span><b>Tự luyện theo dạng</b><span class="small">${SKILLS.length} dạng của học kỳ I, mỗi câu là câu mới.</span></span></li>
+  <li><span class="tile">${ICON('de', 20)}</span><span><b>Luyện đề kiểu Hà Nội</b><span class="small">${DE9_N} đề theo khung đề chung của Sở.</span></span></li></ol></div></div>
+  <div class="form"><div class="fin"><div class="eyebrow">Đăng nhập</div><h1>Ôn thi học kỳ I · Toán 9</h1><p class="mut">Em đăng nhập bằng mã và mật khẩu chị gửi.</p>
   <form id="lf" novalidate><label class="fld">Mã của em<input class="inp" id="lc" autocomplete="username" placeholder="T9-…" maxlength="20" autocapitalize="characters" spellcheck="false"></label>
   <label class="fld">Mật khẩu<input class="inp" id="lp" type="password" autocomplete="current-password" maxlength="64"></label>
-  <div id="msg" class="small" role="alert">${esc(msg)}</div><div class="row"><button class="btn pri lg full" type="submit">Vào học</button></div></form></div></div>`;
+  <div id="msg" class="small" role="alert">${esc(msg)}</div><div class="row"><button class="btn pri lg full" type="submit">Vào học</button></div></form></div></div></div>`;
   $('lc').focus();
   $('lf').onsubmit = async (e) => {
     e.preventDefault();
@@ -369,16 +429,45 @@ function paintSync() {
   el.title = SYNC_T[SYNC_ST];
   el.setAttribute('aria-label', SYNC_T[SYNC_ST]);
 }
+const hhmm = (t) => new Date(t).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+let SAVED_AT = 0;
+function paintSaved() {
+  const el = $('fsave');
+  if (el) el.textContent = SAVED_AT ? `Đã lưu lúc ${hhmm(SAVED_AT)}` : '';
+}
 window.addEventListener('t9sync', (e) => {
   const st = e.detail && e.detail.st;
   if (!SYNC[st]) return;
   SYNC_ST = st;
+  if (st === 'ok') SAVED_AT = Date.now();
   paintSync();
+  paintSaved();
 });
-function chrome(on) {
+// Tab điều hướng: trên laptop nằm ở thanh trên; dưới 980px thành thanh tab dưới đáy (cùng một phần tử, CSS đổi chỗ).
+const TABS = [
+  ['home', 'home', 'Trang chủ'],
+  ['diag', 'diag', 'Chẩn đoán'],
+  ['luyen', 'luyen', 'Tự luyện'],
+  ['de', 'de', 'Luyện đề'],
+];
+let NAV = 'home';
+function setNav(k) {
+  NAV = k;
+  document.querySelectorAll('[data-nav]').forEach((b) => {
+    const on = b.dataset.nav === k;
+    b.classList.toggle('on', on);
+    if (on) b.setAttribute('aria-current', 'page');
+    else b.removeAttribute('aria-current');
+  });
+}
+function chrome(on, nav) {
   let h = $('hdr');
+  let f = $('ftr');
+  document.body.classList.toggle('in-app', !!on);
+  document.body.classList.toggle('is-auth', !on);
   if (!on) {
     if (h) h.hidden = true;
+    if (f) f.hidden = true;
     return;
   }
   if (!h) {
@@ -387,13 +476,26 @@ function chrome(on) {
     h.className = 'hdr';
     document.body.insertBefore(h, app());
   }
+  if (!f) {
+    f = document.createElement('footer');
+    f.id = 'ftr';
+    f.className = 'ftr';
+    f.innerHTML = `<div class="in"><span>Toán 9 · Ôn thi học kỳ I · sách Kết nối tri thức</span><span id="fsave"></span></div>`;
+    app().insertAdjacentElement('afterend', f);
+  }
   h.hidden = false;
+  f.hidden = false;
   if (h.dataset.code !== S.code) {
     h.dataset.code = S.code;
-    h.innerHTML = `<div class="in">${BRAND}<span class="who"><span class="lbl">Em: </span><b>${esc(S.code)}</b></span><span class="sync" id="sync" role="status"><span class="sdot"></span><span class="lbl"></span></span><button class="btn sm hbtn" id="lo">Đăng xuất</button></div>`;
+    h.innerHTML = `<div class="in">${BRAND}<nav class="tabs" aria-label="Mục chính">${TABS.map(([k, ic, t]) => `<button class="tab" type="button" id="tab-${k}" data-nav="${k}">${ICON(ic, 20)}<span>${t}</span></button>`).join('')}</nav><span class="hright"><span class="who"><span class="lbl">Em: </span><b>${esc(S.code)}</b></span><span class="sync" id="sync" role="status"><span class="sdot"></span><span class="lbl"></span></span><button class="btn sm hbtn" id="lo" aria-label="Đăng xuất" title="Đăng xuất">${ICON('out', 16)}<span class="lbl">Đăng xuất</span></button></span></div>`;
     $('lo').onclick = logout;
+    const GO = { home, diag, luyen: practiceHome, de: deMenu };
+    h.querySelectorAll('[data-nav]').forEach((b) => (b.onclick = () => GO[b.dataset.nav]()));
   }
+  if (nav) setNav(nav);
+  else setNav(NAV);
   paintSync();
+  paintSaved();
   if (!$('toast')) {
     const t = document.createElement('div');
     t.id = 'toast';
@@ -411,6 +513,12 @@ const width = (narrow) => {
   window.scrollTo(0, 0);
 };
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+// 'Chương I · Phương trình…' → 'Phương trình…' và 'Chương I'
+const chName = (name) => String(name).replace(/^[^·]*·\s*/, '');
+const chNo = (name) => String(name).replace(/\s*·.*$/, '');
+// đầu trang: (nút quay lại) + mục nhỏ + tiêu đề, căn cùng một hàng
+const phead = (ey, title, back, right = '') =>
+  `<div class="phead">${back ? `<button class="iconbtn" type="button" id="${back[0]}" aria-label="${back[1]}" title="${back[1]}">${ICON('back')}</button>` : ''}<div class="pt"><div class="eyebrow">${ey}</div><h1>${title}</h1></div><span class="sp"></span>${right}</div>`;
 const meter = (lab, val, p, gold) =>
   `<div class="meter"><div class="lab"><span>${lab}</span><b>${val}</b></div><div class="bar${gold ? ' gold' : ''}" role="progressbar" aria-label="${lab}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}"><i style="width:${p}%"></i></div></div>`;
 
@@ -459,8 +567,9 @@ function goPractice(id) {
   practiceHome();
 }
 function home() {
+  leaveItem();
   CUR = null;
-  chrome(true);
+  chrome(true, 'home');
   width(false);
   ev('view', { s: 'home' });
   const d = S.diag;
@@ -475,7 +584,7 @@ function home() {
         ey: 'Việc tiếp theo · Bước 1',
         t: dGoing ? 'Làm tiếp bài chẩn đoán' : 'Làm bài chẩn đoán',
         s: dGoing
-          ? `Em đã làm ${d.pos}/${d.plan.length} câu, tiến độ đã lưu.`
+          ? `Em đã làm ${diagProgress(d).done}/${diagProgress(d).total} câu, tiến độ đã lưu.`
           : 'Khoảng 40 phút. Cần giấy nháp và máy tính cầm tay.',
         go: diag,
       }
@@ -496,35 +605,45 @@ function home() {
     .map(([ch, name]) => {
       const ks = SKILLS.filter((k) => String(k.ch) === ch);
       const m = ks.filter((k) => learnS().sk[k.id] && learnS().sk[k.id].mast).length;
-      return `<li><div class="lab"><span>${esc(name)}</span><span class="mut">${m}/${ks.length}</span></div><div class="bar thin"><i style="width:${pct(m, ks.length)}%"></i></div></li>`;
+      return `<li><span class="tile sm" aria-hidden="true">${ICON('ch' + ch, 18)}</span><div class="chx"><div class="lab"><span>${esc(chName(name))}</span><span class="mut">${m}/${ks.length}</span></div><div class="bar thin"><i style="width:${pct(m, ks.length)}%"></i></div></div></li>`;
     })
     .join('');
   const sug = dDone ? weakList(3) : [];
-  app().innerHTML = `<section class="welcome"><div><h1>Chào em ${esc(S.code)}</h1>
-   <p class="lead">${dDone ? 'Hôm nay mình luyện tiếp phần em còn hổng nhé.' : 'Mình bắt đầu bằng bài chẩn đoán để biết em cần ôn phần nào nhé.'}</p>
-   <div class="pills"><span class="pill"><b>${c.m}/${N}</b> dạng thạo</span><span class="pill"><b>${c.p}</b> dạng gần thạo</span><span class="pill"><b>${des}/${DE9_N}</b> đề đã xong</span></div></div>
-   <div class="cta"><div class="ey">${nx.ey}</div><button class="btn gold lg full" id="next">${nx.t}</button><p class="small">${nx.s}</p></div></section>
+  // em mới (chưa làm gì): không phô dãy số 0, nói rõ ba bước
+  const fresh = !d && !S.nlogs && !des;
+  const road = `<ol class="road">${['Chẩn đoán', 'Tự luyện', 'Luyện đề']
+    .map(
+      (t, i) =>
+        `<li class="${(dDone ? (w ? 1 : 2) : 0) === i ? 'on' : i < (dDone ? (w ? 1 : 2) : 0) ? 'past' : ''}"><span>${i + 1}</span>${t}</li>`,
+    )
+    .join('')}</ol>`;
+  const stepIc = (ic, done) =>
+    `<span class="ic" aria-hidden="true">${done ? ICON('check', 18) : ICON(ic, 18)}</span>`;
+  app().innerHTML = `<section class="welcome"><div><div class="eyebrow">Toán 9 · Ôn học kỳ I</div><h1>Chào em ${esc(S.code)}</h1>
+   <p class="lead">${dDone ? 'Hôm nay mình luyện tiếp phần em còn hổng nhé.' : fresh ? 'Ba bước để ôn đúng phần em còn hổng. Mình bắt đầu bằng bài chẩn đoán nhé.' : 'Mình bắt đầu bằng bài chẩn đoán để biết em cần ôn phần nào nhé.'}</p>
+   ${fresh ? road : `<div class="pills"><span class="pill"><b>${c.m}/${N}</b> dạng thạo</span><span class="pill"><b>${c.p}</b> dạng gần thạo</span><span class="pill"><b>${des}/${DE9_N}</b> đề đã xong</span></div>`}</div>
+   <div class="cta"><div class="ey">${nx.ey}</div><button class="btn gold lg full" id="next">${nx.t} ${ICON('next')}</button><p class="small">${nx.s}</p></div></section>
   <div class="dash"><div>
-   <section class="card stepc${dDone ? ' done' : ' next'}" aria-labelledby="h-s1"><span class="ic" aria-hidden="true">${dDone ? '✓' : '1'}</span>
-    <div class="ttl"><h2 id="h-s1">Bài chẩn đoán</h2><span class="pill ${dDone ? 'ok' : dGoing ? 'mid' : ''}">${dDone ? 'Đã xong' : dGoing ? 'Đang làm' : 'Chưa làm'}</span><span class="sp"></span><button class="btn sm" id="dg">${dDone ? 'Xem kết quả' : dGoing ? 'Làm tiếp' : 'Bắt đầu'}</button></div>
+   <section class="card stepc${dDone ? ' done' : ' next'}" aria-labelledby="h-s1">${stepIc('diag', dDone)}
+    <div class="ttl"><div><div class="eyebrow">Bước 1</div><h2 id="h-s1">Bài chẩn đoán</h2></div><span class="pill ${dDone ? 'ok' : dGoing ? 'mid' : ''}">${dDone ? 'Đã xong' : dGoing ? 'Đang làm' : 'Chưa làm'}</span><span class="sp"></span><button class="btn sm" id="dg">${dDone ? 'Xem kết quả' : dGoing ? 'Làm tiếp' : 'Bắt đầu'}</button></div>
     <p class="small mut">Làm một lần, khoảng 40 phút, để biết em chắc dạng nào, hổng dạng nào.</p>
-    ${meter('Tiến độ', dDone ? 'Xong' : dGoing ? `${d.pos}/${d.plan.length} câu` : 'Chưa bắt đầu', dDone ? 100 : dGoing ? pct(d.pos, d.plan.length) : 0)}</section>
-   <section class="card stepc${dDone && w ? ' next' : ''}" aria-labelledby="h-s2"><span class="ic" aria-hidden="true">2</span>
-    <div class="ttl"><h2 id="h-s2">Tự luyện theo dạng</h2><span class="sp"></span><button class="btn sm" id="lu">Vào tự luyện</button></div>
+    ${meter('Tiến độ', dDone ? 'Xong' : dGoing ? `${diagProgress(d).done}/${diagProgress(d).total} câu` : 'Chưa bắt đầu', dDone ? 100 : dGoing ? pct(diagProgress(d).done, diagProgress(d).total) : 0)}</section>
+   <section class="card stepc${dDone && w ? ' next' : ''}" aria-labelledby="h-s2">${stepIc('luyen', false)}
+    <div class="ttl"><div><div class="eyebrow">Bước 2</div><h2 id="h-s2">Tự luyện theo dạng</h2></div><span class="sp"></span><button class="btn sm" id="lu">Vào tự luyện</button></div>
     <p class="small mut">${N} dạng của học kỳ I. Mỗi câu là câu mới; máy theo dõi độ chắc từng dạng.</p>
-    ${meter(`Dạng đã thạo · gần thạo ${c.p} · đang luyện ${c.w}`, `${c.m}/${N}`, pct(c.m, N))}
+    ${fresh ? '' : meter(`Dạng đã thạo · gần thạo ${c.p} · đang luyện ${c.w}`, `${c.m}/${N}`, pct(c.m, N))}
     ${dDone ? '' : '<p class="notice">Nên làm bài chẩn đoán trước: máy sẽ biết em bắt đầu từ dạng nào. Em vẫn vào tự luyện được.</p>'}</section>
-   <section class="card stepc" aria-labelledby="h-s3"><span class="ic" aria-hidden="true">3</span>
-    <div class="ttl"><h2 id="h-s3">Luyện đề kiểu Hà Nội</h2><span class="sp"></span><button class="btn sm" id="de">Vào luyện đề</button></div>
+   <section class="card stepc" aria-labelledby="h-s3">${stepIc('de', false)}
+    <div class="ttl"><div><div class="eyebrow">Bước 3</div><h2 id="h-s3">Luyện đề kiểu Hà Nội</h2></div><span class="sp"></span><button class="btn sm" id="de">Vào luyện đề</button></div>
     <p class="small mut">${DE9_N} đề theo khung đề chung của Sở (5 câu, 90 phút). Web chấm các ý có đáp số.</p>
-    ${meter('Đề đã xong', `${des}/${DE9_N}`, pct(des, DE9_N), true)}</section>
+    ${fresh ? '' : meter('Đề đã xong', `${des}/${DE9_N}`, pct(des, DE9_N), true)}</section>
   </div><div>
    ${
      sug.length
-       ? `<section class="card" aria-labelledby="h-sg"><h2 id="h-sg">Nên luyện tiếp</h2><p class="small mut">Theo bài chẩn đoán và các câu em đã làm.</p><div class="sugl">${sug.map((k) => `<button class="skrow" data-s="${k.id}"><span class="dot ${ST_DOT(learnS().sk[k.id], Date.now())}" aria-hidden="true"></span><span class="tx"><span class="nm">${esc(k.name)}</span><span class="st">${ST_TXT(learnS().sk[k.id], Date.now())}</span></span></button>`).join('')}</div></section>`
-       : `<section class="card" aria-labelledby="h-why"><h2 id="h-why">Vì sao làm chẩn đoán trước?</h2><p class="small">Bài chẩn đoán cho máy biết em đã chắc dạng nào. Khi em vào tự luyện, máy gợi ý đúng dạng em còn hổng, em không mất thời gian luyện lại phần đã chắc.</p></section>`
+       ? `<section class="card" aria-labelledby="h-sg"><h3 id="h-sg">${ICON('target')}Nên luyện tiếp</h3><p class="small mut">Theo bài chẩn đoán và các câu em đã làm.</p><div class="sugl">${sug.map((k) => `<button class="skrow" data-s="${k.id}"><span class="dot ${ST_DOT(learnS().sk[k.id], Date.now())}" aria-hidden="true"></span><span class="tx"><span class="nm">${esc(k.name)}</span><span class="st">${ST_TXT(learnS().sk[k.id], Date.now())}</span></span>${ICON('next', 18)}</button>`).join('')}</div></section>`
+       : `<section class="card" aria-labelledby="h-why"><h3 id="h-why">${ICON('bulb')}Vì sao làm chẩn đoán trước?</h3><p class="small">Bài chẩn đoán cho máy biết em đã chắc dạng nào. Khi em vào tự luyện, máy gợi ý đúng dạng em còn hổng, em không mất thời gian luyện lại phần đã chắc.</p></section>`
    }
-   <section class="card" aria-labelledby="h-ch"><h2 id="h-ch">Dạng đã thạo theo chương</h2><ul class="chl">${chs}</ul></section>
+   <section class="card" aria-labelledby="h-ch"><h3 id="h-ch">${ICON('list')}Dạng đã thạo theo chương</h3><ul class="chl">${chs}</ul></section>
   </div></div>`;
   $('next').onclick = nx.go;
   $('dg').onclick = diag;
@@ -537,6 +656,8 @@ function home() {
 
 // ---------- bài chẩn đoán (chung với trang /toan9/chan-doan) ----------
 function diag() {
+  leaveItem();
+  chrome(true, 'diag');
   ev('view', { s: 'diag' });
   diagMount({
     load: () => S.diag || null,
@@ -592,20 +713,37 @@ const ST_TXT = (s, now) =>
           : `Độ chắc ${Math.round(s.p * 100)}% · còn khoảng ${need(s)} câu`;
 const ST_DOT = (s, now) =>
   !s || !s.n ? 'unk' : s.mast ? 'ok' : s.pend ? 'ok' : locked(s, now) ? 'no' : s.p >= 0.6 ? 'mid' : 'no';
+// Câu tự luyện đang dở mà em đã sai: rời màn thì ghi kết quả (chưa đúng ngay) trước khi chuyển
+let LEAVE = null;
+function leaveItem() {
+  const f = LEAVE;
+  LEAVE = null;
+  if (f) f();
+}
 // ---------- bài hình dẫn từng bước (D-017, Hộp đồ nghề lớp 9) ----------
 const g9Done = (id) => (S.g9done || []).filter((r) => r.id === id).length;
+// tên bài: 'AF · AB = AE · AC' → 'Chứng minh AF · AB = AE · AC'; 'Bốn điểm…' → 'Chứng minh bốn điểm…'
+const gName = (n) => 'Chứng minh ' + (/^[A-ZĐÀ-Ỹ][a-zà-ỹ]/.test(n) ? n[0].toLowerCase() + n.slice(1) : n);
 function guideList() {
   const byFig = {};
   GUIDE9_IDS.forEach((id) => (byFig[GUIDES9[id].src] = byFig[GUIDES9[id].src] || []).push(id));
-  return `<section class="card chcard" id="g9list"><h2><span>Bài hình dẫn từng bước (chứng minh Câu IV)</span><span class="small mut">xong ${GUIDE9_IDS.filter(g9Done).length}/${GUIDE9_IDS.length}</span></h2><p class="small mut">Chị dẫn em đi từng bước: chọn hướng chứng minh trong Hộp đồ nghề, tự gõ tên góc, tam giác, các cặp bằng nhau, rồi trình bày.</p><div class="skgrid">${GUIDE9_IDS.map(
-    (id) =>
-      `<button class="skrow${g9Done(id) ? ' ok' : ''}" data-g="${id}"><span class="dot ${g9Done(id) ? 'ok' : S.g9run && S.g9run.id === id ? 'mid' : 'unk'}" aria-hidden="true"></span><span class="tx"><span class="nm">${esc(GUIDES9[id].name)}</span><span class="st">${g9Done(id) ? 'Đã làm' : S.g9run && S.g9run.id === id ? 'Đang làm dở' : 'Chưa làm'}</span></span></button>`,
-  ).join('')}</div></section>`;
+  const run = (id) => S.g9run && S.g9run.id === id;
+  const row = (id) =>
+    `<button class="skrow grow${g9Done(id) ? ' ok' : ''}" data-g="${id}"><span class="dot ${g9Done(id) ? 'ok' : run(id) ? 'mid' : 'unk'}" aria-hidden="true"></span><span class="tx"><span class="nm">${esc(gName(GUIDES9[id].name))}</span><span class="st">${g9Done(id) ? 'Đã làm' : run(id) ? 'Đang làm dở' : 'Chưa làm'}</span></span>${ICON('next', 18)}</button>`;
+  const groups = Object.entries(byFig)
+    .map(([, ids], gi) => {
+      const { de, hinh } = guideFig9(ids[0]);
+      const t = strip(de);
+      return `<div class="figgrp"><div class="thumb" aria-hidden="true">${hinh ? fig(hinh) : ''}</div><div class="fgx"><div class="eyebrow">Hình ${gi + 1}</div><p class="small mut fde">${esc(t.length > 120 ? t.slice(0, 118) + '…' : t)}</p><div class="glist">${ids.map(row).join('')}</div></div></div>`;
+    })
+    .join('');
+  return `<section class="card chcard" id="g9list"><div class="chhead"><span class="tile" aria-hidden="true">${ICON('ch5', 22)}</span><div><div class="eyebrow">Câu IV · phần chứng minh</div><h2>Bài hình dẫn từng bước</h2></div><span class="sp"></span><span class="small mut">xong ${GUIDE9_IDS.filter(g9Done).length}/${GUIDE9_IDS.length}</span></div><p class="small mut">Chị dẫn em đi từng bước: chọn hướng chứng minh trong Hộp đồ nghề, tự gõ tên góc, tam giác, các cặp bằng nhau, rồi trình bày.</p><div class="figlist">${groups}</div></section>`;
 }
 function guideOpen(id) {
   CUR = { t: 'guide', id };
   width(true);
-  app().innerHTML = `<div class="pagehead"><div><div class="sect">Bài hình dẫn từng bước</div><h1>${esc(GUIDES9[id].name)}</h1></div><button class="btn ghost" id="gback">← Danh sách dạng</button></div><div id="g9"></div>`;
+  setNav('luyen');
+  app().innerHTML = `${phead('Tự luyện · Bài hình dẫn từng bước', esc(gName(GUIDES9[id].name)), ['gback', 'Về danh sách dạng'])}<div id="g9"></div>`;
   $('gback').onclick = practiceHome;
   runGuide9($('g9'), id, {
     fig,
@@ -626,19 +764,31 @@ function guideOpen(id) {
     },
   });
 }
+// Ba dạng đề Hà Nội không ra (chị chốt 14/12): vẫn luyện được, gắn nhãn nhỏ
+const RARE = { C6: 1, D6: 1, P5: 1 };
 function practiceHome() {
+  leaveItem();
   CUR = null;
   const L = learnS();
-  chrome(true);
+  chrome(true, 'luyen');
   width(false);
   const dDone = !!(S.diag && S.diag.done);
-  const head = `<div class="pagehead"><div><div class="sect">Bước 2</div><h1>Tự luyện theo dạng</h1></div><button class="btn ghost" id="h">← Về trang chính</button></div>`;
   const noDiag = dDone
     ? ''
-    : `<div class="card flat notice sugbox"><span>Em chưa làm bài chẩn đoán. Nên làm trước (khoảng 40 phút) để máy biết em bắt đầu từ dạng nào.</span><button class="btn sm" id="dg2">Làm bài chẩn đoán</button></div>`;
+    : `<div class="card flat notice sugbox"><span class="ntx">${ICON('alert')}<span>Em chưa làm bài chẩn đoán. Nên làm trước (khoảng 40 phút) để máy biết em bắt đầu từ dạng nào.</span></span><button class="btn sm" id="dg2">Làm bài chẩn đoán</button></div>`;
   if (!L.intro) {
     width(true);
-    app().innerHTML = `${head}${noDiag}<div class="card"><h2>Luật tự luyện</h2><ul class="rlist">${RULES}</ul></div><div class="row"><button class="btn pri lg" id="go">Bắt đầu</button></div>`;
+    const chList = Object.entries(CHUONG)
+      .map(
+        ([ch, name]) =>
+          `<li><span class="tile sm" aria-hidden="true">${ICON('ch' + ch, 18)}</span><span><b>${esc(chNo(name))}</b><span class="small mut">${esc(chName(name))} · ${SKILLS.filter((k) => String(k.ch) === ch).length} dạng</span></span></li>`,
+      )
+      .join('');
+    app().innerHTML = `${phead('Bước 2 · Tự luyện', 'Tự luyện theo dạng')}
+    <div class="work"><div class="wmain">${noDiag}<section class="card onb"><h2>Luật tự luyện</h2><p class="small mut">Đọc một lần trước khi bắt đầu. Lúc nào cũng mở lại được ở trang danh sách dạng.</p>
+    <ol class="feat">${RULES_HTML}</ol>
+    <div class="cta-box"><div class="row"><button class="btn pri lg" id="go">Bắt đầu tự luyện ${ICON('next')}</button></div></div></section></div>
+    <aside class="wside"><section class="card side"><h3>Em sẽ luyện</h3><p class="small mut">${SKILLS.length} dạng của học kỳ I, chia theo 5 chương.</p><ul class="facts">${chList}</ul></section></aside></div>`;
     $('go').onclick = () => {
       L.intro = true;
       save();
@@ -647,7 +797,6 @@ function practiceHome() {
       if (id) practice(id);
       else practiceHome();
     };
-    $('h').onclick = home;
     if ($('dg2')) $('dg2').onclick = diag;
     $('go').focus();
     return;
@@ -655,36 +804,64 @@ function practiceHome() {
   const now = Date.now();
   const w = weakest();
   const c = counts();
+  const sugIds = dDone ? weakList(3).map((k) => k.id) : [];
   const groups = Object.entries(CHUONG)
     .map(([ch, name]) => {
       const ks = SKILLS.filter((k) => String(k.ch) === ch);
       const m = ks.filter((k) => L.sk[k.id] && L.sk[k.id].mast).length;
-      return `<section class="card chcard"><h2><span>${esc(name)}</span><span class="small mut">thạo ${m}/${ks.length}</span></h2><div class="skgrid">${ks
+      return `<section class="card chcard"><div class="chhead"><span class="tile" aria-hidden="true">${ICON('ch' + ch, 22)}</span><div><div class="eyebrow">${esc(chNo(name))}</div><h2>${esc(chName(name))}</h2></div><span class="sp"></span><span class="chm"><span class="small mut">thạo ${m}/${ks.length}</span><span class="bar thin" aria-hidden="true"><i style="width:${pct(m, ks.length)}%"></i></span></span></div><div class="skgrid">${ks
         .map((k) => {
           const s = L.sk[k.id];
           const cls = s && (s.mast || s.pend) ? ' ok' : w && w.id === k.id ? ' sug' : '';
-          return `<button class="skrow${cls}" data-k="${k.id}" ${locked(s, now) ? 'disabled' : ''}><span class="dot ${ST_DOT(s, now)}" aria-hidden="true"></span><span class="tx"><span class="nm">${esc(k.name)}</span><span class="st">${ST_TXT(s, now)}</span>${s && s.n ? `<span class="bar thin" aria-hidden="true"><i style="width:${Math.round(s.p * 100)}%"></i></span>` : ''}</span></button>`;
+          const tags = [
+            s && s.n ? `<span class="tag">Đã làm ${s.n} câu</span>` : '',
+            !(s && (s.mast || s.pend)) && sugIds.includes(k.id)
+              ? '<span class="tag gold">Nên luyện</span>'
+              : '',
+            RARE[k.id] ? '<span class="tag rare">ít gặp trong đề HN</span>' : '',
+          ].join('');
+          return `<button class="skrow${cls}" data-k="${k.id}" ${locked(s, now) ? 'disabled' : ''}><span class="dot ${ST_DOT(s, now)}" aria-hidden="true"></span><span class="tx"><span class="nm">${esc(k.name)}</span><span class="st">${ST_TXT(s, now)}</span>${s && s.n ? `<span class="bar thin" aria-hidden="true"><i style="width:${Math.round(s.p * 100)}%"></i></span>` : ''}${tags ? `<span class="tags">${tags}</span>` : ''}</span></button>`;
         })
         .join('')}</div></section>`;
     })
     .join('');
-  app().innerHTML = `${head}${noDiag}
-  ${w ? `<div class="card hero sugbox"><div><div class="sect">Gợi ý</div><b>${esc(w.name)}</b><div class="small mut">${ST_TXT(L.sk[w.id], now)}</div></div><button class="btn pri" id="sug">Luyện dạng này</button></div>` : ''}
-  <div class="row" style="margin:0 0 16px"><div class="pills"><span class="pill ok"><b>${c.m}</b> thạo</span><span class="pill ok"><b>${c.p}</b> gần thạo</span><span class="pill mid"><b>${c.w}</b> đang luyện</span><span class="pill"><b>${SKILLS.length - c.m - c.p - c.w}</b> chưa luyện</span></div><span class="sp"></span>
-  <div class="legend" aria-hidden="true"><span><i class="dot ok"></i>chắc</span><span><i class="dot mid"></i>khá</span><span><i class="dot no"></i>còn yếu</span><span><i class="dot unk"></i>chưa luyện</span></div></div>
-  <details class="rules"><summary>Luật tự luyện</summary><ul>${RULES}</ul></details>
-  ${groups}${guideList()}`;
+  const stat = (n, t, cls) => `<div class="stat ${cls}"><b>${n}</b><span>${t}</span></div>`;
+  app().innerHTML = `${phead('Bước 2 · Tự luyện', 'Tự luyện theo dạng')}
+  <div class="work"><div class="wmain">${noDiag}${groups}${guideList()}</div>
+  <aside class="wside">
+  ${w ? `<section class="card side hero"><div class="eyebrow">${ICON('target', 16)} Gợi ý cho em</div><b class="sgn">${esc(w.name)}</b><div class="small mut">${ST_TXT(L.sk[w.id], now)}</div><button class="btn pri full" id="sug">Luyện dạng này ${ICON('next')}</button></section>` : ''}
+  <section class="card side"><h3>Tiến độ ${SKILLS.length} dạng</h3><div class="stats">${stat(c.m, 'thạo', 'ok')}${stat(c.p, 'gần thạo', 'ok')}${stat(c.w, 'đang luyện', 'mid')}${stat(SKILLS.length - c.m - c.p - c.w, 'chưa luyện', '')}</div>
+  <div class="legend" aria-hidden="true"><span><i class="dot ok"></i>chắc</span><span><i class="dot mid"></i>khá</span><span><i class="dot no"></i>còn yếu</span><span><i class="dot unk"></i>chưa luyện</span></div></section>
+  <details class="card side rules"><summary>${ICON('book', 18)}Luật tự luyện</summary><ol class="feat sm">${RULES_HTML}</ol></details>
+  </aside></div>`;
   if ($('sug')) $('sug').onclick = () => practice(w.id);
   if ($('dg2')) $('dg2').onclick = diag;
-  $('h').onclick = home;
   app()
     .querySelectorAll('.skrow')
     .forEach((b) => (b.onclick = () => (b.dataset.g ? guideOpen(b.dataset.g) : practice(b.dataset.k))));
 }
-const RULES = `<li><b>Không lặp câu:</b> mỗi câu là câu em chưa gặp.</li>
-    <li>Máy theo dõi <b>độ chắc</b> từng dạng dựa trên cách em làm. Đúng ngay câu mới thì tăng; phải xem lại mới đúng thì chưa tính là nắm.</li>
-    <li><b>Thạo</b> khi em đúng ngay nhiều câu mới, đúng cả những câu dễ nhầm, và <b>hôm sau</b> vẫn làm đúng.</li>
-    <li>Dạng nào em đang rối, máy sẽ dừng lại cho em xem lại bài, hoặc báo chị giảng.</li>`;
+const RULES = [
+  ['fresh', 'Không lặp câu', 'Mỗi câu là câu em chưa gặp.'],
+  [
+    'gauge',
+    'Độ chắc từng dạng',
+    'Máy theo dõi <b>độ chắc</b> từng dạng dựa trên cách em làm. Đúng ngay câu mới thì tăng; phải xem lại mới đúng thì chưa tính là nắm.',
+  ],
+  [
+    'trophy',
+    'Thạo là thạo thật',
+    '<b>Thạo</b> khi em đúng ngay nhiều câu mới, đúng cả những câu dễ nhầm, và <b>hôm sau</b> vẫn làm đúng.',
+  ],
+  [
+    'alert',
+    'Rối thì dừng lại',
+    'Dạng nào em đang rối, máy sẽ dừng lại cho em xem lại bài, hoặc báo chị giảng.',
+  ],
+];
+const RULES_HTML = RULES.map(
+  ([ic, t, d]) =>
+    `<li><span class="tile" aria-hidden="true">${ICON(ic, 22)}</span><div><b>${t}</b><p class="small mut">${d}</p></div></li>`,
+).join('');
 
 // chọn một câu chưa gặp của dạng; ưu tiên câu dễ nhầm
 function pickItem(id) {
@@ -726,7 +903,7 @@ function practice(id) {
       .map(([k, p0]) => ({ k, p0, p: skS(k).p }))
       .filter((o) => o.p - o.p0 >= 0.05);
     width(true);
-    app().innerHTML = `<div class="center"><h1>Em học được 20 phút rồi</h1><div class="card">${up.length ? `<p>Hôm nay em đã tiến lên:</p><ul>${up.map((o) => `<li>${esc(SKILL[o.k].name)}: ${Math.round(o.p0 * 100)}% → <b>${Math.round(o.p * 100)}%</b></li>`).join('')}</ul>` : '<p>Em đã làm đều tay. Nghỉ một chút rồi làm tiếp nhé.</p>'}</div><div class="row"><button class="btn pri" id="h">Nghỉ thôi</button><button class="btn" id="m">Làm tiếp</button></div></div>`;
+    app().innerHTML = `<div class="solo"><section class="card state"><span class="badge" aria-hidden="true">${ICON('clock', 28)}</span><div class="eyebrow">Tự luyện · điểm nghỉ</div><h1>Em học được 20 phút rồi</h1>${up.length ? `<p>Hôm nay em đã tiến lên:</p><ul class="ups">${up.map((o) => `<li>${esc(SKILL[o.k].name)}: ${Math.round(o.p0 * 100)}% → <b>${Math.round(o.p * 100)}%</b></li>`).join('')}</ul>` : '<p>Em đã làm đều tay. Nghỉ một chút rồi làm tiếp nhé.</p>'}<div class="row"><button class="btn pri" id="h">Nghỉ thôi</button><button class="btn" id="m">Làm tiếp</button></div></section></div>`;
     $('h').onclick = home;
     $('m').onclick = () => practice(id);
     return;
@@ -736,7 +913,7 @@ function practice(id) {
     save();
     ev('card', { sk: id, at: 'start' });
     width(true);
-    app().innerHTML = `${qHead(id)}<div class="card"><h2>Trước khi luyện, em đọc nhanh thẻ này</h2>${cardHTML(id)}</div><div class="row"><button class="btn pri lg" id="go">Em đọc xong, bắt đầu luyện</button></div>`;
+    app().innerHTML = `${qHead(id)}<div class="work"><div class="wmain"><section class="card onb"><h2>${ICON('book', 22)}Trước khi luyện, em đọc nhanh thẻ này</h2>${cardHTML(id)}<div class="cta-box"><div class="row"><button class="btn pri lg" id="go">Em đọc xong, bắt đầu luyện ${ICON('next')}</button></div></div></section></div><aside class="wside">${barHTML(skS(id))}</aside></div>`;
     $('back').onclick = practiceHome;
     $('go').onclick = () => practice(id);
     $('go').focus();
@@ -751,8 +928,13 @@ function barHTML(s) {
   return `<div class="lbar"><div class="meter" style="margin:0"><div class="lab"><span>Độ chắc dạng này${s.mast ? ' · Thạo' : s.pend ? ' · Gần thạo' : ` · còn khoảng ${need(s)} câu đúng ngay`}</span><b>${p}%</b></div><div class="bar" role="progressbar" aria-label="Độ chắc dạng này" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}"><i style="width:${p}%"></i></div></div>${s.delta ? `<div class="small mut" style="margin-top:4px">Câu vừa rồi: ${s.delta}</div>` : ''}</div>`;
 }
 // đầu màn tự luyện: chương, tên dạng, nút về danh sách
-const qHead = (id) =>
-  `<div class="qhead"><div><div class="sect">Tự luyện · ${esc((CHUONG[SKILL[id].ch] || '').replace(/ · .*/, ''))}</div><div class="tt">${esc(SKILL[id].name)}</div></div><button class="btn ghost sm" id="back">← Danh sách dạng</button></div>`;
+const qHead = (id) => {
+  setNav('luyen');
+  return phead(`Tự luyện · ${esc(chNo(CHUONG[SKILL[id].ch] || ''))}`, esc(SKILL[id].name), [
+    'back',
+    'Về danh sách dạng',
+  ]);
+};
 function inputFor(q) {
   if (q.kind === 'ans') return ansHTML();
   if (q.kind === 'expr') return exprHTML();
@@ -793,9 +975,14 @@ function runItem(id, q) {
     idk = false;
   CUR = { t: 'prac', id, q };
   width(true);
-  app().innerHTML = `${qHead(id)}${barHTML(s)}
+  const rec = (s.recent || []).slice(-3).reverse();
+  app().innerHTML = `${qHead(id)}<div class="work"><div class="wmain">
   <div class="card q"><div class="qq">${q.q}</div>${q.fig ? fig(q.fig) : ''}<div class="anslab" id="al">Câu trả lời của em</div><div class="cur" role="group" aria-labelledby="al">${inputFor(q)}</div><div id="fb" class="fb" aria-live="polite"></div>
-  <div class="row" id="acts"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="idk">Em không hiểu</button></div></div>`;
+  <div class="row acts" id="acts"><button class="btn pri" id="chk">Trả lời</button></div></div></div>
+  <aside class="wside">${barHTML(s)}
+  <section class="card side" id="helpc"><h3>${ICON('bulb')}Bí bài?</h3><p class="small mut">Xem gợi ý và thẻ lý thuyết. Câu này sẽ không tính là đúng ngay.</p><button class="btn sm" id="idk">Em không hiểu</button><div id="hintbox"></div></section>
+  ${rec.length ? `<section class="card side"><h3>${ICON('list')}Vài câu gần đây</h3><ul class="recent">${rec.map((r) => `<li><span class="dot sm ${r.first ? 'ok' : r.ok ? 'mid' : 'no'}" aria-hidden="true"></span><span class="rq">${esc(r.q)}</span><span class="small mut">${r.first ? 'đúng ngay' : r.ok ? 'đúng sau xem lại' : 'chưa đúng'}</span></li>`).join('')}</ul></section>` : ''}
+  </aside></div>`;
   const fi = app().querySelector('.cur input');
   if (fi) fi.focus();
   const root = app().querySelector('.cur');
@@ -804,10 +991,14 @@ function runItem(id, q) {
   $('idk').onclick = () => {
     idk = true;
     ev('idk', { sk: id });
-    $('fb').innerHTML =
+    $('idk').disabled = true;
+    $('hintbox').innerHTML =
       `<div class="hint"><b>Gợi ý:</b> ${q.hint || 'Đọc lại đề, làm từng bước ra nháp.'}</div>${cardHTML(id)}<p class="small mut">Em thử làm nhé. Câu này sẽ không tính là đúng ngay.</p>`;
+    if (window.matchMedia && window.matchMedia('(max-width: 980px)').matches)
+      $('hintbox').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   };
   const finish = (g, a, tEnd) => {
+    LEAVE = null;
     const ms = (tEnd || Date.now()) - t0; // thời gian tới lúc nộp lần cuối (không tính lúc đi các bước dẫn)
     const first = tries === 1 && g.ok && !idk;
     log({
@@ -843,8 +1034,9 @@ function runItem(id, q) {
   };
   const after = (res) => {
     $('acts').innerHTML =
-      `<button class="btn pri" id="nx">Câu tiếp</button><button class="btn ghost" id="back2">Danh sách dạng</button>`;
+      `<button class="btn pri" id="nx">Câu tiếp ${ICON('next')}</button><button class="btn ghost" id="back2">Danh sách dạng</button>`;
     root.querySelectorAll('input, button').forEach((z) => (z.disabled = true));
+    if ($('idk')) $('idk').disabled = true;
     $('back2').onclick = practiceHome;
     $('nx').focus();
     $('nx').onclick = () => {
@@ -877,21 +1069,29 @@ function runItem(id, q) {
       return after(finish(g, a));
     }
     if (tries === 1) {
-      ev('retry', { sk: id, e: g.e });
+      ev('retry', { sk: id, e: g.e, a: a == null ? null : shownA(q, a) });
+      // em rời câu (về danh sách, bấm tab) sau khi đã sai: vẫn ghi là chưa đúng ngay, không né được (lỗi soát 15/12)
+      LEAVE = () => finish({ ...g, left: true }, a);
       $('fb').innerHTML = '<div class="hint warn">Chưa đúng. Em xem lại nhé.</div>';
       return;
     }
     // Sai lần 2: dẫn em đi từng bước nhỏ (em tự gõ kết quả từng bước), xong mới hiện lời giải (giống Toán 7)
     if (q.steps && q.steps.length) {
       const tEnd = Date.now();
+      LEAVE = () => finish({ ...g, left: true }, a, tEnd);
       root.querySelectorAll('input, button').forEach((z) => (z.disabled = true));
+      if ($('idk')) $('idk').disabled = true;
       $('acts').innerHTML = '';
       $('fb').innerHTML =
-        `<div class="nob"><b>Chưa đúng.</b>${g.note ? ' ' + esc(g.note) + '.' : ''} Mình làm lại từng bước nhé.</div><div id="stp"></div>`;
+        // không hiện lời nhắc theo lỗi ở đây: lời nhắc thường chính là đáp án Bước 1 (soát 15/12); hiện cùng lời giải ở cuối
+        `<div class="nob"><b>Chưa đúng.</b></div><div id="stp"></div>`;
       return runSteps($('stp'), q, {
         ev: (t, d) => ev(t, { sk: id, ...d }),
         onDone: (r) => {
-          $('fb').insertAdjacentHTML('beforeend', `<div class="okb"><b>Lời giải:</b> ${q.sol || ''}</div>`);
+          $('fb').insertAdjacentHTML(
+            'beforeend',
+            `<div class="okb">${g.note ? esc(g.note) + '.<br>' : ''}<b>Lời giải:</b> ${q.sol || ''}</div>`,
+          );
           after(finish({ ...g, steps: r.steps }, a, tEnd));
           if ($('nx')) $('nx').focus();
         },
@@ -911,7 +1111,8 @@ function runItem(id, q) {
 }
 function milestone(id, h, p) {
   width(true);
-  app().innerHTML = `<div class="center"><div class="sect">Tự luyện · ${esc(SKILL[id].name)}</div><h1>${h}</h1><div class="card hero"><p>${p}</p>${barHTML(skS(id))}</div><div class="row"><button class="btn pri" id="m">Luyện dạng khác</button><button class="btn" id="h">Về trang chính</button></div></div>`;
+  setNav('luyen');
+  app().innerHTML = `<div class="solo"><section class="card state win"><span class="badge" aria-hidden="true">${ICON('trophy', 30)}</span><div class="eyebrow">Tự luyện · ${esc(SKILL[id].name)}</div><h1>${h}</h1><p>${p}</p>${barHTML(skS(id))}<div class="row"><button class="btn pri" id="m">Luyện dạng khác</button><button class="btn" id="h">Về trang chính</button></div></section></div>`;
   $('m').onclick = practiceHome;
   $('h').onclick = home;
 }
@@ -926,13 +1127,13 @@ function stopScreen(id, lvl) {
     .join('');
   if (lvl === 'lvl2') {
     width(true);
-    app().innerHTML = `<div class="center"><h1>Dạng này chị sẽ giảng cho em</h1><div class="card"><p>Có những dạng cần chị giảng trực tiếp mới dễ hiểu. Đây không phải lỗi của em. Chị đã được báo và sẽ giảng <b>${esc(SKILL[id].name)}</b> cho em.</p><p>Hôm nay mình tạm để dạng này lại, em sang dạng khác nhé.</p></div><div class="row"><button class="btn pri" id="m">Sang dạng khác</button><button class="btn" id="h">Về trang chính</button></div></div>`;
+    app().innerHTML = `<div class="solo"><section class="card state"><span class="badge" aria-hidden="true">${ICON('book', 28)}</span><div class="eyebrow">Tự luyện · ${esc(SKILL[id].name)}</div><h1>Dạng này chị sẽ giảng cho em</h1><p>Có những dạng cần chị giảng trực tiếp mới dễ hiểu. Đây không phải lỗi của em. Chị đã được báo và sẽ giảng <b>${esc(SKILL[id].name)}</b> cho em.</p><p>Hôm nay mình tạm để dạng này lại, em sang dạng khác nhé.</p><div class="row"><button class="btn pri" id="m">Sang dạng khác</button><button class="btn" id="h">Về trang chính</button></div></section></div>`;
     $('m').onclick = practiceHome;
     $('h').onclick = home;
     return;
   }
   width(true);
-  app().innerHTML = `<div class="sect">Tự luyện · ${esc(SKILL[id].name)}</div><h1>Dạng này em đang rối</h1><div class="card"><p>Mình xem lại mấy câu vừa làm nhé.</p><table class="t"><tr><th>Câu</th><th>Em trả lời</th><th><span class="sr">Kết quả</span></th></tr>${rows}</table></div><div class="card">${cardHTML(id)}</div><div class="row"><button class="btn pri" id="m" disabled>Làm tiếp (${STOP.WAIT_S})</button><button class="btn" id="h">Về trang chính</button></div>`;
+  app().innerHTML = `<div class="solo wide"><section class="card state left"><span class="badge" aria-hidden="true">${ICON('alert', 28)}</span><div class="eyebrow">Tự luyện · ${esc(SKILL[id].name)}</div><h1>Dạng này em đang rối</h1><p>Mình xem lại mấy câu vừa làm nhé.</p><table class="t"><tr><th>Câu</th><th>Em trả lời</th><th><span class="sr">Kết quả</span></th></tr>${rows}</table>${cardHTML(id)}<div class="row"><button class="btn pri" id="m" disabled>Làm tiếp (${STOP.WAIT_S})</button><button class="btn" id="h">Về trang chính</button></div></section></div>`;
   $('h').onclick = home;
   let n = STOP.WAIT_S;
   const b = $('m');
@@ -953,28 +1154,64 @@ const deS = (n) => {
   S.de = S.de || {};
   return (S.de[n] = S.de[n] || { res: {}, done: false });
 };
+// chủ đề từng câu của đề (tên ngắn của dạng)
+const SHORT = {
+  C1: 'Tính giá trị',
+  C5: 'Rút gọn',
+  C7: 'Câu hỏi phụ',
+  P1T: 'Phương trình tích',
+  P1: 'Phương trình chứa ẩn ở mẫu',
+  P2: 'Bất phương trình',
+  P4: 'Lập hệ phương trình',
+  P3: 'Hệ phương trình',
+  D5: 'Độ dài cung, hình quạt',
+  D5W: 'Thực tế với hình tròn',
+  H1: 'Tỉ số lượng giác',
+  H2: 'Giải tam giác vuông',
+  H3: 'Thực tế lượng giác',
+  D3: 'Đường thẳng và đường tròn',
+  HT: 'Hai tiếp tuyến',
+};
+const topics = (c) =>
+  [...new Set(c.ys.map((y) => SHORT[y.skill] || (SKILL[y.skill] || {}).name || ''))].filter(Boolean);
+const KHUNG = [
+  ['I', '2,0', 'Biểu thức chứa căn'],
+  ['II', '2,5', 'Phương trình, bất phương trình, lập hệ'],
+  ['III', '2,0', 'Tỉ số lượng giác, bài thực tế'],
+  ['IV', '3,0', 'Hình học (phần tính chấm trên web)'],
+  ['V', '0,5', 'Câu nâng cao, làm vào vở'],
+];
 function deMenu() {
+  leaveItem();
   CUR = null;
-  chrome(true);
+  chrome(true, 'de');
   width(false);
   ev('view', { s: 'de_menu' });
   const tiles = [];
   let nd = 0;
+  const pt = (x) => String(+x.toFixed(2)).replace('.', ',');
   for (let n = 1; n <= DE9_N; n++) {
     const D = (S.de || {})[n];
-    const items = deItems(makeDe(n));
+    const De = makeDe(n);
+    const items = deItems(De);
     const done = D ? Object.keys(D.res).length : 0;
     const okf = D ? Object.values(D.res).filter((r) => r.first).length : 0;
     if (D && D.done) nd++;
     const st = D && D.done ? 'done' : done ? 'going' : '';
+    const tot = items.reduce((a, it) => a + it.diem, 0);
+    const got = items.reduce((a, it) => a + (D && D.res[it.id] && D.res[it.id].first ? it.diem : 0), 0);
     tiles.push(
-      `<button class="detile ${st}" data-n="${n}"><span class="nm">Đề ${n}</span><span class="pill ${st === 'done' ? 'ok' : st ? 'mid' : ''}">${st === 'done' ? 'Đã xong' : st ? 'Đang làm' : 'Chưa làm'}</span><span class="bar thin" aria-hidden="true"><i style="width:${D && D.done ? 100 : pct(done, items.length)}%"></i></span><span class="small mut">${D && D.done ? `Đúng ngay ${okf}/${items.length} ý` : done ? `Đã làm ${done}/${items.length} ý` : `${items.length} ý chấm trên web`}</span></button>`,
+      `<button class="detile ${st}" data-n="${n}"><span class="dtop"><span class="tile sm" aria-hidden="true">${ICON('de', 18)}</span><span class="nm">Đề ${n}</span><span class="sp"></span><span class="pill ${st === 'done' ? 'ok' : st ? 'mid' : ''}">${st === 'done' ? 'Đã xong' : st ? 'Đang làm' : 'Chưa làm'}</span></span>
+      <span class="dtopics">${De.caus.map((c) => `<span><b>${c.id}</b>${esc(topics(c).join(' · '))}</span>`).join('')}</span>
+      <span class="dmeta small mut">${ICON('clock', 15)}90 phút<span class="sep">·</span>${items.length} ý chấm trên web</span>
+      <span class="bar thin" aria-hidden="true"><i style="width:${D && D.done ? 100 : pct(done, items.length)}%"></i></span><span class="small ${st ? '' : 'mut'}">${D && D.done ? `Đúng ngay ${okf}/${items.length} ý · <b>${pt(got)}/${pt(tot)} điểm</b>` : done ? `Đã làm ${done}/${items.length} ý` : 'Chưa bắt đầu'}</span></button>`,
     );
   }
-  app().innerHTML = `<div class="pagehead"><div><div class="sect">Bước 3</div><h1>Luyện đề kiểu Hà Nội</h1></div><button class="btn ghost" id="h">← Về trang chính</button></div>
-  <div class="card hero"><p>Mỗi đề theo khung đề kiểm tra chung học kỳ I của Hà Nội: Câu I biểu thức chứa căn, Câu II phương trình, bất phương trình và bài toán lập hệ, Câu III tỉ số lượng giác và bài thực tế, Câu IV hình học.</p><p class="small mut">Trên web chấm các ý có đáp số (khoảng 7,5 điểm). Phần chứng minh hình và Câu V em làm vào vở.</p>${meter('Đề đã xong', `${nd}/${DE9_N}`, pct(nd, DE9_N), true)}</div>
-  <div class="degrid">${tiles.join('')}</div>`;
-  $('h').onclick = home;
+  app().innerHTML = `${phead('Bước 3 · Luyện đề', 'Luyện đề kiểu Hà Nội')}
+  <div class="work"><div class="wmain"><div class="degrid">${tiles.join('')}</div></div>
+  <aside class="wside"><section class="card side hero"><h3>${ICON('de')}Khung đề Hà Nội</h3><p class="small mut">Mỗi đề theo khung đề kiểm tra chung học kỳ I của Hà Nội: tự luận 5 câu, 90 phút, 10 điểm.</p>
+  <ul class="khung">${KHUNG.map(([c, d, t]) => `<li><b>Câu ${c}</b><span>${t}</span><span class="mut">${d}đ</span></li>`).join('')}</ul>
+  <p class="small mut">Trên web chấm các ý có đáp số (khoảng 7,5 điểm). Phần chứng minh hình và Câu V em làm vào vở.</p>${meter('Đề đã xong', `${nd}/${DE9_N}`, pct(nd, DE9_N), true)}</section></aside></div>`;
   app()
     .querySelectorAll('[data-n]')
     .forEach((b) => (b.onclick = () => deRun(+b.dataset.n)));
@@ -985,7 +1222,9 @@ function deRun(n, queue) {
   const items = deItems(De);
   const todo = queue || items.filter((it) => !D.res[it.id]).map((it) => it.id);
   if (!todo.length) {
-    if (!D.done) {
+    // còn ý "Để sau" thì đề chưa xong (soát 15/12: trước đây bấm "Để sau" hết mọi ý thì đề thành "Đã xong")
+    const skipped = items.some((x) => D.res[x.id] && D.res[x.id].skip);
+    if (!D.done && !skipped) {
       D.done = Date.now();
       ev('de_done', { de: n });
       save();
@@ -1005,10 +1244,25 @@ function deRun(n, queue) {
         `<i class="${x.id === it.id ? 'c' : D.res[x.id] ? (D.res[x.id].skip ? 's' : 'd') : ''}" title="Ý ${x.cau}.${x.lab}"></i>`,
     )
     .join('');
-  app().innerHTML = `<div class="qhead"><div><div class="sect">Luyện đề · Đề ${n}</div><div class="tt">${esc(cau.title)}</div></div><button class="btn ghost sm" id="out">Thoát đề</button></div>
-  <div class="lbar"><div class="meter" style="margin:0"><div class="lab"><span>Ý ${pos + 1}/${items.length}</span><span class="small mut">đã trả lời ${Object.values(D.res).filter((r) => !r.skip).length} · để sau ${Object.values(D.res).filter((r) => r.skip).length}</span></div><div class="ydots" role="img" aria-label="Đang ở ý ${pos + 1} trên ${items.length} ý">${dots}</div></div></div>
-  <div class="card q">${cau.de ? `<div class="qq de">${cau.de}</div>` : ''}${cau.fig ? fig(cau.fig) : ''}<div class="ask"><b>${it.cau}.${it.lab})</b> ${it.ask || ''}</div>${it.fig && !cau.fig ? fig(it.fig) : ''}<div class="anslab" id="al">Câu trả lời của em</div><div class="cur" role="group" aria-labelledby="al">${inputFor(it)}</div><div id="fb" class="fb" aria-live="polite"></div>
-  <div class="row" id="acts"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Để sau</button></div></div>`;
+  setNav('de');
+  const cauList = De.caus
+    .map(
+      (c) =>
+        `<li class="${c.id === it.cau ? 'on' : ''}"><b>Câu ${c.id}</b><span class="mini">${items
+          .filter((x) => x.cau === c.id)
+          .map(
+            (x) =>
+              `<i class="${x.id === it.id ? 'c' : D.res[x.id] ? (D.res[x.id].skip ? 's' : 'd') : ''}">${x.lab}</i>`,
+          )
+          .join('')}</span></li>`,
+    )
+    .join('');
+  app().innerHTML = `${phead(`Luyện đề · Đề ${n}`, esc(cau.title), ['out', 'Thoát đề (đã lưu các ý đã làm)'])}
+  <div class="work"><div class="wmain"><div class="card q">${cau.de ? `<div class="qq de">${cau.de}</div>` : ''}${cau.fig ? fig(cau.fig) : ''}<div class="ask"><b>${it.cau}.${it.lab})</b> ${it.ask || ''}</div>${it.fig && !cau.fig ? fig(it.fig) : ''}<div class="anslab" id="al">Câu trả lời của em</div><div class="cur" role="group" aria-labelledby="al">${inputFor(it)}</div><div id="fb" class="fb" aria-live="polite"></div>
+  <div class="row acts" id="acts"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Để sau</button></div></div></div>
+  <aside class="wside"><section class="card side"><div class="meter" style="margin:0"><div class="lab"><span>Ý ${pos + 1}/${items.length}</span><span class="small mut">đã trả lời ${Object.values(D.res).filter((r) => !r.skip).length} · để sau ${Object.values(D.res).filter((r) => r.skip).length}</span></div><div class="ydots" role="img" aria-label="Đang ở ý ${pos + 1} trên ${items.length} ý">${dots}</div></div>
+  <ul class="caul">${cauList}</ul></section>
+  <section class="card side"><h3>${ICON('note')}Làm vào vở</h3><p class="small mut">${esc(De.caus[3].paper)}</p></section></aside></div>`;
   const root = app().querySelector('.cur');
   const fi = root.querySelector('input');
   if (fi) fi.focus();
@@ -1016,14 +1270,20 @@ function deRun(n, queue) {
   $('out').onclick = deMenu;
   const rest = () => (queue ? queue.slice(1) : null);
   $('skip').onclick = () => {
-    D.res[it.id] = { skip: true, t: Date.now() };
+    // làm lại ý đã có kết quả mà bấm "Để sau": giữ kết quả cũ, không xoá
+    const old = D.res[it.id];
+    if (!old || old.skip) D.res[it.id] = { skip: true, t: Date.now() };
     save();
     deRun(n, rest());
   };
   const done = (g, a) => {
+    // "Đúng ngay" chỉ tính lần làm đầu tiên: làm lại ý chưa đúng ngay thì giữ kết quả lần đầu (soát 15/12: trước đây
+    // ghi đè nên điểm "Đúng ngay" bị thổi phồng)
+    const prev = D.res[it.id] && !D.res[it.id].skip ? D.res[it.id] : null;
     D.res[it.id] = {
       ok: g.ok,
-      first: g.ok && tries === 1,
+      first: prev ? !!prev.first : g.ok && tries === 1,
+      ...(prev ? { redo: true } : {}),
       a: a == null ? null : shownA(it, a),
       e: g.e,
       t: Date.now(),
@@ -1043,7 +1303,7 @@ function deRun(n, queue) {
     });
     save();
     $('acts').innerHTML =
-      `<button class="btn pri" id="nx">Ý tiếp</button><button class="btn ghost" id="out2">Thoát đề</button>`;
+      `<button class="btn pri" id="nx">Ý tiếp ${ICON('next')}</button><button class="btn ghost" id="out2">Thoát đề</button>`;
     root.querySelectorAll('input, button').forEach((z) => (z.disabled = true));
     $('nx').onclick = () => deRun(n, rest());
     $('out2').onclick = deMenu;
@@ -1097,19 +1357,21 @@ function deResult(n) {
             : '<span class="no">Chưa đúng</span>';
   const pt = (x) => String(+x.toFixed(2)).replace('.', ',');
   width(true);
-  app().innerHTML = `<div class="pagehead"><div><div class="sect">Luyện đề · Đề ${n}</div><h1>Đề ${n} · kết quả</h1></div></div><div class="card hero"><p>Đúng ngay <b>${pt(got)} / ${pt(tot)} điểm</b> của các ý chấm trên web.</p>${meter('Điểm đúng ngay', `${pt(got)}/${pt(tot)}`, pct(got, tot))}<p class="small">${esc(De.caus[3].paper)}</p></div>
-  <div class="card">${De.caus
+  setNav('de');
+  app().innerHTML = `${phead(`Luyện đề · Đề ${n}`, `Đề ${n} · kết quả`, ['m', 'Về danh sách đề'])}
+  <div class="work"><div class="wmain"><div class="card">${De.caus
     .map(
       (c) =>
-        `<h2 style="margin-top:12px">${esc(c.title)}</h2><table class="t">${c.ys
+        `<h2 class="cauh">${esc(c.title)}</h2><table class="t">${c.ys
           .map((y) => {
             const it = items.find((x) => x.cau === c.id && x.lab === y.lab);
             return `<tr><td>${c.id}.${y.lab}) ${esc(strip(y.ask || '').slice(0, 120))}</td><td>${st(D.res[it.id])}</td></tr>`;
           })
           .join('')}</table>`,
     )
-    .join('')}</div>
-  <div class="row">${wrong.length ? '<button class="btn pri" id="redo">Làm lại các ý chưa đúng ngay</button>' : ''}<button class="btn" id="m">Chọn đề khác</button><button class="btn" id="h">Về trang chính</button></div>`;
+    .join('')}</div></div>
+  <aside class="wside"><section class="card side hero"><span class="badge" aria-hidden="true">${ICON('trophy', 26)}</span><p>Đúng ngay <b>${pt(got)} / ${pt(tot)} điểm</b> của các ý chấm trên web.</p>${meter('Điểm đúng ngay', `${pt(got)}/${pt(tot)}`, pct(got, tot))}<p class="small mut">${esc(De.caus[3].paper)}</p>
+  <div class="col">${wrong.length ? '<button class="btn pri full" id="redo">Làm lại các ý chưa đúng ngay</button>' : ''}<button class="btn full" id="h">Về trang chính</button></div></section></aside></div>`;
   $('h').onclick = home;
   $('m').onclick = deMenu;
   if ($('redo'))

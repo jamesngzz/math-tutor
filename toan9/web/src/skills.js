@@ -1457,7 +1457,7 @@ export const DIAG_MAP = {
   C2: 'C2',
   C2D: 'C2', // 14/12: câu điều kiện xác định mới (ghi đủ điều kiện) nuôi mảnh C2 của tự luyện
   P2M: 'P2', // bất phương trình có mẫu số
-  P2T: 'P2', // bất phương trình lời văn
+  P2T: 'P2W', // bất phương trình lời văn (15/12: trước nối nhầm sang P2)
   P3S: 'P3', // hệ hệ số thập phân/phân số
   C3: 'C3',
   C8: 'C8',
@@ -1477,5 +1477,5 @@ export const DIAG_MAP = {
   P1: 'P1',
   P4: 'P4',
   H3: 'H3',
-  H2: 'HT',
+  H2: 'H2', // tính toán trong hình → Giải tam giác vuông (15/12: trước nối nhầm sang HT hai tiếp tuyến)
 };

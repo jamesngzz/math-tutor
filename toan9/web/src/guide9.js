@@ -366,10 +366,20 @@ export function guideFig9(id) {
 }
 
 const CSS = `<style>
-.g9-sel{font:inherit;padding:8px 10px;border:1px solid #b8c6be;border-radius:8px;background:#fff;max-width:100%}
+.g9-sel{font:inherit;padding:8px 10px;border:1.5px solid #b8c6be;border-radius:10px;background:#fff;max-width:100%;min-height:40px}
 .g9-fr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
 .g9-ord{margin:8px 0;padding-left:22px}
 .g9-sym{font-size:20px;font-weight:600}
+.g9-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.g9-main,.g9-side{min-width:0}.g9-side{position:sticky;top:88px}
+.g9-ctx .fig{max-width:100%;margin:10px auto}
+.card.stp.g9-cur{border:1px solid var(--line);border-top:4px solid var(--g);border-radius:var(--r-l);background:#fff;padding:22px 26px;margin:0 0 16px}
+.g9-sh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.g9-n{font-weight:800;color:var(--g)}
+.g9-prog{height:6px;background:var(--line2);border-radius:6px;overflow:hidden;margin:8px 0 12px}
+.g9-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--g),#22a35a)}
+.g9-main>.stp.ok{background:#fff;border:1px solid var(--line);border-left:4px solid #2f9e64;border-radius:var(--r);margin:0 0 10px;padding:10px 14px}
+@media (max-width:980px){.g9-grid{grid-template-columns:minmax(0,1fr)}.g9-side{position:static;order:-1}}
 </style>`;
 
 // ---------- chạy một bài ----------
@@ -465,7 +475,7 @@ export function runGuide9(root, id, opts = {}) {
       const order = new Set(sh).size === ids.length ? sh : [...ids].reverse();
       ans = `<ol class="g9-ord" id="g9out"></ol><div class="opts">${order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(st.lines.find((l) => l[0] === o)[1])}</button>`).join('')}</div><button type="button" class="btn sm" id="g9clr">Xếp lại</button>`;
     }
-    root.innerHTML = `${CSS}<div class="card"><div class="small mut">${esc(opts.title || 'Bài hình dẫn từng bước · ' + G.name)}</div>${ctx}</div>${nbook()}<div class="card stp cur"><div class="small mut">Bước ${run.i + 1}/${G.steps.length} · ${esc(STEPT9[st.t])}</div><div class="qq">${st.q}</div>${ans}<div id="g9fb" aria-live="polite"></div><div class="row" id="g9acts"><button type="button" class="btn pri" id="g9chk">Kiểm tra</button><button type="button" class="btn" id="g9hn">Gợi ý</button>${opts.onExit ? '<button type="button" class="btn ghost" id="g9out2">Thoát (lưu tiến độ)</button>' : ''}</div></div>`;
+    root.innerHTML = `${CSS}<div class="g9-grid"><div class="g9-main">${nbook()}<div class="card stp cur g9-cur"><div class="g9-sh"><span class="g9-n">Bước ${run.i + 1}/${G.steps.length}</span><span class="small mut">${esc(STEPT9[st.t])}</span></div><div class="g9-prog" aria-hidden="true"><i style="width:${Math.round((run.i / G.steps.length) * 100)}%"></i></div><div class="qq">${st.q}</div>${ans}<div id="g9fb" aria-live="polite"></div><div class="row" id="g9acts"><button type="button" class="btn pri" id="g9chk">Kiểm tra</button><button type="button" class="btn" id="g9hn">Gợi ý</button>${opts.onExit ? '<button type="button" class="btn ghost" id="g9out2">Thoát (lưu tiến độ)</button>' : ''}</div></div></div><aside class="g9-side"><div class="card g9-ctx"><div class="eyebrow">${esc(opts.title || 'Đề bài và hình')}</div>${ctx}</div></aside></div>`;
     const fb = (cls, h) => ($('#g9fb').innerHTML = `<div class="${cls}">${h}</div>`);
     if (opts.onExit) $('#g9out2').onclick = () => opts.onExit({ ...run });
     $$('.opt[data-i]').forEach(

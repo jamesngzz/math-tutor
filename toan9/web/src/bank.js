@@ -2,7 +2,7 @@
 // Hà Nội thật, có danh sách kiểu hỏng. Không còn sinh câu bằng thay số. File này đổi câu trong ngân hàng
 // sang dạng mà phần hiện và phần chấm của diag.js dùng.
 import { BANK } from './bankdata.js';
-import { parseAns, parseNum, NONE, UNDEF } from './ans.js';
+import { parseAns, parseNum, numVal, NONE, UNDEF } from './ans.js';
 import { parseExpr } from './expr.js';
 
 export const byId = (id) => {
@@ -74,7 +74,7 @@ export function toY(y, extra = {}) {
     };
   }
   if (y.kind === 'round' || y.kind === 'int') {
-    const v = (s) => parseNum(String(s).replace(/[^\d,./−-]/g, ''));
+    const v = numVal;
     return {
       ...base,
       kind: 'num',

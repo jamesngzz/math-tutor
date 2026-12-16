@@ -10,6 +10,8 @@ export const UNDEF = 'UNDEF';
 export function parseNum(s) {
   s = String(s).trim().replace(/[−–]/g, '-').replace(/\s+/g, '');
   if (!s) return null;
+  // dấu chấm phân cách hàng nghìn kiểu Việt Nam: 1.840 = 1840, 12.500.000 = 12500000 (dấu phẩy mới là thập phân)
+  if (/^[-+]?[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, '');
   const one = (z) => {
     if (!/^[-+]?\d+([.,]\d+)?$/.test(z)) return null;
     return F.of(parseFloat(z.replace(',', '.')));
@@ -281,3 +283,23 @@ export const showAns = (a) => {
   if (a.t === 'cond') return a.v.map((c) => `x ${c.s} ${f(c.a)}`).join('; ');
   return String(a);
 };
+
+// Đáp số một số cho ô "Đáp số" (bài thực tế): bỏ đơn vị em gõ kèm (18,2 m, 22°), nhận cả dạng căn (2√13).
+// Trả về phân số F, hoặc { val(), txt(), real: true } với số vô tỉ, hoặc null nếu không đọc được.
+// Sửa 15/12: trước đây bank.js xoá mọi ký tự không phải số khỏi đáp án được chấp nhận, nên "2√13" thành 213 và em
+// gõ 213 được chấm đúng; còn em gõ đúng "2√13" thì bị báo sai định dạng.
+export function numVal(raw) {
+  const s = String(raw ?? '')
+    .trim()
+    .trim();
+  // bỏ đơn vị/chữ đứng sau con số (m, cm², °, hộp, thùng, nghìn đồng, km/h…); giữ nguyên nếu là "căn …"
+  const cut = /căn|sqrt/i.test(s) ? s : s.replace(/\s*[A-Za-zÀ-ỹĐđ°²³][A-Za-zÀ-ỹĐđ°²³\s/.]*$/u, '').trim();
+  if (!cut) return null;
+  const f = parseNum(cut);
+  if (f) return f;
+  if (/√|căn|sqrt/i.test(cut)) {
+    const a = parseAns(cut);
+    if (a && a.t === 'real') return { val: () => a.v, txt: () => cut, real: true };
+  }
+  return null;
+}

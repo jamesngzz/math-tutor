@@ -1,6 +1,10 @@
 // Giao diện bảng duyệt. Dữ liệu chị nhập: { slots: { [slotId]: { status, comment, edits: { 'mãCâu|path': {...} } } },
 //   items: { [mãCâu]: { status, comment } } }. Vòng 3 (14/12): mỗi vị trí là các câu soạn sẵn trong ngân hàng.
-import { SLOTS, PARTS, build } from './items.js';
+// Bảng dùng chung cho nhiều lớp: trang đặt window.T_ITEMS (module câu) và window.T_KEY (nơi lưu comment).
+const { SLOTS, PARTS, build } = await import(window.T_ITEMS || './items.js');
+const TK = window.T_KEY || '';
+const CAPI = '/api/comments' + (TK ? '?k=' + TK : '');
+const LSK = 't' + (TK || '9') + 'review';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) =>
@@ -17,7 +21,7 @@ const cache = new Map(); // slotId → { vars, issues, variety }
 let saveT = null;
 function save() {
   try {
-    localStorage.setItem('t9review', JSON.stringify(D));
+    localStorage.setItem(LSK, JSON.stringify(D));
   } catch {
     /* trình duyệt chặn bộ nhớ: vẫn lưu vào file */
   }
@@ -25,7 +29,7 @@ function save() {
   $('saved').textContent = 'Đang lưu…';
   saveT = setTimeout(async () => {
     try {
-      const r = await fetch('/api/comments', {
+      const r = await fetch(CAPI, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(D),
@@ -152,6 +156,9 @@ const list = (a) => (Array.isArray(a) ? a : a ? [a] : []);
 function srcHTML(c) {
   const n = c.nguon;
   let h = '<div class="src">';
+  // lớp 6: câu gốc làm trên giấy hỏi gì, trên máy đã đổi gì
+  if (c.ban_giay) h += `<div><b>Trên giấy:</b> ${esc(c.ban_giay)}</div>`;
+  if (c.tren_may) h += `<div><b>Trên máy:</b> ${esc(c.tren_may)}</div>`;
   if (!n) h += `<div><b>Không có câu gốc</b> trong đề Hà Nội.</div>`;
   else {
     const tin = /nguyen/.test(n.do_tin_cay || '') ? 'đọc nguyên văn' : 'dựng lại từ lời giải';
@@ -258,6 +265,12 @@ function renderSide() {
   $('list').querySelector('.it.cur')?.scrollIntoView({ block: 'nearest' });
 }
 function render() {
+  if (!SLOTS.length) {
+    $('slot').innerHTML =
+      '<div class="cbox"><b>Chưa có câu nào.</b> Các nhóm đang soạn; câu nào xong sẽ hiện ở đây. Tải lại trang để xem.</div>';
+    $('prog').textContent = '';
+    return;
+  }
   const slot = SLOTS[cur],
     sd = SD(slot.id),
     d = data(slot);
@@ -480,10 +493,10 @@ $('dl').onclick = () => {
 // ---------- khởi động: lấy bản đã lưu trong file (nếu có), không thì bản trong trình duyệt ----------
 (async () => {
   try {
-    const j = await (await fetch('/api/comments')).json();
+    const j = await (await fetch(CAPI)).json();
     if (j && j.slots) D = j;
     else {
-      const l = JSON.parse(localStorage.getItem('t9review') || 'null');
+      const l = JSON.parse(localStorage.getItem(LSK) || 'null');
       if (l && l.slots) D = l;
     }
   } catch {

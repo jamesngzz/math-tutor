@@ -5,7 +5,7 @@
 import { NAME, BAINAME, gradeY, fig } from '../web/src/diag.js';
 import { toY } from '../web/src/bank.js';
 import { TBLIST } from '../web/src/trinhbay.js';
-import { parseAns, parseNum } from '../web/src/ans.js';
+import { parseAns, parseNum, numVal } from '../web/src/ans.js';
 
 const FILES = ['kc_can', 'kc_pt', 'kc_hinh', 'cau1', 'cau21', 'cau22', 'cau3', 'cau4', 'tb'];
 const RAW = {};
@@ -70,7 +70,7 @@ const readAs = (y, s) =>
           .split(';')
           .map((z) => parseNum(z.replace(/^[a-z]\s*=\s*/i, '')))
       : y.kind === 'num'
-        ? parseNum(String(s).replace(/[^\d,./−-]/g, ''))
+        ? numVal(s)
         : s;
 const KIND = {
   ans: 'ô trả lời chung',

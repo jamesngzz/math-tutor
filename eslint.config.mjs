@@ -25,7 +25,7 @@ export default tseslint.config(
     languageOptions: { globals: { process: 'readonly', console: 'readonly', URL: 'readonly' } },
   },
   {
-    files: ['toan9/web/src/**/*.js', 'toan9/review/**/*.js'],
+    files: ['toan9/web/src/**/*.js', 'toan9/review/**/*.js', 'toan6/review/**/*.js'],
     languageOptions: {
       globals: {
         window: 'readonly',

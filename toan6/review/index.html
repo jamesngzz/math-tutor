@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Duyệt bài chẩn đoán Toán 6</title>
+    <link rel="stylesheet" href="/web/src/style.css" />
+    <link rel="stylesheet" href="/review/review.css" />
+  </head>
+  <body>
+    <div id="rv">
+      <aside id="side">
+        <div class="brand">Duyệt chẩn đoán Toán 6</div>
+        <div id="prog" class="small"></div>
+        <div id="filters"></div>
+        <div id="list"></div>
+      </aside>
+      <main id="main">
+        <div id="bar">
+          <span id="pos" class="small"></span>
+          <button class="btn sm" id="edit" title="Phím e">✎ Sửa chữ: tắt</button>
+          <button class="btn sm" id="sum">Tóm tắt chỉnh sửa</button>
+          <span id="saved" class="small mut"></span>
+        </div>
+        <div id="slot"></div>
+        <div class="small mut keys">
+          Phím tắt: <b>j / k</b> câu sau / trước · <b>1</b> ổn · <b>2</b> cần sửa · <b>3</b> bỏ câu ·
+          <b>0</b> chưa xem (áp cho câu đang ở giữa màn hình) · <b>e</b> bật/tắt sửa chữ · <b>c</b> viết
+          comment · <b>Esc</b> thoát ô đang gõ
+        </div>
+      </main>
+    </div>
+    <div id="modal" hidden>
+      <div class="mc">
+        <div class="row">
+          <b>Tóm tắt chỉnh sửa</b><span style="flex: 1"></span
+          ><button class="btn sm" id="copy">Sao chép</button><button class="btn sm" id="dl">Tải .md</button
+          ><button class="btn sm" id="close">Đóng</button>
+        </div>
+        <textarea id="md" readonly></textarea>
+      </div>
+    </div>
+    <script>
+      window.T_ITEMS = '/t6/items6.js';
+      window.T_KEY = '6';
+    </script>
+    <script type="module" src="/review/review.js"></script>
+  </body>
+</html>

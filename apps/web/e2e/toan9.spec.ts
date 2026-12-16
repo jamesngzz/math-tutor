@@ -141,3 +141,13 @@ test('toan9: làm hết bài chẩn đoán mới, đúng hết, kết quả đú
   expect(logs.filter((l) => l.p === 'tb').length).toBe(7);
   expect(errors).toEqual([]);
 });
+
+// Lỗi 15/12: trang chẩn đoán độc lập đọc bài đã lưu bằng mã phiên bản cũ nên tải lại trang là mất bài.
+test('toan9: chẩn đoán độc lập tải lại trang vẫn làm tiếp được', async ({ page }) => {
+  await page.goto('/toan9/chan-doan');
+  await page.fill('#nm', 'T9-TEST');
+  await page.click('#new');
+  await page.locator('#skip').click(); // ghi một câu "chưa học"
+  await page.reload();
+  await expect(page.locator('#go')).toContainText('Làm tiếp');
+});

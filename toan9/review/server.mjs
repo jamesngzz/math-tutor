@@ -13,6 +13,19 @@ const ROOT = path.resolve(HERE, '..'); // toan9/
 const DATA = path.join(HERE, 'data');
 const FILE = path.join(DATA, 'comments.json');
 const HIST = path.join(DATA, 'history');
+// Lớp 6 (16/12): trang /t6/ (toan6/review), câu ở /t6bank/ (toan6/bank/chandoan), tài liệu ở /t6res/;
+// comment lưu riêng ở toan6/review/data/comments.json (gọi /api/comments?k=6).
+const REPO = path.resolve(ROOT, '..');
+const T6 = {
+  '/t6/': path.join(REPO, 'toan6/review'),
+  '/t6bank/': path.join(REPO, 'toan6/bank/chandoan'),
+  '/t6res/': path.join(REPO, 'toan6/research'),
+};
+const store = (k) => {
+  const d = k === '6' ? path.join(REPO, 'toan6/review/data') : DATA;
+  fs.mkdirSync(path.join(d, 'history'), { recursive: true });
+  return { file: path.join(d, 'comments.json'), hist: path.join(d, 'history') };
+};
 const PORT = Number(process.env.PORT || 4719);
 fs.mkdirSync(HIST, { recursive: true });
 
@@ -23,6 +36,7 @@ const TYPES = {
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
+  '.md': 'text/plain; charset=utf-8',
 };
 
 function send(res, code, body, type = 'text/plain; charset=utf-8') {
@@ -32,8 +46,9 @@ function send(res, code, body, type = 'text/plain; charset=utf-8') {
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');
+  const { file: CF, hist: CH } = store(url.searchParams.get('k'));
   if (url.pathname === '/api/comments' && req.method === 'GET') {
-    return send(res, 200, fs.existsSync(FILE) ? fs.readFileSync(FILE) : '{}', TYPES['.json']);
+    return send(res, 200, fs.existsSync(CF) ? fs.readFileSync(CF) : '{}', TYPES['.json']);
   }
   if (url.pathname === '/api/comments' && req.method === 'POST') {
     let body = '';
@@ -46,13 +61,13 @@ const server = http.createServer((req, res) => {
         const j = JSON.parse(body);
         j.savedAt = new Date().toISOString();
         const txt = JSON.stringify(j, null, 2);
-        if (fs.existsSync(FILE)) {
-          fs.copyFileSync(FILE, path.join(HIST, `comments-${Date.now()}.json`));
-          const old = fs.readdirSync(HIST).sort();
-          for (const f of old.slice(0, Math.max(0, old.length - 200))) fs.unlinkSync(path.join(HIST, f));
+        if (fs.existsSync(CF)) {
+          fs.copyFileSync(CF, path.join(CH, `comments-${Date.now()}.json`));
+          const old = fs.readdirSync(CH).sort();
+          for (const f of old.slice(0, Math.max(0, old.length - 200))) fs.unlinkSync(path.join(CH, f));
         }
-        fs.writeFileSync(FILE + '.tmp', txt);
-        fs.renameSync(FILE + '.tmp', FILE);
+        fs.writeFileSync(CF + '.tmp', txt);
+        fs.renameSync(CF + '.tmp', CF);
         send(res, 200, JSON.stringify({ ok: true, savedAt: j.savedAt }), TYPES['.json']);
       } catch (e) {
         send(res, 400, JSON.stringify({ ok: false, error: String(e.message || e) }), TYPES['.json']);
@@ -62,6 +77,19 @@ const server = http.createServer((req, res) => {
   }
   // tệp tĩnh trong toan9/ (trang duyệt ở /review/)
   let p = decodeURIComponent(url.pathname);
+  if (p === '/t6' || p === '/t6/') p = '/t6/index.html';
+  const pre = Object.keys(T6).find((k) => p.startsWith(k));
+  if (pre) {
+    const base = T6[pre];
+    const f6 = path.resolve(base, '.' + p.slice(pre.length - 1));
+    if (!f6.startsWith(base + path.sep) || f6.includes(path.sep + 'data' + path.sep))
+      return send(res, 403, 'forbidden');
+    return fs.readFile(f6, (err, buf) =>
+      err
+        ? send(res, 404, 'not found')
+        : send(res, 200, buf, TYPES[path.extname(f6)] || 'text/plain; charset=utf-8'),
+    );
+  }
   if (p === '/') p = '/review/index.html';
   const f = path.resolve(ROOT, '.' + p);
   if (!f.startsWith(ROOT + path.sep) || f.startsWith(DATA)) return send(res, 403, 'forbidden');
@@ -72,5 +100,6 @@ const server = http.createServer((req, res) => {
 });
 server.listen(PORT, '127.0.0.1', () => {
   console.log(`Bảng duyệt Toán 9: http://127.0.0.1:${PORT}`);
-  console.log(`Chỉnh sửa và comment lưu vào: ${FILE}`);
+  console.log(`Bảng duyệt Toán 6: http://127.0.0.1:${PORT}/t6/`);
+  console.log(`Chỉnh sửa và comment lưu vào: ${FILE} (lớp 6: toan6/review/data/comments.json)`);
 });

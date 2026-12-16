@@ -231,7 +231,7 @@ import { toY, tbItem, pickPlan, retryId } from './src/bank.js';
     visibilityState: 'visible',
   };
   const { gradeY, KC_PLAN, BAI } = await import('./src/diag.js');
-  const { parseAns: pA, parseNum: pN } = await import('./src/ans.js');
+  const { parseAns: pA, parseNum: pN, numVal } = await import('./src/ans.js');
   const readAs = (y, s) =>
     y.kind === 'ans'
       ? pA(s, /^NONE$/.test(s) ? 'NONE' : /^UNDEF$/.test(s) ? 'UNDEF' : null)
@@ -241,7 +241,7 @@ import { toY, tbItem, pickPlan, retryId } from './src/bank.js';
             .split(';')
             .map((z) => pN(z.replace(/^[a-z]\s*=\s*/i, '')))
         : y.kind === 'num'
-          ? pN(String(s).replace(/[^\d,./−-]/g, ''))
+          ? numVal(s)
           : s;
   test('ngân hàng chẩn đoán: mọi đáp án đúng chấm đúng, mọi đáp án sai ra đúng mã', () => {
     const bad = [];
@@ -643,3 +643,32 @@ import { toY, tbItem, pickPlan, retryId } from './src/bank.js';
     });
   });
 }
+
+// Lỗi 15/12: ô "Đáp số" của câu làm tròn nhận đáp số sai vì dạng căn trong danh sách chấp nhận bị xoá dấu √
+// ("2√13" thành 213). Giờ: số sai không bao giờ khớp; dạng căn đúng và đáp số kèm đơn vị được nhận.
+test('ô Đáp số: dạng căn không bị biến thành số khác; đơn vị gõ kèm được bỏ', async () => {
+  const { toY } = await import('./src/bank.js');
+  const { gradeY } = await import('./src/diag.js');
+  const { numVal } = await import('./src/ans.js');
+  const { BANK } = await import('./src/bankdata.js');
+  const bad = [];
+  for (const [slot, L] of Object.entries(BANK))
+    for (const it of L || [])
+      for (const raw of it.ys || []) {
+        if (raw.kind !== 'round' && raw.kind !== 'int') continue;
+        const y = toY(raw);
+        const good = numVal(raw.ans).val();
+        // mọi chuỗi chấp nhận có √: bỏ dấu √ đi thì KHÔNG được chấm đúng (trừ khi trùng giá trị thật)
+        for (const s of raw.acc.filter((z) => /√/.test(z))) {
+          const fake = numVal(String(s).replace(/[^\d,./−-]/g, ''));
+          const g = fake && gradeY(y, fake);
+          if (g && g.ok && Math.abs(fake.val() - good) > 0.05 * Math.max(1, Math.abs(good)))
+            bad.push(`${slot} ${it.id}/${raw.lab}: gõ ${fake.txt()} được chấm đúng`);
+          const g2 = gradeY(y, numVal(s));
+          if (!g2 || !g2.ok) bad.push(`${slot} ${it.id}/${raw.lab}: gõ đúng ${s} bị chấm sai`);
+        }
+        const g3 = gradeY(y, numVal(`${raw.ans} ${raw.unit || 'm'}`));
+        if (!g3 || !g3.ok) bad.push(`${slot} ${it.id}/${raw.lab}: gõ kèm đơn vị bị chấm sai`);
+      }
+  assert(!bad.length, bad.slice(0, 8).join('\n'));
+});

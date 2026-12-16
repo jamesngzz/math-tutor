@@ -7,7 +7,7 @@
 //   danh sách kiểu hỏng), không còn sinh câu bằng thay số. Bộ sinh cũ (bai.js, trinhbay.js) chỉ còn cho tự luyện.
 import { mkRng } from '../../generators/core.js';
 import { TBLIST } from './trinhbay.js';
-import { parseAns, parseNum, gradeAns, showAns, NONE, UNDEF } from './ans.js';
+import { parseAns, parseNum, numVal, gradeAns, showAns, NONE, UNDEF } from './ans.js';
 import { parseExpr, sameFn } from './expr.js';
 import { pickPlan, retryId, kcItem, baiItem, tbItem } from './bank.js';
 
@@ -51,6 +51,41 @@ export const BAINAME = {
   CAU3: 'Câu 3 · Hình thực tế',
   CAU4: 'Câu 4 · Phần tính',
 };
+// Bộ icon SVG dùng chung (nét, theo currentColor) cho cả web /toan9 và trang chẩn đoán độc lập.
+const P = {
+  home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  diag: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9z"/><path d="M9 13l2 2 4-4"/>',
+  luyen: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+  de: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  next: '<path d="M9 5l7 7-7 7"/>',
+  check: '<path d="M5 12l5 5 9-10"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  note: '<path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h4"/>',
+  calc: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01"/>',
+  pause: '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>',
+  bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>',
+  fresh: '<path d="M4 7h12l-3-3M20 17H8l3 3"/>',
+  gauge: '<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/>',
+  trophy:
+    '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 21h6M10 17h4"/>',
+  alert: '<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.01"/>',
+  search: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+  out: '<path d="M14 4h5v16h-5"/><path d="M10 8l-4 4 4 4M6 12h10"/>',
+  help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5v.5M12 17v.01"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>',
+  target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12h.01"/>',
+  list: '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+  shield: '<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  ch1: '<path d="M9 4C7 4 7 5.5 7 7v2c0 1.5-1 3-2 3 1 0 2 1.5 2 3v2c0 1.5 0 3 2 3"/><path d="M12 9h7M12 15h7"/>',
+  ch2: '<path d="M10 5l-6 5 6 5"/><path d="M4 19h7"/><path d="M14 8h6M14 13h6"/>',
+  ch3: '<path d="M3 13h3l3 7 5-16h7"/>',
+  ch4: '<path d="M5 19V5l14 14z"/><path d="M5 15h4v4"/>',
+  ch5: '<circle cx="12" cy="12" r="8"/><path d="M12 12l6-4"/><path d="M12 12h.01"/>',
+};
+export const ICON = (name, size = 20) =>
+  `<svg class="i" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[name] || ''}</svg>`;
+
 const $ = (id) => document.getElementById(id);
 const app = () => $('app');
 // màn làm câu hẹp cho dễ đọc, màn kết quả rộng (main[data-w])
@@ -66,6 +101,18 @@ document.addEventListener('click', (e) => {
   if (H.exit) H.exit();
   else home();
 });
+// Bấm tab điều hướng của web /toan9 khi đang làm bài: lưu thời gian làm bài (bài đã lưu sau mỗi câu) trước khi
+// rời màn. Chạy ở pha capture để còn thấy màn bài chẩn đoán trước khi tab vẽ màn mới.
+document.addEventListener(
+  'click',
+  (e) => {
+    if (!H || !S || !e.target || !e.target.closest || !e.target.closest('[data-nav]')) return;
+    if (!document.querySelector('#app .dhead')) return;
+    tick();
+    save();
+  },
+  true,
+);
 export const esc = (s) =>
   String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 export const strip = (h) =>
@@ -103,10 +150,13 @@ document.addEventListener('visibilitychange', () =>
 // ---------- kế hoạch ----------
 // Tiến độ không tính câu hỏi lại: sai ở Phần 1 thì máy chèn thêm một câu, nếu tổng số câu tăng (1/26 → 1/27)
 // em đoán được mình vừa sai (D-001: trong bài không báo đúng sai). Câu hỏi lại dùng chung số thứ tự với câu đầu.
-const prg = () => {
-  const done = S.plan.slice(0, S.pos).filter((u) => !u.att).length;
-  return { done, total: S.plan.filter((u) => !u.att).length };
+// dùng chung với trang chủ (main.js): không đếm câu hỏi lại
+export const diagProgress = (D) => {
+  const plan = (D && D.plan) || [];
+  const pos = (D && D.pos) || 0;
+  return { done: plan.slice(0, pos).filter((u) => !u.att).length, total: plan.filter((u) => !u.att).length };
 };
+const prg = () => diagProgress(S);
 function newPlan(seed) {
   const rng = mkRng(seed);
   const s = () => Math.floor(rng() * 1e9);
@@ -117,6 +167,9 @@ function newPlan(seed) {
   P.tb.forEach((id) => plan.push({ t: 'tb', k: id.replace(/-\d+$/, ''), id, seed: s() }));
   return plan;
 }
+let SIDE = '';
+// khung màn làm bài: đầu bài, câu bên trái, bảng ba phần bên phải (không có gì về đúng/sai)
+const frame = (head, card) => `${head}<div class="work"><div class="wmain">${card}</div>${SIDE}</div>`;
 const PART = { kc: 'Phần 1 · Kiến thức', bai: 'Phần 2 · Bài kiểu đề', tb: 'Phần 3 · Tìm lỗi trình bày' };
 
 function home() {
@@ -126,15 +179,25 @@ function home() {
   narrow(true);
   const P = has ? prg() : { done: 0, total: 1 };
   const pg = has ? Math.round((P.done / P.total) * 100) : 0;
-  app().innerHTML = `<div class="pagehead"><div><div class="sect">${H.exit ? 'Bước 1' : 'Toán 9 · Học kỳ I'}</div><h1>Bài chẩn đoán Toán 9 · Học kỳ I</h1></div>${H.exit ? '<button class="btn ghost" id="out">← Về trang chính</button>' : ''}</div>
-  <div class="card"><p>Bài này giúp chị biết em đang chắc phần nào, hổng phần nào trước bài kiểm tra cuối kỳ I.</p>
-  <ol class="plist"><li><span class="ic" aria-hidden="true">1</span><b>Phần 1 · Kiến thức</b><span class="small mut">Các câu ngắn.</span></li>
-  <li><span class="ic" aria-hidden="true">2</span><b>Phần 2 · Bài kiểu đề</b><span class="small mut">5 bài giống đề Hà Nội. Em làm ra nháp rồi nhập kết quả từng ý. Sai thì được xem lại một lần.</span></li>
-  <li><span class="ic" aria-hidden="true">3</span><b>Phần 3 · Tìm lỗi trình bày</b><span class="small mut">Đọc lời giải của một bạn, xem có bị trừ điểm không và vì sao.</span></li></ol>
-  <p class="notice">Khoảng 40 phút. Cần giấy nháp và máy tính cầm tay. Phần nào em chưa học thì bấm "Em chưa học phần này", đừng đoán. Mệt thì bấm <b>Tạm dừng</b>: bài đã lưu, lúc khác làm tiếp.</p>
-  ${has ? `<div class="meter"><div class="lab"><span>Em đã làm</span><b>${P.done}/${P.total} câu</b></div><div class="bar" role="progressbar" aria-label="Tiến độ bài chẩn đoán" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pg}"><i style="width:${pg}%"></i></div></div>` : ''}
-  ${!has && !(S && S.done) && !H.code ? '<label class="fld" style="max-width:320px;margin-top:16px">Mã của em<input id="nm" class="inp" maxlength="20" autocomplete="off" placeholder="T9-…"></label>' : ''}</div>
-  ${has ? `<div class="row"><button class="btn pri lg" id="go">Làm tiếp (${P.done}/${P.total})</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm lại từ đầu</button>'}</div>` : S && S.done ? `<div class="row"><button class="btn pri lg" id="res">Xem kết quả</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm bài mới</button>'}</div>` : `<div class="row"><button class="btn pri lg" id="new">Bắt đầu</button></div>`}`;
+  const btns = has
+    ? `<button class="btn pri lg" id="go">Làm tiếp (${P.done}/${P.total}) ${ICON('next')}</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm lại từ đầu</button>'}`
+    : S && S.done
+      ? `<button class="btn pri lg" id="res">Xem kết quả ${ICON('next')}</button>${H.restart === false ? '' : '<button class="btn" id="new">Làm bài mới</button>'}`
+      : `<button class="btn pri lg" id="new">Bắt đầu ${ICON('next')}</button>`;
+  const part = (n, ic, t, d) =>
+    `<li><span class="tile" aria-hidden="true">${ICON(ic, 22)}</span><div><div class="eyebrow">Phần ${n}</div><b>${t}</b><p class="small mut">${d}</p></div></li>`;
+  app().innerHTML = `<div class="phead"><div><div class="eyebrow">${H.exit ? 'Bước 1 · Chẩn đoán' : 'Toán 9 · Học kỳ I'}</div><h1>Bài chẩn đoán Toán 9 · Học kỳ I</h1></div></div>
+  <div class="work"><div class="wmain"><section class="card onb">
+  <p class="lead">Bài này giúp chị biết em đang chắc phần nào, hổng phần nào trước bài kiểm tra cuối kỳ I.</p>
+  <ol class="feat">${part(1, 'book', 'Kiến thức', 'Các câu ngắn.')}${part(2, 'note', 'Bài kiểu đề', '5 bài giống đề Hà Nội. Em làm ra nháp rồi nhập kết quả từng ý. Sai thì được xem lại một lần.')}${part(3, 'search', 'Tìm lỗi trình bày', 'Đọc lời giải của một bạn, xem có bị trừ điểm không và vì sao.')}</ol>
+  <div class="cta-box">${has ? `<div class="meter"><div class="lab"><span>Em đã làm</span><b>${P.done}/${P.total} câu</b></div><div class="bar" role="progressbar" aria-label="Tiến độ bài chẩn đoán" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pg}"><i style="width:${pg}%"></i></div></div>` : ''}
+  ${!has && !(S && S.done) && !H.code ? '<label class="fld">Mã của em<input id="nm" class="inp" maxlength="20" autocomplete="off" placeholder="T9-…"></label>' : ''}
+  <div class="row">${btns}</div></div></section></div>
+  <aside class="wside"><section class="card side"><h3>Trước khi làm</h3><ul class="facts">
+  <li>${ICON('clock')}<span><b>Khoảng 40 phút</b><span class="small mut">Làm một lần, ở chỗ yên tĩnh.</span></span></li>
+  <li>${ICON('calc')}<span><b>Giấy nháp và máy tính cầm tay</b><span class="small mut">Em làm ra nháp rồi nhập kết quả.</span></span></li>
+  <li>${ICON('help')}<span><b>Chưa học thì đừng đoán</b><span class="small mut">Bấm "Em chưa học phần này".</span></span></li>
+  <li>${ICON('pause')}<span><b>Tạm dừng được</b><span class="small mut">Mệt thì bấm Tạm dừng: bài đã lưu, lúc khác làm tiếp.</span></span></li></ul></section></aside></div>`;
   if ($('out')) $('out').onclick = H.exit;
   if ($('go')) $('go').onclick = step;
   if ($('res')) $('res').onclick = result;
@@ -178,11 +241,17 @@ function step() {
   const no = P.done + (cur && cur.att ? 0 : 1);
   const prog = Math.round((P.done / P.total) * 100);
   const pi = ['kc', 'bai', 'tb'].indexOf(u.t);
+  const PIC = ['book', 'note', 'search'];
   const parts = Object.values(PART)
-    .map((t, i) => `<span class="${i === pi ? 'on' : i < pi ? 'past' : ''}">${t}</span>`)
+    .map(
+      (t, i) =>
+        `<li class="${i === pi ? 'on' : i < pi ? 'past' : ''}"><span class="tile sm" aria-hidden="true">${ICON(i < pi ? 'check' : PIC[i], 18)}</span><span>${t}</span></li>`,
+    )
     .join('');
   narrow(true);
-  const head = `<div class="dhead"><div class="top"><span class="sect">Bài chẩn đoán</span><span class="sp"></span><span class="small mut">${no}/${P.total}</span><button class="btn ghost sm" id="pause" type="button" aria-label="Tạm dừng: bài đã lưu, lúc khác làm tiếp">Tạm dừng</button></div><div class="parts" aria-hidden="true">${parts}</div><div class="bar" role="progressbar" aria-label="Tiến độ bài chẩn đoán" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${prog}"><i style="width:${prog}%"></i></div></div>`;
+  const head = `<div class="dhead"><div class="top"><div><div class="eyebrow">Bài chẩn đoán</div><div class="tt">${PART[u.t]}</div></div><span class="sp"></span><span class="count">Câu ${no}/${P.total}</span><button class="btn sm" id="pause" type="button" aria-label="Tạm dừng: bài đã lưu, lúc khác làm tiếp">${ICON('pause', 16)}Tạm dừng</button></div><div class="bar" role="progressbar" aria-label="Tiến độ bài chẩn đoán" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${prog}"><i style="width:${prog}%"></i></div></div>`;
+  SIDE = `<aside class="wside"><section class="card side"><h3>Ba phần của bài</h3><ol class="dparts">${parts}</ol></section>
+  <section class="card side"><h3>Nhớ nhé</h3><ul class="facts"><li>${ICON('note')}<span class="small">Làm ra giấy nháp rồi nhập kết quả cuối.</span></li><li>${ICON('help')}<span class="small">Chưa học hoặc chưa làm được thì bấm nút bỏ qua, đừng đoán.</span></li><li>${ICON('shield')}<span class="small">Bài tự lưu sau mỗi câu. Mệt thì bấm Tạm dừng.</span></li></ul></section></aside>`;
   if (u.t === 'kc') return kcUnit(u, head);
   if (u.t === 'bai') return baiUnit(u, head);
   return tbUnit(u, head);
@@ -204,7 +273,7 @@ export const ANS_HELP =
 // Thanh nút có ở MỌI ô trả lời (giống nhau ở mọi câu nên không lộ dạng đáp án): em gõ được ≥ ≤ ≠ √ dù bàn phím không có.
 export const KEYS = ['≥', '≤', '>', '<', '≠', '√', ';', '−', '/'];
 export const keysHTML = () =>
-  `<div class="fix keys">${KEYS.map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div>`;
+  `<div class="fix keys" role="group" aria-label="Ký hiệu">${KEYS.map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div>`;
 export function wireKeys(root, inp, after) {
   root.querySelectorAll('.key').forEach((b) => {
     b.onclick = () => {
@@ -218,12 +287,21 @@ export function wireKeys(root, inp, after) {
     };
   });
 }
+// Gọn và GIỐNG NHAU ở mọi câu (A10): ô nhập + nút "?" (cách gõ, mở/đóng), một hàng ký hiệu, hai chip.
 export const ansHTML = () =>
-  `<div class="ansbox"><input class="inp wide" id="i0" autocomplete="off" placeholder="Đáp án của em">${keysHTML()}<div class="fix"><button class="btn sm tog" type="button" data-b="${NONE}">Vô nghiệm / không có giá trị nào</button><button class="btn sm tog" type="button" data-b="${UNDEF}">Không xác định</button></div><div class="small mut">${ANS_HELP}</div></div>`;
+  `<div class="ansbox"><div class="arow"><input class="inp wide" id="i0" autocomplete="off" placeholder="Đáp án của em"><button class="btn sm ahelpb" type="button" aria-expanded="false" aria-label="Cách gõ đáp án" title="Cách gõ đáp án">?</button></div><div class="atools">${keysHTML()}<div class="fix chips"><button class="chip tog" type="button" data-b="${NONE}">Vô nghiệm / không có giá trị nào</button><button class="chip tog" type="button" data-b="${UNDEF}">Không xác định</button></div></div><div class="ahelp small" hidden>${ANS_HELP}</div></div>`;
 export function wireAns(root) {
   let btn = null;
   const inp = root.querySelector('#i0');
   wireKeys(root, inp);
+  root.querySelectorAll('.ahelpb').forEach((b) => {
+    b.onclick = () => {
+      const h = b.closest('.ansbox').querySelector('.ahelp');
+      h.hidden = !h.hidden;
+      b.setAttribute('aria-expanded', String(!h.hidden));
+      b.classList.toggle('on', !h.hidden);
+    };
+  });
   root.querySelectorAll('.tog').forEach((b) => {
     b.onclick = () => {
       btn = btn === b.dataset.b ? null : b.dataset.b;
@@ -264,7 +342,7 @@ export function yReader(root, y) {
   if (y.kind === 'expr') return wireExpr(root);
   if (y.kind === 'choice') return wireChoice(root, y.choices);
   if (y.kind === 'two') return () => y.labels.map((_, i) => parseNum(root.querySelector('#t' + i).value));
-  return () => parseNum(root.querySelector('#i0').value);
+  return () => numVal(root.querySelector('#i0').value);
 }
 export const yShown = (y, a) =>
   y.kind === 'ans'
@@ -291,8 +369,11 @@ function kcUnit(u, head) {
   const id = u.att > 0 ? retryId(u.k, u.first || u.id, u.seed) : u.id;
   const it = kcItem(id);
   const y = it.ys[0];
-  app().innerHTML = `${head}<div class="card q"><div class="qq">${it.q}${y.ask ? '<br>' + y.ask : ''}</div>${it.fig ? fig(it.fig) : ''}<div class="anslab">Câu trả lời của em</div>${yInputHTML(y)}<div id="msg" class="small" aria-live="polite"></div>
-  <div class="row"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Em chưa học phần này</button></div></div>`;
+  app().innerHTML = frame(
+    head,
+    `<div class="card q"><div class="qq">${it.q}${y.ask ? '<br>' + y.ask : ''}</div>${it.fig ? fig(it.fig) : ''}<div class="anslab">Câu trả lời của em</div>${yInputHTML(y)}<div id="msg" class="small" aria-live="polite"></div>
+  <div class="row acts"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Em chưa học phần này</button></div></div>`,
+  );
   const card = app().querySelector('.card');
   const read = yReader(card, y);
   CUR = { t: 'kc', k: u.k, id, y };
@@ -335,7 +416,7 @@ function kcUnit(u, head) {
 // ---------- Phần 2: bài kiểu đề, mỗi ý hỏi kết quả cuối ----------
 export const PTS = [0.04, 0.36, 0.81, 2, 2.25, 5, 7.29, 11, 12.25, 20.25, 30, 42.25];
 export function exprHTML() {
-  return `<div class="ansbox"><input class="inp wide mono" id="i0" autocomplete="off" placeholder="ví dụ: (2√x − 1)/(√x + 3)"><div class="fix">${['√x', '(', ')', '/', '−'].map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="small mut">Kết quả em đã rút gọn: <span id="pv" class="pv"></span></div></div>`;
+  return `<div class="ansbox"><div class="arow"><input class="inp wide mono" id="i0" autocomplete="off" placeholder="ví dụ: (2√x − 1)/(√x + 3)"></div><div class="fix keys">${['√x', '(', ')', '/', '−'].map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="small mut">Kết quả em đã rút gọn: <span id="pv" class="pv"></span></div></div>`;
 }
 export function wireExpr(root) {
   const inp = root.querySelector('#i0'),
@@ -369,7 +450,8 @@ export function gradeY(y, a) {
     const eq = (p, q) => Math.abs(p.val() - q.val()) < 1e-9;
     if (y.acc.some((k) => eq(a, k))) return { ok: true, e: [] };
     for (const [w, c, n] of y.errs) if (eq(a, w)) return { ok: false, e: [c], note: n };
-    if (y.int && a.d !== 1) return { ok: false, e: ['NOINT'], note: 'Đáp số thực tế phải là số nguyên' };
+    if (y.int && (a.real || a.d !== 1))
+      return { ok: false, e: ['NOINT'], note: 'Đáp số thực tế phải là số nguyên' };
     return { ok: false, e: ['X'] };
   }
   if (y.kind === 'choice') {
@@ -457,8 +539,9 @@ function baiUnit(u, head) {
     const y = B.ys[j];
     const lab = (z) => (z.lab ? `<b>${z.lab})</b> ` : '');
     const ST = {
-      ok: '✓ Đúng',
-      ok2: '✓ Đúng (sau khi xem lại)',
+      // D-001 (chị chốt 16/12): ý đã làm không báo đúng/sai, mọi ý đều hiện như nhau
+      ok: 'Đã ghi lại.',
+      ok2: 'Đã ghi lại.',
       no: 'Đã ghi lại.',
       skip: 'Em bỏ qua.',
       blocked: 'Chưa làm được ý trước nên không làm ý này.',
@@ -466,7 +549,7 @@ function baiUnit(u, head) {
     const past = done
       .map(
         (d) =>
-          `<div class="stp ${/^ok/.test(d.st) ? 'ok' : 'sk'}"><div class="ask">${lab(d.y)}${d.y.ask}</div><div class="small">${ST[d.st]}</div></div>`,
+          `<div class="stp sk"><div class="ask">${lab(d.y)}${d.y.ask}</div><div class="small">${ST[d.st]}</div></div>`,
       )
       .join('');
     let cur = `<div class="row"><button class="btn pri" id="nx">Sang bài tiếp</button></div>`;
@@ -474,7 +557,10 @@ function baiUnit(u, head) {
       const inp = yInputHTML(y);
       cur = `<div class="stp cur">${y.ask || y.lab ? `<div class="ask">${lab(y)}${y.ask}</div>` : ''}${inp}<div id="msg" class="small" aria-live="polite"></div><div class="row"><button class="btn pri" id="chk">Trả lời</button><button class="btn ghost" id="skip">Em chưa làm được ý này</button></div></div>`;
     }
-    app().innerHTML = `${head}<div class="card q"><div class="small mut">${B.title}</div><div class="qq de">${B.de}</div>${B.fig ? fig(B.fig) : ''}${past}${cur}</div>`;
+    app().innerHTML = frame(
+      head,
+      `<div class="card q"><div class="eyebrow mut">${B.title}</div><div class="qq de">${B.de}</div>${B.fig ? fig(B.fig) : ''}${past}${cur}</div>`,
+    );
     if (!y) return ($('nx').onclick = next);
     const root = app().querySelector('.stp.cur');
     const read = yReader(root, y);
@@ -550,10 +636,13 @@ function tbUnit(u, head) {
     rows.push(`<button class="ln" type="button" data-p="L${i}">${l}</button>`);
   });
   rows.push(`<button class="gap" type="button" data-p="G${it.lines.length}">+ thiếu một dòng ở đây</button>`);
-  app().innerHTML = `${head}<div class="card q"><div class="small mut">Đề bài</div><div class="qq de">${it.de}</div>${it.fig ? fig(it.fig) : ''}<div class="small mut">Lời giải của một bạn</div><div class="paper">${rows.join('')}</div>
+  app().innerHTML = frame(
+    head,
+    `<div class="card q"><div class="eyebrow mut">Đề bài</div><div class="qq de">${it.de}</div>${it.fig ? fig(it.fig) : ''}<div class="small mut">Lời giải của một bạn</div><div class="paper">${rows.join('')}</div>
   <div class="ask">1) Nếu chấm theo hướng dẫn chấm, lời giải này:</div>${choiceHTML(['Đủ điểm', 'Bị trừ điểm'])}
   <div id="more" hidden><div class="ask">2) Bấm vào <b>dòng</b> bị trừ điểm, hoặc vào khe <b>+</b> nếu thiếu hẳn một dòng.</div><div class="small" id="locmsg">Chưa chọn chỗ.</div><div class="ask">3) Lỗi đó thuộc loại nào?</div><div id="types">${choiceHTML(TBLIST)}</div></div>
-  <div id="msg" class="small" aria-live="polite"></div><div class="row"><button class="btn pri" id="chk">Trả lời</button></div></div>`;
+  <div id="msg" class="small" aria-live="polite"></div><div class="row acts"><button class="btn pri" id="chk">Trả lời</button></div></div>`,
+  );
   const card = app().querySelector('.card');
   const v1 = wireChoice(card.querySelector('.opts'), ['Đủ điểm', 'Bị trừ điểm']);
   const typ = wireChoice($('types'), TBLIST);
@@ -686,7 +775,7 @@ function result() {
   ];
   const nst = (st) => KC_PLAN.filter((k) => R.kc[k].st === st).length;
   narrow(false);
-  app().innerHTML = `<div class="pagehead"><div><div class="sect">Bài chẩn đoán Toán 9 · Học kỳ I</div><h1>Kết quả bài chẩn đoán</h1></div><button class="btn ghost" id="h">${H.exit ? '← Về trang chính' : 'Về đầu'}</button></div>
+  app().innerHTML = `<div class="phead"><div><div class="eyebrow">Bài chẩn đoán Toán 9 · Học kỳ I</div><h1>Kết quả bài chẩn đoán</h1></div><span class="sp"></span>${H.exit ? '' : `<button class="btn" id="h">${ICON('back', 18)}Về đầu</button>`}</div>
   <section class="welcome res"><div><p>${S.name ? esc(S.name) + ' · ' : ''}thời gian làm bài thật: <b>${mins} phút</b>.</p>
   <p>Phần 2 (bài kiểu đề): đúng <b>${pt(got)} / ${pt(max)} ý</b>. Phần 3: nhận ra đúng lỗi trình bày <b>${tbOk}/${R.tb.length}</b> lời giải.</p>
   <div class="pills" style="margin-top:12px"><span class="pill">Phần 1: <b>${nst('ok')}</b> đúng ngay</span><span class="pill"><b>${nst('self')}</b> chưa chắc</span><span class="pill"><b>${nst('help')}</b> hổng</span><span class="pill"><b>${nst('unk')}</b> chưa học</span></div></div>
@@ -733,7 +822,7 @@ function result() {
         ok();
       }
     };
-  $('h').onclick = H.exit || home;
+  if ($('h')) $('h').onclick = home;
 }
 
 // ---------- hình vẽ ----------
@@ -833,6 +922,29 @@ export function figPts(h) {
   const cx = X((x0 + x1) / 2),
     cy = Y((y0 + y1) / 2);
   const hide = new Set(h.an_ten || []);
+  // lớp 6 (16/12): điểm phụ của đường bấm chọn (u_…, v_…) không hiện tên; lưới ô vuông; đường/điểm bấm chọn có nhãn
+  (h.chon || []).forEach((c) => (c.duong || []).forEach((k) => hide.add(k)));
+  if (h.luoi && h.luoi.tu && h.luoi.den) {
+    const [gx0, gy0] = h.luoi.tu,
+      [gx1, gy1] = h.luoi.den,
+      st = h.luoi.buoc || 1;
+    let gl = '';
+    for (let x = gx0; x <= gx1 + 1e-9; x += st)
+      gl += `<line x1="${X(x)}" y1="${Y(gy0)}" x2="${X(x)}" y2="${Y(gy1)}" class="grid"/>`;
+    for (let y = gy0; y <= gy1 + 1e-9; y += st)
+      gl += `<line x1="${X(gx0)}" y1="${Y(y)}" x2="${X(gx1)}" y2="${Y(y)}" class="grid"/>`;
+    g = gl + g;
+  }
+  (h.chon || []).forEach((c) => {
+    if (c.duong && P[c.duong[0]] && P[c.duong[1]]) {
+      g += ln(c.duong[0], c.duong[1], 'pickl');
+      const at = P[c.nhan_tai || c.duong[1]] ? pt(c.nhan_tai || c.duong[1]) : pt(c.duong[1]);
+      g += `<text x="${at[0] + 8}" y="${at[1] - 6}" class="pickt">${esc(c.id)}</text>`;
+    } else if (c.diem && P[c.diem]) {
+      const [x, y] = pt(c.diem);
+      g += `<circle cx="${x}" cy="${y}" r="5" class="pickp"/>`;
+    }
+  });
   // tên điểm: đặt về phía không có đoạn thẳng nào đi ra từ điểm đó (tránh đè lên hình và nhãn góc)
   const segs = [...(h.doan || []), ...(h.net_dut || [])];
   ks.filter((k) => !hide.has(k)).forEach((k) => {
