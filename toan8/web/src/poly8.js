@@ -178,9 +178,8 @@ export function parseAlg(src, vars = VARS) {
     .replace(/[×·]/g, '*')
     .replace(/[[{]/g, '(')
     .replace(/[\]}]/g, ')')
-    .replace(/²/g, '^2')
-    .replace(/³/g, '^3')
-    .replace(/⁴/g, '^4')
+    // số mũ viết bằng chữ số nhỏ (x², x¹⁰): bàn phím điện thoại sinh ra mọi chữ số ⁰–⁹
+    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => '^' + [...m].map((c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join(''))
     .replace(/:/g, '÷') // dấu chia của sách: A : 2x²y chia cho CẢ đơn thức đứng sau
     .replace(/\s+/g, '');
   if (!s || s.length > 200) return null;
@@ -402,14 +401,40 @@ export function isCollected(tree) {
     else terms.push(n.t === 'neg' ? strip(n.a) : n);
   };
   walk(tree);
+  // Một hạng tử là đơn thức THU GỌN: tích của nhiều nhất một hệ số và các biến, mỗi biến xuất hiện một lần
+  // (16/12: trước đây (−4x²y)(1/2)x³y² — tích đơn thức chưa nhân — bị coi là đã thu gọn).
+  const coef = (n) => {
+    n = strip(n);
+    if (n.t === 'n') return true;
+    if (n.t === 'neg') return coef(n.a); // "-2x⁵y³" đọc thành (−2)·x⁵·y³
+    if (n.t === '/') return coef(n.a) && strip(n.b).t === 'n';
+    return false;
+  };
   const mono = (n) => {
     n = strip(n);
-    if (n.t === 'n' || n.t === 'v') return true;
     if (n.t === 'neg') return mono(n.a);
-    if (n.t === '^') return strip(n.a).t === 'v' || strip(n.a).t === 'n';
-    if (n.t === '*') return n.a.every(mono);
-    if (n.t === '/') return mono(n.a) && strip(n.b).t === 'n';
-    return false;
+    let fs = [n];
+    let div = null;
+    if (n.t === '/') {
+      if (strip(n.b).t !== 'n') return false;
+      div = n.b;
+      fs = [strip(n.a)];
+    }
+    // dấu trừ đứng trước một thừa số ("−x²y" đọc thành (−x²)·y) không ảnh hưởng việc đã thu gọn hay chưa
+    const unneg = (f) => (f.t === 'neg' ? unneg(strip(f.a)) : f);
+    fs = fs.flatMap((f) => (f.t === '*' ? f.a.map(strip) : [f])).map(unneg);
+    let nCoef = div ? 1 : 0;
+    const seen = new Set();
+    for (const f of fs) {
+      if (coef(f)) {
+        nCoef++;
+        continue;
+      }
+      const v = f.t === 'v' ? f : f.t === '^' && strip(f.a).t === 'v' ? strip(f.a) : null;
+      if (!v || seen.has(v.v)) return false;
+      seen.add(v.v);
+    }
+    return nCoef <= 1;
   };
   if (!terms.every(mono)) return false;
   const keys = terms.map((t) => [...expand(t).m.keys()].join('|'));

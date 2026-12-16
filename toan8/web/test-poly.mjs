@@ -47,6 +47,15 @@ test('thu gọn: bằng mà chưa thu gọn thì báo CHUA_THU_GON; lỗi hay g�
   assert.equal(gradeAlg(y, 'x^2 + 1').e[0], 'X');
   assert.equal(gradeAlg(y, 'x^2 +'), null);
   assert.ok(isCollected(parseAlg('3x^2y - 2xy + 5')));
+  assert.ok(isCollected(parseAlg('(1/2)x^3 - x/2 + 1,5y')));
+  // tích đơn thức chưa nhân, hai hệ số, biến lặp: CHƯA thu gọn (lỗi 16/12, agent soạn D1 phát hiện)
+  assert.ok(!isCollected(parseAlg('(-4x^2y)(1/2)x^3y^2')));
+  assert.ok(!isCollected(parseAlg('2·3x')));
+  assert.ok(isCollected(parseAlg('−x²y + 4xy² − 5')));
+  assert.ok(!isCollected(parseAlg('x·x^2')));
+  const d1 = { ans: '-2x^5y^3', cham: 'thu-gon', errs: [] };
+  assert.equal(gradeAlg(d1, '(-4x^2y)(1/2)x^3y^2').e[0], 'CHUA_THU_GON');
+  assert.deepEqual(gradeAlg(d1, '-2x⁵y³'), { ok: true, e: [] }); // số mũ ⁵ gõ từ điện thoại
   assert.ok(!isCollected(parseAlg('3x(x+1)')));
 });
 
