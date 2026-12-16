@@ -4,8 +4,9 @@
 import { fig } from '/web/src/diag.js';
 import { toY6, gradeY6, wrongInputs, NONE } from '/t6web/src/bank6.js';
 import { gradeAlg } from '/t8web/src/poly8.js';
+import { chartSVG, tableHTML } from '/t8web/src/chart8.js';
 
-const FILES = ['kc_dt', 'kc_nt', 'kc_hinh', 'bai', 'tb'];
+const FILES = ['nen_dt', 'nen_hinh', 'kc_dt', 'kc_nt', 'kc_hinh', 'bai', 'tb'];
 const RAW = {};
 await Promise.all(
   FILES.map(async (f) => {
@@ -37,6 +38,8 @@ const lay = (k) =>
   LAYER[k] ?? (LAYER[k] = GM[k] && GM[k].can.length ? 1 + Math.max(...GM[k].can.map(lay)) : 0);
 G.manh.forEach((m) => lay(m.ma));
 const manhOfSlot = (v) => G.manh.find((m) => m.vi_tri.includes(v));
+const nenOfSlot = (v) => (G.nen || []).find((m) => m.vi_tri.includes(v));
+const usedBy = (n) => G.manh.filter((m) => (m.nen || []).includes(n)).map((m) => m.ma);
 const canOf = (v) =>
   (manhOfSlot(v) || G.bai.find((b) => b.vi_tri === v) || G.trinh_bay.find((t) => t.vi_tri === v) || {}).can ||
   [];
@@ -56,11 +59,14 @@ const TBL = (RAW.tb && RAW.tb.quy_uoc && RAW.tb.quy_uoc.loai) || {};
 const partOf = (v) => {
   if (v.startsWith('BAI:')) return 'bai';
   if (v.startsWith('TB:')) return 'tb';
+  if (nenOfSlot(v)) return 'nen';
   const m = manhOfSlot(v);
   return m ? 'tang' + LAYER[m.ma] : 'kc';
 };
 const titleOf = (v) => {
   const k = v.split(':')[1];
+  const nn = nenOfSlot(v);
+  if (nn) return `${nn.ma} · ${nn.ten}`;
   if (v.startsWith('KC:')) return `${k} · ${MANH[k.replace(/-\d+$/, '')] || ''}`.trim();
   if (v.startsWith('TB:')) return k === '0' ? 'Lời giải đủ điểm' : `${k}. ${TBL[k] || 'Loại lỗi ' + k}`;
   const first = ITEMS[BY[v][0]];
@@ -69,10 +75,13 @@ const titleOf = (v) => {
   return `${k}${nm ? ' · ' + nm : first && first.dang ? ' · ' + first.dang : ''}`;
 };
 const needTxt = (v) => {
+  const nn = nenOfSlot(v);
+  if (nn) return ` (dò khi em hổng: ${usedBy(nn.ma).join(', ')})`;
   const c = canOf(v);
   return c.length ? ` (cần qua: ${c.join(', ')})` : v.startsWith('KC:') ? ' (gốc)' : '';
 };
-const rank = (p) => (p.startsWith('tang') ? +p.slice(4) : p === 'kc' ? 50 : p === 'bai' ? 100 : 200);
+const rank = (p) =>
+  p === 'nen' ? 300 : p.startsWith('tang') ? +p.slice(4) : p === 'kc' ? 50 : p === 'bai' ? 100 : 200;
 // câu mức 1 (câu dò gốc) lên trước trong mỗi vị trí
 for (const v of ORDER) BY[v].sort((a, b) => (ITEMS[a].muc || 1) - (ITEMS[b].muc || 1));
 export const SLOTS = ORDER.map((v) => ({
@@ -92,16 +101,19 @@ export const PARTS = {
       ]),
   ),
   kc: 'Mảnh chưa xếp vào cây',
+  nen: 'Nền lớp 7 · chỉ hỏi khi em hổng một mảnh lớp 8 dùng nó (dò xuống)',
   bai: 'Câu dạng đề · chỉ hỏi khi đã qua đủ mảnh cấu thành',
   tb: 'Tìm lỗi trình bày · ở cuối, nếu còn thời gian',
 };
 export const seedFor = () => 0;
 export const slotNote = (slot, n) =>
-  slot.part.startsWith('tang')
-    ? `${n} câu. Em gặp câu mức 1 đầu tiên; đúng ngay là qua mảnh này. Sai hoặc bấm "chưa làm được" thì hỏi câu mức 1 thứ hai: đúng là "chưa chắc" (vẫn cho lên), sai là GỐC HỔNG và không hỏi các mảnh phía trên cần nó. Câu mức 2 dùng cho câu hỏi lại và tự luyện.`
-    : slot.part === 'bai'
-      ? `${n} bài. Chỉ hỏi khi em đã qua đủ các mảnh cấu thành; đo việc ghép các kỹ năng.`
-      : `${n} lời giải. Ở cuối bài, tối đa 2 câu, chỉ loại lỗi thuộc nhánh em đã qua.`;
+  slot.part === 'nen'
+    ? `${n} câu, mỗi câu một thao tác, em gõ đáp án. Chỉ mở khi em sai cả hai câu của một mảnh lớp 8 dùng nền này; cùng quy tắc hai câu. Báo cáo nói em vướng ở nền nào thay vì chỉ "hổng mảnh lớp 8".`
+    : slot.part.startsWith('tang')
+      ? `${n} câu. Em gặp câu mức 1 đầu tiên; đúng ngay là qua mảnh này. Sai hoặc bấm "chưa làm được" thì hỏi câu mức 1 thứ hai: đúng là "chưa chắc" (vẫn cho lên), sai là GỐC HỔNG và không hỏi các mảnh phía trên cần nó. Câu mức 2 dùng cho câu hỏi lại và tự luyện.`
+      : slot.part === 'bai'
+        ? `${n} bài. Chỉ hỏi khi em đã qua đủ các mảnh cấu thành; đo việc ghép các kỹ năng.`
+        : `${n} lời giải. Ở cuối bài, tối đa 2 câu, chỉ loại lỗi thuộc nhánh em đã qua.`;
 export const variety = (slot) => slot.ids.length;
 
 const KIND = {
@@ -161,6 +173,9 @@ export function build(slot, id) {
     if (c.hinh && typeof c.hinh === 'object' && (c.hinh.diem || Array.isArray(c.hinh.cac_hinh)))
       out.figHtml = fig(c.hinh);
     else if (c.hinh) checks.push({ lvl: 'warn', m: 'Hình mới có lời mô tả, chưa có toạ độ để vẽ' });
+    if (c.bieu_do) out.figHtml += chartSVG(c.bieu_do) || '';
+    if (c.bang) out.figHtml += tableHTML(c.bang);
+    if (c.bieu_do && !chartSVG(c.bieu_do)) checks.push({ lvl: 'warn', m: 'Biểu đồ thiếu dữ liệu để vẽ' });
   } catch (e) {
     checks.push({ lvl: 'err', m: 'Vẽ hình lỗi: ' + e.message });
   }

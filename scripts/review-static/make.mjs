@@ -30,7 +30,7 @@ if (LOP === '6') {
   copyDir('toan6/bank/chandoan', 't6bank', /^(kc_\w+|bai|tb)\.json$/);
   copyDir('toan6/research', 't6res', /^manh\.json$/);
 } else {
-  copyDir('toan8/bank/chandoan', 't8bank', /^(kc_\w+|bai|tb|do_thi)\.json$/);
+  copyDir('toan8/bank/chandoan', 't8bank', /^(kc_\w+|nen_\w+|bai|tb|do_thi)\.json$/);
   copyDir('toan8/research', 't8res', /^manh\.json$/);
 }
 

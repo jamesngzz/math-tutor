@@ -2,7 +2,7 @@
  "nhom": "kc_hinh",
  "lop": 8,
  "soan_ngay": "2026-12-16",
- "pham_vi": "Phần 1 · Kiến thức, khối hình và dữ liệu (KNTT): T3 (tính chất hình bình hành, thêm 16/12 dò gốc), T2, T4, T5 (dấu hiệu), T5-2 (trung tuyến ứng với cạnh huyền), T6, T7, L1, L3, L4, S1",
+ "pham_vi": "Phần 1 · Kiến thức, khối hình và dữ liệu (KNTT): T1 (tổng góc tứ giác, thêm vòng 4), S23 (đọc biểu đồ, xử lí số liệu một bước, thêm vòng 4), T3 (tính chất hình bình hành, thêm 16/12 dò gốc), T2, T4, T5 (dấu hiệu), T5-2 (trung tuyến ứng với cạnh huyền), T6, T7, L1, L3, L4, S1",
  "quy_uoc": {
   "may_tinh": "Được dùng máy tính cầm tay. Câu tính độ dài (T5-2, L1, L3, L4) chọn số liệu để mỗi lỗi ra một đáp số riêng; L1, L4 tách bước chọn tỉ lệ thức (choice) khỏi bước tính.",
   "dau_hieu": "Câu dấu hiệu: chọn TẤT CẢ điều kiện đủ (multi), không báo số lựa chọn đúng; bẫy cố định lấy từ danh sách dấu hiệu dự thảo ở KIEN-THUC-HK1.md mục 4.3: hình thang có hai cạnh bên bằng nhau (T2), một cặp cạnh đối song song còn cặp kia bằng nhau (T4), tứ giác có hai đường chéo bằng nhau (T5), tứ giác có hai đường chéo vuông góc (T6), hình thoi có hai đường chéo vuông góc (T7).",
@@ -11,10 +11,28 @@
  },
  "nguon_da_doc": [
   {
+   "ten": "Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi), 2025–2026",
+   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL5b, TN6"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện), 2024–2025",
+   "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thach-that-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TN10, TN11"
+  },
+  {
+   "ten": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện), 2024–2025",
+   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TN5, TN6, TN8"
+  },
+  {
    "ten": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn), 2025–2026",
    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
    "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL3a, TL3b, TN12, TN4, TN5, TN6"
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL3a, TL3b, TN12, TN4, TN5, TN6, TN9"
   },
   {
    "ten": "Đề cuối HK1 Toán 8, THCS Ngô Sĩ Liên (phường Cửa Nam), 2025–2026",
@@ -27,12 +45,6 @@
    "url": "https://thcs.toanmath.com/2026/11/de-giua-ki-1-toan-8-nam-2026-2027-truong-ththcs-le-quy-don-ha-noi.html",
    "do_tin_cay": "mo-ta",
    "ghi_chu": "qua toan8/research/de.json; dùng câu: TL4.1"
-  },
-  {
-   "ten": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện), 2024–2025",
-   "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
-   "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TN6, TN8"
   },
   {
    "ten": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình), 2024–2025",
@@ -56,19 +68,13 @@
    "ten": "Đề cuối HK1 Toán 8, THCS Thăng Long (phường Giảng Võ), 2025–2026",
    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-thang-long-ha-noi.html",
    "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL5.2b"
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL4b, TL5.2b"
   },
   {
    "ten": "Đề cuối HK1 Toán 8, THCS Đức Giang, 2025–2026",
    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-duc-giang-ha-noi.html",
    "do_tin_cay": "nguyen-van",
    "ghi_chu": "qua toan8/research/de.json; dùng câu: TN4, TN5"
-  },
-  {
-   "ten": "Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện), 2024–2025",
-   "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thach-that-ha-noi.html",
-   "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TN11"
   },
   {
    "ten": "Đề giữa HK1 Toán 8, THCS Chu Văn An (Thanh Liệt), 2026–2027",
@@ -87,12 +93,6 @@
    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html",
    "do_tin_cay": "nguyen-van",
    "ghi_chu": "qua toan8/research/de.json; dùng câu: TL5b, TN8"
-  },
-  {
-   "ten": "Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi), 2025–2026",
-   "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.html",
-   "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL5b"
   },
   {
    "ten": "Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ, 2025–2026",
@@ -128,10 +128,311 @@
    "ten": "Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm), 2026–2027",
    "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
    "do_tin_cay": "nguyen-van",
-   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL4.1"
+   "ghi_chu": "qua toan8/research/de.json; dùng câu: TL3c, TL4.1"
   }
  ],
  "cau": [
+  {
+   "id": "KC8H-T1-01",
+   "vi_tri": "KC:T1",
+   "dang": "T1.tong-goc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN6",
+    "url": "https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.html",
+    "nguyen_van": "Câu 6: Số đo x trong hình vẽ bên là bao nhiêu?\nA. 110°   B. 80°   C. 70°   D. 50°",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Hình gốc: Tứ giác ABCD có góc B = 120°, C = 80°, D = 50°, góc A = x."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên hình và số liệu (B = 120°, C = 80°, D = 50°, tìm x = góc A); đổi 4 lựa chọn thành gõ số.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (110°; 80°; 70°; 50°).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 250 (cộng ba góc, quên trừ khỏi 360°), −70 (dùng tổng 180°), 70 (lấy bù của đáp số).",
+   "de_bai": "Cho tứ giác ABCD như hình. Tính x (độ).",
+   "hinh": {
+    "mo_ta": "Tứ giác ABCD (vẽ đúng các góc), ghi góc B = 120°, góc C = 80°, góc D = 50°, góc A ghi x.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      4,
+      0
+     ],
+     "C": [
+      5.1,
+      1.905
+     ],
+     "D": [
+      -1.578,
+      4.336
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ]
+    ],
+    "goc": [
+     {
+      "dinh": "A",
+      "tu": "B",
+      "den": "D",
+      "text": "x"
+     },
+     {
+      "dinh": "B",
+      "tu": "C",
+      "den": "A",
+      "text": "120°"
+     },
+     {
+      "dinh": "C",
+      "tu": "D",
+      "den": "B",
+      "text": "80°"
+     },
+     {
+      "dinh": "D",
+      "tu": "A",
+      "den": "C",
+      "text": "50°"
+     }
+    ],
+    "nhan": []
+   },
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "x = ? (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "110",
+     "chap_nhan": [
+      "110°",
+      "110 độ"
+     ],
+     "loi_giai": [
+      "Tổng các góc của một tứ giác bằng 360°: x = 360° − (120° + 80° + 50°) = 110°."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "250",
+       "ma": "CONG_KHONG_TRU",
+       "lo_hong": "Cộng ba góc đã cho, quên trừ khỏi 360°."
+      },
+      {
+       "dap_an": "-70",
+       "ma": "TONG_180",
+       "lo_hong": "Dùng tổng 180° (nhầm với tam giác)."
+      },
+      {
+       "dap_an": "70",
+       "ma": "LAY_BU",
+       "lo_hong": "Tính đúng 110° rồi lấy bù (nhầm x là góc ngoài)."
+      }
+     ],
+     "manh": "T1",
+     "dang": "T1.tong-goc"
+    }
+   ],
+   "kieu_hong": [
+    "Một thao tác; máy tính cầm tay bấm được nhưng em phải biết tổng 360°."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "Hình dựng bằng hướng cạnh từ các góc trong (pos_T1.quad), đo lại bốn góc 110°, 120°, 80°, 50° (assert). 360 − 250 = 110.",
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:T1 (tổng góc tứ giác), câu mức 1 gõ số"
+  },
+  {
+   "id": "KC8H-T1-02",
+   "vi_tri": "KC:T1",
+   "dang": "T1.tong-goc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN10",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-phong-gddt-thach-that-ha-noi.html",
+    "nguyen_van": "Câu 10: Cho tứ giác ABCD, trong đó góc A + góc B = 120°. Tổng góc C + góc D bằng:\nA. 220°   B. 240°   C. 160°   D. 130°.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên số liệu (Â + B̂ = 120°, tính Ĉ + D̂); đổi 4 lựa chọn thành gõ số. Khác T1-01: cho tổng hai góc, không cho từng góc.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (220°; 240°; 160°; 130°).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 60 (dùng tổng 180°), 120 (coi hai tổng bằng nhau), 480 (cộng 360° + 120°).",
+   "de_bai": "Cho tứ giác ABCD có Â + B̂ = 120°. Tính Ĉ + D̂ (độ).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Ĉ + D̂ = ? (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "240",
+     "chap_nhan": [
+      "240°",
+      "240 độ"
+     ],
+     "loi_giai": [
+      "Â + B̂ + Ĉ + D̂ = 360° nên Ĉ + D̂ = 360° − 120° = 240°."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "60",
+       "ma": "TONG_180",
+       "lo_hong": "Dùng tổng 180° (nhầm với tam giác)."
+      },
+      {
+       "dap_an": "120",
+       "ma": "HAI_TONG_BANG",
+       "lo_hong": "Coi tổng hai góc kia bằng tổng hai góc này."
+      },
+      {
+       "dap_an": "480",
+       "ma": "CONG_KHONG_TRU",
+       "lo_hong": "Cộng 360° với 120° thay vì trừ."
+      }
+     ],
+     "manh": "T1",
+     "dang": "T1.tong-goc"
+    }
+   ],
+   "kieu_hong": [
+    "Một thao tác."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "360 − 120 = 240. Đáp án sai khác nhau.",
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:T1, câu mức 1 gõ số"
+  },
+  {
+   "id": "KC8H-T1-03",
+   "vi_tri": "KC:T1",
+   "dang": "T1.tong-goc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN5",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Câu 5. Tứ giác lồi ABCD có Â = 110°, Ĉ = 70°, D̂ = 80°. Số đo góc B là:\nA. 110°   B. 360°   C. 180°   D. 100°.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Phát triển: thêm điều kiện hai góc bằng nhau (dạng \"tứ giác có hai góc bằng nhau\" của T1.tong-goc)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc cho ba góc, tìm góc thứ tư. Đổi thành cho hai góc, hai góc còn lại bằng nhau: hai bước (trừ rồi chia đôi), nên để mức 2.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (110°; 360°; 180°; 100°).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 160 (quên chia đôi), −20 (dùng tổng 180°), 40 (chia 4). Ĉ = D̂ = 80° (không phải góc vuông) để không nhìn hình ra đáp số.",
+   "de_bai": "Cho tứ giác ABCD có Â = 130°, B̂ = 70° và Ĉ = D̂. Tính Ĉ (độ).",
+   "hinh": {
+    "mo_ta": "Tứ giác ABCD, ghi Â = 130°, B̂ = 70°; Ĉ = D̂ (ghi trong đề). Vẽ đúng các góc.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      4,
+      0
+     ],
+     "C": [
+      3.111,
+      2.443
+     ],
+     "D": [
+      -0.366,
+      0.436
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ]
+    ],
+    "goc": [
+     {
+      "dinh": "A",
+      "tu": "B",
+      "den": "D",
+      "text": "130°"
+     },
+     {
+      "dinh": "B",
+      "tu": "C",
+      "den": "A",
+      "text": "70°"
+     }
+    ],
+    "nhan": []
+   },
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Ĉ = ? (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "80",
+     "chap_nhan": [
+      "80°",
+      "80 độ"
+     ],
+     "loi_giai": [
+      "Ĉ + D̂ = 360° − 130° − 70° = 160°; Ĉ = D̂ nên Ĉ = 80°."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "160",
+       "ma": "QUEN_CHIA_DOI",
+       "lo_hong": "Tính Ĉ + D̂ = 160° rồi quên chia đôi."
+      },
+      {
+       "dap_an": "-20",
+       "ma": "TONG_180",
+       "lo_hong": "Dùng tổng 180°: (180° − 200°)."
+      },
+      {
+       "dap_an": "40",
+       "ma": "CHIA_4",
+       "lo_hong": "Chia 160° cho 4."
+      }
+     ],
+     "manh": "T1",
+     "dang": "T1.tong-goc"
+    }
+   ],
+   "kieu_hong": [
+    "Hai bước: mức 2."
+   ],
+   "phut": 0.75,
+   "kiem_tra": "Hình dựng từ các góc 130°, 70°, 80°, 80° (đo lại). 360 − 200 = 160; 160 : 2 = 80.",
+   "muc": 2,
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:T1, hai bước: mức 2"
+  },
   {
    "id": "KC8H-T3-01",
    "vi_tri": "KC:T3",
@@ -470,69 +771,6 @@
    "sua_vong": "3 (16/12 dò gốc): vị trí mới KC:T3 (hai bước: mức 2)"
   },
   {
-   "id": "KC8H-T2-04",
-   "vi_tri": "KC:T2",
-   "dang": "T2.dau-hieu",
-   "nguon": {
-    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)",
-    "nam_hoc": "2024–2025",
-    "cau": "TN6",
-    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
-    "nguyen_van": "Câu 6. Hình thang có hai đường chéo bằng nhau là:\nA. Hình thang cân   B. Hình thoi   C. Hình bình hành   D. Hình thang vuông",
-    "do_tin_cay": "nguyen-van",
-    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Cùng câu: Nguyễn Bỉnh Khiêm 2025–2026 TN7."
-   },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề gốc (một thao tác: nhận dấu hiệu). Vòng 3b: trước đây hỏi \"cần thêm điều kiện nào\" gần trùng T2-01; nay trở về đúng câu hỏi của đề gốc.",
-   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Chọn một. Câu mức 1 (dò gốc T2).",
-   "de_bai": "Hình thang có hai đường chéo bằng nhau là",
-   "hinh": null,
-   "y": [
-    {
-     "nhan": "",
-     "hoi": "",
-     "kieu": "choice",
-     "phuong_an": [
-      "Hình bình hành",
-      "Hình thoi",
-      "Hình thang cân",
-      "Hình thang vuông"
-     ],
-     "dap_an": "Hình thang cân",
-     "loi_giai": [
-      "Hình thang có hai đường chéo bằng nhau là hình thang cân."
-     ],
-     "dap_an_sai": [
-      {
-       "dap_an": "Hình thoi",
-       "ma": "NHAM_HINH_THOI",
-       "lo_hong": "Không nắm dấu hiệu hình thang cân, chọn hình có đường chéo đặc biệt khác."
-      },
-      {
-       "dap_an": "Hình bình hành",
-       "ma": "NHAM_HBH",
-       "lo_hong": "Lẫn với hình bình hành (đường chéo hình bình hành nói chung không bằng nhau)."
-      },
-      {
-       "dap_an": "Hình thang vuông",
-       "ma": "NHAM_THANG_VUONG",
-       "lo_hong": "Lẫn với hình thang vuông."
-      }
-     ],
-     "manh": "T2",
-     "dang": "T2.dau-hieu"
-    }
-   ],
-   "kieu_hong": [
-    "Đoán 25%; sai thì hỏi T2-05."
-   ],
-   "phut": 0.5,
-   "kiem_tra": "KNTT Bài 11: hình thang có hai đường chéo bằng nhau là hình thang cân. Độ dài phương án 14/9/14/16: đáp án không dài nhất, không ngắn nhất.",
-   "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): trở về đúng câu đề gốc (\"hình thang có hai đường chéo bằng nhau là\"), không còn gần trùng T2-01"
-  },
-  {
    "id": "KC8H-T2-05",
    "vi_tri": "KC:T2",
    "dang": "T2.goc-thang-can",
@@ -628,7 +866,70 @@
    "phut": 0.5,
    "kiem_tra": "Toạ độ hình thang cân: góc A = góc B = 115° (đo lại), AB // CD. Đáp án sai 65 khác 115.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 4 (16/12 nền lớp 7): xếp lên đầu KC:T2 (câu gõ số, một thao tác, dễ nhất)"
+  },
+  {
+   "id": "KC8H-T2-04",
+   "vi_tri": "KC:T2",
+   "dang": "T2.dau-hieu",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN6",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Câu 6. Hình thang có hai đường chéo bằng nhau là:\nA. Hình thang cân   B. Hình thoi   C. Hình bình hành   D. Hình thang vuông",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Cùng câu: Nguyễn Bỉnh Khiêm 2025–2026 TN7."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên đề gốc (một thao tác: nhận dấu hiệu). Vòng 3b: trước đây hỏi \"cần thêm điều kiện nào\" gần trùng T2-01; nay trở về đúng câu hỏi của đề gốc.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Chọn một. Câu mức 1 (dò gốc T2).",
+   "de_bai": "Hình thang có hai đường chéo bằng nhau là",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "",
+     "kieu": "choice",
+     "phuong_an": [
+      "Hình bình hành",
+      "Hình thoi",
+      "Hình thang cân",
+      "Hình thang vuông"
+     ],
+     "dap_an": "Hình thang cân",
+     "loi_giai": [
+      "Hình thang có hai đường chéo bằng nhau là hình thang cân."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Hình thoi",
+       "ma": "NHAM_HINH_THOI",
+       "lo_hong": "Không nắm dấu hiệu hình thang cân, chọn hình có đường chéo đặc biệt khác."
+      },
+      {
+       "dap_an": "Hình bình hành",
+       "ma": "NHAM_HBH",
+       "lo_hong": "Lẫn với hình bình hành (đường chéo hình bình hành nói chung không bằng nhau)."
+      },
+      {
+       "dap_an": "Hình thang vuông",
+       "ma": "NHAM_THANG_VUONG",
+       "lo_hong": "Lẫn với hình thang vuông."
+      }
+     ],
+     "manh": "T2",
+     "dang": "T2.dau-hieu"
+    }
+   ],
+   "kieu_hong": [
+    "Đoán 25%; sai thì hỏi T2-05."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "KNTT Bài 11: hình thang có hai đường chéo bằng nhau là hình thang cân. Độ dài phương án 14/9/14/16: đáp án không dài nhất, không ngắn nhất.",
+   "muc": 1,
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): trở về đúng câu đề gốc (\"hình thang có hai đường chéo bằng nhau là\"), không còn gần trùng T2-01 | 4 (16/12 nền lớp 7): xếp thứ hai (trắc nghiệm nhận tên hình giữ nguyên)"
   },
   {
    "id": "KC8H-T2-01",
@@ -4436,6 +4737,68 @@
    "sua_vong": "2 (16/12 giải mù): vẽ hai đường chéo AN, MP (nét đứt); đổi sang chọn MỘT (\"Cần chứng minh thêm điều nào…\") | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
   },
   {
+   "id": "KC8H-L1-05",
+   "vi_tri": "KC:L1",
+   "dang": "L1.ti-so-doan",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN4",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 4: Tỉ số của đoạn thẳng AB = 10dm và đoạn thẳng CD = 5m là:\nA. 1/5.   B. 2.   C. 5.   D. 1/2.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
+   },
+   "quan_he": "doi-so",
+   "da_doi": "Giữ dạng tỉ số hai đoạn khác đơn vị. Đổi AB = 10 dm, CD = 5 m thành AB = 30 cm, CD = 1,2 m (KIEN-THUC nêu đúng ví dụ lỗi này) và gõ phân số thay 4 lựa chọn.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (1/5; 2; 5; 1/2).",
+   "tren_may": "Gõ phân số tối giản hoặc số thập phân. Mỗi lỗi một số: 25 (không đổi đơn vị: 30/1,2), 4 (đảo), 1/25.",
+   "de_bai": "Cho AB = 30 cm và CD = 1,2 m. Tỉ số AB/CD bằng bao nhiêu?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "AB/CD = ? (gõ phân số tối giản hoặc số thập phân)",
+     "kieu": "ans",
+     "dap_an": "1/4",
+     "chap_nhan": [
+      "0,25",
+      "0.25",
+      "30/120"
+     ],
+     "loi_giai": [
+      "Đổi cùng đơn vị: CD = 1,2 m = 120 cm. AB/CD = 30/120 = 1/4."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "25",
+       "ma": "KHONG_DOI_DON_VI",
+       "lo_hong": "Không đổi cùng đơn vị: 30/1,2 = 25."
+      },
+      {
+       "dap_an": "4",
+       "ma": "DAO_TI_SO",
+       "lo_hong": "Đảo tỉ số: CD/AB."
+      },
+      {
+       "dap_an": "1/25",
+       "ma": "KHONG_DOI_DON_VI",
+       "lo_hong": "Không đổi đơn vị và đảo tỉ số: 1,2/30."
+      }
+     ],
+     "manh": "L1",
+     "dang": "L1.ti-so-doan"
+    }
+   ],
+   "kieu_hong": [
+    "Máy tính cầm tay chia hộ, nhưng không đổi đơn vị hộ: lỗi vẫn ra số riêng."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "Fraction: 30/120 = 1/4; 30/1,2 = 25; 120/30 = 4; 1,2/30 = 1/25. Khác nhau.",
+   "muc": 1,
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 4 (16/12 nền lớp 7): xếp lên đầu KC:L1 (câu gõ số)"
+  },
+  {
    "id": "KC8H-L1-04",
    "vi_tri": "KC:L1",
    "dang": "L1.tinh-doan",
@@ -4548,68 +4911,6 @@
    "kiem_tra": "Toạ độ: M, N chia SH, SK theo 0,6 ⇒ MN // HK (assert); SM/MH = SN/NK = 1,5; SN/SK = 0,6; MN/HK = 0,6.",
    "muc": 1,
    "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 3b (16/12 giải mù): đổi tam giác SHK, hướng hình và điều được hỏi (một tỉ số), không còn gần trùng L1-01 ý a"
-  },
-  {
-   "id": "KC8H-L1-05",
-   "vi_tri": "KC:L1",
-   "dang": "L1.ti-so-doan",
-   "nguon": {
-    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
-    "nam_hoc": "2025–2026",
-    "cau": "TN4",
-    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
-    "nguyen_van": "Câu 4: Tỉ số của đoạn thẳng AB = 10dm và đoạn thẳng CD = 5m là:\nA. 1/5.   B. 2.   C. 5.   D. 1/2.",
-    "do_tin_cay": "nguyen-van",
-    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
-   },
-   "quan_he": "doi-so",
-   "da_doi": "Giữ dạng tỉ số hai đoạn khác đơn vị. Đổi AB = 10 dm, CD = 5 m thành AB = 30 cm, CD = 1,2 m (KIEN-THUC nêu đúng ví dụ lỗi này) và gõ phân số thay 4 lựa chọn.",
-   "ban_giay": "Trắc nghiệm 4 lựa chọn (1/5; 2; 5; 1/2).",
-   "tren_may": "Gõ phân số tối giản hoặc số thập phân. Mỗi lỗi một số: 25 (không đổi đơn vị: 30/1,2), 4 (đảo), 1/25.",
-   "de_bai": "Cho AB = 30 cm và CD = 1,2 m. Tỉ số AB/CD bằng bao nhiêu?",
-   "hinh": null,
-   "y": [
-    {
-     "nhan": "",
-     "hoi": "AB/CD = ? (gõ phân số tối giản hoặc số thập phân)",
-     "kieu": "ans",
-     "dap_an": "1/4",
-     "chap_nhan": [
-      "0,25",
-      "0.25",
-      "30/120"
-     ],
-     "loi_giai": [
-      "Đổi cùng đơn vị: CD = 1,2 m = 120 cm. AB/CD = 30/120 = 1/4."
-     ],
-     "dap_an_sai": [
-      {
-       "dap_an": "25",
-       "ma": "KHONG_DOI_DON_VI",
-       "lo_hong": "Không đổi cùng đơn vị: 30/1,2 = 25."
-      },
-      {
-       "dap_an": "4",
-       "ma": "DAO_TI_SO",
-       "lo_hong": "Đảo tỉ số: CD/AB."
-      },
-      {
-       "dap_an": "1/25",
-       "ma": "KHONG_DOI_DON_VI",
-       "lo_hong": "Không đổi đơn vị và đảo tỉ số: 1,2/30."
-      }
-     ],
-     "manh": "L1",
-     "dang": "L1.ti-so-doan"
-    }
-   ],
-   "kieu_hong": [
-    "Máy tính cầm tay chia hộ, nhưng không đổi đơn vị hộ: lỗi vẫn ra số riêng."
-   ],
-   "phut": 0.5,
-   "kiem_tra": "Fraction: 30/120 = 1/4; 30/1,2 = 25; 120/30 = 4; 1,2/30 = 1/25. Khác nhau.",
-   "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí"
   },
   {
    "id": "KC8H-L1-01",
@@ -6875,6 +7176,272 @@
    "kiem_tra": "Python: Bảng 1 tổng 42 > 40; Bảng 2 tổng 95, mọi số ≤ 40; Bảng 3 tổng 105%; Bảng 4 tổng 254%, mọi số ≤ 100%; Bảng 5 có 1 600 cm. check_y.",
    "muc": 2,
    "sua_vong": "2 (16/12 giải mù): phương án rút gọn thành \"Bảng 1…5\", nội dung bảng đưa lên đề | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+  },
+  {
+   "id": "KC8H-S23-01",
+   "vi_tri": "KC:S23",
+   "dang": "S3.doc-so-lieu",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN9",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 9: Biểu đồ sau thể hiện sự biến đổi nhiệt độ trong một tuần của một thành phố. Ngày nào trong tuần đó có nhiệt độ cao nhất?\nA. Thứ Tư.   B. Thứ Ba.   C. Thứ Năm.   D. Thứ Sáu.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Hình gốc: Biểu đồ đoạn thẳng \"NHIỆT ĐỘ TRONG TUẦN\": 28, 30, 32, 29, 31, 26, 27 (Thứ Hai → Chủ Nhật)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ biểu đồ đoạn thẳng và số liệu của đề gốc. Đề gốc hỏi \"ngày nào nóng nhất\" (4 lựa chọn); đổi thành gõ nhiệt độ cao nhất (một thao tác đọc biểu đồ).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (Thứ Tư; Thứ Ba; Thứ Năm; Thứ Sáu).",
+   "tren_may": "Gõ số. Biểu đồ vẽ từ trường bieu_do (loai \"doan-thang\", có ghi số tại mỗi điểm như đề gốc). Đáp án sai: 26 (đọc giá trị thấp nhất), 31 (đọc nhầm điểm cạnh), 7 (đếm số ngày).",
+   "de_bai": "Biểu đồ sau thể hiện nhiệt độ (°C) trong một tuần của một thành phố. Nhiệt độ cao nhất trong tuần đó là bao nhiêu độ C?",
+   "hinh": null,
+   "bieu_do": {
+    "loai": "doan-thang",
+    "tieu_de": "NHIỆT ĐỘ TRONG TUẦN",
+    "truc_ngang": [
+     "Thứ Hai",
+     "Thứ Ba",
+     "Thứ Tư",
+     "Thứ Năm",
+     "Thứ Sáu",
+     "Thứ Bảy",
+     "Chủ Nhật"
+    ],
+    "day": [
+     {
+      "ten": "Nhiệt độ",
+      "so": [
+       28,
+       30,
+       32,
+       29,
+       31,
+       26,
+       27
+      ]
+     }
+    ],
+    "don_vi": "°C",
+    "ghi_so_tren_cot": true
+   },
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Nhiệt độ cao nhất (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "32",
+     "chap_nhan": [
+      "32°C",
+      "32 °C",
+      "32 độ"
+     ],
+     "loi_giai": [
+      "Điểm cao nhất của đường gấp khúc ứng với Thứ Tư: 32 °C."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "26",
+       "ma": "DOC_THAP_NHAT",
+       "lo_hong": "Đọc giá trị thấp nhất thay vì cao nhất."
+      },
+      {
+       "dap_an": "31",
+       "ma": "DOC_NHAM_DIEM",
+       "lo_hong": "Đọc nhầm điểm bên cạnh (Thứ Sáu)."
+      },
+      {
+       "dap_an": "7",
+       "ma": "DEM_SO_NGAY",
+       "lo_hong": "Đếm số ngày thay vì đọc giá trị."
+      }
+     ],
+     "manh": "S23",
+     "dang": "S3.doc-so-lieu"
+    }
+   ],
+   "kieu_hong": [
+    "Một thao tác (đọc). Web cần vẽ biểu đồ đoạn thẳng từ bieu_do (loai mới \"doan-thang\")."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "max(28, 30, 32, 29, 31, 26, 27) = 32; min = 26.",
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:S23 (đọc biểu đồ), câu mức 1 gõ số"
+  },
+  {
+   "id": "KC8H-S23-02",
+   "vi_tri": "KC:S23",
+   "dang": "S3.doc-so-lieu",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Thăng Long (phường Giảng Võ)",
+    "nam_hoc": "2025–2026",
+    "cau": "TL4b",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-thang-long-ha-noi.html",
+    "nguyen_van": "b) Lượng khách du lịch quốc tế đến Việt Nam năm 2023 nhiều hơn năm 2022 bao nhiêu triệu người?",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Biểu đồ ở ý a cùng bài (TL4a): cột \"Khách du lịch quốc tế đến Việt Nam\" (triệu người) 2016–2023: 10; 12,9; 15,5; 18; 3,9; 0,15; 3,6; 12,6."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên biểu đồ và câu hỏi (một phép trừ sau khi đọc hai cột).",
+   "ban_giay": "Tự luận.",
+   "tren_may": "Gõ số. Biểu đồ vẽ từ trường bieu_do (loai \"cot\", ghi số trên cột như đề gốc). Đáp án sai: 16,2 (cộng), 12,6 (chỉ đọc năm 2023), 2,6 (so với năm 2016).",
+   "de_bai": "Biểu đồ cột cho biết số khách du lịch quốc tế đến Việt Nam (triệu người) từ năm 2016 đến năm 2023. Lượng khách năm 2023 nhiều hơn năm 2022 bao nhiêu triệu người?",
+   "hinh": null,
+   "bieu_do": {
+    "loai": "cot",
+    "tieu_de": "Khách du lịch quốc tế đến Việt Nam",
+    "truc_ngang": [
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "day": [
+     {
+      "ten": "Số khách",
+      "so": [
+       10,
+       12.9,
+       15.5,
+       18,
+       3.9,
+       0.15,
+       3.6,
+       12.6
+      ]
+     }
+    ],
+    "don_vi": "triệu người",
+    "ghi_so_tren_cot": true
+   },
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Số triệu người (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "9",
+     "chap_nhan": [
+      "9 triệu",
+      "9 triệu người",
+      "9,0"
+     ],
+     "loi_giai": [
+      "Năm 2023: 12,6 triệu; năm 2022: 3,6 triệu. Nhiều hơn 12,6 − 3,6 = 9 (triệu người)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "16,2",
+       "ma": "CONG_THAY_TRU",
+       "lo_hong": "Cộng hai số thay vì trừ."
+      },
+      {
+       "dap_an": "12,6",
+       "ma": "CHI_DOC_MOT_COT",
+       "lo_hong": "Chỉ đọc cột năm 2023."
+      },
+      {
+       "dap_an": "2,6",
+       "ma": "NHAM_NAM",
+       "lo_hong": "So năm 2023 với năm 2016 (cột đầu) thay vì năm 2022."
+      }
+     ],
+     "manh": "S23",
+     "dang": "S3.doc-so-lieu"
+    }
+   ],
+   "kieu_hong": [
+    "Một bước tính (hiệu) sau khi đọc; máy tính cầm tay chỉ làm phép trừ."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "12,6 − 3,6 = 9; 12,6 + 3,6 = 16,2; 12,6 − 10 = 2,6.",
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:S23, câu mức 1 gõ số (một phép trừ)"
+  },
+  {
+   "id": "KC8H-S23-03",
+   "vi_tri": "KC:S23",
+   "dang": "S3.ti-le-phan-tram",
+   "nguon": {
+    "de": "Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)",
+    "nam_hoc": "2026–2027",
+    "cau": "TL3c",
+    "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+    "nguyen_van": "c) Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Bảng số liệu lấy từ Tân Triều 2025–2026 TL3 (bóng đá 30, cầu lông 18, cờ vua 22, đá cầu 10)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ câu hỏi của Thực Nghiệm TL3c (\"Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?\"), thay số liệu bằng bảng của Tân Triều (tổng 80) để đáp số 37,5 và mỗi lỗi một số.",
+   "ban_giay": "Tự luận.",
+   "tren_may": "Gõ số (đơn vị % ghi sẵn). Hai bước (tính tổng rồi chia): mức 2. Đáp án sai: 30 (lấy số bạn), 42,9 (chia cho phần còn lại 70), 0,375 (quên nhân 100).",
+   "de_bai": "Bảng thống kê số học sinh lớp 8A yêu thích từng môn thể thao (mỗi bạn chọn một môn). Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?",
+   "hinh": null,
+   "bang": {
+    "cot": [
+     "Môn thể thao",
+     "Bóng đá",
+     "Cầu lông",
+     "Cờ vua",
+     "Đá cầu"
+    ],
+    "dong": [
+     [
+      "Số học sinh",
+      "30",
+      "18",
+      "22",
+      "10"
+     ]
+    ]
+   },
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Tỉ lệ phần trăm (%, chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "37,5",
+     "chap_nhan": [
+      "37.5",
+      "37,5%",
+      "37,5 %"
+     ],
+     "loi_giai": [
+      "Cả lớp: 30 + 18 + 22 + 10 = 80 (bạn).",
+      "Bóng đá: 30 : 80 · 100% = 37,5%."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "30",
+       "ma": "LAY_SO_LUONG",
+       "lo_hong": "Lấy số bạn thay cho tỉ lệ phần trăm."
+      },
+      {
+       "dap_an": "42,9",
+       "ma": "CHIA_PHAN_KHAC",
+       "lo_hong": "Chia cho số bạn còn lại (70) thay vì cả lớp (≈ 42,86)."
+      },
+      {
+       "dap_an": "0,375",
+       "ma": "QUEN_NHAN_100",
+       "lo_hong": "Tính tỉ số 30 : 80 nhưng quên nhân 100."
+      }
+     ],
+     "manh": "S23",
+     "dang": "S3.ti-le-phan-tram"
+    }
+   ],
+   "kieu_hong": [
+    "Hai bước: mức 2.",
+    "Đáp án sai 42,9 là số làm tròn: cần so gần đúng (42,86)."
+   ],
+   "phut": 0.75,
+   "kiem_tra": "30 + 18 + 22 + 10 = 80; 30/80 = 0,375 = 37,5%; 30/70 ≈ 42,857%.",
+   "muc": 2,
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:S23, hai bước: mức 2"
   }
  ]
 }

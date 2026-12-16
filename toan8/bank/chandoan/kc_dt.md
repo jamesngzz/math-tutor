@@ -137,3 +137,18 @@ Sửa thẳng `kc_dt.json`, không qua `/tmp/t8-dt/build.py`. Nếu chạy lại
 | H1-04 | Nhãn ý thống nhất: "a", "b" (ý đầu trước đây để rỗng). |
 
 Mỗi câu sửa có `sua_vong` bắt đầu bằng "3b (16/12 giải mù): …".
+
+## Vòng 4 (16/12, nền lớp 7; sửa bởi agent kc_nt theo yêu cầu điều phối)
+
+Sửa thẳng `kc_dt.json` bằng `/tmp/t8-nt/dt4.py`, không qua `/tmp/t8-dt/build.py`. Mỗi câu đổi có `sua_vong` bắt đầu bằng "4 (16/12 nền lớp 7): …".
+
+| Vị trí | Thứ tự hỏi (mức) | Đổi |
+|---|---|---|
+| KC:D1 | **D1-05** (1) · **D1-06** (1) · D1-01 (2) · D1-02 (2) · D1-03 (2) | **Mới D1-05**: thu gọn 4x<sup>2</sup>y·2x<sup>3</sup>y<sup>2</sup>, hệ số dương, không phân số; khuôn của đề Hát Môn. **Mới D1-06**: gõ bậc của −5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup>, từ đề Thạch Thất TN2. D1-01 (hệ số âm, phân số) và D1-02 (chọn nhiều) xuống mức 2. |
+| **KC:D2** (mới) | D1-04 (1) · **D2-02** (1) · **D2-03** (2) | D1-04 (thu gọn T) chuyển sang KC:D2, `manh` D2, giữ id cũ. **Mới D2-02**: bậc của G = 7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> − 3x<sup>2</sup>z + 2y, từ Hát Môn TN13a. **Mới D2-03**: giá trị 3x<sup>2</sup>y − (1/4)xy<sup>2</sup> tại x = −2, y = 1/3, từ Phan Chu Trinh 24 I.1; đáp số 73/18, mỗi lỗi một đáp số riêng; mức 2 vì máy tính làm hộ. |
+| KC:D3 | D3-04 · D3-01 · … | D3-04 (cộng, không đổi dấu) đặt trước D3-01 (hiệu). |
+| KC:H1 | **H1-05** (1) · H1-01 (1) · H1-02 (1) · H1-03 (2) · H1-04 (2) | **Mới H1-05**: khai triển (x + 2)<sup>2</sup>, tách từ Thực Nghiệm 26 Bài I.1a. (2x + 3)<sup>2</sup> xuống thứ hai. |
+
+**Kiểm các mảnh còn lại:** câu mức 1 đầu tiên đều một thao tác, giữ nguyên. Cụ thể: D4-02 2y<sup>2</sup>(3x<sup>2</sup> − xy), D5-03 chia đơn thức, H1-2-01 điền đơn thức, H2-01 x<sup>2</sup> − 9, H3-05 (x + 3)<sup>3</sup>, H4-02 (x − 3)(x<sup>2</sup> + 3x + 9).
+
+**Kiểm tra:** `/tmp/t8-nt/chkall.mjs` chấm mọi ý `alg` của kc_dt bằng `gradeAlg` và mọi ý `ans` bằng bộ chấm ô số: 0 lỗi.

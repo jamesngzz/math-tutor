@@ -1,0 +1,1134 @@
+{
+ "nhom": "nen_dt",
+ "soan_ngay": "2026-12-16",
+ "pham_vi": "Tầng nền lớp 6–7 của nhánh đại số trong bài chẩn đoán Toán 8 dò gốc (do_thi.json `nen`): NEN:LT, NEN:SO, NEN:GOP, NEN:NGOAC, NEN:PP, NEN:BP. Chỉ hỏi khi em hổng một mảnh lớp 8 có trường `nen` trỏ tới.",
+ "nguon_da_doc": [
+  {
+   "ten": "toan8/research/de.json (đề lớp 8 Hà Nội, nguyên văn + bieu_diem_trinh_bay)",
+   "url": "toan8/research/de.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "17/18 câu tách đúng một thao tác lớp 6–7 từ câu đề lớp 8 thật (quan_he phat-trien): thao tác nền xuất hiện đúng ở chỗ em lớp 8 hay vấp."
+  },
+  {
+   "ten": "toan6/research/de.json (đề lớp 6 Hà Nội)",
+   "url": "toan6/research/de.json",
+   "do_tin_cay": "nguyen-van",
+   "ghi_chu": "NEN-SO-01 lấy từ đề HK1 Toán 6 xã Đông Anh 2025–2026."
+  },
+  {
+   "ten": "thcs.toanmath.com, đề Toán 7 Hà Nội (Trưng Vương GK1 25–26, Ngọc Lâm GK1 25–26, Nghĩa Tân HK2 25–26, Đống Đa HK2 23–24)",
+   "url": "https://thcs.toanmath.com/de-thi-hk2-toan-7",
+   "do_tin_cay": "mo-ta",
+   "ghi_chu": "Đã đọc 4 trang: trang chỉ hiện phần cuối đề (bài thực tế, hình), không có nguyên văn câu lũy thừa, đa thức một biến; PDF không đọc được từ đây. Chưa có câu gốc lớp 7 nguyên văn: vấn đề mở."
+  }
+ ],
+ "cau": [
+  {
+   "id": "NEN-LT-01",
+   "vi_tri": "NEN:LT",
+   "dang": "nen.luy-thua-nhan",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 3: Kết quả sau khi thu gọn của đơn thức: (−4x<sup>2</sup>y).(1/2)x<sup>3</sup>y<sup>2</sup> là\nA. 2x<sup>6</sup>y<sup>2</sup>.   B. 2x<sup>5</sup>y<sup>3</sup>.   C. −2x<sup>5</sup>y<sup>2</sup>.   D. −2x<sup>5</sup>y<sup>3</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[5] TN3 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách đúng một thao tác từ câu thu gọn đơn thức (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>: nhân hai lũy thừa cùng cơ số x<sup>2</sup>·x<sup>3</sup>.",
+   "ban_giay": "Bước nhỏ trong câu trắc nghiệm thu gọn đơn thức.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Viết x<sup>2</sup>·x<sup>3</sup> dưới dạng một lũy thừa của x.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_LT",
+     "dang": "nen.luy-thua-nhan",
+     "chap_nhan": [
+      "x^5"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "x^5",
+     "loi_giai": [
+      "Nhân hai lũy thừa cùng cơ số: giữ cơ số, cộng số mũ: x<sup>2</sup>·x<sup>3</sup> = x<sup>2</sup>⁺<sup>3</sup> = x<sup>5</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "x^6",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Nhân hai số mũ (2·3)."
+      },
+      {
+       "dap_an": "2x^5",
+       "ma": "CONG_HE_SO_AN",
+       "lo_hong": "Cộng hai hệ số 1 ẩn thành 2, như cộng hai đơn thức đồng dạng."
+      },
+      {
+       "dap_an": "x",
+       "ma": "TRU_SO_MU",
+       "lo_hong": "Trừ số mũ (3 − 2) như phép chia."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 1 cách gõ ok; 3 đáp án sai ra đúng mã (NHAN_SO_MU, CONG_HE_SO_AN, TRU_SO_MU); gõ lại đề \"x^2*x^3\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-LT-02",
+   "vi_tri": "NEN:LT",
+   "dang": "nen.luy-thua-chia",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 11",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 11: Kết quả của phép chia (x<sup>6</sup>y<sup>4</sup> : x<sup>3</sup>y) là\nA. x<sup>3</sup>y<sup>3</sup>   B. x<sup>4</sup>y<sup>2</sup>   C. x<sup>2</sup>y<sup>4</sup>   D. x<sup>3</sup>y<sup>4</sup>",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[5] TN11 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách một thao tác từ câu chia đơn thức x<sup>6</sup>y<sup>4</sup> : x<sup>3</sup>y: chia hai lũy thừa cùng cơ số x<sup>6</sup> : x<sup>3</sup>.",
+   "ban_giay": "Bước nhỏ trong câu trắc nghiệm chia đơn thức.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Viết x<sup>6</sup> : x<sup>3</sup> dưới dạng một lũy thừa của x.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_LT",
+     "dang": "nen.luy-thua-chia",
+     "chap_nhan": [
+      "x^3"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "x^3",
+     "loi_giai": [
+      "Chia hai lũy thừa cùng cơ số: giữ cơ số, trừ số mũ: x<sup>6</sup> : x<sup>3</sup> = x<sup>6</sup>⁻<sup>3</sup> = x<sup>3</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "x^2",
+       "ma": "CHIA_SO_MU",
+       "lo_hong": "Chia hai số mũ (6 : 3)."
+      },
+      {
+       "dap_an": "x^9",
+       "ma": "CONG_SO_MU",
+       "lo_hong": "Cộng số mũ như phép nhân."
+      },
+      {
+       "dap_an": "x^6 − x^3",
+       "ma": "TRU_THAY_CHIA",
+       "lo_hong": "Nhầm phép chia thành phép trừ hai lũy thừa."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ.",
+    "Chọn x<sup>6</sup> : x<sup>3</sup> (không phải x<sup>4</sup> : x<sup>2</sup>) để lỗi chia số mũ ra kết quả khác đáp án."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 1 cách gõ ok; 3 đáp án sai ra đúng mã (CHIA_SO_MU, CONG_SO_MU, TRU_THAY_CHIA); gõ lại đề \"x^6 : x^3\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-LT-03",
+   "vi_tri": "NEN:LT",
+   "dang": "nen.luy-thua-nhan",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 3: Kết quả sau khi thu gọn của đơn thức: (−4x<sup>2</sup>y).(1/2)x<sup>3</sup>y<sup>2</sup> là\nA. 2x<sup>6</sup>y<sup>2</sup>.   B. 2x<sup>5</sup>y<sup>3</sup>.   C. −2x<sup>5</sup>y<sup>2</sup>.   D. −2x<sup>5</sup>y<sup>3</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[5] TN3 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách một thao tác từ cùng câu (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>: y·y<sup>2</sup>, số mũ 1 ẩn (phương án nhiễu C của đề, −2x<sup>5</sup>y<sup>2</sup>, chính là lỗi này).",
+   "ban_giay": "Bước nhỏ trong câu trắc nghiệm thu gọn đơn thức.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Viết y·y<sup>2</sup> dưới dạng một lũy thừa của y.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_LT",
+     "dang": "nen.luy-thua-nhan",
+     "chap_nhan": [
+      "y^3"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "y^3",
+     "loi_giai": [
+      "y có số mũ 1: y·y<sup>2</sup> = y<sup>1</sup>⁺<sup>2</sup> = y<sup>3</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "y^2",
+       "ma": "QUEN_MU_1",
+       "lo_hong": "Bỏ qua số mũ 1 ẩn của y (phương án nhiễu −2x<sup>5</sup>y<sup>2</sup> của đề)."
+      },
+      {
+       "dap_an": "2y^3",
+       "ma": "CONG_HE_SO_AN",
+       "lo_hong": "Cộng hai hệ số 1 ẩn thành 2."
+      },
+      {
+       "dap_an": "y",
+       "ma": "TRU_SO_MU",
+       "lo_hong": "Trừ số mũ (2 − 1)."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 1 cách gõ ok; 3 đáp án sai ra đúng mã (QUEN_MU_1, CONG_HE_SO_AN, TRU_SO_MU); gõ lại đề \"y*y^2\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-SO-01",
+   "vi_tri": "NEN:SO",
+   "dang": "nen.nhan-so-am",
+   "nguon": {
+    "de": "Đề HK1 Toán 6, xã Đông Anh (Phòng Văn hóa - Xã hội)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 3a",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-6-nam-2025-2026-xa-dong-anh-ha-noi.html",
+    "nguyen_van": "Bài 3. (2,0 điểm) Thực hiện các phép tính sau (tính hợp lí nếu có thể):\na) 20 - (-6).(-5) -10",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan6/research/de.json de[1] TL3a (đề lớp 6; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách một thao tác từ biểu thức lớp 6 \"20 − (−6).(−5) − 10\": tích hai số âm.",
+   "ban_giay": "Một bước của bài tính lớp 6.",
+   "tren_may": "Gõ một số (nhận −, -, phân số a/b).",
+   "de_bai": "Tính (−6)·(−5).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_SO",
+     "dang": "nen.nhan-so-am",
+     "chap_nhan": [],
+     "hoi": "Gõ kết quả.",
+     "kieu": "ans",
+     "dap_an": "30",
+     "loi_giai": [
+      "Tích hai số nguyên âm là số dương: (−6)·(−5) = 30."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−30",
+       "ma": "SAI_DAU_TICH",
+       "lo_hong": "Tích hai số âm mà để dấu âm."
+      },
+      {
+       "dap_an": "−11",
+       "ma": "CONG_THAY_NHAN",
+       "lo_hong": "Cộng hai số thay vì nhân."
+      },
+      {
+       "dap_an": "−1",
+       "ma": "TRU_THAY_NHAN",
+       "lo_hong": "Trừ: (−6) − (−5)."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Máy tính cầm tay bấm ra ngay: câu này với em dùng máy chỉ đo \"ra đúng kết quả\" (ghi theo BRIEF). Giữ vì là thao tác nền, mỗi đáp án sai ra một số riêng."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng bộ chấm ô số (toan6/web/src/bank6.js toY6/gradeY6/wrongInputs): đáp án + 0 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_TICH, CONG_THAY_NHAN, TRU_THAY_NHAN)."
+  },
+  {
+   "id": "NEN-SO-02",
+   "vi_tri": "NEN:SO",
+   "dang": "nen.nhan-phan-so",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN Câu 3",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 3: Kết quả sau khi thu gọn của đơn thức: (−4x<sup>2</sup>y).(1/2)x<sup>3</sup>y<sup>2</sup> là\nA. 2x<sup>6</sup>y<sup>2</sup>.   B. 2x<sup>5</sup>y<sup>3</sup>.   C. −2x<sup>5</sup>y<sup>2</sup>.   D. −2x<sup>5</sup>y<sup>3</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[5] TN3 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách phần hệ số của câu thu gọn đơn thức (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>: (−4)·(1/2). Phương án nhiễu 2x<sup>6</sup>y<sup>2</sup>, 2x<sup>5</sup>y<sup>3</sup> của đề là lỗi dấu này.",
+   "ban_giay": "Bước nhân hệ số trong câu trắc nghiệm thu gọn đơn thức.",
+   "tren_may": "Gõ một số (nhận −, -, phân số a/b).",
+   "de_bai": "Tính (−4)·(1/2).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_SO",
+     "dang": "nen.nhan-phan-so",
+     "chap_nhan": [
+      "-2",
+      "−4/2"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "ans",
+     "dap_an": "−2",
+     "loi_giai": [
+      "(−4)·(1/2) = −4/2 = −2."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "SAI_DAU_TICH",
+       "lo_hong": "Nhân số âm với số dương ra số dương (phương án nhiễu 2x<sup>5</sup>y<sup>3</sup> của đề)."
+      },
+      {
+       "dap_an": "−8",
+       "ma": "NHAN_VOI_MAU",
+       "lo_hong": "Nhân với mẫu 2 thay vì chia."
+      },
+      {
+       "dap_an": "−7/2",
+       "ma": "CONG_THAY_NHAN",
+       "lo_hong": "Cộng (−4) + 1/2 thay vì nhân."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Máy tính cầm tay bấm ra ngay: câu này với em dùng máy chỉ đo \"ra đúng kết quả\" (ghi theo BRIEF). Giữ vì là thao tác nền, mỗi đáp án sai ra một số riêng."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng bộ chấm ô số (toan6/web/src/bank6.js toY6/gradeY6/wrongInputs): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_TICH, NHAN_VOI_MAU, CONG_THAY_NHAN)."
+  },
+  {
+   "id": "NEN-SO-03",
+   "vi_tri": "NEN:SO",
+   "dang": "nen.chia-so-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN Câu 2",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Câu 2. Thương của phép chia (−12x<sup>4</sup>y + 4x<sup>3</sup> − 8x<sup>2</sup>y<sup>2</sup>) : (−4x<sup>2</sup>) có kết quả là:\nA. −3x<sup>2</sup>y + x − 2y<sup>2</sup>;   B. 3x<sup>4</sup>y + x<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup>;   C. −12x<sup>2</sup>y + 4x − 2y<sup>2</sup>;   D. 3x<sup>2</sup>y − x + 2y<sup>2</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[21] TN2 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách phần hệ số đầu tiên của phép chia (−12x<sup>4</sup>y + …) : (−4x<sup>2</sup>): (−12) : (−4). Phương án nhiễu C (−12x<sup>2</sup>y…) của đề là quên chia hệ số.",
+   "ban_giay": "Bước chia hệ số trong câu trắc nghiệm chia đa thức cho đơn thức.",
+   "tren_may": "Gõ một số (nhận −, -, phân số a/b).",
+   "de_bai": "Tính (−12) : (−4).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_SO",
+     "dang": "nen.chia-so-am",
+     "chap_nhan": [],
+     "hoi": "Gõ kết quả.",
+     "kieu": "ans",
+     "dap_an": "3",
+     "loi_giai": [
+      "Thương hai số âm là số dương: (−12) : (−4) = 3."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−3",
+       "ma": "SAI_DAU_THUONG",
+       "lo_hong": "Thương hai số âm mà để dấu âm."
+      },
+      {
+       "dap_an": "48",
+       "ma": "NHAN_THAY_CHIA",
+       "lo_hong": "Nhân thay vì chia."
+      },
+      {
+       "dap_an": "1/3",
+       "ma": "CHIA_NGUOC",
+       "lo_hong": "Lấy số chia chia cho số bị chia: (−4) : (−12)."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Máy tính cầm tay bấm ra ngay: câu này với em dùng máy chỉ đo \"ra đúng kết quả\" (ghi theo BRIEF). Giữ vì là thao tác nền, mỗi đáp án sai ra một số riêng."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng bộ chấm ô số (toan6/web/src/bank6.js toY6/gradeY6/wrongInputs): đáp án + 0 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_THUONG, NHAN_THAY_CHIA, CHIA_NGUOC)."
+  },
+  {
+   "id": "NEN-GOP-01",
+   "vi_tri": "NEN:GOP",
+   "dang": "nen.gop-dong-dang",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 2a",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html",
+    "nguyen_van": "Bài 2 (1,5 điểm). Tìm tất cả các giá trị x thỏa mãn: a) x(x + 2) + (x + 4)<sup>2</sup> = 2x<sup>2</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[2] TL2a (đề lớp 8; độ tin cậy đề: cao). Bước \"x<sup>2</sup> + 2x + x<sup>2</sup> + 8x + 16\" lấy từ hướng dẫn chấm của đề (bieu_diem_trinh_bay)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước thu gọn vế trái của bài tìm x \"x(x + 2) + (x + 4)<sup>2</sup> = 2x<sup>2</sup>\" sau khi đã khai triển (đúng dòng hướng dẫn chấm của đề): chỉ gộp hạng tử đồng dạng một biến.",
+   "ban_giay": "Một dòng 0,25 điểm trong lời giải tìm x.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Thu gọn đa thức x<sup>2</sup> + 2x + x<sup>2</sup> + 8x + 16.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_GOP",
+     "dang": "nen.gop-dong-dang",
+     "chap_nhan": [
+      "2x^2+10x+16",
+      "16+10x+2x^2"
+     ],
+     "hoi": "Gõ đa thức đã thu gọn.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "2x^2 + 10x + 16",
+     "loi_giai": [
+      "x<sup>2</sup> + x<sup>2</sup> = 2x<sup>2</sup>; 2x + 8x = 10x.",
+      "Kết quả: 2x<sup>2</sup> + 10x + 16."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2x^4 + 10x^2 + 16",
+       "ma": "CONG_SO_MU",
+       "lo_hong": "Cộng cả số mũ khi gộp hạng tử đồng dạng."
+      },
+      {
+       "dap_an": "x^2 + 10x + 16",
+       "ma": "QUEN_HE_SO_1",
+       "lo_hong": "Gộp x<sup>2</sup> + x<sup>2</sup> = x<sup>2</sup> (quên hệ số 1 ẩn)."
+      },
+      {
+       "dap_an": "12x^2 + 16",
+       "ma": "GOP_KHAC_LOAI",
+       "lo_hong": "Gộp cả hạng tử không đồng dạng (x<sup>2</sup> với x)."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CONG_SO_MU, QUEN_HE_SO_1, GOP_KHAC_LOAI); gõ lại đề \"x^2 + 2x + x^2 + 8x + 16\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-GOP-02",
+   "vi_tri": "NEN:GOP",
+   "dang": "nen.gop-dong-dang",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài I.1",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Bài I (1,5 điểm). Cho biểu thức A = (1 − 4x)(1 + 4x) + 7(x<sup>2</sup> + 1)\n1) Rút gọn biểu thức A;",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[12] TL1.1 (đề lớp 8; độ tin cậy đề: cao). Bước \"1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7\" lấy từ hướng dẫn chấm của đề (bieu_diem_trinh_bay)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước thu gọn sau khai triển trong bài rút gọn A = (1 − 4x)(1 + 4x) + 7(x<sup>2</sup> + 1) (đúng dòng hướng dẫn chấm \"= 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7 = −9x<sup>2</sup> + 8\"): gộp hạng tử có hệ số âm.",
+   "ban_giay": "Một dòng trong lời giải rút gọn (0,25 điểm).",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Thu gọn đa thức 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_GOP",
+     "dang": "nen.gop-dong-dang",
+     "chap_nhan": [
+      "-9x^2+8",
+      "8-9x^2"
+     ],
+     "hoi": "Gõ đa thức đã thu gọn.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "−9x^2 + 8",
+     "loi_giai": [
+      "−16x<sup>2</sup> + 7x<sup>2</sup> = −9x<sup>2</sup>; 1 + 7 = 8.",
+      "Kết quả: −9x<sup>2</sup> + 8."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−23x^2 + 8",
+       "ma": "SAI_DAU_GOP",
+       "lo_hong": "Tính −16 + 7 thành −23."
+      },
+      {
+       "dap_an": "9x^2 + 8",
+       "ma": "TRU_NGUOC",
+       "lo_hong": "Lấy 16 − 7 = 9, mất dấu âm."
+      },
+      {
+       "dap_an": "−9x^4 + 8",
+       "ma": "CONG_SO_MU",
+       "lo_hong": "Cộng cả số mũ khi gộp."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_GOP, TRU_NGUOC, CONG_SO_MU); gõ lại đề \"1 − 16x^2 + 7x^2 + 7\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-GOP-03",
+   "vi_tri": "NEN:GOP",
+   "dang": "nen.gop-dong-dang",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Thăng Long (phường Giảng Võ)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1a",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-thang-long-ha-noi.html",
+    "nguyen_van": "Bài 1 (1 điểm): a) Rút gọn biểu thức: A = (x − 3)(x + 3) + (x<sup>3</sup> − 6x) : x",
+    "do_tin_cay": "dung-lai",
+    "ghi_chu_nguon": "toan8/research/de.json de[14] TL1a (đề lớp 8; độ tin cậy đề: trung bình)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước cuối của bài rút gọn A = (x − 3)(x + 3) + (x<sup>3</sup> − 6x) : x (sau khi đã ra x<sup>2</sup> − 9 + x<sup>2</sup> − 6): gộp hạng tử đồng dạng và hai hằng số âm.",
+   "ban_giay": "Bước cuối của bài rút gọn 1 điểm.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Thu gọn đa thức x<sup>2</sup> − 9 + x<sup>2</sup> − 6.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_GOP",
+     "dang": "nen.gop-dong-dang",
+     "chap_nhan": [
+      "2x^2-15",
+      "-15+2x^2"
+     ],
+     "hoi": "Gõ đa thức đã thu gọn.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "2x^2 − 15",
+     "loi_giai": [
+      "x<sup>2</sup> + x<sup>2</sup> = 2x<sup>2</sup>; −9 − 6 = −15.",
+      "Kết quả: 2x<sup>2</sup> − 15."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2x^2 − 3",
+       "ma": "SAI_DAU_GOP",
+       "lo_hong": "Tính −9 − 6 thành −3."
+      },
+      {
+       "dap_an": "x^2 − 15",
+       "ma": "QUEN_HE_SO_1",
+       "lo_hong": "Gộp x<sup>2</sup> + x<sup>2</sup> = x<sup>2</sup>."
+      },
+      {
+       "dap_an": "2x^4 − 15",
+       "ma": "CONG_SO_MU",
+       "lo_hong": "Cộng cả số mũ khi gộp."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ.",
+    "Đề gốc trung bình tin cậy (ảnh, không HDC)."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_GOP, QUEN_HE_SO_1, CONG_SO_MU); gõ lại đề \"x^2 − 9 + x^2 − 6\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-NGOAC-01",
+   "vi_tri": "NEN:NGOAC",
+   "dang": "nen.bo-ngoac-tru",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN Câu 2",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "2. Hiệu của 2 đa thức xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup> − 2 và xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1 là:\nA. −x<sup>2</sup>y<sup>2</sup> − 3   B. 2xy<sup>3</sup> − 3x<sup>2</sup>y<sup>2</sup> − 3   C. −3x<sup>2</sup>y<sup>2</sup> − 1   D. −3x<sup>2</sup>y<sup>2</sup> − 3",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[24] TN2 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước bỏ ngoặc của phép trừ hai đa thức (xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup>−2) − (xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1): chỉ bỏ ngoặc −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1). Kết quả sau khi bỏ ngoặc đã thu gọn, nên đúng một thao tác.",
+   "ban_giay": "Bước bỏ ngoặc trong câu trắc nghiệm trừ hai đa thức.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Bỏ dấu ngoặc: −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_NGOAC",
+     "dang": "nen.bo-ngoac-tru",
+     "chap_nhan": [
+      "-xy^3-x^2y^2-1",
+      "-x^2y^2-xy^3-1"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "−xy^3 − x^2y^2 − 1",
+     "loi_giai": [
+      "Dấu trừ trước ngoặc: đổi dấu mọi hạng tử trong ngoặc.",
+      "−xy<sup>3</sup> − x<sup>2</sup>y<sup>2</sup> − 1."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−xy^3 + x^2y^2 + 1",
+       "ma": "CHI_DOI_DAU_DAU",
+       "lo_hong": "Chỉ đổi dấu hạng tử đầu tiên trong ngoặc."
+      },
+      {
+       "dap_an": "xy^3 + x^2y^2 + 1",
+       "ma": "BO_NGOAC_GIU_DAU",
+       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu các hạng tử."
+      },
+      {
+       "dap_an": "−xy^3 − x^2y^2 + 1",
+       "ma": "QUEN_DOI_DAU_CUOI",
+       "lo_hong": "Quên đổi dấu hạng tử cuối (hằng số)."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_DOI_DAU_DAU, BO_NGOAC_GIU_DAU, QUEN_DOI_DAU_CUOI); gõ lại đề \"−(xy^3 + x^2y^2 + 1)\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-NGOAC-02",
+   "vi_tri": "NEN:NGOAC",
+   "dang": "nen.bo-ngoac-tru",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu I.2",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "2) Rút gọn biểu thức sau: (x + y)<sup>2</sup> − (x − y)(x + y) + (5x<sup>3</sup>y<sup>2</sup> − 10x<sup>3</sup>y<sup>3</sup>) : (5x<sup>2</sup>y<sup>2</sup>).",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[24] TL1.2 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước bỏ ngoặc trong bài rút gọn (x + y)<sup>2</sup> − (x − y)(x + y) + …: sau khi viết (x − y)(x + y) = x<sup>2</sup> − y<sup>2</sup>, bỏ ngoặc −(x<sup>2</sup> − y<sup>2</sup>).",
+   "ban_giay": "Bước bỏ ngoặc trong bài rút gọn (Phan Chu Trinh: \"Khai triển cho 0,5, rút gọn cho 0,25\").",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Bỏ dấu ngoặc: −(x<sup>2</sup> − y<sup>2</sup>).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_NGOAC",
+     "dang": "nen.bo-ngoac-tru",
+     "chap_nhan": [
+      "-x^2+y^2",
+      "y^2-x^2"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "−x^2 + y^2",
+     "loi_giai": [
+      "Đổi dấu mọi hạng tử trong ngoặc: −x<sup>2</sup> + y<sup>2</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−x^2 − y^2",
+       "ma": "CHI_DOI_DAU_DAU",
+       "lo_hong": "Chỉ đổi dấu hạng tử đầu."
+      },
+      {
+       "dap_an": "x^2 − y^2",
+       "ma": "BO_NGOAC_GIU_DAU",
+       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu."
+      },
+      {
+       "dap_an": "x^2 + y^2",
+       "ma": "CHI_DOI_DAU_SAU",
+       "lo_hong": "Chỉ đổi dấu hạng tử sau."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_DOI_DAU_DAU, BO_NGOAC_GIU_DAU, CHI_DOI_DAU_SAU); gõ lại đề \"−(x^2 − y^2)\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-NGOAC-03",
+   "vi_tri": "NEN:NGOAC",
+   "dang": "nen.bo-ngoac-tru",
+   "nguon": {
+    "de": "Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)",
+    "nam_hoc": "2026–2027",
+    "cau": "Bài I.1b",
+    "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
+    "nguyen_van": "b) x<sup>3</sup> − (x + 1)(x<sup>2</sup> − x + 1) + (x + 2)(x − 2)",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[0] TL1.1b (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước bỏ ngoặc trong bài rút gọn x<sup>3</sup> − (x + 1)(x<sup>2</sup> − x + 1) + …: sau khi viết (x + 1)(x<sup>2</sup> − x + 1) = x<sup>3</sup> + 1, bỏ ngoặc −(x<sup>3</sup> + 1).",
+   "ban_giay": "Bước bỏ ngoặc trong bài rút gọn (đề HK1 2026–2027).",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Bỏ dấu ngoặc: −(x<sup>3</sup> + 1).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_NGOAC",
+     "dang": "nen.bo-ngoac-tru",
+     "chap_nhan": [
+      "-x^3-1",
+      "-1-x^3"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "−x^3 − 1",
+     "loi_giai": [
+      "Đổi dấu mọi hạng tử trong ngoặc: −x<sup>3</sup> − 1."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−x^3 + 1",
+       "ma": "CHI_DOI_DAU_DAU",
+       "lo_hong": "Chỉ đổi dấu hạng tử đầu."
+      },
+      {
+       "dap_an": "x^3 + 1",
+       "ma": "BO_NGOAC_GIU_DAU",
+       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu."
+      },
+      {
+       "dap_an": "x^3 − 1",
+       "ma": "CHI_DOI_DAU_SAU",
+       "lo_hong": "Chỉ đổi dấu hạng tử sau."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_DOI_DAU_DAU, BO_NGOAC_GIU_DAU, CHI_DOI_DAU_SAU); gõ lại đề \"−(x^3 + 1)\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-PP-01",
+   "vi_tri": "NEN:PP",
+   "dang": "nen.nhan-so-voi-tong",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 2c",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "c) Tìm x, biết: 2(x + 3) − x<sup>2</sup> − 3x = 0",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[5] TL2c (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước bỏ ngoặc 2(x + 3) của bài tìm x 2(x + 3) − x<sup>2</sup> − 3x = 0.",
+   "ban_giay": "Một bước trong bài tìm x.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Thực hiện phép nhân 2(x + 3).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_PP",
+     "dang": "nen.nhan-so-voi-tong",
+     "chap_nhan": [
+      "2x+6",
+      "6+2x"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "2x + 6",
+     "loi_giai": [
+      "Nhân 2 với từng hạng tử trong ngoặc: 2·x + 2·3 = 2x + 6."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "2x + 3",
+       "ma": "CHI_NHAN_HANG_DAU",
+       "lo_hong": "Chỉ nhân với hạng tử đầu."
+      },
+      {
+       "dap_an": "x + 6",
+       "ma": "CHI_NHAN_HANG_SAU",
+       "lo_hong": "Chỉ nhân với hạng tử sau."
+      },
+      {
+       "dap_an": "2x + 5",
+       "ma": "CONG_THAY_NHAN",
+       "lo_hong": "Cộng 2 vào số hạng 3 thay vì nhân."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_NHAN_HANG_DAU, CHI_NHAN_HANG_SAU, CONG_THAY_NHAN); gõ lại đề \"2(x + 3)\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-PP-02",
+   "vi_tri": "NEN:PP",
+   "dang": "nen.nhan-so-voi-tong",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 2b",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.html",
+    "nguyen_van": "b) 6(x − 5) + x<sup>2</sup> − 25 = 0",
+    "do_tin_cay": "dung-lai",
+    "ghi_chu_nguon": "toan8/research/de.json de[8] TL2b (đề lớp 8; độ tin cậy đề: trung bình)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước khai triển 6(x − 5) của bài tìm x 6(x − 5) + x<sup>2</sup> − 25 = 0 (có hạng tử âm trong ngoặc).",
+   "ban_giay": "Một bước trong bài tìm x.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Thực hiện phép nhân 6(x − 5).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_PP",
+     "dang": "nen.nhan-so-voi-tong",
+     "chap_nhan": [
+      "6x-30",
+      "-30+6x"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "6x − 30",
+     "loi_giai": [
+      "6·x + 6·(−5) = 6x − 30."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "6x − 5",
+       "ma": "CHI_NHAN_HANG_DAU",
+       "lo_hong": "Chỉ nhân với hạng tử đầu."
+      },
+      {
+       "dap_an": "6x + 30",
+       "ma": "SAI_DAU",
+       "lo_hong": "Nhân 6 với −5 ra +30."
+      },
+      {
+       "dap_an": "x − 30",
+       "ma": "CHI_NHAN_HANG_SAU",
+       "lo_hong": "Chỉ nhân với hạng tử sau."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ.",
+    "Đề gốc trung bình tin cậy (ảnh, không HDC)."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_NHAN_HANG_DAU, SAI_DAU, CHI_NHAN_HANG_SAU); gõ lại đề \"6(x − 5)\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-PP-03",
+   "vi_tri": "NEN:PP",
+   "dang": "nen.nhan-don-thuc-voi-tong",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Việt Hưng (phường Việt Hưng) – Đề 01",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài 1c",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-8-nam-2025-2026-truong-thcs-viet-hung-ha-noi.html",
+    "nguyen_van": "c) x<sup>2</sup> − 4 = 3x(x − 2)",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[16] TL1c (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước khai triển vế phải 3x(x − 2) của bài tìm x x<sup>2</sup> − 4 = 3x(x − 2): nhân đơn thức một biến với một tổng.",
+   "ban_giay": "Một bước trong bài tìm x.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Thực hiện phép nhân 3x(x − 2).",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_PP",
+     "dang": "nen.nhan-don-thuc-voi-tong",
+     "chap_nhan": [
+      "3x^2-6x",
+      "-6x+3x^2"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "3x^2 − 6x",
+     "loi_giai": [
+      "3x·x − 3x·2 = 3x<sup>2</sup> − 6x."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3x^2 − 2",
+       "ma": "CHI_NHAN_HANG_DAU",
+       "lo_hong": "Chỉ nhân với hạng tử đầu."
+      },
+      {
+       "dap_an": "3x^2 − 6",
+       "ma": "QUEN_NHAN_BIEN",
+       "lo_hong": "Nhân 3x·2 = 6, mất biến x."
+      },
+      {
+       "dap_an": "3x^2 + 6x",
+       "ma": "SAI_DAU",
+       "lo_hong": "Nhân với −2 ra +6x."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ.",
+    "Đề gốc kiểu B (Việt Hưng) nhưng thao tác chung mọi bộ sách."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_NHAN_HANG_DAU, QUEN_NHAN_BIEN, SAI_DAU); gõ lại đề \"3x(x − 2)\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-BP-01",
+   "vi_tri": "NEN:BP",
+   "dang": "nen.binh-phuong-don-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu III.1",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Câu III (1 điểm) Phân tích đa thức sau thành nhân tử 1) x<sup>2</sup>y<sup>2</sup> − 6xy<sup>2</sup> + 9y<sup>2</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[24] TL3.1 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách một thao tác từ đa thức x<sup>2</sup>y<sup>2</sup> − 6xy<sup>2</sup> + 9y<sup>2</sup>: nhận x<sup>2</sup>y<sup>2</sup> = (xy)<sup>2</sup>; ở đây hỏi chiều thuận (xy)<sup>2</sup>.",
+   "ban_giay": "Bước nhận bình phương trong bài phân tích nhân tử.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Tính (xy)<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_BP",
+     "dang": "nen.binh-phuong-don-thuc",
+     "chap_nhan": [
+      "x^2y^2",
+      "y^2x^2"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "x^2y^2",
+     "loi_giai": [
+      "Bình phương một tích: bình phương từng thừa số: (xy)<sup>2</sup> = x<sup>2</sup>y<sup>2</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "xy^2",
+       "ma": "CHI_BP_BIEN_SAU",
+       "lo_hong": "Chỉ bình phương biến sau."
+      },
+      {
+       "dap_an": "x^2y",
+       "ma": "CHI_BP_BIEN_DAU",
+       "lo_hong": "Chỉ bình phương biến đầu."
+      },
+      {
+       "dap_an": "2xy",
+       "ma": "NHAN_2_THAY_BP",
+       "lo_hong": "Nhân 2 thay vì bình phương."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_BP_BIEN_SAU, CHI_BP_BIEN_DAU, NHAN_2_THAY_BP); gõ lại đề \"(xy)^2\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-BP-02",
+   "vi_tri": "NEN:BP",
+   "dang": "nen.binh-phuong-don-thuc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu III.1",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "Câu III (1 điểm) Phân tích đa thức sau thành nhân tử 1) x<sup>2</sup>y<sup>2</sup> − 6xy<sup>2</sup> + 9y<sup>2</sup>.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[24] TL3.1 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Cùng đa thức x<sup>2</sup>y<sup>2</sup> − 6xy<sup>2</sup> + 9y<sup>2</sup>: hạng tử 9y<sup>2</sup> = (3y)<sup>2</sup>. Hỏi chiều thuận (3y)<sup>2</sup>: bình phương cả hệ số.",
+   "ban_giay": "Bước nhận bình phương trong bài phân tích nhân tử.",
+   "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
+   "de_bai": "Tính (3y)<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_BP",
+     "dang": "nen.binh-phuong-don-thuc",
+     "chap_nhan": [
+      "9y^2"
+     ],
+     "hoi": "Gõ kết quả.",
+     "kieu": "alg",
+     "cham": "thu-gon",
+     "dap_an": "9y^2",
+     "loi_giai": [
+      "(3y)<sup>2</sup> = 3<sup>2</sup>·y<sup>2</sup> = 9y<sup>2</sup>."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "3y^2",
+       "ma": "KHONG_BP_HE_SO",
+       "lo_hong": "Chỉ bình phương biến, quên bình phương hệ số 3."
+      },
+      {
+       "dap_an": "6y",
+       "ma": "NHAN_2_THAY_BP",
+       "lo_hong": "Nhân 2 thay vì bình phương."
+      },
+      {
+       "dap_an": "9y",
+       "ma": "QUEN_BP_BIEN",
+       "lo_hong": "Bình phương hệ số nhưng quên bình phương biến."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án là biểu thức chữ, máy tính cầm tay không làm hộ."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 1 cách gõ ok; 3 đáp án sai ra đúng mã (KHONG_BP_HE_SO, NHAN_2_THAY_BP, QUEN_BP_BIEN); gõ lại đề \"(3y)^2\" → CHUA_THU_GON."
+  },
+  {
+   "id": "NEN-BP-03",
+   "vi_tri": "NEN:BP",
+   "dang": "nen.binh-phuong-so-am",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình)",
+    "nam_hoc": "2024–2025",
+    "cau": "Câu I.1",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-8-nam-2024-2025-truong-thcs-phan-chu-trinh-ha-noi.html",
+    "nguyen_van": "PHẦN II: TỰ LUẬN Câu I (1,5 điểm) 1) Tính giá trị của biểu thức sau 3x<sup>2</sup>y − (1/4)xy<sup>2</sup> khi x = −2, y = 1/3.",
+    "do_tin_cay": "nguyen-van",
+    "ghi_chu_nguon": "toan8/research/de.json de[24] TL1.1 (đề lớp 8; độ tin cậy đề: cao)."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Tách bước thay x = −2 vào x<sup>2</sup> của bài tính giá trị 3x<sup>2</sup>y − (1/4)xy<sup>2</sup>: tính (−2)<sup>2</sup>.",
+   "ban_giay": "Bước thay số trong bài tính giá trị (Phan Chu Trinh: \"Thay x = −2, y = 1/3 vào …\").",
+   "tren_may": "Gõ một số (nhận −, -, phân số a/b).",
+   "de_bai": "Tính (−2)<sup>2</sup>.",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "manh": "N_BP",
+     "dang": "nen.binh-phuong-so-am",
+     "chap_nhan": [],
+     "hoi": "Gõ kết quả.",
+     "kieu": "ans",
+     "dap_an": "4",
+     "loi_giai": [
+      "Bình phương một số âm là số dương: (−2)<sup>2</sup> = (−2)·(−2) = 4."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "−4",
+       "ma": "BP_SO_AM_RA_AM",
+       "lo_hong": "Bình phương số âm mà giữ dấu âm (hiểu như −2<sup>2</sup>)."
+      },
+      {
+       "dap_an": "−2",
+       "ma": "BO_MU",
+       "lo_hong": "Bỏ qua số mũ."
+      },
+      {
+       "dap_an": "−1",
+       "ma": "CHIA_THAY_BP",
+       "lo_hong": "Lấy (−2) : 2."
+      }
+     ]
+    }
+   ],
+   "kieu_hong": [
+    "Máy tính cầm tay bấm ra ngay: câu này với em dùng máy chỉ đo \"ra đúng kết quả\" (ghi theo BRIEF). Giữ vì là thao tác nền, mỗi đáp án sai ra một số riêng."
+   ],
+   "phut": 0.5,
+   "muc": 1,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng bộ chấm ô số (toan6/web/src/bank6.js toY6/gradeY6/wrongInputs): đáp án + 0 cách gõ ok; 3 đáp án sai ra đúng mã (BP_SO_AM_RA_AM, BO_MU, CHIA_THAY_BP)."
+  }
+ ]
+}

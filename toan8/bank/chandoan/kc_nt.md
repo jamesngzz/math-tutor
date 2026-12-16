@@ -142,3 +142,17 @@ Theo `toan8/review/QUYET-DINH.md` (mục cuối) và `do_thi.json`: mỗi mảnh
 - `gradeAlg`: 27 câu, 0 lỗi.
 - Đoán theo hình thức: không trúng ở mọi câu mức 1.
 - `node --test toan8/web/test-adapt.mjs`: 6/6 qua.
+
+## 8. Vòng 4 (16/12, nền lớp 7)
+
+Mỗi câu đổi có `sua_vong` bắt đầu bằng "4 (16/12 nền lớp 7): …".
+
+- **KC:P3-2: cả 5 câu là mức 2.** P32-05 và P32-01 xuống mức 2, vì phải nhóm rồi dùng hai hằng đẳng thức. Mức 1 của mảnh P3 chỉ còn P3-05 và P3-06 (nhóm đơn giản, có nhân tử chung ngay).
+- **KC:P4, thứ tự hỏi:**
+  1. **P4-08 (mới, mức 1)**: tìm x biết 6x(3x − 1) = 0. Em gõ mọi giá trị trong một ô, như TL2 ý b2. Câu tách từ đề Đông Mỹ 18x<sup>2</sup> − 6x = 0. Đáp án sai: 1/3 (thiếu nghiệm 0), 0; 3 (chia ngược), 0; −1/3 (sai dấu), −6; 1/3 (chuyển hệ số).
+  2. **P4-05 (mức 1)**: câu trắc nghiệm, đặt sau câu gõ.
+  3. P4-07 xuống mức 2. Sau đó là P4-06, P4-01…04, đều mức 2.
+- **Kiểm tra:**
+  - `gradeAlg` 28 câu: 0 lỗi.
+  - Ý `ans` của P4-08 chấm bằng bộ chấm ô số: nhận mọi thứ tự, có hoặc không { }, có "x = …".
+  - `test-adapt`: 7/8. Test hỏng là test nền D1 (xem `nen_dt.md`).

@@ -25,39 +25,57 @@ export function layers(G) {
   return { L, B };
 }
 
+// 16/12 22h (founder): mảnh lớp 8 HỔNG có trường `nen` → hỏi ngay các mảnh nền lớp 7 của nó (mảng G.nen, cùng quy
+// tắc hai câu; mỗi nền hỏi một lần). Câu mức 1 dạng chọn một phương án: đúng câu đầu vẫn phải đúng câu thứ hai mới
+// 'qua' (đoán trúng 25% không tính là biết). Bài có `bo_khi_qua_ngay` bỏ khi mọi mảnh cấu thành 'qua'.
+
 /**
- * Câu hỏi cho từng mảnh: các câu của các vị trí của mảnh, câu mức 1 trước (trường `muc`, thiếu thì coi là 1),
- * xen kẽ giữa các vị trí (H1 lấy một câu ở KC:H1, một câu ở KC:H1-2).
+ * Câu hỏi cho từng mảnh: mọi câu mức 1 trước (trường `muc`, thiếu thì coi là 1), rồi mức 2; trong cùng mức,
+ * xen kẽ giữa các vị trí của mảnh (H1 lấy một câu ở KC:H1, một câu ở KC:H1-2).
  */
 export function itemsFor(m, BANK) {
-  const lists = m.vi_tri.map((v) =>
-    BANK.filter((c) => c.vi_tri === v).sort((a, b) => (a.muc || 1) - (b.muc || 1)),
-  );
   const out = [];
-  for (let i = 0; out.length < 8 && lists.some((l) => l[i]); i++)
-    lists.forEach((l) => l[i] && out.push(l[i]));
-  return out;
+  for (const lv of [1, 2]) {
+    const lists = m.vi_tri.map((v) => BANK.filter((c) => c.vi_tri === v && (c.muc || 1) === lv));
+    for (let i = 0; lists.some((l) => l[i]); i++) lists.forEach((l) => l[i] && out.push(l[i]));
+  }
+  return out.slice(0, 8);
 }
+const isChoice = (it) => !!it.y && it.y.length > 0 && it.y.every((y) => y.kieu === 'choice');
+const allNodes = (G) => [...G.manh, ...(G.nen || [])];
 
 export function newState() {
-  return { node: {}, bai: {}, tb: [], log: [], t: 0 };
+  return { node: {}, bai: {}, tb: [], log: [], t: 0, nenQ: [], loi: {} };
 }
 
 /**
- * Câu tiếp theo. Trả { kind: 'manh'|'bai'|'tb', key, item } hoặc null (hết bài).
+ * Câu tiếp theo. Trả { kind: 'manh'|'nen'|'bai'|'tb', key, item } hoặc null (hết bài).
  * BANK: mọi câu (có vi_tri, phut). Thời gian: S.t (phút đã làm, cộng dồn theo `phut` của câu khi ghi kết quả).
  */
 export function next(G, BANK, S) {
   const MAX = G.thoi_gian_toi_da_phut,
     RES = G.du_tru_cuoi_phut || 0;
   const { L, B } = layers(G);
-  // đang xác nhận một mảnh (sai câu đầu): hỏi câu thứ hai ngay
-  for (const m of G.manh) {
+  S.nenQ = S.nenQ || [];
+  // đang xác nhận một mảnh (sai câu đầu, hoặc đúng câu trắc nghiệm đầu): hỏi câu thứ hai ngay
+  for (const m of allNodes(G)) {
     const n = S.node[m.ma];
-    if (n && n.st === 'xac-nhan') {
+    if (n && (n.st === 'xac-nhan' || n.st === 'xac-nhan-tn')) {
       const it = itemsFor(m, BANK)[1];
-      if (it) return { kind: 'manh', key: m.ma, item: it };
+      if (it) return { kind: G.manh.includes(m) ? 'manh' : 'nen', key: m.ma, item: it };
+      S.node[m.ma] = { st: n.st === 'xac-nhan' ? ST.HONG : ST.QUA };
     }
+  }
+  // dò xuống nền lớp 7 của mảnh vừa hổng
+  while (S.nenQ.length && S.t < MAX) {
+    const k = S.nenQ[0];
+    const m = (G.nen || []).find((z) => z.ma === k);
+    const it = m && !S.node[k] && itemsFor(m, BANK)[0];
+    if (!it) {
+      S.nenQ.shift();
+      continue;
+    }
+    return { kind: 'nen', key: k, item: it };
   }
   // chặn: mảnh có mảnh cần đã hổng/chặn
   let changed = true;
@@ -67,10 +85,13 @@ export function next(G, BANK, S) {
       if (S.node[m.ma]) continue;
       if (m.can.some((c) => S.node[c] && (S.node[c].st === ST.HONG || S.node[c].st === ST.CHAN))) {
         S.node[m.ma] = { st: ST.CHAN, vi: m.can.filter((c) => S.node[c] && !OK.has(S.node[c].st)) };
+        // mảnh bị chặn vẫn dò nền lớp 7 của nó: em mất gốc cần biết còn nền nào để học lại từ đó
+        S.nenQ.push(...(m.nen || []).filter((k) => !S.node[k]));
         changed = true;
       }
     }
   }
+  if (S.nenQ.some((k) => !S.node[k]) && S.t < MAX) return next(G, BANK, S);
   const ready = G.manh.filter((m) => !S.node[m.ma] && m.can.every((c) => S.node[c] && OK.has(S.node[c].st)));
   if (ready.length) {
     if (S.t >= MAX) return null;
@@ -91,6 +112,10 @@ export function next(G, BANK, S) {
     if (S.bai[b.vi_tri]) continue;
     if (!b.can.every((c) => S.node[c] && OK.has(S.node[c].st))) {
       S.bai[b.vi_tri] = { st: ST.CHAN };
+      continue;
+    }
+    if (b.bo_khi_qua_ngay && b.can.every((c) => S.node[c].st === ST.QUA)) {
+      S.bai[b.vi_tri] = { st: 'bo-qua' };
       continue;
     }
     const it = BANK.find((c) => c.vi_tri === b.vi_tri);
@@ -114,28 +139,48 @@ export function next(G, BANK, S) {
   return null;
 }
 
-/** Ghi kết quả câu vừa làm. ok = đúng ngay (lần đầu). skip = "chưa làm được" (tính như sai). */
-export function record(G, S, q, { ok, ms }) {
+/**
+ * Ghi kết quả câu vừa làm. ok = đúng ngay (lần đầu). skip = "chưa làm được" (tính như sai).
+ * ma = mã lỗi của đáp án sai khớp (dap_an_sai[].ma), để báo cáo nói em sai vì sao.
+ */
+export function record(G, S, q, { ok, ms, ma }) {
   S.t += ms != null ? ms / 60000 : q.item.phut || 1;
-  S.log.push({ kind: q.kind, key: q.key, id: q.item.id, ok: !!ok });
-  if (q.kind === 'manh') {
+  S.log.push({ kind: q.kind, key: q.key, id: q.item.id, ok: !!ok, ma: ma || null });
+  if (ma) {
+    S.loi = S.loi || {};
+    (S.loi[q.key] = S.loi[q.key] || []).push(ma);
+  }
+  if (q.kind === 'manh' || q.kind === 'nen') {
     const n = S.node[q.key];
-    if (!n) S.node[q.key] = ok ? { st: ST.QUA } : { st: 'xac-nhan' };
+    if (!n) S.node[q.key] = ok ? { st: isChoice(q.item) ? 'xac-nhan-tn' : ST.QUA } : { st: 'xac-nhan' };
     else if (n.st === 'xac-nhan') S.node[q.key] = { st: ok ? ST.CHUA_CHAC : ST.HONG };
+    else if (n.st === 'xac-nhan-tn') S.node[q.key] = { st: ok ? ST.QUA : ST.CHUA_CHAC };
+    if (q.kind === 'manh' && S.node[q.key].st === ST.HONG) {
+      const m = G.manh.find((z) => z.ma === q.key);
+      S.nenQ = [...(S.nenQ || []), ...((m && m.nen) || [])];
+    }
   } else if (q.kind === 'bai') S.bai[q.key] = { st: ok ? ST.QUA : ST.HONG };
   else S.tb.push({ key: q.key, ok: !!ok });
 }
 
-/** Kết thúc: mảnh chưa hỏi vì hết giờ → het-gio. Trả báo cáo: gốc hổng, chưa chắc, chặn, qua. */
+/**
+ * Kết thúc: mảnh chưa hỏi vì hết giờ → het-gio. Trả báo cáo: gốc hổng, chưa chắc, chặn, qua; nền lớp 7 đã dò
+ * (hổng / qua); mã lỗi theo mảnh.
+ */
 export function report(G, S) {
   for (const m of G.manh) if (!S.node[m.ma]) S.node[m.ma] = { st: ST.HET_GIO };
   const pick = (st) => G.manh.filter((m) => S.node[m.ma].st === st).map((m) => m.ma);
+  const nen = (G.nen || []).filter((m) => S.node[m.ma]);
+  const pickN = (ok) => nen.filter((m) => OK.has(S.node[m.ma].st) === ok).map((m) => m.ma);
   return {
     goc_hong: pick(ST.HONG),
     chua_chac: pick(ST.CHUA_CHAC),
     chan: pick(ST.CHAN),
     qua: pick(ST.QUA),
     het_gio: pick(ST.HET_GIO),
+    nen_hong: pickN(false),
+    nen_qua: pickN(true),
+    loi: S.loi || {},
     bai: S.bai,
     tb: S.tb,
     phut: Math.round(S.t * 10) / 10,

@@ -24,3 +24,12 @@ Founder: bài hiện tại quá giống bài kiểm tra trên lớp; em hổng g
 | Câu ở mỗi mảnh là câu **một thao tác, mức cơ bản**; câu dạng đề chỉ hỏi khi đã qua đủ mảnh cấu thành | |
 | Phần tìm lỗi trình bày: **giữ, đặt ở cuối**, chỉ hỏi loại lỗi thuộc nhánh em đã qua | |
 | Tối đa **30 phút** | |
+
+## Dò xuống nền lớp 7 + gỡ "triệt tiêu" ở em mất gốc (16/12 22h04, founder: "ok làm xong nhớ test lại với kịch bản")
+
+Mô phỏng 7 kiểu em (toan8/web/sim-adapt.mjs) cho thấy em mất gốc làm 11 câu, đúng 1–2, bài chỉ báo "hổng D1, T2, T3, L1" và 17/22 mảnh không đo được. Founder đồng ý cả 5 hướng sửa (đổi quyết định "chỉ trong lớp 8" ở mục trên):
+1. **Tầng nền (lớp 7)** dưới mảnh gốc, chỉ mở khi em hổng mảnh lớp 8 dùng nó; mỗi câu đúng một thao tác: lũy thừa cùng cơ số, nhân chia số âm/phân số, bỏ ngoặc có dấu trừ, gộp hạng tử đồng dạng, nhân một số với một tổng, bình phương một số/đơn thức; góc so le/đồng vị/kề bù, tổng ba góc tam giác, tỉ lệ thức.
+2. **Câu đầu mỗi mảnh là câu dễ nhất, một thao tác**; câu ghép (D1-01, P4-07, P32-05…) xuống mức 2.
+3. **Nới chặn**: mảnh chỉ cần mảnh lớp 8 nó thật sự dùng (H2, P1 không cần cả nhánh D3/D4).
+4. **Câu trắc nghiệm một lựa chọn ở mức 1: đúng cả hai câu mới "qua"**; báo cáo gom mã lỗi của đáp án sai.
+5. **Thêm mảnh** T1 (tổng góc tứ giác), S23 (đọc biểu đồ, xử lí số liệu một bước), D2 (đa thức: thu gọn, bậc, giá trị); bỏ TB:5 (trùng D3 với TB:4); bỏ bài TL1 khi em qua cả ba mảnh cấu thành ngay câu đầu.
