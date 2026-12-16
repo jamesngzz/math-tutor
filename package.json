@@ -9,7 +9,7 @@
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",
     "build:legacy": "node scripts/build-legacy.mjs",
-    "test": "pnpm -r --if-present test && node --test toan9/generators/test.mjs toan9/web/test.mjs toan9/web/test-app.mjs toan9/web/test-merge.mjs toan6/web/test.mjs toan6/web/test-game.mjs toan6/web/test-de.mjs toan8/web/test-poly.mjs",
+    "test": "pnpm -r --if-present test && node --test toan9/generators/test.mjs toan9/web/test.mjs toan9/web/test-app.mjs toan9/web/test-merge.mjs toan6/web/test.mjs toan6/web/test-game.mjs toan6/web/test-de.mjs toan8/web/test-poly.mjs toan8/web/test-adapt.mjs",
     "e2e": "pnpm --filter web e2e",
     "typecheck": "pnpm -r --if-present typecheck",
     "lint": "eslint . && prettier --check .",

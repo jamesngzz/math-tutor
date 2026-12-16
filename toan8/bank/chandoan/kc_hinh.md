@@ -1,144 +1,177 @@
 # Nhóm kc_hinh · Phần 1 Toán 8, khối hình và dữ liệu
 
-Soạn ngày 16/12/2026. Dữ liệu nằm trong `kc_hinh.json`, gồm **34 câu cho 10 vị trí** của bảng `toan8/research/DANG.md` mục 9.
-Mỗi câu đo một mảnh và mất khoảng 0,5–1,5 phút. Mỗi đáp án sai gắn với một lỗ hổng (mã `ma`) của đúng mảnh đó.
-Câu hỏi viết như đề thi, không xưng hô. Ở mọi chỗ cần chữ, em chọn chứ không gõ.
+`kc_hinh.json` hiện có **52 câu cho 11 vị trí**. Lịch sử soạn:
+- **Vòng 1** (16/12): 34 câu, 10 vị trí.
+- **Vòng 2** (16/12, sửa sau giải mù): đáp án khớp 46/46 ý; các sửa liệt kê ở mục "Vòng 2".
+- **Vòng 3** (16/12 21h, dò gốc): thêm trường `muc` cho mọi câu, thêm 2 câu mức 1 đầu mỗi vị trí, thêm vị trí **KC:T3**.
 
-## Vị trí và số câu
+Mỗi câu ghi lí do sửa ở trường `sua_vong` (dạng "2 (16/12 giải mù): …", "3 (16/12 dò gốc): …").
 
-| Vị trí | Dạng đại diện | Số câu | Kiểu | Có câu gốc nguyên văn |
-|---|---|---|---|---|
-| KC:T2 (hình thang cân) | `T2.dau-hieu` | 3 | multi | 3 |
-| KC:T4 (dấu hiệu hình bình hành) | `T4.dau-hieu` | 3 | multi, choice | 3 |
-| KC:T5 (dấu hiệu hình chữ nhật) | `T5.dau-hieu` | 4 | multi | 3 (T5-04 chỉ có mô tả) |
-| KC:T5-2 (trung tuyến ứng với cạnh huyền) | `T5.trung-tuyen` | 4 | ans, multi | 3 (T5b-02 chỉ có mô tả) |
-| KC:T6 (hình thoi) | `T6.tinh-chat-dau-hieu` | 3 | multi | 3 |
-| KC:T7 (hình vuông) | `T7.dau-hieu` | 3 | multi | 3 |
-| KC:L1 (Thalès) | `L1.tinh-doan` | 3 | choice + ans | 3 |
-| KC:L3 (đường trung bình) | `L3.tinh-do-dai` (+1 câu `L3.thuc-te`) | 4 | ans, multi, choice + ans | 4 |
-| KC:L4 (phân giác) | `L4.tinh-doan` (+1 câu `L4.ti-so`) | 3 | choice + ans/two, ans | 3 |
-| KC:S1 (dữ liệu) | `S1.phan-loai`, `S1.phuong-phap`, `S1.tinh-hop-li` | 4 | multi | 4 (S1-04 dùng câu có dạng phụ `S1.tinh-hop-li`) |
+## Vị trí, mức, số câu
 
-**Thứ tự hỏi lại** khi em sai câu đầu. Câu đầu là câu gọn nhất; câu cần suy một bước hoặc đọc hình nhiều để sau.
-- T2: 01 → 02 → 03
-- T4: 01 → 02 → 03
-- T5: 01 → 03 → 02 → 04
-- T5-2: b01 → b02 → b04 → b03
-- T6: 01 → 03 → 02
-- T7: 01 → 02 → 03
-- L1: 01 → 02 → 03
-- L3: 01 → 04 → 03 → 02
-- L4: 01 → 03 → 02
-- S1: 01 → 02 → 03 → 04 (mỗi câu một dạng con, xem bên dưới)
+Theo `do_thi.json`, bài dò từ gốc lên. Ở mỗi mảnh, `adapt8.js` hỏi câu mức 1 đầu tiên; sai thì hỏi câu mức 1 thứ hai.
 
-## Bảng câu
+**Mức 1**: một thao tác của đúng mảnh đó, mức cơ bản, `phut` = 0,5. Câu không cần mảnh nào ngoài `can` của nó. Kiểu câu: chọn một trong 4, hoặc gõ một số.
 
-| Id | Vị trí | Dạng | Kiểu ý | Câu gốc | Độ tin cậy | Phút |
-|---|---|---|---|---|---|---|
-| KC8H-T2-01 | KC:T2 | `T2.dau-hieu` | multi | Chương Mỹ 2024–2025 TN6 (cùng câu: Nguyễn Bỉnh Khiêm 2025–2026 TN7) | nguyên văn | 1 |
-| KC8H-T2-02 | KC:T2 | `T2.dau-hieu` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN5, Ngô Sĩ Liên 2025–2026 TN6 | nguyên văn | 1 |
-| KC8H-T2-03 | KC:T2 | `T2.dau-hieu` | multi | Amsterdam 2025–2026 TL4b ("AHDC là hình gì, vì sao?") | nguyên văn | 1,5 |
-| KC8H-T4-01 | KC:T4 | `T4.dau-hieu` | multi | Chương Mỹ 2024–2025 TN8 (DEGH) | nguyên văn | 1 |
-| KC8H-T4-02 | KC:T4 | `T4.dau-hieu` | multi (5 hình) | Ngọc Lâm 2025–2026 TN5 ý A | nguyên văn | 1,5 |
-| KC8H-T4-03 | KC:T4 | `T4.dau-hieu` | choice + choice | Thăng Long 2025–2026 TL5.2b (APCM) | nguyên văn | 1,5 |
-| KC8H-T5-01 | KC:T5 | `T5.dau-hieu` | multi | Đức Giang 2025–2026 TN5 | nguyên văn | 1 |
-| KC8H-T5-02 | KC:T5 | `T5.dau-hieu` | multi (4 hình) | Thạch Thất 2024–2025 TN11 | nguyên văn | 1 |
-| KC8H-T5-03 | KC:T5 | `T5.dau-hieu` | multi | Ngọc Lâm 2025–2026 TN5 ý B | nguyên văn | 1 |
-| KC8H-T5-04 | KC:T5 | `T5.dau-hieu` | multi | Chu Văn An (Thanh Liệt) GK 2026–2027 C8 | **chỉ mô tả** | 1,5 |
-| KC8H-T5b-01 | KC:T5-2 | `T5.trung-tuyen` | ans | Đức Giang 2025–2026 TN4 | nguyên văn | 0,5 |
-| KC8H-T5b-02 | KC:T5-2 | `T5.trung-tuyen` | ans + ans | Thiên Lộc GK 2026–2027 TL4 | **chỉ mô tả** | 1 |
-| KC8H-T5b-03 | KC:T5-2 | `T5.trung-tuyen` | multi + ans | Giang Biên 2025–2026 TL5b (ΔAMC cân) | nguyên văn | 1,5 |
-| KC8H-T5b-04 | KC:T5-2 | `T5.trung-tuyen` | multi (4 hình) | Nguyễn Bỉnh Khiêm 2025–2026 TL5b (MA = MB = MC) | nguyên văn | 1 |
-| KC8H-T6-01 | KC:T6 | `T6.tinh-chat-dau-hieu` | multi | Nguyễn Trường Tộ 2025–2026 TN6 | nguyên văn | 1 |
-| KC8H-T6-02 | KC:T6 | `T6.tinh-chat-dau-hieu` | multi | Giang Biên 2025–2026 TN8 | nguyên văn | 1,5 |
-| KC8H-T6-03 | KC:T6 | `T6.tinh-chat-dau-hieu` | multi | Nguyễn Trường Tộ 2025–2026 TN7, Ngô Gia Tự TN8 | nguyên văn | 1 |
-| KC8H-T7-01 | KC:T7 | `T7.dau-hieu` | multi | Đông Mỹ 2025–2026 TN6 | nguyên văn | 1 |
-| KC8H-T7-02 | KC:T7 | `T7.dau-hieu` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN5 ý A, C | nguyên văn | 1 |
-| KC8H-T7-03 | KC:T7 | `T7.dau-hieu` | multi | Hát Môn 2025–2026 TL3b | nguyên văn | 1 |
-| KC8H-L1-01 | KC:L1 | `L1.tinh-doan` | choice + ans | Giảng Võ 2 2024–2025 TN5 | nguyên văn | 1,5 |
-| KC8H-L1-02 | KC:L1 | `L1.tinh-doan` | ans + ans | Nguyễn Trường Tộ 2025–2026 TN8 (AM = 2MB) | nguyên văn | 1 |
-| KC8H-L1-03 | KC:L1 | `L1.tinh-doan` | choice + ans | Nguyễn Công Trứ 2024–2025 TN8 (tính cả cạnh AB) | nguyên văn | 1,5 |
-| KC8H-L3-01 | KC:L3 | `L3.tinh-do-dai` | ans | Lương Thế Vinh 2025–2026 TN7 | nguyên văn | 0,5 |
-| KC8H-L3-02 | KC:L3 | `L3.thuc-te` | ans | Giảng Võ 2 2024–2025 TL3 (kệ gỗ) | nguyên văn | 0,5 |
-| KC8H-L3-03 | KC:L3 | `L3.tinh-do-dai` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN7 | nguyên văn | 1 |
-| KC8H-L3-04 | KC:L3 | `L3.tinh-do-dai` | choice + ans | Hát Môn 2025–2026 TL3a | nguyên văn | 1 |
-| KC8H-L4-01 | KC:L4 | `L4.tinh-doan` | choice + ans | Hát Môn 2025–2026 TN12 | nguyên văn | 1,5 |
-| KC8H-L4-02 | KC:L4 | `L4.tinh-doan` | choice + two | Thực Nghiệm 2026–2027 TL4.1 (lối đi công viên) | nguyên văn | 1,5 |
-| KC8H-L4-03 | KC:L4 | `L4.ti-so` | ans (phân số) | Nguyễn Công Trứ 2024–2025 TN7 | nguyên văn | 0,5 |
-| KC8H-S1-01 | KC:S1 | `S1.phan-loai` | multi + multi | Nguyễn Trường Tộ 2025–2026 TN5, Giảng Võ 2 TN8 | nguyên văn | 1,5 |
-| KC8H-S1-02 | KC:S1 | `S1.phan-loai` | multi | Đông Mỹ 2025–2026 TN5, Tân Triều TL3b, Hát Môn TN14d | nguyên văn | 1 |
-| KC8H-S1-03 | KC:S1 | `S1.phuong-phap` | multi | Giảng Võ 2 2024–2025 TN7, Đông Mỹ TN4 | nguyên văn | 1 |
-| KC8H-S1-04 | KC:S1 | `S1.tinh-hop-li` | multi | Hát Môn 2025–2026 TN5 (dạng phụ) | nguyên văn | 1,5 |
+**Mức 2**: câu chọn mọi điều kiện đủ, câu đặt trong bài hình thật, câu nhiều bước. Dùng để tự luyện hoặc hỏi thêm.
 
-URL và nguyên văn từng câu gốc nằm trong trường `nguon` của mỗi câu. Danh sách đề đã đọc nằm trong `nguon_da_doc`. Tất cả lấy qua `toan8/research/de.json` và dòng `khop` của `dang.json`.
+| Vị trí | Mảnh, `can` | Mức 1 (theo thứ tự hỏi) | Mức 2 |
+|---|---|---|---|
+| **KC:T3** (mới) | T3, không cần mảnh nào | T3-01 (Â → B̂, góc kề hay góc đối), T3-02 (OB từ hai đường chéo, bẫy đường chéo bằng nhau) | T3-03 (cạnh từ chu vi) |
+| KC:T2 | T2, không cần mảnh nào | T2-04 (chọn một dấu hiệu), T2-05 (góc hình thang cân) | T2-01, T2-02, T2-03 |
+| KC:T4 | T4, cần T3 | T4-04 (hai cặp cạnh song song là hình gì), T4-05 (DEGH, đề gốc Chương Mỹ) | T4-01, T4-02, T4-03 |
+| KC:T5 | T5, cần T4 | T5-05 (hình bình hành có đường chéo bằng nhau), T5-06 (định nghĩa hình chữ nhật) | T5-01, T5-02, T5-03, T5-04 |
+| KC:T5-2 | T5 | T5b-01 (AM từ cạnh huyền), T5b-02 (cạnh huyền từ trung tuyến) | T5b-03, T5b-04 |
+| KC:T6 | T6, cần T4 | T6-04 (đường chéo là phân giác), T6-05 (chọn tứ giác là hình thoi) | T6-01, T6-02, T6-03 |
+| KC:T7 | T7, cần T5 và T6 | T7-04 (hình chữ nhật có hai cạnh kề bằng nhau), T7-05 (hình thoi cần thêm gì) | T7-01, T7-02, T7-03 |
+| KC:L1 | L1, không cần mảnh nào | L1-04 (chọn tỉ lệ thức, không số), L1-05 (tỉ số hai đoạn khác đơn vị) | L1-01, L1-02, L1-03 |
+| KC:L3 | L3, cần L1 và T4 | L3-01 (đường trung bình → cạnh), L3-02 (kệ gỗ: cạnh → đường trung bình) | L3-03, L3-04 |
+| KC:L4 | L4, cần L1 | L4-03 (tỉ số x/y trên hình), L4-04 (chọn tỉ lệ thức, không số) | L4-01, L4-02 |
+| KC:S1 | S1, không cần mảnh nào | S1-05 (số liệu liên tục), S1-06 (phương pháp: quan sát) | S1-01, S1-02, S1-03, S1-04 |
 
-## Vì sao làm như vậy
+- Trong file, câu mức 1 đứng đầu mỗi vị trí. `build.py` sắp theo `(vị trí, muc)`.
+- T5 có hai vị trí. `itemsFor` hỏi xen kẽ: T5-05 rồi T5b-01, rồi T5-06 rồi T5b-02.
+- Kết quả mô phỏng `node --test toan8/web/test-adapt.mjs` (chạy trên cả ngân hàng lớp 8): **6/6 pass**.
+  - Em vững hết: 28 câu, 23,5 phút.
+  - Em hổng D1: 16 câu, 13 phút.
 
-**Câu dấu hiệu (T2, T4, T5, T6, T7): chọn mọi điều kiện đủ.**
-- Mỗi danh sách gồm các dấu hiệu KNTT, lấy theo danh sách dự thảo ở `KIEN-THUC-HK1.md` mục 4.3, cộng **bẫy cố định** của hình đó:
-  - T2: hình thang có hai cạnh bên bằng nhau;
+**Câu mức 1 chỉ đo đúng một mảnh.**
+- T4-04 và T4-05 chỉ dùng định nghĩa và dấu hiệu hình bình hành.
+- T5-05 dùng dấu hiệu hình chữ nhật, lấy "hình bình hành" làm sẵn (đúng với `can` T4).
+- L1-04 và L4-04 chỉ chọn tỉ lệ thức, không có số.
+- L1-05 gõ tỉ số hai đoạn: máy tính cầm tay chia được, nhưng không đổi đơn vị hộ.
+
+## Vòng 2 · sửa sau giải mù
+1. **T4-02**: năm hình vẽ **cùng một tứ giác lệch nhẹ**; đề ghi "Các hình vẽ không đúng tỉ lệ". Nhìn hình không phân biệt được, chỉ dữ kiện ghi trên hình quyết định. Hình 3 đổi góc thành 110°/70°.
+2. **T2-03**:
+   - Bỏ E, F, EF. H định nghĩa thẳng là trung điểm AM (trong đề gốc H = AM ∩ EF, cũng là trung điểm AM).
+   - Đề ghi "Mỗi dòng dưới đây chỉ được dùng riêng các điều kiện ghi ở dòng đó".
+   - Ba phương án đúng viết theo ba khuôn khác nhau: kí hiệu; "AHDC là hình thang … có hai đường chéo … bằng nhau"; "Hai góc kề đáy HD bằng nhau …, biết HD // AC".
+3. **Lặp khuôn câu**:
+   - T6-02 đổi hình (hình bình hành 5×3, góc 60°, chỉ vẽ đường chéo AC), khác hình T5-04.
+   - T5-04, T6-02, T7-03 đổi sang **chọn MỘT** ("Cần thêm điều kiện nào …", 5 phương án).
+   - S1-01: ý a và ý b dùng hai danh sách dữ liệu riêng.
+4. **Câu lộ đáp án**:
+   - T4-03 bỏ ý "gọi tên hai đường chéo".
+   - T5b-03 bỏ ý "chọn tam giác cân"; còn gõ góc MAC.
+   - T5b-02 bỏ ý "IE = ?" (bằng chính nhãn 4,5 trên hình).
+5. **Hình**:
+   - T7-03 vẽ hai đường chéo AN, MP (nét đứt).
+   - T4-01 vẽ hai đường chéo DG, EH.
+6. **Sửa nhẹ**:
+   - L3-04 ý a có 4 phương án (thêm "Không song song với cạnh nào").
+   - S1-04 rút phương án thành "Bảng 1…5", nội dung bảng đưa lên đề.
+   - L4-03 nhận 3/4, 0,75, 6/8.
+
+## Vòng 3 · dò gốc: vị trí mới KC:T3 (tính chất hình bình hành)
+Gốc của T4, T5, T6. Câu đề thật của T3 chỉ có mô tả (Lê Quý Đôn GK TL4.1, Trịnh Thế Xương GK TN8) và một phát biểu nguyên văn (Ngô Sĩ Liên TN6 ý B).
+- **T3-01** (mức 1): hình bình hành có Â = 65°, gõ B̂ = 115. Phát triển từ câu tính góc gần nhất (Hát Môn TN6, góc hình thang cân). Đáp án sai: 65 (nhầm góc kề với góc đối), 25 (lấy phụ), 295 (lấy 360° − Â).
+- **T3-02** (mức 1): AC = 10, BD = 6, gõ OB = 3. Nguồn Ngô Sĩ Liên TN6 ý B. Đáp án sai: 5 (coi hai đường chéo bằng nhau), 6 (không chia đôi), 8.
+- **T3-03** (mức 2): mặt kính hình bình hành, AB = 60, chu vi 200, gõ BC = 40. Nguồn Lê Quý Đôn GK, chỉ có mô tả. Đáp án sai: 70 (quên cạnh đối), 50 (chia 4), 140.
+
+## Bảng câu (thứ tự như trong file)
+
+| Id | Vị trí | Mức | Dạng | Kiểu ý | Câu gốc | Độ tin cậy | Phút |
+|---|---|---|---|---|---|---|---|
+| KC8H-T3-01 | KC:T3 | 1 | `T3.tinh-chat` | ans | Hát Môn (xã Hát Môn) 2025–2026 TN6 | nguyên văn | 0,5 |
+| KC8H-T3-02 | KC:T3 | 1 | `T3.tinh-chat` | ans | Ngô Sĩ Liên (phường Cửa Nam) 2025–2026 TN6 | nguyên văn | 0,5 |
+| KC8H-T3-03 | KC:T3 | 2 | `T3.tinh-chat` | ans | (GK) TH&Lê Quý Đôn 2026–2027 TL4.1 | **chỉ mô tả** | 0,75 |
+| KC8H-T2-04 | KC:T2 | 1 | `T2.dau-hieu` | choice | huyện Chương Mỹ 2024–2025 TN6 | nguyên văn | 0,5 |
+| KC8H-T2-05 | KC:T2 | 1 | `T2.goc-thang-can` | ans | Hát Môn (xã Hát Môn) 2025–2026 TN6 | nguyên văn | 0,5 |
+| KC8H-T2-01 | KC:T2 | 2 | `T2.dau-hieu` | multi | huyện Chương Mỹ 2024–2025 TN6 | nguyên văn | 1 |
+| KC8H-T2-02 | KC:T2 | 2 | `T2.dau-hieu` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN5 | nguyên văn | 1 |
+| KC8H-T2-03 | KC:T2 | 2 | `T2.dau-hieu` | multi | THPT chuyên Hà Nội – Amsterdam 2025–2026 TL4b | nguyên văn | 1,5 |
+| KC8H-T4-04 | KC:T4 | 1 | `T4.dau-hieu` | choice | Ngọc Lâm (phường Bồ Đề) 2025–2026 TN5 | nguyên văn | 0,5 |
+| KC8H-T4-05 | KC:T4 | 1 | `T4.dau-hieu` | choice | huyện Chương Mỹ 2024–2025 TN8 | nguyên văn | 0,5 |
+| KC8H-T4-01 | KC:T4 | 2 | `T4.dau-hieu` | multi | huyện Chương Mỹ 2024–2025 TN8 | nguyên văn | 1 |
+| KC8H-T4-02 | KC:T4 | 2 | `T4.dau-hieu` | multi | Ngọc Lâm (phường Bồ Đề) 2025–2026 TN5 | nguyên văn | 1,5 |
+| KC8H-T4-03 | KC:T4 | 2 | `T4.dau-hieu` | choice | Thăng Long (phường Giảng Võ) 2025–2026 TL5.2b | nguyên văn | 1 |
+| KC8H-T5-05 | KC:T5 | 1 | `T5.dau-hieu` | choice | Đức Giang 2025–2026 TN5 | nguyên văn | 0,5 |
+| KC8H-T5-06 | KC:T5 | 1 | `T5.dau-hieu` | choice | Thạch Thất 2024–2025 TN11 | nguyên văn | 0,5 |
+| KC8H-T5-01 | KC:T5 | 2 | `T5.dau-hieu` | multi | Đức Giang 2025–2026 TN5 | nguyên văn | 1 |
+| KC8H-T5-02 | KC:T5 | 2 | `T5.dau-hieu` | multi | Thạch Thất 2024–2025 TN11 | nguyên văn | 1 |
+| KC8H-T5-03 | KC:T5 | 2 | `T5.dau-hieu` | multi | Ngọc Lâm (phường Bồ Đề) 2025–2026 TN5 | nguyên văn | 1 |
+| KC8H-T5-04 | KC:T5 | 2 | `T5.dau-hieu` | choice | (GK) Chu Văn An (Thanh Liệt) 2026–2027 TN6-8 | **chỉ mô tả** | 1 |
+| KC8H-T5b-01 | KC:T5-2 | 1 | `T5.trung-tuyen` | ans | Đức Giang 2025–2026 TN4 | nguyên văn | 0,5 |
+| KC8H-T5b-02 | KC:T5-2 | 1 | `T5.trung-tuyen` | ans | (GK) Thiên Lộc 2026–2027 TL4 | **chỉ mô tả** | 0,5 |
+| KC8H-T5b-03 | KC:T5-2 | 2 | `T5.trung-tuyen` | ans | Giang Biên (phường Việt Hưng) – Đề 01 2025–2026 TL5b | nguyên văn | 1 |
+| KC8H-T5b-04 | KC:T5-2 | 2 | `T5.trung-tuyen` | multi | Nguyễn Bỉnh Khiêm (phường Phúc Lợi) 2025–2026 TL5b | nguyên văn | 1 |
+| KC8H-T6-04 | KC:T6 | 1 | `T6.tinh-chat-dau-hieu` | choice | Giang Biên (phường Việt Hưng) – Đề 01 2025–2026 TN8 | nguyên văn | 0,5 |
+| KC8H-T6-05 | KC:T6 | 1 | `T6.tinh-chat-dau-hieu` | choice | Nguyễn Trường Tộ 2025–2026 TN6 | nguyên văn | 0,5 |
+| KC8H-T6-01 | KC:T6 | 2 | `T6.tinh-chat-dau-hieu` | multi | Nguyễn Trường Tộ 2025–2026 TN6 | nguyên văn | 1 |
+| KC8H-T6-02 | KC:T6 | 2 | `T6.tinh-chat-dau-hieu` | choice | Giang Biên (phường Việt Hưng) – Đề 01 2025–2026 TN8 | nguyên văn | 1 |
+| KC8H-T6-03 | KC:T6 | 2 | `T6.tinh-chat-dau-hieu` | multi | Nguyễn Trường Tộ 2025–2026 TN7 | nguyên văn | 1 |
+| KC8H-T7-04 | KC:T7 | 1 | `T7.dau-hieu` | choice | Đông Mỹ (xã Nam Phù) 2025–2026 TN6 | nguyên văn | 0,5 |
+| KC8H-T7-05 | KC:T7 | 1 | `T7.dau-hieu` | choice | Phan Chu Trinh (Ba Đình) 2024–2025 TN5 | nguyên văn | 0,5 |
+| KC8H-T7-01 | KC:T7 | 2 | `T7.dau-hieu` | multi | Đông Mỹ (xã Nam Phù) 2025–2026 TN6 | nguyên văn | 1 |
+| KC8H-T7-02 | KC:T7 | 2 | `T7.dau-hieu` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN5 | nguyên văn | 1 |
+| KC8H-T7-03 | KC:T7 | 2 | `T7.dau-hieu` | choice | Hát Môn (xã Hát Môn) 2025–2026 TL3b | nguyên văn | 1 |
+| KC8H-L1-04 | KC:L1 | 1 | `L1.tinh-doan` | choice | Giảng Võ 2 (Ba Đình) 2024–2025 TN5 | nguyên văn | 0,5 |
+| KC8H-L1-05 | KC:L1 | 1 | `L1.ti-so-doan` | ans | Hát Môn (xã Hát Môn) 2025–2026 TN4 | nguyên văn | 0,5 |
+| KC8H-L1-01 | KC:L1 | 2 | `L1.tinh-doan` | choice + ans | Giảng Võ 2 (Ba Đình) 2024–2025 TN5 | nguyên văn | 1,5 |
+| KC8H-L1-02 | KC:L1 | 2 | `L1.tinh-doan` | ans + ans | Nguyễn Trường Tộ 2025–2026 TN8 | nguyên văn | 1 |
+| KC8H-L1-03 | KC:L1 | 2 | `L1.tinh-doan` | choice + ans | Nguyễn Công Trứ (Ba Đình) 2024–2025 TN8 | nguyên văn | 1,5 |
+| KC8H-L3-01 | KC:L3 | 1 | `L3.tinh-do-dai` | ans | Lương Thế Vinh 2025–2026 TN7 | nguyên văn | 0,5 |
+| KC8H-L3-02 | KC:L3 | 1 | `L3.thuc-te` | ans | Giảng Võ 2 (Ba Đình) 2024–2025 TL3 | nguyên văn | 0,5 |
+| KC8H-L3-03 | KC:L3 | 2 | `L3.tinh-do-dai` | multi | Phan Chu Trinh (Ba Đình) 2024–2025 TN7 | nguyên văn | 1 |
+| KC8H-L3-04 | KC:L3 | 2 | `L3.tinh-do-dai` | choice + ans | Hát Môn (xã Hát Môn) 2025–2026 TL3a | nguyên văn | 1 |
+| KC8H-L4-03 | KC:L4 | 1 | `L4.ti-so` | ans | Nguyễn Công Trứ (Ba Đình) 2024–2025 TN7 | nguyên văn | 0,5 |
+| KC8H-L4-04 | KC:L4 | 1 | `L4.ti-so` | choice | Lương Thế Vinh 2025–2026 TN6 | nguyên văn | 0,5 |
+| KC8H-L4-01 | KC:L4 | 2 | `L4.tinh-doan` | choice + ans | Hát Môn (xã Hát Môn) 2025–2026 TN12 | nguyên văn | 1,5 |
+| KC8H-L4-02 | KC:L4 | 2 | `L4.tinh-doan` | choice + two | Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm) 2026–2027 TL4.1 | nguyên văn | 1,5 |
+| KC8H-S1-05 | KC:S1 | 1 | `S1.phan-loai` | choice | Giảng Võ 2 (Ba Đình) 2024–2025 TN8 | nguyên văn | 0,5 |
+| KC8H-S1-06 | KC:S1 | 1 | `S1.phuong-phap` | choice | Đông Mỹ (xã Nam Phù) 2025–2026 TN4 | nguyên văn | 0,5 |
+| KC8H-S1-01 | KC:S1 | 2 | `S1.phan-loai` | multi + multi | Nguyễn Trường Tộ 2025–2026 TN5 | nguyên văn | 1,5 |
+| KC8H-S1-02 | KC:S1 | 2 | `S1.phan-loai` | multi | Đông Mỹ (xã Nam Phù) 2025–2026 TN5 | nguyên văn | 1 |
+| KC8H-S1-03 | KC:S1 | 2 | `S1.phuong-phap` | multi | Giảng Võ 2 (Ba Đình) 2024–2025 TN7 | nguyên văn | 1 |
+| KC8H-S1-04 | KC:S1 | 2 | `S1.tinh-hop-li` | multi | Hát Môn (xã Hát Môn) 2025–2026 TN5 | nguyên văn | 1,5 |
+
+URL và nguyên văn câu gốc nằm trong trường `nguon` của mỗi câu; danh sách đề đã đọc nằm trong `nguon_da_doc`. Tất cả lấy qua `toan8/research/de.json` và dòng `khop` của `dang.json`.
+
+## Cách đo (giữ từ vòng 1)
+- **Câu dấu hiệu mức 2** cho chọn mọi điều kiện đủ (không báo trước có mấy lựa chọn đúng), hoặc chọn một trong 5. Mỗi danh sách có bẫy cố định theo KIEN-THUC mục 4.3:
+  - T2: hai cạnh bên bằng nhau;
   - T4: một cặp cạnh đối song song, cặp kia bằng nhau;
   - T5: tứ giác có hai đường chéo bằng nhau;
   - T6: tứ giác có hai đường chéo vuông góc;
   - T7: hình thoi có hai đường chéo vuông góc.
-- Thêm các bẫy phụ thật của đề: "hoặc" thay "và", một góc vuông, góc kề cạnh bên, cạnh đối thay cạnh kề, và **điều hình nào cũng có** (Â = Ĉ ở hình bình hành, AN = MP ở hình chữ nhật).
-- Không báo trước có mấy lựa chọn đúng. Số lựa chọn đúng thay đổi giữa các câu: 3/6, 4/7, 2/4, 3/5.
-- Ba dạng câu khác nhau thật, để câu hỏi lại không lặp câu đầu:
-  - (1) Điều kiện viết bằng kí hiệu cho tứ giác ABCD (hoặc DEGH như đề gốc).
-  - (2) Phát biểu bằng lời, trộn tính chất với dấu hiệu cùng nội dung. Dạng này đo lỗi **đảo chiều**: em biết "hình chữ nhật có hai đường chéo bằng nhau" nhưng lại tin "tứ giác có hai đường chéo bằng nhau là hình chữ nhật".
-  - (3) Câu đặt trong bài hình thật (Amsterdam, Hát Môn, Thăng Long), hoặc các hình nhỏ có số đo. Ở T2-03 và T7-03, mọi điều kiện đều **đúng trên hình**, nên em không loại được bằng cách thấy điều nào sai; em phải biết điều nào là dấu hiệu.
-- T5-04 và T6-02 cần suy thêm một bước, nên để làm câu hỏi lại cuối:
-  - OA = OB suy ra AC = BD;
-  - Â = B̂ suy ra góc vuông;
-  - góc BAC = góc BCA suy ra BA = BC.
-
-**Câu tính (T5-2, L1, L3, L4): được dùng máy tính cầm tay.**
-- Máy chỉ làm phép nhân, chia. Số liệu được chọn để **mỗi lỗi ra một đáp số riêng**, khác đáp số đúng. Ví dụ ở T5b-01, cho cả ba cạnh 5, 12, 13: lấy bằng cạnh huyền ra 13, nhân đôi ra 26, lấy nửa cạnh góc vuông ra 2,5 hoặc 6.
-- L1 và L4 tách **bước chọn tỉ lệ thức** (choice) khỏi **bước tính** (ans). Lí do: một số lỗi tỉ lệ cho ra đúng số của một đoạn khác. Ví dụ "AD/DB = AE/AC" cho DB đúng bằng AB, và "AD/AB = AE/EC" cho AB đúng bằng DB thật. Những lỗi này chỉ bắt được ở ý a. Đã ghi trong `kieu_hong`.
-- L1-02 cho tỉ số dạng "AM = 2MB" như đề gốc, và ý a cho **gõ** tỉ số thay vì chọn (4 lựa chọn số thì đoán được theo độ dài).
-- L4-02 hỏi đủ hai đoạn như đề gốc nên dùng `two` (hai ô có nhãn QS, SR), không lộ gì.
-- L3-04 đổi tam giác vuông cân của đề gốc thành tam giác 8–10–12, để biết em ghép đường trung bình MN với cạnh nào.
-
-**S1**: 4 câu cho 3 dạng con (rời rạc/liên tục; số/không phải số; trực tiếp/gián tiếp; tính hợp lí). Mỗi câu 6–7 dữ liệu lấy từ các đề thật, chọn nhiều.
-
-## Đổi gì cho máy (tóm tắt; chi tiết ở `ban_giay` / `tren_may` / `da_doi` của từng câu)
-- Trắc nghiệm 4 lựa chọn, Đ/S một ý, câu "chọn khẳng định sai": đổi thành chọn nhiều (không báo số đúng) hoặc gõ số.
-- Tự luận chứng minh (Amsterdam TL4b, Thăng Long TL5.2b, Hát Môn TL3b, Giang Biên TL5b, Nguyễn Bỉnh Khiêm TL5b): chỉ đo **bước kiến thức** của lời chứng minh, gồm chọn dấu hiệu, chọn đường chéo, chọn tam giác cân. Phần trình bày để cho Phần 2 (bài dẫn D-017) và Phần 3.
-- **Thứ tự phương án được xáo** bằng seed theo id (trong `build.py`), để đáp án đúng không nằm ở đầu hay cuối danh sách. Không xáo các danh sách "Hình 1…", "Bảng 1…" và cạnh AB/AC/BC.
-- Script đã thử đoán theo hình thức với mọi ý chọn: lấy k phương án dài nhất, ngắn nhất, đầu, cuối. Không cách nào trúng đáp án.
+- Thêm bẫy "điều hình nào cũng có".
+- **Câu tính** (T3, T5-2, L1, L3, L4): được dùng máy tính cầm tay. Số liệu được chọn để mỗi lỗi ra một đáp số riêng. L1 và L4 ở mức 2 tách bước chọn tỉ lệ thức khỏi bước tính.
+- **Thứ tự phương án** được xáo bằng seed theo id. Không xáo danh sách "Hình 1…", "Bảng 1…".
+- **Đoán theo hình thức**: script thử lấy phương án dài nhất, ngắn nhất, đầu, cuối.
+  - Các câu chọn-mọi: không cách nào trúng.
+  - 5 câu mức 1 chọn một trong 4 (T4-04, T5-06, T6-04, T7-05, S1-06): đáp án đúng trùng phương án ngắn nhất hoặc dài nhất. Đây là tên hình hoặc tên phương pháp của chính đề gốc, có hai câu (T4-04, T5-06) là do hai phương án bằng độ dài. Đoán mò vẫn chỉ 25%, và em sai câu đầu thì còn câu mức 1 thứ hai.
 
 ## Hình
-- Mọi hình vẽ bằng toạ độ, đúng tỉ lệ với dữ kiện (đã kiểm song song, trung điểm, chân phân giác, góc bằng assert trong script).
-- Nhãn chỉ ghi dữ kiện đề cho. Song song không có kí hiệu trên hình nên luôn ghi bằng chữ trong đề hoặc ở tên hình.
-- Vị trí chữ mô phỏng đúng thuật toán `figPts` của `toan9/web/src/diag.js` (tên điểm đặt về phía không có nét đi ra; nhãn đoạn lệch vuông góc 14 px). Script `/tmp/t8-hinh/lib.py` (`check_fig`) kiểm: hộp chữ không chạm nét nào, chữ không đè chữ, không đè điểm khác, không ra ngoài khung. **34 câu: 0 lỗi.**
+- Mọi hình vẽ bằng toạ độ và đúng tỉ lệ, trừ T4-02 (cố ý không đúng tỉ lệ, đề có ghi).
+- Đã kiểm bằng assert: song song, trung điểm, chân phân giác, các góc bằng nhau.
+- Nhãn chỉ ghi dữ kiện đề cho. Song song không có kí hiệu trên hình nên luôn ghi bằng chữ.
+- `/tmp/t8-hinh/lib.py` (`check_fig`) mô phỏng đúng `figPts` của `toan9/web/src/diag.js`, rồi kiểm: không tên điểm hay nhãn nào đè nét, đè nhau, đè điểm khác, hay ra ngoài khung. **52 câu: 0 lỗi.**
 - Mấy chỗ đã phải sửa vì chữ đè:
-  - T2-03 bỏ đoạn EF: tên H kẹt trong góc nhọn giữa AM và EF. H vẫn được định nghĩa trong đề.
-  - T5-04, T6-02 vẽ hình bình hành xoay, để tên O nằm giữa hai đường chéo.
-  - T4-02 ẩn tên O vì đề không cần.
-  - T5b-01, L3-02, L3-04, L4-01 chỉ ghi độ dài cạnh trong đề, không ghi trên hình: nhãn giữa cạnh trùng chỗ tên trung điểm hoặc đè cạnh dốc.
-  - L1-01 xoay hình 10°.
-  - T5b-03 lấy góc C = 42°: với góc nhỏ hơn 40°, nhãn góc đè cạnh.
+  - T5b-01, L3-02, L3-04, L4-01, T3-02: chỉ ghi độ dài trong đề, không ghi trên hình.
+  - T5-04, T3-02: vẽ xoay để tên O nằm giữa hai đường chéo.
+  - T5b-03: lấy góc C = 42°.
+  - L1-01: xoay hình 10°.
 
-## Kiểm tra đã làm
-- `/tmp/t8-hinh/build.py` dựng file từ `pos_*.py`. Mỗi vị trí ghi file ngay sau khi xong. Script kiểm:
+## Kiểm tra
+- `/tmp/t8-hinh/build.py` dựng file từ `pos_*.py` và `meta.py` (mức, `sua_vong`). Script kiểm:
   - đáp án sai không trùng đáp án đúng và không trùng nhau;
   - mọi đáp án nằm trong phương án;
-  - chữ hình (`check_fig`);
+  - câu mức 1 có `phut` ≤ 0,75;
+  - chữ trên hình;
   - đoán theo hình thức.
-- Mỗi câu có `kiem_tra` ghi cách tự giải lại: Fraction cho mọi tỉ lệ, toạ độ cho mọi hình, phản ví dụ toạ độ cho mỗi bẫy dấu hiệu.
-- Đã kiểm riêng giá trị `chap_nhan` của mọi ý `ans`: đều bằng đáp án.
-- `node -e 'JSON.parse(...)'` chạy được.
-- Không có ý `alg` nên không chạy `gradeAlg`.
+- `kiem_tra` của từng câu ghi cách tự giải lại: Fraction cho tỉ lệ, toạ độ cho hình, phản ví dụ cho mỗi bẫy.
+- `node --test toan8/web/test-adapt.mjs`: 6/6 pass.
+- JSON đọc được.
 
 ## Vấn đề mở cho founder
-1. **Danh sách dấu hiệu cố định** dùng bản 17 mục (tách tính chất / dấu hiệu) ở KIEN-THUC mục 4.3. Nếu founder chốt bản 14 mục, chữ của các phương án vẫn dùng được, chỉ cần đối chiếu lại câu T4-03 ý b (danh sách 6 dấu hiệu hình bình hành).
-2. **"Hình thoi có hai đường chéo bằng nhau là hình vuông"** chưa có trong tóm tắt KNTT nên **không** dùng làm phương án đúng hay sai ở T7. Nếu founder xác nhận là dấu hiệu KNTT thì có thể thêm.
-3. **Dạng không có câu gốc**:
-   - `S1.tinh-hop-li` (S1-04) chỉ dựa trên dạng phụ của Hát Môn TN5.
-   - T5-04 và T5b-02 chỉ có mô tả dạng (đề giữa kì 2026–2027), không có nguyên văn.
+1. **Hộp đồ nghề 17 hay 14 mục**: nếu chốt 14 mục, cần soát lại T4-03 (danh sách 6 dấu hiệu hình bình hành).
+2. **"Hình thoi có hai đường chéo bằng nhau là hình vuông"** chưa có trong tóm tắt KNTT nên không dùng.
+3. **Dạng không có câu gốc nguyên văn**:
+   - T3-01, T3-03, T5-04, T5b-02 chỉ có mô tả dạng hoặc phát triển từ câu gần nhất.
+   - S1-04 dựa trên dạng phụ của câu Hát Môn TN5.
    - `T7.dieu-kien-hinh-vuong` không soạn.
-4. **Đáp án sai không hữu hạn** (L4-01: 10/3): nếu em gõ 3,33 thì máy cần so gần đúng mới ra mã DAO_CANH. Cần chốt quy ước so đáp án sai (gần đúng 2 chữ số?) trong `ans.js` lớp 8. Tương tự 16/3 ở L1-02.
-5. **Gộp mã do trùng số vốn có của công thức**: L1-01 (10,5 = AB), L1-02 (12 = AC), L1-03 (4,5 = MB). Một đáp số sai ứng hai lỗi; ý a chọn tỉ lệ thức tách được. Founder xem có chấp nhận không.
-6. **Câu bài hình thật** (T2-03 Amsterdam, T7-03 Hát Môn) cho sẵn "các điều đều đúng", nên câu khá dài (đọc ~30 giây). Nếu thấy nặng, có thể để làm câu hỏi lại cuối thay vì câu đầu (đã xếp như vậy).
-7. T4-02 Hình 1 vẽ đúng là hình thang cân (dữ kiện cho phép), nên em nhìn hình có thể loại được bẫy mà không cần biết dấu hiệu. Nếu muốn đo chặt hơn thì vẽ thành hình bình hành. Khi đó chọn Hình 1 lại lẫn giữa "tin bẫy" và "nhìn hình", nên tạm giữ hình thang cân.
-8. Thanh Trì 2024–2025 TL3a ("nộp bản photo giấy khen" là trực tiếp hay gián tiếp) hiểu được hai cách, nên không dùng.
+4. **Đáp án sai không hữu hạn** (10/3 ở L4-01, 16/3 ở L1-02): cần quy ước so gần đúng thì máy mới ra mã lỗi.
+5. **Một đáp số sai ứng với hai lỗi** ở L1-01, L1-02, L1-03 (do công thức sai cho đúng số của một đoạn khác). Ý chọn tỉ lệ thức đứng trước tách được hai lỗi.
+6. **T4-02** vẽ cố ý không đúng tỉ lệ. Đây là câu duy nhất như vậy; founder xem có chấp nhận không.
+7. **T7-04** giữ lựa chọn "Hình bình hành" của đề gốc. Về lôgic phương án này không sai (hình vuông cũng là hình bình hành), nhưng đề hỏi tên hình cụ thể.

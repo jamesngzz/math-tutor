@@ -1,8 +1,8 @@
 # Nhóm kc_nt · Phần 1 chẩn đoán Toán 8: phân tích nhân tử và tìm x
 
-Soạn 16/12/2026 theo `toan8/bank/chandoan/BRIEF.md` và `toan8/research/DANG.md` mục 9 (vị trí 10–14). Đã sửa vòng 2 sau giải mù (mục 5; mỗi câu có trường `sua_vong`).
+Soạn 16/12/2026 theo `toan8/bank/chandoan/BRIEF.md` và `toan8/research/DANG.md` mục 9 (vị trí 10–14). Đã sửa vòng 2 sau giải mù (mục 5) và vòng 3 theo hướng **dò gốc** của chị (mục 6). Mỗi câu có trường `sua_vong` và `muc`.
 
-File dữ liệu `kc_nt.json` có **20 câu ở 5 vị trí**, mỗi vị trí 4 câu. Mọi câu lấy từ một câu đề Hà Nội thật trong `de.json` (đều chép đủ nguyên văn). Có 1 câu không có câu gốc đúng dạng riêng (P2-03, xem mục 4).
+File dữ liệu `kc_nt.json` có **27 câu ở 5 vị trí**: KC:P1 4 câu, KC:P2 5, KC:P3 6, KC:P3-2 5, KC:P4 7. Bảng dưới là 20 câu của vòng 1–2; 7 câu thêm ở vòng 3 xem mục 6. Mọi câu lấy từ một câu đề Hà Nội thật trong `de.json` (đều chép đủ nguyên văn). Có 1 câu không có câu gốc đúng dạng riêng (P2-03, xem mục 4).
 
 Bài cho dùng máy tính cầm tay. Máy không làm hộ việc phân tích nhân tử, nên KC:P1–P3 hỏi thẳng dạng tích, lời hỏi dùng đúng câu đề "Phân tích đa thức thành nhân tử." (triệt để là mặc định). KC:P4 không hỏi tập nghiệm, vì máy giải ra ngay.
 
@@ -103,3 +103,27 @@ Năm học viết tắt theo năm thi: "25" là năm học 2025–2026. Thực N
 | P3-01, P32-02: ý chọn cách nhóm làm lộ ý gõ | Đảo thứ tự: ý a gõ dạng tích, ý b chọn cách nhóm. |
 | Lời hỏi P1-03, P2-02, P3-03, P3-04, P4-04a | Mọi ý gõ của P1–P3 hỏi "Phân tích đa thức thành nhân tử."; ý a của P4 hỏi "Phân tích đa thức ở vế trái thành nhân tử.". Đáp án sai chưa triệt để, mã `CHUA_TRIET_DE`, có ở P1-01, P1-02, P1-03 (thêm x(12x + 6)), P3-03, P3-04, P4-03 (thêm 6(3x<sup>2</sup> − x)), P4-04 (thêm x(5x<sup>2</sup> − 20)). P2-02 không có dạng này (vấn đề mở 8). |
 | Số mũ `<sup>` | Mọi chỗ hiển thị dùng `<sup>`; trường máy chấm đọc dùng `^` (vấn đề mở 1). |
+
+## 6. Vòng 3 (16/12 21h): dò gốc
+
+Theo `toan8/review/QUYET-DINH.md` (mục cuối) và `do_thi.json`: mỗi mảnh hỏi câu mức 1 đầu tiên; sai thì hỏi câu mức 1 thứ hai. Mọi câu có `muc`. Câu mức 1 đặt đầu danh sách của vị trí, theo thứ tự hỏi. Câu mức 1 đều một ý, `phut` ≤ 0,75, chỉ cần mảnh trong `can`, và vẫn có đáp án sai theo lỗ hổng.
+
+| Vị trí | Mức 1 (theo thứ tự hỏi) | Mức 2 |
+|---|---|---|
+| KC:P1 (`can` D4) | P1-03 12x<sup>2</sup> + 6x · P1-01 10x + 5x<sup>2</sup>y | P1-02, P1-04 |
+| KC:P2 (`can` H1, H2) | **P2-05 x<sup>2</sup> − 9 (mới, Thạch Thất 24)** · P2-03 x<sup>2</sup> − 6x + 9 · P2-01 9x<sup>2</sup> − 4 | P2-02; P2-04 (cần H4, ngoài `can`) |
+| KC:P3 (`can` P1, P2) | **P3-05 x<sup>2</sup> − 5x + xy − 5y (mới, Nguyễn Trường Tộ 25)** · **P3-06 x<sup>2</sup> − xy + 9x − 9y (mới, Giảng Võ 2 24 TN4, đổi sang gõ)** | P3-02, P3-01, P3-03, P3-04 |
+| KC:P3-2 | **P32-05 x<sup>2</sup> + 2xy + y<sup>2</sup> − 9 (mới, Thạch Thất 24)** · P32-01 x<sup>2</sup> + 4x + 4 − y<sup>2</sup> | P32-04, P32-03, P32-02 |
+| KC:P4 (`can` P1) | **P4-05 chọn tập nghiệm của (x − 4)(x + 7) = 0 (mới, rút gọn câu Thực Nghiệm, `phat-trien`)** · **P4-07 chọn tập nghiệm của 5x(x + 3) − (x + 3)<sup>2</sup> = 0 (mới, Lương Thế Vinh 25 Bài 2b)** | P4-06 x<sup>2</sup> − x = 0 (mới, Nguyễn Công Trứ 24 TN4; mức 2 vì đoán được theo hình thức); P4-01…04 (hai ý; P4-04 còn cần P2) |
+
+`adapt8.js` hỏi mảnh P3 theo kiểu xen kẽ: câu đầu là P3-05 (KC:P3), câu thứ hai là P32-05 (KC:P3-2).
+
+**Kiểm tra:**
+- `gradeAlg`: 27 câu, 0 lỗi.
+- `node --test toan8/web/test-adapt.mjs`: 4/6 qua, gồm các test nhánh đại số "hổng từ gốc D1", "hổng giữa chừng H1 (P1, P4 vẫn đo)" và "lỡ tay một câu".
+- 2 test hỏng ("T3: ít hơn 2 câu", "T4 hỏi trước T3") là do KC:T3 chưa có câu trong `kc_hinh.json` của nhóm khác. Không liên quan kc_nt.
+
+**Vấn đề mở thêm:**
+- **Mức 1 của P4 (P4-05, P4-07) chỉ đo "ra đúng kết quả" với em dùng máy tính cầm tay**: máy giải được (SOLVE hoặc CALC thử từng phương án). Phần "đưa về tích" của P4 đo ở câu trình bày **TB:1** và bài **TL2** (BAI:TL2). Không em dùng máy thì từng phương án sai chỉ ra một lỗ hổng: quên một nghiệm (chia hai vế cho thừa số), sai dấu nghiệm, bỏ ngoặc sai dấu.
+- P4-07: phương án theo lưới 2×2 dấu của hai nghiệm, cộng một phương án một nghiệm; đoán theo hình thức không trúng. P4-06 (4 phương án gốc, phương án đúng là "giống nhất") chuyển xuống mức 2.
+- P2-04 (hiệu hai lập phương) để mức 2, vì `can` của P2 chỉ có H1, H2.

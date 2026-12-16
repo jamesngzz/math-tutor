@@ -1,45 +1,47 @@
 # Nhóm kc_dt · Phần 1 chẩn đoán Toán 8: đa thức và hằng đẳng thức
 
-Soạn 16/12/2026. File dữ liệu `kc_dt.json`: 36 câu ở 9 vị trí. Mỗi câu lấy từ một câu đề thật trong `toan8/research/de.json` (ghi ở `nguon`), đo một mảnh.
+Soạn 16/12/2026. File dữ liệu `kc_dt.json`: 38 câu ở 9 vị trí. Mỗi câu lấy từ một câu đề thật trong `toan8/research/de.json` (ghi ở `nguon`), đo một mảnh.
 
-| Vị trí | Câu | Dạng | Nguồn | Kiểu ý | Bẫy (mã lỗi) |
-|---|---|---|---|---|---|
-| KC:D1 | D1-01 | `D1.thu-gon-tich` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 3, nguyen-van, giu-nguyen | alg/thu-gon | NHAN_SO_MU, QUEN_MU_1, SAI_DAU, CONG_HE_SO |
-| KC:D1 | D1-02 | `D1.nhan-biet` | Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện) (2024–2025) TN Câu 2, nguyen-van, phat-trien | multi | BIEN_LAP, HAI_HE_SO, BIEN_LAP, BIEN_LAP, HE_SO_AN |
-| KC:D1 | D1-03 | `D1.thu-gon-tich` | Đề giữa HK1 Toán 8, THCS Thiên Lộc (2026–2027) TL Bài 1, dung-lai, phat-trien | alg/thu-gon, ans | QUEN_MU_1, QUEN_MU_1_Y, SAI_DAU, CONG_HE_SO, MU_LON_NHAT, NHAN_SO_MU, MU_CUA_X |
-| KC:D1 | D1-04 | `D1.thu-gon-tich` | Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi) – Mã 801 (2025–2026) TN Câu 1, dung-lai, giu-nguyen | alg/thu-gon | SAI_DAU_HE_SO, SAI_DAU_TU_DO, BO_TU_DO, CONG_SO_MU |
-| KC:D3 | D3-01 | `D3.cong-tru` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) TN Câu 2, nguyen-van, giu-nguyen | alg/thu-gon | CHI_DOI_DAU_DAU, SOT_DAU_GIUA, SOT_DAU_CUOI, CONG_HANG_TU_DAU, TRU_NGUOC |
-| KC:D3 | D3-02 | `D3.cong-tru` | Đề giữa HK1 Toán 8, TH&THCS Tiên Dương (2026–2027) TL Bài 2, dung-lai, phat-trien | alg/thu-gon | CHI_DOI_DAU_DAU, TRU_NGUOC, CONG_THAY_TRU, SOT_DAU_CUOI |
-| KC:D3 | D3-03 | `D3.tim-da-thuc` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 13, nguyen-van, phat-trien | alg/thu-gon | CONG_THAY_TRU, CHI_DOI_DAU_DAU, TRU_NGUOC |
-| KC:D3 | D3-04 | `D3.cong-tru` | Đề giữa HK1 Toán 8, THCS Chu Văn An (Thanh Liệt) (2026–2027) TN Câu 4, dung-lai, phat-trien | alg/thu-gon | CONG_SO_MU, HE_SO_AM_1, HE_SO_AM_1_XY, SAI_DAU_TU_DO |
-| KC:D4 | D4-01 | `D4.nhan-da-da` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện) (2024–2025) TL Bài 1b, nguyen-van, giu-nguyen | alg/thu-gon | SOT_TICH, SAI_DAU_TICH, DAU_DAU_CUOI_CUOI, GOP_SAI |
-| KC:D4 | D4-02 | `D4.nhan-don-da` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) TN Câu 1, nguyen-van, giu-nguyen | alg/thu-gon | QUEN_HE_SO_HANG_TU_2, QUEN_MU_1, SAI_DAU |
-| KC:D4 | D4-03 | `D4.tim-x-thu-gon` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ) (2025–2026) Bài II.3a, nguyen-van, phat-trien | alg/thu-gon | CHI_DOI_DAU_DAU, CONG_THAY_TRU, DAU_DAU_CUOI_CUOI, SAI_DAU_TICH |
-| KC:D4 | D4-04 | `D4.tim-x-thu-gon` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) Câu II.1, nguyen-van, phat-trien | alg/thu-gon | DAU_DAU_CUOI_CUOI, SAI_DAU_TICH_1, SAI_DAU_TICH_2, SOT_TICH |
-| KC:D5 | D5-01 | `D5.chia-da-thuc` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện) (2024–2025) TN Câu 2, nguyen-van, giu-nguyen | alg/thu-gon | SAI_DAU_SO_CHIA, SAI_DAU_MOT_HANG_TU, CHI_CHIA_BIEN, CHI_CHIA_HANG_TU_DAU |
-| KC:D5 | D5-02 | `D5.chia-da-thuc` | Đề HK1 Toán 8 (Cánh Diều), Cụm chuyên môn số 14 Hà Nội (2025–2026) TN Câu 3, nguyen-van, doi-so | alg/thu-gon | THIEU_HANG_TU_1, QUEN_CHIA_HE_SO, CHI_CHIA_HE_SO, CHIA_SO_MU |
-| KC:D5 | D5-03 | `D5.chia-don-thuc` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 11, nguyen-van, doi-so | alg/thu-gon | CHIA_SO_MU, QUEN_MU_1, SAI_DAU, CONG_SO_MU |
-| KC:D5 | D5-04 | `D5.chia-da-thuc` | Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ (2025–2026) TN Câu 4, dung-lai, phat-trien | multi | CHIA_SO_MU, THIEU_HANG_TU_1, SAI_DAU, CHI_CHIA_HANG_TU_DAU, BO_DUNG |
-| KC:H1 | H1-01 | `H1.khai-trien` | Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh (2025–2026) TN Câu 1, nguyen-van, giu-nguyen | alg/thu-gon | KHONG_BP_HE_SO, THIEU_HE_SO_2, THIEU_2AB |
-| KC:H1 | H1-02 | `H1.khai-trien` | Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình) (2024–2025) TN Câu 1, nguyen-van, giu-nguyen | alg/thu-gon | BP_HIEU_THANH_HIEU_BP, THIEU_HE_SO_2, KHONG_BP_HE_SO, SAI_DAU |
-| KC:H1 | H1-03 | `H1.khai-trien` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) TN Câu 3, nguyen-van, giu-nguyen | alg/thu-gon | THIEU_HE_SO_2, SAI_DAU_BP, THIEU_2AB, KHONG_BP_HE_SO |
-| KC:H1 | H1-04 | `H1.khai-trien` | Đề giữa HK1 Toán 8, THCS Trịnh Thế Xương (2026–2027) TN Câu 5, dung-lai, phat-trien | two, ans | KHONG_BP_HE_SO, NHAN_2_THAY_BP, THIEU_HE_SO_2, THIEU_2AB, KHONG_BP_HE_SO_Y, BO_HE_SO_Y |
-| KC:H1-2 | H1-2-01 | `H1.dien-khuyet` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện) (2024–2025) TN Câu 3, nguyen-van, giu-nguyen | alg/thu-gon | KHONG_BP_HE_SO, QUEN_BP_BIEN, NHAN_2_THAY_BP |
-| KC:H1-2 | H1-2-02 | `H1.tinh-nhanh` | Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001 (2026–2027) Bài I.3, nguyen-van, phat-trien | alg/nhan-tu | CHUA_CAN_HE_SO, SAI_DAU, NHAM_HIEU_HAI_BP |
-| KC:H1-2 | H1-2-03 | `H1.dien-khuyet` | Đề giữa HK1 Toán 8, Trường Marie Curie (2026–2027) TN Câu 4, dung-lai, phat-trien | alg/nhan-tu | CHUA_CAN_HE_SO, SAI_DAU, NHAM_HIEU_HAI_BP |
-| KC:H1-2 | H1-2-04 | `H1.dien-khuyet` | Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi) – Mã 801 (2025–2026) TN Câu 4, dung-lai, doi-so | alg/thu-gon | QUEN_DAU, THIEU_HE_SO_2, BO_HE_SO |
-| KC:H2 | H2-01 | `H2.viet-thanh-tich` | Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình) (2024–2025) TN Câu 1, nguyen-van, giu-nguyen | alg/nhan-tu | NHAM_BP_HIEU, NHAM_BP_TONG, KHONG_LAY_CAN |
-| KC:H2 | H2-02 | `H2.viet-thanh-tich` | Đề HK1 Toán 8 (Cánh Diều), Cụm chuyên môn số 14 Hà Nội (2025–2026) TN Câu 2, nguyen-van, doi-so | alg/nhan-tu | KHONG_LAY_CAN, CHUA_CAN_HE_SO, NHAM_BP_HIEU |
-| KC:H2 | H2-03 | `H2.khai-trien` | Đề cuối HK1 Toán 8, THCS Giang Biên (phường Việt Hưng) – Đề 01 (2025–2026) TN Câu 2, nguyen-van, giu-nguyen | alg/thu-gon | DAO_THU_TU, KHONG_BP_HE_SO, NHAM_BP_HIEU |
-| KC:H2 | H2-04 | `H2.khai-trien` | Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001 (2026–2027) Bài I.2, nguyen-van, phat-trien | alg/thu-gon | CHI_DOI_DAU_DAU, QUEN_DAU_TRU, KHONG_BP_HE_SO, NHAM_BP_HIEU |
-| KC:H3 | H3-01 | `H3.khai-trien-nhan-biet` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 8, nguyen-van, phat-trien | alg/thu-gon | TONG_HAI_LP, KHONG_LP_HE_SO, QUEN_HE_SO_3, KHONG_BP_HE_SO_GIUA |
-| KC:H3 | H3-02 | `H3.khai-trien-nhan-biet` | Đề giữa HK1 Toán 8, THCS Trịnh Thế Xương (2026–2027) TN Câu 8, dung-lai, phat-trien | alg/thu-gon | HIEU_LP_SAI, SAI_DAU, QUEN_HE_SO_3, SAI_DAU_CUOI |
-| KC:H3 | H3-03 | `H3.tinh-nhanh` | Đề cuối HK1 Toán 8, THCS Đông Mỹ (xã Nam Phù) (2025–2026) TN Câu 3, dung-lai, phat-trien | alg/nhan-tu | CHUA_CAN_HE_SO, SAI_DAU, NHAM_HIEU_HAI_LP |
-| KC:H3 | H3-04 | `H3.rut-gon` | Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ (2025–2026) TN Câu 2, dung-lai, giu-nguyen | alg/thu-gon | HIEU_LP_SAI, SAI_DAU, QUEN_HE_SO_3 |
-| KC:H4 | H4-01 | `H4.nhan-biet` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 14b, nguyen-van, giu-nguyen | alg/nhan-tu | NHAM_LP_TONG, SAI_DAU_NGOAC_2, BP_DU, KHONG_BP_HE_SO |
-| KC:H4 | H4-02 | `H4.nhan-biet` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện) (2024–2025) Bài 2c, nguyen-van, giu-nguyen | alg/thu-gon | NHAM_LP_HIEU, SAI_DAU, LP_THANH_BP |
-| KC:H4 | H4-03 | `H4.nhan-biet` | Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình) (2024–2025) TN Câu 2, nguyen-van, doi-so | alg/thu-gon | BP_DU, SAI_DAU, KHONG_BP_HE_SO |
-| KC:H4 | H4-04 | `H4.rut-gon` | Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh (2025–2026) TN Câu 2, nguyen-van, phat-trien | alg/thu-gon | NHAM_LP_TONG, SAI_DAU, CHI_DOI_DAU_DAU, LP_THANH_BP |
+| Vị trí | Câu | Mức | Phút | Dạng | Nguồn | Kiểu ý | Bẫy (mã lỗi) |
+|---|---|---|---|---|---|---|---|
+| KC:D1 | D1-01 | 1 | 0.75 | `D1.thu-gon-tich` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 3, nguyen-van, giu-nguyen | alg/thu-gon | NHAN_SO_MU, QUEN_MU_1, SAI_DAU, CONG_HE_SO |
+| KC:D1 | D1-02 | 1 | 0.75 | `D1.nhan-biet` | Đề cuối HK1 Toán 8, Phòng GD&ĐT Thạch Thất (đề chung huyện) (2024–2025) TN Câu 2, nguyen-van, phat-trien | multi | BIEN_LAP, HAI_HE_SO, BIEN_LAP, BIEN_LAP, HE_SO_AN |
+| KC:D1 | D1-04 | 1 | 0.75 | `D1.thu-gon-tich` | Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi) – Mã 801 (2025–2026) TN Câu 1, dung-lai, giu-nguyen | alg/thu-gon | SAI_DAU_HE_SO, SAI_DAU_TU_DO, BO_TU_DO, CONG_SO_MU |
+| KC:D1 | D1-03 | 2 | 1.5 | `D1.thu-gon-tich` | Đề giữa HK1 Toán 8, THCS Thiên Lộc (2026–2027) TL Bài 1, dung-lai, phat-trien | alg/thu-gon, ans | QUEN_MU_1, QUEN_MU_1_Y, SAI_DAU, CONG_HE_SO, MU_LON_NHAT, NHAN_SO_MU, MU_CUA_X |
+| KC:D3 | D3-01 | 1 | 0.75 | `D3.cong-tru` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) TN Câu 2, nguyen-van, giu-nguyen | alg/thu-gon | CHI_DOI_DAU_DAU, SOT_DAU_GIUA, SOT_DAU_CUOI, CONG_HANG_TU_DAU, TRU_NGUOC |
+| KC:D3 | D3-04 | 1 | 0.75 | `D3.cong-tru` | Đề giữa HK1 Toán 8, THCS Chu Văn An (Thanh Liệt) (2026–2027) TN Câu 4, dung-lai, phat-trien | alg/thu-gon | CONG_SO_MU, HE_SO_AM_1, HE_SO_AM_1_XY, SAI_DAU_TU_DO |
+| KC:D3 | D3-02 | 2 | 1 | `D3.cong-tru` | Đề giữa HK1 Toán 8, TH&THCS Tiên Dương (2026–2027) TL Bài 2, dung-lai, phat-trien | alg/thu-gon | CHI_DOI_DAU_DAU, TRU_NGUOC, CONG_THAY_TRU, SOT_DAU_CUOI |
+| KC:D3 | D3-03 | 2 | 1.5 | `D3.tim-da-thuc` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 13, nguyen-van, phat-trien | alg/thu-gon | CONG_THAY_TRU, CHI_DOI_DAU_DAU, TRU_NGUOC |
+| KC:D4 | D4-02 | 1 | 0.75 | `D4.nhan-don-da` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) TN Câu 1, nguyen-van, giu-nguyen | alg/thu-gon | QUEN_HE_SO_HANG_TU_2, QUEN_MU_1, SAI_DAU |
+| KC:D4 | D4-05 | 1 | 0.75 | `D4.nhan-da-da` | Đề giữa HK1 Toán 8, TH&THCS Thư Lâm (2026–2027) TL Bài 1b, dung-lai, phat-trien | alg/thu-gon | DAU_DAU_CUOI_CUOI, SAI_DAU_TICH, GOP_SAI_DAU, SAI_DAU_TU_DO |
+| KC:D4 | D4-01 | 2 | 1.5 | `D4.nhan-da-da` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện) (2024–2025) TL Bài 1b, nguyen-van, giu-nguyen | alg/thu-gon | SOT_TICH, SAI_DAU_TICH, DAU_DAU_CUOI_CUOI, GOP_SAI |
+| KC:D4 | D4-03 | 2 | 1.5 | `D4.tim-x-thu-gon` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ) (2025–2026) Bài II.3a, nguyen-van, phat-trien | alg/thu-gon | CHI_DOI_DAU_DAU, CONG_THAY_TRU, DAU_DAU_CUOI_CUOI, SAI_DAU_TICH |
+| KC:D4 | D4-04 | 2 | 1 | `D4.tim-x-thu-gon` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) Câu II.1, nguyen-van, phat-trien | alg/thu-gon | DAU_DAU_CUOI_CUOI, SAI_DAU_TICH_1, SAI_DAU_TICH_2, SOT_TICH |
+| KC:D5 | D5-03 | 1 | 0.75 | `D5.chia-don-thuc` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 11, nguyen-van, doi-so | alg/thu-gon | CHIA_SO_MU, QUEN_MU_1, SAI_DAU, CONG_SO_MU |
+| KC:D5 | D5-02 | 1 | 0.75 | `D5.chia-da-thuc` | Đề HK1 Toán 8 (Cánh Diều), Cụm chuyên môn số 14 Hà Nội (2025–2026) TN Câu 3, nguyen-van, doi-so | alg/thu-gon | THIEU_HANG_TU_1, QUEN_CHIA_HE_SO, CHI_CHIA_HE_SO, CHIA_SO_MU |
+| KC:D5 | D5-01 | 2 | 1 | `D5.chia-da-thuc` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện) (2024–2025) TN Câu 2, nguyen-van, giu-nguyen | alg/thu-gon | SAI_DAU_SO_CHIA, SAI_DAU_MOT_HANG_TU, CHI_CHIA_BIEN, CHI_CHIA_HANG_TU_DAU |
+| KC:D5 | D5-04 | 2 | 1.5 | `D5.chia-da-thuc` | Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ (2025–2026) TN Câu 4, dung-lai, phat-trien | multi | CHIA_SO_MU, THIEU_HANG_TU_1, SAI_DAU, CHI_CHIA_HANG_TU_DAU, BO_DUNG |
+| KC:H1 | H1-01 | 1 | 0.75 | `H1.khai-trien` | Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh (2025–2026) TN Câu 1, nguyen-van, giu-nguyen | alg/thu-gon | KHONG_BP_HE_SO, THIEU_HE_SO_2, THIEU_2AB |
+| KC:H1 | H1-02 | 1 | 0.75 | `H1.khai-trien` | Đề cuối HK1 Toán 8, THCS Giảng Võ 2 (Ba Đình) (2024–2025) TN Câu 1, nguyen-van, giu-nguyen | alg/thu-gon | BP_HIEU_THANH_HIEU_BP, THIEU_HE_SO_2, KHONG_BP_HE_SO, SAI_DAU |
+| KC:H1 | H1-03 | 2 | 1 | `H1.khai-trien` | Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (Ba Đình) (2024–2025) TN Câu 3, nguyen-van, giu-nguyen | alg/thu-gon | THIEU_HE_SO_2, SAI_DAU_BP, THIEU_2AB, KHONG_BP_HE_SO |
+| KC:H1 | H1-04 | 2 | 1 | `H1.khai-trien` | Đề giữa HK1 Toán 8, THCS Trịnh Thế Xương (2026–2027) TN Câu 5, dung-lai, phat-trien | two, ans | KHONG_BP_HE_SO, NHAN_2_THAY_BP, THIEU_HE_SO_2, THIEU_2AB, KHONG_BP_HE_SO_Y, BO_HE_SO_Y |
+| KC:H1-2 | H1-2-01 | 1 | 0.75 | `H1.dien-khuyet` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện) (2024–2025) TN Câu 3, nguyen-van, giu-nguyen | alg/thu-gon | KHONG_BP_HE_SO, QUEN_BP_BIEN, NHAN_2_THAY_BP |
+| KC:H1-2 | H1-2-02 | 1 | 0.75 | `H1.tinh-nhanh` | Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001 (2026–2027) Bài I.3, nguyen-van, phat-trien | alg/nhan-tu | CHUA_CAN_HE_SO, SAI_DAU, NHAM_HIEU_HAI_BP |
+| KC:H1-2 | H1-2-03 | 2 | 1 | `H1.dien-khuyet` | Đề giữa HK1 Toán 8, Trường Marie Curie (2026–2027) TN Câu 4, dung-lai, phat-trien | alg/nhan-tu | CHUA_CAN_HE_SO, SAI_DAU, NHAM_HIEU_HAI_BP |
+| KC:H1-2 | H1-2-04 | 2 | 1 | `H1.dien-khuyet` | Đề cuối HK1 Toán 8, THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi) – Mã 801 (2025–2026) TN Câu 4, dung-lai, doi-so | alg/thu-gon | QUEN_DAU, THIEU_HE_SO_2, BO_HE_SO |
+| KC:H2 | H2-01 | 1 | 0.75 | `H2.viet-thanh-tich` | Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình) (2024–2025) TN Câu 1, nguyen-van, giu-nguyen | alg/nhan-tu | NHAM_BP_HIEU, NHAM_BP_TONG, KHONG_LAY_CAN |
+| KC:H2 | H2-03 | 1 | 0.75 | `H2.khai-trien` | Đề cuối HK1 Toán 8, THCS Giang Biên (phường Việt Hưng) – Đề 01 (2025–2026) TN Câu 2, nguyen-van, giu-nguyen | alg/thu-gon | DAO_THU_TU, KHONG_BP_HE_SO, NHAM_BP_HIEU |
+| KC:H2 | H2-02 | 2 | 1 | `H2.viet-thanh-tich` | Đề HK1 Toán 8 (Cánh Diều), Cụm chuyên môn số 14 Hà Nội (2025–2026) TN Câu 2, nguyen-van, doi-so | alg/nhan-tu | KHONG_LAY_CAN, CHUA_CAN_HE_SO, NHAM_BP_HIEU |
+| KC:H2 | H2-04 | 2 | 1 | `H2.khai-trien` | Đề giữa HK1 Toán 8, THCS Giảng Võ 2 (phường Giảng Võ) – Mã 001 (2026–2027) Bài I.2, nguyen-van, phat-trien | alg/thu-gon | CHI_DOI_DAU_DAU, QUEN_DAU_TRU, KHONG_BP_HE_SO, NHAM_BP_HIEU |
+| KC:H3 | H3-05 | 1 | 0.75 | `H3.khai-trien-nhan-biet` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 14a, nguyen-van, phat-trien | alg/thu-gon | TONG_HAI_LP, QUEN_HE_SO_3, QUEN_BP_B, LP_THANH_BP |
+| KC:H3 | H3-02 | 1 | 0.75 | `H3.khai-trien-nhan-biet` | Đề giữa HK1 Toán 8, THCS Trịnh Thế Xương (2026–2027) TN Câu 8, dung-lai, phat-trien | alg/thu-gon | HIEU_LP_SAI, SAI_DAU, QUEN_HE_SO_3, SAI_DAU_CUOI |
+| KC:H3 | H3-01 | 2 | 1.5 | `H3.khai-trien-nhan-biet` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 8, nguyen-van, phat-trien | alg/thu-gon | TONG_HAI_LP, KHONG_LP_HE_SO, QUEN_HE_SO_3, KHONG_BP_HE_SO_GIUA |
+| KC:H3 | H3-03 | 2 | 1 | `H3.tinh-nhanh` | Đề cuối HK1 Toán 8, THCS Đông Mỹ (xã Nam Phù) (2025–2026) TN Câu 3, dung-lai, phat-trien | alg/nhan-tu | CHUA_CAN_HE_SO, SAI_DAU, NHAM_HIEU_HAI_LP |
+| KC:H3 | H3-04 | 2 | 1 | `H3.rut-gon` | Đề cuối HK1 Toán 8, THCS Nguyễn Trường Tộ (2025–2026) TN Câu 2, dung-lai, giu-nguyen | alg/thu-gon | HIEU_LP_SAI, SAI_DAU, QUEN_HE_SO_3 |
+| KC:H4 | H4-02 | 1 | 0.75 | `H4.nhan-biet` | Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Thanh Trì (đề chung huyện) (2024–2025) Bài 2c, nguyen-van, giu-nguyen | alg/thu-gon | NHAM_LP_HIEU, SAI_DAU, LP_THANH_BP |
+| KC:H4 | H4-03 | 1 | 0.75 | `H4.nhan-biet` | Đề khảo sát cuối HK1 Toán 8, THCS Nguyễn Công Trứ (Ba Đình) (2024–2025) TN Câu 2, nguyen-van, doi-so | alg/thu-gon | BP_DU, SAI_DAU, KHONG_BP_HE_SO |
+| KC:H4 | H4-01 | 2 | 1 | `H4.nhan-biet` | Đề cuối HK1 Toán 8, THCS Hát Môn (xã Hát Môn) (2025–2026) TN Câu 14b, nguyen-van, giu-nguyen | alg/nhan-tu | NHAM_LP_TONG, SAI_DAU_NGOAC_2, BP_DU, KHONG_BP_HE_SO |
+| KC:H4 | H4-04 | 2 | 1 | `H4.rut-gon` | Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh (2025–2026) TN Câu 2, nguyen-van, phat-trien | alg/thu-gon | NHAM_LP_TONG, SAI_DAU, CHI_DOI_DAU_DAU, LP_THANH_BP |
 
 ## 1. Vì sao các vị trí này, đo thế nào
 
@@ -100,7 +102,22 @@ Không ý nào hỏi một con số mà máy bấm ra:
 
 Mỗi câu sửa có trường `sua_vong`. Sau sửa: `/tmp/t8-dt/final.mjs` chạy `gradeAlg` trên file JSON cuối: 225 lần gõ (đáp án, chap_nhan, đáp án sai), 0 lỗi; ý chọn/số qua bộ chấm lớp 6 đúng hết.
 
-## 6. Kiểm tra
+## 6. Sửa vòng 3 (16/12 21h, dò gốc thích ứng)
+
+Founder đổi mục tiêu: bài chẩn đoán dò gốc theo `do_thi.json` (từ gốc lên; mỗi mảnh hỏi câu mức 1 đầu tiên, sai thì câu mức 1 thứ hai; tối đa 30 phút). Mọi câu có trường `muc`. Trong mỗi vị trí, câu mức 1 đứng đầu (thứ tự trong file = thứ tự hỏi).
+
+- **Mức 1** gồm 19 câu: một thao tác của đúng mảnh đó, mức cơ bản, `phut` 0.75, không bẫy kép, chỉ cần các mảnh trong `can`.
+  - D1: 3 câu. Tám vị trí còn lại: mỗi vị trí 2 câu.
+  - Câu H1 mức 1 chỉ khai triển (2x + 3)², (x − 2y)².
+  - Câu D3 mức 1 chỉ cộng hoặc trừ, không nhân.
+- **Mức 2** gồm 19 câu: dài, nhiều bẫy, hoặc cần mảnh khác. Ví dụ D4-03 và H2-04 có dấu trừ trước tích (cần D3); H3-04 và H4-04 là bài rút gọn. Lý do của từng câu ghi trong `sua_vong`.
+- **Câu mới (2 câu):**
+  - **D4-05** (x + 2)(x − 3): mô tả trang Thư Lâm GK "Nhân đa thức với đa thức". Mã lỗi: đầu-đầu cuối-cuối, sai dấu tích, gộp sai dấu, sai dấu tự do.
+  - **H3-05** khai triển (x + 3)³: rút từ Hát Môn TN14a M = (x + 3)³ − (x + 9)(x² + 3). Mã lỗi: TONG_HAI_LP, QUEN_HE_SO_3, QUEN_BP_B, LP_THANH_BP.
+- **Thời gian:** tổng phút của các câu mức 1 là 14,25; cả ngân hàng nhóm là 36,25. Khối này trong bài dò gốc có 8 mảnh. Em đúng hết: 8 × 0,75 = 6 phút. Em sai câu đầu ở mọi mảnh: tối đa 12 phút.
+- **`node --test toan8/web/test-adapt.mjs`:** 4/6 qua. 2 bài lỗi đều do mảnh T3 (nhóm hình chưa có đủ 2 câu, T4 hỏi trước T3), không phải do kc_dt.
+
+## 7. Kiểm tra
 
 Chạy `python3 /tmp/t8-dt/build.py`:
 - sympy khai triển hoặc phân tích lại từng đề, độc lập với lời giải;
