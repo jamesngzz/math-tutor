@@ -67,7 +67,10 @@ const titleOf = (v) => {
   const k = v.split(':')[1];
   const nn = nenOfSlot(v);
   if (nn) return `${nn.ma} · ${nn.ten}`;
-  if (v.startsWith('KC:')) return `${k} · ${MANH[k.replace(/-\d+$/, '')] || ''}`.trim();
+  if (v.startsWith('KC:')) {
+    const b = k.replace(/-\d+$/, '');
+    return `${k} · ${MANH[b] || (GM[b] && GM[b].ten) || ''}`.trim();
+  }
   if (v.startsWith('TB:')) return k === '0' ? 'Lời giải đủ điểm' : `${k}. ${TBL[k] || 'Loại lỗi ' + k}`;
   const first = ITEMS[BY[v][0]];
   const VT = (RAW.bai && RAW.bai.quy_uoc && RAW.bai.quy_uoc.vi_tri) || {};

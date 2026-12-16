@@ -648,108 +648,6 @@
    "muc": 1,
    "phut": 0.5,
    "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
-   "id": "NEN-TG-02",
-   "vi_tri": "NEN:TG",
-   "dang": "N_TG.tam-giac-can",
-   "nguon": {
-    "de": "Đề cuối HK1 Toán 7, THCS Ngọc Thụy (Hà Nội)",
-    "nam_hoc": "2025–2026",
-    "cau": "Bài biển báo",
-    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
-    "nguyen_van": "Một biển báo giao thông có hình tam giác MNP với số đo các góc ở đỉnh N và đỉnh P đều bằng 50 (N = P = 50) …",
-    "do_tin_cay": "trich-trang",
-    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Phát triển ngược chiều câu gốc: biết góc ở đỉnh của tam giác cân, tính góc ở đáy."
-   },
-   "da_doi": "Câu gốc cho hai góc đáy bằng nhau, tính góc ở đỉnh. Đổi chiều (một thao tác): tam giác cân biết góc ở đỉnh, tính một góc ở đáy.",
-   "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 130 (180° − 50°, quên chia đôi), 50 (coi góc đáy bằng góc đỉnh), 40 (90° − 50°).",
-   "de_bai": "Cho tam giác ABC cân tại A có góc A = 50°. Tính góc B (độ).",
-   "hinh": {
-    "mo_ta": "Tam giác ABC cân tại A (ghi trong đề; A ở trên), ghi góc A = 50°.",
-    "diem": {
-     "A": [
-      2,
-      4.289
-     ],
-     "B": [
-      0,
-      0
-     ],
-     "C": [
-      4,
-      0
-     ]
-    },
-    "doan": [
-     [
-      "A",
-      "B"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "C",
-      "A"
-     ]
-    ],
-    "goc": [
-     {
-      "dinh": "A",
-      "tu": "B",
-      "den": "C",
-      "text": "50°"
-     }
-    ],
-    "vuong": [],
-    "nhan": []
-   },
-   "y": [
-    {
-     "nhan": "",
-     "hoi": "Góc B = ? (chỉ gõ số)",
-     "kieu": "ans",
-     "dap_an": "65",
-     "chap_nhan": [
-      "65°",
-      "65 độ"
-     ],
-     "loi_giai": [
-      "Tam giác cân tại A nên góc B = góc C = (180° − 50°) : 2 = 65°."
-     ],
-     "dap_an_sai": [
-      {
-       "dap_an": "130",
-       "ma": "QUEN_CHIA_DOI",
-       "lo_hong": "Lấy 180° − 50° nhưng quên chia đôi cho hai góc đáy."
-      },
-      {
-       "dap_an": "50",
-       "ma": "DAY_BANG_DINH",
-       "lo_hong": "Coi góc ở đáy bằng góc ở đỉnh."
-      },
-      {
-       "dap_an": "40",
-       "ma": "LAY_PHU",
-       "lo_hong": "Lấy 90° − 50°."
-      }
-     ],
-     "manh": "N_TG",
-     "dang": "N_TG.tam-giac-can"
-    }
-   ],
-   "kieu_hong": [
-    "Một phép tính (180 − 40) : 2; máy tính cầm tay không chọn phép tính hộ.",
-    "Hình không có kí hiệu cạnh bằng nhau (renderer chưa có), nên \"cân tại A\" ghi trong đề."
-   ],
-   "kiem_tra": "Toạ độ: góc A = 50,0°, AB = AC; góc B = 65°. Đáp án sai khác nhau. (Góc đỉnh 40° thì nhãn đè cạnh nên dùng 50°.)"
-  },
-  {
-   "quan_he": "phat-trien",
-   "muc": 1,
-   "phut": 0.5,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
    "id": "NEN-TG-03",
    "vi_tri": "NEN:TG",
    "dang": "N_TG.tong-ba-goc",
@@ -857,60 +755,102 @@
    "muc": 1,
    "phut": 0.5,
    "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
-   "id": "NEN-TLT-01",
-   "vi_tri": "NEN:TLT",
-   "dang": "N_TLT.tim-x",
+   "id": "NEN-TG-02",
+   "vi_tri": "NEN:TG",
+   "dang": "N_TG.tam-giac-can",
    "nguon": {
-    "de": "Đề cuối HK1 Toán 7, THCS Ái Mộ (Hà Nội)",
+    "de": "Đề cuối HK1 Toán 7, THCS Ngọc Thụy (Hà Nội)",
     "nam_hoc": "2025–2026",
-    "cau": "Bài toán chia tỉ lệ",
-    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
-    "nguyen_van": "Số quyển vở của ba lớp góp được theo thứ tự tỉ lệ với ba số 8, 7, 6. (tổng 735 quyển; tính số vở mỗi lớp)",
+    "cau": "Bài biển báo",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.html",
+    "nguyen_van": "Một biển báo giao thông có hình tam giác MNP với số đo các góc ở đỉnh N và đỉnh P đều bằng 50 (N = P = 50) …",
     "do_tin_cay": "trich-trang",
-    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Tách một thao tác từ bài dãy tỉ số: hai đại lượng tỉ lệ, biết một, tìm một (tỉ lệ thức)."
+    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Phát triển ngược chiều câu gốc: biết góc ở đỉnh của tam giác cân, tính góc ở đáy."
    },
-   "da_doi": "Câu gốc chia 735 theo 8 : 7 : 6 (dãy tỉ số, nhiều bước). Tách một thao tác: hai lớp tỉ lệ với 8 và 7, biết lớp 7A, tìm lớp 7B.",
+   "da_doi": "Câu gốc cho hai góc đáy bằng nhau, tính góc ở đỉnh. Đổi chiều (một thao tác): tam giác cân biết góc ở đỉnh, tính một góc ở đáy.",
    "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 960/7 ≈ 137,1 (đảo tỉ số), 15 (dừng ở 120 : 8), 119 (trừ hiệu 8 − 7).",
-   "de_bai": "Số quyển vở hai lớp 7A, 7B góp được tỉ lệ với 8 và 7. Lớp 7A góp được 120 quyển. Lớp 7B góp được bao nhiêu quyển?",
-   "hinh": null,
+   "tren_may": "Gõ số. Mỗi lỗi một số: 130 (180° − 50°, quên chia đôi), 50 (coi góc đáy bằng góc đỉnh), 40 (90° − 50°).",
+   "de_bai": "Cho tam giác ABC cân tại A có góc A = 50°. Tính góc B (độ).",
+   "hinh": {
+    "mo_ta": "Tam giác ABC cân tại A (ghi trong đề; A ở trên), ghi góc A = 50°.",
+    "diem": {
+     "A": [
+      2,
+      4.289
+     ],
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      4,
+      0
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ]
+    ],
+    "goc": [
+     {
+      "dinh": "A",
+      "tu": "B",
+      "den": "C",
+      "text": "50°"
+     }
+    ],
+    "vuong": [],
+    "nhan": []
+   },
    "y": [
     {
      "nhan": "",
-     "hoi": "Số vở lớp 7B (chỉ gõ số)",
+     "hoi": "Góc B = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "105",
+     "dap_an": "65",
      "chap_nhan": [
-      "105 quyển"
+      "65°",
+      "65 độ"
      ],
      "loi_giai": [
-      "x/7 = 120/8 ⇒ x = 120 · 7 : 8 = 105 (quyển)."
+      "Tam giác cân tại A nên góc B = góc C = (180° − 50°) : 2 = 65°."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "960/7",
-       "ma": "DAO_TI_SO",
-       "lo_hong": "Đảo tỉ số: x = 120 · 8 : 7 (≈ 137,1)."
+       "dap_an": "130",
+       "ma": "QUEN_CHIA_DOI",
+       "lo_hong": "Lấy 180° − 50° nhưng quên chia đôi cho hai góc đáy."
       },
       {
-       "dap_an": "15",
-       "ma": "DUNG_GIUA",
-       "lo_hong": "Tính 120 : 8 rồi dừng (chưa nhân 7)."
+       "dap_an": "50",
+       "ma": "DAY_BANG_DINH",
+       "lo_hong": "Coi góc ở đáy bằng góc ở đỉnh."
       },
       {
-       "dap_an": "119",
-       "ma": "TRU_HIEU",
-       "lo_hong": "Lấy 120 − (8 − 7): cộng trừ thay vì tỉ lệ."
+       "dap_an": "40",
+       "ma": "LAY_PHU",
+       "lo_hong": "Lấy 90° − 50°."
       }
      ],
-     "manh": "N_TLT",
-     "dang": "N_TLT.tim-x"
+     "manh": "N_TG",
+     "dang": "N_TG.tam-giac-can"
     }
    ],
    "kieu_hong": [
-    "Đáp án sai 960/7 không hữu hạn: cần so gần đúng (137,1)."
+    "Một phép tính (180 − 40) : 2; máy tính cầm tay không chọn phép tính hộ.",
+    "Hình không có kí hiệu cạnh bằng nhau (renderer chưa có), nên \"cân tại A\" ghi trong đề."
    ],
-   "kiem_tra": "Fraction: 120·7/8 = 105; 120·8/7 = 960/7; 120/8 = 15."
+   "kiem_tra": "Toạ độ: góc A = 50,0°, AB = AC; góc B = 65°. Đáp án sai khác nhau. (Góc đỉnh 40° thì nhãn đè cạnh nên dùng 50°.)"
   },
   {
    "quan_he": "phat-trien",
@@ -971,6 +911,66 @@
     "Một thao tác; máy tính cầm tay bấm được 5 · 12 : 3 nhưng không lập tỉ lệ hộ."
    ],
    "kiem_tra": "Fraction: 5·12/3 = 20; 3·12/5 = 36/5 = 7,2."
+  },
+  {
+   "quan_he": "phat-trien",
+   "muc": 1,
+   "phut": 0.5,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
+   "id": "NEN-TLT-01",
+   "vi_tri": "NEN:TLT",
+   "dang": "N_TLT.tim-x",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 7, THCS Ái Mộ (Hà Nội)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài toán chia tỉ lệ",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Số quyển vở của ba lớp góp được theo thứ tự tỉ lệ với ba số 8, 7, 6. (tổng 735 quyển; tính số vở mỗi lớp)",
+    "do_tin_cay": "trich-trang",
+    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Tách một thao tác từ bài dãy tỉ số: hai đại lượng tỉ lệ, biết một, tìm một (tỉ lệ thức)."
+   },
+   "da_doi": "Câu gốc chia 735 theo 8 : 7 : 6 (dãy tỉ số, nhiều bước). Tách một thao tác: hai lớp tỉ lệ với 8 và 7, biết lớp 7A, tìm lớp 7B.",
+   "ban_giay": "Tự luận lớp 7.",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 960/7 ≈ 137,1 (đảo tỉ số), 15 (dừng ở 120 : 8), 119 (trừ hiệu 8 − 7).",
+   "de_bai": "Số quyển vở hai lớp 7A, 7B góp được tỉ lệ với 8 và 7. Lớp 7A góp được 120 quyển. Lớp 7B góp được bao nhiêu quyển?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Số vở lớp 7B (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "105",
+     "chap_nhan": [
+      "105 quyển"
+     ],
+     "loi_giai": [
+      "x/7 = 120/8 ⇒ x = 120 · 7 : 8 = 105 (quyển)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "960/7",
+       "ma": "DAO_TI_SO",
+       "lo_hong": "Đảo tỉ số: x = 120 · 8 : 7 (≈ 137,1)."
+      },
+      {
+       "dap_an": "15",
+       "ma": "DUNG_GIUA",
+       "lo_hong": "Tính 120 : 8 rồi dừng (chưa nhân 7)."
+      },
+      {
+       "dap_an": "119",
+       "ma": "TRU_HIEU",
+       "lo_hong": "Lấy 120 − (8 − 7): cộng trừ thay vì tỉ lệ."
+      }
+     ],
+     "manh": "N_TLT",
+     "dang": "N_TLT.tim-x"
+    }
+   ],
+   "kieu_hong": [
+    "Đáp án sai 960/7 không hữu hạn: cần so gần đúng (137,1)."
+   ],
+   "kiem_tra": "Fraction: 120·7/8 = 105; 120·8/7 = 960/7; 120/8 = 15."
   },
   {
    "quan_he": "phat-trien",

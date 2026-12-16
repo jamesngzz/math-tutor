@@ -168,10 +168,10 @@ function srcHTML(c) {
   else {
     const tin = /nguyen/.test(n.do_tin_cay || '') ? 'đọc nguyên văn' : 'dựng lại từ lời giải';
     h += `<div><b>Câu gốc:</b> ${esc([n.de, n.nam_hoc, n.cau && 'câu ' + n.cau].filter(Boolean).join(' · '))} <span class="tag">${tin}</span>${n.url ? ` <a href="${esc(n.url)}" target="_blank" rel="noopener">mở đề</a>` : ''}</div>`;
-    if (n.nguyen_van) h += `<blockquote>${esc(n.nguyen_van)}</blockquote>`;
+    if (n.nguyen_van) h += `<blockquote>${rich(n.nguyen_van)}</blockquote>`;
   }
   if (c.quan_he || c.da_doi)
-    h += `<div><b>Quan hệ:</b> ${esc(QH[c.quan_he] || c.quan_he || '')}${c.da_doi ? ' · ' + esc(c.da_doi) : ''}</div>`;
+    h += `<div><b>Quan hệ:</b> ${rich(QH[c.quan_he] || c.quan_he || '')}${c.da_doi ? ' · ' + rich(c.da_doi) : ''}</div>`;
   const kh = list(c.kieu_hong);
   if (kh.length)
     h += `<details><summary>Kiểu hỏng đã chặn (${kh.length})</summary><ul>${kh.map((z) => `<li>${esc(typeof z === 'string' ? z : JSON.stringify(z))}</li>`).join('')}</ul></details>`;

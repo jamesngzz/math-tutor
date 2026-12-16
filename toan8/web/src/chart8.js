@@ -6,9 +6,9 @@ const esc = (s) =>
 const MAU = ['#2f6f4f', '#d08a2e', '#4a78b0', '#a04848'];
 
 function nice(max) {
-  const p = 10 ** Math.floor(Math.log10(max || 1));
-  for (const k of [1, 2, 2.5, 5, 10]) if (max <= k * p * 5) return k * p;
-  return 2 * p * 5;
+  const p = 10 ** (Math.floor(Math.log10(max || 1)) - 1);
+  for (const k of [1, 2, 2.5, 5, 10, 20, 25, 50, 100]) if (max / (k * p) <= 6) return k * p;
+  return 100 * p;
 }
 
 export function chartSVG(bd) {
@@ -19,7 +19,8 @@ export function chartSVG(bd) {
   const step = nice(line ? Math.max(...all) - Math.min(...all) || Math.max(...all) : Math.max(...all));
   const y0 = line ? Math.max(0, Math.floor(Math.min(...all) / step) * step - step) : 0;
   const y1 = Math.ceil(Math.max(...all) / step) * step + (bd.ghi_so_tren_cot ? step * 0.3 : 0);
-  const W = Math.max(360, 70 + n * 64),
+  const cw = Math.max(48, 8 + 7 * Math.max(...bd.truc_ngang.map((t) => String(t).length)));
+  const W = Math.max(360, 72 + n * cw),
     H = 280,
     L = 56,
     R = 16,
@@ -29,7 +30,7 @@ export function chartSVG(bd) {
     ph = H - T - B;
   const X = (i) => L + (pw * (i + 0.5)) / n;
   const Y = (v) => T + ph - (ph * (v - y0)) / (y1 - y0);
-  let s = `<svg class="chart8" viewBox="0 0 ${W} ${H + (bd.day.length > 1 ? 22 : 0)}" xmlns="http://www.w3.org/2000/svg" font-size="12" font-family="inherit">`;
+  let s = `<svg class="chart8" style="width:100%;max-width:${W}px;display:block" viewBox="0 0 ${W} ${H + (bd.day.length > 1 ? 22 : 0)}" xmlns="http://www.w3.org/2000/svg" font-size="12" font-family="inherit"><style>.chart8 text{font-size:12px !important}</style>`;
   if (bd.tieu_de)
     s += `<text x="${W / 2}" y="18" text-anchor="middle" font-weight="600">${esc(bd.tieu_de)}</text>`;
   for (let v = y0; v <= y1 + 1e-9; v += step) {
