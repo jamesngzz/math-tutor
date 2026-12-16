@@ -8,14 +8,14 @@ Chị Nam chốt 16/12: đầu bài ghi **"không dùng máy tính cầm tay"**.
 
 | Vị trí | Mảnh | Số câu | Kiểu | Bẫy của từng câu |
 |---|---|---|---|---|
-| KC:N2 | Tính hợp lí | 4 | chọn bước biến đổi | 01 nhóm tròn trăm (4 phương án cùng giá trị) · 02 số hạng ẩn ·1 · 03 thừa số chung ẩn qua hai bước · 04 đặt chung cho số hạng không có thừa số đó |
+| KC:N2 | Tính hợp lí | 4 | chọn bước biến đổi / cách nhóm | 01 nhóm tròn trăm (4 phương án cùng giá trị) · 02 số hạng ẩn ·1 · 03 thừa số chung ẩn qua hai bước · 04 nhóm số hạng có dấu trừ (vòng 4) |
 | KC:N3 | Lũy thừa | 4 | gõ lũy thừa có ghi cơ số (2), gõ số (1), chọn nhiều (1) | 01 nhân, 25 = 5² ẩn · 02 chia (chia/cộng số mũ) · 03 giá trị 3⁴ (3·4, 3 + 4, 4³) · 04 quy tắc, có a⁰ và 1ⁿ |
 | KC:N4 | Thứ tự thực hiện | 3 | chọn (1), gõ số (2) | 01 thứ tự ngoặc · 02 chia trước, cộng trừ từ trái sang · 03 lũy thừa trước nhân |
 | KC:N5 | Tìm x trong N | 4 (12 ý) | tìm x từng bước, mỗi ý gõ một số | số trừ có ngoặc (3 bước) · số bị chia lồng ngoặc (4 bước) · cơ số lũy thừa (3 bước, bước 2 đo N3) · ẩn ở số mũ (2 bước, bước 2 đo N3) |
 | KC:C2 | Dấu hiệu chia hết | 3 | gõ tập chữ số | chia hết 3, nhiều giá trị · chia hết 9 · hai chữ số, kết hợp 2, 3, 5 |
 | KC:C5 | ƯC, ƯCLN, tối giản | 3 | gõ tập / số / phân số | ƯC trong khoảng · ƯCLN từ dạng phân tích · rút gọn 84/126 (dừng sớm ra phân số chưa tối giản) |
-| KC:C6 | BC, BCNN | 3 | gõ số / tập | BCNN từ dạng phân tích · BC trong khoảng · liệt kê BC khác 0 |
-| KC:C7 | Bài thực tế | 4 | (a) chọn mô hình, (b) đáp số | BC trong khoảng · ƯCLN chia quà (+ ý c mỗi túi) · BCNN chu kì · BC trừ phần thiếu |
+| KC:C6 | BC, BCNN | 3 | gõ số / tập | BCNN từ dạng phân tích · mẫu chung nhỏ nhất khi quy đồng (vòng 4) · liệt kê BC khác 0 |
+| KC:C7 | Bài thực tế | 4 | (a) chọn khẳng định đúng về số cần tìm, (b) đáp số | BC trong khoảng · ƯCLN chia quà (+ ý c mỗi túi) · BCNN chu kì · BC trừ phần thiếu |
 
 **Nguồn:**
 - 26 câu lấy từ `toan6/research/de.json`:
@@ -98,3 +98,23 @@ Script cũng kiểm:
 - đáp án sai không trùng đáp án đúng, và không trùng nhau;
 - phương án của câu chọn chứa đủ đáp án;
 - `do_tin_cay` lấy lại theo de.json.
+
+## Vòng 4 (16/12, sau giải mù lại: `toan6/review/GIAI-MU-2026-12-16.md`)
+| Câu | Đã sửa |
+|---|---|
+| C7-01 | viết lại phương án ý a: 5 khẳng định ngắn cùng độ dài (x chia hết cho cả ba số / x bằng BCNN / ba số chia hết cho x / x bằng ƯCLN / x chia hết cho tích), bỏ chú thích "không nhất thiết", bộ riêng của câu; hỏi điều suy ra từ điều kiện xếp hàng để tách rõ BCNN và một bội chung. |
+| C7-02 | viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả hai / chỉ ƯCLN / chỉ BCNN / ước của tổng / chỉ ước của 48); bỏ chú thích; từ khoá "nhiều nhất" không còn chỉ ra đáp án. |
+| C7-03 | viết lại ý a: t là một lần cùng sáng bất kì, chọn khẳng định luôn đúng (chia hết cho cả ba / bằng BCNN / ba số chia hết cho t / bằng ƯCLN / chia hết cho tổng); câu ngắn cùng độ dài, bỏ chú thích; chữ "ít nhất" chỉ còn ở ý b. |
+| C7-04 | viết lại ý a: 6 khẳng định kí hiệu (x + 3 ∈ BC / x − 3 ∈ BC / x ∈ BC / x ∈ ƯC / x + 3 = BCNN / x = BCNN + 3), bộ riêng của câu, cùng độ dài, bỏ chú thích. |
+| N2-02 | sắp lại phương án theo lưới lỗi (1 hay 38 × trong hay ngoài ngoặc, thêm quên số hạng, cộng thừa số chung), câu hỏi nói rõ "cho cả ba số hạng"; bỏ 38·(64 + 37 − 0). |
+| N2-03 | sắp lại theo lưới 2×2 dấu ở bước gộp × dấu ở bước đặt thừa số chung (thêm DOI_CHO_MAT_DAU, SAI_DAU_HAI_BUOC; bỏ QUEN_NGOAC và phương án ngắn GOP_KHONG_CHUNG để lưới cân). |
+| N2-04 | đổi sang biến thể khác của N2 (nhóm số hạng có dấu trừ: 468 − 127 + 532 − 73) để không trùng thao tác đặt thừa số chung với N2-02; phương án theo lưới 2×2. |
+| N3-04 | bỏ cặp loại trừ nhau 2³·2⁴ = 2⁷ / = 2¹²: thay đẳng thức nhân sai bằng 3⁵·3² = 3¹⁰, thêm đẳng thức chia đúng 5⁸ : 5⁴ = 5⁴ (7 phương án, 3 đúng). |
+| N4-01 | sắp lại phương án theo lưới: đủ 6 thứ tự của ba loại ngoặc, mỗi vị trí mỗi loại 2 lần; mỗi phương án sai một mã (bỏ mã NGOAC_LON_XON lặp). |
+| C6-02 | đổi sang biến thể khác của C6: mẫu chung nhỏ nhất khi quy đồng 5/8; 7/12; 4/15 (đáp số 120), để không trùng thao tác "BC trong khoảng / dưới một số" với C6-03 và không trùng số với B3-01. |
+
+- C7 ý a: mỗi câu một bộ phương án riêng (không còn 5 phương án chung có chú thích "(không nhất thiết là …)"). Ranh giới BCNN / một bội chung tách bằng cách hỏi điều luôn đúng về MỘT giá trị: C7-01, C7-04 hỏi điều suy ra về số thật của bài; C7-02 hỏi tập tất cả số túi chia được (chưa cần nhiều nhất); C7-03 hỏi về một lần cùng sáng bất kì. Chữ "nhiều nhất/ít nhất" chỉ còn ở ý b.
+- Bảng vị trí ở đầu file đã cập nhật cho KC:N2 (N2-04 nhóm số hạng có dấu trừ), KC:C6 (C6-02 mẫu chung nhỏ nhất), KC:C7.
+- C6-02, N2-04 giữ `nguon` cũ theo luật vòng 4 (không đổi nguồn); `quan_he` = phat-trien, lý do ghi trong `da_doi`. Dạng mẫu chung nhỏ nhất có trong đề cương Giảng Võ 2 (KIEN-THUC-HK1.md), chưa thấy trong 37 đề đã đọc — chị xem có giữ không.
+- Thử đoán theo hình thức sau khi sửa (`/tmp/fix6/guess.mjs`: giống các phương án khác nhất / dài nhất / lạc nhất / ngắn nhất): C7-01…04, N2-02 đều trượt; N2-03 (lưới 2×2), N2-04, N4-01 (đủ 6 hoán vị) bằng đúng mức ngẫu nhiên.
+- Kiểm tra: `/tmp/fix6/verify.py` giải lại độc lập mọi câu trên; kết quả ghi trong `kiem_tra` từng câu.

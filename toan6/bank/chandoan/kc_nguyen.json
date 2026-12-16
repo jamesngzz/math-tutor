@@ -190,7 +190,7 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Gộp các khẳng định so sánh của Đỗ Ngọc Du (TN2), Ngô Gia Tự 25–26 (TN2: \"– 8 < 1; 0 < – 1; – 3 < – 8\") và Ngô Sĩ Liên 24–25 (TN3: \"Số nguyên âm lớn nhất có hai chữ số là -99\"); bỏ khẳng định về ước (mảnh Z8) và số đối (Z1) để câu chỉ đo so sánh. Đổi thành chọn nhiều, không báo số khẳng định đúng. Bỏ cặp khẳng định '−10' / '−99' cùng là 'số âm lớn nhất có hai chữ số' (mâu thuẫn nhau nên suy ra được bằng logic phương án); thay (f) bằng −99 < −100.",
+   "da_doi": "Gộp các khẳng định so sánh của Đỗ Ngọc Du (TN2), Ngô Gia Tự 25–26 (TN2: \"– 8 < 1; 0 < – 1; – 3 < – 8\") và Ngô Sĩ Liên 24–25 (TN3: \"Số nguyên âm lớn nhất có hai chữ số là -99\"); bỏ khẳng định về ước (mảnh Z8) và số đối (Z1) để câu chỉ đo so sánh. Đổi thành chọn nhiều, không báo số khẳng định đúng. Bỏ cặp khẳng định '−10' / '−99' cùng là 'số âm lớn nhất có hai chữ số' (mâu thuẫn nhau nên suy ra được bằng logic phương án); thay (f) bằng −99 < −100. Vòng 4: khẳng định (e) đổi từ −102 > −114 thành −47 > −74, vì −102 và −114 trùng số liệu bảng nhiệt độ của Z2-04.",
    "ban_giay": "Trắc nghiệm 'chọn khẳng định sai', mỗi câu gốc chỉ 4 khẳng định, trộn số đối, ước, so sánh.",
    "tren_may": "Gộp 6 khẳng định chỉ về thứ tự trong Z, chọn tất cả cái đúng.",
    "de_bai": "Chọn tất cả các khẳng định đúng.",
@@ -210,7 +210,7 @@
       "b": "−3 < −8",
       "c": "Số nguyên âm nhỏ nhất là −1.",
       "d": "Số nguyên âm lớn nhất có hai chữ số là −10.",
-      "e": "−102 > −114",
+      "e": "−47 > −74",
       "f": "−99 < −100"
      },
      "loi_giai": [
@@ -218,7 +218,7 @@
       "(b) −3 < −8: sai, vì −3 > −8.",
       "(c) Số nguyên âm nhỏ nhất là −1: sai, không có số nguyên âm nhỏ nhất; −1 là số nguyên âm LỚN nhất.",
       "(d) Số nguyên âm lớn nhất có hai chữ số là −10: đúng.",
-      "(e) −102 > −114: đúng.",
+      "(e) −47 > −74: đúng (47 < 74 nên −47 > −74).",
       "(f) −99 < −100: sai, vì −99 > −100."
      ],
      "dap_an_sai": [
@@ -240,7 +240,7 @@
       {
        "dap_an": "bỏ e",
        "ma": "AM_NHU_N",
-       "lo_hong": "Không nhận ra −102 > −114."
+       "lo_hong": "Không nhận ra −47 > −74 (so phần số như số tự nhiên: 74 > 47)."
       }
      ],
      "manh": "Z2"
@@ -253,7 +253,8 @@
     "Các khẳng định độc lập nhau, không cặp nào loại trừ lẫn nhau."
    ],
    "phut": 2,
-   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): so sánh trực tiếp: −47 > −74 đúng; tập đúng {a, d, e} không đổi; không còn số −102, −114 (trùng Z2-04).",
+   "sua_vong": "4 (16/12): đổi khẳng định (e) thành −47 > −74 (vẫn đúng), không trùng −102, −114 với Z2-04."
   },
   {
    "id": "Z2-04",
@@ -1083,13 +1084,13 @@
    "quan_he": "phat-trien",
    "da_doi": "Bài gốc là tính hợp lí. Để khác thật Z5-01 (gõ cả biểu thức một ngoặc sau dấu −), câu này cho hai ngoặc (một sau dấu −, một sau dấu +) và hỏi dấu của TỪNG số hạng trong ngoặc sau khi bỏ ngoặc: chọn các số hạng mang dấu −. Đo riêng lỗi 'đổi dấu cả ngoặc đứng sau dấu +' mà Z5-01, Z5-03 không đo.",
    "ban_giay": "Tính hợp lí (chấm cách nhóm).",
-   "tren_may": "Chọn nhiều: các số hạng (A–D) mang dấu − sau khi bỏ ngoặc; mỗi tổ hợp sai khớp một lỗi.",
+   "tren_may": "Chọn nhiều: các số hạng (A–D) mà trong biểu thức sau khi bỏ ngoặc có dấu − đứng ngay trước; mỗi tổ hợp sai khớp một lỗi.",
    "de_bai": "Cho biểu thức: 2025 − (122 + 2025) + (122 − 325). Bỏ hai dấu ngoặc. Các số hạng trong ngoặc được đánh dấu: ngoặc thứ nhất có [A] 122 và [B] 2025; ngoặc thứ hai có [C] 122 và [D] 325.",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Sau khi bỏ hai dấu ngoặc đúng quy tắc, những số hạng nào mang dấu −? Chọn tất cả.",
+     "hoi": "Sau khi bỏ hai dấu ngoặc đúng quy tắc, biểu thức chỉ còn các số nối với nhau bằng dấu + và −. Trong biểu thức mới đó, số hạng nào có dấu − đứng ngay trước? Chọn tất cả.",
      "kieu": "multi",
      "phuong_an": {
       "A": "[A] 122 (ngoặc thứ nhất)",
@@ -1126,7 +1127,7 @@
       {
        "dap_an": "D",
        "ma": "KHONG_DOI_DAU",
-       "lo_hong": "Bỏ ngoặc mà không đổi dấu số hạng nào của ngoặc sau dấu − (coi 122 dương... chỉ còn −325)."
+       "lo_hong": "Bỏ ngoặc sau dấu − mà giữ nguyên dấu các số hạng trong ngoặc (mất luôn dấu − trước ngoặc): 2025 + 122 + 2025 + 122 − 325, chỉ D có dấu −."
       }
      ],
      "manh": "Z5"
@@ -1135,10 +1136,12 @@
    "kieu_hong": [
     "Khác Z5-01: hỏi dấu của từng số hạng, có ngoặc sau dấu +.",
     "H2: 16 cách chọn, không báo số đáp án; đoán trúng 1/16 (A10: không gợi ý số dấu −).",
-    "Bấm máy tính: không làm hộ được vì hỏi dấu từng số hạng, không hỏi giá trị."
+    "Bấm máy tính: không làm hộ được vì hỏi dấu từng số hạng, không hỏi giá trị.",
+    "H1 (vòng 4): câu hỏi cũ \"mang dấu −\" có thể hiểu là \"bị đổi dấu\" (khi đó đáp án là A, B). Câu mới hỏi dấu đứng ngay trước số hạng trong biểu thức mới, chỉ còn một cách hiểu."
    ],
    "phut": 2,
-   "kiem_tra": "Giải lại sau vòng sửa 2 bằng /tmp/kcng/fix2-check (eval, duyệt x từ −300 đến 300, tính dấu từng số hạng): khớp dap_an; đáp án sai tính lại theo đúng bước sai, khác đáp án đúng và khác nhau."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): bỏ ngoặc 2025 − (122 + 2025) + (122 − 325) = 2025 − 122 − 2025 + 122 − 325: dấu đứng trước A, B, D là −; đáp án {A, B, D} không đổi; giá trị −325 khớp.",
+   "sua_vong": "4 (16/12): sửa chữ câu hỏi: hỏi số hạng nào có dấu − đứng ngay trước trong biểu thức sau khi bỏ ngoặc (thay \"mang dấu −\", tránh hiểu thành \"bị đổi dấu\"); đáp án không đổi (A, B, D)."
   },
   {
    "id": "Z6-01",

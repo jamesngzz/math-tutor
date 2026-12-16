@@ -9,7 +9,7 @@ Soạn 16/12/2026. File gốc `bai.json`. Theo chị chốt: bài chẩn đoán 
 | B1 | Bài 1 · Thực hiện phép tính, tính hợp lí (6/6 đề) | 4 | 11 | Z3×2, Z5×2, N3×2, N4×2, N2×2, Z6×1 |
 | B2 | Bài 2 · Tìm x (6/6 đề) | 5 | 15 | Z7×4, N5×4, C1×3, C5×2, N3×1, C6×1 |
 | B3 | Bài 3 · Bài thực tế BC trong khoảng (5/6) / ƯCLN chia quà (1/6) | 5 | 16 | C7×10, C6×3, C5×2, N2×1 |
-| B4 | Bài 4 · Vườn, lát gạch, rào, chi phí (6/6) | 6 | 21 | H4×10, H5×10, N2×1 |
+| B4 | Bài 4 · Vườn, lát gạch, rào, chi phí (6/6) | 5 (+ B4-06 chỉ tự luyện, vòng 4) | 17 | H4×8, H5×8, N2×1 |
 
 Tổng 20 bài, 63 ý. Mỗi bài chẩn đoán lấy 1 bài ở mỗi vị trí (khoảng 11–13 phút cho Phần 2); câu hỏi lại khi sai lấy bài khác cùng vị trí.
 
@@ -134,23 +134,25 @@ Kiểu hỏng: A10: ý b không hiện 2 ô; em gõ mọi giá trị cách nhau 
 
 Kiểm tra: Python duyệt x ∈ [−500; 500): a) {−41}, b) {3; 4}, c) {−5}. Mã lỗi: 1 − x = 42 ⇒ x = 41 (sai); 3(x + 1) = 12 ⇒ x = 3; x + 1 = −4 ⇒ x = −3 (sai).
 
-### B2-03 · tim-x-luy-thua (giu-nguyen, 3 phút)
+### B2-03 · tim-x-luy-thua (phat-trien, 3 phút)
 
 Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)](https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.html) TL2.2b; [Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân](https://thcs.toanmath.com/2026/01/de-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.html) TL2c; [Đề giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (phân hiệu THCS)](https://thcs.toanmath.com/2026/11/de-giua-ky-1-toan-6-nam-2026-2027-truong-ththcs-tien-duong-ha-noi.html) TL3c
 
-Đề: Tìm số tự nhiên x, biết: a) (x + 1)² = 1³ + 2³ + 3³; b) 2ˣ⁺³.2² = 2².3 + 20; c) 5ˣ − 19 = 106.
+Đề: Tìm số tự nhiên x, biết: a) (x + 1)² = 1³ + 2³ + 3³; b) 2^(x + 3) · 2^2 = 2^2 · 3 + 52; c) 5^x − 19 = 106.
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
 | a | Tìm x: (x + 1)² = 1³ + 2³ + 3³. | N5 | `5` | `17` BINH_PHUONG_NHAN_2; `35` QUEN_KHAI |
-| b | Tìm x: 2ˣ⁺³.2² = 2².3 + 20. | N3 | `0` | `2` QUEN_THUA_SO_2MU2; `NONE` NHAN_SO_MU_HOAC_BO_X0 |
-| c | Tìm x: 5ˣ − 19 = 106. | N5 | `3` | `25` LUY_THUA_THANH_NHAN |
+| b | Tìm x: 2^(x + 3) · 2^2 = 2^2 · 3 + 52. | N3 | `1` | `3` QUEN_THUA_SO_2MU2; `0` NHAN_SO_MU; `NONE` NHAN_TRUOC_LUY_THUA |
+| c | Tìm x: 5^x − 19 = 106. | N5 | `3` | `25` LUY_THUA_THANH_NHAN |
 
-Đổi cho máy: Giữ nguyên ba câu (Ngô Sĩ Liên, Lê Ngọc Hân, Tiên Dương). Câu Lê Ngọc Hân có nghiệm x = 0: bắt lỗi cho rằng "không có x".
+Đổi cho máy: Giữ nguyên câu a (Ngô Sĩ Liên) và c (Tiên Dương). Vòng 4: câu b (Lê Ngọc Hân 2ˣ⁺³.2² = 2².3 + 20, nghiệm x = 0) đổi số hạng 20 thành 52 để nghiệm x = 1: nghiệm 0 khiến em nghi đề sai; giờ lỗi nhân số mũ ra 0, lỗi quên 2² ra 3, lỗi tính 2².3 = 6² ra "không có x" (mỗi lỗi một đáp số riêng). Số mũ viết bằng chỉ số trên (sup) cho dễ đọc.
 
-Kiểu hỏng: H1: ý b có đáp án đúng x = 0; em biết làm sẽ gõ 0. Cần nút "Không có giá trị nào" cho mọi câu (không chỉ câu vô nghiệm) để không lộ. · Ý b: mã NHAN_SO_MU thường dẫn tới "không có x" chứ không ra số; ghi mã cho nút "Không có" thay vì −1.
+Kiểu hỏng: H1 (vòng 4): ý b nghiệm x = 1 (không còn x = 0); nút "Không có giá trị nào" vẫn hiện ở mọi câu tìm x để không lộ. · H1 (vòng 4): số mũ x + 3 viết bằng chỉ số trên cả cụm, không còn "2ˣ⁺³.2²" khó đọc.
 
-Kiểm tra: Python: a) duyệt x ∈ [0;100): {5}; b) {0}; c) {3}.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): duyệt x ∈ [0; 50): a) {5}; b) 2^(x+3)·2² = 64 ⇔ x = 1; bỏ 2²: x = 3; nhân số mũ 2(x + 3) = 6: x = 0; tính 2².3 thành 36: vế phải 88 không là lũy thừa của 2 (không có x); c) {3}.
+
+Sửa vòng 4 (16/12): ý b đổi 2².3 + 20 thành 2².3 + 52 để x = 1 ≠ 0; viết số mũ bằng <sup> (cả câu c); đáp án sai mới 3, 0, NONE.
 
 ### B2-04 · tim-x-uoc-chung (giu-nguyen, 3 phút)
 
@@ -196,15 +198,19 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân](https://thcs.toanmath.
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Số học sinh khối 6 đi tham quan là gì của các số 12, 18, 30? | C7 | `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` | `Bội chung nhỏ nhất (BCNN) của các số đó` TRA_LOI_BCNN; `Ước chung lớn nhất (ƯCLN) của các số đó` UCLN_THAY_BC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_THAY_BC |
+| a | Gọi x là số học sinh khối 6 đi tham quan. Từ điều kiện chia đội 12 bạn, 18 bạn hoặc 30 bạn đều vừa đủ, suy ra khẳng định nào? | C7 | `x là một bội chung của 12, 18 và 30` | `x là bội chung nhỏ nhất của 12, 18 và 30` TRA_LOI_BCNN; `x là một ước chung của 12, 18 và 30` UC_THAY_BC; `x là ước chung lớn nhất của 12, 18 và 30` UCLN_THAY_BC |
 | b | Bài này cần tính BCNN hay ƯCLN của 12, 18, 30? Gõ giá trị của số cần tính đó. | C6 | `180` | `6` TINH_UCLN; `6480` BCNN_NHAN_TICH; `30` BCNN_MU_NHO |
 | c | Trả lời câu hỏi của bài toán (gõ số). | C7 | `540` | `180` TRA_LOI_BCNN; `360` CHON_SAI_BOI; `720` CHON_SAI_BOI_TREN |
 
+Phương án ý a: `x là bội chung nhỏ nhất của 12, 18 và 30` · `x là một ước chung của 12, 18 và 30` · `x là một bội chung của 12, 18 và 30` · `x là ước chung lớn nhất của 12, 18 và 30`
+
 Đổi cho máy: Giữ nguyên câu đề; tách 3 ý.
 
-Kiểu hỏng: H6: cùng số liệu với Đỗ Ngọc Du Bài 3; không dùng câu đó ở Phần 3. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H6: cùng số liệu với Đỗ Ngọc Du Bài 3; không dùng câu đó ở Phần 3. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Python: BCNN(12,18,30)=180; bội trong [500;700] = {540}; ƯCLN = 6; tích 6480; số mũ nhỏ 2.3.5 = 30. Vòng 2: BCNN = 180, ƯCLN = 6; mọi đáp án sai khác đáp án đúng.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ [500; 700] là bội chung của 12, 18, 30: chỉ 540; BCNN 180 ≠ 540; 540 ∉ ƯC; ƯCLN 6 ≠ 540. Đoán ý a theo hình thức: đều trượt.
+
+Sửa vòng 4 (16/12): viết lại phương án ý a: 4 khẳng định "x là …" (một bội chung / bội chung nhỏ nhất / một ước chung / ước chung lớn nhất), không chú thích, hỏi điều suy ra từ điều kiện chia đội (x = 540 nên "bội chung nhỏ nhất" sai rõ).
 
 ### B3-02 · bc-trong-khoang (giu-nguyen, 3 phút)
 
@@ -214,15 +220,19 @@ Nguồn: [Đề HK1 Toán 6, xã Đông Anh (Phòng Văn hóa - Xã hội)](http
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Số học sinh của trường là gì của các số 12, 18, 28? | C7 | `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` | `Bội chung nhỏ nhất (BCNN) của các số đó` TRA_LOI_BCNN; `Ước chung lớn nhất (ƯCLN) của các số đó` UCLN_THAY_BC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_THAY_BC |
+| a | Gọi x là số học sinh của trường. Từ điều kiện xếp 12 hàng, 18 hàng, 28 hàng đều vừa đủ, suy ra khẳng định nào? | C7 | `x chia hết cho cả 12, 18 và 28` | `12, 18 và 28 đều chia hết cho x` UC_THAY_BC; `x bằng BCNN(12, 18, 28)` TRA_LOI_BCNN; `x bằng ƯCLN(12, 18, 28)` UCLN_THAY_BC |
 | b | Bài này cần tính BCNN hay ƯCLN của 12, 18, 28? Gõ giá trị của số cần tính đó. | C6 | `252` | `2` TINH_UCLN; `6048` BCNN_NHAN_TICH; `42` BCNN_MU_NHO |
 | c | Trả lời câu hỏi của bài toán (gõ số). | C7 | `504` | `252` TRA_LOI_BCNN; `756` CHON_SAI_BOI_TREN |
 
+Phương án ý a: `x chia hết cho cả 12, 18 và 28` · `12, 18 và 28 đều chia hết cho x` · `x bằng BCNN(12, 18, 28)` · `x bằng ƯCLN(12, 18, 28)`
+
 Đổi cho máy: Giữ nguyên câu đề (khoảng 500 đến 600, đáp số 504 sát cận dưới).
 
-Kiểu hỏng: H1: "xếp thành 12 hàng" (số hàng, không phải số người mỗi hàng) vẫn cho x ⋮ 12; hướng dẫn chấm cũng hiểu như vậy. · H2: BCNN 252 không đẹp, khó đoán. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H1: "xếp thành 12 hàng" (số hàng, không phải số người mỗi hàng) vẫn cho x ⋮ 12; hướng dẫn chấm cũng hiểu như vậy. · H2: BCNN 252 không đẹp, khó đoán. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Python: BCNN(12,18,28)=252; bội trong (500;600) = {504}. Vòng 2: BCNN = 252, ƯCLN = 2; mọi đáp án sai khác đáp án đúng.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ (500; 600) bội chung của 12, 18, 28: chỉ 504; BCNN 252, ƯCLN 2 khác 504; 504 không là ước. Đoán ý a: đều trượt.
+
+Sửa vòng 4 (16/12): viết lại phương án ý a bằng lời "chia hết" (x chia hết cho cả ba / ba số chia hết cho x / x bằng BCNN / x bằng ƯCLN), lưới 2×2, cùng độ dài, bỏ chú thích.
 
 ### B3-03 · bc-trong-khoang-them-phep-chia (giu-nguyen, 3.5 phút)
 
@@ -232,16 +242,20 @@ Nguồn: [Đề kiểm tra học kì 1 Toán 6, THCS Phan Đình Giót (Thanh Xu
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Số học sinh đi tham quan là gì của các số 36, 40, 45? | C7 | `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` | `Bội chung nhỏ nhất (BCNN) của các số đó` TRA_LOI_BCNN; `Ước chung lớn nhất (ƯCLN) của các số đó` UCLN_THAY_BC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_THAY_BC |
+| a | Gọi x là số học sinh đi tham quan. Từ điều kiện xếp lên xe 36 chỗ, 40 chỗ hay 45 chỗ đều vừa đủ, suy ra khẳng định nào? | C7 | `x là bội chung của 36, 40 và 45` | `x là ước chung của 36, 40 và 45` UC_THAY_BC; `x chia hết cho 36 + 40 + 45` CONG_SO_CHO; `x là ước chung lớn nhất của 36, 40 và 45` UCLN_THAY_BC; `x là BCNN của 36, 40 và 45` TRA_LOI_BCNN |
 | b | Bài này cần tính BCNN hay ƯCLN của 36, 40, 45? Gõ giá trị của số cần tính đó. | C6 | `360` | `1` TINH_UCLN; `64800` BCNN_NHAN_TICH; `180` BCNN_MU_NHO |
 | c | Trả lời câu hỏi của bài toán (gõ số). | C7 | `1080` | `360` TRA_LOI_BCNN; `720` CHON_SAI_BOI; `1440` CHON_SAI_BOI_TREN |
 | d | Nếu cả trường cùng đi xe 45 chỗ ngồi thì cần bao nhiêu xe? | N2 | `24` | `8` DUNG_BCNN; `30` CHIA_NHAM_SO |
 
+Phương án ý a: `x là ước chung của 36, 40 và 45` · `x chia hết cho 36 + 40 + 45` · `x là ước chung lớn nhất của 36, 40 và 45` · `x là bội chung của 36, 40 và 45` · `x là BCNN của 36, 40 và 45`
+
 Đổi cho máy: Giữ nguyên câu đề; tách 4 ý (thêm ý số xe của đề).
 
-Kiểu hỏng: H3: ý d tách riêng phép chia cuối (N2), sai ý d mà đúng ý c là lỗi đọc câu hỏi phụ. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H3: ý d tách riêng phép chia cuối (N2), sai ý d mà đúng ý c là lỗi đọc câu hỏi phụ. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Python: BCNN(36,40,45)=360; bội trong [1000;1100] = {1080}; 1080:45 = 24. Vòng 2: BCNN = 360, ƯCLN = 1; mọi đáp án sai khác đáp án đúng.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ [1000; 1100] bội chung của 36, 40, 45: chỉ 1080; BCNN 360, ƯCLN 1; 1080 không chia hết cho 121; 1080 : 45 = 24. Đoán ý a: đều trượt.
+
+Sửa vòng 4 (16/12): viết lại phương án ý a: 5 khẳng định ngắn (bội chung / BCNN / ước chung / ƯCLN / chia hết cho tổng số chỗ), bộ riêng của bài, bỏ chú thích.
 
 ### B3-04 · ucln-chia-qua (giu-nguyen, 3 phút)
 
@@ -251,15 +265,19 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)](https://thcs
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Số phần thưởng nhiều nhất là gì của các số 160, 96, 192? | C7 | `Ước chung lớn nhất (ƯCLN) của các số đó` | `Bội chung nhỏ nhất (BCNN) của các số đó` BCNN_THAY_UCLN; `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` BC_THAY_UC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_BO_NHIEU_NHAT |
+| a | Gọi p là một số phần thưởng mà cô Hoa chia được như đề nói (chưa cần là nhiều nhất). Khẳng định nào luôn đúng? | C7 | `p ∈ ƯC(160, 96, 192)` | `p ∈ BC(160, 96, 192)` BC_THAY_UC; `p = ƯCLN(160, 96, 192)` CHI_UCLN; `p = BCNN(160, 96, 192)` BCNN_THAY_UCLN; `p ∈ B(160 + 96 + 192)` GOP_TONG_BOI; `p = 160 + 96 + 192` MOI_PHAN_MOT_MON |
 | b | Cô Hoa có thể chia thành nhiều nhất bao nhiêu phần thưởng? | C5 | `32` | `960` TINH_BCNN; `64` UCLN_MU_LON; `16` UC_KHONG_LON_NHAT |
 | c | Khi đó mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút chì, bao nhiêu bút bi? Gõ ba số theo đúng thứ tự vở; bút chì; bút bi, các giá trị cách nhau bởi dấu ;. | C7 | `5; 3; 6` | `10; 6; 12` DUNG_UC_NHO; `5; 6; 3` DAO_THU_TU |
 
+Phương án ý a: `p ∈ BC(160, 96, 192)` · `p = ƯCLN(160, 96, 192)` · `p ∈ ƯC(160, 96, 192)` · `p = BCNN(160, 96, 192)` · `p ∈ B(160 + 96 + 192)` · `p = 160 + 96 + 192`
+
 Đổi cho máy: Giữ nguyên câu đề (cùng câu có ở đề Chương Mỹ 2024-2025); tách 3 ý.
 
-Kiểu hỏng: H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b. · Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b. · Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Python: ƯCLN(160,96,192)=32; 160:32=5; 96:32=3; 192:32=6. Vòng 2: BCNN = 960, ƯCLN = 32; mọi đáp án sai khác đáp án đúng.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): số phần chia được = ƯC(160, 96, 192) = {1; 2; 4; 8; 16; 32} (p = ƯCLN không luôn đúng); không phần tử nào thuộc BC hay B(448); 448 ∉ ƯC; ý b 32; ý c 5; 3; 6. Đoán ý a: đều trượt.
+
+Sửa vòng 4 (16/12): viết lại ý a: hỏi về một số phần thưởng chia được (chưa cần nhiều nhất), 6 khẳng định kí hiệu (p ∈ ƯC / p = ƯCLN / p ∈ BC / p = BCNN / p ∈ B(tổng) / p = tổng), để chữ "nhiều nhất" không chỉ ra ƯCLN; bỏ chú thích.
 
 ### B3-05 · ucln-chia-qua (giu-nguyen, 3 phút)
 
@@ -269,15 +287,19 @@ Nguồn: [Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai](https
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Số túi nhiều nhất là gì của các số 84, 72, 120? | C7 | `Ước chung lớn nhất (ƯCLN) của các số đó` | `Bội chung nhỏ nhất (BCNN) của các số đó` BCNN_THAY_UCLN; `Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)` BC_THAY_UC; `Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)` UC_BO_NHIEU_NHAT |
+| a | Gọi t là một số túi mà ba bạn chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của t gồm: | C7 | `các ước chung của 84, 72 và 120` | `các số chia hết cho cả 84, 72 và 120` BC_THAY_UC; `chỉ một số là ƯCLN(84, 72, 120)` CHI_UCLN; `chỉ một số là BCNN(84, 72, 120)` BCNN_THAY_UCLN; `các ước của 84 + 72 + 120` GOP_TONG; `các ước của 84 · 72 · 120` NHAN_CAC_SO |
 | b | Số túi nhiều nhất mà ba bạn chia được là bao nhiêu? | C5 | `12` | `2520` TINH_BCNN; `24` UCLN_MU_LON; `6` UC_KHONG_LON_NHAT |
 | c | Khi đó mỗi túi có bao nhiêu bóng xanh, bóng đỏ, bóng vàng? Gõ ba số theo đúng thứ tự bóng xanh; bóng đỏ; bóng vàng, các giá trị cách nhau bởi dấu ;. | C7 | `7; 6; 10` | `14; 12; 20` DUNG_UC_NHO |
 
+Phương án ý a: `các số chia hết cho cả 84, 72 và 120` · `chỉ một số là ƯCLN(84, 72, 120)` · `các ước chung của 84, 72 và 120` · `chỉ một số là BCNN(84, 72, 120)` · `các ước của 84 + 72 + 120` · `các ước của 84 · 72 · 120`
+
 Đổi cho máy: Giữ nguyên câu đề; tách 3 ý.
 
-Kiểu hỏng: H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520. · H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2. · H2 (vòng 2): ý a không còn chữ "khoảng" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
+Kiểu hỏng: H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520. · H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2. · H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích "(không nhất thiết là …)" làm phương án đúng dài nhất. · H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN).
 
-Kiểm tra: Python: ƯCLN(84,72,120)=12; BCNN=2520; 84:12=7; 72:12=6; 120:12=10. Vòng 2: BCNN = 2520, ƯCLN = 12; mọi đáp án sai khác đáp án đúng.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): số túi chia được = ƯC(84, 72, 120) = {1; 2; 3; 4; 6; 12}; khác Ư(276), khác ước của tích (có 8); ý b 12; ý c 7; 6; 10. Đoán ý a: đều trượt.
+
+Sửa vòng 4 (16/12): viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả ba / chỉ ƯCLN / chỉ BCNN / ước của tổng / ước của tích); bỏ chú thích; chữ "nhiều nhất" không chỉ ra đáp án.
 
 ### B4-01 · hcn-hinh-binh-hanh-phan-con-lai (doi-so, 3 phút)
 
@@ -298,24 +320,26 @@ Kiểu hỏng: H2 (vòng 2): hoa 40 m², cỏ 80 m², không còn trùng đáp s
 
 Kiểm tra: Python: 12·10 = 120; 4·10 = 40; 120 − 40 = 80; 80·30000 = 2 400 000; AN ∥ MC (cùng véc-tơ (8; −10)).
 
-### B4-02 · hinh-thang-can-trong-hcn-suy-ra-chieu-cao (giu-nguyen, 3 phút)
+### B4-02 · hinh-thang-can-trong-hcn-suy-ra-chieu-cao (doi-so, 3 phút)
 
 Nguồn: [Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.html) TL4.1, TL4.2a, TL4.2b
 
-Đề: Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17 m, chiều rộng là 9 m. Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ.
+Đề: Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17 m, chiều rộng là 10 m. Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ.
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Tính chu vi mảnh vườn hình chữ nhật nhà cô An. | H4 | `52` m | `26` QUEN_NHAN_2; `153` DT_THAY_CHU_VI |
-| b | Tính chiều cao của hình thang cân (phần trồng hoa). | H4 | `4` m | `5` CANH_BEN_LAM_CAO; `9` CHIEU_RONG_LAM_CAO |
-| c | Tính diện tích phần đất trồng hoa. | H4 | `24` m² | `48` QUEN_CHIA_2; `30` CANH_BEN_LAM_CAO |
-| d | Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1 m² hoa là 100 000 đồng. | H5 | `2400000` đồng | `15300000` DUNG_CA_VUON; `5200000` NHAN_CHU_VI |
+| a | Tính chu vi mảnh vườn hình chữ nhật nhà cô An. | H4 | `54` | `27` QUEN_NHAN_2; `170` DT_THAY_CHU_VI |
+| b | Tính chiều cao của hình thang cân (phần trồng hoa). | H4 | `4` | `5` CANH_BEN_LAM_CAO; `6` DOAN_TREN_LAM_CAO; `10` CHIEU_RONG_LAM_CAO |
+| c | Tính diện tích phần đất trồng hoa. | H4 | `24` | `48` QUEN_CHIA_2; `30` CANH_BEN_LAM_CAO; `36` DOAN_TREN_LAM_CAO |
+| d | Tính số tiền cô An cần để trồng hoa, biết rằng chi phí trồng 1 m² hoa là 100 000 đồng. | H5 | `2400000` | `17000000` DUNG_CA_VUON; `5400000` NHAN_CHU_VI |
 
-Đổi cho máy: Giữ nguyên đề; tách thêm ý "chiều cao hình thang" (hướng dẫn chấm cho 0,25 riêng dòng 9 − 5 = 4) để biết sai ở suy ra chiều cao hay ở công thức. Hình có cạnh bên 5 m làm bẫy chọn sai số đo (đúng hình gốc).
+Đổi cho máy: Giữ đề Ngô Gia Tự; tách thêm ý "chiều cao hình thang" (hướng dẫn chấm cho 0,25 riêng dòng tính chiều cao) để biết sai ở suy ra chiều cao hay ở công thức. Vòng 4: đổi chiều rộng vườn 9 m thành 10 m, nên đoạn từ cạnh trên xuống đáy nhỏ là 6 m (khác cạnh bên 5 m): hình gốc có hai nhãn "5 m" dễ lấy nhầm; giờ mỗi số đo sai làm chiều cao ra một đáp số riêng (5, 6, 10).
 
-Kiểu hỏng: H1: đáy lớn không ghi trên hình (em suy ra 17 − 4 − 4 = 9); nếu hình gốc ghi 9 m thì chị cho ghi thêm. · H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c.
+Kiểu hỏng: H1: đáy lớn không ghi trên hình (em suy ra 17 − 4 − 4 = 9); nếu hình gốc ghi 9 m thì chị cho ghi thêm. · H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c; vòng 4: cạnh bên (5 m) và đoạn phía trên (6 m) là hai mã riêng.
 
-Kiểm tra: Python: (17+9)·2=52; 9−5=4; 17−8=9; (9+3)·4:2=24; 24·100000=2 400 000; (9+3)·5:2=30.
+Kiểm tra: Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): (17 + 10)·2 = 54; chiều cao 10 − 6 = 4, cạnh bên √(3² + 4²) = 5 khớp hình; đáy lớn 17 − 8 = 9; (9 + 3)·4 : 2 = 24; 24·100 000 = 2 400 000. Sai: 27, 170; 5, 6, 10; 48, 30, 36; 17 000 000, 5 400 000 — khác nhau và khác đáp án.
+
+Sửa vòng 4 (16/12): đổi chiều rộng vườn 9 → 10 m, đoạn phía trên đáy nhỏ 5 → 6 m (cạnh bên giữ 5 m), để hình không còn hai nhãn 5 m; đáp số mới 54 m, 4 m, 24 m², 2 400 000 đồng; thêm mã DOAN_TREN_LAM_CAO.
 
 ### B4-03 · loi-di-chu-L-tien-lai (giu-nguyen, 3 phút)
 
@@ -371,7 +395,7 @@ Kiểu hỏng: H2: đáp án sai 232 (4.2 = 8) gộp lỗi "lấy cạnh nhân 4
 
 Kiểm tra: Python: 20·12=240; 240−4·4=224; 224·45000 = 10 080 000; bẫy 232, 236, 10 800 000.
 
-### B4-06 · rao-coc-nua-chi-phi (doi-so, 3.5 phút)
+### B4-06 · rao-coc-nua-chi-phi (doi-so, 3.5 phút) · CHỈ TỰ LUYỆN
 
 Nguồn: [Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)](https://thcs.toanmath.com/2026/01/de-cuoi-ki-1-toan-6-nam-2025-2026-truong-thcs-giang-bien-ha-noi.html) TL5.1, TL5.2
 
@@ -379,16 +403,18 @@ Nguồn: [Đề cuối HK1 Toán 6, THCS Giang Biên (phường Việt Hưng)](h
 
 | ý | hỏi | mảnh | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|
-| a | Tính diện tích miếng đất. | H4 | `52` m² | `104` QUEN_CHIA_2; `65` CANH_BEN_LAM_CAO |
-| b | Tính chu vi miếng đất. | H4 | `36` m | `31` QUEN_CANH_BEN; `26` CHI_HAI_DAY |
-| c | Cần bao nhiêu cọc rào? | H5 | `36` cọc | `37` COC_DUONG_HO; `40` COC_DINH_DEM_HAI_LAN |
-| d | Tính tổng chi phí mua cọc và nứa để rào quanh miếng đất. | H5 | `504000` đồng | `288000` QUEN_3_CAY_NUA; `180000` QUEN_TIEN_NUA |
+| a | Tính diện tích miếng đất. | H4 | `52` | `104` QUEN_CHIA_2; `65` CANH_BEN_LAM_CAO |
+| b | Tính chu vi miếng đất. | H4 | `36` | `31` QUEN_CANH_BEN; `26` CHI_HAI_DAY |
+| c | Cần bao nhiêu cọc rào? | H5 | `36` | `37` COC_DUONG_HO; `40` COC_DINH_DEM_HAI_LAN |
+| d | Tính tổng chi phí mua cọc và nứa để rào quanh miếng đất. | H5 | `504000` | `288000` QUEN_3_CAY_NUA; `180000` QUEN_TIEN_NUA |
 
 Đổi cho máy: Vòng 2: đề gốc Giang Biên (đáy 10 m, 15 m, cạnh bên 8 m, cao 6 m) không nhất quán (cạnh bên đúng ra 6,5 m). Đổi số: đáy nhỏ 10 m, đáy lớn 16 m, cao 4 m, cạnh bên 5 m (3² + 4² = 5²). Ghi rõ cách đóng cọc (có cọc ở mỗi đỉnh, cọc cách đều 1 m dọc hàng rào khép kín) để chỉ có một cách đếm. Giữ đơn giá của đề. Tách chu vi → số cọc → tổng chi phí.
 
 Kiểu hỏng: H1 (vòng 2): số liệu nhất quán (3-4-5); đề nói rõ có cọc ở mỗi đỉnh và cọc cách đều 1 m dọc hàng rào khép kín, nên chỉ có một cách đếm (36). · H6: rào/cọc, khác các bài diện tích còn lại.
 
 Kiểm tra: Python: (16−10)/2 = 3, 3² + 4² = 5²; (10+16)·4:2 = 52; chu vi 36; số cọc trên đường khép kín = 36 : 1 = 36; 36·5000 + 36·3·3000 = 504 000; bẫy 104, 65, 31, 26, 37, 40, 288 000, 180 000.
+
+Sửa vòng 4 (16/12): founder chuyển sang tự luyện, bỏ khỏi bài chẩn đoán
 
 ## Nguồn đã đọc
 
@@ -437,3 +463,21 @@ Tự giải lại bằng Python: `/tmp/t6/gen_bai.py`, `gen_bai2.py` (97 phép k
 ## Vòng 3 (chị duyệt: Phần 2 không có comment)
 - Chị chốt em chỉ gõ số. Rà lại cả 63 ý: mọi ý `ans`/`two` có đáp án là số; mọi ý cần chữ hoặc biểu thức (bỏ ngoặc, chọn cách làm Bài 3) đã là `choice`. B2-03b dùng nút "Không có giá trị nào" (bấm, không gõ).
 - 9 ý nhiều số (B1-01a, B1-03a, B2-02b, B2-04b/c, B2-05b/c, B3-04c, B3-05c) thêm vào `chap_nhan` dạng gõ bằng dấu phẩy ("24, 36, 48", "24,36,48", có/không { } với tập hợp).
+
+## Vòng 4 (16/12, sau giải mù lại 117 câu: `toan6/review/GIAI-MU-2026-12-16.md`)
+| Câu | Đã sửa |
+|---|---|
+| B3-01 | viết lại phương án ý a: 4 khẳng định "x là …" (một bội chung / bội chung nhỏ nhất / một ước chung / ước chung lớn nhất), không chú thích, hỏi điều suy ra từ điều kiện chia đội (x = 540 nên "bội chung nhỏ nhất" sai rõ). |
+| B3-02 | viết lại phương án ý a bằng lời "chia hết" (x chia hết cho cả ba / ba số chia hết cho x / x bằng BCNN / x bằng ƯCLN), lưới 2×2, cùng độ dài, bỏ chú thích. |
+| B3-03 | viết lại phương án ý a: 5 khẳng định ngắn (bội chung / BCNN / ước chung / ƯCLN / chia hết cho tổng số chỗ), bộ riêng của bài, bỏ chú thích. |
+| B3-04 | viết lại ý a: hỏi về một số phần thưởng chia được (chưa cần nhiều nhất), 6 khẳng định kí hiệu (p ∈ ƯC / p = ƯCLN / p ∈ BC / p = BCNN / p ∈ B(tổng) / p = tổng), để chữ "nhiều nhất" không chỉ ra ƯCLN; bỏ chú thích. |
+| B3-05 | viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả ba / chỉ ƯCLN / chỉ BCNN / ước của tổng / ước của tích); bỏ chú thích; chữ "nhiều nhất" không chỉ ra đáp án. |
+| B4-02 | đổi chiều rộng vườn 9 → 10 m, đoạn phía trên đáy nhỏ 5 → 6 m (cạnh bên giữ 5 m), để hình không còn hai nhãn 5 m; đáp số mới 54 m, 4 m, 24 m², 2 400 000 đồng; thêm mã DOAN_TREN_LAM_CAO. |
+| B2-03 | ý b đổi 2².3 + 20 thành 2².3 + 52 để x = 1 ≠ 0; viết số mũ bằng <sup> (cả câu c); đáp án sai mới 3, 0, NONE. |
+| B4-06 | founder chuyển sang tự luyện, bỏ khỏi bài chẩn đoán |
+
+- Ý a Bài 3: mỗi bài một bộ phương án riêng, ngắn, cùng độ dài, không chú thích trong ngoặc. Bài BC hỏi "từ điều kiện … suy ra khẳng định nào" về số thật của bài (nên "x là BCNN" sai rõ vì đáp số nằm trong khoảng); bài ƯCLN hỏi về MỘT số phần chia được, chưa cần nhiều nhất (nên chữ "nhiều nhất" của đề không chỉ ra ƯCLN; "nhiều nhất" đo ở ý b).
+- Thử đoán theo hình thức sau khi sửa (`/tmp/fix6/guess.mjs`: giống các phương án khác nhất / dài nhất / lạc nhất / ngắn nhất): cả 5 ý a đều trượt.
+- B4-06: founder chốt chuyển sang tự luyện. Câu vẫn giữ trong `bai.json` với `"chi_tu_luyen": true`; `build.mjs` bỏ qua câu này khi sinh `bank6data.js`. BAI:B4 còn 5 câu (B4-01…05) cho câu đầu và câu hỏi lại.
+- `toan6/web/test.mjs`: số ý `ans` 106 → 102 (đúng 4 ý của B4-06), đã ghi chú trong test.
+

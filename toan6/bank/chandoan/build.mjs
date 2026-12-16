@@ -47,6 +47,7 @@ for (const f of FILES) {
   if (f === 'bai') baiName = d.quy_uoc.vi_tri;
   for (const c of d.cau) {
     if (drop.has(c.id)) continue;
+    if (c.chi_tu_luyen) continue; // câu founder chuyển sang tự luyện (vd B4-06): giữ trong json, không vào bài chẩn đoán
     const it =
       f === 'tb'
         ? { id: c.id, de: c.de_bai, fig: c.hinh || null, lines: c.dong, loai: c.loai, loc: c.loc || [] }

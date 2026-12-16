@@ -34,23 +34,23 @@ Vị trí lỗi: Số thứ tự dòng (đếm từ 1) chứa lỗi. Nếu thieu
 | TB1-02 | 1 | Bài 3 | T1 | giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc (TL4.2, giu-nguyen) | thiếu dòng sau dòng 0 | Mở đầu: "Gọi a là số phần quà chia được (a ∈ N*)." |
 | TB1-03 | 1 | Bài 3 | T1 | THCS Ngọc Lâm (phường Bồ Đề) (TL3, giu-nguyen) | dòng 1 | Gọi số học sinh khối 6 tham gia chuyến tham quan là a (học sinh, a ∈ N*, 250 ≤ a ≤ 350). |
 | TB2-01 | 2 | Bài 3 | T1 | THCS Ái Mộ (phường Bồ Đề) (TL3, giu-nguyen) | thiếu dòng sau dòng 1 | Thêm dòng sau dòng gọi ẩn: "Theo đề bài, ta có x ⋮ 10, x ⋮ 12, x ⋮ 15 ⇒ x ∈ BC(10, 12, 15)." |
-| TB2-02 | 2 | Bài 3 | T1 | THCS Ngô Gia Tự (phường Việt Hưng) (TL3, giu-nguyen) | thiếu dòng sau dòng 1 | Thêm: "Vì 48 ⋮ x, 72 ⋮ x và x lớn nhất nên x = ƯCLN(48, 72)." |
-| TB2-03 | 2 | Bài 3 | T1 | kiểm tra học kì 1 Toán 6, Trường Ban Mai (Ban (TL3a, TL3b, giu-nguyen) | thiếu dòng sau dòng 1 | Thêm: "Vì chia 171 bút bi, 63 bút chì, 27 cục tẩy vào các túi như nhau nên 171 ⋮ x, 63 ⋮ x, 27 ⋮ x; mà x lớn nhất nên x = ƯCLN(171, 63, 27)." |
+| TB2-02 | 2 | Bài 3 | T1 | THCS Ngô Gia Tự (phường Việt Hưng) (TL3, giu-nguyen) | dòng 2 | Dòng 2 viết đủ: "… ⇒ x ∈ ƯC(48, 72); mà x lớn nhất nên x = ƯCLN(48, 72)." |
+| TB2-03 | 2 | Bài 3 | T1 | kiểm tra học kì 1 Toán 6, Trường Ban Mai (Ban (TL3a, TL3b, giu-nguyen) | thiếu dòng sau dòng 2 | Thêm sau dòng gọi ẩn: "Vì chia 171 bút bi, 63 bút chì, 27 cục tẩy vào các túi như nhau nên 171 ⋮ x, 63 ⋮ x, 27 ⋮ x; mà x lớn nhất nên x = ƯCLN(171, 63, 27)." |
 | TB3-01 | 3 | Bài 3 | T1 | THCS Tân Triều (TL3, giu-nguyen) | thiếu dòng sau dòng 4 | Thêm trước kết luận: "Mà 300 ≤ x ≤ 400 nên x = 360." |
 | TB3-02 | 3 | Bài 2 | Z7 | THCS Đỗ Ngọc Du (xã Đại Thanh) (TL2c, phat-trien) | thiếu dòng sau dòng 4 | Thêm: "Vì x là số tự nhiên nên loại x = −2." Kết luận: "Vậy x = 2." |
 | TB3-03 | 3 | Bài 2 | T1 | giữa HK1 Toán 6, THCS Trịnh Thế Xương (TL2d, giu-nguyen) | thiếu dòng sau dòng 3 | Thêm: "Vì x > 4 nên x ∈ {6; 12}." Kết luận: "Vậy x ∈ {6; 12}." |
-| TB4-01 | 4 | Bài 3 | T1 | THCS Ngô Sĩ Liên (phường Cửa Nam) (TL3, giu-nguyen) | dòng 5 | Vậy có thể chia nhiều nhất 6 nhóm hát múa; khi đó mỗi nhóm có 4 học sinh khối 6. |
+| TB4-01 | 4 | Bài 3 | T1 | THCS Ngô Sĩ Liên (phường Cửa Nam) (TL3, giu-nguyen) | thiếu dòng sau dòng 4 | Thêm sau dòng 4: "Vậy có thể chia nhiều nhất 6 nhóm hát múa." |
 | TB4-02 | 4 | Bài 4 | T1 | giữa HK1 Toán 6, Trường TH và THCS Tây Hồ (ph (TL5b, TL5c, giu-nguyen) | dòng 5 | Vậy tổng chi phí lát gạch cho phần còn lại là 16 080 000 đồng. |
-| TB4-03 | 4 | Bài 3 | T1 | kiểm tra học kì 1 Toán 6, Trường THCS và THPT (TL3.2, giu-nguyen) | dòng 6 | Vậy khu dân cư đã làm 120 chiếc bánh dày. |
-| TB5-01 | 5 | Bài 4 | H4 | THCS Lê Ngọc Hân (TL4a, TL4b, TL4c, giu-nguyen) | dòng 1 | Chu vi là độ dài: "60.4 = 240 (m)" và "Vậy chu vi mảnh vườn ABCD là 240 m". |
-| TB5-02 | 5 | Bài 4 | H4 | kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (TL4.1, TL4.2a, TL4.2b, giu-nguyen) | dòng 3 | (15 + 21).20 : 2 = 360 (m²); "Vậy diện tích mảnh vườn mới là 360 m²". |
-| TB5-03 | 5 | Bài 4 | H5 | kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện  (TL4a, TL4b, TL4c, giu-nguyen) | dòng 6 | 960 000 : 2500 = 384 (viên); "Vậy cần 384 viên gạch". |
+| TB4-03 | 4 | Bài 3 | T1 | kiểm tra học kì 1 Toán 6, Trường THCS và THPT (TL3.2, giu-nguyen) | thiếu dòng sau dòng 5 | Thêm dòng cuối: "Vậy khu dân cư đã làm 120 chiếc bánh dày." |
+| TB5-01 | 5 | Bài 4 | H4 | THCS Lê Ngọc Hân (TL4a, TL4b, TL4c, giu-nguyen) | dòng 4 | "(60 + 40).40 : 2 = 2000 (m²)" và "Vậy diện tích cái ao ABEF là 2000 m²". |
+| TB5-02 | 5 | Bài 4 | H4 | kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (TL4.1, TL4.2a, TL4.2b, giu-nguyen) | dòng 1 | "2.(20 + 15) = 70 (m)" và "Vậy chu vi mảnh vườn ABCD là 70 m". |
+| TB5-03 | 5 | Bài 4 | H5 | kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện  (TL4a, TL4b, TL4c, giu-nguyen) | dòng 7 | 960 000 : 2500 = 384 (viên); "Vậy cần 384 viên gạch". |
 | TB6-01 | 6 | Bài 1 | Z5 | THCS Đỗ Ngọc Du (xã Đại Thanh) (TL1a, giu-nguyen) | dòng 2 | = 123 − 123 + 15 (bỏ ngoặc có dấu − đằng trước phải đổi dấu mọi số hạng trong ngoặc), kết quả 15. |
 | TB6-02 | 6 | Bài 2 | N5 | kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (TL2b, giu-nguyen) | dòng 2 | 33 + x = 71 − 26 = 45, suy ra x = 12. Vậy x = 12. |
 | TB6-03 | 6 | Bài 3 | C6 | kiểm tra học kì 1 Toán 6, THCS Ngọc Lâm (Long (TL3.1, giu-nguyen) | dòng 3 | BCNN(12, 15, 18) = 2².3².5 = 180; BC(12, 15, 18) = B(180) = {0; 180; 360; 540; …}. |
 | TB0-01 | 0 | Bài 3 | T1 | HK1 Toán 6 (bản Kết nối tri thức), Cụm chuyên (TL3.2, giu-nguyen) | — | Không có lỗi. |
 | TB0-02 | 0 | Bài 3 | T1 | giữa HK1 Toán 6, Trường TH&THCS Tiên Dương (p (TL4a, TL4b, giu-nguyen) | — | Không có lỗi. |
-| TB0-03 | 0 | Bài 2 | Z7 | THCS Lý Sơn (phường Việt Hưng) (TL2.2b, giu-nguyen) | — | Không có lỗi. |
+| TB0-03 | 0 | Bài 2 | Z7 | THCS Lý Sơn (phường Việt Hưng) (TL2.2b, doi-so) | — | Không có lỗi. |
 
 Bài đề HN: Bài 1: 1 · Bài 2: 4 · Bài 3: 12 · Bài 4: 4. Bài 3 nhiều nhất vì có nhiều dòng trình bày có điểm riêng nhất.
 
@@ -107,3 +107,22 @@ Không trùng câu đề với `bai.json` (Phần 2): nếu hai phần dùng cù
 - Loại 1 đổi tên: "Gọi ẩn thiếu đơn vị hoặc điều kiện, hoặc không gọi ẩn mà dùng luôn chữ".
 - Ba lời giải loại 1 là ba biến thể: TB1-01 gọi ẩn thiếu điều kiện (có đơn vị); TB1-02 không gọi ẩn, dùng luôn chữ a; TB1-03 gọi ẩn có điều kiện nhưng thiếu đơn vị "(học sinh)".
 - Ranh giới 1/5 (ghi trong `quy_uoc`): thiếu đơn vị KHI GỌI ẨN là loại 1; loại 5 chỉ là sai đơn vị ở dòng tính/kết quả.
+
+## Vòng 4 (16/12, sau giải mù lại: `toan6/review/GIAI-MU-2026-12-16.md`)
+| Câu | Đã sửa |
+|---|---|
+| TB2-02 | đổi vị trí lỗi: lập luận có nhưng thiếu "x lớn nhất nên x = ƯCLN" ở dòng 2 (loc L1, G2, L3), thay cho thiếu cả dòng ở khe sau dòng 1. |
+| TB2-03 | đổi vị trí lỗi: tính ƯCLN ở dòng 1, gọi ẩn ở dòng 2, thiếu lập luận ở khe sau dòng 2 (loc G2, L2). |
+| TB4-01 | thêm dòng "Suy ra x = 6 (thoả mãn)" để lời giải chỉ còn một lỗi; lỗi chuyển thành thiếu câu trả lời câu hỏi thứ nhất ở khe sau dòng 4 (loc G4, L3), dòng cuối trả lời đúng câu hỏi thứ hai. |
+| TB4-03 | đổi vị trí lỗi: bỏ câu kết luận (lỗi thành thiếu dòng ở khe sau dòng 5, loc G5, L4) thay cho kết luận trả lời BCNN ở dòng cuối. |
+| TB5-01 | đổi vị trí lỗi: từ ý a (dòng 1–2, chu vi ghi m²) sang ý b (dòng 4–5, diện tích ao ghi m); thêm câu "Vậy" đúng cho ý a. |
+| TB5-02 | đổi vị trí lỗi: từ ý 2a (dòng 3–4, diện tích ghi m) sang ý 1 (dòng 1–2, chu vi ghi m²); thêm câu "Vậy" đúng cho ý 2a. |
+| TB5-03 | thêm câu "Vậy" đúng cho ý b (dòng 4); lỗi vẫn ở ý c, giờ là dòng 7–8 (loc L6, L7). |
+| TB0-03 | sửa "4¹" thành "2²" ở đề và dòng 1 (giá trị không đổi, nghiệm x = −8). |
+
+Vị trí lỗi sau khi sửa (để không bấm theo thói quen):
+- Loại 2: TB2-01 khe sau dòng 1; TB2-02 dòng 2 (lập luận thiếu một nửa); TB2-03 khe sau dòng 2 (tính ƯCLN trước, gọi ẩn sau).
+- Loại 4: TB4-01 khe sau dòng 4 (giữa bài, thiếu câu trả lời câu hỏi thứ nhất); TB4-02 dòng cuối (trả lời diện tích thay tiền); TB4-03 khe sau dòng cuối (thiếu hẳn kết luận).
+- Loại 5: TB5-02 đầu bài (dòng 1–2), TB5-01 giữa bài (dòng 4–5), TB5-03 cuối bài (dòng 7–8); mỗi lời giải có câu "Vậy" đúng ở ý khác.
+- TB1-01, TB1-03 giữ nguyên (founder chốt 16/12).
+

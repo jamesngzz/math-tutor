@@ -4,13 +4,13 @@
  "soan_ngay": "2026-12-16",
  "quy_uoc": {
   "loai": {
+   "0": "Lời giải đủ điểm",
    "1": "Gọi ẩn thiếu đơn vị hoặc điều kiện, hoặc không gọi ẩn mà dùng luôn chữ",
    "2": "Thiếu lập luận (không viết vì sao x ∈ BC(…) hay x = ƯCLN(…))",
    "3": "Không đối chiếu với điều kiện (khoảng đề cho, x ∈ N, x > a…)",
    "4": "Thiếu kết luận, hoặc kết luận chưa trả lời đúng câu hỏi",
    "5": "Sai đơn vị",
-   "6": "Tính toán hoặc biến đổi sai",
-   "0": "Lời giải đủ điểm"
+   "6": "Tính toán hoặc biến đổi sai"
   },
   "ranh_gioi_cac_loai": [
    "Loại 1 vs 3: loại 1 = lỗi ở DÒNG GỌI ẨN (không có dòng gọi ẩn; hoặc gọi ẩn thiếu đơn vị; hoặc thiếu điều kiện x ∈ N*, khoảng); loại 3 = điều kiện đã có (đề cho hoặc đã viết) nhưng giá trị chọn ra không được kiểm với điều kiện.",
@@ -327,7 +327,7 @@
    "loai": 2,
    "bai_hn": "Bài 3",
    "manh": "T1",
-   "dang": "ucln-thieu-lap-luan",
+   "dang": "ucln-lap-luan-thieu-lon-nhat",
    "nguon": {
     "de": "Đề cuối HK1 Toán 6, THCS Ngô Gia Tự (phường Việt Hưng)",
     "nam_hoc": "2025-2026",
@@ -339,31 +339,34 @@
     "co_bieu_diem": true
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên câu đề; bỏ phần lập luận \"Vì … chia đều … và số túi quà là nhiều nhất nên x = ƯCLN(48, 72)\".",
+   "da_doi": "Giữ nguyên câu đề. Vòng 4: lời giải có dòng lập luận x ∈ ƯC(48, 72) nhưng thiếu ý \"x lớn nhất nên x = ƯCLN(48, 72)\", rồi \"suy ra x = 24\" (trước đây bỏ hẳn dòng lập luận ở khe sau dòng 1, trùng vị trí TB2-01, TB2-03).",
    "de_bai": "Lớp 6A góp được 48 lốc sữa và 72 quyển vở. Cô giáo chủ nhiệm và các bạn học sinh lớp 6A muốn chia ra thành một số túi quà đều nhau về số lượng lốc sữa và quyển vở. Hỏi có thể chia nhiều nhất được bao nhiêu túi quà? Khi đó, mỗi túi quà có bao nhiêu lốc sữa, bao nhiêu quyển vở?",
    "hinh": null,
    "dong": [
     "Gọi số túi quà có thể chia nhiều nhất là x (túi, x ∈ N*).",
+    "Vì 48 lốc sữa và 72 quyển vở được chia đều vào các túi nên 48 ⋮ x, 72 ⋮ x ⇒ x ∈ ƯC(48, 72).",
     "Ta có 48 = 2⁴.3; 72 = 2³.3² ⇒ ƯCLN(48, 72) = 2³.3 = 24.",
     "Suy ra x = 24 (thoả mãn). Vậy có thể chia nhiều nhất 24 túi quà.",
     "Khi đó mỗi túi quà có 48 : 24 = 2 (lốc sữa) và 72 : 24 = 3 (quyển vở)."
    ],
-   "dong_loi": 1,
-   "thieu_dong": true,
+   "dong_loi": 2,
+   "thieu_dong": false,
    "loc": [
-    "G1",
-    "L2"
+    "L1",
+    "G2",
+    "L3"
    ],
-   "sua": "Thêm: \"Vì 48 ⋮ x, 72 ⋮ x và x lớn nhất nên x = ƯCLN(48, 72).\"",
-   "vi_sao": "Không có lập luận vì sao số túi quà là ƯCLN: tính ƯCLN rồi \"suy ra x = 24\" không có căn cứ. Hướng dẫn chấm Ngô Gia Tự để lập luận này trong 0,5 điểm đầu.",
+   "sua": "Dòng 2 viết đủ: \"… ⇒ x ∈ ƯC(48, 72); mà x lớn nhất nên x = ƯCLN(48, 72).\"",
+   "vi_sao": "Lời giải chỉ lập luận x là một ước chung, không nói vì sao x là ƯCLN (x lớn nhất), rồi \"suy ra x = 24\" không có căn cứ. Hướng dẫn chấm Ngô Gia Tự để lập luận \"… và số túi quà là nhiều nhất nên x = ƯCLN(48, 72)\" trong 0,5 điểm đầu.",
    "bieu_diem": "Ngô Gia Tự HK1 2025-2026, Bài 3: \"Gọi số túi quà … là x (túi, x ∈ N*) — Vì 48 lốc sữa và 72 quyển vở được chia đều vào các túi quà và số túi quà là nhiều nhất nên x = ƯCLN(48, 72) — 0,5 đ\".",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
-    "Chấp nhận bấm khe G1 hoặc dòng \"Suy ra x = 24\" (L2)."
+    "Vòng 4: lỗi nằm ở dòng 2 (lập luận thiếu một nửa). Chấp nhận bấm dòng 2 (L1), khe sau dòng 2 (G2) hoặc dòng \"Suy ra x = 24\" (L3); không nhận khe sau dòng 1 vì dòng 2 đã là dòng lập luận."
    ],
    "phut": 1.5,
-   "kiem_tra": "Script: ƯCLN(48,72)=24; 48:24=2; 72:24=3."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: ƯCLN(48, 72) = 24; 48 : 24 = 2; 72 : 24 = 3. Lời giải chỉ thiếu \"x lớn nhất nên x = ƯCLN\" ở dòng 2.",
+   "sua_vong": "4 (16/12): đổi vị trí lỗi: lập luận có nhưng thiếu \"x lớn nhất nên x = ƯCLN\" ở dòng 2 (loc L1, G2, L3), thay cho thiếu cả dòng ở khe sau dòng 1."
   },
   {
    "id": "TB2-03",
@@ -383,32 +386,33 @@
     "co_bieu_diem": true
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Vòng 2: thay câu tìm x thuần (giáo viên dễ bỏ qua dòng lập luận) bằng bài thực tế Ban Mai: hướng dẫn chấm Ban Mai để lập luận \"Vì chia … như nhau nên x = ƯCLN(171, 63, 27)\" ngay sau gọi ẩn. Lời giải bỏ dòng này.",
+   "da_doi": "Vòng 2: thay câu tìm x thuần bằng bài thực tế Ban Mai (hướng dẫn chấm để lập luận \"Vì chia … như nhau nên x = ƯCLN(171, 63, 27)\" ngay sau gọi ẩn). Vòng 4: lời giải tính ƯCLN trước rồi mới gọi ẩn, và bỏ dòng lập luận giữa dòng gọi ẩn và dòng \"Suy ra x = 9\" (khe sau dòng 2), để vị trí lỗi khác TB2-01 (khe sau dòng 1) và TB2-02 (dòng 2).",
    "de_bai": "Lớp bạn Minh cần chia 171 chiếc bút bi, 63 chiếc bút chì và 27 cục tẩy vào trong các túi quà sao cho số bút bi, bút chì và cục tẩy ở mỗi túi quà đều như nhau. a) Tính số lượng túi quà nhiều nhất mà các bạn lớp Minh có thể chia. b) Khi đó, số lượng của mỗi loại bút bi, bút chì, cục tẩy trong mỗi túi quà là bao nhiêu?",
    "hinh": null,
    "dong": [
-    "a) Gọi số túi quà nhiều nhất có thể chia là x (túi quà, x ∈ N*).",
-    "Ta có 171 = 3².19; 63 = 3².7; 27 = 3³ ⇒ ƯCLN(171, 63, 27) = 3² = 9.",
+    "a) Ta có 171 = 3².19; 63 = 3².7; 27 = 3³ ⇒ ƯCLN(171, 63, 27) = 3² = 9.",
+    "Gọi số túi quà nhiều nhất có thể chia là x (túi quà, x ∈ N*).",
     "Suy ra x = 9 (thoả mãn). Vậy có thể chia nhiều nhất 9 túi quà.",
     "b) Mỗi túi quà có 171 : 9 = 19 (bút bi), 63 : 9 = 7 (bút chì), 27 : 9 = 3 (cục tẩy)."
    ],
-   "dong_loi": 1,
+   "dong_loi": 2,
    "thieu_dong": true,
    "loc": [
-    "G1",
+    "G2",
     "L2"
    ],
-   "sua": "Thêm: \"Vì chia 171 bút bi, 63 bút chì, 27 cục tẩy vào các túi như nhau nên 171 ⋮ x, 63 ⋮ x, 27 ⋮ x; mà x lớn nhất nên x = ƯCLN(171, 63, 27).\"",
-   "vi_sao": "Không có câu căn cứ vì sao số túi là ƯCLN; lời giải tính ƯCLN rồi \"suy ra x = 9\".",
+   "sua": "Thêm sau dòng gọi ẩn: \"Vì chia 171 bút bi, 63 bút chì, 27 cục tẩy vào các túi như nhau nên 171 ⋮ x, 63 ⋮ x, 27 ⋮ x; mà x lớn nhất nên x = ƯCLN(171, 63, 27).\"",
+   "vi_sao": "Bạn tính ƯCLN trước (không sai), gọi ẩn rồi \"suy ra x = 9\" mà không có câu căn cứ vì sao số túi là ƯCLN.",
    "bieu_diem": "Ban Mai HK1 2024-2025, Bài 3a (1 điểm): \"Gọi số túi quà nhiều nhất có thể chia là x (túi quà, x ∈ ℕ*) / Vì chia 171 chiếc bút bi, 63 chiếc bút chì và 27 cục tẩy … sao cho … đều như nhau nên x = ƯCLN(171,63,27) … Vậy x = 9 (TM)\".",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
     "H6 (vòng 2): ba số, thừa số chung là 3 (TB2-02 hai số, thừa số 2 và 3); TB2-01 là bài BC.",
-    "Chấp nhận khe G1 hoặc dòng \"Suy ra x = 9\" (L2)."
+    "Vòng 4: chấp nhận khe sau dòng 2 (G2) hoặc dòng \"Suy ra x = 9\" (L2). Thứ tự \"tính trước, gọi ẩn sau\" không bị trừ điểm; chỉ thiếu lập luận."
    ],
    "phut": 1.5,
-   "kiem_tra": "Python: ƯCLN(171,63,27) = 9; 171:9 = 19; 63:9 = 7; 27:9 = 3."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: ƯCLN(171, 63, 27) = 9; 171 : 9 = 19; 63 : 9 = 7; 27 : 9 = 3. Lời giải chỉ thiếu dòng lập luận sau dòng gọi ẩn.",
+   "sua_vong": "4 (16/12): đổi vị trí lỗi: tính ƯCLN ở dòng 1, gọi ẩn ở dòng 2, thiếu lập luận ở khe sau dòng 2 (loc G2, L2)."
   },
   {
    "id": "TB3-01",
@@ -551,7 +555,7 @@
    "loai": 4,
    "bai_hn": "Bài 3",
    "manh": "T1",
-   "dang": "ucln-thieu-cau-hoi-phu",
+   "dang": "ucln-thieu-ket-luan-cau-hoi-1",
    "nguon": {
     "de": "Đề cuối HK1 Toán 6, THCS Ngô Sĩ Liên (phường Cửa Nam)",
     "nam_hoc": "2025-2026",
@@ -563,31 +567,34 @@
     "co_bieu_diem": true
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Vòng 2: bản cũ thiếu hẳn phép tính 24 : 6 (thiếu một ý, lẫn với thiếu bước giải). Bản này đủ mọi phép tính; chỉ câu kết luận \"Vậy x = 6 và 4\" không trả lời hai câu hỏi của đề bằng lời (số nhóm nhiều nhất; số học sinh khối 6 mỗi nhóm).",
+   "da_doi": "Vòng 2: bản cũ thiếu hẳn phép tính 24 : 6. Vòng 4: thêm dòng \"Suy ra x = 6 (thoả mãn)\" (bản vòng 2 không có dòng này nên có hai lỗi); lỗi duy nhất còn lại là thiếu câu trả lời câu hỏi thứ nhất \"Vậy có thể chia nhiều nhất 6 nhóm hát múa\" ngay sau dòng 4, còn câu hỏi thứ hai đã có kết luận ở dòng cuối.",
    "de_bai": "Đội văn nghệ của trường gồm 24 học sinh khối 6, 36 học sinh khối 7, 30 học sinh khối 8. Ban tổ chức muốn chia toàn bộ đội văn nghệ thành các nhóm hát múa sao cho số học sinh của mỗi khối trong mỗi nhóm là như nhau. Hỏi ban tổ chức có thể chia nhiều nhất bao nhiêu nhóm hát múa? Khi đó, mỗi nhóm có bao nhiêu học sinh khối 6?",
    "hinh": null,
    "dong": [
-    "Gọi số nhóm hát múa có thể chia được là x (nhóm, x ∈ N*).",
+    "Gọi số nhóm hát múa có thể chia được nhiều nhất là x (nhóm, x ∈ N*).",
     "Theo đề bài ta có 24 ⋮ x, 36 ⋮ x, 30 ⋮ x và x lớn nhất ⇒ x = ƯCLN(24, 36, 30).",
     "Ta có 24 = 2³.3; 36 = 2².3²; 30 = 2.3.5 ⇒ ƯCLN(24, 36, 30) = 2.3 = 6.",
-    "Số học sinh khối 6 trong mỗi nhóm là: 24 : 6 = 4 (học sinh).",
-    "Vậy x = 6 và 4."
+    "Suy ra x = 6 (thoả mãn).",
+    "Khi đó, mỗi nhóm có số học sinh khối 6 là: 24 : 6 = 4 (học sinh).",
+    "Vậy mỗi nhóm có 4 học sinh khối 6."
    ],
-   "dong_loi": 5,
-   "thieu_dong": false,
+   "dong_loi": 4,
+   "thieu_dong": true,
    "loc": [
-    "L4"
+    "G4",
+    "L3"
    ],
-   "sua": "Vậy có thể chia nhiều nhất 6 nhóm hát múa; khi đó mỗi nhóm có 4 học sinh khối 6.",
-   "vi_sao": "Kết luận chỉ nêu giá trị của ẩn và một con số, không nói 6 là số nhóm nhiều nhất, 4 là số học sinh khối 6 mỗi nhóm. Hướng dẫn chấm Ngô Sĩ Liên cho 0,25 riêng câu \"Vậy có thể chia nhiều nhất thành 6 nhóm hát múa\".",
+   "sua": "Thêm sau dòng 4: \"Vậy có thể chia nhiều nhất 6 nhóm hát múa.\"",
+   "vi_sao": "Đề có hai câu hỏi. Lời giải tìm được x = 6 nhưng không có câu trả lời \"chia được nhiều nhất 6 nhóm\"; chỉ có câu kết luận cho câu hỏi thứ hai. Hướng dẫn chấm Ngô Sĩ Liên cho 0,25 riêng câu \"Vậy có thể chia nhiều nhất thành 6 nhóm hát múa\".",
    "bieu_diem": "Ngô Sĩ Liên HK1 2025-2026, Bài 3: \"Vậy có thể chia nhiều nhất thành 6 nhóm hát múa. — 0,25; Khi đó, mỗi nhóm có số học sinh khối 6 là: 24 : 6 = 4 (học sinh). — 0,25\".",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
-    "Vòng 2: đã đổi từ \"thiếu một ý trả lời\" sang \"kết luận chưa trả lời câu hỏi\", mọi phép tính có đủ nên chỉ còn loại 4."
+    "Vòng 4: mọi phép tính và dòng \"Suy ra x = 6\" có đủ, nên chỉ còn đúng một lỗi loại 4. Lỗi ở giữa bài (khe sau dòng 4), không ở dòng cuối như TB4-02. Chấp nhận khe G4 hoặc bấm dòng \"Suy ra x = 6\" (L3)."
    ],
    "phut": 1.5,
-   "kiem_tra": "Python: ƯCLN(24,36,30) = 6; 24:6 = 4."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: ƯCLN(24, 36, 30) = 6; 24 : 6 = 4. Mọi dòng đúng; chỉ thiếu câu trả lời câu hỏi thứ nhất.",
+   "sua_vong": "4 (16/12): thêm dòng \"Suy ra x = 6 (thoả mãn)\" để lời giải chỉ còn một lỗi; lỗi chuyển thành thiếu câu trả lời câu hỏi thứ nhất ở khe sau dòng 4 (loc G4, L3), dòng cuối trả lời đúng câu hỏi thứ hai."
   },
   {
    "id": "TB4-02",
@@ -639,7 +646,7 @@
    "loai": 4,
    "bai_hn": "Bài 3",
    "manh": "T1",
-   "dang": "bc-ket-luan-sai-doi-tuong",
+   "dang": "bc-thieu-ket-luan",
    "nguon": {
     "de": "Đề kiểm tra học kì 1 Toán 6, Trường THCS và THPT M.V. Lô-mô-nô-xốp (Nam Từ Liêm)",
     "nam_hoc": "2024-2025",
@@ -651,7 +658,7 @@
     "co_bieu_diem": false
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên câu đề; lời giải đủ các bước, chỉ câu \"Vậy …\" trả lời BCNN thay vì số bánh (lỗi C7 \"trả lời ngay BCNN\" hiện ra ở câu kết luận).",
+   "da_doi": "Giữ nguyên câu đề. Vòng 4: lời giải đủ các bước đến \"x = 120\" nhưng thiếu hẳn câu kết luận (khe sau dòng cuối); trước đây câu kết luận trả lời BCNN ở dòng cuối, trùng vị trí với TB4-02.",
    "de_bai": "Một khu dân cư đã làm khoảng từ 100 đến 150 chiếc bánh dày để dâng lễ. Biết số bánh đó nếu xếp vào các khay chứa được 10 bánh, khay chứa được 12 bánh hoặc khay chứa được 20 bánh thì đều vừa đủ. Em hãy tìm số bánh dày khu dân cư đó đã làm.",
    "hinh": null,
    "dong": [
@@ -659,24 +666,26 @@
     "Vì xếp vào khay 10 bánh, 12 bánh hoặc 20 bánh đều vừa đủ nên x ⋮ 10; x ⋮ 12; x ⋮ 20 ⇒ x ∈ BC(10, 12, 20).",
     "Ta có 10 = 2.5; 12 = 2².3; 20 = 2².5 ⇒ BCNN(10, 12, 20) = 2².3.5 = 60.",
     "BC(10, 12, 20) = B(60) = {0; 60; 120; 180; …}.",
-    "Mà 100 ≤ x ≤ 150 nên x = 120.",
-    "Vậy BCNN(10, 12, 20) = 60."
+    "Mà 100 ≤ x ≤ 150 nên x = 120."
    ],
-   "dong_loi": 6,
-   "thieu_dong": false,
+   "dong_loi": 5,
+   "thieu_dong": true,
    "loc": [
-    "L5"
+    "G5",
+    "L4"
    ],
-   "sua": "Vậy khu dân cư đã làm 120 chiếc bánh dày.",
-   "vi_sao": "Mọi bước đúng và đã chọn x = 120, nhưng câu kết luận trả lời BCNN chứ không trả lời câu hỏi (số bánh dày).",
+   "sua": "Thêm dòng cuối: \"Vậy khu dân cư đã làm 120 chiếc bánh dày.\"",
+   "vi_sao": "Mọi bước đúng và đã chọn x = 120, nhưng không có câu trả lời câu hỏi của đề (số bánh dày đã làm).",
    "bieu_diem": "Mọi hướng dẫn chấm bài BC lớp 6 (Ái Mộ, Lê Ngọc Hân, Đỗ Ngọc Du, Giang Biên) có 0,25 riêng cho câu \"Vậy … có … (đơn vị)\".",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
-    "Ranh giới 3/4: dòng đối chiếu \"Mà 100 ≤ x ≤ 150 nên x = 120\" có đủ, nên không phải loại 3."
+    "Ranh giới 3/4: dòng đối chiếu \"Mà 100 ≤ x ≤ 150 nên x = 120\" có đủ, nên không phải loại 3.",
+    "Vòng 4: chấp nhận khe sau dòng cuối (G5) hoặc bấm dòng \"x = 120\" (L4)."
    ],
    "phut": 1.5,
-   "kiem_tra": "Script: BCNN(10,12,20)=60; bội của 60 trong [100;150] chỉ có 120."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script: BCNN(10, 12, 20) = 60; bội của 60 trong [100; 150] chỉ có 120. Lời giải chỉ thiếu câu kết luận.",
+   "sua_vong": "4 (16/12): đổi vị trí lỗi: bỏ câu kết luận (lỗi thành thiếu dòng ở khe sau dòng 5, loc G5, L4) thay cho kết luận trả lời BCNN ở dòng cuối."
   },
   {
    "id": "TB5-01",
@@ -684,7 +693,7 @@
    "loai": 5,
    "bai_hn": "Bài 4",
    "manh": "H4",
-   "dang": "chu-vi-ghi-m2",
+   "dang": "dien-tich-ghi-m",
    "nguon": {
     "de": "Đề cuối HK1 Toán 6, THCS Lê Ngọc Hân",
     "nam_hoc": "2025-2026",
@@ -696,7 +705,7 @@
     "co_bieu_diem": true
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên câu đề; lời giải theo hướng dẫn chấm Lê Ngọc Hân, dòng chu vi ghi đơn vị m².",
+   "da_doi": "Giữ nguyên câu đề; lời giải theo hướng dẫn chấm Lê Ngọc Hân. Vòng 4: lỗi đơn vị chuyển từ ý a (chu vi ghi m², dòng 1–2) sang ý b (diện tích ao ghi m, dòng 4–5); mỗi ý có câu \"Vậy\" riêng, câu \"Vậy\" của ý a và c đúng.",
    "de_bai": "Mảnh vườn nhà bác Nam có dạng hình thoi ABCD với cạnh bằng 60 m. Ngay bên cạnh, bác Nam đào một cái ao hình thang cân ABEF có chiều cao FH = 40 m (hình vẽ). a) Tính chu vi của mảnh vườn ABCD. b) Biết đáy EF nhỏ hơn đáy lớn AB là 20 m. Tính diện tích của cái ao ABEF. c) Biết rằng cứ 2 m² mặt nước thu hoạch được 9 kg cá. Hỏi bác Nam thu hoạch được bao nhiêu kg cá trong ao đó?",
    "hinh": {
     "mo_ta": "Hình thoi ABCD (cạnh 60 m) ở dưới; phía trên cạnh AB là ao hình thang cân ABEF, đáy nhỏ FE ở trên, FH ⊥ AB, FH = 40 m.",
@@ -791,30 +800,32 @@
     ]
    },
    "dong": [
-    "a) Chu vi mảnh vườn hình thoi ABCD là: 60.4 = 240 (m²).",
-    "Vậy chu vi mảnh vườn ABCD là 240 m².",
+    "a) Chu vi mảnh vườn hình thoi ABCD là: 60.4 = 240 (m).",
+    "Vậy chu vi mảnh vườn ABCD là 240 m.",
     "b) Độ dài đáy EF là: 60 − 20 = 40 (m).",
-    "Diện tích cái ao ABEF là: (60 + 40).40 : 2 = 2000 (m²).",
+    "Diện tích cái ao ABEF là: (60 + 40).40 : 2 = 2000 (m).",
+    "Vậy diện tích cái ao ABEF là 2000 m.",
     "c) Số ki-lô-gam cá thu hoạch được là: 2000 : 2 . 9 = 9000 (kg).",
     "Vậy bác Nam thu hoạch được 9000 kg cá."
    ],
-   "dong_loi": 1,
+   "dong_loi": 4,
    "thieu_dong": false,
    "loc": [
-    "L0",
-    "L1"
+    "L3",
+    "L4"
    ],
-   "sua": "Chu vi là độ dài: \"60.4 = 240 (m)\" và \"Vậy chu vi mảnh vườn ABCD là 240 m\".",
-   "vi_sao": "Nhầm chu vi với diện tích nên ghi m² cho chu vi, ở cả dòng tính lẫn câu trả lời của ý a (một lỗi hiểu, hiện 2 lần). Số 240 đúng.",
-   "bieu_diem": "Lê Ngọc Hân HK1 2025-2026, Bài 4a: \"Tính đúng chu vi của mảnh đất hình thoi ABCD bằng 240 m — 0,5\"; Thiên Lộc: \"thiếu hoặc sai đơn vị ở kết quả cuối thì trừ 0,25 điểm\".",
+   "sua": "\"(60 + 40).40 : 2 = 2000 (m²)\" và \"Vậy diện tích cái ao ABEF là 2000 m²\".",
+   "vi_sao": "Diện tích ghi đơn vị độ dài (m) ở cả dòng tính lẫn câu trả lời của ý b. Số 2000 đúng.",
+   "bieu_diem": "Lê Ngọc Hân HK1 2025-2026, Bài 4b: diện tích ao 2000 m² (0,75); Thiên Lộc: \"thiếu hoặc sai đơn vị ở kết quả cuối thì trừ 0,25 điểm\".",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
     "Vòng 2: lỗi đơn vị hiện ở cả dòng tính và câu trả lời, đủ ngưỡng trừ của trường chặt nhất (sai đơn vị từ 2 lần).",
-    "Chấp nhận bấm dòng 1 hoặc dòng 2."
+    "Vòng 4: lỗi ở giữa bài (dòng 4 hoặc 5); ba câu \"Vậy\" có hai câu đúng. Chấp nhận bấm dòng 4 hoặc dòng 5."
    ],
    "phut": 2,
-   "kiem_tra": "Script: 60·4 = 240; (60+40)·40:2 = 2000; 2000:2·9 = 9000."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script: 60·4 = 240 (m); 60 − 20 = 40; (60 + 40)·40 : 2 = 2000 (m²); 2000 : 2·9 = 9000 (kg). Chỉ sai đơn vị ở dòng 4–5.",
+   "sua_vong": "4 (16/12): đổi vị trí lỗi: từ ý a (dòng 1–2, chu vi ghi m²) sang ý b (dòng 4–5, diện tích ao ghi m); thêm câu \"Vậy\" đúng cho ý a."
   },
   {
    "id": "TB5-02",
@@ -822,7 +833,7 @@
    "loai": 5,
    "bai_hn": "Bài 4",
    "manh": "H4",
-   "dang": "dien-tich-ghi-m",
+   "dang": "chu-vi-ghi-m2",
    "nguon": {
     "de": "Đề kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (Long Biên)",
     "nam_hoc": "2024-2025",
@@ -834,7 +845,7 @@
     "co_bieu_diem": true
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên câu đề và các dòng hướng dẫn chấm Phúc Đồng; dòng diện tích ghi đơn vị m.",
+   "da_doi": "Giữ nguyên câu đề và các dòng hướng dẫn chấm Phúc Đồng. Vòng 4: lỗi đơn vị chuyển từ ý 2a (diện tích ghi m, giữa bài) sang ý 1 (chu vi ghi m², dòng 1–2); câu \"Vậy\" của ý 2a, 2b đúng.",
    "de_bai": "Mảnh vườn nhà bà Tư lúc đầu có dạng hình chữ nhật ABCD với chiều dài là 20 m, chiều rộng là 15 m. 1) Tính chu vi của mảnh vườn đó. 2) Bà Tư đã mở rộng mảnh vườn thành hình thang cân ABMN như hình vẽ. a) Tính diện tích mảnh vườn mới. b) Bà Tư định cứ 5 mét vuông thì trồng một cây quất. Biết một cây quất giống có giá 30 000 đồng. Tính số tiền bà Tư cần để mua đủ số cây giống trồng vào mảnh vườn mới.",
    "hinh": {
     "mo_ta": "Hình chữ nhật ABCD (AB = 15 m ở trên, AD = 20 m) mở rộng thành hình thang cân ABMN, N, D, C, M thẳng hàng; ND = 3 m, CM = 3 m.",
@@ -924,31 +935,33 @@
     ]
    },
    "dong": [
-    "1) Chu vi mảnh vườn ABCD là: 2.(20 + 15) = 70 (m).",
+    "1) Chu vi mảnh vườn ABCD là: 2.(20 + 15) = 70 (m²).",
+    "Vậy chu vi mảnh vườn ABCD là 70 m².",
     "2a) Đáy lớn NM dài: 3 + 15 + 3 = 21 (m).",
-    "Diện tích mảnh vườn mới là: (15 + 21).20 : 2 = 360 (m).",
-    "Vậy diện tích mảnh vườn mới là 360 m.",
+    "Diện tích mảnh vườn mới là: (15 + 21).20 : 2 = 360 (m²).",
+    "Vậy diện tích mảnh vườn mới là 360 m².",
     "2b) Số cây quất giống cần mua là: 360 : 5 = 72 (cây).",
     "Số tiền cần để mua cây quất giống là: 72.30 000 = 2 160 000 (đồng).",
     "Vậy bà Tư cần 2 160 000 đồng."
    ],
-   "dong_loi": 3,
+   "dong_loi": 1,
    "thieu_dong": false,
    "loc": [
-    "L2",
-    "L3"
+    "L0",
+    "L1"
    ],
-   "sua": "(15 + 21).20 : 2 = 360 (m²); \"Vậy diện tích mảnh vườn mới là 360 m²\".",
-   "vi_sao": "Diện tích ghi đơn vị độ dài (m) ở cả dòng tính lẫn câu trả lời của ý 2a. Số 360 đúng.",
-   "bieu_diem": "Phúc Đồng HK1 2024-2025, Bài IV.2a: \"Diện tích mảnh vườn mới là: (15 + 21).20 : 2 = 360 (m²) — 0,75\".",
+   "sua": "\"2.(20 + 15) = 70 (m)\" và \"Vậy chu vi mảnh vườn ABCD là 70 m\".",
+   "vi_sao": "Nhầm chu vi với diện tích nên ghi m² cho chu vi, ở cả dòng tính lẫn câu trả lời của ý 1. Số 70 đúng.",
+   "bieu_diem": "Phúc Đồng HK1 2024-2025, Bài IV.1: \"Chu vi mảnh vườn là: 2.(20 + 15) = 70 (m)\"; Thiên Lộc: \"thiếu hoặc sai đơn vị ở kết quả cuối thì trừ 0,25 điểm\".",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
     "Vòng 2: lỗi đơn vị hiện 2 lần trong cùng ý.",
-    "Chấp nhận bấm dòng 3 hoặc dòng 4."
+    "Vòng 4: lỗi ở đầu bài; ba câu \"Vậy\" có hai câu đúng. Chấp nhận bấm dòng 1 hoặc dòng 2."
    ],
    "phut": 2,
-   "kiem_tra": "Script: 2·(20+15)=70; (15+21)·20:2=360; 360:5=72; 72·30000=2 160 000."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script: 2·(20 + 15) = 70 (m); 3 + 15 + 3 = 21; (15 + 21)·20 : 2 = 360 (m²); 360 : 5 = 72; 72·30 000 = 2 160 000. Chỉ sai đơn vị ở dòng 1–2.",
+   "sua_vong": "4 (16/12): đổi vị trí lỗi: từ ý 2a (dòng 3–4, diện tích ghi m) sang ý 1 (dòng 1–2, chu vi ghi m²); thêm câu \"Vậy\" đúng cho ý 2a."
   },
   {
    "id": "TB5-03",
@@ -968,7 +981,7 @@
     "co_bieu_diem": true
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Vòng 2: thay câu Ngô Sĩ Liên (tiền ghi m² nhưng kết luận vẫn ghi đồng, quá nhẹ) bằng câu Chương Mỹ: số viên gạch ghi đơn vị diện tích cm² ở cả dòng tính lẫn câu trả lời. Các dòng khác theo hướng dẫn chấm Chương Mỹ (\"Đổi 96m² = 960000cm²\").",
+   "da_doi": "Vòng 2: thay câu Ngô Sĩ Liên (tiền ghi m² nhưng kết luận vẫn ghi đồng, quá nhẹ) bằng câu Chương Mỹ: số viên gạch ghi đơn vị diện tích cm² ở cả dòng tính lẫn câu trả lời. Các dòng khác theo hướng dẫn chấm Chương Mỹ (\"Đổi 96m² = 960000cm²\"). Vòng 4: thêm câu \"Vậy diện tích sân bóng là 504 m²\" (đúng) sau ý b, để câu \"Vậy\" sai không phải câu \"Vậy\" duy nhất.",
    "de_bai": "Trên mảnh đất dạng hình chữ nhật với chiều dài 30 m và chiều rộng 20 m, người ta xây dựng một sân bóng hình chữ nhật và bớt ra phần đường đi xung quanh rộng 1 m như hình vẽ. a) Tính diện tích mảnh đất hình chữ nhật đó. b) Tính diện tích phần sân bóng. c) Người ta định dùng những viên gạch chống trượt có dạng hình vuông với cạnh là 50 cm để lát đường đi. Hỏi cần bao nhiêu viên gạch như thế? (Biết rằng diện tích các mạch vữa và sự hao hụt là không đáng kể.)",
    "hinh": {
     "mo_ta": "Mảnh đất hình chữ nhật 30 m × 20 m; sân bóng hình chữ nhật bên trong, cách mỗi cạnh 1 m (phần đường đi).",
@@ -1097,16 +1110,17 @@
     "a) Diện tích mảnh đất là: 30.20 = 600 (m²).",
     "b) Sân bóng có chiều dài 30 − 2 = 28 (m), chiều rộng 20 − 2 = 18 (m).",
     "Diện tích sân bóng là: 28.18 = 504 (m²).",
+    "Vậy diện tích sân bóng là 504 m².",
     "c) Diện tích đường đi là: 600 − 504 = 96 (m²) = 960 000 (cm²).",
     "Diện tích một viên gạch là: 50.50 = 2500 (cm²).",
     "Số viên gạch cần dùng là: 960 000 : 2500 = 384 (cm²).",
     "Vậy cần 384 cm² gạch."
    ],
-   "dong_loi": 6,
+   "dong_loi": 7,
    "thieu_dong": false,
    "loc": [
-    "L5",
-    "L6"
+    "L6",
+    "L7"
    ],
    "sua": "960 000 : 2500 = 384 (viên); \"Vậy cần 384 viên gạch\".",
    "vi_sao": "Kết quả phép chia diện tích cho diện tích là số viên, không phải diện tích: ghi cm² ở cả dòng tính lẫn câu trả lời. Số 384 đúng.",
@@ -1115,10 +1129,12 @@
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
    "kieu_hong": [
     "Vòng 2: lỗi đơn vị ở kết quả cuối, hiện 2 lần.",
-    "H6: ba lời giải loại 5: chu vi ghi m², diện tích ghi m, số viên ghi cm²."
+    "H6 (vòng 4): ba lời giải loại 5 ở ba vị trí khác nhau: đầu bài (TB5-02, chu vi ghi m²), giữa bài (TB5-01, diện tích ghi m), cuối bài (TB5-03, số viên ghi cm²); mỗi lời giải có câu \"Vậy\" đúng ở ý khác, nên không đoán được bằng cách bấm câu \"Vậy\".",
+    "Chấp nhận bấm dòng 7 hoặc dòng 8."
    ],
    "phut": 2,
-   "kiem_tra": "Python: 30·20 = 600; 28·18 = 504; 96 m² = 960 000 cm²; 960 000 : 2500 = 384."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: 30·20 = 600; 28·18 = 504; 96 m² = 960 000 cm²; 960 000 : 2500 = 384. Chỉ sai đơn vị ở dòng 7–8.",
+   "sua_vong": "4 (16/12): thêm câu \"Vậy\" đúng cho ý b (dòng 4); lỗi vẫn ở ý c, giờ là dòng 7–8 (loc L6, L7)."
   },
   {
    "id": "TB6-01",
@@ -1351,12 +1367,12 @@
     "loai_de": "HK1",
     "co_bieu_diem": false
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên câu đề (\"Tìm số nguyên x\"); lời giải đủ bước, có kết luận.",
-   "de_bai": "Tìm số nguyên x, biết: 20 : 4¹ − x = 13",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ câu đề Lý Sơn (\"Tìm số nguyên x\"), lời giải đủ bước, có kết luận. Vòng 4: \"4¹\" của đề gốc trông như gõ nhầm nên viết thành 2² (vẫn bằng 4, giữ một lũy thừa trong đề).",
+   "de_bai": "Tìm số nguyên x, biết: 20 : 2² − x = 13",
    "hinh": null,
    "dong": [
-    "20 : 4¹ − x = 13",
+    "20 : 2² − x = 13",
     "5 − x = 13",
     "x = 5 − 13",
     "x = −8",
@@ -1366,7 +1382,7 @@
    "thieu_dong": false,
    "loc": [],
    "sua": "Không có lỗi.",
-   "vi_sao": "Mỗi bước đúng (4¹ = 4, tìm số trừ x = 5 − 13), nghiệm −8 là số nguyên nên không phải loại, có kết luận.",
+   "vi_sao": "Mỗi bước đúng (2² = 4, 20 : 4 = 5, tìm số trừ x = 5 − 13), nghiệm −8 là số nguyên nên không phải loại, có kết luận.",
    "bieu_diem": "Lý Sơn HK1 2025-2026, Câu 2.2b (không có biểu điểm từng ý); dòng kết luận theo các hướng dẫn chấm tìm x khác (Chương Mỹ, Thiên Lộc).",
    "ban_giay": "Trên giấy em tự viết lời giải; giáo viên trừ 0,25 ở dòng thiếu/sai theo hướng dẫn chấm.",
    "tren_may": "Em không viết được lời giải trên máy, nên đảo vai: em đọc lời giải của một bạn, chọn 'đủ điểm' hoặc bấm dòng sai (hoặc khe thiếu dòng) rồi chọn loại lỗi trong bảng 6 loại. Mỗi lời giải có đúng một lỗi.",
@@ -1374,7 +1390,8 @@
     "H2: lời giải đủ điểm có nghiệm âm, để em không mặc định \"có số âm là sai\"."
    ],
    "phut": 1,
-   "kiem_tra": "Python: 20:4 − x = 13 ⇔ x = −8; thay lại 5 − (−8) = 13."
+   "kiem_tra": "Python (/tmp/fix6/verify.py): 20 : 2² − x = 13 ⇔ x = −8; thay lại 20 // 4 − (−8) = 13.",
+   "sua_vong": "4 (16/12): sửa \"4¹\" thành \"2²\" ở đề và dòng 1 (giá trị không đổi, nghiệm x = −8)."
   }
  ],
  "sua_vong": 3

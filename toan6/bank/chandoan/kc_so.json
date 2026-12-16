@@ -111,13 +111,13 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ nguyên biểu thức; hỏi bước đặt thừa số chung thay vì đáp số. Bẫy của đề gốc: số hạng −38 phải viết thành −38·1.",
-   "de_bai": "Khi tính hợp lí 38 · 64 + 38 · 37 − 38, bước đặt thừa số chung đúng là:",
+   "da_doi": "Giữ nguyên biểu thức; hỏi bước đặt thừa số chung thay vì đáp số. Bẫy của đề gốc: số hạng −38 phải viết thành −38·1. Vòng 4: giải mù 16/12 thấy phương án đúng nổi bật; sắp lại theo lưới lỗi (bài học 1 playbook), câu hỏi nói rõ đặt 38 làm thừa số chung cho cả ba số hạng.",
+   "de_bai": "Khi tính hợp lí 38 · 64 + 38 · 37 − 38, đặt 38 làm thừa số chung cho cả ba số hạng thì được biểu thức nào?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Chọn bước đúng.",
+     "hoi": "Chọn biểu thức đúng.",
      "kieu": "choice",
      "dap_an": "38 · (64 + 37 − 1)",
      "chap_nhan": [],
@@ -127,38 +127,52 @@
      ],
      "dap_an_sai": [
       {
+       "dap_an": "38 · (64 + 37) − 1",
+       "ma": "QUEN_NGOAC",
+       "lo_hong": "Lấy 38 ra khỏi số hạng −38 còn 1 nhưng để 1 ngoài ngoặc."
+      },
+      {
+       "dap_an": "38 · (64 + 37 − 38)",
+       "ma": "GIU_THUA_SO_TRONG_NGOAC",
+       "lo_hong": "Đã đưa 38 ra ngoài nhưng vẫn để nguyên 38 trong ngoặc (không hiểu 38 = 38 · 1)."
+      },
+      {
+       "dap_an": "38 · (64 + 37) − 38",
+       "ma": "KHONG_THAY_NHAN_1",
+       "lo_hong": "Không thấy 38 = 38 · 1 nên không đưa được số hạng thứ ba vào ngoặc."
+      },
+      {
        "dap_an": "38 · (64 + 37)",
        "ma": "QUEN_SO_HANG",
        "lo_hong": "Bỏ mất số hạng −38 khi đặt thừa số chung."
       },
       {
-       "dap_an": "38 · (64 + 37 − 38)",
-       "ma": "GIU_THUA_SO_TRONG_NGOAC",
-       "lo_hong": "Đã đưa 38 ra ngoài nhưng vẫn để nguyên 38 trong ngoặc (không hiểu 38 = 38·1)."
-      },
-      {
-       "dap_an": "38 · (64 + 37 − 0)",
-       "ma": "CHIA_RA_0",
-       "lo_hong": "Cho 38 : 38 = 0 khi lấy 38 ra khỏi số hạng −38."
+       "dap_an": "(38 + 38) · (64 + 37) − 38",
+       "ma": "CONG_THUA_SO_CHUNG",
+       "lo_hong": "Cộng hai thừa số chung 38 + 38 thay vì viết 38 một lần."
       }
      ],
      "manh": "N2",
      "phuong_an": [
+      "38 · (64 + 37) − 1",
       "38 · (64 + 37 − 38)",
-      "38 · (64 + 37)",
       "38 · (64 + 37 − 1)",
-      "38 · (64 + 37 − 0)"
+      "38 · (64 + 37) − 38",
+      "38 · (64 + 37)",
+      "(38 + 38) · (64 + 37) − 38"
      ]
     }
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
-    "Phương án 2 và 4 cùng giá trị (3838) nhưng là hai lỗ hổng khác nhau, máy vẫn gắn được mã vì chấm theo phương án đã chọn."
+    "H2 (vòng 4): 6 phương án, mỗi lỗi một phương án; số còn lại của số hạng thứ ba (1 hay 38, trong hay ngoài ngoặc) xuất hiện cân nhau; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều không ra đáp án.",
+    "Phương án \"38 · (64 + 37) − 38\" có cùng giá trị nhưng chưa đặt thừa số chung cho cả ba số hạng như câu hỏi yêu cầu."
    ],
    "phut": 1,
    "ban_giay": "Thực hiện phép tính (tính hợp lí nếu có thể): 38·64 + 38·37 − 38.",
    "tren_may": "Đổi đáp số thành chọn bước đặt thừa số chung, để đo đúng chỗ hay sai (số hạng ẩn ·1).",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, true, true] · đúng=3800; sai 3838, 2394. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): giá trị gốc 3800 = 38·(64 + 37 − 1); 38·(64 + 37) − 1 = 3837; 38·(64 + 37 − 38) = 2394; 38·(64 + 37) − 38 = 3800 (chưa đặt chung cho cả ba số hạng); 38·(64 + 37) = 3838; (38 + 38)·(64 + 37) − 38 = 7638. Đoán theo hình thức: đều trượt.",
+   "sua_vong": "4 (16/12): sắp lại phương án theo lưới lỗi (1 hay 38 × trong hay ngoài ngoặc, thêm quên số hạng, cộng thừa số chung), câu hỏi nói rõ \"cho cả ba số hạng\"; bỏ 38·(64 + 37 − 0)."
   },
   {
    "id": "N2-03",
@@ -173,7 +187,7 @@
     "do_tin_cay": "dung-lai"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ nguyên biểu thức, hỏi chuỗi biến đổi. Khác N2-02 (số hạng ẩn ·1) và N2-04 (số hạng không có thừa số chung): ở đây không có thừa số chung nào chung cho cả ba số hạng; phải gộp 25·32 + 16·25 = 25·48 trước rồi mới thấy thừa số chung 48.",
+   "da_doi": "Giữ nguyên biểu thức, hỏi chuỗi biến đổi. Khác N2-02 (số hạng ẩn ·1) và N2-04 (số hạng không có thừa số chung): ở đây không có thừa số chung nào chung cho cả ba số hạng; phải gộp 25·32 + 16·25 = 25·48 trước rồi mới thấy thừa số chung 48. Vòng 4: ba phương án dài chung hai bước đầu và hai phương án loại trừ nhau làm lộ đáp án (giải mù 16/12); sắp lại thành lưới 2×2 dấu ở bước gộp × dấu ở bước đặt thừa số chung.",
    "de_bai": "Để tính hợp lí 25 · 32 − 48 · 15 + 16 · 25, cách biến đổi nào đúng?",
    "hinh": null,
    "y": [
@@ -189,43 +203,44 @@
      ],
      "dap_an_sai": [
       {
-       "dap_an": "25 · (32 − 48 + 16) · 15",
-       "ma": "GOP_KHONG_CHUNG",
-       "lo_hong": "Coi cả ba số hạng có chung thừa số, gộp tuỳ tiện cả 25 và 15 ra ngoài."
+       "dap_an": "25 · (32 + 16) + 48 · 15 = 25 · 48 + 48 · 15 = 48 · (25 + 15)",
+       "ma": "DOI_CHO_MAT_DAU",
+       "lo_hong": "Đổi chỗ số hạng 16 · 25 lên trước mà làm mất dấu − của 48 · 15."
+      },
+      {
+       "dap_an": "25 · (32 + 16) + 48 · 15 = 25 · 48 + 48 · 15 = 48 · (25 − 15)",
+       "ma": "SAI_DAU_HAI_BUOC",
+       "lo_hong": "Làm mất dấu − khi đổi chỗ, rồi lại đổi dấu trong ngoặc khi đặt thừa số chung (hai lần sai dấu)."
       },
       {
        "dap_an": "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 + 15)",
        "ma": "MAT_DAU_TRU",
        "lo_hong": "Đặt thừa số chung 48 nhưng đổi dấu trừ thành cộng."
-      },
-      {
-       "dap_an": "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · 25 − 15",
-       "ma": "QUEN_NGOAC",
-       "lo_hong": "Đặt thừa số chung nhưng quên ngoặc, chỉ nhân 48 với 25."
       }
      ],
      "manh": "N2",
      "phuong_an": [
-      "25 · (32 − 48 + 16) · 15",
-      "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 + 15)",
+      "25 · (32 + 16) + 48 · 15 = 25 · 48 + 48 · 15 = 48 · (25 + 15)",
       "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 − 15)",
-      "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · 25 − 15"
+      "25 · (32 + 16) + 48 · 15 = 25 · 48 + 48 · 15 = 48 · (25 − 15)",
+      "25 · (32 + 16) − 48 · 15 = 25 · 48 − 48 · 15 = 48 · (25 + 15)"
      ]
     }
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
-    "H2 (hình thức): ba phương án dài cùng mở đầu giống nhau, chỉ khác bước cuối, nên không đoán được theo độ dài."
+    "H2 (vòng 4): bốn chuỗi theo lưới 2×2 (dấu trước 48 · 15 là − hay + × dấu trong ngoặc cuối là − hay +), mỗi đặc điểm xuất hiện 2 lần, không còn hai phương án loại trừ nhau rõ ràng; thử đoán theo hình thức đều đúng 1/4 = ngẫu nhiên."
    ],
    "phut": 2,
    "ban_giay": "Thực hiện phép tính 25.32 − 48.15 + 16.25, chấm từng dòng.",
    "tren_may": "Đổi đáp số thành chọn chuỗi biến đổi.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, 0, 1920, 1185] · đúng 480; sai 0, 1920, 1185. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): gốc 480 = 48·(25 − 15); bước 1 đổi dấu ra 25·48 + 48·15 = 1920 ≠ 480; 48·(25 + 15) = 1920. Lưới 2×2: đoán theo hình thức đúng 1/4 = ngẫu nhiên.",
+   "sua_vong": "4 (16/12): sắp lại theo lưới 2×2 dấu ở bước gộp × dấu ở bước đặt thừa số chung (thêm DOI_CHO_MAT_DAU, SAI_DAU_HAI_BUOC; bỏ QUEN_NGOAC và phương án ngắn GOP_KHONG_CHUNG để lưới cân)."
   },
   {
    "id": "N2-04",
    "vi_tri": "KC:N2",
-   "dang": "dat-thua-so-khong-chung",
+   "dang": "nhom-so-hang-co-dau-tru",
    "nguon": {
     "de": "Đề kiểm tra cuối kì I, Phòng GD&ĐT huyện Chương Mỹ",
     "nam_hoc": "2024–2025",
@@ -235,54 +250,57 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ nguyên biểu thức; hỏi bước đầu tiên. Đo đúng lỗi 'đặt thừa số chung cho cả số hạng không có thừa số đó' (manh.json N2).",
-   "de_bai": "Khi tính nhanh 37 · 52 + 37 · 48 − 115, bước biến đổi đúng là:",
+   "da_doi": "Vòng 4: N2-02 và N2-04 cùng đo đặt thừa số chung (giải mù 16/12), nên đổi N2-04 sang biến thể khác của N2: nhóm số hạng trong biểu thức chỉ có + và − (lỗi hay gặp thứ ba của N2 trong manh.json: nhóm sai khi có dấu trừ). Giữ yêu cầu \"tính nhanh\" của câu gốc Chương Mỹ (có số hạng trừ − 115), số liệu mới để mỗi cách nhóm sai là một lỗi riêng.",
+   "de_bai": "Để tính hợp lí 468 − 127 + 532 − 73, nên nhóm các số hạng theo cách nào?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Chọn bước đúng.",
+     "hoi": "Chọn cách nhóm.",
      "kieu": "choice",
-     "dap_an": "37 · (52 + 48) − 115",
+     "dap_an": "(468 + 532) − (127 + 73)",
      "chap_nhan": [],
      "loi_giai": [
-      "Chỉ hai số hạng đầu có thừa số 37: 37·(52 + 48) − 115.",
-      "= 3700 − 115 = 3585."
+      "468 + 532 = 1000; 127 + 73 = 200; hai số trừ đưa vào ngoặc sau dấu − thì trong ngoặc là phép cộng.",
+      "1000 − 200 = 800."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "37 · (52 + 48 − 115)",
-       "ma": "THUA_SO_KHONG_CHUNG",
-       "lo_hong": "Đặt 37 ra ngoài cả số hạng 115 vốn không có thừa số 37."
+       "dap_an": "(468 − 127) + (532 − 73)",
+       "ma": "CONG_LAN_LUOT",
+       "lo_hong": "Nhóm theo thứ tự xuất hiện, không tìm cặp có tổng tròn trăm."
       },
       {
-       "dap_an": "(37 + 37) · (52 + 48) − 115",
-       "ma": "CONG_THUA_SO_CHUNG",
-       "lo_hong": "Cộng cả hai thừa số chung thay vì viết một lần."
+       "dap_an": "(468 + 532) − (127 − 73)",
+       "ma": "NGOAC_SAU_TRU_KHONG_DOI_DAU",
+       "lo_hong": "Nhóm hai số trừ vào ngoặc sau dấu − nhưng giữ nguyên dấu − của 73 (phải là + 73 trong ngoặc)."
       },
       {
-       "dap_an": "37 · 52 + 48 − 115",
-       "ma": "MAT_THUA_SO",
-       "lo_hong": "Bỏ mất thừa số 37 ở số hạng thứ hai."
+       "dap_an": "(468 − 73) + (532 − 127)",
+       "ma": "GHEP_SAI_CAP",
+       "lo_hong": "Ghép cặp nhưng không kiểm tra chữ số tận cùng để được số tròn (395, 405)."
       }
      ],
      "manh": "N2",
      "phuong_an": [
-      "37 · (52 + 48 − 115)",
-      "37 · (52 + 48) − 115",
-      "(37 + 37) · (52 + 48) − 115",
-      "37 · 52 + 48 − 115"
+      "(468 − 127) + (532 − 73)",
+      "(468 + 532) − (127 − 73)",
+      "(468 − 73) + (532 − 127)",
+      "(468 + 532) − (127 + 73)"
      ]
     }
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
-    "Phương án 4 là lỗi chép/biến đổi; nếu chị thấy không phải lỗi hay gặp thì thay bằng 37 · (52 + 48) − 37 · 115."
+    "H2: lưới 2×2 (ghép cặp tròn trăm hay không × ngoặc sau dấu trừ đúng hay sai dấu), đoán theo hình thức 1/4.",
+    "Khác N2-01 (chỉ có phép cộng) ở chỗ phải nhóm hai số trừ sau một dấu −; khác N2-02, N2-03 (đặt thừa số chung).",
+    "Hai phương án CONG_LAN_LUOT và GHEP_SAI_CAP cùng giá trị 800 (đúng nhưng không hợp lí), như N2-01."
    ],
    "phut": 1,
-   "ban_giay": "Tính nhanh 37·52 + 37·48 − 115.",
-   "tren_may": "Đổi đáp số thành chọn bước biến đổi đầu tiên.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [true, -555, 7285, 1857] · đúng 3585. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "ban_giay": "Câu gốc: tính nhanh 37·52 + 37·48 − 115 (chấm cách làm). Câu này giữ yêu cầu tính nhanh, đổi sang nhóm số hạng có dấu trừ.",
+   "tren_may": "Chọn cách nhóm; đo đúng cách làm (tìm cặp tròn trăm và nhóm hai số trừ sau dấu −), không đo đáp số.",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): 468 − 127 + 532 − 73 = 800 = (468 + 532) − (127 + 73); (468 + 532) − (127 − 73) = 946; hai cách nhóm lần lượt/ghép sai cùng 800 nhưng cặp 341, 459 / 395, 405 không tròn. Đoán: dài nhất 1/4 = ngẫu nhiên, hai cách kia trượt.",
+   "sua_vong": "4 (16/12): đổi sang biến thể khác của N2 (nhóm số hạng có dấu trừ: 468 − 127 + 532 − 73) để không trùng thao tác đặt thừa số chung với N2-02; phương án theo lưới 2×2."
   },
   {
    "id": "N3-01",
@@ -474,7 +492,7 @@
     "do_tin_cay": "dung-lai"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ ý 'chọn khẳng định về quy tắc lũy thừa' bằng số cụ thể như đề gốc. Đổi 'chọn một khẳng định SAI' (đoán 25%) thành 'chọn tất cả đẳng thức đúng', không báo số đáp án đúng; mỗi đẳng thức sai là một quy tắc sai hay gặp. Bỏ 2⁶ : 2² = 4² (đúng nhưng đòi đổi cơ số, đo việc khác) và 0³ = 1.",
+   "da_doi": "Giữ ý 'chọn khẳng định về quy tắc lũy thừa' bằng số cụ thể như đề gốc. Đổi 'chọn một khẳng định SAI' (đoán 25%) thành 'chọn tất cả đẳng thức đúng', không báo số đáp án đúng; mỗi đẳng thức sai là một quy tắc sai hay gặp. Bỏ 2⁶ : 2² = 4² (đúng nhưng đòi đổi cơ số, đo việc khác) và 0³ = 1. Vòng 4: bỏ cặp 2³·2⁴ = 2⁷ / 2³·2⁴ = 2¹² (loại trừ nhau nên đoán được); mỗi quy tắc một đẳng thức đúng và một đẳng thức sai với cơ số khác nhau.",
    "de_bai": "Chọn tất cả các đẳng thức đúng.",
    "hinh": null,
    "y": [
@@ -484,13 +502,14 @@
      "kieu": "multi",
      "dap_an": [
       "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup>",
+      "5<sup>8</sup> : 5<sup>4</sup> = 5<sup>4</sup>",
       "1<sup>5</sup> = 1"
      ],
      "chap_nhan": [],
      "loi_giai": [
-      "Nhân cùng cơ số: cộng số mũ (3 + 4 = 7).",
-      "1 lũy thừa bao nhiêu cũng bằng 1.",
-      "Chia cùng cơ số: trừ số mũ (2⁶ : 2² = 2⁴); 10⁰ = 1; 2³·3² = 8·9 = 72, không gộp hai cơ số khác nhau."
+      "Nhân cùng cơ số: cộng số mũ (2³ · 2⁴ = 2⁷; 3⁵ · 3² = 3⁷, không phải 3¹⁰).",
+      "Chia cùng cơ số: trừ số mũ (5⁸ : 5⁴ = 5⁴; 2⁶ : 2² = 2⁴, không phải 2³).",
+      "1 lũy thừa bao nhiêu cũng bằng 1; 10⁰ = 1; 2³ · 3² = 8 · 9 = 72, không gộp hai cơ số khác nhau."
      ],
      "dap_an_sai": [
       {
@@ -499,14 +518,14 @@
        "lo_hong": "Chia hai số mũ khi chia lũy thừa."
       },
       {
-       "dap_an": "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>12</sup>",
-       "ma": "NHAN_SO_MU",
-       "lo_hong": "Nhân hai số mũ khi nhân lũy thừa."
-      },
-      {
        "dap_an": "10<sup>0</sup> = 0",
        "ma": "A_MU_0",
        "lo_hong": "Cho a⁰ = 0."
+      },
+      {
+       "dap_an": "3<sup>5</sup> · 3<sup>2</sup> = 3<sup>10</sup>",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Nhân hai số mũ khi nhân lũy thừa."
       },
       {
        "dap_an": "2<sup>3</sup> · 3<sup>2</sup> = 6<sup>5</sup>",
@@ -516,10 +535,11 @@
      ],
      "manh": "N3",
      "phuong_an": [
-      "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup>",
       "2<sup>6</sup> : 2<sup>2</sup> = 2<sup>3</sup>",
+      "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup>",
       "10<sup>0</sup> = 0",
-      "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>12</sup>",
+      "3<sup>5</sup> · 3<sup>2</sup> = 3<sup>10</sup>",
+      "5<sup>8</sup> : 5<sup>4</sup> = 5<sup>4</sup>",
       "1<sup>5</sup> = 1",
       "2<sup>3</sup> · 3<sup>2</sup> = 6<sup>5</sup>"
      ]
@@ -528,12 +548,13 @@
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
     "A10: không báo có bao nhiêu đẳng thức đúng; bỏ sót đẳng thức đúng thì chỉ chấm 'chưa đủ', không gắn mã.",
-    "H2: chọn nhiều 6 phương án, đoán trúng đúng tập rất thấp."
+    "H2 (vòng 4): 7 đẳng thức, 3 đúng; không còn hai đẳng thức cùng vế trái (trước đây 2³ · 2⁴ = 2⁷ và = 2¹² loại trừ nhau nên lộ). Mỗi quy tắc nhân/chia có một đẳng thức đúng và một sai với cơ số khác nhau, nên không suy ra được cái nào đúng theo hình thức."
    ],
    "phut": 1,
    "ban_giay": "Trắc nghiệm chọn khẳng định sai.",
    "tren_may": "Chọn nhiều thay vì chọn một.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[true, true], [16, 8], [128, 4096], 1, [72, 7776]] · 2 đẳng thức đúng; 4 đẳng thức sai đều sai thật. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): tính từng đẳng thức: 2³·2⁴ = 128 = 2⁷ đúng; 5⁸ : 5⁴ = 625 = 5⁴ đúng; 1⁵ = 1 đúng; 2⁶ : 2² = 16 ≠ 8; 10⁰ = 1 ≠ 0; 3⁵·3² = 2187 ≠ 3¹⁰; 2³·3² = 72 ≠ 6⁵.",
+   "sua_vong": "4 (16/12): bỏ cặp loại trừ nhau 2³·2⁴ = 2⁷ / = 2¹²: thay đẳng thức nhân sai bằng 3⁵·3² = 3¹⁰, thêm đẳng thức chia đúng 5⁸ : 5⁴ = 5⁴ (7 phương án, 3 đúng)."
   },
   {
    "id": "N4-01",
@@ -547,8 +568,8 @@
     "nguyen_van": "Câu 4: Đối với các biểu thức có dấu ngoặc, thứ tự thực hiện phép tính là: A. { } → [ ] → ( ) B. ( ) → [ ] → { } C. { } → ( ) → [ ]. D. ( ) → { } → [ ]",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên (Vân Canh GK1 2026–2027 TN3 cũng hỏi đúng câu này).",
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ câu hỏi (Vân Canh GK1 2026–2027 TN3 cũng hỏi đúng câu này). Vòng 4: thêm hai thứ tự còn lại để đủ 6 cách sắp ba loại ngoặc.",
    "de_bai": "Đối với các biểu thức có dấu ngoặc, thứ tự thực hiện phép tính là:",
    "hinh": null,
    "y": [
@@ -565,36 +586,49 @@
       {
        "dap_an": "{ } → [ ] → ( )",
        "ma": "NGOAC_NGOAI_TRUOC",
-       "lo_hong": "Làm từ ngoặc ngoài vào trong."
+       "lo_hong": "Làm từ ngoặc ngoài vào trong (đảo ngược hẳn thứ tự)."
       },
       {
-       "dap_an": "{ } → ( ) → [ ]",
-       "ma": "NGOAC_LON_XON",
-       "lo_hong": "Không nắm thứ tự ba loại ngoặc."
+       "dap_an": "[ ] → ( ) → { }",
+       "ma": "DAO_TRON_VUONG",
+       "lo_hong": "Nhầm thứ tự ngoặc tròn và ngoặc vuông."
       },
       {
        "dap_an": "( ) → { } → [ ]",
-       "ma": "NGOAC_LON_XON",
-       "lo_hong": "Không nắm thứ tự ba loại ngoặc."
+       "ma": "DAO_VUONG_NHON",
+       "lo_hong": "Nhầm thứ tự ngoặc vuông và ngoặc nhọn."
+      },
+      {
+       "dap_an": "{ } → ( ) → [ ]",
+       "ma": "NHON_LEN_DAU",
+       "lo_hong": "Làm ngoặc nhọn trước nhất, rồi mới tới tròn, vuông."
+      },
+      {
+       "dap_an": "[ ] → { } → ( )",
+       "ma": "TRON_XUONG_CUOI",
+       "lo_hong": "Để ngoặc tròn làm sau cùng."
       }
      ],
      "manh": "N4",
      "phuong_an": [
       "{ } → [ ] → ( )",
+      "[ ] → ( ) → { }",
+      "( ) → { } → [ ]",
       "( ) → [ ] → { }",
       "{ } → ( ) → [ ]",
-      "( ) → { } → [ ]"
+      "[ ] → { } → ( )"
      ]
     }
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
-    "H2 (đoán): 25%; câu dễ, dùng làm câu đầu. Sai câu này thì hỏi lại N4-02/N4-03."
+    "H2 (vòng 4): đủ 6 hoán vị, ở mỗi vị trí mỗi loại ngoặc xuất hiện đúng 2 lần, nên không đoán được theo \"giống các phương án khác nhất\" (bài học 1); đoán 1/6. Mỗi phương án sai một mã riêng. Sai câu này thì hỏi lại N4-02/N4-03."
    ],
    "phut": 1,
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Giữ nguyên:",
-   "kiem_tra": "Câu hỏi quy tắc (không có phép tính): đối chiếu SGK KNTT Toán 6 Bài 7 (thứ tự thực hiện phép tính). Đã kiểm đáp án sai khác đáp án đúng và khác nhau."
+   "tren_may": "Giữ câu hỏi; 6 phương án thay 4 (đề gốc 4 phương án có phương án đúng trùng nhiều vị trí với phương án sai nhất).",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): 6 phương án là đủ 6 hoán vị của ba loại ngoặc, đúng một phương án theo SGK KNTT Bài 7; đoán theo hình thức đúng 1/6 = ngẫu nhiên.",
+   "sua_vong": "4 (16/12): sắp lại phương án theo lưới: đủ 6 thứ tự của ba loại ngoặc, mỗi vị trí mỗi loại 2 lần; mỗi phương án sai một mã (bỏ mã NGOAC_LON_XON lặp)."
   },
   {
    "id": "N4-02",
@@ -1526,7 +1560,7 @@
   {
    "id": "C6-02",
    "vi_tri": "KC:C6",
-   "dang": "bc-trong-khoang",
+   "dang": "mau-chung-nho-nhat",
    "nguon": {
     "de": "Đề cuối HK1, THCS Ngô Sĩ Liên (phường Cửa Nam)",
     "nam_hoc": "2025–2026",
@@ -1535,41 +1569,45 @@
     "nguyen_van": "c) x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên. Đo lỗi trả lời ngay BCNN mà không chọn bội trong khoảng.",
-   "de_bai": "Tìm số tự nhiên x, biết: x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700.",
+   "quan_he": "phat-trien",
+   "da_doi": "Vòng 4: C6-02 (BC trong khoảng) và C6-03 (liệt kê BC nhỏ hơn một số) đo cùng thao tác, và C6-02 còn trùng bộ 12, 18, 30 / 500–700 với B3-01. Đổi C6-02 sang dạng khác của C6 trong yêu cầu cần đạt: mẫu chung nhỏ nhất khi quy đồng (KNTT Bài 13; đề cương Giảng Võ 2 có dạng này, xem KIEN-THUC-HK1.md). Giữ nguồn Ngô Sĩ Liên (luật vòng 4 không đổi nguồn): cùng kĩ năng tìm BCNN của ba số; số liệu mới 8, 12, 15 để mỗi lỗi ra một số riêng.",
+   "de_bai": "Quy đồng mẫu các phân số 5/8; 7/12; 4/15 với mẫu chung nhỏ nhất.",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Các giá trị của x (cách nhau bằng dấu ;).",
+     "hoi": "Mẫu chung nhỏ nhất bằng bao nhiêu? (gõ một số)",
      "kieu": "ans",
-     "dap_an": "540",
+     "dap_an": "120",
      "chap_nhan": [
-      "{540}",
-      "x = 540",
-      "x=540"
+      "2^3.3.5",
+      "2³.3.5",
+      "2³·3·5"
      ],
      "loi_giai": [
-      "BCNN(12, 18, 30) = 2²·3²·5 = 180.",
-      "BC = {0; 180; 360; 540; 720; …}.",
-      "500 < x < 700: x = 540."
+      "8 = 2³; 12 = 2²·3; 15 = 3·5.",
+      "Mẫu chung nhỏ nhất là BCNN(8, 12, 15) = 2³·3·5 = 120."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "180",
-       "ma": "BCNN_KHONG_KHOANG",
-       "lo_hong": "Trả lời BCNN, không chọn bội nằm trong khoảng."
+       "dap_an": "1440",
+       "ma": "NHAN_CAC_MAU",
+       "lo_hong": "Lấy tích các mẫu 8·12·15 làm mẫu chung (cách quen từ tiểu học)."
       },
       {
-       "dap_an": "6",
+       "dap_an": "30",
+       "ma": "MU_NHO_NHAT",
+       "lo_hong": "Lấy đủ thừa số 2, 3, 5 nhưng với số mũ nhỏ nhất."
+      },
+      {
+       "dap_an": "24",
+       "ma": "BO_MOT_MAU",
+       "lo_hong": "Chỉ lấy BCNN(8, 12), quên mẫu 15."
+      },
+      {
+       "dap_an": "1",
        "ma": "LAY_UCLN",
-       "lo_hong": "Tìm ƯCLN thay vì BCNN."
-      },
-      {
-       "dap_an": "6480",
-       "ma": "NHAN_CAC_SO",
-       "lo_hong": "Lấy tích 12·18·30 làm BCNN rồi không đối chiếu khoảng."
+       "lo_hong": "Tìm ƯCLN(8, 12, 15) thay vì BCNN."
       }
      ],
      "manh": "C6"
@@ -1577,12 +1615,14 @@
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
-    "A10: ô chung, không báo có một giá trị."
+    "H6 (vòng 4): khác C6-01 (BCNN hai số cho sẵn dạng phân tích) và C6-03 (liệt kê bội chung); không trùng số với B3.",
+    "H1: nhận cả dạng tích 2³·3·5."
    ],
    "phut": 2,
-   "ban_giay": "Tìm x, trình bày.",
-   "tren_may": "Gõ tập x.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[540]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "ban_giay": "Câu gốc: tìm x, biết x ⋮ 12, x ⋮ 18, x ⋮ 30 và 500 < x < 700 (trình bày). Câu này đo cùng kĩ năng BCNN ba số trong dạng quy đồng mẫu.",
+   "tren_may": "Gõ mẫu chung nhỏ nhất (một số hoặc tích).",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): BCNN(8, 12, 15) = 120; tích 1440; số mũ nhỏ nhất 2·3·5 = 30; BCNN(8, 12) = 24; ƯCLN = 1; ba phân số đã tối giản. Đáp án sai khác 120 và khác nhau.",
+   "sua_vong": "4 (16/12): đổi sang biến thể khác của C6: mẫu chung nhỏ nhất khi quy đồng 5/8; 7/12; 4/15 (đáp số 120), để không trùng thao tác \"BC trong khoảng / dưới một số\" với C6-03 và không trùng số với B3-01."
   },
   {
    "id": "C6-03",
@@ -1667,42 +1707,43 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "hoi": "Gọi x là số học sinh khối 6. Từ điều kiện “xếp thành 10 hàng, 12 hàng, 15 hàng đều vừa đủ”, suy ra khẳng định nào?",
      "kieu": "choice",
-     "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+     "dap_an": "x chia hết cho cả 10, 12 và 15",
      "chap_nhan": [],
      "loi_giai": [
-      "Nhận dạng mô hình từ lời văn."
+      "Xếp 10, 12, 15 hàng đều vừa đủ nên x chia hết cho cả 10, 12, 15, tức x ∈ BC(10, 12, 15).",
+      "Điều kiện này không cho x = BCNN(10, 12, 15) = 60 (đề còn khoảng 280 đến 350, x = 300); 300 cũng không thuộc B(1800)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "BCNN của các số đã cho",
-       "ma": "BCNN_KHONG_KHOANG",
-       "lo_hong": "Nhận ra bội chung nhưng nghĩ phải là BCNN, bỏ qua điều kiện khoảng."
-      },
-      {
-       "dap_an": "ƯCLN của các số đã cho",
+       "dap_an": "x bằng ƯCLN(10, 12, 15)",
        "ma": "NHAM_UCLN",
-       "lo_hong": "Nhầm bài bội chung thành ƯCLN."
+       "lo_hong": "Nhầm bài xếp hàng vừa đủ (bội chung) thành ƯCLN."
       },
       {
-       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+       "dap_an": "x bằng BCNN(10, 12, 15)",
+       "ma": "BCNN_KHONG_KHOANG",
+       "lo_hong": "Nhận ra bội chung nhưng nghĩ số cần tìm phải là BCNN (bỏ qua điều kiện khoảng; thực tế x = 300 ≠ 60)."
+      },
+      {
+       "dap_an": "10, 12 và 15 đều chia hết cho x",
        "ma": "NHAM_UC",
-       "lo_hong": "Nhầm bội chung với ước chung."
+       "lo_hong": "Nhầm bội chung với ước chung (đảo chiều chia hết)."
       },
       {
-       "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
-       "ma": "THEM_THUA_THIEU",
-       "lo_hong": "Thấy chữ 'xếp hàng' là nghĩ tới thừa thiếu dù đề nói vừa đủ."
+       "dap_an": "x chia hết cho 10 · 12 · 15",
+       "ma": "NHAN_CAC_SO",
+       "lo_hong": "Coi bội chung là bội của tích 10 · 12 · 15 (300 không chia hết cho 1800)."
       }
      ],
      "manh": "C7",
      "phuong_an": [
-      "ƯCLN của các số đã cho",
-      "BCNN của các số đã cho",
-      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
-      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
-      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+      "x bằng ƯCLN(10, 12, 15)",
+      "x chia hết cho cả 10, 12 và 15",
+      "x bằng BCNN(10, 12, 15)",
+      "10, 12 và 15 đều chia hết cho x",
+      "x chia hết cho 10 · 12 · 15"
      ]
     },
     {
@@ -1742,13 +1783,14 @@
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
     "H3: tách (a) nhận dạng khỏi (b) tính.",
-    "H2 (đoán ý a): 5 phương án, 20%; danh sách giống hệt nhau ở mọi câu C7 và viết theo khái niệm (ƯCLN / BCNN / bội chung / ước chung / bội chung rồi cộng trừ), không dùng lại chữ của đề (khoảng, thừa, thiếu, nhiều nhất), nên không bắt từ khoá được.",
+    "H2 (vòng 4): bộ phương án riêng cho câu này, câu ngắn cùng độ dài, không chú thích trong ngoặc; ranh giới BCNN / một bội chung (ƯCLN / một ước chung) tách bằng cách hỏi điều luôn đúng về MỘT giá trị (chưa xét \"nhiều nhất/ít nhất\"); thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt.",
     "H1: ý b nhận cả '300 học sinh'."
    ],
    "phut": 3,
    "ban_giay": "Bài 3 tự luận 1,5đ: gọi ẩn, lập luận BC, đối chiếu khoảng, kết luận.",
-   "tren_may": "Tách (a) chọn mô hình, (b) gõ đáp số. Phần trình bày (gọi ẩn, kết luận) đo ở Phần 3.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[300]]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "tren_may": "Tách (a) chọn khẳng định suy ra từ điều kiện xếp hàng, (b) gõ đáp số. Phần trình bày (gọi ẩn, kết luận) đo ở Phần 3. Vòng 4: ý a hỏi \"suy ra khẳng định nào\" để ranh giới BCNN / một bội chung rõ (x chia hết cho cả ba số thì đúng; x bằng BCNN thì sai vì x = 300).",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ [280; 350] chia hết cho 10, 12, 15: chỉ 300; \"x chia hết cho cả ba\" đúng, x = BCNN (60) sai, x = ƯCLN (1) sai, ba số chia hết cho x sai, 300 không chia hết cho 1800. Đoán theo hình thức: cả ba cách đều trượt.",
+   "sua_vong": "4 (16/12): viết lại phương án ý a: 5 khẳng định ngắn cùng độ dài (x chia hết cho cả ba số / x bằng BCNN / ba số chia hết cho x / x bằng ƯCLN / x chia hết cho tích), bỏ chú thích \"không nhất thiết\", bộ riêng của câu; hỏi điều suy ra từ điều kiện xếp hàng để tách rõ BCNN và một bội chung."
   },
   {
    "id": "C7-02",
@@ -1769,42 +1811,49 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "hoi": "Gọi k là một số túi quà chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của k gồm:",
      "kieu": "choice",
-     "dap_an": "ƯCLN của các số đã cho",
+     "dap_an": "các ước chung của 48 và 72",
      "chap_nhan": [],
      "loi_giai": [
-      "Nhận dạng mô hình từ lời văn."
+      "Số túi k chia được khi 48 ⋮ k và 72 ⋮ k, nên các giá trị có thể của k là các ước chung của 48 và 72: ƯC(48, 72) = {1; 2; 3; 4; 6; 8; 12; 24}.",
+      "Ư(120) có thêm 5, 10, …; Ư(48) có thêm 16, 48 (72 không chia hết cho 16); ƯCLN chỉ là giá trị lớn nhất (dùng ở ý b)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "BCNN của các số đã cho",
-       "ma": "NHAM_BCNN",
-       "lo_hong": "Nhầm bài chia quà nhiều nhất thành BCNN."
-      },
-      {
-       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
-       "ma": "UC_KHONG_LON_NHAT",
-       "lo_hong": "Nhận ra ước chung nhưng không nhận ra 'nhiều nhất' là ƯCLN."
-      },
-      {
-       "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+       "dap_an": "các số chia hết cho cả 48 và 72",
        "ma": "NHAM_BC",
        "lo_hong": "Nhầm ước chung với bội chung."
       },
       {
-       "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
-       "ma": "THEM_THUA_THIEU",
-       "lo_hong": "Chọn mô hình thừa thiếu dù đề chia đều."
+       "dap_an": "chỉ một số là ƯCLN(48, 72)",
+       "ma": "CHI_UCLN",
+       "lo_hong": "Nghĩ chỉ chia được đúng ƯCLN túi (nhầm \"một ước chung\" với \"ước chung lớn nhất\")."
+      },
+      {
+       "dap_an": "chỉ một số là BCNN(48, 72)",
+       "ma": "NHAM_BCNN",
+       "lo_hong": "Nhầm bài chia quà thành BCNN."
+      },
+      {
+       "dap_an": "các ước của 48 + 72",
+       "ma": "GOP_TONG",
+       "lo_hong": "Gộp sữa và vở rồi chia đều tổng 120 món, không giữ điều kiện mỗi loại chia đều."
+      },
+      {
+       "dap_an": "chỉ các ước của 48",
+       "ma": "CHI_MOT_LOAI",
+       "lo_hong": "Chỉ xét chia đều sữa, quên điều kiện chia đều vở."
       }
      ],
      "manh": "C7",
      "phuong_an": [
-      "ƯCLN của các số đã cho",
-      "BCNN của các số đã cho",
-      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
-      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
-      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+      "các số chia hết cho cả 48 và 72",
+      "chỉ một số là ƯCLN(48, 72)",
+      "các ước chung của 48 và 72",
+      "chỉ một số là BCNN(48, 72)",
+      "các ước của 48 + 72",
+      "chỉ các ước của 48"
      ]
     },
     {
@@ -1876,13 +1925,15 @@
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H2 (vòng 4): bộ phương án riêng cho câu này, câu ngắn cùng độ dài, không chú thích trong ngoặc; ranh giới BCNN / một bội chung (ƯCLN / một ước chung) tách bằng cách hỏi điều luôn đúng về MỘT giá trị (chưa xét \"nhiều nhất/ít nhất\"); thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt.",
     "H3: tách nhận dạng, số túi, câu hỏi phụ.",
     "Ý c chỉ chấm theo đáp số ý b em gõ (sai b mà c đúng theo b thì ghi lỗi ở b, không ở c) — cần bộ chấm hỗ trợ; nếu chưa có thì chấm c theo đáp án chuẩn và ghi chú."
    ],
    "phut": 3,
    "ban_giay": "Bài 3 tự luận 2đ.",
-   "tren_may": "Tách 3 ý. Phần trình bày đo ở Phần 3.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [24, 2, 3, 144]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "tren_may": "Tách 3 ý. Ý a (vòng 4) hỏi tập các số túi chia được (không xét \"nhiều nhất\"), để chữ \"nhiều nhất\" của đề không chỉ thẳng ra ƯCLN; \"nhiều nhất\" đo ở ý b (24 hay 12). Phần trình bày đo ở Phần 3.",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): các k chia được = {1; 2; 3; 4; 6; 8; 12; 24} = ƯC(48, 72); khác Ư(120), khác Ư(48), khác {24}, {144}; ý b 24, ý c 2 và 3. Đoán theo hình thức: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả hai / chỉ ƯCLN / chỉ BCNN / ước của tổng / chỉ ước của 48); bỏ chú thích; từ khoá \"nhiều nhất\" không còn chỉ ra đáp án."
   },
   {
    "id": "C7-03",
@@ -1903,42 +1954,43 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "hoi": "Gọi t là số giây tính từ lúc 20 giờ đến một lần bất kì sau đó mà ba loại đèn cùng sáng. Khẳng định nào luôn đúng?",
      "kieu": "choice",
-     "dap_an": "BCNN của các số đã cho",
+     "dap_an": "t chia hết cho cả 10, 12 và 16",
      "chap_nhan": [],
      "loi_giai": [
-      "Nhận dạng mô hình từ lời văn."
+      "Ba đèn cùng sáng sau t giây khi t chia hết cho 10, 12 và 16 (t là một bội chung).",
+      "Lần bất kì có thể là 240, 480, … giây nên \"t bằng BCNN\" không luôn đúng; 240 không chia hết cho 38."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "ƯCLN của các số đã cho",
+       "dap_an": "t bằng ƯCLN(10, 12, 16)",
        "ma": "NHAM_UCLN",
        "lo_hong": "Nhầm bài lặp lại cùng lúc thành ƯCLN."
       },
       {
-       "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
-       "ma": "KHONG_NHO_NHAT",
-       "lo_hong": "Không nhận ra 'ít nhất' là bội chung nhỏ nhất."
+       "dap_an": "t chia hết cho 10 + 12 + 16",
+       "ma": "CONG_CHU_KI",
+       "lo_hong": "Cộng các chu kì sáng của ba đèn."
       },
       {
-       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
+       "dap_an": "10, 12 và 16 đều chia hết cho t",
        "ma": "NHAM_UC",
-       "lo_hong": "Nhầm với ước chung."
+       "lo_hong": "Nhầm bội chung với ước chung."
       },
       {
-       "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
-       "ma": "THEM_THUA_THIEU",
-       "lo_hong": "Chọn mô hình thừa thiếu."
+       "dap_an": "t bằng BCNN(10, 12, 16)",
+       "ma": "CHI_LAN_DAU",
+       "lo_hong": "Coi mọi lần cùng sáng đều là BCNN (chỉ nghĩ tới lần đầu), không thấy các lần sau là các bội khác của BCNN."
       }
      ],
      "manh": "C7",
      "phuong_an": [
-      "ƯCLN của các số đã cho",
-      "BCNN của các số đã cho",
-      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
-      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
-      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+      "t bằng ƯCLN(10, 12, 16)",
+      "t chia hết cho 10 + 12 + 16",
+      "10, 12 và 16 đều chia hết cho t",
+      "t bằng BCNN(10, 12, 16)",
+      "t chia hết cho cả 10, 12 và 16"
      ]
     },
     {
@@ -1977,14 +2029,16 @@
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H2 (vòng 4): bộ phương án riêng cho câu này, câu ngắn cùng độ dài, không chú thích trong ngoặc; ranh giới BCNN / một bội chung (ƯCLN / một ước chung) tách bằng cách hỏi điều luôn đúng về MỘT giá trị (chưa xét \"nhiều nhất/ít nhất\"); thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt.",
     "H3: hỏi số giây, không bắt đổi ra giờ phút (đổi đơn vị là kỹ năng khác).",
     "H1: nhận '4 phút'.",
     "Nguồn là đề cương, không phải đề thi; ghi rõ trong .md."
    ],
    "phut": 2,
    "ban_giay": "Câu Đúng/Sai: 'lần tiếp theo là 20 giờ 6 phút' (sai, đúng là 20 giờ 3 phút).",
-   "tren_may": "Bỏ Đ/S (đoán 50%); tách (a) mô hình, (b) gõ số giây.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [240, 2, 1920, 60] · 240; sai 2, 1920, 60. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "tren_may": "Bỏ Đ/S (đoán 50%); tách (a) khẳng định luôn đúng về một lần cùng sáng bất kì (vòng 4: không hỏi \"ít nhất\" để từ khoá không chỉ ra BCNN), (b) gõ số giây ít nhất.",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): các lần cùng sáng t = 240, 480, …: \"chia hết cho cả 10, 12, 16\" luôn đúng; \"t = BCNN\" sai với t = 480; t không chia hết cho 38; 10, 12, 16 không chia hết cho t; ý b 240. Đoán theo hình thức: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại ý a: t là một lần cùng sáng bất kì, chọn khẳng định luôn đúng (chia hết cho cả ba / bằng BCNN / ba số chia hết cho t / bằng ƯCLN / chia hết cho tổng); câu ngắn cùng độ dài, bỏ chú thích; chữ \"ít nhất\" chỉ còn ở ý b."
   },
   {
    "id": "C7-04",
@@ -2005,42 +2059,48 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Để giải bài này, cần tìm số nào? (chọn một)",
+     "hoi": "Gọi x là số chiếc bánh của mẻ. Từ điều kiện xếp hộp, suy ra khẳng định nào?",
      "kieu": "choice",
-     "dap_an": "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số",
+     "dap_an": "x + 3 ∈ BC(12, 15, 18)",
      "chap_nhan": [],
      "loi_giai": [
-      "Nhận dạng mô hình từ lời văn."
+      "Hộp cuối thiếu 3 chiếc mới đầy nên thêm 3 chiếc thì xếp vừa đủ: x + 3 chia hết cho 12, 15, 18, tức x + 3 ∈ BC(12, 15, 18)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Một bội chung của các số đã cho, không nhất thiết là BCNN",
+       "dap_an": "x − 3 ∈ BC(12, 15, 18)",
+       "ma": "DAO_THUA_THIEU",
+       "lo_hong": "Thiếu 3 chiếc mà trừ 3 (đảo chiều thừa/thiếu)."
+      },
+      {
+       "dap_an": "x ∈ ƯC(12, 15, 18)",
+       "ma": "BO_THIEU_NHAM_UC",
+       "lo_hong": "Bỏ qua phần thiếu và nhầm bội chung với ước chung."
+      },
+      {
+       "dap_an": "x ∈ BC(12, 15, 18)",
        "ma": "BO_QUA_THIEU",
        "lo_hong": "Không thấy phần thiếu, coi như xếp vừa đủ."
       },
       {
-       "dap_an": "BCNN của các số đã cho",
+       "dap_an": "x + 3 = BCNN(12, 15, 18)",
        "ma": "BCNN_KHONG_KHOANG",
-       "lo_hong": "Chỉ tìm BCNN."
+       "lo_hong": "Xử lí đúng phần thiếu nhưng nghĩ x + 3 phải là BCNN (bỏ qua khoảng 300 đến 400)."
       },
       {
-       "dap_an": "ƯCLN của các số đã cho",
-       "ma": "NHAM_UCLN",
-       "lo_hong": "Nhầm sang ƯCLN."
-      },
-      {
-       "dap_an": "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
-       "ma": "NHAM_UC",
-       "lo_hong": "Nhầm sang ước chung."
+       "dap_an": "x = BCNN(12, 15, 18) + 3",
+       "ma": "DAO_THIEU_CHI_BCNN",
+       "lo_hong": "Đảo chiều thừa/thiếu và chỉ lấy BCNN."
       }
      ],
      "manh": "C7",
      "phuong_an": [
-      "ƯCLN của các số đã cho",
-      "BCNN của các số đã cho",
-      "Một bội chung của các số đã cho, không nhất thiết là BCNN",
-      "Một ước chung của các số đã cho, không nhất thiết là ƯCLN",
-      "Một bội chung của các số đã cho, rồi cộng hoặc trừ thêm một số"
+      "x − 3 ∈ BC(12, 15, 18)",
+      "x ∈ ƯC(12, 15, 18)",
+      "x + 3 ∈ BC(12, 15, 18)",
+      "x ∈ BC(12, 15, 18)",
+      "x + 3 = BCNN(12, 15, 18)",
+      "x = BCNN(12, 15, 18) + 3"
      ]
     },
     {
@@ -2079,13 +2139,15 @@
    ],
    "kieu_hong": [
     "Bài chẩn đoán ghi \"không dùng máy tính cầm tay\" ở đầu bài (chị Nam chốt 16/12).",
+    "H2 (vòng 4): 6 khẳng định kí hiệu cùng độ dài, bộ riêng của câu; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều không ra đáp án.",
     "H3: tách mô hình và đáp số.",
     "Nguồn là đề cương."
    ],
    "phut": 3,
    "ban_giay": "Bài tự luận: gọi ẩn, lập luận x + 3 ∈ BC, đối chiếu, kết luận.",
-   "tren_may": "Tách (a) mô hình, (b) đáp số.",
-   "kiem_tra": "Tự giải lại độc lập bằng python (/tmp/kcso/verify.py, thử vét cạn hoặc tính trực tiếp gcd/lcm, không dùng lời giải): [[357], 180]. Đã kiểm: đáp án sai khác đáp án đúng và khác nhau."
+   "tren_may": "Tách (a) khẳng định suy ra từ điều kiện xếp hộp (đo chiều thừa/thiếu và bội/ước), (b) đáp số.",
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ (300; 400) thiếu 3 ở cả ba cách xếp: chỉ 357; x + 3 = 360 ∈ BC đúng; x − 3 = 354, x = 357 không thuộc BC; 357 ∉ ƯC; x + 3 ≠ 180; x ≠ 183. Đoán theo hình thức: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại ý a: 6 khẳng định kí hiệu (x + 3 ∈ BC / x − 3 ∈ BC / x ∈ BC / x ∈ ƯC / x + 3 = BCNN / x = BCNN + 3), bộ riêng của câu, cùng độ dài, bỏ chú thích."
   }
  ]
 }

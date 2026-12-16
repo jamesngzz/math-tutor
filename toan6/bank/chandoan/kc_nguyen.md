@@ -104,3 +104,12 @@ Phần 1 hiện chỉ đo được đáp số và mã lỗi đặt dấu. Đề 
 2. **Tự luận ngắn làm vào vở**, chị chấm tay: một bài nhiệt độ qua nhiều mốc như Z9-02, có dòng phép tính và câu trả lời.
 
 Cần chị chốt chọn dạng nào và có cần bảng loại lỗi riêng cho số nguyên thực tế không.
+
+## Vòng 4 (16/12, sau giải mù lại: `toan6/review/GIAI-MU-2026-12-16.md`)
+| Câu | Đã sửa |
+|---|---|
+| Z2-03 | đổi khẳng định (e) thành −47 > −74 (vẫn đúng), không trùng −102, −114 với Z2-04. |
+| Z5-04 | sửa chữ câu hỏi: hỏi số hạng nào có dấu − đứng ngay trước trong biểu thức sau khi bỏ ngoặc (thay "mang dấu −", tránh hiểu thành "bị đổi dấu"); đáp án không đổi (A, B, D). |
+
+- Z6-03 giữ nguyên (founder chốt 16/12).
+- Z2-04 không đổi; số liệu −102, −114 chỉ còn ở Z2-04.

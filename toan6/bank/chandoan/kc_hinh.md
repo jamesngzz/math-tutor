@@ -47,7 +47,7 @@ Riêng D2-04 không có hình. Nó dùng để tách hai trường hợp: em kh�
   - Hình bình hành có tâm (bắt lỗi "không có trục nên không có tâm"). Cả ba điểm ứng viên đều nằm trong lòng hình, không thẳng hàng, nên không loại được điểm nào bằng mắt.
   - Hình thang cân không có tâm (bẫy là giao điểm hai đường chéo).
   - Chữ cái được vẽ bằng nét toạ độ, không dùng phông chữ, để tâm và trục chính xác.
-- **H4: gõ số, đơn vị hiện sẵn**, để tách lỗi công thức khỏi lỗi đơn vị. Lỗi đơn vị đo riêng ở H4-03 ý b (chọn m hoặc m²).
+- **H4: gõ số, đơn vị hiện sẵn**, để tách lỗi công thức khỏi lỗi đơn vị. Lỗi đơn vị đo riêng ở H4-03 ý b (chọn trong m, m², m³, cm² — vòng 4).
   - Số liệu đổi để đáp số không tròn: 126, 60, 48, 54.
   - Mỗi lỗi trong manh.json cho một đáp số riêng: hình thoi quên chia 2 ra 252; hình bình hành nhân cạnh bên ra 84 (hình có ghi thêm số đo thừa); nhầm chu vi với diện tích ra 38/64/576; quên nửa chu vi ra 144/90/108.
 - **H3: đo thay việc vẽ.** Gồm hai câu:
@@ -113,8 +113,19 @@ Các script nằm trong `/tmp/kch6`: `gen1.py`, `gen2.py`, `gen3.py` sinh câu v
 ## Vấn đề mở
 
 1. **Giao diện chưa có** `pick` (đường/điểm), lưới ô vuông và `multi` dạng bấm chọn hình. Nếu chưa làm kịp, D1 và D2 có thể tạm chuyển sang `multi` với lựa chọn "d1…d5" bấm dưới hình (cùng dữ liệu).
-2. **H4-03 ý b** chỉ có 2 lựa chọn (đoán đúng 50%). Đề xuất: chỉ kết luận em hổng đơn vị khi em sai cả ý này lẫn đơn vị trong Bài 4 ở Phần 2. Giảng Võ 2 trừ 0,25 điểm nếu thiếu đơn vị từ 2 lần trở lên.
+2. **(Đã xử lý vòng 4: ý b có 4 đơn vị.)** **H4-03 ý b** chỉ có 2 lựa chọn (đoán đúng 50%). Đề xuất: chỉ kết luận em hổng đơn vị khi em sai cả ý này lẫn đơn vị trong Bài 4 ở Phần 2. Giảng Võ 2 trừ 0,25 điểm nếu thiếu đơn vị từ 2 lần trở lên.
 3. **D3-01** là chọn 1 trong 5 (đoán đúng 20%). Khi có lưới tô ô, nên đổi sang cho em tự tô ô (chấm theo tập ô).
 4. **H3** chỉ đo kiến thức để vẽ đúng, không đo thao tác cầm thước và compa. Phần vẽ thật đề xuất làm câu tự luận vào vở, chị chấm. H3-03 (tên đường chéo) cũng gần với H2. Em xếp vào H3 theo cách đo đã ghi trong manh.json.
 5. **Bộ sách:** CTST học đối xứng ở HK2, và Cao Bá Quát không thi đối xứng. Cần bật/tắt khối D theo trường của em, như đã ghi trong KIEN-THUC-HK1.md.
 6. **Câu không có hình:** H1-02 dùng số đo và kí hiệu góc vuông để phân biệt hình thoi 70° với hình vuông. Nếu em chỉ nhìn bằng mắt mà bỏ qua kí hiệu thì vẫn có thể bị chấm sai. Chị xem có cần thêm dòng "đọc số đo trên hình" trong hướng dẫn chung không.
+
+## Vòng 4 (16/12, sau giải mù lại: `toan6/review/GIAI-MU-2026-12-16.md`)
+| Câu | Đã sửa |
+|---|---|
+| KCH-H1-01 | thêm hình nhiễu Hình 2 (lục giác 6 góc bằng nhau, cạnh 2-1-1-2-1-1, ghép từ 10 tam giác đều), đánh số lại 5 hình, đáp án thành Hình 4; thêm mã SAU_CANH_KHONG_BANG. |
+| KCH-H3-01 | thêm điểm nhiễu Q(6; 2): DC = AB = 4 ô nhưng không song song, để đếm ô cho cạnh đối bằng nhau không còn đủ ra đáp án. |
+| KCH-H4-03 | ý b từ 2 phương án (m, m²) thành 4 (m, m², m³, cm²) để không đoán 50%. |
+
+- H1-01: 5 hình, đáp án Hình 4. Hình nhiễu mới (Hình 2) có 6 cạnh, 6 góc bằng nhau nhưng cạnh dài 2-1-1-2-1-1 đoạn ghép, nên phải kiểm cạnh bằng nhau chứ không chỉ đếm cạnh.
+- H3-01: thêm Q(6; 2) — DC = AB = 4 ô nhưng DC thẳng đứng. Kiểm bằng `/tmp/fix6/geo.py`: chỉ N cho hai cặp cạnh đối song song, không tự cắt.
+- H4-03 ý b: 4 đơn vị (m, m², m³, cm²) thay cho 2 — mục "Vấn đề mở" số 2 (ý b chỉ 2 lựa chọn) đã xử lý.

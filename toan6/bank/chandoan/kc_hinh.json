@@ -124,10 +124,10 @@
    "quan_he": "phat-trien",
    "da_doi": "Đề gốc nhận dạng lục giác đều trong 4 hình có các cạnh bằng nhau (vuông, ngũ giác đều, tam giác đều, lục giác đều). Đổi thành 4 hình đều ghép từ các tam giác đều bằng nhau, đúng yêu cầu cần đạt 'tạo lập lục giác đều thông qua lắp ghép các tam giác đều' (KNTT Bài 18): bẫy là dải 6 tam giác đều (đủ 6 tam giác nhưng viền chỉ có 4 cạnh). Thay câu đường chéo lục giác đều cũ (chị bỏ: ngoài kiến thức lớp 6).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, đúng một hình.",
-   "tren_may": "Chọn nhiều, mỗi hình một ô riêng (cac_hinh), không báo số hình đúng. Không có số đo, chỉ đếm cạnh viền.",
+   "tren_may": "Chọn nhiều, mỗi hình một ô riêng (cac_hinh), không báo số hình đúng. Không có số đo; em đếm cạnh viền và so độ dài cạnh qua số đoạn ghép.",
    "de_bai": "Mỗi hình dưới đây được ghép từ các tam giác đều bằng nhau. Chọn mọi hình là lục giác đều.",
    "hinh": {
-    "mo_ta": "Bốn hình, mỗi hình một ô, ghép từ các tam giác đều bằng nhau (có vẽ các đường ghép). Hình 1: dải 6 tam giác. Hình 2: 3 tam giác. Hình 3: 6 tam giác chung một đỉnh ở giữa. Hình 4: 4 tam giác.",
+    "mo_ta": "Năm hình, mỗi hình một ô, ghép từ các tam giác đều bằng nhau (có vẽ các đường ghép). Hình 1: dải 6 tam giác. Hình 2: 10 tam giác, viền 6 cạnh (hai cạnh dài gấp đôi bốn cạnh còn lại). Hình 3: 3 tam giác. Hình 4: 6 tam giác chung một đỉnh ở giữa. Hình 5: 4 tam giác.",
     "cac_hinh": [
      {
       "ten": "Hình 1",
@@ -229,6 +229,125 @@
         2,
         0
        ],
+       "m0": [
+        -0.5,
+        0.866
+       ],
+       "m1": [
+        0.5,
+        0.866
+       ],
+       "m2": [
+        1.5,
+        0.866
+       ],
+       "m3": [
+        2.5,
+        0.866
+       ],
+       "t0": [
+        0,
+        1.732
+       ],
+       "t1": [
+        1,
+        1.732
+       ],
+       "t2": [
+        2,
+        1.732
+       ]
+      },
+      "an_ten": [
+       "a0",
+       "a1",
+       "a2",
+       "m0",
+       "m1",
+       "m2",
+       "m3",
+       "t0",
+       "t1",
+       "t2"
+      ],
+      "doan": [
+       [
+        "a0",
+        "a2"
+       ],
+       [
+        "m0",
+        "m3"
+       ],
+       [
+        "t0",
+        "t2"
+       ],
+       [
+        "a0",
+        "m0"
+       ],
+       [
+        "m0",
+        "t0"
+       ],
+       [
+        "a2",
+        "m3"
+       ],
+       [
+        "m3",
+        "t2"
+       ],
+       [
+        "a0",
+        "m1"
+       ],
+       [
+        "a1",
+        "m1"
+       ],
+       [
+        "a1",
+        "m2"
+       ],
+       [
+        "a2",
+        "m2"
+       ],
+       [
+        "m1",
+        "t0"
+       ],
+       [
+        "m1",
+        "t1"
+       ],
+       [
+        "m2",
+        "t1"
+       ],
+       [
+        "m2",
+        "t2"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 3",
+      "diem": {
+       "a0": [
+        0,
+        0
+       ],
+       "a1": [
+        1,
+        0
+       ],
+       "a2": [
+        2,
+        0
+       ],
        "b0": [
         0.5,
         0.866
@@ -273,15 +392,15 @@
       ]
      },
      {
-      "ten": "Hình 3",
+      "ten": "Hình 4",
       "diem": {
        "o": [
         0,
         0
        ],
        "v0": [
-        0.0,
-        1.0
+        0,
+        1
        ],
        "v1": [
         -0.866,
@@ -292,8 +411,8 @@
         -0.5
        ],
        "v3": [
-        -0.0,
-        -1.0
+        0,
+        -1
        ],
        "v4": [
         0.866,
@@ -365,7 +484,7 @@
       ]
      },
      {
-      "ten": "Hình 4",
+      "ten": "Hình 5",
       "diem": {
        "a0": [
         0,
@@ -438,14 +557,15 @@
       "Hình 1",
       "Hình 2",
       "Hình 3",
-      "Hình 4"
+      "Hình 4",
+      "Hình 5"
      ],
      "dap_an": [
-      "Hình 3"
+      "Hình 4"
      ],
      "loi_giai": [
       "Lục giác đều có 6 cạnh bằng nhau và 6 góc bằng nhau; ghép được từ 6 tam giác đều chung một đỉnh.",
-      "Hình 3 có viền 6 cạnh bằng nhau. Hình 1 tuy gồm 6 tam giác nhưng viền chỉ có 4 cạnh (hình bình hành); Hình 2 có 4 cạnh; Hình 4 có 3 cạnh."
+      "Hình 4 có viền 6 cạnh bằng nhau. Hình 2 có 6 cạnh, 6 góc bằng nhau nhưng hai cạnh dài gấp đôi bốn cạnh kia nên không đều. Hình 1 tuy gồm 6 tam giác nhưng viền chỉ có 4 cạnh; Hình 3 có 4 cạnh; Hình 5 có 3 cạnh (mỗi cạnh gồm 2 đoạn ghép)."
      ],
      "dap_an_sai": [
       {
@@ -458,30 +578,46 @@
       {
        "dap_an": [
         "Hình 1",
-        "Hình 3"
+        "Hình 4"
        ],
        "ma": "DEM_TAM_GIAC_KHONG_DEM_CANH",
        "lo_hong": "Cho rằng cứ ghép 6 tam giác đều là được lục giác đều, không xét hình có 6 cạnh, 6 góc bằng nhau."
       },
       {
        "dap_an": [
-        "Hình 3",
+        "Hình 2"
+       ],
+       "ma": "SAU_CANH_KHONG_BANG",
+       "lo_hong": "Chỉ đếm đủ 6 cạnh, không kiểm tra 6 cạnh bằng nhau."
+      },
+      {
+       "dap_an": [
+        "Hình 2",
         "Hình 4"
        ],
+       "ma": "SAU_CANH_KHONG_BANG",
+       "lo_hong": "Chỉ đếm đủ 6 cạnh, không kiểm tra 6 cạnh bằng nhau."
+      },
+      {
+       "dap_an": [
+        "Hình 4",
+        "Hình 5"
+       ],
        "ma": "NHAN_DANG_LUC_GIAC",
-       "lo_hong": "Chưa nắm lục giác là hình có 6 cạnh (chọn cả tam giác lớn ghép từ tam giác đều)."
+       "lo_hong": "Đếm 6 đoạn ghép trên viền tam giác lớn thành 6 cạnh (chưa nắm cạnh của hình là đoạn thẳng nối hai đỉnh liền nhau)."
       }
      ],
      "manh": "H1"
     }
    ],
    "kieu_hong": [
-    "H2: bẫy dải 6 tam giác đều; số hình đúng không báo trước.",
-    "H1: không có số đo, không đo góc bằng mắt; chỉ cần đếm cạnh viền và thấy các tam giác bằng nhau.",
+    "H2 (vòng 4): thêm Hình 2 là hình 6 cạnh, 6 góc bằng nhau nhưng cạnh không bằng nhau (ghép từ 10 tam giác đều), nên đếm cạnh viền không còn ra ngay đáp án; phải kiểm cả 6 cạnh bằng nhau. Bẫy dải 6 tam giác và tam giác lớn có 6 đoạn viền vẫn giữ. Số hình đúng không báo trước.",
+    "H1: không có số đo, không đo góc bằng mắt; cạnh bằng nhau thấy được qua số đoạn ghép trên mỗi cạnh.",
     "Kiến thức đúng lớp 6 KNTT (Bài 18: ghép 6 tam giác đều thành lục giác đều)."
    ],
    "phut": 1,
-   "kiem_tra": "Script /tmp/kch6/gen1.py: đếm số đỉnh bao lồi của từng hình ghép (cả 4 hình lồi): 4, 4, 6, 3; Hình 3 có 6 cạnh viền dài 1 và 6 bán kính dài 1 (6 tam giác đều). Đáp án sai khác nhau, khác {Hình 3}."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script /tmp/fix6/geo.py: bao lồi và độ dài cạnh viền của 5 hình: Hình 1 4 cạnh (3,1,3,1); Hình 2 6 cạnh (1,2,1,1,2,1) gồm 10 tam giác đều; Hình 3 4 cạnh; Hình 4 6 cạnh bằng 1 (6 tam giác); Hình 5 3 cạnh (2,2,2). Chỉ Hình 4 là lục giác đều. Đáp án sai khác nhau, khác {Hình 4}.",
+   "sua_vong": "4 (16/12): thêm hình nhiễu Hình 2 (lục giác 6 góc bằng nhau, cạnh 2-1-1-2-1-1, ghép từ 10 tam giác đều), đánh số lại 5 hình, đáp án thành Hình 4; thêm mã SAU_CANH_KHONG_BANG."
   },
   {
    "id": "KCH-H1-02",
@@ -1678,7 +1814,7 @@
       3
      ],
      "O": [
-      4.0,
+      4,
       1.5
      ]
     },
@@ -1793,10 +1929,10 @@
    "quan_he": "phat-trien",
    "da_doi": "Đề gốc: vẽ hình bình hành ABCD biết AB = 5 cm, BC = 3 cm bằng dụng cụ. Trên máy không vẽ được, nên cho sẵn A, B, C trên lưới ô vuông và hỏi đỉnh D: em phải dùng đúng điều kiện cạnh đối song song và bằng nhau, và đúng thứ tự tên đỉnh.",
    "ban_giay": "Vẽ hình bình hành bằng thước và ê ke/compa (tự luận, chấm hình vẽ).",
-   "tren_may": "Bấm chọn một điểm trong 4 điểm ứng viên trên lưới ô vuông (cách đo H3 trong manh.json). Mỗi điểm sai ứng với một lỗi vẽ: cạnh đối bằng nhau nhưng không song song, chỉ một cặp cạnh song song, đặt tên đỉnh đi chéo. Phần vẽ thật vẫn giao về vở.",
-   "de_bai": "Trên lưới ô vuông cho ba điểm A, B, C. Chọn điểm D trong các điểm M, N, P, R để ABCD là hình bình hành.",
+   "tren_may": "Bấm chọn một điểm trong 5 điểm ứng viên trên lưới ô vuông (cách đo H3 trong manh.json). Mỗi điểm sai ứng với một lỗi vẽ: AD bằng BC nhưng không song song, DC bằng AB nhưng không song song, chỉ một cặp cạnh song song, đặt tên đỉnh đi chéo. Phần vẽ thật vẫn giao về vở.",
+   "de_bai": "Trên lưới ô vuông cho ba điểm A, B, C. Chọn điểm D trong các điểm M, N, P, Q, R để ABCD là hình bình hành.",
    "hinh": {
-    "mo_ta": "Lưới ô vuông 7 × 7 ô. Điểm A và B cùng một dòng ngang, cách nhau 4 ô; đã nối AB và BC; C ở trên B 3 ô và lệch phải 1 ô. Bốn điểm ứng viên M, N, P, R: M, N, P nằm trên dòng ngang của C, ở bên trái C lần lượt 6, 4, 3 ô; R ở góc dưới bên trái lưới.",
+    "mo_ta": "Lưới ô vuông 7 × 7 ô. Điểm A và B cùng một dòng ngang, cách nhau 4 ô; đã nối AB và BC; C ở trên B 3 ô và lệch phải 1 ô. Năm điểm ứng viên M, N, P, Q, R: M, N, P nằm trên dòng ngang của C, ở bên trái C lần lượt 6, 4, 3 ô; Q ở ngay dưới C 4 ô; R ở góc dưới bên trái lưới.",
     "luoi": {
      "tu": [
       0,
@@ -1836,6 +1972,10 @@
      "R": [
       0,
       0
+     ],
+     "Q": [
+      6,
+      2
      ]
     },
     "doan": [
@@ -1864,6 +2004,10 @@
      {
       "id": "R",
       "diem": "R"
+     },
+     {
+      "id": "Q",
+      "diem": "Q"
      }
     ]
    },
@@ -1876,6 +2020,7 @@
       "M",
       "N",
       "P",
+      "Q",
       "R"
      ],
      "dap_an": [
@@ -1903,6 +2048,13 @@
       },
       {
        "dap_an": [
+        "Q"
+       ],
+       "ma": "DC_BANG_AB_KHONG_SONG_SONG",
+       "lo_hong": "Chỉ đếm cho DC dài bằng AB (4 ô) mà không giữ DC song song với AB."
+      },
+      {
+       "dap_an": [
         "R"
        ],
        "ma": "TEN_DINH_DI_CHEO",
@@ -1913,12 +2065,13 @@
     }
    ],
    "kieu_hong": [
-    "H2: 4 ứng viên đều 'trông hợp lí'; ba điểm sai cùng nằm trên dòng y = 6 hoặc tạo hình bình hành sai tên, không loại được bằng mắt.",
+    "H2 (vòng 4): thêm ứng viên Q (DC = AB = 4 ô nhưng DC thẳng đứng, không song song AB), nên chỉ đếm 4 ô để cạnh đối bằng nhau không còn ra ngay N; phải giữ cả song song lẫn bằng nhau. 5 ứng viên, mỗi điểm sai một lỗi.",
     "H3: đo kiến thức vẽ (điều kiện để vẽ đúng), không đo kĩ năng tay; ghi rõ trong md là chưa đo được thao tác vẽ.",
     "Cần giao diện: lưới ô vuông + điểm bấm được (chưa có trong web Toán 7, Toán 9)."
    ],
    "phut": 1,
-   "kiem_tra": "Script /tmp/kch6/gen2.py: với từng ứng viên kiểm ABCD không tự cắt và hai cặp cạnh đối song song (tích chéo = 0): chỉ N đạt. M: AD = BC = √10 nhưng không song song; P: CD // AB, AD không // BC; R: đoạn CR cắt AB (tự cắt)."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Script /tmp/fix6/geo.py: chỉ N cho AB // DC và AD // BC, không tự cắt. M: AD = BC nhưng không song song; P: DC // AB, DC = 3 ≠ 4; Q(6; 2): DC = 4 = AB nhưng không song song, AD không // BC; R: tự cắt.",
+   "sua_vong": "4 (16/12): thêm điểm nhiễu Q(6; 2): DC = AB = 4 ô nhưng không song song, để đếm ô cho cạnh đối bằng nhau không còn đủ ra đáp án."
   },
   {
    "id": "KCH-H3-03",
@@ -2261,7 +2414,7 @@
    "quan_he": "doi-so",
    "da_doi": "Giữ mảnh đất hình vuông biết diện tích, hỏi chu vi. Đổi 100 m² thành 144 m² (đáp số 48 không tròn). Đề gốc trộn số và đơn vị trong 4 lựa chọn (10 m; 10 m²; 40 m; 40 m²); ở đây tách thành ô số và ô chọn đơn vị để biết em sai số hay sai đơn vị.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn ghép số với đơn vị.",
-   "tren_may": "Ý a gõ số; ý b chọn đơn vị m hoặc m². Lỗi 'chu vi ghi m²' đo riêng ở ý b, không bị lẫn với lỗi tính.",
+   "tren_may": "Ý a gõ số; ý b chọn đơn vị trong 4 đơn vị (m, m², m³, cm²). Lỗi \"chu vi ghi m²\" đo riêng ở ý b, không bị lẫn với lỗi tính.",
    "de_bai": "Một mảnh đất hình vuông có diện tích 144 m². Tính chu vi mảnh đất đó.",
    "hinh": null,
    "y": [
@@ -2301,8 +2454,10 @@
      "hoi": "Đơn vị của chu vi.",
      "kieu": "choice",
      "phuong_an": [
+      "m²",
       "m",
-      "m²"
+      "m³",
+      "cm²"
      ],
      "dap_an": "m",
      "loi_giai": [
@@ -2313,6 +2468,16 @@
        "dap_an": "m²",
        "ma": "NHAM_DON_VI",
        "lo_hong": "Ghi đơn vị diện tích cho chu vi (chép đơn vị của đề)."
+      },
+      {
+       "dap_an": "m³",
+       "ma": "NHAM_THE_TICH",
+       "lo_hong": "Không phân biệt đơn vị độ dài, diện tích, thể tích (thấy \"mũ\" là chọn)."
+      },
+      {
+       "dap_an": "cm²",
+       "ma": "NHAM_DON_VI_DOI",
+       "lo_hong": "Ghi đơn vị diện tích cho chu vi lại đổi sang cm² (chưa nắm chu vi là độ dài)."
       }
      ],
      "manh": "H4"
@@ -2320,11 +2485,12 @@
    ],
    "kieu_hong": [
     "H3: tách số và đơn vị thành hai ý.",
-    "H2: ý b chỉ 2 lựa chọn (đoán 50%), nên chỉ kết luận hổng đơn vị khi sai cả ý b ở câu này lẫn đơn vị ở bài kiểu đề (Phần 2). Ghi trong md.",
+    "H2 (vòng 4): ý b có 4 đơn vị (m, m², m³, cm²), đoán 25%; vẫn chỉ kết luận hổng đơn vị khi sai cả ý b ở câu này lẫn đơn vị ở bài kiểu đề (Phần 2).",
     "Lưu ý: lỗi CHIA_4 ra lại đúng số 144 của đề, nên mã này lẫn với 'chép lại số đề'; vẫn là một lỗ hổng: không phân biệt chu vi/diện tích."
    ],
    "phut": 1,
-   "kiem_tra": "Python: √144 = 12; 4·12 = 48; (144:4)·4 = 144; 144·4 = 576. Giá trị sai khác nhau, khác 48."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): Python: √144 = 12; 4·12 = 48; (144:4)·4 = 144; 144·4 = 576. Ý b: chu vi là độ dài, chỉ \"m\" đúng trong m, m², m³, cm². Đoán ý b theo hình thức: đều trượt.",
+   "sua_vong": "4 (16/12): ý b từ 2 phương án (m, m²) thành 4 (m, m², m³, cm²) để không đoán 50%."
   },
   {
    "id": "KCH-H4-04",
@@ -2441,11 +2607,11 @@
      ],
      "u_d2": [
       -1.2,
-      2.0
+      2
      ],
      "v_d2": [
       8.2,
-      2.0
+      2
      ],
      "u_d3": [
       8.042,
@@ -2661,12 +2827,12 @@
       3.981
      ],
      "u_d5": [
-      4.0,
+      4,
       -1.5
      ],
      "v_d5": [
-      4.0,
-      5.0
+      4,
+      5
      ]
     },
     "an_ten": [
@@ -2844,11 +3010,11 @@
      ],
      "u_d1": [
       -5.2,
-      0.0
+      0
      ],
      "v_d1": [
       5.2,
-      0.0
+      0
      ],
      "u_d2": [
       -3.006,
@@ -2859,11 +3025,11 @@
       -1.954
      ],
      "u_d3": [
-      0.0,
+      0,
       3.8
      ],
      "v_d3": [
-      0.0,
+      0,
       -3.8
      ],
      "u_d4": [
@@ -3056,11 +3222,11 @@
       3.537
      ],
      "u_d3": [
-      4.0,
+      4,
       -1.2
      ],
      "v_d3": [
-      4.0,
+      4,
       4.2
      ],
      "u_d4": [
@@ -3235,8 +3401,8 @@
       4
      ],
      "P": [
-      3.0,
-      3.0
+      3,
+      3
      ],
      "Q": [
       4.5,

@@ -847,9 +847,9 @@
      "co_bieu_diem": true
     }
    ],
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên ba câu (Ngô Sĩ Liên, Lê Ngọc Hân, Tiên Dương). Câu Lê Ngọc Hân có nghiệm x = 0: bắt lỗi cho rằng \"không có x\".",
-   "de_bai": "Tìm số tự nhiên x, biết: a) (x + 1)² = 1³ + 2³ + 3³; b) 2ˣ⁺³.2² = 2².3 + 20; c) 5ˣ − 19 = 106.",
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ nguyên câu a (Ngô Sĩ Liên) và c (Tiên Dương). Vòng 4: câu b (Lê Ngọc Hân 2ˣ⁺³.2² = 2².3 + 20, nghiệm x = 0) đổi số hạng 20 thành 52 để nghiệm x = 1: nghiệm 0 khiến em nghi đề sai; giờ lỗi nhân số mũ ra 0, lỗi quên 2² ra 3, lỗi tính 2².3 = 6² ra \"không có x\" (mỗi lỗi một đáp số riêng). Số mũ viết bằng chỉ số trên (sup) cho dễ đọc.",
+   "de_bai": "Tìm số tự nhiên x, biết: a) (x + 1)² = 1³ + 2³ + 3³; b) 2<sup>x + 3</sup> · 2<sup>2</sup> = 2<sup>2</sup> · 3 + 52; c) 5<sup>x</sup> − 19 = 106.",
    "hinh": null,
    "y": [
     {
@@ -878,33 +878,38 @@
     },
     {
      "nhan": "b",
-     "hoi": "Tìm x: 2ˣ⁺³.2² = 2².3 + 20.",
+     "hoi": "Tìm x: 2<sup>x + 3</sup> · 2<sup>2</sup> = 2<sup>2</sup> · 3 + 52.",
      "kieu": "ans",
-     "dap_an": "0",
+     "dap_an": "1",
      "chap_nhan": [
-      "x = 0"
+      "x = 1"
      ],
      "loi_giai": [
-      "2².3 + 20 = 32 = 2⁵",
-      "2ˣ⁺³.2² = 2ˣ⁺⁵ ⇒ x + 5 = 5 ⇒ x = 0"
+      "2² · 3 + 52 = 12 + 52 = 64 = 2⁶",
+      "2^(x + 3) · 2² = 2^(x + 5) ⇒ x + 5 = 6 ⇒ x = 1"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "2",
+       "dap_an": "3",
        "ma": "QUEN_THUA_SO_2MU2",
-       "lo_hong": "Bỏ quên 2²: 2ˣ⁺³ = 2⁵"
+       "lo_hong": "Bỏ quên 2² ở vế trái: 2^(x + 3) = 2⁶"
+      },
+      {
+       "dap_an": "0",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Nhân số mũ khi nhân hai lũy thừa: 2^(2(x + 3)) = 2⁶ ⇒ x + 3 = 3"
       },
       {
        "dap_an": "NONE",
-       "ma": "NHAN_SO_MU_HOAC_BO_X0",
-       "lo_hong": "Cho rằng không có số tự nhiên x (nhân số mũ 2(x + 3) = 5, hoặc không nhận x = 0 là nghiệm)"
+       "ma": "NHAN_TRUOC_LUY_THUA",
+       "lo_hong": "Tính 2² · 3 thành 6² = 36, vế phải 88 không là lũy thừa của 2 nên cho là không có x (lỗi thứ tự N4)"
       }
      ],
      "manh": "N3"
     },
     {
      "nhan": "c",
-     "hoi": "Tìm x: 5ˣ − 19 = 106.",
+     "hoi": "Tìm x: 5<sup>x</sup> − 19 = 106.",
      "kieu": "ans",
      "dap_an": "3",
      "chap_nhan": [],
@@ -925,11 +930,12 @@
    "ban_giay": "Trên giấy chấm từng dòng và kết luận.",
    "tren_may": "Em gõ x (một số hoặc nhiều số cách nhau bằng ;), không hiện số ô theo số nghiệm (A10). Mỗi ý là một câu tìm x của đề, gắn một mảnh; số liệu giữ như đề vì mỗi lỗi hay gặp ra một đáp số khác nhau. Máy tính cầm tay không giải hộ được dạng này (phải thử).",
    "kieu_hong": [
-    "H1: ý b có đáp án đúng x = 0; em biết làm sẽ gõ 0. Cần nút \"Không có giá trị nào\" cho mọi câu (không chỉ câu vô nghiệm) để không lộ.",
-    "Ý b: mã NHAN_SO_MU thường dẫn tới \"không có x\" chứ không ra số; ghi mã cho nút \"Không có\" thay vì −1."
+    "H1 (vòng 4): ý b nghiệm x = 1 (không còn x = 0); nút \"Không có giá trị nào\" vẫn hiện ở mọi câu tìm x để không lộ.",
+    "H1 (vòng 4): số mũ x + 3 viết bằng chỉ số trên cả cụm, không còn \"2ˣ⁺³.2²\" khó đọc."
    ],
    "phut": 3,
-   "kiem_tra": "Python: a) duyệt x ∈ [0;100): {5}; b) {0}; c) {3}."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): duyệt x ∈ [0; 50): a) {5}; b) 2^(x+3)·2² = 64 ⇔ x = 1; bỏ 2²: x = 3; nhân số mũ 2(x + 3) = 6: x = 0; tính 2².3 thành 36: vế phải 88 không là lũy thừa của 2 (không có x); c) {3}.",
+   "sua_vong": "4 (16/12): ý b đổi 2².3 + 20 thành 2².3 + 52 để x = 1 ≠ 0; viết số mũ bằng <sup> (cả câu c); đáp án sai mới 3, 0, NONE."
   },
   {
    "id": "B2-04",
@@ -1273,35 +1279,36 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Số học sinh khối 6 đi tham quan là gì của các số 12, 18, 30?",
+     "hoi": "Gọi x là số học sinh khối 6 đi tham quan. Từ điều kiện chia đội 12 bạn, 18 bạn hoặc 30 bạn đều vừa đủ, suy ra khẳng định nào?",
      "kieu": "choice",
-     "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+     "dap_an": "x là một bội chung của 12, 18 và 30",
      "chap_nhan": [],
      "phuong_an": [
-      "Bội chung nhỏ nhất (BCNN) của các số đó",
-      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
-      "Ước chung lớn nhất (ƯCLN) của các số đó",
-      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+      "x là bội chung nhỏ nhất của 12, 18 và 30",
+      "x là một ước chung của 12, 18 và 30",
+      "x là một bội chung của 12, 18 và 30",
+      "x là ước chung lớn nhất của 12, 18 và 30"
      ],
      "chon_mot_lan": true,
      "loi_giai": [
-      "Xếp/bó/khay … đều vừa đủ ⇒ số đó chia hết cho từng số ⇒ là một bội chung; đề cho khoảng nên không nhất thiết là BCNN."
+      "Chia đội 12, 18, 30 bạn đều vừa đủ ⇒ x chia hết cho 12, 18, 30 ⇒ x ∈ BC(12, 18, 30).",
+      "Không suy ra được x = BCNN: đề còn khoảng 500 đến 700 (x = 540)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
+       "dap_an": "x là bội chung nhỏ nhất của 12, 18 và 30",
        "ma": "TRA_LOI_BCNN",
-       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng đáp số luôn là BCNN (bỏ điều kiện khoảng của đề)"
+       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng số cần tìm luôn là BCNN (bỏ điều kiện khoảng; thực tế x = 540 ≠ 180)."
       },
       {
-       "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
-       "ma": "UCLN_THAY_BC",
-       "lo_hong": "Nhầm bài xếp hàng/bó vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)"
-      },
-      {
-       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "dap_an": "x là một ước chung của 12, 18 và 30",
        "ma": "UC_THAY_BC",
-       "lo_hong": "Nhầm bội chung với ước chung"
+       "lo_hong": "Nhầm bội chung với ước chung."
+      },
+      {
+       "dap_an": "x là ước chung lớn nhất của 12, 18 và 30",
+       "ma": "UCLN_THAY_BC",
+       "lo_hong": "Nhầm bài chia đội vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)."
       }
      ],
      "manh": "C7"
@@ -1364,13 +1371,15 @@
     }
    ],
    "ban_giay": "Trên giấy: gọi ẩn, x ∈ BC(12, 18, 30), BCNN = 180, BC = {0; 180; 360; 540; 720; …}, x = 540, kết luận (1,5 điểm).",
-   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn khẳng định đúng về số cần tìm (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Vòng 4: phương án ý a viết riêng cho từng bài, ngắn, cùng độ dài, không chú thích trong ngoặc, bộ riêng từng bài; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt; bài ƯCLN hỏi về MỘT số phần chia được (chưa cần nhiều nhất) nên chữ \"nhiều nhất\" của đề không chỉ ra đáp án — \"nhiều nhất\" đo ở ý b.",
    "kieu_hong": [
     "H6: cùng số liệu với Đỗ Ngọc Du Bài 3; không dùng câu đó ở Phần 3.",
-    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+    "H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích \"(không nhất thiết là …)\" làm phương án đúng dài nhất.",
+    "H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
    ],
    "phut": 3,
-   "kiem_tra": "Python: BCNN(12,18,30)=180; bội trong [500;700] = {540}; ƯCLN = 6; tích 6480; số mũ nhỏ 2.3.5 = 30. Vòng 2: BCNN = 180, ƯCLN = 6; mọi đáp án sai khác đáp án đúng."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ [500; 700] là bội chung của 12, 18, 30: chỉ 540; BCNN 180 ≠ 540; 540 ∉ ƯC; ƯCLN 6 ≠ 540. Đoán ý a theo hình thức: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại phương án ý a: 4 khẳng định \"x là …\" (một bội chung / bội chung nhỏ nhất / một ước chung / ước chung lớn nhất), không chú thích, hỏi điều suy ra từ điều kiện chia đội (x = 540 nên \"bội chung nhỏ nhất\" sai rõ)."
   },
   {
    "id": "B3-02",
@@ -1393,35 +1402,36 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Số học sinh của trường là gì của các số 12, 18, 28?",
+     "hoi": "Gọi x là số học sinh của trường. Từ điều kiện xếp 12 hàng, 18 hàng, 28 hàng đều vừa đủ, suy ra khẳng định nào?",
      "kieu": "choice",
-     "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+     "dap_an": "x chia hết cho cả 12, 18 và 28",
      "chap_nhan": [],
      "phuong_an": [
-      "Bội chung nhỏ nhất (BCNN) của các số đó",
-      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
-      "Ước chung lớn nhất (ƯCLN) của các số đó",
-      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+      "x chia hết cho cả 12, 18 và 28",
+      "12, 18 và 28 đều chia hết cho x",
+      "x bằng BCNN(12, 18, 28)",
+      "x bằng ƯCLN(12, 18, 28)"
      ],
      "chon_mot_lan": true,
      "loi_giai": [
-      "Xếp/bó/khay … đều vừa đủ ⇒ số đó chia hết cho từng số ⇒ là một bội chung; đề cho khoảng nên không nhất thiết là BCNN."
+      "Xếp 12, 18, 28 hàng đều vừa đủ ⇒ x chia hết cho 12, 18, 28 (x là một bội chung).",
+      "Không suy ra được x bằng BCNN (252): đề còn khoảng 500 đến 600 (x = 504)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
-       "ma": "TRA_LOI_BCNN",
-       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng đáp số luôn là BCNN (bỏ điều kiện khoảng của đề)"
-      },
-      {
-       "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
-       "ma": "UCLN_THAY_BC",
-       "lo_hong": "Nhầm bài xếp hàng/bó vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)"
-      },
-      {
-       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "dap_an": "12, 18 và 28 đều chia hết cho x",
        "ma": "UC_THAY_BC",
-       "lo_hong": "Nhầm bội chung với ước chung"
+       "lo_hong": "Nhầm bội chung với ước chung (đảo chiều chia hết)."
+      },
+      {
+       "dap_an": "x bằng BCNN(12, 18, 28)",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng số cần tìm luôn là BCNN (thực tế x = 504 ≠ 252)."
+      },
+      {
+       "dap_an": "x bằng ƯCLN(12, 18, 28)",
+       "ma": "UCLN_THAY_BC",
+       "lo_hong": "Nhầm bài xếp hàng vừa đủ (bội chung) thành ƯCLN."
       }
      ],
      "manh": "C7"
@@ -1479,14 +1489,16 @@
     }
    ],
    "ban_giay": "Trên giấy (Đông Anh, 1,5 điểm): gọi ẩn có điều kiện 500 < x < 600; x ∈ BC(12, 18, 28); BCNN = 252; B(252) = {0; 252; 504; 756; …}; x = 504; kết luận.",
-   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn khẳng định đúng về số cần tìm (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Vòng 4: phương án ý a viết riêng cho từng bài, ngắn, cùng độ dài, không chú thích trong ngoặc, bộ riêng từng bài; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt; bài ƯCLN hỏi về MỘT số phần chia được (chưa cần nhiều nhất) nên chữ \"nhiều nhất\" của đề không chỉ ra đáp án — \"nhiều nhất\" đo ở ý b.",
    "kieu_hong": [
     "H1: \"xếp thành 12 hàng\" (số hàng, không phải số người mỗi hàng) vẫn cho x ⋮ 12; hướng dẫn chấm cũng hiểu như vậy.",
     "H2: BCNN 252 không đẹp, khó đoán.",
-    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+    "H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích \"(không nhất thiết là …)\" làm phương án đúng dài nhất.",
+    "H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
    ],
    "phut": 3,
-   "kiem_tra": "Python: BCNN(12,18,28)=252; bội trong (500;600) = {504}. Vòng 2: BCNN = 252, ƯCLN = 2; mọi đáp án sai khác đáp án đúng."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ (500; 600) bội chung của 12, 18, 28: chỉ 504; BCNN 252, ƯCLN 2 khác 504; 504 không là ước. Đoán ý a: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại phương án ý a bằng lời \"chia hết\" (x chia hết cho cả ba / ba số chia hết cho x / x bằng BCNN / x bằng ƯCLN), lưới 2×2, cùng độ dài, bỏ chú thích."
   },
   {
    "id": "B3-03",
@@ -1509,35 +1521,42 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Số học sinh đi tham quan là gì của các số 36, 40, 45?",
+     "hoi": "Gọi x là số học sinh đi tham quan. Từ điều kiện xếp lên xe 36 chỗ, 40 chỗ hay 45 chỗ đều vừa đủ, suy ra khẳng định nào?",
      "kieu": "choice",
-     "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+     "dap_an": "x là bội chung của 36, 40 và 45",
      "chap_nhan": [],
      "phuong_an": [
-      "Bội chung nhỏ nhất (BCNN) của các số đó",
-      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
-      "Ước chung lớn nhất (ƯCLN) của các số đó",
-      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+      "x là ước chung của 36, 40 và 45",
+      "x chia hết cho 36 + 40 + 45",
+      "x là ước chung lớn nhất của 36, 40 và 45",
+      "x là bội chung của 36, 40 và 45",
+      "x là BCNN của 36, 40 và 45"
      ],
      "chon_mot_lan": true,
      "loi_giai": [
-      "Xếp/bó/khay … đều vừa đủ ⇒ số đó chia hết cho từng số ⇒ là một bội chung; đề cho khoảng nên không nhất thiết là BCNN."
+      "Xếp xe 36, 40, 45 chỗ đều vừa đủ ⇒ x chia hết cho 36, 40, 45 ⇒ x là một bội chung.",
+      "Không suy ra được x là BCNN (360): đề còn khoảng 1000 đến 1100 (x = 1080); 1080 không chia hết cho 121."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
-       "ma": "TRA_LOI_BCNN",
-       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng đáp số luôn là BCNN (bỏ điều kiện khoảng của đề)"
-      },
-      {
-       "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
-       "ma": "UCLN_THAY_BC",
-       "lo_hong": "Nhầm bài xếp hàng/bó vừa đủ (bội chung) thành bài chia nhiều nhất (ƯCLN)"
-      },
-      {
-       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
+       "dap_an": "x là ước chung của 36, 40 và 45",
        "ma": "UC_THAY_BC",
-       "lo_hong": "Nhầm bội chung với ước chung"
+       "lo_hong": "Nhầm bội chung với ước chung."
+      },
+      {
+       "dap_an": "x chia hết cho 36 + 40 + 45",
+       "ma": "CONG_SO_CHO",
+       "lo_hong": "Cộng số chỗ của ba loại xe rồi coi x là bội của tổng."
+      },
+      {
+       "dap_an": "x là ước chung lớn nhất của 36, 40 và 45",
+       "ma": "UCLN_THAY_BC",
+       "lo_hong": "Nhầm bài xếp xe vừa đủ (bội chung) thành ƯCLN."
+      },
+      {
+       "dap_an": "x là BCNN của 36, 40 và 45",
+       "ma": "TRA_LOI_BCNN",
+       "lo_hong": "Nhận dạng đúng là bội chung nhưng cho rằng số cần tìm luôn là BCNN (thực tế x = 1080 ≠ 360)."
       }
      ],
      "manh": "C7"
@@ -1623,13 +1642,15 @@
     }
    ],
    "ban_giay": "Trên giấy (Phan Đình Giót, 2,5 điểm): như bài BC trong khoảng + dòng \"1080 : 45 = 24 (xe)\" 0,5.",
-   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn khẳng định đúng về số cần tìm (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Vòng 4: phương án ý a viết riêng cho từng bài, ngắn, cùng độ dài, không chú thích trong ngoặc, bộ riêng từng bài; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt; bài ƯCLN hỏi về MỘT số phần chia được (chưa cần nhiều nhất) nên chữ \"nhiều nhất\" của đề không chỉ ra đáp án — \"nhiều nhất\" đo ở ý b.",
    "kieu_hong": [
     "H3: ý d tách riêng phép chia cuối (N2), sai ý d mà đúng ý c là lỗi đọc câu hỏi phụ.",
-    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+    "H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích \"(không nhất thiết là …)\" làm phương án đúng dài nhất.",
+    "H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
    ],
    "phut": 3.5,
-   "kiem_tra": "Python: BCNN(36,40,45)=360; bội trong [1000;1100] = {1080}; 1080:45 = 24. Vòng 2: BCNN = 360, ƯCLN = 1; mọi đáp án sai khác đáp án đúng."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): x ∈ [1000; 1100] bội chung của 36, 40, 45: chỉ 1080; BCNN 360, ƯCLN 1; 1080 không chia hết cho 121; 1080 : 45 = 24. Đoán ý a: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại phương án ý a: 5 khẳng định ngắn (bội chung / BCNN / ước chung / ƯCLN / chia hết cho tổng số chỗ), bộ riêng của bài, bỏ chú thích."
   },
   {
    "id": "B3-04",
@@ -1652,35 +1673,48 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Số phần thưởng nhiều nhất là gì của các số 160, 96, 192?",
+     "hoi": "Gọi p là một số phần thưởng mà cô Hoa chia được như đề nói (chưa cần là nhiều nhất). Khẳng định nào luôn đúng?",
      "kieu": "choice",
-     "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+     "dap_an": "p ∈ ƯC(160, 96, 192)",
      "chap_nhan": [],
      "phuong_an": [
-      "Bội chung nhỏ nhất (BCNN) của các số đó",
-      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
-      "Ước chung lớn nhất (ƯCLN) của các số đó",
-      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+      "p ∈ BC(160, 96, 192)",
+      "p = ƯCLN(160, 96, 192)",
+      "p ∈ ƯC(160, 96, 192)",
+      "p = BCNN(160, 96, 192)",
+      "p ∈ B(160 + 96 + 192)",
+      "p = 160 + 96 + 192"
      ],
      "chon_mot_lan": true,
      "loi_giai": [
-      "Chia đều mọi loại vào các phần ⇒ số phần là ước chung; số phần nhiều nhất ⇒ ước chung lớn nhất."
+      "Chia đều mỗi loại vào p phần ⇒ 160, 96, 192 đều chia hết cho p ⇒ p ∈ ƯC(160, 96, 192).",
+      "p không nhất thiết bằng ƯCLN (chia 16 phần cũng được); số phần nhiều nhất mới là ƯCLN (ý b)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
-       "ma": "BCNN_THAY_UCLN",
-       "lo_hong": "Nhầm bài chia nhiều nhất thành bài bội chung"
-      },
-      {
-       "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+       "dap_an": "p ∈ BC(160, 96, 192)",
        "ma": "BC_THAY_UC",
-       "lo_hong": "Nhầm bài chia đều nhiều nhất (ƯCLN) thành bài xếp vừa đủ (bội chung)"
+       "lo_hong": "Nhầm ước chung với bội chung (bài chia đều thành bài xếp vừa đủ)."
       },
       {
-       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
-       "ma": "UC_BO_NHIEU_NHAT",
-       "lo_hong": "Nhận dạng đúng là ước chung nhưng bỏ chữ \"nhiều nhất\""
+       "dap_an": "p = ƯCLN(160, 96, 192)",
+       "ma": "CHI_UCLN",
+       "lo_hong": "Nghĩ chỉ chia được đúng ƯCLN phần (nhầm \"một ước chung\" với \"ước chung lớn nhất\"); thực tế chia 16 hay 8 phần cũng được."
+      },
+      {
+       "dap_an": "p = BCNN(160, 96, 192)",
+       "ma": "BCNN_THAY_UCLN",
+       "lo_hong": "Nhầm bài chia phần thưởng thành BCNN."
+      },
+      {
+       "dap_an": "p ∈ B(160 + 96 + 192)",
+       "ma": "GOP_TONG_BOI",
+       "lo_hong": "Gộp ba loại đồ thành tổng 448 món rồi lại coi số phần là bội của tổng."
+      },
+      {
+       "dap_an": "p = 160 + 96 + 192",
+       "ma": "MOI_PHAN_MOT_MON",
+       "lo_hong": "Nghĩ mỗi phần thưởng chỉ có một món nên số phần bằng tổng số món."
       }
      ],
      "manh": "C7"
@@ -1746,14 +1780,16 @@
     }
    ],
    "ban_giay": "Trên giấy (Hát Môn, 1,5 điểm): gọi ẩn, 160 ⋮ x; 96 ⋮ x; 192 ⋮ x, x lớn nhất nên x = ƯCLN, phân tích, x = 32, chia từng loại.",
-   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn khẳng định đúng về số cần tìm (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Vòng 4: phương án ý a viết riêng cho từng bài, ngắn, cùng độ dài, không chú thích trong ngoặc, bộ riêng từng bài; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt; bài ƯCLN hỏi về MỘT số phần chia được (chưa cần nhiều nhất) nên chữ \"nhiều nhất\" của đề không chỉ ra đáp án — \"nhiều nhất\" đo ở ý b.",
    "kieu_hong": [
     "H3: đáp án sai 16 ở ý b rồi 10; 6; 12 ở ý c là hệ quả; máy chỉ gắn lỗi ở ý b.",
     "Ý c có đáp án sai DAO_THU_TU là lỗi đọc thứ tự nhập, không phải lỗ hổng kiến thức; nếu chị muốn bỏ thì đổi thành kiểu two/ba ô có nhãn.",
-    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+    "H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích \"(không nhất thiết là …)\" làm phương án đúng dài nhất.",
+    "H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
    ],
    "phut": 3,
-   "kiem_tra": "Python: ƯCLN(160,96,192)=32; 160:32=5; 96:32=3; 192:32=6. Vòng 2: BCNN = 960, ƯCLN = 32; mọi đáp án sai khác đáp án đúng."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): số phần chia được = ƯC(160, 96, 192) = {1; 2; 4; 8; 16; 32} (p = ƯCLN không luôn đúng); không phần tử nào thuộc BC hay B(448); 448 ∉ ƯC; ý b 32; ý c 5; 3; 6. Đoán ý a: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại ý a: hỏi về một số phần thưởng chia được (chưa cần nhiều nhất), 6 khẳng định kí hiệu (p ∈ ƯC / p = ƯCLN / p ∈ BC / p = BCNN / p ∈ B(tổng) / p = tổng), để chữ \"nhiều nhất\" không chỉ ra ƯCLN; bỏ chú thích."
   },
   {
    "id": "B3-05",
@@ -1776,35 +1812,48 @@
    "y": [
     {
      "nhan": "a",
-     "hoi": "Số túi nhiều nhất là gì của các số 84, 72, 120?",
+     "hoi": "Gọi t là một số túi mà ba bạn chia được như đề nói (chưa cần là nhiều nhất). Tập hợp tất cả các giá trị có thể của t gồm:",
      "kieu": "choice",
-     "dap_an": "Ước chung lớn nhất (ƯCLN) của các số đó",
+     "dap_an": "các ước chung của 84, 72 và 120",
      "chap_nhan": [],
      "phuong_an": [
-      "Bội chung nhỏ nhất (BCNN) của các số đó",
-      "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
-      "Ước chung lớn nhất (ƯCLN) của các số đó",
-      "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)"
+      "các số chia hết cho cả 84, 72 và 120",
+      "chỉ một số là ƯCLN(84, 72, 120)",
+      "các ước chung của 84, 72 và 120",
+      "chỉ một số là BCNN(84, 72, 120)",
+      "các ước của 84 + 72 + 120",
+      "các ước của 84 · 72 · 120"
      ],
      "chon_mot_lan": true,
      "loi_giai": [
-      "Chia đều mọi loại vào các phần ⇒ số phần là ước chung; số phần nhiều nhất ⇒ ước chung lớn nhất."
+      "Chia đều mỗi màu vào t túi ⇒ 84, 72, 120 đều chia hết cho t ⇒ các giá trị có thể của t là ƯC(84, 72, 120) = {1; 2; 3; 4; 6; 12}.",
+      "Ư(276) có thêm 23, 46, …; ước của tích có thêm 8, 5, …; ƯCLN chỉ là giá trị lớn nhất (ý b)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "Bội chung nhỏ nhất (BCNN) của các số đó",
-       "ma": "BCNN_THAY_UCLN",
-       "lo_hong": "Nhầm bài chia nhiều nhất thành bài bội chung"
-      },
-      {
-       "dap_an": "Một bội chung của các số đó (không nhất thiết là bội chung nhỏ nhất)",
+       "dap_an": "các số chia hết cho cả 84, 72 và 120",
        "ma": "BC_THAY_UC",
-       "lo_hong": "Nhầm bài chia đều nhiều nhất (ƯCLN) thành bài xếp vừa đủ (bội chung)"
+       "lo_hong": "Nhầm ước chung với bội chung."
       },
       {
-       "dap_an": "Một ước chung của các số đó (không nhất thiết là ước chung lớn nhất)",
-       "ma": "UC_BO_NHIEU_NHAT",
-       "lo_hong": "Nhận dạng đúng là ước chung nhưng bỏ chữ \"nhiều nhất\""
+       "dap_an": "chỉ một số là ƯCLN(84, 72, 120)",
+       "ma": "CHI_UCLN",
+       "lo_hong": "Nghĩ chỉ chia được đúng ƯCLN túi (nhầm \"một ước chung\" với \"ước chung lớn nhất\")."
+      },
+      {
+       "dap_an": "chỉ một số là BCNN(84, 72, 120)",
+       "ma": "BCNN_THAY_UCLN",
+       "lo_hong": "Nhầm bài chia túi thành BCNN."
+      },
+      {
+       "dap_an": "các ước của 84 + 72 + 120",
+       "ma": "GOP_TONG",
+       "lo_hong": "Gộp bóng ba màu rồi chia đều tổng 276 quả, không giữ điều kiện mỗi màu chia đều."
+      },
+      {
+       "dap_an": "các ước của 84 · 72 · 120",
+       "ma": "NHAN_CAC_SO",
+       "lo_hong": "Lấy tích ba số rồi tìm ước (nhầm \"chung\" với \"của tích\")."
       }
      ],
      "manh": "C7"
@@ -1865,14 +1914,16 @@
     }
    ],
    "ban_giay": "Trên giấy (Quốc Oai, 1,5 điểm): gọi ẩn x ∈ N*, x ∈ ƯC(84, 72, 120), phân tích, ƯCLN = 12, kết luận, số bóng mỗi loại.",
-   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn số cần tìm là gì của các số trong đề (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Bốn phương án ý a dùng chung cho mọi bài Bài 3, không nhắc tới \"khoảng\", nên bài không có khoảng không loại được phương án nào theo hình thức; lưới 2×2 (bội/ước × nhỏ nhất-lớn nhất/không nhất thiết).",
+   "tren_may": "Trên giấy em trình bày cả bài. Trên máy tách: ý a chọn khẳng định đúng về số cần tìm (đo nhận dạng, C7); ý b gõ số tính ở giữa (BC: em tự quyết định tính BCNN hay ƯCLN, câu hỏi nêu cả hai tên nên không lộ; ƯCLN: hỏi đúng câu hỏi của đề) (đo C6/C5); ý c đáp số (C7). Vòng 4: phương án ý a viết riêng cho từng bài, ngắn, cùng độ dài, không chú thích trong ngoặc, bộ riêng từng bài; thử đoán theo hình thức (giống nhất / dài nhất / lạc nhất / ngắn nhất) đều trượt; bài ƯCLN hỏi về MỘT số phần chia được (chưa cần nhiều nhất) nên chữ \"nhiều nhất\" của đề không chỉ ra đáp án — \"nhiều nhất\" đo ở ý b.",
    "kieu_hong": [
     "H1: 84 = 2².3.7 có thừa số 7 không chung; bẫy lấy cả thừa số không chung cho BCNN 2520.",
     "H6: khác B3-04 ở thừa số không chung (7, 5) và ƯCLN không phải lũy thừa của 2.",
-    "H2 (vòng 2): ý a không còn chữ \"khoảng\" trong phương án; ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
+    "H2 (vòng 4): ý a có bộ phương án riêng, không còn danh sách chung với chú thích \"(không nhất thiết là …)\" làm phương án đúng dài nhất.",
+    "H2 (vòng 2): ý b không gọi tên đúng một trong hai (BCNN/ƯCLN)."
    ],
    "phut": 3,
-   "kiem_tra": "Python: ƯCLN(84,72,120)=12; BCNN=2520; 84:12=7; 72:12=6; 120:12=10. Vòng 2: BCNN = 2520, ƯCLN = 12; mọi đáp án sai khác đáp án đúng."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): số túi chia được = ƯC(84, 72, 120) = {1; 2; 3; 4; 6; 12}; khác Ư(276), khác ước của tích (có 8); ý b 12; ý c 7; 6; 10. Đoán ý a: đều trượt.",
+   "sua_vong": "4 (16/12): viết lại ý a: hỏi tập tất cả số túi chia được (chưa cần nhiều nhất), 6 phương án ngắn (ước chung / số chia hết cho cả ba / chỉ ƯCLN / chỉ BCNN / ước của tổng / ước của tích); bỏ chú thích; chữ \"nhiều nhất\" không chỉ ra đáp án."
   },
   {
    "id": "B4-01",
@@ -2160,19 +2211,19 @@
     "loai_de": "HK1",
     "co_bieu_diem": true
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề; tách thêm ý \"chiều cao hình thang\" (hướng dẫn chấm cho 0,25 riêng dòng 9 − 5 = 4) để biết sai ở suy ra chiều cao hay ở công thức. Hình có cạnh bên 5 m làm bẫy chọn sai số đo (đúng hình gốc).",
-   "de_bai": "Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17 m, chiều rộng là 9 m. Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ.",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ đề Ngô Gia Tự; tách thêm ý \"chiều cao hình thang\" (hướng dẫn chấm cho 0,25 riêng dòng tính chiều cao) để biết sai ở suy ra chiều cao hay ở công thức. Vòng 4: đổi chiều rộng vườn 9 m thành 10 m, nên đoạn từ cạnh trên xuống đáy nhỏ là 6 m (khác cạnh bên 5 m): hình gốc có hai nhãn \"5 m\" dễ lấy nhầm; giờ mỗi số đo sai làm chiều cao ra một đáp số riêng (5, 6, 10).",
+   "de_bai": "Mảnh vườn nhà cô An có dạng hình chữ nhật với chiều dài là 17 m, chiều rộng là 10 m. Cô An sử dụng một phần diện tích của mảnh vườn để trồng hoa, phần diện tích này có dạng hình thang cân với các kích thước cho trong hình vẽ.",
    "hinh": {
-    "mo_ta": "Vườn hình chữ nhật 17 m × 9 m; ở cạnh dưới có phần trồng hoa hình thang cân: đáy lớn nằm trên cạnh dưới (hai bên còn 4 m và 4 m), đáy nhỏ 3 m, cạnh bên 5 m; khoảng cách từ cạnh trên xuống đáy nhỏ 5 m.",
+    "mo_ta": "Vườn hình chữ nhật 17 m × 10 m; ở cạnh dưới có phần trồng hoa hình thang cân: đáy lớn nằm trên cạnh dưới (hai bên còn 4 m và 4 m), đáy nhỏ 3 m, cạnh bên 5 m; khoảng cách từ cạnh trên xuống đáy nhỏ 6 m.",
     "diem": {
      "A": [
       0,
-      9
+      10
      ],
      "B": [
       17,
-      9
+      10
      ],
      "C": [
       17,
@@ -2200,7 +2251,7 @@
      ],
      "K": [
       8.5,
-      9
+      10
      ],
      "L": [
       8.5,
@@ -2268,7 +2319,7 @@
        "B",
        "C"
       ],
-      "text": "9 m"
+      "text": "10 m"
      },
      {
       "giua": [
@@ -2303,7 +2354,7 @@
        "K",
        "L"
       ],
-      "text": "5 m"
+      "text": "6 m"
      }
     ]
    },
@@ -2312,24 +2363,24 @@
      "nhan": "a",
      "hoi": "Tính chu vi mảnh vườn hình chữ nhật nhà cô An.",
      "kieu": "ans",
-     "dap_an": "52",
+     "dap_an": "54",
      "chap_nhan": [
-      "52 m",
-      "52m"
+      "54 m",
+      "54m"
      ],
      "loi_giai": [
-      "(17 + 9).2 = 52 (m)"
+      "(17 + 10).2 = 54 (m)"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "26",
+       "dap_an": "27",
        "ma": "QUEN_NHAN_2",
-       "lo_hong": "Quên nhân 2: 17 + 9"
+       "lo_hong": "Quên nhân 2: 17 + 10"
       },
       {
-       "dap_an": "153",
+       "dap_an": "170",
        "ma": "DT_THAY_CHU_VI",
-       "lo_hong": "Tính diện tích 17.9"
+       "lo_hong": "Tính diện tích 17.10"
       }
      ],
      "manh": "H4",
@@ -2345,17 +2396,22 @@
       "4m"
      ],
      "loi_giai": [
-      "Chiều rộng vườn 9 m, khoảng cách từ cạnh trên đến đáy nhỏ 5 m",
-      "Chiều cao = 9 − 5 = 4 (m)"
+      "Chiều rộng vườn 10 m, khoảng cách từ cạnh trên đến đáy nhỏ 6 m",
+      "Chiều cao = 10 − 6 = 4 (m)"
      ],
      "dap_an_sai": [
       {
        "dap_an": "5",
        "ma": "CANH_BEN_LAM_CAO",
-       "lo_hong": "Lấy cạnh bên (hoặc đoạn 5 m phía trên) làm chiều cao"
+       "lo_hong": "Lấy cạnh bên 5 m làm chiều cao"
       },
       {
-       "dap_an": "9",
+       "dap_an": "6",
+       "ma": "DOAN_TREN_LAM_CAO",
+       "lo_hong": "Lấy đoạn 6 m phía trên (từ cạnh trên vườn đến đáy nhỏ) làm chiều cao"
+      },
+      {
+       "dap_an": "10",
        "ma": "CHIEU_RONG_LAM_CAO",
        "lo_hong": "Lấy cả chiều rộng vườn làm chiều cao"
       }
@@ -2386,6 +2442,11 @@
        "dap_an": "30",
        "ma": "CANH_BEN_LAM_CAO",
        "lo_hong": "Dùng cạnh bên 5 m làm chiều cao: (9 + 3).5 : 2"
+      },
+      {
+       "dap_an": "36",
+       "ma": "DOAN_TREN_LAM_CAO",
+       "lo_hong": "Dùng đoạn 6 m phía trên làm chiều cao: (9 + 3).6 : 2"
       }
      ],
      "manh": "H4",
@@ -2408,28 +2469,29 @@
      ],
      "dap_an_sai": [
       {
-       "dap_an": "15300000",
+       "dap_an": "17000000",
        "ma": "DUNG_CA_VUON",
-       "lo_hong": "Nhân với diện tích cả vườn 153 m²"
+       "lo_hong": "Nhân với diện tích cả vườn 170 m²"
       },
       {
-       "dap_an": "5200000",
+       "dap_an": "5400000",
        "ma": "NHAN_CHU_VI",
-       "lo_hong": "Nhân với chu vi 52"
+       "lo_hong": "Nhân với chu vi 54"
       }
      ],
      "manh": "H5",
      "don_vi": "đồng"
     }
    ],
-   "ban_giay": "Trên giấy: 1) chu vi 1,0; 2a) chiều cao 0,25 + diện tích 0,25; 2b) tiền 0,5.",
+   "ban_giay": "Trên giấy: 1) chu vi 1,0; 2a) chiều cao 0,25 + diện tích 0,25; 2b) tiền 0,5. (Câu gốc: chiều rộng 9 m.)",
    "tren_may": "Trên giấy em viết từng dòng có câu dẫn và đơn vị. Trên máy tách thành chuỗi ý, mỗi ý một kết quả và một mảnh: diện tích/chu vi theo công thức (H4) → phần còn lại, số viên, số cây (H5) → chi phí (H5). Đơn vị ghi sẵn cạnh ô (em chỉ gõ số; gõ kèm đơn vị đúng cũng được chấp nhận), vì lỗi đơn vị đã đo ở Phần 3. Hình SVG chỉ ghi dữ kiện đề cho.",
    "kieu_hong": [
     "H1: đáy lớn không ghi trên hình (em suy ra 17 − 4 − 4 = 9); nếu hình gốc ghi 9 m thì chị cho ghi thêm.",
-    "H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c."
+    "H3: ý b tách lỗi chọn sai chiều cao khỏi lỗi công thức ở ý c; vòng 4: cạnh bên (5 m) và đoạn phía trên (6 m) là hai mã riêng."
    ],
    "phut": 3,
-   "kiem_tra": "Python: (17+9)·2=52; 9−5=4; 17−8=9; (9+3)·4:2=24; 24·100000=2 400 000; (9+3)·5:2=30."
+   "kiem_tra": "Vòng 4: tự giải lại độc lập bằng /tmp/fix6/verify.py (duyệt/tính trực tiếp, không dùng lời giải) và thử đoán theo hình thức bằng /tmp/fix6/guess.mjs (giống nhất / dài nhất / lạc nhất / ngắn nhất): (17 + 10)·2 = 54; chiều cao 10 − 6 = 4, cạnh bên √(3² + 4²) = 5 khớp hình; đáy lớn 17 − 8 = 9; (9 + 3)·4 : 2 = 24; 24·100 000 = 2 400 000. Sai: 27, 170; 5, 6, 10; 48, 30, 36; 17 000 000, 5 400 000 — khác nhau và khác đáp án.",
+   "sua_vong": "4 (16/12): đổi chiều rộng vườn 9 → 10 m, đoạn phía trên đáy nhỏ 5 → 6 m (cạnh bên giữ 5 m), để hình không còn hai nhãn 5 m; đáp số mới 54 m, 4 m, 24 m², 2 400 000 đồng; thêm mã DOAN_TREN_LAM_CAO."
   },
   {
    "id": "B4-03",
@@ -3263,7 +3325,9 @@
     "H6: rào/cọc, khác các bài diện tích còn lại."
    ],
    "phut": 3.5,
-   "kiem_tra": "Python: (16−10)/2 = 3, 3² + 4² = 5²; (10+16)·4:2 = 52; chu vi 36; số cọc trên đường khép kín = 36 : 1 = 36; 36·5000 + 36·3·3000 = 504 000; bẫy 104, 65, 31, 26, 37, 40, 288 000, 180 000."
+   "kiem_tra": "Python: (16−10)/2 = 3, 3² + 4² = 5²; (10+16)·4:2 = 52; chu vi 36; số cọc trên đường khép kín = 36 : 1 = 36; 36·5000 + 36·3·3000 = 504 000; bẫy 104, 65, 31, 26, 37, 40, 288 000, 180 000.",
+   "chi_tu_luyen": true,
+   "sua_vong": "4 (16/12): founder chuyển sang tự luyện, bỏ khỏi bài chẩn đoán"
   }
  ],
  "sua_vong": 3
