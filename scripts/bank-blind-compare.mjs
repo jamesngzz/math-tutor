@@ -8,6 +8,17 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const { parseAns, numVal } = await import(path.join(ROOT, 'toan9/web/src/ans.js'));
+// lớp 8: ý gõ biểu thức so bằng khai triển chính xác (toan8/web/src/poly8.js)
+const { parseAlg, expand } = await import(path.join(ROOT, 'toan8/web/src/poly8.js'));
+const algEq = (a, b) => {
+  try {
+    const p = expand(parseAlg(a)),
+      q = expand(parseAlg(b));
+    return !!(p && q && p.eq(q));
+  } catch {
+    return false;
+  }
+};
 
 const [bankDir, blindDir] = process.argv.slice(2);
 if (!bankDir || !blindDir) {
@@ -116,6 +127,14 @@ for (const f of fs.readdirSync(blindDir).filter((f) => f.endsWith('.ans.json')))
         if (!tbSame(y, by.dap_so))
           diff.push(
             `${r.id}/${y.nhan ?? ''} [tb] bank: loai ${y.loai} loc ${JSON.stringify(y.loc)} ‖ mù: ${JSON.stringify(by.dap_so)}`,
+          );
+        return;
+      }
+      if (y.kieu === 'alg') {
+        const raw = String(by.dap_so ?? '').replace(/^[^=]*=\s*/, '');
+        if (![y.dap_an, ...(y.chap_nhan || [])].some((acc) => algEq(acc, raw)))
+          diff.push(
+            `${r.id}/${y.nhan ?? ''} [alg] bank: ${JSON.stringify(y.dap_an)} ‖ mù: ${JSON.stringify(by.dap_so)}`,
           );
         return;
       }

@@ -49,6 +49,7 @@ let LOAI = null; // bảng loại lỗi Phần 3 (quy_uoc.loai) của file đang
 const blind = (c) => {
   const b = { id: c.id, vi_tri: c.vi_tri, de_bai: c.de_bai, hinh: blindFig(c.hinh) };
   if (c.bang) b.bang = c.bang; // bảng số liệu của đề
+  if (c.bieu_do) b.bieu_do = c.bieu_do; // biểu đồ (lớp 8 TL3): dữ liệu là đề, không phải đáp án
   if (c.dong) b.dong = c.dong; // Phần 3: lời giải của bạn học sinh (không kèm dòng sai, loại lỗi)
   // Không có bảng loại lỗi thì người giải mù không ghi được mã loại (vòng 16/12 bị thiếu bảng này).
   if ((c.dong || (c.y || []).some((y) => y.kieu === 'tb')) && LOAI) b.bang_loai_loi = LOAI;
