@@ -45,9 +45,13 @@ const blindFig = (h) => {
   });
   return Array.isArray(h.cac_hinh) ? { cac_hinh: h.cac_hinh.map(keep) } : keep(h);
 };
+let LOAI = null; // bảng loại lỗi Phần 3 (quy_uoc.loai) của file đang xuất
 const blind = (c) => {
   const b = { id: c.id, vi_tri: c.vi_tri, de_bai: c.de_bai, hinh: blindFig(c.hinh) };
+  if (c.bang) b.bang = c.bang; // bảng số liệu của đề
   if (c.dong) b.dong = c.dong; // Phần 3: lời giải của bạn học sinh (không kèm dòng sai, loại lỗi)
+  // Không có bảng loại lỗi thì người giải mù không ghi được mã loại (vòng 16/12 bị thiếu bảng này).
+  if ((c.dong || (c.y || []).some((y) => y.kieu === 'tb')) && LOAI) b.bang_loai_loi = LOAI;
   if (c.y)
     b.y = c.y.map((y) => ({
       nhan: y.nhan,
@@ -60,6 +64,11 @@ const blind = (c) => {
     }));
   return b;
 };
+// Bảng loại lỗi dùng chung (lấy từ tb.json cùng thư mục, hoặc thư mục chandoan bên cạnh) cho file không tự có bảng.
+const tbPath = [path.join(bankDir, 'tb.json'), path.join(bankDir, '..', 'chandoan', 'tb.json')].find((p) =>
+  fs.existsSync(p),
+);
+const LOAI_TB = tbPath ? (JSON.parse(fs.readFileSync(tbPath, 'utf8')).quy_uoc || {}).loai || null : null;
 fs.mkdirSync(outDir, { recursive: true });
 for (const [name, fs_] of Object.entries(groups)) {
   const out = [];
@@ -69,11 +78,14 @@ for (const [name, fs_] of Object.entries(groups)) {
       console.error('Không có', p);
       process.exit(1);
     }
-    out.push(...JSON.parse(fs.readFileSync(p, 'utf8')).cau.map(blind));
+    const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+    LOAI = (data.quy_uoc && data.quy_uoc.loai) || LOAI_TB;
+    out.push(...data.cau.map(blind));
   }
   fs.writeFileSync(path.join(outDir, name + '.json'), JSON.stringify(out, null, 1));
   console.log(`${name}.json: ${out.length} câu`);
 }
 console.log(
-  'Giao cho agent giải mù: mỗi file → ghi <tên>.ans.json dạng [{id, y:[{nhan, dap_so, cach_giai_ngan}], van_de:[…]}].',
+  'Giao cho agent giải mù: mỗi file → ghi <tên>.ans.json dạng [{id, y:[{nhan, dap_so, cach_giai_ngan}], van_de:[…]}].\n' +
+    'Phần 3 (tìm lỗi): dap_so = "du-diem" | "dong <n> loai <k>" | "khe sau dong <n> loai <k>" (dòng đếm từ 1; khe trước dòng 1 = "khe sau dong 0"; k theo bang_loai_loi).',
 );
