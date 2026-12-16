@@ -61,6 +61,9 @@ Không có dữ liệu học sinh.
 | Bài nâng cao 0,5đ trong đề luyện | Giữ |
 | Màn kết quả đề hiện điểm đúng ngay /10 cạnh kết quả theo mảnh | Có |
 
+## 3e. Ai duyệt (16/12, 17h)
+- Founder **chỉ duyệt lớp 8**. Lớp 6 (đề luyện + bài chẩn đoán vòng 4) do tech team **tự kiểm**: giải mù, đối chiếu tiêu chí founder đã dùng ở các vòng trước (mục 2, 3b, 3d và `toan9/review/THIET-KE-LAI-CHAN-DOAN.md`), soát từng hình. Kết quả tự kiểm ghi ở `toan6/review/TU-KIEM-2026-12-16.md`.
+
 ## 4. Việc còn mở
 - **Các câu sửa ở vòng 2–3 chưa qua giải mù lần nữa** (chỉ được agent soạn tự giải lại bằng script). Trước khi dùng rộng: chạy `scripts/bank-blind-export.mjs` → agent giải mù → `scripts/bank-blind-compare.mjs`.
 - Đối chiếu cấu trúc đề sau khi có đề HK1 2026–2027 (~05/01/2027).
