@@ -6,6 +6,13 @@
 
 **Database chỉ thao tác bằng Supabase CLI**, không dùng SQL Editor hay sửa tay trên dashboard: `supabase migration new` → viết SQL → `supabase db reset` (local) → `supabase test db` → `supabase db push` (production, sau khi `supabase link --project-ref <ref>`). Sinh kiểu bằng `supabase gen types typescript`.
 
+## Nhiều lớp: Toán 7, Toán 9, Toán 6 (đọc trước khi làm lớp mới)
+Repo này giờ chạy **ba web học sinh** chung một database, tách bằng **tiền tố mã em**:
+- Toán 7 ở `/` (legacy, mã không tiền tố); Toán 9 ở `/toan9` (mã `T9-`, cookie `t9sid`, API `/api/t9/*`, code `toan9/web/src`); Toán 6 ở `/toan6` (mã `T6-`, cookie `t6sid`, API `/api/t6/*`, code `toan6/web/src`). Mã lớp này không vào được web lớp kia (`apps/web/lib/course.ts`).
+- Bài chẩn đoán lớp 9 và lớp 6 lấy từ **ngân hàng câu soạn từ đề Hà Nội thật** (`toan*/bank/chandoan`), founder duyệt trên bảng duyệt (`node toan9/review/server.mjs`: lớp 9 ở `/`, lớp 6 ở `/t6/`). **Không sinh câu bằng thuật toán thay số** (founder chốt 14/12).
+- Làm web cho lớp mới (ví dụ lớp 8): theo **`docs/PLAYBOOK-WEB-LOP-MOI.md`** — quy trình 9 giai đoạn, bản đồ dùng lại, 30 bài học, checklist. Quyết định founder đã chốt: `toan9/review/THIET-KE-LAI-CHAN-DOAN.md` (lớp 9), `toan6/review/QUYET-DINH.md` (lớp 6).
+- Thêm lớp mới phải sửa cả view trang chị (`v_activity`, `v_answers` đếm theo tên sự kiện `t9_*`, `t6_*`…) bằng migration + pgTAP.
+
 ## Sản phẩm là gì
 Web cho học sinh lớp 7 tự dò lỗ hổng kiến thức và tự luyện trước kỳ thi, kèm trò chơi "Đội hình trong mơ" (lượt quay → thẻ cầu thủ → đội 4-3-3; chỉ số đội ≥ 90 thì được chọn quà thật). Giáo viên (chị gia sư) xem dữ liệu từng em theo thời gian thực ở `/chi`.
 
