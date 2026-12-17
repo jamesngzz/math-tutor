@@ -177,20 +177,20 @@
     "doc_qua": "toan8/research/de.json (nguon_doc = anh-de-goc, do_tin_cay = cao)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Amsterdam 2025-2026 Bài 1.1b, giữ nguyên biểu thức B (có cả bình phương một tổng và hiệu hai bình phương). Vì B rút gọn ra hằng số 5 (máy CALC bấm ra), ý a hỏi phần có biến: thu gọn (3x + 2)² + (1 − 3x)(1 + 3x); ý b hỏi B. Vòng 3: thay bài Thực Nghiệm (ý b có tổng hai lập phương, H4 không nằm trong mảnh cấu thành của TL1). Vòng 5 (17/12, chị duyệt): bỏ ý a (giống ý b, chỉ khác −12x), chỉ giữ ý rút gọn B; đổi số (3x + 2)² … − 12x thành (x + 2)² + (1 − x)(1 + x) − 3x: hệ số nhỏ và kết quả x + 5 có biến (bản cũ ra hằng số 5, máy CALC bấm ra).",
+   "da_doi": "Amsterdam 2025-2026 Bài 1.1b, giữ nguyên biểu thức B (có cả bình phương một tổng và hiệu hai bình phương). Vì B rút gọn ra hằng số 5 (máy CALC bấm ra), ý a hỏi phần có biến: thu gọn (3x + 2)² + (1 − 3x)(1 + 3x); ý b hỏi B. Vòng 3: thay bài Thực Nghiệm (ý b có tổng hai lập phương, H4 không nằm trong mảnh cấu thành của TL1). Vòng 5 (17/12, chị duyệt): bỏ ý a (giống ý b, chỉ khác −12x), chỉ giữ ý rút gọn B; đổi số (3x + 2)² … − 12x thành (x + 2)² + (1 − x)(1 + x) − 3x: hệ số nhỏ và kết quả x + 5 có biến (bản cũ ra hằng số 5, máy CALC bấm ra). Vòng 5b: bỏ khối −3x: còn hai khối (một bình phương, một hiệu hai bình phương) rồi gộp, 3 bước ngắn; kết quả 4x + 5 vẫn có biến.",
    "ban_giay": "Bài 1 2,0 điểm (hai biểu thức A, B và một câu nâng cao); trường không công bố hướng dẫn chấm.",
    "tren_may": "alg thu-gon.",
-   "de_bai": "Rút gọn biểu thức: B = (x + 2)² + (1 − x)(1 + x) − 3x.",
+   "de_bai": "Rút gọn biểu thức: B = (x + 2)² + (1 − x)(1 + x).",
    "hinh": null,
    "y": [
     {
      "nhan": "",
      "hoi": "Rút gọn biểu thức B.",
      "kieu": "alg",
-     "dap_an": "x + 5",
+     "dap_an": "4x + 5",
      "chap_nhan": [
-      "5 + x",
-      "x+5"
+      "5 + 4x",
+      "4x+5"
      ],
      "cham": "thu-gon",
      "manh_ghep": [
@@ -200,28 +200,23 @@
      ],
      "loi_giai": [
       "(x + 2)² = x² + 4x + 4; (1 − x)(1 + x) = 1 − x².",
-      "B = x² + 4x + 4 + 1 − x² − 3x = x + 5."
+      "B = x² + 4x + 4 + 1 − x² = 4x + 5."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "5 - 3x",
+       "dap_an": "5",
        "ma": "BP_THIEU_2AB",
        "lo_hong": "(x + 2)² = x² + 4 (bỏ 2ab, lỗi H1)"
       },
       {
-       "dap_an": "5 - x",
+       "dap_an": "2x + 5",
        "ma": "THIEU_HE_SO_2",
        "lo_hong": "(x + 2)² = x² + 2x + 4 (thiếu hệ số 2, lỗi H1)"
       },
       {
-       "dap_an": "2x^2 + x + 3",
+       "dap_an": "2x^2 + 4x + 3",
        "ma": "HIEU_HAI_BP_DAO",
        "lo_hong": "(1 − x)(1 + x) = x² − 1 (đảo hai bình phương, lỗi H2)"
-      },
-      {
-       "dap_an": "7x + 5",
-       "ma": "CONG_THAY_TRU",
-       "lo_hong": "Trừ 3x thành cộng (lỗi D3)"
       }
      ],
      "manh": "H1",
@@ -232,7 +227,7 @@
     "Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua H1, H2, D3 ở Phần 1; đo việc ghép hằng đẳng thức với bỏ ngoặc, thu gọn trong một biểu thức, không còn tách bước để tìm mảnh hổng.",
     "Kết quả x + 5 có biến: máy tính cầm tay không rút gọn được."
    ],
-   "phut": 1.5,
+   "phut": 1,
    "kiem_tra": "Máy chấm thật (/tmp/t8-bai/check.mjs, toan8/web/src/poly8.js gradeAlg): a: gradeAlg(thu-gon) đúng + 0 chấp nhận ok; 4 đáp án sai ra đúng mã; b: gradeAlg(thu-gon) đúng + 0 chấp nhận ok; 3 đáp án sai ra đúng mã.",
    "y_bo": [
     {
@@ -278,7 +273,7 @@
      "ly_do_bo": "Vòng 5 (17/12), chị: \"ý a và b hơi giống nhau, chỉ khác −12x. chỉ dùng ý b thôi\"."
     }
    ],
-   "sua_vong": "5 (17/12 founder: đơn giản hoá): bỏ ý a (lưu ở y_bo) theo nhận xét của chị; đổi số: B = (x + 2)<sup>2</sup> + (1 − x)(1 + x) − 3x = x + 5. Trước: (3x + 2)<sup>2</sup> + (1 − 3x)(1 + 3x) − 12x = 5."
+   "sua_vong": "5b (17/12 giải mù): rút còn hai khối: B = (x + 2)² + (1 − x)(1 + x) = 4x + 5 (trước: thêm −3x, 4–5 bước). Ghép H1, H2, D3; bỏ mã CONG_THAY_TRU (không còn phép trừ cuối). | 5 (17/12 founder: đơn giản hoá): bỏ ý a (lưu ở y_bo) theo nhận xét của chị; đổi số: B = (x + 2)<sup>2</sup> + (1 − x)(1 + x) − 3x = x + 5. Trước: (3x + 2)<sup>2</sup> + (1 − 3x)(1 + 3x) − 12x = 5."
   },
   {
    "id": "TL1-02",
@@ -311,43 +306,46 @@
      "doc_qua": "toan8/research/de.json (nguon_doc = pdf-xem-anh, do_tin_cay = cao)"
     }
    ],
-   "quan_he": "ghep",
-   "da_doi": "Ý a: Câu I.2 Phan Chu Trinh (Ba Đình) 2024-2025, giữ hai hằng đẳng thức, BỎ phần chia đa thức cho đơn thức (D5 không thuộc mảnh cấu thành của TL1; phần chia để tự luyện). Ý b: Bài I.1 Giảng Võ 2 (Ba Đình) 2024-2025, giữ nguyên.",
+   "quan_he": "ghep-phat-trien",
+   "da_doi": "Ý a: Câu I.2 Phan Chu Trinh (Ba Đình) 2024-2025, giữ hai hằng đẳng thức, BỎ phần chia đa thức cho đơn thức (D5 không thuộc mảnh cấu thành của TL1; phần chia để tự luyện). Ý b: Bài I.1 Giảng Võ 2 (Ba Đình) 2024-2025, giữ nguyên. Vòng 5b: ý a đổi thành (x + y)² − 2xy (một hằng đẳng thức rồi gộp, 2 bước) thay cho (x + y)² − (x − y)(x + y) (hai hằng đẳng thức và bỏ ngoặc có dấu trừ). Ý b giữ nguyên.",
    "ban_giay": "Phan Chu Trinh I.2: 'khai triển cho 0,5, rút gọn cho 0,25'. Giảng Võ 2 I.1: 1,0 điểm.",
    "tren_may": "alg thu-gon.",
-   "de_bai": "Rút gọn biểu thức:\na) (x + y)² − (x − y)(x + y);\nb) A = (x − 2)² − x(x − 6).",
+   "de_bai": "Rút gọn biểu thức:\na) (x + y)² − 2xy;\nb) A = (x − 2)² − x(x − 6).",
    "hinh": null,
    "y": [
     {
      "nhan": "a",
      "hoi": "Rút gọn biểu thức a).",
      "kieu": "alg",
-     "dap_an": "2xy + 2y^2",
-     "chap_nhan": [],
+     "dap_an": "x^2 + y^2",
+     "chap_nhan": [
+      "y^2 + x^2",
+      "x^2+y^2"
+     ],
      "cham": "thu-gon",
      "manh_ghep": [
       "H1",
-      "H2",
       "D3"
      ],
      "loi_giai": [
-      "x² + 2xy + y² − (x² − y²) = 2xy + 2y²"
+      "(x + y)² = x² + 2xy + y².",
+      "x² + 2xy + y² − 2xy = x² + y²."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "2xy",
-       "ma": "CHI_DOI_DAU_DAU",
-       "lo_hong": "−(x² − y²) viết thành −x² − y² (lỗi D3)"
-      },
-      {
-       "dap_an": "2y^2",
+       "dap_an": "x^2 - 2xy + y^2",
        "ma": "BP_THIEU_2AB",
        "lo_hong": "(x + y)² = x² + y² (lỗi H1)"
       },
       {
-       "dap_an": "2x^2 + 2xy",
-       "ma": "HIEU_HAI_BP_DAO",
-       "lo_hong": "(x − y)(x + y) = y² − x² (lỗi H2)"
+       "dap_an": "x^2 - xy + y^2",
+       "ma": "THIEU_HE_SO_2",
+       "lo_hong": "(x + y)² = x² + xy + y² (lỗi H1)"
+      },
+      {
+       "dap_an": "x^2 + 4xy + y^2",
+       "ma": "CONG_THAY_TRU",
+       "lo_hong": "Trừ 2xy thành cộng (lỗi D3)"
       }
      ],
      "manh": "H1",
@@ -400,7 +398,7 @@
    ],
    "phut": 2,
    "kiem_tra": "Máy chấm thật (/tmp/t8-bai/check.mjs, toan8/web/src/poly8.js gradeAlg): a: gradeAlg(thu-gon) đúng + 0 chấp nhận ok; 3 đáp án sai ra đúng mã; b: gradeAlg(thu-gon) đúng + 0 chấp nhận ok; 4 đáp án sai ra đúng mã.",
-   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm: hai ý ngắn, hệ số nhỏ; giữ nguyên."
+   "sua_vong": "5b (17/12 giải mù): ý a: (x + y)² − 2xy = x² + y² (trước: (x + y)² − (x − y)(x + y), hai HĐT + bỏ ngoặc dấu trừ). Ghép H1, D3. Ý b giữ (hai khối, 3 bước). | 5 (17/12 founder: đơn giản hoá): đã kiểm: hai ý ngắn, hệ số nhỏ; giữ nguyên."
   },
   {
    "id": "TL1-03",
@@ -434,46 +432,45 @@
     }
    ],
    "quan_he": "ghep-doi-so",
-   "da_doi": "Ý a: Bài I.1 Phan Chu Trinh (Giảng Võ) 2025-2026, giữ nguyên (hiệu hai bình phương + nhân đơn thức với đa thức). Ý b: Bài I.1a Thực Nghiệm 2026-2027, giữ nguyên (bình phương một tổng). Vòng 5 (17/12): ý a đổi số (1 − 4x)(1 + 4x) + 7(x² + 1) thành (1 − 2x)(1 + 2x) + 3(x² + 1) = −x² + 4 (hệ số nhỏ, không còn 16).",
+   "da_doi": "Ý a: Bài I.1 Phan Chu Trinh (Giảng Võ) 2025-2026, giữ nguyên (hiệu hai bình phương + nhân đơn thức với đa thức). Ý b: Bài I.1a Thực Nghiệm 2026-2027, giữ nguyên (bình phương một tổng). Vòng 5 (17/12): ý a đổi số (1 − 4x)(1 + 4x) + 7(x² + 1) thành (1 − 2x)(1 + 2x) + 3(x² + 1) = −x² + 4 (hệ số nhỏ, không còn 16). Vòng 5b: ý a rút còn hiệu hai bình phương rồi gộp (2 bước): A = (1 − x)(1 + x) + 2x² = x² + 1.",
    "ban_giay": "Phan Chu Trinh (Giảng Võ) I.1: '= 1 − 16x² + 7x² + 7 = −9x² + 8' 0,5 + 0,25. Thực Nghiệm không có hướng dẫn chấm.",
    "tren_may": "alg thu-gon.",
-   "de_bai": "Rút gọn biểu thức:\na) A = (1 − 2x)(1 + 2x) + 3(x² + 1);\nb) (x + 2)² − 4x.",
+   "de_bai": "Rút gọn biểu thức:\na) A = (1 − x)(1 + x) + 2x²;\nb) (x + 2)² − 4x.",
    "hinh": null,
    "y": [
     {
      "nhan": "a",
      "hoi": "Rút gọn biểu thức A.",
      "kieu": "alg",
-     "dap_an": "-x^2 + 4",
+     "dap_an": "x^2 + 1",
      "chap_nhan": [
-      "4 - x^2",
-      "-x^2+4"
+      "1 + x^2",
+      "x^2+1"
      ],
      "cham": "thu-gon",
      "manh_ghep": [
       "H2",
-      "D4",
       "D3"
      ],
      "loi_giai": [
-      "(1 − 2x)(1 + 2x) = 1 − 4x²",
-      "1 − 4x² + 3x² + 3 = −x² + 4"
+      "(1 − x)(1 + x) = 1 − x².",
+      "1 − x² + 2x² = x² + 1."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "x^2 + 4",
-       "ma": "BINH_PHUONG_QUEN_HE_SO",
-       "lo_hong": "(2x)² = 2x² (quên bình phương hệ số, lỗi H2)"
-      },
-      {
-       "dap_an": "7x^2 + 2",
+       "dap_an": "3x^2 - 1",
        "ma": "HIEU_HAI_BP_DAO",
-       "lo_hong": "(1 − 2x)(1 + 2x) = 4x² − 1 (lỗi H2)"
+       "lo_hong": "(1 − x)(1 + x) = x² − 1 (lỗi H2)"
       },
       {
-       "dap_an": "-x^2 + 2",
-       "ma": "NHAN_THIEU",
-       "lo_hong": "3(x² + 1) = 3x² + 1 (nhân thiếu hạng tử, lỗi D4)"
+       "dap_an": "3x^2 + 1",
+       "ma": "SAI_DAU_BP",
+       "lo_hong": "(1 − x)(1 + x) = 1 + x² (lỗi H2)"
+      },
+      {
+       "dap_an": "3x^2 - 2x + 1",
+       "ma": "NHAM_BINH_PHUONG_HIEU",
+       "lo_hong": "(1 − x)(1 + x) = (1 − x)² (lỗi H2)"
       }
      ],
      "manh": "H2",
@@ -521,7 +518,7 @@
    ],
    "phut": 2,
    "kiem_tra": "Máy chấm thật (/tmp/t8-bai/check.mjs, toan8/web/src/poly8.js gradeAlg): a: gradeAlg(thu-gon) đúng + 0 chấp nhận ok; 3 đáp án sai ra đúng mã; b: gradeAlg(thu-gon) đúng + 0 chấp nhận ok; 3 đáp án sai ra đúng mã.",
-   "sua_vong": "5 (17/12 founder: đơn giản hoá): ý a đổi số: A = (1 − 2x)(1 + 2x) + 3(x<sup>2</sup> + 1) = −x<sup>2</sup> + 4 (trước: (1 − 4x)(1 + 4x) + 7(x<sup>2</sup> + 1) = −9x<sup>2</sup> + 8). Ý b giữ nguyên."
+   "sua_vong": "5b (17/12 giải mù): ý a: A = (1 − x)(1 + x) + 2x² = x² + 1 (trước: (1 − 2x)(1 + 2x) + 3(x² + 1), 3 bước). Ghép H2, D3. Ý b giữ nguyên. | 5 (17/12 founder: đơn giản hoá): ý a đổi số: A = (1 − 2x)(1 + 2x) + 3(x<sup>2</sup> + 1) = −x<sup>2</sup> + 4 (trước: (1 − 4x)(1 + 4x) + 7(x<sup>2</sup> + 1) = −9x<sup>2</sup> + 8). Ý b giữ nguyên."
   },
   {
    "id": "TL2-01",
@@ -1112,32 +1109,26 @@
     "doc_qua": "toan8/research/de.json (nguon_doc = pdf-xem-anh, do_tin_cay = cao)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ bảng câu lạc bộ của đề gốc (8A: nghệ thuật 16, thể thao 8). Đổi sĩ số 8A từ 45 thành 40 để tỉ lệ ra số nguyên (40% và 20%), không phải làm tròn. Phần Thalès cũ chuyển sang TL5-02.",
+   "da_doi": "Giữ bảng câu lạc bộ của đề gốc (8A: nghệ thuật 16, thể thao 8). Đổi sĩ số 8A từ 45 thành 40 để tỉ lệ ra số nguyên (40% và 20%), không phải làm tròn. Phần Thalès cũ chuyển sang TL5-02. Vòng 5b: bỏ hai cột 8C, 8D không dùng; ý b đổi sang thao tác khác (so sánh hai giá trị: 8B hơn 8A bao nhiêu học sinh thể thao), số tròn.",
    "ban_giay": "Câu 4A 3,0 điểm; đề chung huyện không công bố hướng dẫn chấm.",
-   "tren_may": "Hai ý gõ số (mỗi câu lạc bộ một ý), ô % có đơn vị ghi sẵn.",
-   "de_bai": "Bảng thống kê số học sinh tham gia câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8. Lớp 8A có 40 học sinh.",
+   "tren_may": "Hai ý gõ số: ý a tỉ lệ phần trăm (ô % có đơn vị ghi sẵn), ý b so sánh hai giá trị trong bảng (hiệu).",
+   "de_bai": "Bảng thống kê số học sinh tham gia câu lạc bộ nghệ thuật và câu lạc bộ thể thao của hai lớp 8A, 8B. Lớp 8A có 40 học sinh.",
    "bang": {
     "cot": [
      "Lớp",
      "8A",
-     "8B",
-     "8C",
-     "8D"
+     "8B"
     ],
     "dong": [
      [
       "CLB nghệ thuật",
       "16",
-      "4",
-      "8",
-      "8"
+      "4"
      ],
      [
       "CLB thể thao",
       "8",
-      "12",
-      "10",
-      "5"
+      "12"
      ]
     ]
    },
@@ -1150,7 +1141,8 @@
      "dap_an": "40",
      "chap_nhan": [
       "40%",
-      "40 %"
+      "40 %",
+      "40,0"
      ],
      "don_vi": "%",
      "loi_giai": [
@@ -1163,9 +1155,9 @@
        "lo_hong": "Chia cho số học sinh 8A tham gia hai câu lạc bộ (24) thay vì sĩ số lớp."
       },
       {
-       "dap_an": "44,4",
-       "ma": "SO_VOI_TONG_DAY",
-       "lo_hong": "Chia cho tổng cả dãy nghệ thuật (36)."
+       "dap_an": "80",
+       "ma": "SO_VOI_TONG_DONG",
+       "lo_hong": "Chia cho tổng dòng nghệ thuật của hai lớp (20)."
       },
       {
        "dap_an": "16",
@@ -1178,44 +1170,45 @@
     },
     {
      "nhan": "b",
-     "hoi": "Số học sinh lớp 8A tham gia câu lạc bộ thể thao chiếm bao nhiêu phần trăm số học sinh của lớp?",
+     "hoi": "Số học sinh tham gia câu lạc bộ thể thao của lớp 8B nhiều hơn của lớp 8A bao nhiêu học sinh?",
      "kieu": "ans",
-     "dap_an": "20",
+     "dap_an": "4",
      "chap_nhan": [
-      "20%",
-      "20 %"
+      "4 học sinh",
+      "4 hs"
      ],
-     "don_vi": "%",
+     "don_vi": "học sinh",
      "loi_giai": [
-      "8 : 40 · 100% = 20%."
+      "Thể thao: 8B có 12, 8A có 8.",
+      "12 − 8 = 4 (học sinh)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "33,3",
-       "ma": "SO_VOI_TONG_HAI_CLB",
-       "lo_hong": "Chia cho 24 (số học sinh 8A tham gia hai câu lạc bộ)."
-      },
-      {
-       "dap_an": "22,9",
-       "ma": "SO_VOI_TONG_DAY",
-       "lo_hong": "Chia cho tổng cả dãy thể thao (35)."
+       "dap_an": "20",
+       "ma": "CONG_THAY_TRU",
+       "lo_hong": "Cộng 12 + 8 thay vì so sánh (lấy hiệu)."
       },
       {
        "dap_an": "8",
-       "ma": "LAY_SO_LUONG",
-       "lo_hong": "Lấy số học sinh làm phần trăm."
+       "ma": "DOC_NHAM_DONG",
+       "lo_hong": "Lấy 12 − 4 (đọc nhầm dòng nghệ thuật của 8B)."
+      },
+      {
+       "dap_an": "12",
+       "ma": "LAY_SO_LIEU",
+       "lo_hong": "Lấy luôn số học sinh thể thao của 8B."
       }
      ],
      "manh": "S23",
-     "dang": "S3.ti-le-phan-tram"
+     "dang": "S3.so-sanh"
     }
    ],
    "kieu_hong": [
-    "Hai ý cùng một kỹ năng ở hai dòng của bảng (lỗi ý a lặp lại ở ý b thì chắc chắn là lỗ hổng, không phải sơ suất)."
+    "Ý a đo tỉ lệ phần trăm so với sĩ số; ý b đo đọc đúng ô và so sánh (hiệu): hai thao tác khác nhau."
    ],
    "phut": 1,
-   "kiem_tra": "16/40 = 40%; 8/40 = 20%; 16/24 = 66,7%; 8/24 = 33,3%; 16/36 = 44,4%; 8/35 = 22,9%.",
-   "sua_vong": "5 (17/12 founder: đơn giản hoá): tách từ TL3-02 cũ (founder: \"tách 2 câu ra, ý a và b không liên quan, ý b còn là hình\"): giữ phần dữ liệu ở BAI:TL3; số nhỏ, đọc biểu đồ/bảng rồi tính, mỗi ý một thao tác."
+   "kiem_tra": "16/40 = 40%; 16/24 = 66,7%; 16/20 = 80%; ý b: 12 − 8 = 4; 12 + 8 = 20; 12 − 4 = 8.",
+   "sua_vong": "5b (17/12 giải mù): bỏ cột thừa 8C, 8D; ý b đổi từ \"tỉ lệ % thể thao\" (cùng thao tác với ý a) sang \"8B hơn 8A bao nhiêu học sinh thể thao\" (so sánh, số tròn). | 5 (17/12 founder: đơn giản hoá): tách từ TL3-02 cũ (founder: \"tách 2 câu ra, ý a và b không liên quan, ý b còn là hình\"): giữ phần dữ liệu ở BAI:TL3; số nhỏ, đọc biểu đồ/bảng rồi tính, mỗi ý một thao tác."
   },
   {
    "id": "TL3-03",
@@ -1352,10 +1345,10 @@
     "doc_qua": "toan8/research/de.json (nguon_doc = pdf-chu, do_tin_cay = cao)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Tách từ TL3-01 cũ (ý Thalès thực tế). Giữ hình và cách dựng điểm của đề gốc; đổi số liệu nhỏ (CB = 6, CD = 4, DE = 10) để AB = 15 là số nguyên, không phải làm tròn.",
+   "da_doi": "Tách từ TL3-01 cũ (ý Thalès thực tế). Giữ hình và cách dựng điểm của đề gốc; đổi số liệu nhỏ (CB = 6, CD = 4, DE = 10) để AB = 15 là số nguyên, không phải làm tròn. Vòng 5b: đổi số (CB = 5, CD = 4, DE = 8, DE = 2·CD) để tỉ lệ thức CB/BA = CD/DE ra thẳng AB = 10 trong một bước, không cần tính CE, CA rồi trừ; hình vẽ lại đúng tỉ lệ.",
    "ban_giay": "Tự luận: nêu BD // AE, áp dụng định lí Thalès, tính AB, kết luận có đơn vị.",
-   "tren_may": "Gõ AB (đơn vị m ghi sẵn). Mỗi cách lập tỉ lệ sai ra một số riêng: 21, 9, 2,4.",
-   "de_bai": "Để đo khoảng cách giữa hai vị trí A và B ở hai bên một khúc sông, người ta dựng ba điểm C, D, E thẳng hàng và ba điểm C, B, A thẳng hàng sao cho BD // AE (như hình vẽ). Biết CB = 6 m, CD = 4 m, DE = 10 m.",
+   "tren_may": "Gõ AB (đơn vị m ghi sẵn). Tỉ lệ thức đúng CB/BA = CD/DE cho AB ngay trong một bước; mỗi cách lập tỉ lệ sai ra một số riêng: 15, 5, 2,5.",
+   "de_bai": "Để đo khoảng cách giữa hai vị trí A và B ở hai bên một khúc sông, người ta dựng ba điểm C, D, E thẳng hàng và ba điểm C, B, A thẳng hàng sao cho BD // AE (như hình vẽ). Biết CB = 5 m, CD = 4 m, DE = 8 m.",
    "hinh": {
     "mo_ta": "C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; sông nằm giữa B và A (chữ \"sông\" bên trái đoạn BA). Toạ độ đúng tỉ lệ số liệu. Chỉ ghi CB, CD, DE.",
     "diem": {
@@ -1365,23 +1358,23 @@
      ],
      "B": [
       0,
-      3.0
+      2.5
      ],
      "A": [
       0,
-      10.5
+      7.5
      ],
      "D": [
       1.813,
       0.845
      ],
      "E": [
-      6.344,
-      2.958
+      5.438,
+      2.536
      ],
      "S": [
       -1.4,
-      6.75
+      5.0
      ]
     },
     "an_ten": [
@@ -1411,7 +1404,7 @@
        "C",
        "B"
       ],
-      "text": "6 m"
+      "text": "5 m"
      },
      {
       "giua": [
@@ -1425,7 +1418,7 @@
        "D",
        "E"
       ],
-      "text": "10 m"
+      "text": "8 m"
      },
      {
       "diem": "S",
@@ -1438,28 +1431,30 @@
      "nhan": "",
      "hoi": "Tính khoảng cách AB (m).",
      "kieu": "ans",
-     "dap_an": "15",
+     "dap_an": "10",
      "chap_nhan": [
-      "15 m"
+      "10 m",
+      "10m",
+      "10,0"
      ],
      "don_vi": "m",
      "loi_giai": [
-      "BD // AE nên theo định lí Thalès: CB/BA = CD/DE, tức 6/AB = 4/10.",
-      "AB = 6 · 10 : 4 = 15 (m)."
+      "BD // AE nên theo định lí Thalès: CB/BA = CD/DE, tức 5/AB = 4/8.",
+      "AB = 5 · 8 : 4 = 10 (m)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "21",
+       "dap_an": "15",
        "ma": "QUEN_TRU",
-       "lo_hong": "Tính CA (CB/CA = CD/CE) rồi lấy luôn làm AB, quên trừ CB."
+       "lo_hong": "Dùng CB/CA = CD/CE, ra CA = 15 rồi lấy luôn làm AB (quên trừ CB)."
       },
       {
-       "dap_an": "9",
+       "dap_an": "5",
        "ma": "TRON_DOAN",
-       "lo_hong": "Dùng CB/CA = CD/DE (trộn đoạn nhỏ với cả cạnh) rồi trừ CB."
+       "lo_hong": "Dùng CB/CA = CD/DE (trộn đoạn nhỏ với cả cạnh): CA = 10, rồi trừ CB."
       },
       {
-       "dap_an": "2,4",
+       "dap_an": "2,5",
        "ma": "DAO_TI_SO",
        "lo_hong": "Dùng CB/BA = DE/CD (đảo tỉ số)."
       }
@@ -1472,150 +1467,153 @@
     "Bài dạng đề (hỏi khi đã qua L1). Số nhỏ, đáp số nguyên: sai là do lập tỉ lệ, không do tính."
    ],
    "phut": 1,
-   "kiem_tra": "Fraction: AB = 6·10/4 = 15; CA = 6·14/4 = 21; trộn: 9; đảo: 2,4. Toạ độ: BD // AE (assert).",
-   "sua_vong": "5 (17/12 founder: đơn giản hoá): tách từ TL3-01 cũ: phần Thalès thực tế thành bài riêng ở BAI:TL5 (vị trí mới); đổi số nhỏ (≤ 20), đáp số nguyên, giữ hình và nguồn đề thật."
+   "kiem_tra": "Fraction: AB = 5·8/4 = 10; CA (CB/CA = CD/CE) = 5·12/4 = 15; trộn CB/CA = CD/DE: CA = 10, AB = 5; đảo: 5·4/8 = 2,5. Toạ độ (thang 0,5): CB = 2,5, CA = 7,5, CD = 2, CE = 6 trên tia 25°; BD // AE: (1,813; −1,655) × 3 = (5,438; −4,964) (assert).",
+   "sua_vong": "5b (17/12 giải mù): số liệu CB = 5, CD = 4, DE = 8: một tỉ lệ thức ra thẳng AB = 10 (trước: CB = 6, CD = 4, DE = 10, người giải mù tính CE, CA rồi trừ). Hình vẽ lại, kiểm BD // AE. | 5 (17/12 founder: đơn giản hoá): tách từ TL3-01 cũ: phần Thalès thực tế thành bài riêng ở BAI:TL5 (vị trí mới); đổi số nhỏ (≤ 20), đáp số nguyên, giữ hình và nguồn đề thật."
   },
   {
    "id": "TL5-02",
    "vi_tri": "BAI:TL5",
-   "ten_hien": "Đo khoảng cách",
+   "ten_hien": "Đo chiều cao",
    "dang": [
-    "L5.do-khoang-cach"
+    "L5.do-chieu-cao"
    ],
    "nguon": {
-    "de": "Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)",
-    "nam_hoc": "2024-2025",
-    "cau": "TL4A.1a, TL4A.1b, TL4A.2",
-    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
-    "nguyen_van": "Câu 4A. (3,0 điểm) (Dành cho HS học sách KNTT) 1. Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau: [Lớp 8A, 8B, 8C, 8D — CLB nghệ thuật: 16, 4, 8, 8 — CLB thể thao: 8, 12, 10, 5]\na) Vẽ biểu đồ thích hợp thể hiện số lượng học sinh tham gia hai câu lạc bộ của các lớp. … b) Cho biết số học sinh của lớp 8A là 45 học sinh. Hỏi số học sinh lớp 8A tham gia từng CLB nghệ thuật và thể thao chiếm bao nhiêu phần trăm? (Làm tròn đến số thập phân thứ nhất) … 2. Để đo khoảng cách giữa hai vị trí A và B bên bờ hồ, Bác Hòa chọn ba vị trí C, D, E nằm trên bờ sao cho ba điểm C, B, A thẳng hàng, ba điểm C, D, E thẳng hàng và BD // AE (như hình vẽ bên). Sau đó bác Hòa tiến hành đo được CD = 20m, DE = 45m và CB = 30m. Hỏi khoảng cách giữa hai vị trí A và B bằng bao nhiêu?",
+    "de": "Đề cuối HK1 Toán 8, THPT chuyên Hà Nội – Amsterdam",
+    "nam_hoc": "2025-2026",
+    "cau": "TL3.2",
+    "url": "https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-thpt-chuyen-ha-noi-amsterdam.html",
+    "nguyen_van": "2) Để thực hành đo chiều cao của một cái cây trong khuôn viên trường, một học sinh đã thực hành đo như hình bên. Học sinh đó đánh dấu các điểm O, A, C thẳng hàng trên mặt đất, điểm C đánh dấu cho vị trí gốc cây, tại điểm A dựng cột AB vuông góc với mặt đất, học sinh dựng sao cho ba điểm O, B, D thẳng hàng (điểm D là vị trí ngọn cây). Biết kết quả đo là: độ dài OA = 1 (m), AC = 4 (m), AB = 1,5 (m). Hỏi chiều cao của cây là bao nhiêu mét? Biết chiều cao của cây tương ứng đoạn CD, đoạn CD song song với AB.",
     "do_tin_cay": "nguyen-van",
     "loai_de": "HK1",
     "co_bieu_diem": false,
-    "doc_qua": "toan8/research/de.json (nguon_doc = pdf-xem-anh, do_tin_cay = cao)"
+    "doc_qua": "toan8/research/de.json (do_tin_cay = cao)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Tách từ TL3-02 cũ (ý Thalès thực tế). Giữ hình và cách dựng điểm của đề gốc; đổi số liệu nhỏ (CB = 8, CD = 4, DE = 6) để AB = 12 là số nguyên, không phải làm tròn.",
-   "ban_giay": "Tự luận: nêu BD // AE, áp dụng định lí Thalès, tính AB, kết luận có đơn vị.",
-   "tren_may": "Gõ AB (đơn vị m ghi sẵn). Mỗi cách lập tỉ lệ sai ra một số riêng: 20, 4, 16/3.",
-   "de_bai": "Để đo khoảng cách giữa hai vị trí A và B bên bờ hồ, bác Hòa chọn ba điểm C, D, E sao cho C, B, A thẳng hàng, C, D, E thẳng hàng và BD // AE (như hình vẽ). Bác đo được CB = 8 m, CD = 4 m, DE = 6 m.",
+   "da_doi": "Vòng 5b: thay bài đo khoảng cách bờ hồ (trùng dạng và kiểu hình với TL5-01) bằng bài đo chiều cao cây bằng cọc của đề Amsterdam 2025–2026 Bài 3.2. Giữ cách dựng (O, A, C thẳng hàng; cột AB và cây CD vuông góc mặt đất; O, B, D thẳng hàng), đổi số liệu OA = 1, AC = 4, AB = 1,5 thành OA = 2, AC = 6, AB = 1 để đáp số nguyên (4 m).",
+   "ban_giay": "Tự luận: nêu AB // CD (cùng vuông góc mặt đất), áp dụng định lí Thalès (hệ quả), tính CD, kết luận có đơn vị.",
+   "tren_may": "Gõ CD (đơn vị m ghi sẵn). Mỗi cách lập tỉ lệ sai ra một số riêng: 3, 4/3, 0,25.",
+   "de_bai": "Để đo chiều cao CD của một cái cây, một bạn đánh dấu ba điểm O, A, C thẳng hàng trên mặt đất (C là gốc cây), dựng cột AB vuông góc với mặt đất tại A sao cho O, B, D thẳng hàng (D là ngọn cây), như hình vẽ. Biết OA = 2 m, AC = 6 m, AB = 1 m.",
    "hinh": {
-    "mo_ta": "C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; hồ nằm giữa B và A (chữ \"hồ\" bên trái đoạn BA). Toạ độ đúng tỉ lệ số liệu. Chỉ ghi CB, CD, DE.",
+    "mo_ta": "Mặt đất nằm ngang: O, A, C từ trái sang phải. Cột AB và cây CD dựng đứng (vuông góc tại A và C). Tia OBD xiên lên. Vẽ đúng tỉ lệ (thang 1): OA = 2, OC = 8, AB = 1, CD = 4. Chỉ ghi OA, AC, AB.",
     "diem": {
-     "C": [
+     "O": [
       0,
       0
      ],
-     "B": [
-      0,
-      4.0
-     ],
      "A": [
-      0,
-      10.0
+      2,
+      0
+     ],
+     "C": [
+      8,
+      0
+     ],
+     "B": [
+      2,
+      1
      ],
      "D": [
-      1.813,
-      0.845
-     ],
-     "E": [
-      4.532,
-      2.113
-     ],
-     "S": [
-      -1.4,
-      7.0
+      8,
+      4
      ]
     },
-    "an_ten": [
-     "S"
-    ],
     "doan": [
      [
-      "C",
-      "A"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "B",
-      "D"
+      "O",
+      "C"
      ],
      [
       "A",
-      "E"
+      "B"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "O",
+      "D"
      ]
+    ],
+    "vuong": [
+     {
+      "dinh": "A",
+      "tu": "C",
+      "den": "B"
+     },
+     {
+      "dinh": "C",
+      "tu": "O",
+      "den": "D"
+     }
     ],
     "nhan": [
      {
       "giua": [
-       "C",
-       "B"
+       "O",
+       "A"
       ],
-      "text": "8 m"
+      "text": "2 m"
      },
      {
       "giua": [
-       "C",
-       "D"
-      ],
-      "text": "4 m"
-     },
-     {
-      "giua": [
-       "D",
-       "E"
+       "A",
+       "C"
       ],
       "text": "6 m"
      },
      {
-      "diem": "S",
-      "text": "hồ"
+      "giua": [
+       "A",
+       "B"
+      ],
+      "text": "1 m"
      }
     ]
    },
    "y": [
     {
      "nhan": "",
-     "hoi": "Tính khoảng cách AB (m).",
+     "hoi": "Tính chiều cao CD của cây (m).",
      "kieu": "ans",
-     "dap_an": "12",
+     "dap_an": "4",
      "chap_nhan": [
-      "12 m"
+      "4 m",
+      "4m",
+      "4,0"
      ],
      "don_vi": "m",
      "loi_giai": [
-      "BD // AE nên theo định lí Thalès: CB/BA = CD/DE, tức 8/AB = 4/6.",
-      "AB = 8 · 6 : 4 = 12 (m)."
+      "AB và CD cùng vuông góc với mặt đất nên AB // CD; OC = OA + AC = 8 m.",
+      "Theo hệ quả định lí Thalès: AB/CD = OA/OC, tức 1/CD = 2/8, nên CD = 4 (m)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "20",
-       "ma": "QUEN_TRU",
-       "lo_hong": "Tính CA (CB/CA = CD/CE) rồi lấy luôn làm AB, quên trừ CB."
+       "dap_an": "3",
+       "ma": "QUEN_CONG",
+       "lo_hong": "Dùng AB/CD = OA/AC (lấy AC thay cho OC)."
       },
       {
-       "dap_an": "4",
+       "dap_an": "4/3",
        "ma": "TRON_DOAN",
-       "lo_hong": "Dùng CB/CA = CD/DE (trộn đoạn nhỏ với cả cạnh) rồi trừ CB."
+       "lo_hong": "Dùng AB/CD = AC/OC (trộn đoạn)."
       },
       {
-       "dap_an": "16/3",
+       "dap_an": "0,25",
        "ma": "DAO_TI_SO",
-       "lo_hong": "Dùng CB/BA = DE/CD (đảo tỉ số)."
+       "lo_hong": "Dùng CD/AB = OA/OC (đảo tỉ số)."
       }
      ],
      "manh": "L1",
-     "dang": "L5.do-khoang-cach"
+     "dang": "L5.do-chieu-cao"
     }
    ],
    "kieu_hong": [
-    "Bài dạng đề (hỏi khi đã qua L1). Số nhỏ, đáp số nguyên: sai là do lập tỉ lệ, không do tính."
+    "Bài dạng đề (hỏi khi đã qua L1). Số nhỏ, đáp số nguyên: sai là do lập tỉ lệ, không do tính. Hai bước ngắn (cộng OC rồi một tỉ lệ thức)."
    ],
    "phut": 1,
-   "kiem_tra": "Fraction: AB = 8·6/4 = 12; CA = 8·10/4 = 20; trộn: 4; đảo: 16/3. Toạ độ: BD // AE (assert).",
-   "sua_vong": "5 (17/12 founder: đơn giản hoá): tách từ TL3-02 cũ: phần Thalès thực tế thành bài riêng ở BAI:TL5 (vị trí mới); đổi số nhỏ (≤ 20), đáp số nguyên, giữ hình và nguồn đề thật."
+   "kiem_tra": "Fraction: OC = 8; CD = 1·8/2 = 4; AB/CD = OA/AC → CD = 6/2 = 3; AB/CD = AC/OC → CD = 8/6 = 4/3; CD/AB = OA/OC → CD = 1/4. Toạ độ: O, B, D thẳng hàng (1/2 = 4/8), AB ⊥ OC, CD ⊥ OC (assert).",
+   "sua_vong": "5b (17/12 giải mù): thay bằng tình huống khác: đo chiều cao cây bằng cọc (Amsterdam 25 Bài 3.2), hình mới; trước là đo khoảng cách bờ hồ trùng dạng và kiểu hình với TL5-01. | 5 (17/12 founder: đơn giản hoá): tách từ TL3-02 cũ: phần Thalès thực tế thành bài riêng ở BAI:TL5 (vị trí mới); đổi số nhỏ (≤ 20), đáp số nguyên, giữ hình và nguồn đề thật."
   },
   {
    "id": "TL5-03",

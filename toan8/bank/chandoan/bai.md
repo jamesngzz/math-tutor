@@ -411,3 +411,22 @@ Sửa bằng `/tmp/t8-nt/v5.py`, sửa thẳng JSON từ bản lưu `/tmp/t8-nt/
 - **TL4**: không có số đo, giữ nguyên.
 - Script `/tmp/t8-hinh/bai_tl.py` chỉ thay các câu BAI:TL3 và BAI:TL5, đọc file mới nhất ngay trước khi ghi. Lần đầu ghi xong thì bị một bản ghi khác (khôi phục TL3 cũ) đè lên, nên đã chạy lại lúc 17/12. Các câu TL1, TL2, TL4 và `y_bo` của TL1-01 vẫn giữ nguyên. Chạy lại thì script tự dừng nếu TL5 đã có.
 - Kiểm tra: kiểm hình (chữ không đè nét); kiểm đáp án sai không trùng; `test-adapt` 8/8; `sim-adapt 200` chạy được.
+
+## Vòng 5b (17/12, sau giải mù; sửa bởi agent kc_nt bằng `/tmp/t8-nt/v5b.py`, đọc bản bai.json mới nhất, giữ nguyên TL3-01, TL3-03, TL5-03, TL2, TL4)
+
+| Câu | Trước | Sau |
+|---|---|---|
+| TL1-01 | B = (x + 2)<sup>2</sup> + (1 − x)(1 + x) − 3x (3 khối, 4–5 bước) | B = (x + 2)<sup>2</sup> + (1 − x)(1 + x) = 4x + 5. Hai khối rồi gộp (3 bước). Ghép H1, H2, D3. |
+| TL1-02 ý a | (x + y)<sup>2</sup> − (x − y)(x + y) (hai HĐT + bỏ ngoặc có dấu trừ) | (x + y)<sup>2</sup> − 2xy = x<sup>2</sup> + y<sup>2</sup> (2 bước). Ghép H1, D3. Ý b giữ nguyên. |
+| TL1-03 ý a | (1 − 2x)(1 + 2x) + 3(x<sup>2</sup> + 1) (3 bước) | (1 − x)(1 + x) + 2x<sup>2</sup> = x<sup>2</sup> + 1 (2 bước). Ghép H2, D3. |
+| TL5-01 | CB = 6, CD = 4, DE = 10 (người giải mù tính CE, CA rồi trừ) | CB = 5, CD = 4, DE = 8: tỉ lệ thức CB/BA = CD/DE ra thẳng AB = 10. Đáp án sai: 15 (quên trừ), 5 (trộn đoạn), 2,5 (đảo tỉ số). Hình vẽ lại theo thang 0,5. |
+| TL5-02 | Đo khoảng cách bờ hồ (trùng dạng và kiểu hình với TL5-01) | Đo chiều cao cây bằng cọc, từ Amsterdam 25 Bài 3.2, đổi số OA = 2, AC = 6, AB = 1 → CD = 4. Hình mới: mặt đất ngang, cột và cây vuông góc. Đáp án sai: 3 (lấy AC thay OC), 4/3 (trộn đoạn), 0,25 (đảo tỉ số). |
+| TL3-02 | Bảng 4 lớp (8C, 8D thừa); ý a và ý b cùng thao tác (tỉ lệ %) | Bảng chỉ 8A, 8B. Ý a: tỉ lệ % như cũ, đáp án sai "tổng dòng" nay là 80. Ý b mới: thể thao 8B hơn 8A bao nhiêu học sinh → 4. Đáp án sai: 20 (cộng), 8 (đọc nhầm dòng), 12 (lấy số liệu). |
+
+**Kiểm tra:**
+- `/tmp/t8-nt/chkall.mjs`: 23 ý gõ của bai.json (biểu thức bằng `gradeAlg`, ô số bằng bộ chấm ô số), 0 lỗi.
+- sympy xác nhận đáp án TL1.
+- Toạ độ hình:
+  - TL5-01: BD // AE (tích chéo 0); CB : CA = 2,5 : 7,5 và CD : CE = 2 : 6, đúng số liệu.
+  - TL5-02: O, B, D thẳng hàng; OA, AC, AB, CD đúng thang 1.
+- `node --test toan8/web/test-adapt.mjs`: 8/8.
