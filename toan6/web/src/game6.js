@@ -1,6 +1,6 @@
 // Trò chơi "Đội hình trong mơ" cho web Toán 6, port từ web Toán 7 (legacy/toan7/src/game.js + src.html: award,
 // spinOverlay, squad, miniPitch, rewardModal, giftOverlay, luật chơi). Không sửa file nào của lớp 7.
-// Trạng thái nằm trong state lớp 6 (S.game), lưu cùng trạng thái lớp 6 qua /api/t6/state; không dùng khoá
+// Trạng thái S.game được lưu cùng tiến độ của lớp đang dùng; không dùng khoá
 // localStorage nào của lớp 7.
 // Luật thưởng (luật lớp 7 áp vào bài chẩn đoán lớp 6, D-001): mỗi 6 câu làm nghiêm túc (≥ 4 giây làm thật, không
 // tính lúc rời tab / tạm dừng) +1 lượt; làm xong bài +1 lượt; chị thưởng ở /chi. KHÔNG thưởng theo đúng/sai: hàm

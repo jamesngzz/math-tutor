@@ -5,6 +5,7 @@
 // nền lớp 7 cần ôn — chị xem cùng em.
 import { ICON, esc, strip, rich, fig, choiceHTML, wireChoice } from '../../../toan9/web/src/diag.js';
 import {
+  hidNow,
   yInputHTML6,
   yReader6,
   yShown6,
@@ -192,6 +193,7 @@ function show(it) {
   CUR = { id: it.id, kind: isTb ? 'tb' : y.kind, sol: isTb ? solutionTb(it.tb) : solution8(y) };
   focusInput6(root);
   const tY = Date.now();
+  const hiddenAtStart = hidNow();
   const answer = (g, a, skip) => {
     const ms = Date.now() - tY;
     const shown = skip ? null : isTb ? a : y.kind === 'alg' ? String(a) : yShown6(y, a);
@@ -207,10 +209,12 @@ function show(it) {
       e: g ? g.e : [],
       ms,
     });
+    q.playMs = (q.playMs || 0) + Math.max(0, ms - (hidNow() - hiddenAtStart));
     q.oks.push(!!(g && g.ok) && !skip);
     q.ans = q.ans || [];
     q.ans.push({ y: isTb ? 'tb' : q.yi, a: shown, ok: !!(g && g.ok) && !skip, skip: !!skip });
     q.yi++;
+    let reward = 0;
     if (skip || isTb || q.yi >= ys.length) {
       // xong câu: ghi vào cây (adapt8). Bỏ qua một ý = câu chưa làm được.
       const ok = !skip && q.oks.length === (isTb ? 1 : ys.length) && q.oks.every(Boolean);
@@ -222,9 +226,11 @@ function show(it) {
         { ok, ms: Math.min(Date.now() - q.t0, 5 * 60e3), ma, ans: q.ans },
       );
       D.q = null;
+      reward = H.onUnit?.(q.playMs);
     }
     H.save(D);
-    run();
+    if (reward && H.onReward) H.onReward(run);
+    else run();
   };
   const go = () => {
     const a = read();

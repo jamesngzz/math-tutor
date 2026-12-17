@@ -84,7 +84,7 @@ document.addEventListener('visibilitychange', () => {
     hidAt = 0;
   }
 });
-const hidNow = () => HID + (hidAt ? Date.now() - hidAt : 0);
+export const hidNow = () => HID + (hidAt ? Date.now() - hidAt : 0);
 let U0 = null; // { pos, t, hid } của câu đang hiện
 
 // host = { load(), save(D), code, exit(), onLog?(o), onDone?(summary), onStart?(), onUnit?({ ms, retry }) }
