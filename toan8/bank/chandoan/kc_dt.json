@@ -36,41 +36,43 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Câu đầu của D1 phải là câu dễ nhất, một thao tác: giữ khuôn đơn thức của đề Hát Môn (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>, đổi hệ số thành 4 và 2 (dương, không phân số) để chỉ còn đo quy tắc nhân lũy thừa cùng biến; phần số âm/phân số do nền N_SO dò.",
+   "da_doi": "Câu đầu của D1 phải là câu dễ nhất, một thao tác: giữ khuôn đơn thức của đề Hát Môn (−4x<sup>2</sup>y)·(1/2)x<sup>3</sup>y<sup>2</sup>, đổi hệ số thành 4 và 2 (dương, không phân số) để chỉ còn đo quy tắc nhân lũy thừa cùng biến; phần số âm/phân số do nền N_SO dò. Vòng 5 (17/12): số nhỏ, số mũ ≤ 3; lời dẫn đúng cách đề Hát Môn hỏi (\"Kết quả sau khi thu gọn của đơn thức … là\") theo nhận xét KC:D1 của chị.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn: thu gọn tích hai đơn thức.",
    "tren_may": "Gõ đơn thức thu gọn (chấm thu-gon); gõ lại đề → CHUA_THU_GON.",
-   "de_bai": "Thu gọn đơn thức 4x<sup>2</sup>y·2x<sup>3</sup>y<sup>2</sup>.",
+   "de_bai": "Kết quả sau khi thu gọn của đơn thức 2x<sup>2</sup>y·3x là gì?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Gõ kết quả đã thu gọn.",
+     "hoi": "Gõ kết quả. Lũy thừa gõ bằng ^ (ví dụ x^3).",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "8x^5y^3",
+     "dap_an": "6x^3y",
      "chap_nhan": [
-      "8x^5y^3",
-      "8y^3x^5"
+      "6x^3y",
+      "6yx^3",
+      "6x³y"
      ],
      "loi_giai": [
-      "4·2 = 8; x<sup>2</sup>·x<sup>3</sup> = x<sup>5</sup>; y·y<sup>2</sup> = y<sup>3</sup>.",
-      "Kết quả: 8x<sup>5</sup>y<sup>3</sup>."
+      "Nhân hệ số: 2·3 = 6.",
+      "Nhân lũy thừa cùng biến thì cộng số mũ: x<sup>2</sup>·x = x<sup>3</sup> (x có số mũ 1); y giữ nguyên.",
+      "Kết quả: 6x<sup>3</sup>y."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "8x^6y^2",
-       "ma": "NHAN_SO_MU",
-       "lo_hong": "Nhân hai số mũ (x<sup>2</sup>·x<sup>3</sup> = x<sup>6</sup>, y·y<sup>2</sup> = y<sup>2</sup>)."
-      },
-      {
-       "dap_an": "8x^5y^2",
+       "dap_an": "6x^2y",
        "ma": "QUEN_MU_1",
-       "lo_hong": "Bỏ qua số mũ 1 ẩn của y (phương án nhiễu −2x<sup>5</sup>y<sup>2</sup> của đề gốc)."
+       "lo_hong": "Bỏ qua số mũ 1 ẩn của x: x<sup>2</sup>·x = x<sup>2</sup>."
       },
       {
-       "dap_an": "6x^5y^3",
+       "dap_an": "5x^3y",
        "ma": "CONG_HE_SO",
-       "lo_hong": "Cộng hai hệ số 4 + 2 thay vì nhân."
+       "lo_hong": "Cộng hai hệ số 2 + 3 thay vì nhân."
+      },
+      {
+       "dap_an": "6x^3",
+       "ma": "BO_BIEN",
+       "lo_hong": "Bỏ biến y vì chỉ có ở một thừa số."
       }
      ],
      "manh": "D1",
@@ -82,7 +84,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, mức 1 đầu tiên của KC:D1 (tích hai đơn thức hệ số dương, không phân số)."
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): số nhỏ, số mũ ≤ 3; lời dẫn đúng cách đề Hát Môn hỏi (\"Kết quả sau khi thu gọn của đơn thức … là\") theo nhận xét KC:D1 của chị. Trước: 4x<sup>2</sup>y·2x<sup>3</sup>y<sup>2</sup> (số mũ 5). | 4 (16/12 nền lớp 7): câu mới, mức 1 đầu tiên của KC:D1 (tích hai đơn thức hệ số dương, không phân số)."
   },
   {
    "id": "D1-06",
@@ -96,40 +98,40 @@
     "nguyen_van": "Câu 2: Trong những đơn thức sau, đơn thức nào là đơn thức thu gọn?\nA. x³y³x.   B. 5x·3y.   C. −5x²y³z⁴   D. (1/5)x²y²xz³",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Lấy đơn thức thu gọn −5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup> (phương án C của đề), hỏi bậc: một thao tác (cộng số mũ các biến). Câu mức 1 thứ hai của D1, gõ một số, thay cho câu chọn nhiều D1-02.",
+   "quan_he": "doi-so",
+   "da_doi": "Lấy đơn thức thu gọn −5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup> (phương án C của đề), hỏi bậc: một thao tác (cộng số mũ các biến). Câu mức 1 thứ hai của D1, gõ một số, thay cho câu chọn nhiều D1-02. Vòng 5 (17/12): bỏ hệ số âm và số mũ 4: còn đúng một thao tác cộng số mũ.",
    "ban_giay": "Trắc nghiệm: chọn đơn thức thu gọn.",
    "tren_may": "Gõ một số. Máy tính cầm tay không tính bậc.",
-   "de_bai": "Bậc của đơn thức −5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup> là bao nhiêu?",
+   "de_bai": "Bậc của đơn thức x<sup>2</sup>y<sup>3</sup> là bao nhiêu?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
      "hoi": "Gõ bậc của đơn thức.",
      "kieu": "ans",
-     "dap_an": "9",
+     "dap_an": "5",
      "chap_nhan": [],
      "loi_giai": [
-      "Bậc của đơn thức thu gọn là tổng số mũ của các biến: 2 + 3 + 4 = 9 (hệ số −5 không tính)."
+      "Bậc của đơn thức thu gọn là tổng số mũ của các biến: 2 + 3 = 5."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "4",
+       "dap_an": "3",
        "ma": "MU_LON_NHAT",
        "lo_hong": "Lấy số mũ lớn nhất làm bậc."
       },
       {
-       "dap_an": "24",
+       "dap_an": "6",
        "ma": "NHAN_SO_MU",
-       "lo_hong": "Nhân các số mũ (2·3·4)."
+       "lo_hong": "Nhân các số mũ (2·3)."
       },
       {
-       "dap_an": "−5",
+       "dap_an": "1",
        "ma": "LAY_HE_SO",
-       "lo_hong": "Nhầm bậc với hệ số."
+       "lo_hong": "Nhầm bậc với hệ số (hệ số 1 ẩn)."
       },
       {
-       "dap_an": "3",
+       "dap_an": "2",
        "ma": "DEM_SO_BIEN",
        "lo_hong": "Đếm số biến."
       }
@@ -143,7 +145,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, mức 1 thứ hai của KC:D1 (gõ bậc của đơn thức)."
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): bỏ hệ số âm và số mũ 4: còn đúng một thao tác cộng số mũ. Trước: −5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup>. | 4 (16/12 nền lớp 7): câu mới, mức 1 thứ hai của KC:D1 (gõ bậc của đơn thức)."
   },
   {
    "id": "D1-01",
@@ -406,11 +408,11 @@
     "nguyen_van": "Câu 1: Thu gọn đa thức T = 3a²b + 5ab − 7a²b − 2ab + 1, ta được đa thức nào? A. 4a²b - 3ab + 1   B. - 4a²b + 3ab − 1   C. - 4a²b + 3ab + 1   D. - 4a²b + 3ab",
     "do_tin_cay": "dung-lai"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đa thức T; bỏ 4 phương án, gõ kết quả. Phương án nhiễu của đề gốc (sai dấu hệ số, sai dấu hạng tử tự do, bỏ hạng tử tự do) giữ làm mã lỗi, thêm \"cộng cả số mũ\".",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ nguyên đa thức T; bỏ 4 phương án, gõ kết quả. Phương án nhiễu của đề gốc (sai dấu hệ số, sai dấu hạng tử tự do, bỏ hạng tử tự do) giữ làm mã lỗi, thêm \"cộng cả số mũ\". Vòng 5 (17/12): ba hạng tử, hệ số nhỏ, kết quả ngắn; vẫn đo gộp hạng tử đồng dạng và giữ hạng tử không đồng dạng.",
    "ban_giay": "Trắc nghiệm: thu gọn T = 3a<sup>2</sup>b + 5ab − 7a<sup>2</sup>b − 2ab + 1.",
    "tren_may": "Gõ đa thức thu gọn. Đo việc cộng, trừ hạng tử đồng dạng của đa thức nhiều biến (mảnh D2; dang.json xếp câu gốc vào D2.thu-gon-bac).",
-   "de_bai": "Thu gọn đa thức T = 3a<sup>2</sup>b + 5ab − 7a<sup>2</sup>b − 2ab + 1.",
+   "de_bai": "Thu gọn đa thức 3x<sup>2</sup>y + xy − x<sup>2</sup>y.",
    "hinh": null,
    "y": [
     {
@@ -418,36 +420,31 @@
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "−4a^2b + 3ab + 1",
+     "dap_an": "2x^2y + xy",
      "chap_nhan": [
-      "-4a^2b+3ab+1",
-      "3ab-4a^2b+1",
-      "1+3ab-4a^2b"
+      "2x^2y+xy",
+      "xy+2x^2y",
+      "2x²y + xy"
      ],
      "loi_giai": [
-      "Gộp đơn thức đồng dạng: (3 − 7)a<sup>2</sup>b = −4a<sup>2</sup>b; (5 − 2)ab = 3ab.",
-      "T = −4a<sup>2</sup>b + 3ab + 1."
+      "Gộp hạng tử đồng dạng: 3x<sup>2</sup>y − x<sup>2</sup>y = 2x<sup>2</sup>y; xy không có hạng tử đồng dạng, giữ nguyên.",
+      "Kết quả: 2x<sup>2</sup>y + xy."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "4a^2b − 3ab + 1",
-       "ma": "SAI_DAU_HE_SO",
-       "lo_hong": "Lấy hiệu hệ số sai chiều (7 − 3, 2 − 5)."
-      },
-      {
-       "dap_an": "−4a^2b + 3ab − 1",
-       "ma": "SAI_DAU_TU_DO",
-       "lo_hong": "Đổi dấu hạng tử tự do khi thu gọn."
-      },
-      {
-       "dap_an": "−4a^2b + 3ab",
-       "ma": "BO_TU_DO",
-       "lo_hong": "Bỏ hạng tử tự do 1 vì không có hạng tử đồng dạng."
-      },
-      {
-       "dap_an": "−4a^4b^2 + 3a^2b^2 + 1",
+       "dap_an": "2x^4y^2 + xy",
        "ma": "CONG_SO_MU",
-       "lo_hong": "Cộng cả số mũ khi cộng đơn thức đồng dạng."
+       "lo_hong": "Cộng cả số mũ khi gộp hạng tử đồng dạng."
+      },
+      {
+       "dap_an": "3x^2y",
+       "ma": "GOP_KHAC_LOAI",
+       "lo_hong": "Gộp cả xy với x<sup>2</sup>y (3 + 1 − 1)."
+      },
+      {
+       "dap_an": "4x^2y + xy",
+       "ma": "SAI_DAU",
+       "lo_hong": "Tính 3x<sup>2</sup>y − x<sup>2</sup>y thành 4x<sup>2</sup>y (cộng thay trừ)."
       }
      ],
      "manh": "D2",
@@ -458,9 +455,9 @@
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án.",
     "Đề gốc là đề kiểu B nhưng phần này chung mọi bộ sách."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): chuyển sang KC:D2 (manh D2, dạng D2.thu-gon-bac), mức 1 đầu tiên của D2; giữ id cũ để không lệch bình luận đã có. | 3 (16/12 dò gốc): gắn mức 1 (một thao tác (cộng đơn thức đồng dạng)), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): ba hạng tử, hệ số nhỏ, kết quả ngắn; vẫn đo gộp hạng tử đồng dạng và giữ hạng tử không đồng dạng. Trước: T = 3a<sup>2</sup>b + 5ab − 7a<sup>2</sup>b − 2ab + 1 (năm hạng tử, kết quả có hệ số âm). | 4 (16/12 nền lớp 7): chuyển sang KC:D2 (manh D2, dạng D2.thu-gon-bac), mức 1 đầu tiên của D2; giữ id cũ để không lệch bình luận đã có. | 3 (16/12 dò gốc): gắn mức 1 (một thao tác (cộng đơn thức đồng dạng)), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = -4*a**2*b + 3*a*b + 1 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 3 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó; thử thêm: '3a^2b+5ab-7a^2b-2ab+1' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -476,21 +473,21 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Đề gốc hỏi Đ/S \"Bậc của đa thức G là 8\" sau một phép chia. Cho sẵn G đã chia xong (7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> − 3x<sup>2</sup>z + 2y, cùng đa thức với D3-03), hỏi gõ bậc: một thao tác.",
+   "da_doi": "Đề gốc hỏi Đ/S \"Bậc của đa thức G là 8\" sau một phép chia. Cho sẵn G đã chia xong (7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> − 3x<sup>2</sup>z + 2y, cùng đa thức với D3-03), hỏi gõ bậc: một thao tác. Vòng 5 (17/12): đa thức ngắn hơn, số mũ ≤ 3, không có biến z.",
    "ban_giay": "Đúng/Sai: bậc của đa thức G là 8.",
    "tren_may": "Gõ một số thay cho Đúng/Sai (Đ/S đoán 50%).",
-   "de_bai": "Đa thức G = 7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> − 3x<sup>2</sup>z + 2y có bậc là bao nhiêu?",
+   "de_bai": "Đa thức x<sup>3</sup>y<sup>2</sup> − 3xy + 2 có bậc là bao nhiêu?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
      "hoi": "Gõ bậc của đa thức.",
      "kieu": "ans",
-     "dap_an": "8",
+     "dap_an": "5",
      "chap_nhan": [],
      "loi_giai": [
-      "Bậc của đa thức là bậc cao nhất của các hạng tử: 7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> có bậc 3 + 3 + 2 = 8; −3x<sup>2</sup>z bậc 3; 2y bậc 1.",
-      "Bậc của G là 8."
+      "Bậc của đa thức là bậc cao nhất của các hạng tử: x<sup>3</sup>y<sup>2</sup> có bậc 3 + 2 = 5; −3xy bậc 2; 2 bậc 0.",
+      "Bậc là 5."
      ],
      "dap_an_sai": [
       {
@@ -500,13 +497,13 @@
       },
       {
        "dap_an": "7",
-       "ma": "LAY_HE_SO",
-       "lo_hong": "Nhầm bậc với hệ số lớn nhất."
+       "ma": "CONG_MOI_HANG_TU",
+       "lo_hong": "Cộng bậc của mọi hạng tử (5 + 2 + 0)."
       },
       {
-       "dap_an": "12",
-       "ma": "CONG_MOI_HANG_TU",
-       "lo_hong": "Cộng bậc của mọi hạng tử (8 + 3 + 1)."
+       "dap_an": "6",
+       "ma": "NHAN_SO_MU",
+       "lo_hong": "Nhân số mũ (3·2)."
       }
      ],
      "manh": "D2",
@@ -518,7 +515,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, mức 1 thứ hai của KC:D2 (bậc của đa thức đã thu gọn)."
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đa thức ngắn hơn, số mũ ≤ 3, không có biến z. Trước: G = 7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> − 3x<sup>2</sup>z + 2y. | 4 (16/12 nền lớp 7): câu mới, mức 1 thứ hai của KC:D2 (bậc của đa thức đã thu gọn)."
   },
   {
    "id": "D2-03",
@@ -532,41 +529,41 @@
     "nguyen_van": "PHẦN II: TỰ LUẬN Câu I (1,5 điểm) 1) Tính giá trị của biểu thức sau 3x²y − (1/4)xy² khi x = −2, y = 1/3.",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên câu tính giá trị. Số liệu của đề tách lỗi: (−2)<sup>2</sup> = −4 ra −71/18, sai dấu hạng tử thứ hai ra 71/18, hiểu xy<sup>2</sup> là (xy)<sup>2</sup> ra 35/9.",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ nguyên câu tính giá trị. Số liệu của đề tách lỗi: (−2)<sup>2</sup> = −4 ra −71/18, sai dấu hạng tử thứ hai ra 71/18, hiểu xy<sup>2</sup> là (xy)<sup>2</sup> ra 35/9. Vòng 5 (17/12): số nhỏ, không phân số; mỗi lỗi vẫn ra một đáp số riêng.",
    "ban_giay": "Tự luận: thay x = −2, y = 1/3 vào, tính (có điểm cho dòng \"Thay … vào\").",
    "tren_may": "Gõ một số (phân số a/b).",
-   "de_bai": "Tính giá trị của biểu thức 3x<sup>2</sup>y − (1/4)xy<sup>2</sup> khi x = −2, y = 1/3.",
+   "de_bai": "Tính giá trị của biểu thức x<sup>2</sup>y − xy<sup>2</sup> khi x = −1, y = 3.",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Gõ kết quả (dạng phân số tối giản).",
+     "hoi": "Gõ kết quả.",
      "kieu": "ans",
-     "dap_an": "73/18",
+     "dap_an": "12",
      "chap_nhan": [
-      "73 / 18"
+      "12,0"
      ],
      "loi_giai": [
-      "3x<sup>2</sup>y = 3·(−2)<sup>2</sup>·(1/3) = 4.",
-      "−(1/4)xy<sup>2</sup> = −(1/4)·(−2)·(1/9) = 1/18.",
-      "Kết quả: 4 + 1/18 = 73/18."
+      "x<sup>2</sup>y = (−1)<sup>2</sup>·3 = 3.",
+      "xy<sup>2</sup> = (−1)·3<sup>2</sup> = −9.",
+      "x<sup>2</sup>y − xy<sup>2</sup> = 3 − (−9) = 12."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "−71/18",
+       "dap_an": "6",
        "ma": "BINH_PHUONG_AM",
-       "lo_hong": "Tính (−2)<sup>2</sup> = −4."
+       "lo_hong": "Tính (−1)<sup>2</sup> = −1."
       },
       {
-       "dap_an": "71/18",
+       "dap_an": "−6",
        "ma": "SAI_DAU_HANG_TU",
-       "lo_hong": "Sai dấu hạng tử −(1/4)xy<sup>2</sup> khi x âm."
+       "lo_hong": "Trừ −9 thành trừ 9."
       },
       {
-       "dap_an": "35/9",
-       "ma": "LUY_THUA_SAI_CHO",
-       "lo_hong": "Hiểu xy<sup>2</sup> là (xy)<sup>2</sup>."
+       "dap_an": "9",
+       "ma": "NHAN_2_THAY_BP",
+       "lo_hong": "Tính y<sup>2</sup> = 2y = 6."
       }
      ],
      "manh": "D2",
@@ -576,9 +573,9 @@
    "kieu_hong": [
     "Máy tính cầm tay (CALC) làm hộ phép tính: với em dùng máy câu này chỉ đo \"ra đúng kết quả\"; số liệu chọn để mỗi lỗi một đáp số riêng."
    ],
-   "phut": 1,
+   "phut": 0.75,
    "muc": 2,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, mức 2 của KC:D2 (máy làm hộ phép tính, nên không dùng để dò)."
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): số nhỏ, không phân số; mỗi lỗi vẫn ra một đáp số riêng. Trước: 3x<sup>2</sup>y − (1/4)xy<sup>2</sup> tại x = −2, y = 1/3 (đáp số 73/18). | 4 (16/12 nền lớp 7): câu mới, mức 2 của KC:D2 (máy làm hộ phép tính, nên không dùng để dò)."
   },
   {
    "id": "D3-04",
@@ -592,11 +589,11 @@
     "nguyen_van": "[Trang chỉ mô tả dạng, không phải nguyên văn] C1 biểu thức không phải đơn thức; C2 bậc đa thức; C3 giá trị đa thức; C4 cộng hai đa thức; C5 chia đa thức cho đơn thức.",
     "do_tin_cay": "dung-lai"
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Trang chỉ mô tả \"C4 cộng hai đa thức\"; tự chọn P, Q có hạng tử hệ số −1 ẩn (−x<sup>2</sup>y) để bắt lỗi cộng cả số mũ và bỏ dấu của hệ số ẩn.",
+   "quan_he": "doi-so",
+   "da_doi": "Trang chỉ mô tả \"C4 cộng hai đa thức\"; tự chọn P, Q có hạng tử hệ số −1 ẩn (−x<sup>2</sup>y) để bắt lỗi cộng cả số mũ và bỏ dấu của hệ số ẩn. Vòng 5 (17/12): hai đa thức hai hạng tử, có ngoặc rõ ràng (D3 là cộng, trừ HAI đa thức; D2 là thu gọn MỘT đa thức: trả lời nhận xét KC:D3 của chị).",
    "ban_giay": "Trắc nghiệm: tổng của hai đa thức.",
    "tren_may": "Gõ tổng thu gọn. Khác D3-01, D3-02 (phép trừ): đo cộng đơn thức đồng dạng có hệ số âm.",
-   "de_bai": "Cho P = 3x<sup>2</sup>y − xy + 5 và Q = −x<sup>2</sup>y + 4xy − 7. Tính P + Q.",
+   "de_bai": "Tính (2x<sup>2</sup>y + xy) + (x<sup>2</sup>y − 3xy).",
    "hinh": null,
    "y": [
     {
@@ -604,35 +601,30 @@
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "2x^2y + 3xy − 2",
+     "dap_an": "3x^2y − 2xy",
      "chap_nhan": [
-      "2x^2y+3xy-2",
-      "3xy+2x^2y-2"
+      "3x^2y-2xy",
+      "-2xy+3x^2y"
      ],
      "loi_giai": [
-      "P + Q = (3x<sup>2</sup>y − x<sup>2</sup>y) + (−xy + 4xy) + (5 − 7).",
-      "= 2x<sup>2</sup>y + 3xy − 2."
+      "Bỏ ngoặc (trước ngoặc là dấu +, giữ nguyên dấu): 2x<sup>2</sup>y + xy + x<sup>2</sup>y − 3xy.",
+      "Gộp: 3x<sup>2</sup>y − 2xy."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "2x^4y^2 + 3x^2y^2 − 2",
+       "dap_an": "3x^4y^2 − 2x^2y^2",
        "ma": "CONG_SO_MU",
-       "lo_hong": "Cộng cả số mũ khi cộng đơn thức đồng dạng."
+       "lo_hong": "Cộng cả số mũ khi gộp."
       },
       {
-       "dap_an": "4x^2y + 3xy − 2",
-       "ma": "HE_SO_AM_1",
-       "lo_hong": "Đọc −x<sup>2</sup>y thành +x<sup>2</sup>y (bỏ dấu của hệ số −1 ẩn)."
+       "dap_an": "3x^2y + 4xy",
+       "ma": "SAI_DAU_HE_SO",
+       "lo_hong": "Tính xy − 3xy thành 4xy."
       },
       {
-       "dap_an": "2x^2y + 5xy − 2",
-       "ma": "HE_SO_AM_1_XY",
-       "lo_hong": "Đọc −xy thành +xy."
-      },
-      {
-       "dap_an": "2x^2y + 3xy + 2",
-       "ma": "SAI_DAU_TU_DO",
-       "lo_hong": "Tính 5 − 7 = 2."
+       "dap_an": "x^2y + 4xy",
+       "ma": "TRU_THAY_CONG",
+       "lo_hong": "Làm phép trừ hai đa thức thay vì cộng."
       }
      ],
      "manh": "D3",
@@ -643,9 +635,9 @@
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án.",
     "Nguồn chỉ là mô tả trang (độ tin cậy thấp)."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): đặt trước D3-01: cộng hai đa thức (không đổi dấu) là câu dễ nhất của D3. | 3 (16/12 dò gốc): gắn mức 1 (một phép cộng hai đa thức), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): hai đa thức hai hạng tử, có ngoặc rõ ràng (D3 là cộng, trừ HAI đa thức; D2 là thu gọn MỘT đa thức: trả lời nhận xét KC:D3 của chị). Trước: P = 3x<sup>2</sup>y − xy + 5, Q = −x<sup>2</sup>y + 4xy − 7, tính P + Q. | 4 (16/12 nền lớp 7): đặt trước D3-01: cộng hai đa thức (không đổi dấu) là câu dễ nhất của D3. | 3 (16/12 dò gốc): gắn mức 1 (một phép cộng hai đa thức), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 2*x**2*y + 3*x*y - 2 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -660,11 +652,11 @@
     "nguyen_van": "2. Hiệu của 2 đa thức xy³ − 2x²y² − 2 và xy³ + x²y² + 1 là: A. −x²y² − 3   B. 2xy³ − 3x²y² − 3   C. −3x²y² − 1   D. −3x²y² − 3",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên hai đa thức; bỏ 4 phương án, gõ hiệu. Ba phương án nhiễu của đề gốc thành mã lỗi; thêm \"chỉ đổi dấu hạng tử đầu\" (mã DANG.md mục 9 yêu cầu) và \"trừ ngược\".",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ nguyên hai đa thức; bỏ 4 phương án, gõ hiệu. Ba phương án nhiễu của đề gốc thành mã lỗi; thêm \"chỉ đổi dấu hạng tử đầu\" (mã DANG.md mục 9 yêu cầu) và \"trừ ngược\". Vòng 5 (17/12): một biến, hai hạng tử mỗi ngoặc; giữ lỗi chính của đề gốc (đổi dấu khi bỏ ngoặc).",
    "ban_giay": "Trắc nghiệm: hiệu của xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup> − 2 và xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1.",
    "tren_may": "Gõ đa thức thu gọn; mỗi cách sai dấu ngoặc ra một đa thức riêng.",
-   "de_bai": "Tính hiệu (xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup> − 2) − (xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1).",
+   "de_bai": "Tính hiệu (2x<sup>2</sup> + 3x) − (x<sup>2</sup> − x).",
    "hinh": null,
    "y": [
     {
@@ -672,40 +664,30 @@
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "−3x^2y^2 − 3",
+     "dap_an": "x^2 + 4x",
      "chap_nhan": [
-      "-3x^2y^2-3",
-      "-3-3x^2y^2"
+      "x^2+4x",
+      "4x+x^2"
      ],
      "loi_giai": [
-      "Bỏ ngoặc có dấu trừ đằng trước: đổi dấu MỌI hạng tử trong ngoặc: xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup> − 2 − xy<sup>3</sup> − x<sup>2</sup>y<sup>2</sup> − 1.",
-      "Gộp: (xy<sup>3</sup> − xy<sup>3</sup>) + (−2x<sup>2</sup>y<sup>2</sup> − x<sup>2</sup>y<sup>2</sup>) + (−2 − 1) = −3x<sup>2</sup>y<sup>2</sup> − 3."
+      "Bỏ ngoặc có dấu trừ đằng trước: đổi dấu mọi hạng tử trong ngoặc: 2x<sup>2</sup> + 3x − x<sup>2</sup> + x.",
+      "Gộp: x<sup>2</sup> + 4x."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "−x^2y^2 − 1",
+       "dap_an": "x^2 + 2x",
        "ma": "CHI_DOI_DAU_DAU",
-       "lo_hong": "Chỉ đổi dấu hạng tử đầu trong ngoặc (−xy<sup>3</sup>), giữ +x<sup>2</sup>y<sup>2</sup> và +1."
+       "lo_hong": "Chỉ đổi dấu hạng tử đầu trong ngoặc."
       },
       {
-       "dap_an": "−x^2y^2 − 3",
-       "ma": "SOT_DAU_GIUA",
-       "lo_hong": "Quên đổi dấu hạng tử giữa x<sup>2</sup>y<sup>2</sup> (phương án A đề gốc)."
+       "dap_an": "3x^2 + 2x",
+       "ma": "BO_NGOAC_GIU_DAU",
+       "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu (cộng thay trừ)."
       },
       {
-       "dap_an": "−3x^2y^2 − 1",
-       "ma": "SOT_DAU_CUOI",
-       "lo_hong": "Quên đổi dấu hạng tử cuối 1 (phương án C đề gốc)."
-      },
-      {
-       "dap_an": "2xy^3 − 3x^2y^2 − 3",
-       "ma": "CONG_HANG_TU_DAU",
-       "lo_hong": "Hạng tử đầu cộng thay vì trừ: xy<sup>3</sup> + xy<sup>3</sup> (phương án B đề gốc)."
-      },
-      {
-       "dap_an": "3x^2y^2 + 3",
-       "ma": "TRU_NGUOC",
-       "lo_hong": "Lấy đa thức thứ hai trừ đa thức thứ nhất."
+       "dap_an": "3x^2 + 4x",
+       "ma": "CHI_DOI_DAU_SAU",
+       "lo_hong": "Chỉ đổi dấu hạng tử sau."
       }
      ],
      "manh": "D3",
@@ -716,9 +698,9 @@
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án.",
     "Đề gốc hỏi \"hiệu của A và B\"; trên máy viết thẳng (A) − (B) để không đo nhầm cách đọc đề. D3-02 giữ cách đọc \"N − M\" theo tên."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): đặt sau D3-04 (hiệu cần đổi dấu cả ngoặc). | 3 (16/12 dò gốc): gắn mức 1 (một phép trừ hai đa thức), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): một biến, hai hạng tử mỗi ngoặc; giữ lỗi chính của đề gốc (đổi dấu khi bỏ ngoặc). Trước: (xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup> − 2) − (xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1). | 4 (16/12 nền lớp 7): đặt sau D3-04 (hiệu cần đổi dấu cả ngoặc). | 3 (16/12 dò gốc): gắn mức 1 (một phép trừ hai đa thức), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = -3*x**2*y**2 - 3 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 5 đáp án sai ra đúng mã của nó; thử thêm: 'xy^3-2x^2y^2-2-xy^3-x^2y^2-1' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -865,11 +847,11 @@
     "nguyen_van": "1. Kết quả thực hiện phép nhân 2y²(3x² − xy) là: A. 2x²y² − xy³   B. 6x²y² − xy³   C. 6x²y² − 2xy³   D. 6x²y² − 3xy.",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên phép nhân; bỏ 4 phương án, gõ kết quả. Phương án B đề gốc (quên nhân hệ số ở hạng tử thứ hai) giữ làm mã; thêm quên số mũ 1, sai dấu.",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ nguyên phép nhân; bỏ 4 phương án, gõ kết quả. Phương án B đề gốc (quên nhân hệ số ở hạng tử thứ hai) giữ làm mã; thêm quên số mũ 1, sai dấu. Vòng 5 (17/12): hệ số nhỏ, số mũ ≤ 2, kết quả ngắn.",
    "ban_giay": "Trắc nghiệm: kết quả phép nhân 2y<sup>2</sup>(3x<sup>2</sup> − xy).",
    "tren_may": "Gõ đa thức thu gọn. Câu hỏi lại khác dạng với D4-01 (đơn thức × đa thức), để tách lỗi quy tắc lũy thừa/hệ số khỏi lỗi nhân hai đa thức.",
-   "de_bai": "Thực hiện phép nhân 2y<sup>2</sup>(3x<sup>2</sup> − xy).",
+   "de_bai": "Thực hiện phép nhân 2x(x + 3y).",
    "hinh": null,
    "y": [
     {
@@ -877,30 +859,29 @@
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "6x^2y^2 − 2xy^3",
+     "dap_an": "2x^2 + 6xy",
      "chap_nhan": [
-      "6x^2y^2-2xy^3",
-      "-2xy^3+6x^2y^2"
+      "2x^2+6xy",
+      "6xy+2x^2"
      ],
      "loi_giai": [
-      "2y<sup>2</sup>·3x<sup>2</sup> = 6x<sup>2</sup>y<sup>2</sup>; 2y<sup>2</sup>·(−xy) = −2xy<sup>3</sup> (y<sup>2</sup>·y = y<sup>3</sup>).",
-      "Kết quả: 6x<sup>2</sup>y<sup>2</sup> − 2xy<sup>3</sup>."
+      "Nhân 2x với từng hạng tử: 2x·x + 2x·3y = 2x<sup>2</sup> + 6xy."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "6x^2y^2 − xy^3",
-       "ma": "QUEN_HE_SO_HANG_TU_2",
-       "lo_hong": "Hạng tử thứ hai chỉ nhân phần biến, quên nhân hệ số 2 (phương án B đề gốc)."
+       "dap_an": "2x^2 + 3y",
+       "ma": "CHI_NHAN_HANG_DAU",
+       "lo_hong": "Chỉ nhân với hạng tử đầu."
       },
       {
-       "dap_an": "6x^2y^2 − 2xy^2",
-       "ma": "QUEN_MU_1",
-       "lo_hong": "y<sup>2</sup>·y = y<sup>2</sup>: bỏ số mũ 1 ẩn."
+       "dap_an": "2x + 6xy",
+       "ma": "QUEN_CONG_MU",
+       "lo_hong": "Tính x·x = x."
       },
       {
-       "dap_an": "6x^2y^2 + 2xy^3",
-       "ma": "SAI_DAU",
-       "lo_hong": "Nhân với hạng tử âm −xy mà không đổi dấu."
+       "dap_an": "2x^2 + 6y",
+       "ma": "QUEN_BIEN",
+       "lo_hong": "Tính 2x·3y = 6y, mất x."
       }
      ],
      "manh": "D4",
@@ -910,9 +891,9 @@
    "kieu_hong": [
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một phép nhân đơn thức với đa thức), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): hệ số nhỏ, số mũ ≤ 2, kết quả ngắn. Trước: 2y<sup>2</sup>(3x<sup>2</sup> − xy). | 3 (16/12 dò gốc): gắn mức 1 (một phép nhân đơn thức với đa thức), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 6*x**2*y**2 - 2*x*y**3 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -928,7 +909,7 @@
     "do_tin_cay": "dung-lai"
    },
    "quan_he": "phat-trien",
-   "sua_vong": "3 (16/12 dò gốc): câu mới mức 1, nhân hai nhị thức một biến (một thao tác). gắn mức 1 (một phép nhân 2 × 2), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): câu mới mức 1, nhân hai nhị thức một biến (một thao tác). gắn mức 1 (một phép nhân 2 × 2), phut ≤ 0.75, đặt đầu vị trí.",
    "da_doi": "Trang chỉ mô tả \"b) Nhân đa thức với đa thức\"; chọn (x + 2)(x − 3), ví dụ lỗi trong manh.json (\"đầu với đầu, cuối với cuối\": x<sup>2</sup> − 6).",
    "ban_giay": "Tự luận: nhân đa thức với đa thức.",
    "tren_may": "Gõ đa thức thu gọn. Câu mức 1 của D4: một phép nhân 2 × 2, không dấu ngoặc trừ, không hằng đẳng thức.",
@@ -1199,10 +1180,10 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "doi-so",
-   "da_doi": "Thêm hệ số −12 và 4 (đề gốc x<sup>6</sup>y<sup>4</sup> : x<sup>3</sup>y không có hệ số) để đo thêm dấu; giữ số mũ 6 : 3 để \"chia số mũ\" ra x<sup>2</sup> khác x<sup>3</sup>.",
+   "da_doi": "Thêm hệ số −12 và 4 (đề gốc x<sup>6</sup>y<sup>4</sup> : x<sup>3</sup>y không có hệ số) để đo thêm dấu; giữ số mũ 6 : 3 để \"chia số mũ\" ra x<sup>2</sup> khác x<sup>3</sup>. Vòng 5 (17/12): bỏ hệ số âm và số mũ 6: còn đúng một thao tác chia đơn thức.",
    "ban_giay": "Trắc nghiệm: kết quả phép chia x<sup>6</sup>y<sup>4</sup> : x<sup>3</sup>y.",
    "tren_may": "Gõ đơn thức thương. Câu hỏi lại khác dạng (đơn thức : đơn thức) để tách lỗi quy tắc lũy thừa khỏi lỗi chia từng hạng tử.",
-   "de_bai": "Thực hiện phép chia (−12x<sup>6</sup>y<sup>4</sup>) : (4x<sup>3</sup>y).",
+   "de_bai": "Thực hiện phép chia 6x<sup>3</sup>y<sup>2</sup> : 2xy.",
    "hinh": null,
    "y": [
     {
@@ -1210,33 +1191,28 @@
      "hoi": "Gõ đơn thức đã thu gọn. Lũy thừa gõ bằng ^.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "−3x^3y^3",
+     "dap_an": "3x^2y",
      "chap_nhan": [
-      "-3x^3y^3",
-      "-3y^3x^3"
+      "3x^2y",
+      "3yx^2"
      ],
      "loi_giai": [
-      "(−12) : 4 = −3; x<sup>6</sup> : x<sup>3</sup> = x<sup>3</sup> (trừ số mũ); y<sup>4</sup> : y = y<sup>3</sup>.",
-      "Kết quả −3x<sup>3</sup>y<sup>3</sup>."
+      "Chia hệ số: 6 : 2 = 3; chia lũy thừa cùng biến thì trừ số mũ: x<sup>3</sup> : x = x<sup>2</sup>, y<sup>2</sup> : y = y.",
+      "Kết quả: 3x<sup>2</sup>y."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "−3x^2y^4",
-       "ma": "CHIA_SO_MU",
-       "lo_hong": "Chia số mũ: 6 : 3 = 2, 4 : 1 = 4."
+       "dap_an": "4x^2y",
+       "ma": "TRU_HE_SO",
+       "lo_hong": "Trừ hệ số 6 − 2 thay vì chia."
       },
       {
-       "dap_an": "−3x^3y^4",
+       "dap_an": "3x^3y^2",
        "ma": "QUEN_MU_1",
-       "lo_hong": "y<sup>4</sup> : y = y<sup>4</sup> (coi y không có số mũ)."
+       "lo_hong": "Coi x, y ở số chia có số mũ 0 (bỏ qua số mũ 1 ẩn), không trừ."
       },
       {
-       "dap_an": "3x^3y^3",
-       "ma": "SAI_DAU",
-       "lo_hong": "Bỏ dấu âm của hệ số."
-      },
-      {
-       "dap_an": "−3x^9y^5",
+       "dap_an": "3x^4y^3",
        "ma": "CONG_SO_MU",
        "lo_hong": "Cộng số mũ như phép nhân."
       }
@@ -1248,9 +1224,9 @@
    "kieu_hong": [
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một phép chia đơn thức), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): bỏ hệ số âm và số mũ 6: còn đúng một thao tác chia đơn thức. Trước: (−12x<sup>6</sup>y<sup>4</sup>) : (4x<sup>3</sup>y). | 3 (16/12 dò gốc): gắn mức 1 (một phép chia đơn thức), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = -3*x**3*y**3 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó; thử thêm: '(-12x^6y^4):(4x^3y)' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -1266,10 +1242,10 @@
     "do_tin_cay": "nguyen-van"
    },
    "quan_he": "doi-so",
-   "da_doi": "Thêm hạng tử +3xy (bằng đúng số chia) vào đa thức bị chia để có bẫy \"thiếu hạng tử 1\" mà DANG.md mục 9 yêu cầu mã riêng; giữ hai phương án nhiễu A, B của đề gốc làm mã.",
+   "da_doi": "Thêm hạng tử +3xy (bằng đúng số chia) vào đa thức bị chia để có bẫy \"thiếu hạng tử 1\" mà DANG.md mục 9 yêu cầu mã riêng; giữ hai phương án nhiễu A, B của đề gốc làm mã. Vòng 5 (17/12): hai hạng tử, số nhỏ; giữ lỗi chính \"thiếu hạng tử 1\".",
    "ban_giay": "Trắc nghiệm: kết quả của (3x<sup>3</sup>y<sup>5</sup> − 6x<sup>2</sup>y<sup>2</sup>) : 3xy.",
    "tren_may": "Gõ thương; \"thiếu hạng tử 1\", \"quên chia hệ số\", \"chỉ chia hệ số\", \"chia số mũ\" ra bốn đa thức khác nhau.",
-   "de_bai": "Thực hiện phép chia (3x<sup>3</sup>y<sup>5</sup> − 6x<sup>2</sup>y<sup>2</sup> + 3xy) : 3xy.",
+   "de_bai": "Thực hiện phép chia (6x<sup>3</sup> + 3x) : 3x.",
    "hinh": null,
    "y": [
     {
@@ -1277,35 +1253,30 @@
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "x^2y^4 − 2xy + 1",
+     "dap_an": "2x^2 + 1",
      "chap_nhan": [
-      "x^2y^4-2xy+1",
-      "1-2xy+x^2y^4"
+      "2x^2+1",
+      "1+2x^2"
      ],
      "loi_giai": [
-      "3x<sup>3</sup>y<sup>5</sup> : 3xy = x<sup>2</sup>y<sup>4</sup>; −6x<sup>2</sup>y<sup>2</sup> : 3xy = −2xy; 3xy : 3xy = 1.",
-      "Thương: x<sup>2</sup>y<sup>4</sup> − 2xy + 1."
+      "Chia từng hạng tử cho 3x: 6x<sup>3</sup> : 3x = 2x<sup>2</sup>; 3x : 3x = 1.",
+      "Kết quả: 2x<sup>2</sup> + 1."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "x^2y^4 − 2xy",
-       "ma": "THIEU_HANG_TU_1",
-       "lo_hong": "Hạng tử bằng đúng số chia cho kết quả 0 (bỏ mất 1)."
+       "dap_an": "2x^2",
+       "ma": "QUEN_HANG_TU_1",
+       "lo_hong": "Coi 3x : 3x = 0 (thiếu hạng tử 1)."
       },
       {
-       "dap_an": "3x^2y^4 − 2xy + 1",
-       "ma": "QUEN_CHIA_HE_SO",
-       "lo_hong": "Hạng tử đầu chỉ chia phần biến, quên chia hệ số 3 (phương án A đề gốc)."
-      },
-      {
-       "dap_an": "x^2y^4 − 2x^2y^2 + 1",
+       "dap_an": "2x^3 + 1",
        "ma": "CHI_CHIA_HE_SO",
-       "lo_hong": "Hạng tử thứ hai chỉ chia hệ số, quên chia phần biến (phương án B đề gốc)."
+       "lo_hong": "Chỉ chia hệ số, không trừ số mũ."
       },
       {
-       "dap_an": "x^3y^5 − 2x^2y^2 + 1",
-       "ma": "CHIA_SO_MU",
-       "lo_hong": "Chia số mũ (x<sup>3</sup> : x = x<sup>3</sup> vì 3 : 1 = 3)."
+       "dap_an": "2x^2 + 3x",
+       "ma": "CHI_CHIA_HANG_DAU",
+       "lo_hong": "Chỉ chia hạng tử đầu."
       }
      ],
      "manh": "D5",
@@ -1316,9 +1287,9 @@
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án.",
     "Đề gốc là đề kiểu B (Cụm 14) nhưng D5 chung mọi bộ sách."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một phép chia đa thức cho đơn thức (số chia dương)), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): hai hạng tử, số nhỏ; giữ lỗi chính \"thiếu hạng tử 1\". Trước: (3x<sup>3</sup>y<sup>5</sup> − 6x<sup>2</sup>y<sup>2</sup> + 3xy) : 3xy. | 3 (16/12 dò gốc): gắn mức 1 (một phép chia đa thức cho đơn thức (số chia dương)), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = x**2*y**4 - 2*x*y + 1 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -1484,11 +1455,11 @@
     "nguyen_van": "Bài I. (2,0 điểm) 1) Rút gọn biểu thức a) (x + 2)² − 4x",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Tách bước khai triển (x + 2)<sup>2</sup> của bài rút gọn (x + 2)<sup>2</sup> − 4x (đề HK1 2026–2027): hệ số của x là 1, một hằng đẳng thức, câu dễ nhất của H1.",
+   "quan_he": "doi-so",
+   "da_doi": "Tách bước khai triển (x + 2)<sup>2</sup> của bài rút gọn (x + 2)<sup>2</sup> − 4x (đề HK1 2026–2027): hệ số của x là 1, một hằng đẳng thức, câu dễ nhất của H1. Vòng 5 (17/12): chị đánh \"cần sửa\": với (x + 2)<sup>2</sup> thì 2<sup>2</sup> = 2·2 = 4 nên lỗi \"bình phương thành nhân 2\" không lộ ra, và hệ số 4 của 4x trùng số hạng 4 dễ nhầm. Đổi thành (x + 3)<sup>2</sup>: mỗi lỗi ra một đa thức riêng; lời dẫn ghi \"Khai triển hằng đẳng thức\" như đề Lương Thế Vinh (trả lời nhận xét KC:H1 \"đây là hằng đẳng thức?\").",
    "ban_giay": "Bước đầu của bài rút gọn.",
    "tren_may": "Gõ đa thức thu gọn.",
-   "de_bai": "Khai triển (x + 2)<sup>2</sup>.",
+   "de_bai": "Khai triển hằng đẳng thức (x + 3)<sup>2</sup>.",
    "hinh": null,
    "y": [
     {
@@ -1496,28 +1467,33 @@
      "hoi": "Gõ kết quả khai triển đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "x^2 + 4x + 4",
+     "dap_an": "x^2 + 6x + 9",
      "chap_nhan": [
-      "x^2+4x+4",
-      "4+4x+x^2"
+      "x^2+6x+9",
+      "9+6x+x^2"
      ],
      "loi_giai": [
-      "(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> với a = x, b = 2.",
-      "x<sup>2</sup> + 2·x·2 + 2<sup>2</sup> = x<sup>2</sup> + 4x + 4."
+      "(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> với a = x, b = 3.",
+      "x<sup>2</sup> + 2·x·3 + 3<sup>2</sup> = x<sup>2</sup> + 6x + 9."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "x^2 + 4",
+       "dap_an": "x^2 + 9",
        "ma": "THIEU_2AB",
        "lo_hong": "(a + b)<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup>."
       },
       {
-       "dap_an": "x^2 + 2x + 4",
+       "dap_an": "x^2 + 3x + 9",
        "ma": "THIEU_HE_SO_2",
        "lo_hong": "Hạng tử giữa là ab, thiếu hệ số 2."
       },
       {
-       "dap_an": "x^2 − 4x + 4",
+       "dap_an": "x^2 + 6x + 6",
+       "ma": "NHAN_2_THAY_BP",
+       "lo_hong": "Tính 3<sup>2</sup> = 3·2 = 6."
+      },
+      {
+       "dap_an": "x^2 − 6x + 9",
        "ma": "SAI_DAU",
        "lo_hong": "Nhầm sang bình phương một hiệu."
       }
@@ -1531,7 +1507,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, mức 1 đầu tiên của KC:H1 (hệ số của x là 1)."
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): chị đánh \"cần sửa\": với (x + 2)<sup>2</sup> thì 2<sup>2</sup> = 2·2 = 4 nên lỗi \"bình phương thành nhân 2\" không lộ ra, và hệ số 4 của 4x trùng số hạng 4 dễ nhầm. Đổi thành (x + 3)<sup>2</sup>: mỗi lỗi ra một đa thức riêng; lời dẫn ghi \"Khai triển hằng đẳng thức\" như đề Lương Thế Vinh (trả lời nhận xét KC:H1 \"đây là hằng đẳng thức?\"). Trước: (x + 2)<sup>2</sup>. | 4 (16/12 nền lớp 7): câu mới, mức 1 đầu tiên của KC:H1 (hệ số của x là 1)."
   },
   {
    "id": "H1-01",
@@ -1592,7 +1568,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): đặt thứ hai trong KC:H1, sau H1-05 (x + 2)<sup>2</sup>; (2x + 3)<sup>2</sup> thêm bước bình phương hệ số. | 3 (16/12 dò gốc): gắn mức 1 (khai triển một bình phương đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 4 (16/12 nền lớp 7): đặt thứ hai trong KC:H1, sau H1-05 (x + 2)<sup>2</sup>; (2x + 3)<sup>2</sup> thêm bước bình phương hệ số. | 3 (16/12 dò gốc): gắn mức 1 (khai triển một bình phương đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 4*x**2 + 12*x + 9 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó; thử thêm: '(2x+3)^2' → CHUA_THU_GON; '(2x+3)(2x+3)' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -1659,7 +1635,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (khai triển một bình phương đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): gắn mức 1 (khai triển một bình phương đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = x**2 - 4*x*y + 4*y**2 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -1895,12 +1871,12 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (điền một hạng tử), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): gắn mức 1 (điền một hạng tử), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 9*y**2 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 1 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó; thử thêm: '(3y)^2' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
    "id": "H1-2-02",
-   "sua_vong": "2 (16/12 giải mù): đã kiểm bằng gradeAlg, (−3x − 1)<sup>2</sup> được nhận (tương đương); thêm vào chap_nhan. · 3 (16/12 dò gốc): gắn mức 1 (nhận dạng một bình phương), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 2 (16/12 giải mù): đã kiểm bằng gradeAlg, (−3x − 1)<sup>2</sup> được nhận (tương đương); thêm vào chap_nhan. · 3 (16/12 dò gốc): gắn mức 1 (nhận dạng một bình phương), phut ≤ 0.75, đặt đầu vị trí.",
    "vi_tri": "KC:H1-2",
    "dang": "H1.tinh-nhanh",
    "nguon": {
@@ -2156,7 +2132,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (viết một hiệu hai bình phương thành tích), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): gắn mức 1 (viết một hiệu hai bình phương thành tích), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy factor(x^2-9) = (x - 3)*(x + 3); khai triển đáp án = gốc · ý (duy nhất): gradeAlg (cham nhan-tu): đáp án + 2 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó; thử thêm: 'x^2-9' → CHUA_PHAN_TICH. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -2219,7 +2195,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (khai triển một tích (a − b)(a + b)), phut ≤ 0.75, đặt đầu vị trí.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): gắn mức 1 (khai triển một tích (a − b)(a + b)), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 1 - 4*x**2 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó; thử thêm: '(1-2x)(1+2x)' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -2366,12 +2342,12 @@
     "nguyen_van": "Câu 14. a, Cho biểu thức M = (x + 3)³ − (x + 9)(x² + 3). Giá trị của biểu thức M bằng bao nhiêu?",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "phat-trien",
-   "sua_vong": "3 (16/12 dò gốc): câu mới mức 1, rút từ câu gốc chỉ phần khai triển (x + 3)<sup>3</sup>. gắn mức 1 (khai triển một lập phương một tổng đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
-   "da_doi": "Câu gốc M = (x + 3)<sup>3</sup> − (x + 9)(x<sup>2</sup> + 3), hỏi giá trị (máy CALC bấm ra). Rút gọn câu: chỉ khai triển (x + 3)<sup>3</sup>, một hằng đẳng thức.",
+   "quan_he": "doi-so",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): KC:H3 chỉ hỏi một câu (chị: \"k prioritize, chỉ 1 câu\"): câu đầu là lập phương đơn giản nhất, số không quá 3. Trước: (x + 3)<sup>3</sup> (số 27). | 3 (16/12 dò gốc): câu mới mức 1, rút từ câu gốc chỉ phần khai triển (x + 3)<sup>3</sup>. gắn mức 1 (khai triển một lập phương một tổng đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
+   "da_doi": "Câu gốc M = (x + 3)<sup>3</sup> − (x + 9)(x<sup>2</sup> + 3), hỏi giá trị (máy CALC bấm ra). Rút gọn câu: chỉ khai triển (x + 3)<sup>3</sup>, một hằng đẳng thức. Vòng 5 (17/12): KC:H3 chỉ hỏi một câu (chị: \"k prioritize, chỉ 1 câu\"): câu đầu là lập phương đơn giản nhất, số không quá 3.",
    "ban_giay": "Trả lời ngắn: giá trị của M = (x + 3)<sup>3</sup> − (x + 9)(x<sup>2</sup> + 3).",
    "tren_may": "Gõ đa thức thu gọn; gõ lại (x + 3)<sup>3</sup> bị báo chưa thu gọn.",
-   "de_bai": "Khai triển (x + 3)<sup>3</sup>.",
+   "de_bai": "Khai triển hằng đẳng thức (x + 1)<sup>3</sup>.",
    "hinh": null,
    "y": [
     {
@@ -2379,35 +2355,30 @@
      "hoi": "Gõ kết quả khai triển đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "x^3 + 9x^2 + 27x + 27",
+     "dap_an": "x^3 + 3x^2 + 3x + 1",
      "chap_nhan": [
-      "x^3+9x^2+27x+27",
-      "27+27x+9x^2+x^3"
+      "x^3+3x^2+3x+1",
+      "1+3x+3x^2+x^3"
      ],
      "loi_giai": [
-      "(a + b)<sup>3</sup> = a<sup>3</sup> + 3a<sup>2</sup>b + 3ab<sup>2</sup> + b<sup>3</sup> với a = x, b = 3.",
-      "x<sup>3</sup> + 9x<sup>2</sup> + 27x + 27."
+      "(a + b)<sup>3</sup> = a<sup>3</sup> + 3a<sup>2</sup>b + 3ab<sup>2</sup> + b<sup>3</sup> với a = x, b = 1.",
+      "x<sup>3</sup> + 3x<sup>2</sup> + 3x + 1."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "x^3 + 27",
-       "ma": "TONG_HAI_LP",
+       "dap_an": "x^3 + 1",
+       "ma": "LAP_PHUONG_TUNG_SO",
        "lo_hong": "(a + b)<sup>3</sup> = a<sup>3</sup> + b<sup>3</sup>."
       },
       {
-       "dap_an": "x^3 + 3x^2 + 9x + 27",
-       "ma": "QUEN_HE_SO_3",
-       "lo_hong": "Quên hệ số 3 ở hai hạng tử giữa."
+       "dap_an": "x^3 + x^2 + x + 1",
+       "ma": "THIEU_HE_SO_3",
+       "lo_hong": "Thiếu hệ số 3 ở hai hạng tử giữa."
       },
       {
-       "dap_an": "x^3 + 9x^2 + 9x + 27",
-       "ma": "QUEN_BP_B",
-       "lo_hong": "Hạng tử 3ab<sup>2</sup> viết thành 3·x·3."
-      },
-      {
-       "dap_an": "x^3 + 9x^2 + 27x + 9",
-       "ma": "LP_THANH_BP",
-       "lo_hong": "b<sup>3</sup> = 3<sup>2</sup> = 9."
+       "dap_an": "x^3 − 3x^2 + 3x − 1",
+       "ma": "SAI_DAU",
+       "lo_hong": "Nhầm sang lập phương một hiệu."
       }
      ],
      "manh": "H3",
@@ -2417,7 +2388,7 @@
    "kieu_hong": [
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = x**3 + 9*x**2 + 27*x + 27 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó; thử thêm: '(x+3)^3' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
@@ -2485,13 +2456,13 @@
     "Nguồn chỉ là mô tả trang, và câu gốc là lập phương một tổng; câu này dùng một hiệu để có bẫy dấu."
    ],
    "phut": 0.75,
-   "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (khai triển một lập phương một hiệu đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
+   "muc": 2,
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): KC:H3 và KC:H4 chung mảnh H3 \"một câu\": chỉ câu đầu H3-05 (x + 1)<sup>3</sup> là mức 1, câu này xuống mức 2 (tự luyện). | 3 (16/12 dò gốc): gắn mức 1 (khai triển một lập phương một hiệu đơn giản), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = x**3 - 6*x**2 + 12*x - 8 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó; thử thêm: '(x-2)^3' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
    "id": "H3-01",
-   "sua_vong": "2 (16/12 giải mù): câu \"viết lập phương của một tổng của 2x và 3y\" khó hiểu; viết lại thành \"Khai triển (2x + 3y)<sup>3</sup>\", chấm thu-gon; mã đổi theo lỗi khai triển. · 3 (16/12 dò gốc): gắn mức 2 (hai biến, hai hệ số, dài): để câu hỏi lại/tự luyện.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): câu mức 2, số nhỏ hơn (không còn 36, 54). Trước: (2x + 3y)<sup>3</sup>. | 2 (16/12 giải mù): câu \"viết lập phương của một tổng của 2x và 3y\" khó hiểu; viết lại thành \"Khai triển (2x + 3y)<sup>3</sup>\", chấm thu-gon; mã đổi theo lỗi khai triển. · 3 (16/12 dò gốc): gắn mức 2 (hai biến, hai hệ số, dài): để câu hỏi lại/tự luyện.",
    "vi_tri": "KC:H3",
    "dang": "H3.khai-trien-nhan-biet",
    "nguon": {
@@ -2502,11 +2473,11 @@
     "nguyen_van": "Câu 8: Lập phương một tổng của 2x và 3y là: A. (2x − 3y)³   B. 2x³ + 3y³   C. (2x + 3y)³   D. (2x + 3y)²",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Câu gốc hỏi cách viết \"lập phương một tổng của 2x và 3y\" (phương án nhiễu 2x<sup>3</sup> + 3y<sup>3</sup>, (2x + 3y)<sup>2</sup>, (2x − 3y)<sup>3</sup>). Vòng 2 đổi thành khai triển (2x + 3y)<sup>3</sup>: giữ hai đơn thức của đề, giữ bẫy \"nhầm với tổng hai lập phương\", thêm bẫy hệ số.",
+   "quan_he": "doi-so",
+   "da_doi": "Câu gốc hỏi cách viết \"lập phương một tổng của 2x và 3y\" (phương án nhiễu 2x<sup>3</sup> + 3y<sup>3</sup>, (2x + 3y)<sup>2</sup>, (2x − 3y)<sup>3</sup>). Vòng 2 đổi thành khai triển (2x + 3y)<sup>3</sup>: giữ hai đơn thức của đề, giữ bẫy \"nhầm với tổng hai lập phương\", thêm bẫy hệ số. Vòng 5 (17/12): câu mức 2, số nhỏ hơn (không còn 36, 54).",
    "ban_giay": "Trắc nghiệm: lập phương một tổng của 2x và 3y là biểu thức nào.",
    "tren_may": "Gõ đa thức thu gọn; gõ lại (2x + 3y)<sup>3</sup> bị báo chưa thu gọn. Khác H3-02: tổng, hai biến, hai hệ số phải lập phương/bình phương.",
-   "de_bai": "Khai triển (2x + 3y)<sup>3</sup>.",
+   "de_bai": "Khai triển (2x + 1)<sup>3</sup>.",
    "hinh": null,
    "y": [
     {
@@ -2514,35 +2485,28 @@
      "hoi": "Gõ kết quả khai triển đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "8x^3 + 36x^2y + 54xy^2 + 27y^3",
+     "dap_an": "8x^3 + 12x^2 + 6x + 1",
      "chap_nhan": [
-      "8x^3+36x^2y+54xy^2+27y^3",
-      "27y^3+54xy^2+36x^2y+8x^3"
+      "8x^3+12x^2+6x+1"
      ],
      "loi_giai": [
-      "(a + b)<sup>3</sup> = a<sup>3</sup> + 3a<sup>2</sup>b + 3ab<sup>2</sup> + b<sup>3</sup> với a = 2x, b = 3y.",
-      "(2x)<sup>3</sup> + 3·(2x)<sup>2</sup>·3y + 3·2x·(3y)<sup>2</sup> + (3y)<sup>3</sup> = 8x<sup>3</sup> + 36x<sup>2</sup>y + 54xy<sup>2</sup> + 27y<sup>3</sup>."
+      "(2x)<sup>3</sup> + 3·(2x)<sup>2</sup>·1 + 3·2x·1<sup>2</sup> + 1<sup>3</sup> = 8x<sup>3</sup> + 12x<sup>2</sup> + 6x + 1."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "8x^3 + 27y^3",
-       "ma": "TONG_HAI_LP",
-       "lo_hong": "(a + b)<sup>3</sup> = a<sup>3</sup> + b<sup>3</sup>: nhầm lập phương một tổng với tổng hai lập phương."
-      },
-      {
-       "dap_an": "2x^3 + 36x^2y + 54xy^2 + 3y^3",
+       "dap_an": "2x^3 + 12x^2 + 6x + 1",
        "ma": "KHONG_LP_HE_SO",
-       "lo_hong": "(2x)<sup>3</sup> = 2x<sup>3</sup>, (3y)<sup>3</sup> = 3y<sup>3</sup>: không lập phương hệ số."
+       "lo_hong": "(2x)<sup>3</sup> = 2x<sup>3</sup>: không lập phương hệ số."
       },
       {
-       "dap_an": "8x^3 + 12x^2y + 18xy^2 + 27y^3",
-       "ma": "QUEN_HE_SO_3",
-       "lo_hong": "Quên hệ số 3 ở hai hạng tử giữa."
+       "dap_an": "8x^3 + 1",
+       "ma": "LAP_PHUONG_TUNG_SO",
+       "lo_hong": "(a + b)<sup>3</sup> = a<sup>3</sup> + b<sup>3</sup>."
       },
       {
-       "dap_an": "8x^3 + 18x^2y + 18xy^2 + 27y^3",
-       "ma": "KHONG_BP_HE_SO_GIUA",
-       "lo_hong": "Ở hạng tử giữa (2x)<sup>2</sup> = 2x<sup>2</sup>, (3y)<sup>2</sup> = 3y<sup>2</sup>."
+       "dap_an": "8x^3 + 4x^2 + 2x + 1",
+       "ma": "THIEU_HE_SO_3",
+       "lo_hong": "Thiếu hệ số 3 ở hai hạng tử giữa."
       }
      ],
      "manh": "H3",
@@ -2552,7 +2516,7 @@
    "kieu_hong": [
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án."
    ],
-   "phut": 1.5,
+   "phut": 1,
    "muc": 2,
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 8*x**3 + 36*x**2*y + 54*x*y**2 + 27*y**3 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 4 đáp án sai ra đúng mã của nó; thử thêm: '(2x+3y)^3' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
@@ -2695,11 +2659,11 @@
     "nguyen_van": "c) Đơn giản biểu thức: (x − 3)(x² + 3x + 9)",
     "do_tin_cay": "nguyen-van"
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên biểu thức (x − 3)(x<sup>2</sup> + 3x + 9).",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ nguyên biểu thức (x − 3)(x<sup>2</sup> + 3x + 9). Vòng 5 (17/12): câu đầu của vị trí KC:H4 (nay mức 2): số nhỏ hơn, không còn 27.",
    "ban_giay": "Tự luận: đơn giản biểu thức (x − 3)(x<sup>2</sup> + 3x + 9).",
    "tren_may": "Gõ đa thức thu gọn; nhân thẳng từng hạng tử vẫn ra đúng (không bắt buộc nhận ra hằng đẳng thức, như biểu điểm). Chiều ngược của H4-01.",
-   "de_bai": "Đơn giản biểu thức (x − 3)(x<sup>2</sup> + 3x + 9).",
+   "de_bai": "Đơn giản biểu thức (x − 2)(x<sup>2</sup> + 2x + 4).",
    "hinh": null,
    "y": [
     {
@@ -2707,30 +2671,30 @@
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "x^3 − 27",
+     "dap_an": "x^3 − 8",
      "chap_nhan": [
-      "x^3-27",
-      "-27+x^3"
+      "x^3-8",
+      "-8+x^3"
      ],
      "loi_giai": [
-      "(a − b)(a<sup>2</sup> + ab + b<sup>2</sup>) = a<sup>3</sup> − b<sup>3</sup> với a = x, b = 3.",
-      "x<sup>3</sup> − 27."
+      "(a − b)(a<sup>2</sup> + ab + b<sup>2</sup>) = a<sup>3</sup> − b<sup>3</sup> với a = x, b = 2.",
+      "x<sup>3</sup> − 8."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "x^3 − 9x^2 + 27x − 27",
+       "dap_an": "x^3 − 6x^2 + 12x − 8",
        "ma": "NHAM_LP_HIEU",
-       "lo_hong": "Coi tích là (x − 3)<sup>3</sup>."
+       "lo_hong": "Coi tích là (x − 2)<sup>3</sup>."
       },
       {
-       "dap_an": "x^3 + 27",
+       "dap_an": "x^3 + 8",
        "ma": "SAI_DAU",
        "lo_hong": "Nhầm sang tổng hai lập phương."
       },
       {
-       "dap_an": "x^3 − 9",
+       "dap_an": "x^3 − 4",
        "ma": "LP_THANH_BP",
-       "lo_hong": "b<sup>3</sup> viết thành 3<sup>2</sup> = 9."
+       "lo_hong": "b<sup>3</sup> viết thành 2<sup>2</sup> = 4."
       }
      ],
      "manh": "H4",
@@ -2741,8 +2705,8 @@
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án."
    ],
    "phut": 0.75,
-   "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (thu gọn một tích hằng đẳng thức), phut ≤ 0.75, đặt đầu vị trí.",
+   "muc": 2,
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): KC:H3 và KC:H4 chung mảnh H3 \"một câu\": chỉ câu đầu H3-05 (x + 1)<sup>3</sup> là mức 1, câu này xuống mức 2 (tự luyện). | 5 (17/12 founder: đơn giản hoá): câu đầu của vị trí KC:H4 (nay mức 2): số nhỏ hơn, không còn 27. Trước: (x − 3)(x<sup>2</sup> + 3x + 9). | 3 (16/12 dò gốc): gắn mức 1 (thu gọn một tích hằng đẳng thức), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = x**3 - 27 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó; thử thêm: '(x-3)(x^2+3x+9)' → CHUA_THU_GON. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {
@@ -2803,8 +2767,8 @@
     "Cho dùng máy tính cầm tay (founder chốt 16/12): đáp án là biểu thức chữ, máy không làm hộ; CALC chỉ giúp em tự thử, không sinh ra đáp án."
    ],
    "phut": 0.75,
-   "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (điền một ngoặc), phut ≤ 0.75, đặt đầu vị trí.",
+   "muc": 2,
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): KC:H3 và KC:H4 chung mảnh H3 \"một câu\": chỉ câu đầu H3-05 (x + 1)<sup>3</sup> là mức 1, câu này xuống mức 2 (tự luyện). | 3 (16/12 dò gốc): gắn mức 1 (điền một ngoặc), phut ≤ 0.75, đặt đầu vị trí.",
    "kiem_tra": "Tự giải lại bằng /tmp/t8-dt/build.py (sympy khai triển/phân tích độc lập với lời giải; bộ chấm thật toan8/web/src/poly8.js gradeAlg). ý (duy nhất): sympy expand(đề) = 4*x**2 + 2*x + 1 = đáp án · ý (duy nhất): gradeAlg (cham thu-gon): đáp án + 2 cách gõ chap_nhan đều ok:true; 3 đáp án sai ra đúng mã của nó. Đáp án sai khác đáp án đúng và khác nhau (so bằng khai triển)."
   },
   {

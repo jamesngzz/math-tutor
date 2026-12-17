@@ -9,7 +9,8 @@ Bài kiểu đề **không còn là nơi phát hiện lỗ hổng từng mảnh*
 |---|---|---|---|---|---|
 | TL1 | Bài 1 · Rút gọn biểu thức | H1, H2, D3 | 3 | 2 | rút gọn biểu thức có bình phương một tổng/hiệu và hiệu hai bình phương (hoặc nhân đơn thức với đa thức) + bỏ ngoặc, thu gọn |
 | TL2 | Bài 2 · Phân tích đa thức thành nhân tử, tìm x | P3, P4 | 3 | 3 | a nhóm + hằng đẳng thức (alg nhan-tu); b1 vế trái dạng tích (hằng đẳng thức / nhân tử chung); b2 tập nghiệm (một ô) |
-| TL3 | Bài 3 · Dữ liệu và đo đạc thực tế | S1, L1 | 3 | 2 | a đọc bảng/biểu đồ + phần trăm (so với cái gì); b Thalès thực tế: lập tỉ lệ từ hình + tính độ dài |
+| TL3 | Bài 3 · Dữ liệu: đọc biểu đồ rồi tính | S23 | 3 | 2 | vòng 5: a đọc biểu đồ/bảng (tổng hoặc một số), b phần trăm (so với cái gì); số nhỏ, không làm tròn |
+| TL5 | Bài 5 · Đo đạc thực tế | L1 | 3 | 1 | vòng 5 (tách từ TL3 cũ): Thalès thực tế có hình, lập tỉ lệ từ hình + tính độ dài; số nhỏ, đáp số nguyên |
 | TL4 | Bài 4 · Hình học | T5, T4 | 3 | 3 | a chọn dấu hiệu hình chữ nhật (phân biệt với dấu hiệu qua hình bình hành, bẫy cố định); b sắp xếp chứng minh hình chữ nhật (góc vuông + lí do → kết luận → tính chất); c chọn dấu hiệu hình bình hành của ý b |
 
 Tổng 12 bài, 30 ý; mỗi lần chẩn đoán tối đa 4 bài × 2 phút = 8 phút, chỉ khi các nhánh tương ứng đã qua.
@@ -17,7 +18,7 @@ Tổng 12 bài, 30 ý; mỗi lần chẩn đoán tối đa 4 bài × 2 phút = 8
 ## Nguồn vẫn là đề thật
 - TL1-01 Amsterdam 25 Bài 1.1b; TL1-02 Phan Chu Trinh (Ba Đình) 24 I.2 (bỏ phần chia) + Giảng Võ 2 24 I.1; TL1-03 Phan Chu Trinh (Giảng Võ) 25 I.1 + Thực Nghiệm 26 I.1a.
 - TL2-01 Tân Triều 25 Câu 2 (1b, 2b); TL2-02 Nguyễn Trường Tộ 25 (1c, 2b); TL2-03 Lương Thế Vinh 25 (1b, TN3 đổi thành gõ).
-- TL3-01 Lương Thế Vinh 25 Bài 3c + Tân Triều 25 Câu 4.1; TL3-02 Chương Mỹ 24 Câu 4A (1b, 2); TL3-03 Thực Nghiệm 26 Bài III c + Phan Chu Trinh (Giảng Võ) 25 III.1.
+- TL3-01 Lương Thế Vinh 25 Bài 3; TL3-02 Chương Mỹ 24 Câu 4A.1; TL3-03 Thực Nghiệm 26 Bài III. TL5-01 Tân Triều 25 Câu 4.1; TL5-02 Chương Mỹ 24 Câu 4A.2; TL5-03 Phan Chu Trinh (Giảng Võ) 25 III.1 (vòng 5: tách từ TL3 cũ).
 - TL4-01 Lý Sơn 25 Bài 4; TL4-02 Giảng Võ 2 giữa kì 26 Bài IV; TL4-03 Thanh Trì 24 Bài 4.1.
 
 ## Đổi gì so với đề gốc (giữ từ vòng 1–2)
@@ -158,74 +159,104 @@ Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã q
 
 Kiểm tra: Python: 2x³ − 18x có nghiệm {0; 3; −3}; ba phương án sai gốc khác nhau và khác đáp án. Máy chấm thật (/tmp/t8-bai/check.mjs, toan8/web/src/poly8.js gradeAlg): a: gradeAlg(nhan-tu) đúng + 0 chấp nhận ok; 3 đáp án sai ra đúng mã; b1: gradeAlg(nhan-tu) đúng + 0 chấp nhận ok; 4 đáp án sai ra đúng mã.
 
-### TL3-01 · Dữ liệu và đo đạc thực tế · S3.ti-le-phan-tram, L5.do-khoang-cach (ghep, 2 phút)
+### TL3-01 · Dữ liệu: đọc biểu đồ rồi tính · S3.doc-so-lieu, S3.ti-le-phan-tram (doi-so, 1 phút)
 
-Nguồn: [Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh](https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html) TL3a, TL3c; [Đề cuối HK1 Toán 8, THCS Tân Triều](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html) TL4.1
+Nguồn: [Đề cuối HK1 Toán 8, THCS & THPT Lương Thế Vinh](https://thcs.toanmath.com/2025/12/de-hoc-ky-1-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.html) TL3a, TL3c
 
-Đề trên máy: a) Chương trình "Tết sẻ chia" là hoạt động thường niên của một trường nhằm mang cái Tết ấm áp đến với trẻ em vùng cao. Biểu đồ cột kép dưới đây thống kê số lượng Bánh chưng (do học sinh tự gói) và Áo ấm (quyên góp) mà nhà trường đã gửi tặng trong 3 năm gần đây. b) Để đo khoảng cách giữa hai vị trí A và B của một khúc sông, người ta dựng ba điểm C, D, E thẳng hàng và ba điểm C, B, A thẳng hàng; BD // AE (như hình vẽ). Biết CB = 38 m, CD = 32 m, DE = 78 m.
+Đề trên máy: Biểu đồ cột kép dưới đây thống kê số Bánh chưng và số Áo ấm một trường gửi tặng trẻ em vùng cao trong 3 năm.
 
-Hình: C ở góc dưới; C, B, A thẳng hàng (đường dọc), sông nằm giữa B và A (chữ 'sông' bên trái đoạn BA); C, D, E thẳng hàng (đường xiên 25°); BD // AE. Toạ độ đúng tỉ lệ số liệu đề cho. Chỉ ghi CB, CD, DE.
+Biểu đồ: Số Bánh chưng và Áo ấm gửi tặng; Bánh chưng: 30, 40, 60; Áo ấm: 20, 30, 40
 
-Biểu đồ: Số lượng Bánh chưng và Áo ấm gửi tặng; Bánh chưng: 800, 1000, 1200; Áo ấm: 500, 700, 900
-
-| ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
+| ý | hỏi | kiểu | mảnh · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
-| a | Tính tỉ lệ phần trăm số lượng Áo ấm so với tổng số phần quà (tính cả Bánh chưng và Áo ấm) trong năm 2024 (làm tròn kết quả đến chữ số thập phân thứ nhất). | ans | S2+S3 · S3.ti-le-phan-tram | 42,9 | `75` SO_VOI_PHAN_KHAC; `57,1` LAY_PHAN_KHAC; `17,6` SO_VOI_TONG_BA_NAM; `42,8` LAM_TRON_SAI |
-| b | Tính khoảng cách AB (làm tròn kết quả đến hàng phần mười của mét). | ans | L1+L5 · L5.do-khoang-cach | 92,6 | `130,6` QUEN_TRU; `54,6` TRON_DOAN; `15,6` DAO_TI_SO |
+| a | Năm 2024, trường gửi tặng tất cả bao nhiêu phần quà (Bánh chưng và Áo ấm)? | ans | S23 · S3.doc-so-lieu | 100 | `20` HIEU_THAY_TONG; `60` DOC_MOT_DAY; `70` NHAM_NAM |
+| b | Số Áo ấm năm 2024 chiếm bao nhiêu phần trăm tổng số phần quà năm đó? | ans | S23 · S3.ti-le-phan-tram | 40 | `66,7` SO_VOI_PHAN_KHAC; `60` LAY_PHAN_KHAC; `0,4` QUEN_NHAN_100 |
 
-Đổi gì: Ghép hai câu thật: thống kê là Bài 3 Lương Thế Vinh 2025-2026 (biểu đồ cột kép 'Tết sẻ chia', giữ nguyên số liệu); đo khoảng cách là Câu 4.1 Tân Triều 2025-2026 (giữ nguyên số liệu). Ý lập bảng: gõ hai ô của năm 2023 (không gõ cả bảng). Bỏ ý b gốc (tăng 400 chiếc: cả Bánh chưng lẫn Áo ấm đều tăng 400 nên không tách được lỗi đọc nhầm dãy). Thalès: chọn tỉ lệ thức rồi gõ AB. Vòng 3 (dò gốc): mỗi bài còn hai ý: một ý đọc bảng/biểu đồ rồi tính phần trăm, một ý Thalès thực tế (gõ thẳng độ dài; bỏ bước chọn tỉ lệ thức vì L1 đã đo ở Phần 1). Bỏ lập bảng / chọn dạng biểu đồ.
+Đổi gì: Giữ bối cảnh và biểu đồ cột kép "Tết sẻ chia" của đề gốc, đổi số liệu nhỏ (30, 40, 60 / 20, 30, 40) để không phải làm tròn: tổng năm 2024 là 100, tỉ lệ ra số nguyên. Hai ý một thao tác: (a) đọc hai cột rồi cộng; (b) tính phần trăm. Phần Thalès cũ chuyển sang TL5-01.
 
-Trên giấy: Lương Thế Vinh: 3a bảng có đơn vị 0,5; 3c tổng 2100 0,25 + tỉ lệ 42,9% 0,25 (làm tròn đúng yêu cầu). Tân Triều không có hướng dẫn chấm; trên giấy phải nêu BD // AE và tên định lí Thalès, câu 'Vậy …' có đơn vị (Phần 3 đo riêng).
+Kiểm tra: 60 + 40 = 100; 40/100 = 40%; 40/60 = 66,7%; 60/100 = 60%.
 
-Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua đủ các mảnh cấu thành (do_thi.json → bai[].can); đo việc GHÉP các kỹ năng, không còn tách bước để tìm mảnh hổng (việc đó Phần 1 làm). · Ý a: máy bấm phép chia; đo được việc đọc đúng số liệu và chọn 'so với cái gì' vì mỗi cách sai ra một số riêng. · Ý b: máy bấm phép nhân chéo; đo được việc lập đúng tỉ lệ từ hình thực tế vì mỗi tỉ lệ sai (trộn đoạn, đảo tỉ số, quên trừ/quên cộng) ra một số riêng. Bước chọn tỉ lệ thức đã bỏ: đúng/sai ở đây không còn tách được lỗi lập tỉ lệ với lỗi tính. · Ghép hai đề (thống kê + đo khoảng cách) vì không đề nào có cả biểu đồ cột kép và Thalès hai cạnh.
-
-Kiểm tra: Python: 900/2100 = 0,4286 → 42,9; 900/1200 = 75; 1200/2100 = 57,1; 900/5100 = 17,6. AB = 38.78/32 = 92,625; CA = 38.110/32 = 130,625; trộn đoạn: 38.78/32 − 38 = 54,625; đảo tỉ số: 38.32/78 ≈ 15,59; bốn số đôi một khác nhau; làm tròn hàng phần mười (vòng 2): 92,6; 130,6; 54,6; 15,6 vẫn khác nhau. Toạ độ: CB/CA = 3,8/13,062 = 0,2909 = CD/CE = 3,2/11 ⇒ BD // AE.
-
-### TL3-02 · Dữ liệu và đo đạc thực tế · S3.ti-le-phan-tram, L5.do-khoang-cach (phat-trien, 2 phút)
+### TL3-02 · Dữ liệu: đọc bảng rồi tính · S3.ti-le-phan-tram (doi-so, 1 phút)
 
 Nguồn: [Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)](https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html) TL4A.1a, TL4A.1b, TL4A.2
 
-Đề trên máy: a) Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau. Biết số học sinh của lớp 8A là 45 học sinh. b) Để đo khoảng cách giữa hai vị trí A và B bên bờ hồ, Bác Hòa chọn ba vị trí C, D, E nằm trên bờ sao cho ba điểm C, B, A thẳng hàng, ba điểm C, D, E thẳng hàng và BD // AE (như hình vẽ). Sau đó bác Hòa đo được CD = 20 m, DE = 45 m và CB = 30 m.
+Đề trên máy: Bảng thống kê số học sinh tham gia câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8. Lớp 8A có 40 học sinh.
 
-Hình: C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; hồ nằm giữa B và A (chữ 'hồ' bên trái đoạn BA, khớp đề 'bờ hồ'). Toạ độ đúng tỉ lệ số liệu đề cho. Chỉ ghi CB, CD, DE.
+Bảng: Lớp | 8A | 8B | 8C | 8D — CLB nghệ thuật | 16 | 4 | 8 | 8 / CLB thể thao | 8 | 12 | 10 | 5
 
-Bảng: Lớp | 8A | 8B | 8C | 8D — CLB nghệ thuật | 16 | 4 | 8 | 8 ; CLB thể thao | 8 | 12 | 10 | 5
-
-| ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
+| ý | hỏi | kiểu | mảnh · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
-| a | Số học sinh lớp 8A tham gia từng câu lạc bộ nghệ thuật và thể thao chiếm bao nhiêu phần trăm số học sinh của lớp? (Làm tròn đến chữ số thập phân thứ nhất.) | two | S2+S3 · S3.ti-le-phan-tram | 35,6; 17,8 | `66,7 · 33,3` SO_VOI_TONG_HAI_CLB; `44,4 · 22,9` SO_VOI_TONG_CAC_LOP; `35,5 · 17,7` LAM_TRON_SAI; `17,8 · 35,6` DAO_HAI_DAY |
-| b | Tính khoảng cách AB (làm tròn kết quả đến hàng phần mười của mét). | ans | L1+L5 · L5.do-khoang-cach | 67,5 | `97,5` QUEN_TRU; `37,5` TRON_DOAN; `13,3` DAO_TI_SO |
+| a | Số học sinh lớp 8A tham gia câu lạc bộ nghệ thuật chiếm bao nhiêu phần trăm số học sinh của lớp? | ans | S23 · S3.ti-le-phan-tram | 40 | `66,7` SO_VOI_TONG_HAI_CLB; `44,4` SO_VOI_TONG_DAY; `16` LAY_SO_LUONG |
+| b | Số học sinh lớp 8A tham gia câu lạc bộ thể thao chiếm bao nhiêu phần trăm số học sinh của lớp? | ans | S23 · S3.ti-le-phan-tram | 20 | `33,3` SO_VOI_TONG_HAI_CLB; `22,9` SO_VOI_TONG_DAY; `8` LAY_SO_LUONG |
 
-Đổi gì: Cùng một đề (Chương Mỹ 2024-2025, Câu 4A dành cho KNTT). Ý 1a gốc 'vẽ biểu đồ thích hợp' không đo được trên máy: đổi thành chọn dạng biểu đồ (phần vẽ làm vào vở). Ý 1b giữ nguyên (hai ô %). Ý 2 giữ số liệu: chọn tỉ lệ thức rồi gõ AB. Vòng 3 (dò gốc): mỗi bài còn hai ý: một ý đọc bảng/biểu đồ rồi tính phần trăm, một ý Thalès thực tế (gõ thẳng độ dài; bỏ bước chọn tỉ lệ thức vì L1 đã đo ở Phần 1). Bỏ lập bảng / chọn dạng biểu đồ.
+Đổi gì: Giữ bảng câu lạc bộ của đề gốc (8A: nghệ thuật 16, thể thao 8). Đổi sĩ số 8A từ 45 thành 40 để tỉ lệ ra số nguyên (40% và 20%), không phải làm tròn. Phần Thalès cũ chuyển sang TL5-02.
 
-Trên giấy: Câu 4A 3,0 điểm; đề chung huyện không công bố hướng dẫn chấm.
+Kiểm tra: 16/40 = 40%; 8/40 = 20%; 16/24 = 66,7%; 8/24 = 33,3%; 16/36 = 44,4%; 8/35 = 22,9%.
 
-Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua đủ các mảnh cấu thành (do_thi.json → bai[].can); đo việc GHÉP các kỹ năng, không còn tách bước để tìm mảnh hổng (việc đó Phần 1 làm). · Ý a: máy bấm phép chia; đo được việc đọc đúng số liệu và chọn 'so với cái gì' vì mỗi cách sai ra một số riêng. · Ý b: máy bấm phép nhân chéo; đo được việc lập đúng tỉ lệ từ hình thực tế vì mỗi tỉ lệ sai (trộn đoạn, đảo tỉ số, quên trừ/quên cộng) ra một số riêng. Bước chọn tỉ lệ thức đã bỏ: đúng/sai ở đây không còn tách được lỗi lập tỉ lệ với lỗi tính.
+### TL3-03 · Dữ liệu: đọc bảng rồi tính · S3.doc-so-lieu, S3.ti-le-phan-tram (phat-trien, 1 phút)
 
-Kiểm tra: Python: 16/45 = 0,3556 → 35,6; 8/45 = 0,1778 → 17,8; 16/24 = 66,7; 8/24 = 33,3; 16/36 = 44,4; 8/35 = 22,9. AB = 30.45/20 = 67,5; CA = 30.65/20 = 97,5; trộn đoạn 67,5 − 30 = 37,5; đảo 30.20/45 ≈ 13,3. Toạ độ CB/CA = 3/9,75 = CD/CE = 2/6,5 ⇒ BD // AE.
+Nguồn: [Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)](https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html) TL3a, TL3c
 
-### TL3-03 · Dữ liệu và đo đạc thực tế · S3.ti-le-phan-tram, L5.do-chieu-cao (ghep, 2 phút)
-
-Nguồn: [Đề thi HK1 Toán 8, Trường Thực Nghiệm KHGD – Đề số 2 (đề HK1 năm nay, thi sớm)](https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html) TL3a, TL3c; [Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)](https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html) TL3.1
-
-Đề trên máy: a) Để chuẩn bị cho Hội khỏe Phù Đổng, lớp trưởng khảo sát các môn thể thao yêu thích của các bạn trong lớp (mỗi bạn chọn một môn) và thu được kết quả trong bảng sau. b) Để đo chiều cao AB của một tòa nhà, người ta lấy các điểm C, D, E như hình bên. Biết: DE // BC; AE = 1,5 m; EC = 21 m; AD = 3,2 m.
-
-Hình: Tòa nhà AB dựng đứng (A chân, B đỉnh), C trên mặt đất; D trên AB, E trên AC, DE // BC. Vẽ KHÔNG đúng tỉ lệ số liệu (AD : AB thật là 1 : 15, vẽ 1 : 3 để tên D, E không đè lên A). Ghi AD, AE, EC.
+Đề trên máy: Lớp trưởng khảo sát môn thể thao yêu thích của các bạn trong lớp (mỗi bạn chọn một môn) và thu được bảng sau.
 
 Bảng: Môn thể thao | Bóng đá | Cầu lông | Bóng chuyền | Chạy bộ — Số bạn | 20 | 12 | 10 | 8
 
-| ý | hỏi | kiểu | mảnh ghép · dạng | đáp án | đáp án sai → lỗ hổng |
+| ý | hỏi | kiểu | mảnh · dạng | đáp án | đáp án sai → lỗ hổng |
 |---|---|---|---|---|---|
-| a | Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp? | ans | S2+S3 · S3.ti-le-phan-tram | 40 | `66,7` SO_VOI_PHAN_CON_LAI; `20` LAY_SO_BAN_LAM_PHAN_TRAM; `25` CHIA_DEU_SO_MON |
-| b | Tính chiều cao AB của tòa nhà. | ans | L1+L5 · L5.do-chieu-cao | 48 | `44,8` QUEN_CONG; `0,21` DAO_TI_SO; `10,5` NHAN_CHEO_SAI |
+| a | Lớp có tất cả bao nhiêu bạn tham gia khảo sát? | ans | S23 · S3.doc-so-lieu | 50 | `4` DEM_SO_MON; `30` BO_SOT_COT; `20` DOC_MOT_COT |
+| b | Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp? | ans | S23 · S3.ti-le-phan-tram | 40 | `66,7` SO_VOI_PHAN_CON_LAI; `20` LAY_SO_BAN_LAM_PHAN_TRAM; `25` CHIA_DEU_SO_MON |
 
-Đổi gì: Ghép hai câu thật: thống kê là Bài III Thực Nghiệm 2026-2027 (giữ bảng và câu c; bỏ a 'vẽ biểu đồ cột' và b 'nhận xét' vì không đo được trên máy); đo chiều cao là Bài III.1 Phan Chu Trinh (Giảng Võ) 2025-2026, giữ số liệu. Đổi hình: tỉ lệ thật AD : AB = 1 : 15 làm D, E dính vào A (chữ đè), nên vẽ theo tỉ lệ 1 : 3, vẫn giữ DE // BC (ghi trong mo_ta). Vòng 3 (dò gốc): mỗi bài còn hai ý: một ý đọc bảng/biểu đồ rồi tính phần trăm, một ý Thalès thực tế (gõ thẳng độ dài; bỏ bước chọn tỉ lệ thức vì L1 đã đo ở Phần 1). Bỏ lập bảng / chọn dạng biểu đồ.
+Đổi gì: Giữ nguyên bảng và câu hỏi phần trăm của đề gốc (số đã nhỏ: 20, 12, 10, 8). Tách thành hai ý một thao tác: (a) tổng số bạn, (b) phần trăm. Phần đo chiều cao tòa nhà cũ chuyển sang TL5-03.
 
-Trên giấy: Phan Chu Trinh (Giảng Võ) III.1: 'Xét tam giác ABC có DE // BC ⇒ AD/AB = AE/AC ⇒ … ⇒ AB = 48' 0,25 + 0,25; 'Vậy chiều cao của tòa nhà là 48 m' (câu kết luận). Ý III.2 của đề tính BD = 48 − 3,2 = 44,8 m: đúng con số của lỗi 'quên cộng'.
+Kiểm tra: 20 + 12 + 10 + 8 = 50; 20/50 = 40%; 20/30 = 66,7%.
 
-Kiểu hỏng: Câu dạng đề (vòng 3, dò gốc): chỉ hỏi khi em đã qua đủ các mảnh cấu thành (do_thi.json → bai[].can); đo việc GHÉP các kỹ năng, không còn tách bước để tìm mảnh hổng (việc đó Phần 1 làm). · Ý a: máy bấm phép chia; đo được việc đọc đúng số liệu và chọn 'so với cái gì' vì mỗi cách sai ra một số riêng. · Ý b: máy bấm phép nhân chéo; đo được việc lập đúng tỉ lệ từ hình thực tế vì mỗi tỉ lệ sai (trộn đoạn, đảo tỉ số, quên trừ/quên cộng) ra một số riêng. Bước chọn tỉ lệ thức đã bỏ: đúng/sai ở đây không còn tách được lỗi lập tỉ lệ với lỗi tính. · Đáp án sai 44,8 ứng với hai lỗi (quên cộng, trộn đoạn): mã QUEN_CONG ghi cả hai; ý b tách được (ai chọn AD/AB = AE/EC là trộn đoạn). · Ý a máy bấm phép chia; số liệu để mỗi cách chọn sai ra số riêng (66,7; 20; 25). Đề gốc không nói 'mỗi bạn chọn một môn': thêm vào để tổng 50 là cả lớp (đúng ý đề).
+### TL5-01 · Đo khoảng cách · L5.do-khoang-cach (doi-so, 1 phút)
 
-Kiểm tra: Python: 20/50 = 40%; 20/30 = 66,7; AB = 3,2.22,5/1,5 = 48; 3,2.21/1,5 = 44,8; 3,2.1,5/22,5 = 0,213; 1,5.22,5/3,2 = 10,55: bốn số khác nhau. Hình: AD/AB = 2,133/6,4 = 1/3 = AE/AC ⇒ DE // BC.
+Nguồn: [Đề cuối HK1 Toán 8, THCS Tân Triều](https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-8-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html) TL4.1
+
+Đề trên máy: Để đo khoảng cách giữa hai vị trí A và B ở hai bên một khúc sông, người ta dựng ba điểm C, D, E thẳng hàng và ba điểm C, B, A thẳng hàng sao cho BD // AE (như hình vẽ). Biết CB = 6 m, CD = 4 m, DE = 10 m.
+
+Hình: C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; sông nằm giữa B và A (chữ "sông" bên trái đoạn BA). Toạ độ đúng tỉ lệ số liệu. Chỉ ghi CB, CD, DE.
+
+| ý | hỏi | kiểu | mảnh · dạng | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|---|
+| – | Tính khoảng cách AB (m). | ans | L1 · L5.do-khoang-cach | 15 | `21` QUEN_TRU; `9` TRON_DOAN; `2,4` DAO_TI_SO |
+
+Đổi gì: Tách từ TL3-01 cũ (ý Thalès thực tế). Giữ hình và cách dựng điểm của đề gốc; đổi số liệu nhỏ (CB = 6, CD = 4, DE = 10) để AB = 15 là số nguyên, không phải làm tròn.
+
+Kiểm tra: Fraction: AB = 6·10/4 = 15; CA = 6·14/4 = 21; trộn: 9; đảo: 2,4. Toạ độ: BD // AE (assert).
+
+### TL5-02 · Đo khoảng cách · L5.do-khoang-cach (doi-so, 1 phút)
+
+Nguồn: [Đề cuối HK1 Toán 8, Phòng GD&ĐT huyện Chương Mỹ (đề chung huyện)](https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-8-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html) TL4A.1a, TL4A.1b, TL4A.2
+
+Đề trên máy: Để đo khoảng cách giữa hai vị trí A và B bên bờ hồ, bác Hòa chọn ba điểm C, D, E sao cho C, B, A thẳng hàng, C, D, E thẳng hàng và BD // AE (như hình vẽ). Bác đo được CB = 8 m, CD = 4 m, DE = 6 m.
+
+Hình: C ở góc dưới; C, B, A thẳng hàng (dọc); C, D, E thẳng hàng (xiên 25°); BD // AE; hồ nằm giữa B và A (chữ "hồ" bên trái đoạn BA). Toạ độ đúng tỉ lệ số liệu. Chỉ ghi CB, CD, DE.
+
+| ý | hỏi | kiểu | mảnh · dạng | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|---|
+| – | Tính khoảng cách AB (m). | ans | L1 · L5.do-khoang-cach | 12 | `20` QUEN_TRU; `4` TRON_DOAN; `16/3` DAO_TI_SO |
+
+Đổi gì: Tách từ TL3-02 cũ (ý Thalès thực tế). Giữ hình và cách dựng điểm của đề gốc; đổi số liệu nhỏ (CB = 8, CD = 4, DE = 6) để AB = 12 là số nguyên, không phải làm tròn.
+
+Kiểm tra: Fraction: AB = 8·6/4 = 12; CA = 8·10/4 = 20; trộn: 4; đảo: 16/3. Toạ độ: BD // AE (assert).
+
+### TL5-03 · Đo chiều cao · L5.do-khoang-cach (doi-so, 1 phút)
+
+Nguồn: [Đề cuối HK1 Toán 8, THCS Phan Chu Trinh (phường Giảng Võ)](https://thcs.toanmath.com/2025/12/de-hoc-ki-1-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.html) TL3.1
+
+Đề trên máy: Để đo chiều cao AB của một tòa nhà, người ta lấy các điểm C, D, E như hình bên. Biết DE // BC, AD = 3 m, AE = 4 m, EC = 8 m.
+
+Hình: Tòa nhà AB dựng đứng (A chân, B đỉnh), C trên mặt đất; D trên AB, E trên AC, DE // BC. Vẽ đúng tỉ lệ số liệu mới (AD = 3, AB = 9, AE = 4, AC = 12). Ghi AD, AE, EC.
+
+| ý | hỏi | kiểu | mảnh · dạng | đáp án | đáp án sai → lỗ hổng |
+|---|---|---|---|---|---|
+| – | Tính chiều cao AB của tòa nhà (m). | ans | L1 · L5.do-khoang-cach | 9 | `6` TINH_DB_QUEN_CONG; `1` DAO_TI_SO; `4,5` LECH_CAP |
+
+Đổi gì: Tách từ TL3-03 cũ (ý đo chiều cao tòa nhà). Giữ hình và cách đặt điểm của đề gốc; đổi AD = 3,2; AE = 1,5; EC = 21 thành AD = 3, AE = 4, EC = 8 để AB = 9 (số nguyên, hình vẽ được đúng tỉ lệ).
+
+Kiểm tra: Fraction: AB = 3·12/4 = 9; DB = 6; đảo 3·4/12 = 1; lệch 3·12/8 = 4,5. Toạ độ: DE // BC (assert).
 
 ### TL4-01 · Hình học · T5.chung-minh-hcn, T4.chung-minh-hbh (phat-trien, 2 phút)
 
@@ -349,3 +380,34 @@ Lưu nguyên trong `bai.json` → `y_bo_vong3` (đủ phương án, đáp án sa
 | TL4-03 | b3 | Cặp cạnh đối song song và bằng nhau dùng trong bài là | choice | T4 · T4.chung-minh-hbh | DK và NH |
 | TL4-03 | b4 | Trong lời giải có dòng "DK = MN". Điều này lấy từ đâu? | choice | T4 · T4.chung-minh-hbh | Đã chứng minh ở trên |
 | TL4-03 | b5 | Sắp xếp các dòng để được lời giải ý b) (dòng nào dùng điều gì thì điều đó phải có ở dòng phía trên). | order | T8 · T8.tb-thieu-ly-do | t1 → t2 → t3 → t4 → t5 → t6 |
+
+## Vòng 5 (17/12, chị duyệt; sửa bởi agent kc_nt)
+
+- **TL1-01:** bỏ ý a theo nhận xét của chị ("ý a và b hơi giống nhau, chỉ khác −12x. chỉ dùng ý b thôi"); ý a lưu ở `y_bo` của câu. Đổi số: B = (x + 2)<sup>2</sup> + (1 − x)(1 + x) − 3x = x + 5. Bản cũ là (3x + 2)<sup>2</sup> + (1 − 3x)(1 + 3x) − 12x = 5: hằng số, máy CALC bấm ra. Đáp án sai: 5 − 3x (thiếu 2ab), 5 − x (thiếu hệ số 2), 2x<sup>2</sup> + x + 3 (đảo hiệu hai bình phương), 7x + 5 (cộng thay trừ).
+- **TL1-03 ý a:** đổi số thành (1 − 2x)(1 + 2x) + 3(x<sup>2</sup> + 1) = −x<sup>2</sup> + 4 (bản cũ có 16, 7).
+- **TL1-02:** giữ nguyên.
+- TL3, TL4 không đụng (nhóm hình làm).
+
+Kiểm tra (vòng 5):
+- `/tmp/t8-nt/chkall.mjs` chấm 104 ý gõ của kc_dt, kc_nt, nen_dt, bai (biểu thức bằng `gradeAlg`, ô số bằng bộ chấm ô số): 0 lỗi.
+- sympy xác nhận đáp án mọi câu mới.
+- `node --test toan8/web/test-adapt.mjs`: 8/8.
+- `node toan8/web/sim-adapt.mjs 200`: em vững 21,7 phút; em mất gốc đại số 17,3 phút; em rất mất gốc 16,7 phút.
+
+Sửa bằng `/tmp/t8-nt/v5.py`, sửa thẳng JSON từ bản lưu `/tmp/t8-nt/v5bak/`. Các script dựng cũ (`build.mjs`, `nen.mjs`, `/tmp/t8-dt/build.py`, `/tmp/t8-bai/build.py`) không còn là nguồn: chạy lại sẽ mất sửa vòng 5.
+
+## Vòng 5 (17/12, chị duyệt; phần TL3, TL4, TL5, sửa bởi nhóm hình)
+
+- **TL3 tách đôi** theo nhận xét của chị ("tách 2 câu ra, không liên quan gì giữa ý a và b, mà ý b còn là hình"):
+  - Phần dữ liệu giữ ở BAI:TL3 (`can` S23): 3 bài, mỗi bài 2 ý một thao tác (a đọc/cộng, b phần trăm).
+  - Số liệu nhỏ, đáp số nguyên, không phải làm tròn:
+    - TL3-01: biểu đồ cột kép Tết sẻ chia, đổi thành 30, 40, 60 / 20, 30, 40. Đáp số: tổng 100, Áo ấm 40%.
+    - TL3-02: bảng CLB, đổi sĩ số 8A từ 45 thành 40. Đáp số: 40% và 20%.
+    - TL3-03: giữ nguyên bảng 20, 12, 10, 8. Đáp số: tổng 50, bóng đá 40%.
+- **TL5 mới** (BAI:TL5, `can` L1, `manh` L1, dạng L5): 3 bài Thalès thực tế có hình, tách từ ý b của TL3 cũ. Giữ nguồn và hình; đổi số nhỏ, đáp số nguyên, mỗi cách lập tỉ lệ sai ra một số riêng:
+  - TL5-01 sông: CB = 6, CD = 4, DE = 10. Đáp số AB = 15; sai 21, 9, 2,4.
+  - TL5-02 hồ: CB = 8, CD = 4, DE = 6. Đáp số AB = 12; sai 20, 4, 16/3.
+  - TL5-03 tòa nhà: AD = 3, AE = 4, EC = 8. Đáp số AB = 9; sai 6, 1, 4,5. Hình nay vẽ đúng tỉ lệ.
+- **TL4**: không có số đo, giữ nguyên.
+- Script `/tmp/t8-hinh/bai_tl.py` chỉ thay các câu BAI:TL3 và BAI:TL5, đọc file mới nhất ngay trước khi ghi. Lần đầu ghi xong thì bị một bản ghi khác (khôi phục TL3 cũ) đè lên, nên đã chạy lại lúc 17/12. Các câu TL1, TL2, TL4 và `y_bo` của TL1-01 vẫn giữ nguyên. Chạy lại thì script tự dừng nếu TL5 đã có.
+- Kiểm tra: kiểm hình (chữ không đè nét); kiểm đáp án sai không trùng; `test-adapt` 8/8; `sim-adapt 200` chạy được.

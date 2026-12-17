@@ -5,6 +5,7 @@
 - **Vòng 2** (16/12, sửa sau giải mù): đáp án khớp 46/46 ý; các sửa liệt kê ở mục "Vòng 2".
 - **Vòng 3** (16/12 21h, dò gốc): thêm trường `muc` cho mọi câu, thêm 2 câu mức 1 đầu mỗi vị trí, thêm vị trí **KC:T3**.
 - **Vòng 3b** (16/12, giải mù vòng 3): đáp án khớp 59/59 ý; các sửa thiết kế liệt kê ở mục "Vòng 3b".
+- **Vòng 5** (17/12, founder duyệt: đơn giản hoá): số nhỏ, góc tròn chục, đáp số nguyên; T5-2 nói rõ liên hệ với hình chữ nhật (mục "Vòng 5").
 - **Vòng 4** (16/12 22h, nền lớp 7): thêm KC:T1, KC:S23; xếp câu gõ số lên đầu; tầng nền lớp 7 cho khối hình nằm ở file riêng `nen_hinh.json` (xem `nen_hinh.md`).
 
 Mỗi câu ghi lí do sửa ở trường `sua_vong` (dạng "2 (16/12 giải mù): …", "3 (16/12 dò gốc): …").
@@ -24,7 +25,7 @@ Theo `do_thi.json`, bài dò từ gốc lên. Ở mỗi mảnh, `adapt8.js` hỏ
 | KC:T2 | T2, cần T1 (nền N_GOC) | T2-05 (góc hình thang cân, gõ số), T2-04 (hình thang có hai đường chéo bằng nhau là hình gì) | T2-01, T2-02, T2-03 |
 | KC:T4 | T4, cần T3 | T4-04 (hai cặp cạnh song song là hình gì), T4-05 (đã có AB // CD, cần thêm điều kiện gì) | T4-01, T4-02, T4-03 |
 | KC:T5 | T5, cần T4 | T5-05 (hình bình hành có đường chéo bằng nhau), T5-06 (định nghĩa hình chữ nhật) | T5-01, T5-02, T5-03, T5-04 |
-| KC:T5-2 | T5 | T5b-01 (AM từ cạnh huyền), T5b-02 (cạnh huyền từ trung tuyến) | T5b-03, T5b-04 |
+| KC:T5-2 | T5 (vị trí đầu của mảnh T5 trong do_thi.json) | T5b-01 (hình chữ nhật ABDC: AM là nửa đường chéo BC = 10), T5b-02 (cạnh huyền từ trung tuyến, nét đứt hình chữ nhật) | T5b-03, T5b-04 |
 | KC:T6 | T6, cần T4 | T6-04 (đường chéo là phân giác ⇒ AB = AD), T6-05 (chọn tứ giác là hình thoi) | T6-01, T6-02, T6-03 |
 | KC:T7 | T7, cần T5 và T6 | T7-04 (hình chữ nhật có hai cạnh kề bằng nhau), T7-05 (hình thoi cần thêm gì) | T7-01, T7-02, T7-03 |
 | KC:L1 | L1, không cần mảnh nào (nền N_TLT) | L1-05 (tỉ số hai đoạn khác đơn vị, gõ số), L1-04 (ΔSHK: SM/MH bằng tỉ số nào, không số) | L1-01, L1-02, L1-03 |
@@ -73,6 +74,50 @@ Gốc của T4, T5, T6. Câu đề thật của T3 chỉ có mô tả (Lê Quý 
 - **T3-02** (mức 1): AC = 10, BD = 6, gõ OB = 3. Nguồn Ngô Sĩ Liên TN6 ý B. Đáp án sai: 5 (coi hai đường chéo bằng nhau), 6 (không chia đôi), 8.
 - **T3-03** (mức 2): mặt kính hình bình hành, AB = 60, chu vi 200, gõ BC = 40. Nguồn Lê Quý Đôn GK, chỉ có mô tả. Đáp án sai: 70 (quên cạnh đối), 50 (chia 4), 140.
 
+## Vòng 5 · founder 17/12: đơn giản hoá (ít bước, số nhỏ)
+
+Founder nhận xét câu đang khó quá so với mục tiêu dò gốc, nên áp quy tắc sau.
+
+**Mọi câu mức 1 và câu đầu mỗi vị trí:**
+- đúng một thao tác;
+- số nguyên nhỏ (độ dài ≤ 20; góc tròn chục);
+- đề ngắn;
+- sai không do tính nhẩm: mỗi đáp án sai vẫn ứng với một lỗ hổng kiến thức.
+
+**Câu mức 2:** tối đa 2–3 bước.
+
+| Câu | Trước | Sau |
+|---|---|---|
+| T3-01 | Â = 65° | Â = 70°, đáp số 110 |
+| T3-03 (mức 2) | AB = 60, chu vi 200 | AB = 6 dm, chu vi 20 dm, BC = 4 |
+| T2-05 | Â = 115° | Â = 110°; thêm hai đáp án sai có mã |
+| **T5b-01** | Tam giác vuông 5–12–13, AM = 6,5 | Hình chữ nhật ABDC có hai đường chéo cắt nhau tại M, BC = 10, hỏi AM = 5. Lời giải nói rõ AM là nửa đường chéo, tức trung tuyến ứng với cạnh huyền của tam giác vuông ABC |
+| T5b-02 | DI = 4,5 | DI = 6, EF = 12; nét đứt dựng hình chữ nhật DEGF |
+| T5b-03 (mức 2) | Góc C = 42° | Góc C = 40°; nét đứt dựng hình chữ nhật ABDC |
+| L1-05 | AB = 30 cm, CD = 1,2 m | AB = 20 cm, CD = 1 m, đáp số 1/5 |
+| L1-01 (mức 2) | AD = 6, AE = 4 (DB = 4,5) | Trở về số đề gốc AD = 4, AE = 6, EC = 3, DB = 2 |
+| L1-03 (mức 2) | AB = 7,5 | AM = 2, AN = 3, NC = 6, AB = 6 |
+| L3-01 | DE = 4,5 | DE = 6, BC = 12 |
+| L3-02 | 50, 44, 36 | 14, 12, 16, DE = 8 |
+| L3-03 (mức 2) | EF = 3,5 | EF = 4, NP = 8 |
+| L4-03 | AB = 6, AC = 4,5 | AB = 8, AC = 6 (vẫn 3/4); BC = 7 |
+| L4-01 (mức 2) | DC = 7,5 | BD = 4, DC = 6 |
+| L4-02 (mức 2) | 30, 50, 64 | 60, 100, 80, đáp số 30 và 50 |
+| S23-03 (mức 2) | 37,5% | Bảng 10, 5, 3, 2, đáp số 50% |
+
+**Hình** (kiểm lại theo cách web đặt chữ: 0 lỗi):
+- T5b-01: hình chữ nhật vẽ xoay 30° để tên M ở giao hai đường chéo không đè nét.
+- T5b-02, T5b-03: không vẽ nét đứt qua I, M (chữ sẽ đè).
+- L1-01, L1-03: xoay 50°. L4-03: xoay −70°. L4-02: xoay −90°.
+
+**Tầng nền** (`nen_hinh.json`) áp cùng quy tắc: xem `nen_hinh.md`.
+
+**Phần 2:** TL3 tách thành TL3 (dữ liệu) và TL5 (Thalès thực tế); xem `bai.md`.
+
+**Kiểm:**
+- `node --test toan8/web/test-adapt.mjs`: 8/8 pass.
+- `node toan8/web/sim-adapt.mjs 200`: em vững 21,9 phút; em rất mất gốc 16,7 phút.
+
 ## Vòng 4 · nền lớp 7, thêm T1 và S23, câu gõ số lên đầu
 
 **KC:T1** (tổng các góc của tứ giác; nền N_TG):
@@ -105,7 +150,7 @@ S23-03 dùng `bang` `{cot[], dong[][]}` như lớp 6.
 - T1, T3, T5-2, L3, L4, S23 vốn đã bắt đầu bằng câu gõ số.
 - T4, T5, T6, T7, S1 là câu nhận biết tên hình, dấu hiệu, loại dữ liệu: không có câu gõ số đúng ý, nên giữ trắc nghiệm.
 
-**Mảnh T5** có hai vị trí ['KC:T5', 'KC:T5-2'] trong `do_thi.json`, nên câu đầu đang là T5-05 (trắc nghiệm). Muốn câu gõ T5b-01 đứng đầu thì đổi thứ tự `vi_tri` trong `do_thi.json`; file đó không thuộc phần tôi sửa.
+**Mảnh T5**: `do_thi.json` (vòng 5) đã đặt KC:T5-2 trước KC:T5, nên câu đầu của mảnh là T5b-01 (gõ số).
 
 ## Vòng 3b · sửa sau giải mù vòng 3
 1. **T2-03**: năm phương án cùng một khuôn "HD // AC và …", chỉ khác điều kiện thứ hai. Có 3/5 phương án đúng, và độ dài không còn lộ đáp án.

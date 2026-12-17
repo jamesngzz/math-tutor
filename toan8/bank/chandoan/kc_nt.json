@@ -48,11 +48,11 @@
     "do_tin_cay": "nguyen-van",
     "ghi_chu_nguon": "de.json de[6] TL1.1a; dang.json khop: P1.ntc-don-thuc; độ tin cậy đề: cao."
    },
-   "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên. Đề kiểu B (Lý Sơn) nhưng dạng giống hệt kiểu A. Chọn vì hạng tử 6x bằng đúng nhân tử chung: bẫy \"quên số 1\" (6x(2x)) mà P1-01, P1-02 không có.",
+   "quan_he": "doi-so",
+   "da_doi": "Giữ nguyên. Đề kiểu B (Lý Sơn) nhưng dạng giống hệt kiểu A. Chọn vì hạng tử 6x bằng đúng nhân tử chung: bẫy \"quên số 1\" (6x(2x)) mà P1-01, P1-02 không có. Vòng 5 (17/12): hệ số nhỏ (tối đa 4); giữ hai bẫy của câu gốc: quên số 1 và chưa triệt để.",
    "ban_giay": "Tự luận: phân tích 12x<sup>2</sup> + 6x.",
    "tren_may": "Gõ dạng tích, chấm nhân tử. 6x·2x không bằng đa thức gốc nên máy dò ra mã QUEN_SO_1.",
-   "de_bai": "Phân tích đa thức thành nhân tử: 12x<sup>2</sup> + 6x.",
+   "de_bai": "Phân tích đa thức thành nhân tử: 4x<sup>2</sup> + 2x.",
    "hinh": null,
    "y": [
     {
@@ -60,44 +60,39 @@
      "kieu": "alg",
      "cham": "nhan-tu",
      "chap_nhan": [
-      "6x(2x+1)",
-      "6x(1+2x)",
-      "(2x+1)6x",
-      "6.x.(2x+1)"
+      "2x(2x+1)",
+      "2x(1+2x)",
+      "(2x+1)2x",
+      "2x (2x + 1)"
      ],
      "hoi": "Phân tích đa thức thành nhân tử.",
-     "goc": "12x^2 + 6x",
-     "dap_an": "6x(2x + 1)",
+     "goc": "4x^2 + 2x",
+     "dap_an": "2x(2x + 1)",
      "loi_giai": [
-      "Nhân tử chung: ƯCLN(12; 6) = 6, biến x → 6x.",
-      "12x<sup>2</sup> : 6x = 2x; 6x : 6x = 1 (không phải 0).",
-      "12x<sup>2</sup> + 6x = 6x(2x + 1)."
+      "Nhân tử chung: ƯCLN(4; 2) = 2, biến x → 2x.",
+      "4x<sup>2</sup> : 2x = 2x; 2x : 2x = 1 (không phải 0).",
+      "4x<sup>2</sup> + 2x = 2x(2x + 1)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "6x(2x)",
+       "dap_an": "2x·2x",
        "ma": "QUEN_SO_1",
-       "lo_hong": "Rút cả hạng tử 6x ra ngoài rồi để trống (coi 6x : 6x = 0)."
+       "lo_hong": "Rút cả hạng tử 2x ra ngoài rồi để trống (coi 2x : 2x = 0)."
       },
       {
-       "dap_an": "6x(2x + 6)",
+       "dap_an": "2x(2x + 2)",
        "ma": "KHONG_CHIA_HANG_TU",
-       "lo_hong": "Đặt 6x ra ngoài nhưng chỉ chia hạng tử đầu, giữ nguyên hệ số hạng tử sau."
+       "lo_hong": "Đặt 2x ra ngoài nhưng không chia hạng tử sau."
       },
       {
-       "dap_an": "3x(4x + 2)",
+       "dap_an": "x(4x + 2)",
        "ma": "CHUA_TRIET_DE",
-       "lo_hong": "Lấy ước chung 3 thay vì ƯCLN 6."
+       "lo_hong": "Chỉ đặt x ra ngoài, quên hệ số chung 2."
       },
       {
-       "dap_an": "6(2x^2 + x)",
+       "dap_an": "2(2x^2 + x)",
        "ma": "CHUA_TRIET_DE",
-       "lo_hong": "Chỉ đặt hệ số 6, quên biến chung x."
-      },
-      {
-       "dap_an": "x(12x + 6)",
-       "ma": "CHUA_TRIET_DE",
-       "lo_hong": "Chỉ đặt x ra ngoài, quên hệ số chung 6."
+       "lo_hong": "Chỉ đặt 2, quên biến chung x."
       }
      ],
      "manh": "P1",
@@ -107,9 +102,9 @@
    "kieu_hong": [
     "Bài chẩn đoán ghi \"được dùng máy tính cầm tay\" ở đầu bài; máy không làm hộ phân tích nhân tử (CALC chỉ giúp thử lại một dạng em đã gõ)."
    ],
-   "phut": 0.75,
+   "phut": 0.5,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): mức 1 (đầu KC:P1): đặt nhân tử chung đơn thức một biến, một thao tác; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Thêm đáp án sai chưa triệt để x(12x + 6) (mã CHUA_TRIET_DE). Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): hệ số nhỏ (tối đa 4); giữ hai bẫy của câu gốc: quên số 1 và chưa triệt để. Trước: 12x<sup>2</sup> + 6x. | 3 (16/12 dò gốc): mức 1 (đầu KC:P1): đặt nhân tử chung đơn thức một biến, một thao tác; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Thêm đáp án sai chưa triệt để x(12x + 6) (mã CHUA_TRIET_DE). Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 12x<sup>2</sup> + 6x) — đáp án ok; 4 cách gõ chấp nhận đều ok; 5 đáp án sai ra đúng mã (QUEN_SO_1, KHONG_CHIA_HANG_TU, CHUA_TRIET_DE, CHUA_TRIET_DE, CHUA_TRIET_DE)"
   },
   {
@@ -178,7 +173,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): mức 1 (thứ hai của KC:P1): đặt nhân tử chung đơn thức hai biến, một thao tác; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử hoặc 4 hạng tử của bài nhóm, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): mức 1 (thứ hai của KC:P1): đặt nhân tử chung đơn thức hai biến, một thao tác; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 10x + 5x<sup>2</sup>y) — đáp án ok; 5 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (CHUA_TRIET_DE, CHUA_TRIET_DE, CHIA_SAI_LUY_THUA)"
   },
   {
@@ -390,7 +385,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): mức 1 (đầu KC:P2): bình phương một hiệu; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử hoặc 4 hạng tử của bài nhóm, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): mức 1 (đầu KC:P2): bình phương một hiệu; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> − 6x + 9) — đáp án ok; 4 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (SAI_DAU, KHONG_KHAI_CAN, NHAM_HIEU_HAI_BINH_PHUONG)"
   },
   {
@@ -460,7 +455,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): mức 1 (thứ hai của KC:P2): hiệu hai bình phương có hệ số; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử hoặc 4 hạng tử của bài nhóm, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): mức 1 (thứ hai của KC:P2): hiệu hai bình phương có hệ số; phut 1 → 0,75. | vòng 2 (16/12 giải mù): Lời hỏi dùng đúng câu đề \"Phân tích đa thức thành nhân tử.\" Số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc 9x<sup>2</sup> − 4) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (KHONG_KHAI_CAN, KHAI_CAN_THIEU_HE_SO, KHAI_CAN_THIEU_SO, NHAM_BINH_PHUONG_HIEU)"
   },
   {
@@ -722,7 +717,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): câu mới, mức 1 (đầu KC:P3): x<sup>2</sup> − 5x + xy − 5y (Nguyễn Trường Tộ), nhóm theo thứ tự là có nhân tử chung.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): KC:P3 nay là mảnh \"một câu\" (do_thi.json): câu này là câu duy nhất được hỏi (nhóm 4 hạng tử, hệ số ≤ 5, có nhân tử chung ngay). KC:P3-2 toàn mức 2 (trả lời nhận xét \"trùng với P3?\": P3-2 là nhóm thành hằng đẳng thức, chỉ để tự luyện). | 5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử hoặc 4 hạng tử của bài nhóm, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): câu mới, mức 1 (đầu KC:P3): x<sup>2</sup> − 5x + xy − 5y (Nguyễn Trường Tộ), nhóm theo thứ tự là có nhân tử chung.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> − 5x + xy − 5y) — đáp án ok; 3 cách gõ chấp nhận đều ok; 3 đáp án sai ra đúng mã (SAI_DAU, NHAN_THAY_CONG, CHUA_PHAN_TICH)"
   },
   {
@@ -791,7 +786,7 @@
    ],
    "phut": 0.75,
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): câu mới, mức 1 (thứ hai của KC:P3): x<sup>2</sup> − xy + 9x − 9y (Giảng Võ 2 TN4), đổi trắc nghiệm sang gõ.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử hoặc 4 hạng tử của bài nhóm, kết quả ngắn): đạt, giữ nguyên. | 3 (16/12 dò gốc): câu mới, mức 1 (thứ hai của KC:P3): x<sup>2</sup> − xy + 9x − 9y (Giảng Võ 2 TN4), đổi trắc nghiệm sang gõ.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý (một ý): gradeAlg(nhan-tu, gốc x<sup>2</sup> − xy + 9x − 9y) — đáp án ok; 3 cách gõ chấp nhận đều ok; 4 đáp án sai ra đúng mã (SAI_DAU_NHAN_TU_CON_LAI, SAI_DAU_NHAN_TU_CHUNG, SAI_DAU_CA_HAI, CHUA_PHAN_TICH)"
   },
   {
@@ -1473,47 +1468,44 @@
     "ghi_chu_nguon": "de.json de[17] TL2a; dang.json khop: P4.ntc / ntc-don-thuc; độ tin cậy đề: trung bình."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Tách bước sau khi đặt nhân tử chung của bài tìm x 18x<sup>2</sup> − 6x = 0: cho sẵn tích 6x(3x − 1) = 0, em gõ mọi giá trị của x (một ô chung như TL2 ý b2, không báo trước số nghiệm, A10). Câu mức 1 đầu tiên của P4 (vòng 4): một thao tác \"tích bằng 0 ⇒ mỗi thừa số bằng 0\", không cần P1.",
+   "da_doi": "Tách bước sau khi đặt nhân tử chung của bài tìm x 18x<sup>2</sup> − 6x = 0: cho sẵn tích 6x(3x − 1) = 0, em gõ mọi giá trị của x (một ô chung như TL2 ý b2, không báo trước số nghiệm, A10). Câu mức 1 đầu tiên của P4 (vòng 4): một thao tác \"tích bằng 0 ⇒ mỗi thừa số bằng 0\", không cần P1. Vòng 5 (17/12): số nguyên nhỏ, không phân số (như ví dụ của điều phối); vẫn đo \"tích bằng 0 ⇒ mỗi thừa số bằng 0\".",
    "ban_giay": "Bước giải hai trường hợp của bài tìm x (0,25–0,5 điểm).",
    "tren_may": "Gõ tất cả giá trị của x trong một ô, cách nhau bởi dấu ; (nhận {…}, thứ tự bất kì).",
-   "de_bai": "Tìm x, biết 6x(3x − 1) = 0.",
+   "de_bai": "Tìm x, biết x(x − 5) = 0.",
    "hinh": null,
    "y": [
     {
      "nhan": "",
      "hoi": "Gõ tất cả các giá trị của x, cách nhau bởi dấu ;",
      "kieu": "ans",
-     "dap_an": "0; 1/3",
+     "dap_an": "0; 5",
      "chap_nhan": [
-      "1/3; 0",
-      "{0; 1/3}",
-      "0;1/3",
-      "x = 0; x = 1/3"
+      "5; 0",
+      "{0; 5}",
+      "0;5",
+      "0 ; 5",
+      "x = 0; x = 5",
+      "0, 5"
      ],
      "loi_giai": [
-      "6x(3x − 1) = 0 ⇒ 6x = 0 hoặc 3x − 1 = 0.",
-      "x = 0 hoặc x = 1/3."
+      "x(x − 5) = 0 ⇒ x = 0 hoặc x − 5 = 0.",
+      "x = 0 hoặc x = 5."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "1/3",
+       "dap_an": "5",
        "ma": "THIEU_NGHIEM_0",
-       "lo_hong": "Bỏ trường hợp 6x = 0 (như khi chia hai vế cho x)."
+       "lo_hong": "Bỏ trường hợp x = 0 (như khi chia hai vế cho x)."
       },
       {
-       "dap_an": "0; 3",
-       "ma": "NGHICH_DAO",
-       "lo_hong": "3x − 1 = 0 ⇒ x = 3 (chia ngược)."
-      },
-      {
-       "dap_an": "0; −1/3",
+       "dap_an": "0; −5",
        "ma": "SAI_DAU_NGHIEM",
-       "lo_hong": "Chuyển vế sai dấu: 3x − 1 = 0 ⇒ x = −1/3."
+       "lo_hong": "Chuyển vế sai dấu: x − 5 = 0 ⇒ x = −5."
       },
       {
-       "dap_an": "−6; 1/3",
-       "ma": "CHUYEN_VE_HE_SO",
-       "lo_hong": "6x = 0 ⇒ x = −6 (chuyển hệ số sang vế phải như một số hạng)."
+       "dap_an": "0",
+       "ma": "CHI_XET_THUA_SO_DAU",
+       "lo_hong": "Chỉ xét thừa số đầu x = 0."
       }
      ],
      "manh": "P4",
@@ -1526,7 +1518,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, mức 1 đầu tiên của KC:P4 (gõ, đặt trước câu trắc nghiệm P4-05). | 3 (16/12 dò gốc): câu mới, mức 1 đầu tiên của KC:P4: gõ các giá trị của x từ tích có sẵn 6x(3x − 1) = 0 (Đông Mỹ), đặt trước câu trắc nghiệm. | vòng 2 (16/12 giải mù): số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): số nguyên nhỏ, không phân số (như ví dụ của điều phối); vẫn đo \"tích bằng 0 ⇒ mỗi thừa số bằng 0\". Trước: 6x(3x − 1) = 0 (nghiệm 1/3). | 4 (16/12 nền lớp 7): câu mới, mức 1 đầu tiên của KC:P4 (gõ, đặt trước câu trắc nghiệm P4-05). | 3 (16/12 dò gốc): câu mới, mức 1 đầu tiên của KC:P4: gõ các giá trị của x từ tích có sẵn 6x(3x − 1) = 0 (Đông Mỹ), đặt trước câu trắc nghiệm. | vòng 2 (16/12 giải mù): số mũ viết <sup> ở mọi chỗ hiển thị, ^ ở trường máy chấm đọc.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). "
   },
   {
@@ -1592,7 +1584,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): nay là câu mức 1 thứ hai của KC:P4, sau câu gõ P4-08. | 3b (16/12 giải mù): phương án đổi thành 4 tập cùng hai phần tử theo lưới dấu 2×2 ({4; −7} đúng, {−4; 7}, {4; 7}, {−4; −7}); bỏ {4}, {−7} vì là tập con của đáp án nên đoán được. | 3 (16/12 dò gốc): câu mới (vòng 3), mức 1 thứ hai của KC:P4 từ vòng 4: cho sẵn tích (x − 4)(x + 7) = 0 (rút gọn từ câu Thực Nghiệm), chọn tập nghiệm, một ý.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): đã kiểm theo quy tắc câu mức 1 (một thao tác, hệ số ≤ 10, số mũ ≤ 3, ≤ 3 hạng tử hoặc 4 hạng tử của bài nhóm, kết quả ngắn): đạt, giữ nguyên. | 4 (16/12 nền lớp 7): nay là câu mức 1 thứ hai của KC:P4, sau câu gõ P4-08. | 3b (16/12 giải mù): phương án đổi thành 4 tập cùng hai phần tử theo lưới dấu 2×2 ({4; −7} đúng, {−4; 7}, {4; 7}, {−4; −7}); bỏ {4}, {−7} vì là tập con của đáp án nên đoán được. | 3 (16/12 dò gốc): câu mới (vòng 3), mức 1 thứ hai của KC:P4 từ vòng 4: cho sẵn tích (x − 4)(x + 7) = 0 (rút gọn từ câu Thực Nghiệm), chọn tập nghiệm, một ý.",
    "kiem_tra": "Tự kiểm bằng /tmp/t8-nt/build.mjs (máy chấm thật toan8/web/src/poly8.js gradeAlg, khai triển chính xác). ý : choice 4 phương án, 1 đúng; đoán theo hình thức (giống nhất/lạc nhất/dài nhất/ngắn nhất) trúng: không"
   },
   {

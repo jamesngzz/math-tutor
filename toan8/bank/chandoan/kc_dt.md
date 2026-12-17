@@ -152,3 +152,47 @@ Sửa thẳng `kc_dt.json` bằng `/tmp/t8-nt/dt4.py`, không qua `/tmp/t8-dt/bu
 **Kiểm các mảnh còn lại:** câu mức 1 đầu tiên đều một thao tác, giữ nguyên. Cụ thể: D4-02 2y<sup>2</sup>(3x<sup>2</sup> − xy), D5-03 chia đơn thức, H1-2-01 điền đơn thức, H2-01 x<sup>2</sup> − 9, H3-05 (x + 3)<sup>3</sup>, H4-02 (x − 3)(x<sup>2</sup> + 3x + 9).
 
 **Kiểm tra:** `/tmp/t8-nt/chkall.mjs` chấm mọi ý `alg` của kc_dt bằng `gradeAlg` và mọi ý `ans` bằng bộ chấm ô số: 0 lỗi.
+
+## Vòng 5 (17/12, chị duyệt: đơn giản hoá)
+
+**Quy tắc cho câu mức 1 và câu đầu mỗi vị trí:**
+- đúng một thao tác;
+- hệ số ≤ 10 (ưu tiên 1–5), số mũ ≤ 3, ≤ 3 hạng tử;
+- không phân số hay số âm, trừ khi đó chính là thứ cần đo;
+- kết quả ngắn.
+
+Mỗi đáp án sai vẫn ứng với một lỗ hổng kiến thức. Mọi câu sửa có `sua_vong` "5 (17/12 founder: đơn giản hoá): …".
+
+| Câu | Trước | Sau |
+|---|---|---|
+| D1-05 (đầu D1) | Thu gọn 4x<sup>2</sup>y·2x<sup>3</sup>y<sup>2</sup> | "Kết quả sau khi thu gọn của đơn thức 2x<sup>2</sup>y·3x là" (lời dẫn đúng cách đề Hát Môn hỏi, theo nhận xét KC:D1) → 6x<sup>3</sup>y |
+| D1-06 | Bậc của −5x<sup>2</sup>y<sup>3</sup>z<sup>4</sup> | Bậc của x<sup>2</sup>y<sup>3</sup> → 5 |
+| D1-04 (đầu D2) | T = 3a<sup>2</sup>b + 5ab − 7a<sup>2</sup>b − 2ab + 1 | 3x<sup>2</sup>y + xy − x<sup>2</sup>y → 2x<sup>2</sup>y + xy |
+| D2-02 | Bậc của 7x<sup>3</sup>y<sup>3</sup>z<sup>2</sup> − 3x<sup>2</sup>z + 2y | Bậc của x<sup>3</sup>y<sup>2</sup> − 3xy + 2 → 5 |
+| D2-03 (mức 2) | 3x<sup>2</sup>y − (1/4)xy<sup>2</sup> tại x = −2, y = 1/3 (73/18) | x<sup>2</sup>y − xy<sup>2</sup> tại x = −1, y = 3 → 12 |
+| D3-04 (đầu D3) | P + Q, mỗi đa thức 3 hạng tử | (2x<sup>2</sup>y + xy) + (x<sup>2</sup>y − 3xy) → 3x<sup>2</sup>y − 2xy |
+| D3-01 | (xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup> − 2) − (xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1) | (2x<sup>2</sup> + 3x) − (x<sup>2</sup> − x) → x<sup>2</sup> + 4x |
+| D4-02 (đầu D4) | 2y<sup>2</sup>(3x<sup>2</sup> − xy) | 2x(x + 3y) |
+| D5-03 (đầu D5) | (−12x<sup>6</sup>y<sup>4</sup>) : (4x<sup>3</sup>y) | 6x<sup>3</sup>y<sup>2</sup> : 2xy |
+| D5-02 | (3x<sup>3</sup>y<sup>5</sup> − 6x<sup>2</sup>y<sup>2</sup> + 3xy) : 3xy | (6x<sup>3</sup> + 3x) : 3x |
+| H1-05 (đầu H1, chị "cần sửa") | (x + 2)<sup>2</sup> | "Khai triển hằng đẳng thức (x + 3)<sup>2</sup>". **Lý do:** với b = 2 thì 2<sup>2</sup> = 2·2 = 4, nên lỗi "bình phương thành nhân 2" không lộ ra, và số 4 của 4x trùng số hạng 4. Với (x + 3)<sup>2</sup>, mỗi lỗi (thiếu 2ab, thiếu hệ số 2, 3<sup>2</sup> = 6, sai dấu) ra một đa thức riêng. |
+| H3-05 (câu duy nhất của mảnh H3) | (x + 3)<sup>3</sup> (số 27) | (x + 1)<sup>3</sup> |
+| H3-01 (mức 2) | (2x + 3y)<sup>3</sup> | (2x + 1)<sup>3</sup> |
+| H4-02 (đầu KC:H4, mức 2) | (x − 3)(x<sup>2</sup> + 3x + 9) | (x − 2)(x<sup>2</sup> + 2x + 4) |
+
+**Đổi mức:** H3-02, H4-02, H4-03 xuống mức 2, vì H3 và H4 nay là một mảnh "một câu".
+
+**Đã kiểm, giữ nguyên:** H1-01, H1-02, H1-2-01, H1-2-02, H2-01, H2-03, D4-05.
+
+**Trả lời nhận xét của chị:**
+- **D3 khác D2:** D2 là thu gọn MỘT đa thức (bậc, giá trị). D3 là cộng, trừ HAI đa thức có ngoặc. Câu D3 nay viết rõ hai ngoặc.
+- **H1-2 khác H1:** H1 là khai triển, chiều thuận. H1-2 là viết thành bình phương hoặc điền hạng tử, chiều ngược, cần cho phân tích nhân tử.
+- **Chữ `<sup>` hiện thô trong lời giải (KC:D1):** dữ liệu đúng chuẩn `<sup>`; nếu bảng duyệt hiện thô thì lỗi ở chỗ hiển thị lời giải, cần dùng `rich()` như phương án.
+
+Kiểm tra (vòng 5):
+- `/tmp/t8-nt/chkall.mjs` chấm 104 ý gõ của kc_dt, kc_nt, nen_dt, bai (biểu thức bằng `gradeAlg`, ô số bằng bộ chấm ô số): 0 lỗi.
+- sympy xác nhận đáp án mọi câu mới.
+- `node --test toan8/web/test-adapt.mjs`: 8/8.
+- `node toan8/web/sim-adapt.mjs 200`: em vững 21,7 phút; em mất gốc đại số 17,3 phút; em rất mất gốc 16,7 phút.
+
+Sửa bằng `/tmp/t8-nt/v5.py`, sửa thẳng JSON từ bản lưu `/tmp/t8-nt/v5bak/`. Các script dựng cũ (`build.mjs`, `nen.mjs`, `/tmp/t8-dt/build.py`, `/tmp/t8-bai/build.py`) không còn là nguồn: chạy lại sẽ mất sửa vòng 5.

@@ -45,7 +45,7 @@
    "quan_he": "phat-trien",
    "muc": 1,
    "phut": 0.5,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này) | 5 (17/12 founder: đơn giản hoá): góc 60° (tròn chục)",
    "id": "NEN-GOC-01",
    "vi_tri": "NEN:GOC",
    "dang": "N_GOC.so-le-trong",
@@ -60,17 +60,17 @@
    },
    "da_doi": "Câu gốc là bài hình nhiều ý (phân giác, chứng minh song song, tính góc). Tách đúng một thao tác: biết a // b và một góc, gõ góc so le trong.",
    "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số đo góc x. Mỗi lỗi một số: 115 (lấy bù), 25 (lấy phụ), 295 (lấy 360° − 65°).",
+   "tren_may": "Gõ số đo góc x. Mỗi lỗi một số: 120 (lấy bù), 30 (lấy phụ), 300 (lấy 360° − 60°).",
    "de_bai": "Cho hình vẽ, biết a // b. Tính x (độ).",
    "hinh": {
-    "mo_ta": "Hai đường thẳng a // b (ghi trong đề) bị đường thẳng c cắt tại A (trên a) và B (trên b). Tại A ghi góc 65° (giữa tia về bên trái của a và tia AB). Tại B ghi x (giữa tia về bên phải của b và tia BA): cặp góc so le trong. Giao điểm A, B không ghi tên (đề không cần; ghi vào thì chữ kẹt giữa bốn tia).",
+    "mo_ta": "Hai đường thẳng a // b (ghi trong đề) bị đường thẳng c cắt tại A (trên a) và B (trên b). Tại A ghi góc 60° (giữa tia về bên trái của a và tia AB). Tại B ghi x (giữa tia về bên phải của b và tia BA): cặp góc so le trong. Giao điểm A, B không ghi tên (đề không cần; ghi vào thì chữ kẹt giữa bốn tia).",
     "diem": {
      "A": [
       3.2,
       2.4
      ],
      "B": [
-      2.081,
+      1.814,
       0
      ],
      "a1": [
@@ -90,12 +90,12 @@
       0
      ],
      "c1": [
-      3.665,
-      3.397
+      3.75,
+      3.353
      ],
      "c2": [
-      1.616,
-      -0.997
+      1.264,
+      -0.953
      ]
     },
     "an_ten": [
@@ -143,7 +143,7 @@
       "dinh": "A",
       "tu": "a1",
       "den": "B",
-      "text": "65°"
+      "text": "60°"
      },
      {
       "dinh": "B",
@@ -172,29 +172,29 @@
      "nhan": "",
      "hoi": "x = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "65",
+     "dap_an": "60",
      "chap_nhan": [
-      "65°",
-      "65 độ"
+      "60°",
+      "60 độ"
      ],
      "loi_giai": [
-      "Hai góc ở vị trí so le trong, a // b nên x = 65°."
+      "Hai góc ở vị trí so le trong, a // b nên x = 60°."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "115",
+       "dap_an": "120",
        "ma": "SO_LE_LA_BU",
        "lo_hong": "Coi hai góc so le trong là bù nhau (nhầm với trong cùng phía)."
       },
       {
-       "dap_an": "25",
+       "dap_an": "30",
        "ma": "LAY_PHU",
-       "lo_hong": "Lấy 90° − 65° (nhầm bù với phụ)."
+       "lo_hong": "Lấy 90° − 60° (nhầm bù với phụ)."
       },
       {
-       "dap_an": "295",
+       "dap_an": "300",
        "ma": "TRU_360",
-       "lo_hong": "Lấy 360° − 65°."
+       "lo_hong": "Lấy 360° − 60°."
       }
      ],
      "manh": "N_GOC",
@@ -204,7 +204,7 @@
    "kieu_hong": [
     "Một thao tác; tên hai đường a, b, c ghi cạnh đường."
    ],
-   "kiem_tra": "Toạ độ: c nghiêng 65°; góc (a1, A, B) = góc (b2, B, A) = 65,0° (đo lại)."
+   "kiem_tra": "Toạ độ: c nghiêng 60°; góc (a1, A, B) = góc (b2, B, A) = 60,0° (đo lại)."
   },
   {
    "quan_he": "phat-trien",
@@ -375,7 +375,7 @@
    "quan_he": "phat-trien",
    "muc": 1,
    "phut": 0.5,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này) | 5 (17/12 founder: đơn giản hoá): góc 80° (tròn chục), đáp số 100",
    "id": "NEN-GOC-03",
    "vi_tri": "NEN:GOC",
    "dang": "N_GOC.trong-cung-phia",
@@ -390,17 +390,17 @@
    },
    "da_doi": "Tách một thao tác: biết a // b và một góc, gõ góc trong cùng phía (bù với góc đã cho).",
    "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 72 (coi bằng nhau), 18 (lấy phụ), 288.",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 80 (coi bằng nhau), 10 (lấy phụ), 280.",
    "de_bai": "Cho hình vẽ, biết a // b. Tính x (độ).",
    "hinh": {
-    "mo_ta": "a // b, c cắt a tại A, b tại B. Tại A ghi 72° (giữa tia sang trái của a và tia AB); tại B ghi x (giữa tia BA và tia sang trái của b): cặp góc trong cùng phía. Giao điểm A, B không ghi tên (đề không cần; ghi vào thì chữ kẹt giữa bốn tia).",
+    "mo_ta": "a // b, c cắt a tại A, b tại B. Tại A ghi 80° (giữa tia sang trái của a và tia AB); tại B ghi x (giữa tia BA và tia sang trái của b): cặp góc trong cùng phía. Giao điểm A, B không ghi tên (đề không cần; ghi vào thì chữ kẹt giữa bốn tia).",
     "diem": {
      "A": [
       3.2,
       2.4
      ],
      "B": [
-      2.42,
+      2.777,
       0
      ],
      "a1": [
@@ -420,12 +420,12 @@
       0
      ],
      "c1": [
-      3.54,
-      3.446
+      3.391,
+      3.483
      ],
      "c2": [
-      2.08,
-      -1.046
+      2.586,
+      -1.083
      ]
     },
     "an_ten": [
@@ -473,7 +473,7 @@
       "dinh": "A",
       "tu": "a1",
       "den": "B",
-      "text": "72°"
+      "text": "80°"
      },
      {
       "dinh": "B",
@@ -502,29 +502,29 @@
      "nhan": "",
      "hoi": "x = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "108",
+     "dap_an": "100",
      "chap_nhan": [
-      "108°",
-      "108 độ"
+      "100°",
+      "100 độ"
      ],
      "loi_giai": [
-      "Hai góc ở vị trí trong cùng phía, a // b nên bù nhau: x = 180° − 72° = 108°."
+      "Hai góc ở vị trí trong cùng phía, a // b nên bù nhau: x = 180° − 80° = 100°."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "72",
+       "dap_an": "80",
        "ma": "TRONG_CUNG_PHIA_BANG",
        "lo_hong": "Coi hai góc trong cùng phía bằng nhau (nhầm với so le trong)."
       },
       {
-       "dap_an": "18",
+       "dap_an": "10",
        "ma": "LAY_PHU",
-       "lo_hong": "Lấy 90° − 72°."
+       "lo_hong": "Lấy 90° − 80°."
       },
       {
-       "dap_an": "288",
+       "dap_an": "280",
        "ma": "TRU_360",
-       "lo_hong": "Lấy 360° − 72°."
+       "lo_hong": "Lấy 360° − 80°."
       }
      ],
      "manh": "N_GOC",
@@ -534,7 +534,7 @@
    "kieu_hong": [
     "Một thao tác (bù)."
    ],
-   "kiem_tra": "Toạ độ: c nghiêng 72°; góc (a1, A, B) = 72,0°, góc (A, B, b1) = 108,0°."
+   "kiem_tra": "Toạ độ: c nghiêng 80°; góc (a1, A, B) = 80,0°, góc (A, B, b1) = 100,0°."
   },
   {
    "quan_he": "giu-nguyen",
@@ -648,113 +648,6 @@
    "muc": 1,
    "phut": 0.5,
    "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
-   "id": "NEN-TG-03",
-   "vi_tri": "NEN:TG",
-   "dang": "N_TG.tong-ba-goc",
-   "nguon": {
-    "de": "Đề cuối HK1 Toán 7, THCS Thái Thịnh (Hà Nội)",
-    "nam_hoc": "2025–2026",
-    "cau": "Bài hình",
-    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-thai-thinh-ha-noi.html",
-    "nguyen_van": "Cho tam giác ABC vuông tại A. Lấy D trên BC sao cho BD = AB, tia phân giác góc ABC cắt AC tại E …",
-    "do_tin_cay": "trich-trang",
-    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Trang trích tóm tắt; câu gốc dùng tam giác vuông. Tách một thao tác: hai góc nhọn của tam giác vuông phụ nhau."
-   },
-   "da_doi": "Câu gốc là bài chứng minh. Tách một thao tác: tam giác vuông biết một góc nhọn, gõ góc nhọn còn lại.",
-   "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 138 (180° − 42°, quên góc vuông), 42 (coi bằng nhau), 132 (90° + 42°).",
-   "de_bai": "Cho tam giác ABC vuông tại A có góc B = 42°. Tính góc C (độ).",
-   "hinh": {
-    "mo_ta": "Tam giác ABC vuông tại A (A dưới trái, B dưới phải, C trên), ghi góc B = 42°, kí hiệu góc vuông ở A.",
-    "diem": {
-     "A": [
-      0,
-      0
-     ],
-     "B": [
-      5,
-      0
-     ],
-     "C": [
-      0,
-      4.502
-     ]
-    },
-    "doan": [
-     [
-      "A",
-      "B"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "C",
-      "A"
-     ]
-    ],
-    "goc": [
-     {
-      "dinh": "B",
-      "tu": "C",
-      "den": "A",
-      "text": "42°"
-     }
-    ],
-    "vuong": [
-     {
-      "dinh": "A",
-      "tu": "B",
-      "den": "C"
-     }
-    ],
-    "nhan": []
-   },
-   "y": [
-    {
-     "nhan": "",
-     "hoi": "Góc C = ? (chỉ gõ số)",
-     "kieu": "ans",
-     "dap_an": "48",
-     "chap_nhan": [
-      "48°",
-      "48 độ"
-     ],
-     "loi_giai": [
-      "Tổng ba góc bằng 180°, góc A = 90° nên góc C = 180° − 90° − 42° = 48°."
-     ],
-     "dap_an_sai": [
-      {
-       "dap_an": "138",
-       "ma": "QUEN_GOC_VUONG",
-       "lo_hong": "Lấy 180° − 42°, quên góc vuông A."
-      },
-      {
-       "dap_an": "42",
-       "ma": "HAI_GOC_BANG",
-       "lo_hong": "Coi hai góc nhọn bằng nhau."
-      },
-      {
-       "dap_an": "132",
-       "ma": "CONG_SAI",
-       "lo_hong": "Cộng 90° + 42°, không trừ khỏi 180°."
-      }
-     ],
-     "manh": "N_TG",
-     "dang": "N_TG.tong-ba-goc"
-    }
-   ],
-   "kieu_hong": [
-    "Một thao tác."
-   ],
-   "kiem_tra": "Toạ độ: góc B = 42,0°, góc C = 48,0°, góc A = 90°. (Góc 35° thì nhãn đè cạnh nên dùng 42°.)"
-  },
-  {
-   "quan_he": "phat-trien",
-   "muc": 1,
-   "phut": 0.5,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
    "id": "NEN-TG-02",
    "vi_tri": "NEN:TG",
    "dang": "N_TG.tam-giac-can",
@@ -856,6 +749,173 @@
    "quan_he": "phat-trien",
    "muc": 1,
    "phut": 0.5,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này) | 5 (17/12 founder: đơn giản hoá): góc 40°, đáp số 50",
+   "id": "NEN-TG-03",
+   "vi_tri": "NEN:TG",
+   "dang": "N_TG.tong-ba-goc",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 7, THCS Thái Thịnh (Hà Nội)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài hình",
+    "url": "https://thcs.toanmath.com/2025/12/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-thai-thinh-ha-noi.html",
+    "nguyen_van": "Cho tam giác ABC vuông tại A. Lấy D trên BC sao cho BD = AB, tia phân giác góc ABC cắt AC tại E …",
+    "do_tin_cay": "trich-trang",
+    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Trang trích tóm tắt; câu gốc dùng tam giác vuông. Tách một thao tác: hai góc nhọn của tam giác vuông phụ nhau."
+   },
+   "da_doi": "Câu gốc là bài chứng minh. Tách một thao tác: tam giác vuông biết một góc nhọn, gõ góc nhọn còn lại.",
+   "ban_giay": "Tự luận lớp 7.",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 140 (180° − 40°, quên góc vuông), 40 (coi bằng nhau), 130 (90° + 40°).",
+   "de_bai": "Cho tam giác ABC vuông tại A có góc B = 40°. Tính góc C (độ).",
+   "hinh": {
+    "mo_ta": "Tam giác ABC vuông tại A (A dưới trái, B dưới phải, C trên), ghi góc B = 40°, kí hiệu góc vuông ở A.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      5,
+      0
+     ],
+     "C": [
+      0,
+      4.195
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ]
+    ],
+    "goc": [
+     {
+      "dinh": "B",
+      "tu": "C",
+      "den": "A",
+      "text": "40°"
+     }
+    ],
+    "vuong": [
+     {
+      "dinh": "A",
+      "tu": "B",
+      "den": "C"
+     }
+    ],
+    "nhan": []
+   },
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Góc C = ? (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "50",
+     "chap_nhan": [
+      "50°",
+      "50 độ"
+     ],
+     "loi_giai": [
+      "Tổng ba góc bằng 180°, góc A = 90° nên góc C = 180° − 90° − 40° = 50°."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "140",
+       "ma": "QUEN_GOC_VUONG",
+       "lo_hong": "Lấy 180° − 40°, quên góc vuông A."
+      },
+      {
+       "dap_an": "40",
+       "ma": "HAI_GOC_BANG",
+       "lo_hong": "Coi hai góc nhọn bằng nhau."
+      },
+      {
+       "dap_an": "130",
+       "ma": "CONG_SAI",
+       "lo_hong": "Cộng 90° + 40°, không trừ khỏi 180°."
+      }
+     ],
+     "manh": "N_TG",
+     "dang": "N_TG.tong-ba-goc"
+    }
+   ],
+   "kieu_hong": [
+    "Một thao tác."
+   ],
+   "kiem_tra": "Toạ độ: góc B = 40,0°, góc C = 50,0°, góc A = 90°. (Góc 35° thì nhãn đè cạnh nên dùng 40°.)"
+  },
+  {
+   "quan_he": "phat-trien",
+   "muc": 1,
+   "phut": 0.5,
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này) | 5 (17/12 founder: đơn giản hoá): số nhỏ (tỉ lệ 2 : 3, biết 10, đáp số 15)",
+   "id": "NEN-TLT-01",
+   "vi_tri": "NEN:TLT",
+   "dang": "N_TLT.tim-x",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 7, THCS Ái Mộ (Hà Nội)",
+    "nam_hoc": "2025–2026",
+    "cau": "Bài toán chia tỉ lệ",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Số quyển vở của ba lớp góp được theo thứ tự tỉ lệ với ba số 8, 7, 6. (tổng 735 quyển; tính số vở mỗi lớp)",
+    "do_tin_cay": "trich-trang",
+    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Tách một thao tác từ bài dãy tỉ số: hai đại lượng tỉ lệ, biết một, tìm một (tỉ lệ thức)."
+   },
+   "da_doi": "Câu gốc chia 735 theo 8 : 7 : 6 (dãy tỉ số, nhiều bước). Tách một thao tác, số nhỏ (vòng 5): hai lớp tỉ lệ với 2 và 3, biết lớp 7A góp 10 quyển, tìm lớp 7B.",
+   "ban_giay": "Tự luận lớp 7.",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 20/3 (đảo tỉ số), 5 (dừng ở 10 : 2), 11 (cộng hiệu 3 − 2).",
+   "de_bai": "Số quyển vở hai lớp 7A, 7B góp được tỉ lệ với 2 và 3. Lớp 7A góp được 10 quyển. Lớp 7B góp được bao nhiêu quyển?",
+   "hinh": null,
+   "y": [
+    {
+     "nhan": "",
+     "hoi": "Số vở lớp 7B (chỉ gõ số)",
+     "kieu": "ans",
+     "dap_an": "15",
+     "chap_nhan": [
+      "15 quyển"
+     ],
+     "loi_giai": [
+      "x/3 = 10/2 ⇒ x = 10 · 3 : 2 = 15 (quyển)."
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "20/3",
+       "ma": "DAO_TI_SO",
+       "lo_hong": "Đảo tỉ số: x = 10 · 2 : 3."
+      },
+      {
+       "dap_an": "5",
+       "ma": "DUNG_GIUA",
+       "lo_hong": "Tính 10 : 2 rồi dừng (chưa nhân 3)."
+      },
+      {
+       "dap_an": "11",
+       "ma": "TRU_HIEU",
+       "lo_hong": "Lấy 10 + (3 − 2): cộng trừ thay vì tỉ lệ."
+      }
+     ],
+     "manh": "N_TLT",
+     "dang": "N_TLT.tim-x"
+    }
+   ],
+   "kieu_hong": [
+    "Một thao tác, số nhỏ."
+   ],
+   "kiem_tra": "Fraction: 10·3/2 = 15; 10·2/3 = 20/3; 10/2 = 5."
+  },
+  {
+   "quan_he": "phat-trien",
+   "muc": 1,
+   "phut": 0.5,
    "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
    "id": "NEN-TLT-02",
    "vi_tri": "NEN:TLT",
@@ -916,67 +976,7 @@
    "quan_he": "phat-trien",
    "muc": 1,
    "phut": 0.5,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
-   "id": "NEN-TLT-01",
-   "vi_tri": "NEN:TLT",
-   "dang": "N_TLT.tim-x",
-   "nguon": {
-    "de": "Đề cuối HK1 Toán 7, THCS Ái Mộ (Hà Nội)",
-    "nam_hoc": "2025–2026",
-    "cau": "Bài toán chia tỉ lệ",
-    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-7-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
-    "nguyen_van": "Số quyển vở của ba lớp góp được theo thứ tự tỉ lệ với ba số 8, 7, 6. (tổng 735 quyển; tính số vở mỗi lớp)",
-    "do_tin_cay": "trich-trang",
-    "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Tách một thao tác từ bài dãy tỉ số: hai đại lượng tỉ lệ, biết một, tìm một (tỉ lệ thức)."
-   },
-   "da_doi": "Câu gốc chia 735 theo 8 : 7 : 6 (dãy tỉ số, nhiều bước). Tách một thao tác: hai lớp tỉ lệ với 8 và 7, biết lớp 7A, tìm lớp 7B.",
-   "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 960/7 ≈ 137,1 (đảo tỉ số), 15 (dừng ở 120 : 8), 119 (trừ hiệu 8 − 7).",
-   "de_bai": "Số quyển vở hai lớp 7A, 7B góp được tỉ lệ với 8 và 7. Lớp 7A góp được 120 quyển. Lớp 7B góp được bao nhiêu quyển?",
-   "hinh": null,
-   "y": [
-    {
-     "nhan": "",
-     "hoi": "Số vở lớp 7B (chỉ gõ số)",
-     "kieu": "ans",
-     "dap_an": "105",
-     "chap_nhan": [
-      "105 quyển"
-     ],
-     "loi_giai": [
-      "x/7 = 120/8 ⇒ x = 120 · 7 : 8 = 105 (quyển)."
-     ],
-     "dap_an_sai": [
-      {
-       "dap_an": "960/7",
-       "ma": "DAO_TI_SO",
-       "lo_hong": "Đảo tỉ số: x = 120 · 8 : 7 (≈ 137,1)."
-      },
-      {
-       "dap_an": "15",
-       "ma": "DUNG_GIUA",
-       "lo_hong": "Tính 120 : 8 rồi dừng (chưa nhân 7)."
-      },
-      {
-       "dap_an": "119",
-       "ma": "TRU_HIEU",
-       "lo_hong": "Lấy 120 − (8 − 7): cộng trừ thay vì tỉ lệ."
-      }
-     ],
-     "manh": "N_TLT",
-     "dang": "N_TLT.tim-x"
-    }
-   ],
-   "kieu_hong": [
-    "Đáp án sai 960/7 không hữu hạn: cần so gần đúng (137,1)."
-   ],
-   "kiem_tra": "Fraction: 120·7/8 = 105; 120·8/7 = 960/7; 120/8 = 15."
-  },
-  {
-   "quan_he": "phat-trien",
-   "muc": 1,
-   "phut": 0.5,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này)",
+   "sua_vong": "4 (16/12 nền lớp 7): câu mới, tầng nền lớp 7 (chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này) | 5 (17/12 founder: đơn giản hoá): số nhỏ (tỉ lệ 3 : 4, biết 12, đáp số 9)",
    "id": "NEN-TLT-03",
    "vi_tri": "NEN:TLT",
    "dang": "N_TLT.tim-x",
@@ -989,38 +989,38 @@
     "do_tin_cay": "trich-trang",
     "ghi_chu_nguon": "Đọc qua trang bài viết (phần \"trích dẫn\" đề); PDF đề đầy đủ không mở được từ môi trường soạn (thcs.toanmath.com chặn tải trực tiếp). Tách một thao tác: hai lớp tỉ lệ với 5 và 8, biết lớp 7C, tìm lớp 7A."
    },
-   "da_doi": "Câu gốc dùng hiệu (27 quyển) và dãy tỉ số. Tách một thao tác: biết số sách lớp 7C (56), tìm lớp 7A theo tỉ lệ 5 : 8.",
+   "da_doi": "Câu gốc dùng hiệu (27 quyển) và dãy tỉ số. Tách một thao tác, số nhỏ (vòng 5): hai lớp tỉ lệ với 3 và 4, biết lớp 7C góp 12 quyển, tìm lớp 7A.",
    "ban_giay": "Tự luận lớp 7.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 89,6 (đảo), 7 (dừng ở 56 : 8), 53 (trừ hiệu 8 − 5).",
-   "de_bai": "Số sách hai lớp 7A, 7C quyên góp tỉ lệ thuận với 5 và 8. Lớp 7C góp được 56 quyển. Lớp 7A góp được bao nhiêu quyển?",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 16 (đảo), 3 (dừng ở 12 : 4), 11 (trừ hiệu 4 − 3).",
+   "de_bai": "Số sách hai lớp 7A, 7C quyên góp tỉ lệ thuận với 3 và 4. Lớp 7C góp được 12 quyển. Lớp 7A góp được bao nhiêu quyển?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
      "hoi": "Số sách lớp 7A (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "35",
+     "dap_an": "9",
      "chap_nhan": [
-      "35 quyển"
+      "9 quyển"
      ],
      "loi_giai": [
-      "x/5 = 56/8 ⇒ x = 56 · 5 : 8 = 35 (quyển)."
+      "x/3 = 12/4 ⇒ x = 12 · 3 : 4 = 9 (quyển)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "89,6",
+       "dap_an": "16",
        "ma": "DAO_TI_SO",
-       "lo_hong": "Đảo tỉ số: x = 56 · 8 : 5."
+       "lo_hong": "Đảo tỉ số: x = 12 · 4 : 3."
       },
       {
-       "dap_an": "7",
+       "dap_an": "3",
        "ma": "DUNG_GIUA",
-       "lo_hong": "Tính 56 : 8 rồi dừng."
+       "lo_hong": "Tính 12 : 4 rồi dừng."
       },
       {
-       "dap_an": "53",
+       "dap_an": "11",
        "ma": "TRU_HIEU",
-       "lo_hong": "Lấy 56 − (8 − 5)."
+       "lo_hong": "Lấy 12 − (4 − 3)."
       }
      ],
      "manh": "N_TLT",
@@ -1030,7 +1030,7 @@
    "kieu_hong": [
     "Một thao tác."
    ],
-   "kiem_tra": "Fraction: 56·5/8 = 35; 56·8/5 = 89,6; 56/8 = 7."
+   "kiem_tra": "Fraction: 12·3/4 = 9; 12·4/3 = 16; 12/4 = 3."
   }
  ]
 }

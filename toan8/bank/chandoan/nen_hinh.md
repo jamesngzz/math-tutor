@@ -26,15 +26,15 @@
 
 | Id | Vị trí | Mảnh | Đề bài | Đáp án | Đáp án sai (mã) | Nguồn (đề cuối HK1 Toán 7, 2025–2026) |
 |---|---|---|---|---|---|---|
-| NEN-GOC-01 | NEN:GOC | N_GOC | Cho hình vẽ, biết a // b. Tính x (độ). | 65 | 115 (SO_LE_LA_BU), 25 (LAY_PHU), 295 (TRU_360) | Cụm chuyên môn số 14 (Hà Nội) |
+| NEN-GOC-01 | NEN:GOC | N_GOC | Cho hình vẽ, biết a // b. Tính x (độ). | 60 | 120 (SO_LE_LA_BU), 30 (LAY_PHU), 300 (TRU_360) | Cụm chuyên môn số 14 (Hà Nội) |
 | NEN-GOC-02 | NEN:GOC | N_GOC | Cho hình vẽ, biết a // b. Tính x (độ). | 70 | 110 (DONG_VI_LA_BU), 20 (LAY_PHU), 290 (TRU_360) | THCS Ngô Sĩ Liên (Hà Nội) |
-| NEN-GOC-03 | NEN:GOC | N_GOC | Cho hình vẽ, biết a // b. Tính x (độ). | 108 | 72 (TRONG_CUNG_PHIA_BANG), 18 (LAY_PHU), 288 (TRU_360) | Cụm chuyên môn số 14 (Hà Nội) |
+| NEN-GOC-03 | NEN:GOC | N_GOC | Cho hình vẽ, biết a // b. Tính x (độ). | 100 | 80 (TRONG_CUNG_PHIA_BANG), 10 (LAY_PHU), 280 (TRU_360) | Cụm chuyên môn số 14 (Hà Nội) |
 | NEN-TG-01 | NEN:TG | N_TG | Tam giác MNP có góc N = góc P = 50°. Tính góc M (độ). | 80 | 130 (TRU_MOT_GOC), 100 (CONG_KHONG_TRU), 260 (TONG_360) | THCS Ngọc Thụy (Hà Nội) |
 | NEN-TG-02 | NEN:TG | N_TG | Cho tam giác ABC cân tại A có góc A = 50°. Tính góc B (độ). | 65 | 130 (QUEN_CHIA_DOI), 50 (DAY_BANG_DINH), 40 (LAY_PHU) | THCS Ngọc Thụy (Hà Nội) |
-| NEN-TG-03 | NEN:TG | N_TG | Cho tam giác ABC vuông tại A có góc B = 42°. Tính góc C (độ). | 48 | 138 (QUEN_GOC_VUONG), 42 (HAI_GOC_BANG), 132 (CONG_SAI) | THCS Thái Thịnh (Hà Nội) |
-| NEN-TLT-01 | NEN:TLT | N_TLT | Số quyển vở hai lớp 7A, 7B góp được tỉ lệ với 8 và 7. Lớp 7A góp được 120 quyển. Lớp 7B góp được bao nhiêu quyển? | 105 | 960/7 (DAO_TI_SO), 15 (DUNG_GIUA), 119 (TRU_HIEU) | THCS Ái Mộ (Hà Nội) |
+| NEN-TG-03 | NEN:TG | N_TG | Cho tam giác ABC vuông tại A có góc B = 40°. Tính góc C (độ). | 50 | 140 (QUEN_GOC_VUONG), 40 (HAI_GOC_BANG), 130 (CONG_SAI) | THCS Thái Thịnh (Hà Nội) |
+| NEN-TLT-01 | NEN:TLT | N_TLT | Số quyển vở hai lớp 7A, 7B góp được tỉ lệ với 2 và 3. Lớp 7A góp được 10 quyển. Lớp 7B góp được bao nhiêu quyển? | 15 | 20/3 (DAO_TI_SO), 5 (DUNG_GIUA), 11 (TRU_HIEU) | THCS Ái Mộ (Hà Nội) |
 | NEN-TLT-02 | NEN:TLT | N_TLT | Tìm x, biết x/5 = 12/3. | 20 | 7,2 (DAO_TI_SO), 4 (DUNG_GIUA), 14 (TRU_HIEU) | Trường M.V. Lômônôxốp (Hà Nội) |
-| NEN-TLT-03 | NEN:TLT | N_TLT | Số sách hai lớp 7A, 7C quyên góp tỉ lệ thuận với 5 và 8. Lớp 7C góp được 56 quyển. Lớp 7A góp được bao nhiêu quyển? | 35 | 89,6 (DAO_TI_SO), 7 (DUNG_GIUA), 53 (TRU_HIEU) | Cụm chuyên môn số 14 (Hà Nội) |
+| NEN-TLT-03 | NEN:TLT | N_TLT | Số sách hai lớp 7A, 7C quyên góp tỉ lệ thuận với 3 và 4. Lớp 7C góp được 12 quyển. Lớp 7A góp được bao nhiêu quyển? | 9 | 16 (DAO_TI_SO), 3 (DUNG_GIUA), 11 (TRU_HIEU) | Cụm chuyên môn số 14 (Hà Nội) |
 
 ## Nguồn và độ tin cậy
 - Nguồn là đề cuối HK1 Toán 7 năm 2025–2026 của Hà Nội trên thcs.toanmath.com:
@@ -51,13 +51,26 @@
 - Hình hai đường song song:
   - tên đường a, b, c ghi bằng nhãn tại điểm ẩn; góc cần tìm ghi "x";
   - giao điểm A, B không ghi tên: đề không cần, và ghi vào thì chữ kẹt giữa bốn tia.
-- Đã kiểm góc bằng toạ độ (assert): so le trong 65°, đồng vị 70°, trong cùng phía 72° và 108°.
+- Đã kiểm góc bằng toạ độ (assert): so le trong 60°, đồng vị 70°, trong cùng phía 80° và 100°.
 - Hình tam giác:
-  - góc ở đỉnh tam giác cân lấy 50°; góc nhọn của tam giác vuông lấy 42°. Dưới khoảng 40° thì nhãn góc đè cạnh (theo cách renderer đặt chữ).
+  - góc ở đỉnh tam giác cân lấy 50°; góc nhọn của tam giác vuông lấy 40°. Dưới khoảng 40° thì nhãn góc đè cạnh (theo cách renderer đặt chữ).
   - "cân tại A" ghi trong đề, vì renderer chưa có kí hiệu cạnh bằng nhau.
 - Script `/tmp/t8-hinh/build_nen.py`: tự giải lại, kiểm hình theo `figPts`, kiểm đáp án sai không trùng. Kết quả: 0 lỗi.
 
 ## Vấn đề mở
 1. Phải đối chiếu nguyên văn bằng PDF đề.
-2. NEN-TLT-01 có đáp án sai 960/7 ≈ 137,1 (không hữu hạn), cần quy ước so gần đúng.
+2. NEN-TLT-01 có đáp án sai 20/3 (không hữu hạn), cần quy ước so gần đúng.
 3. `toan8/web/test-adapt.mjs`, hàm `withGaps`: khi câu có `kind` là nền thì hàm tìm trong `bai`/`trinh_bay`, không thấy, rồi lỗi `TypeError`. Test cần thêm nhánh cho câu nền.
+
+## Vòng 5 (17/12, founder: đơn giản hoá)
+
+| Câu | Trước | Sau |
+|---|---|---|
+| NEN-GOC-01 | 65° | 60° |
+| NEN-GOC-03 | 72° (đáp số 108) | 80° (đáp số 100) |
+| NEN-TG-03 | 42° | 40° (đáp số 50) |
+| NEN-TLT-01 | 8 : 7, biết 120 | 2 : 3, biết 10, đáp số 15 |
+| NEN-TLT-03 | 5 : 8, biết 56 | 3 : 4, biết 12, đáp số 9 |
+
+- Mọi câu: một thao tác, góc tròn chục, số ≤ 20.
+- Mỗi câu ghi lí do sửa ở `sua_vong` ("… | 5 (17/12 founder: đơn giản hoá): …").

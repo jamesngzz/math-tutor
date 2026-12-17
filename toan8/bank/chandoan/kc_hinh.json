@@ -449,10 +449,10 @@
    "quan_he": "phat-trien",
    "da_doi": "Câu gốc tính góc hình thang cân. Đổi sang hình bình hành: biết Â, tính B̂. Lỗ hổng chính của T3 là nhầm góc kề (bù nhau) với góc đối (bằng nhau).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (câu gốc: 65°; 90°; 125°; 55°).",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 65 (coi B̂ là góc đối của Â), 25 (lấy phụ), 295 (lấy 360° − Â).",
-   "de_bai": "Cho hình bình hành ABCD có Â = 65°. Tính B̂ (độ).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 70 (coi B̂ là góc đối của Â), 20 (lấy phụ), 290 (lấy 360° − Â).",
+   "de_bai": "Cho hình bình hành ABCD có Â = 70°. Tính B̂ (độ).",
    "hinh": {
-    "mo_ta": "Hình bình hành ABCD (A dưới trái, B dưới phải, C trên phải, D trên trái), ghi Â = 65°.",
+    "mo_ta": "Hình bình hành ABCD (A dưới trái, B dưới phải, C trên phải, D trên trái), ghi Â = 70°.",
     "diem": {
      "A": [
       0,
@@ -463,12 +463,12 @@
       0
      ],
      "C": [
-      5.214,
-      2.175
+      5.021,
+      2.255
      ],
      "D": [
-      1.014,
-      2.175
+      0.821,
+      2.255
      ]
     },
     "doan": [
@@ -494,7 +494,7 @@
       "dinh": "A",
       "tu": "B",
       "den": "D",
-      "text": "65°"
+      "text": "70°"
      }
     ],
     "nhan": []
@@ -504,17 +504,17 @@
      "nhan": "",
      "hoi": "B̂ = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "115",
+     "dap_an": "110",
      "chap_nhan": [
-      "115°",
-      "115 độ"
+      "110°",
+      "110 độ"
      ],
      "loi_giai": [
-      "Hai góc kề một cạnh của hình bình hành bù nhau (AD // BC): B̂ = 180° − 65° = 115°."
+      "Hai góc kề một cạnh của hình bình hành bù nhau (AD // BC): B̂ = 180° − 70° = 110°."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "65",
+       "dap_an": "70",
        "ma": "GOC_KE_LA_GOC_DOI",
        "lo_hong": "Nhầm góc kề B̂ với góc đối Ĉ (góc đối mới bằng nhau)."
       },
@@ -537,9 +537,9 @@
     "Một thao tác. Máy tính cầm tay không giúp chọn phép tính."
    ],
    "phut": 0.5,
-   "kiem_tra": "Toạ độ hình bình hành Â = 65°: góc B đo lại = 115,00°. Đáp án sai 65, 25, 295 khác nhau, khác 115.",
+   "kiem_tra": "Toạ độ hình bình hành Â = 70°: góc B đo lại = 110,00°. Đáp án sai 70, 20, 290 khác nhau, khác 110.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): vị trí mới KC:T3 (tính chất hình bình hành, gốc của T4, T5, T6)"
+   "sua_vong": "3 (16/12 dò gốc): vị trí mới KC:T3 (tính chất hình bình hành, gốc của T4, T5, T6) | 5 (17/12 founder: đơn giản hoá): Â = 70° (tròn chục), đáp số 110"
   },
   {
    "id": "KC8H-T3-02",
@@ -677,10 +677,10 @@
    "quan_he": "phat-trien",
    "da_doi": "Trang đề chỉ mô tả \"mặt kính hình bình hành, tính một cạnh và hai đường chéo\". Soạn câu tính một cạnh từ chu vi (dùng các cạnh đối bằng nhau); phần đường chéo đã đo ở T3-02.",
    "ban_giay": "(Bài thực tế giữa kì, chỉ có mô tả.)",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 70 (chỉ trừ một cạnh AB), 50 (chia 4: coi bốn cạnh bằng nhau), 140.",
-   "de_bai": "Một mặt kính hình bình hành ABCD có AB = 60 cm và chu vi 200 cm. Tính BC (cm).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 7 (chỉ trừ một cạnh AB), 5 (chia 4: coi bốn cạnh bằng nhau), 14.",
+   "de_bai": "Một mặt kính hình bình hành ABCD có AB = 6 dm và chu vi 20 dm. Tính BC (dm).",
    "hinh": {
-    "mo_ta": "Mặt kính hình bình hành ABCD (A dưới trái), ghi AB = 60 cm.",
+    "mo_ta": "Mặt kính hình bình hành ABCD (A dưới trái), ghi AB = 6 dm.",
     "diem": {
      "A": [
       0,
@@ -723,7 +723,7 @@
        "A",
        "B"
       ],
-      "text": "60 cm"
+      "text": "6 dm"
      }
     ]
    },
@@ -732,29 +732,29 @@
      "nhan": "",
      "hoi": "BC = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "40",
+     "dap_an": "4",
      "chap_nhan": [
-      "40 cm"
+      "4 dm"
      ],
      "loi_giai": [
-      "Các cạnh đối của hình bình hành bằng nhau: CD = AB = 60, AD = BC.",
-      "Chu vi = 2(AB + BC) = 200 ⇒ AB + BC = 100 ⇒ BC = 40 (cm)."
+      "Các cạnh đối của hình bình hành bằng nhau: CD = AB = 6, AD = BC.",
+      "Chu vi = 2(AB + BC) = 20 ⇒ AB + BC = 10 ⇒ BC = 4 (dm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "70",
+       "dap_an": "7",
        "ma": "QUEN_CANH_DOI",
-       "lo_hong": "Lấy (200 − 60) : 2: quên cạnh CD cũng bằng 60."
+       "lo_hong": "Lấy (20 − 6) : 2: quên cạnh CD cũng bằng 6."
       },
       {
-       "dap_an": "50",
+       "dap_an": "5",
        "ma": "BON_CANH_BANG",
-       "lo_hong": "Lấy 200 : 4: coi bốn cạnh bằng nhau (nhầm hình thoi)."
+       "lo_hong": "Lấy 20 : 4: coi bốn cạnh bằng nhau (nhầm hình thoi)."
       },
       {
-       "dap_an": "140",
+       "dap_an": "14",
        "ma": "QUEN_CANH_DOI",
-       "lo_hong": "Lấy 200 − 60: coi chu vi là tổng hai cạnh."
+       "lo_hong": "Lấy 20 − 6: coi chu vi là tổng hai cạnh."
       }
      ],
      "manh": "T3",
@@ -763,12 +763,12 @@
    ],
    "kieu_hong": [
     "Hai bước (trừ rồi chia), nên để mức 2.",
-    "Hình đúng tỉ lệ (BC = 40 cm ứng 4 đơn vị); chỉ ghi AB."
+    "Hình đúng tỉ lệ (BC = 4 dm); chỉ ghi AB."
    ],
    "phut": 0.75,
-   "kiem_tra": "Python: 2(60 + 40) = 200. Đáp án sai 70, 50, 140 khác nhau, khác 40.",
+   "kiem_tra": "Python: 2(6 + 4) = 20. Đáp án sai 7, 5, 14 khác nhau, khác 4.",
    "muc": 2,
-   "sua_vong": "3 (16/12 dò gốc): vị trí mới KC:T3 (hai bước: mức 2)"
+   "sua_vong": "3 (16/12 dò gốc): vị trí mới KC:T3 (hai bước: mức 2) | 5 (17/12 founder: đơn giản hoá): số nhỏ: AB = 6 dm, chu vi 20 dm, BC = 4"
   },
   {
    "id": "KC8H-T2-05",
@@ -784,12 +784,12 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ dạng (hình thang cân AB // CD, biết Â, tính B̂). Đổi 125° thành 115° và gõ số thay 4 lựa chọn.",
+   "da_doi": "Giữ dạng (hình thang cân AB // CD, biết Â, tính B̂). Đổi 125° thành 110° (tròn chục) và gõ số thay 4 lựa chọn.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (65°; 90°; 125°; 55°).",
-   "tren_may": "Gõ số. Lỗi \"lấy bù\" (coi B̂ kề cạnh bên với Â) ra 65.",
-   "de_bai": "Cho hình thang cân ABCD có AB // CD và Â = 115°. Tính B̂ (độ).",
+   "tren_may": "Gõ số. Lỗi \"lấy bù\" (coi B̂ kề cạnh bên với Â) ra 70.",
+   "de_bai": "Cho hình thang cân ABCD có AB // CD và Â = 110°. Tính B̂ (độ).",
    "hinh": {
-    "mo_ta": "Hình thang cân ABCD (AB // CD, AB đáy nhỏ ở trên), ghi Â = 115°.",
+    "mo_ta": "Hình thang cân ABCD (AB // CD, AB đáy nhỏ ở trên), ghi Â = 110°.",
     "diem": {
      "D": [
       0,
@@ -800,12 +800,12 @@
       0
      ],
      "A": [
-      0.93,
-      1.994
+      0.752,
+      2.067
      ],
      "B": [
-      4.07,
-      1.994
+      4.248,
+      2.067
      ]
     },
     "doan": [
@@ -831,7 +831,7 @@
       "dinh": "A",
       "tu": "D",
       "den": "B",
-      "text": "115°"
+      "text": "110°"
      }
     ],
     "nhan": []
@@ -841,19 +841,29 @@
      "nhan": "",
      "hoi": "B̂ = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "115",
+     "dap_an": "110",
      "chap_nhan": [
-      "115°",
-      "115 độ"
+      "110°",
+      "110 độ"
      ],
      "loi_giai": [
-      "Hình thang cân có hai góc kề một đáy bằng nhau; Â và B̂ cùng kề đáy AB nên B̂ = Â = 115°."
+      "Hình thang cân có hai góc kề một đáy bằng nhau; Â và B̂ cùng kề đáy AB nên B̂ = Â = 110°."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "65",
+       "dap_an": "70",
        "ma": "GOC_KE_CANH_BEN",
        "lo_hong": "Lấy 180° − Â: nhầm B̂ là góc kề cạnh bên với Â (hai góc kề cạnh bên mới bù nhau)."
+      },
+      {
+       "dap_an": "250",
+       "ma": "TRU_360",
+       "lo_hong": "Lấy 360° − Â (nhầm cách dùng tổng các góc tứ giác)."
+      },
+      {
+       "dap_an": "55",
+       "ma": "CHIA_DOI",
+       "lo_hong": "Chia đôi Â."
       }
      ],
      "manh": "T2",
@@ -864,9 +874,9 @@
     "Một thao tác; máy tính cầm tay không chọn được phép tính."
    ],
    "phut": 0.5,
-   "kiem_tra": "Toạ độ hình thang cân: góc A = góc B = 115° (đo lại), AB // CD. Đáp án sai 65 khác 115.",
+   "kiem_tra": "Toạ độ hình thang cân: góc A = góc B = 110° (đo lại), AB // CD. Đáp án sai 70, 250, 55 khác nhau, khác 110.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 4 (16/12 nền lớp 7): xếp lên đầu KC:T2 (câu gõ số, một thao tác, dễ nhất)"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 4 (16/12 nền lớp 7): xếp lên đầu KC:T2 (câu gõ số, một thao tác, dễ nhất) | 5 (17/12 founder: đơn giản hoá): Â = 110° (tròn chục); thêm hai đáp án sai có mã"
   },
   {
    "id": "KC8H-T2-04",
@@ -3112,28 +3122,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Đề gốc cho riêng cạnh huyền 12 cm, 4 lựa chọn (12; 6; 24; 48). Đổi thành gõ số và cho cả ba cạnh (5; 12; 13) để lỗi \"lấy nửa cạnh góc vuông\" ra đáp số riêng (2,5 hoặc 6), cạnh huyền lẻ (13) để đáp số không tròn.",
-   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Gõ số. Máy tính cầm tay chỉ làm phép chia; đo xem em có biết dùng cạnh nào và chia mấy. Mỗi lỗi ra một số riêng: 13; 26; 2,5; 6.",
-   "de_bai": "Cho ΔABC vuông tại A có AB = 5 cm, AC = 12 cm, BC = 13 cm. M là trung điểm của BC. Tính AM (cm).",
+   "da_doi": "Đề gốc: tam giác vuông có cạnh huyền 12 cm, hỏi trung tuyến ứng với cạnh huyền (4 lựa chọn). Vòng 5 (founder: \"tiêu đề hình chữ nhật mà câu toàn tam giác\"): đặt tam giác vuông ABC trong hình chữ nhật ABDC để em thấy AM là nửa đường chéo; cạnh huyền BC = 10 cm, đáp số 5.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (12; 6; 24; 48).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 10 (lấy bằng đường chéo), 20 (nhân đôi), 2,5 (chia 4).",
+   "de_bai": "Cho hình chữ nhật ABDC có hai đường chéo AD và BC cắt nhau tại M, BC = 10 cm. Tính AM (cm).",
    "hinh": {
-    "mo_ta": "ΔABC vuông tại A (B dưới trái, C dưới phải, A ở trên); độ dài AB = 5 cm, AC = 12 cm, BC = 13 cm chỉ ghi trong đề (ghi trên hình thì nhãn 13 cm trùng chỗ tên M và nhãn 5 cm đè cạnh AB dốc); M trung điểm BC, nối AM (không ghi độ dài AM).",
+    "mo_ta": "Hình chữ nhật ABDC (6 × 8, vẽ xoay 30° để tên M nằm giữa hai đường chéo không đè nét), hai đường chéo AD và BC cắt nhau tại M. Tam giác ABC vuông tại A (kí hiệu góc vuông ở A). BC = 10 cm ghi trong đề (nhãn giữa BC sẽ trùng chỗ M).",
     "diem": {
      "A": [
-      1.923,
-      4.615
+      0.0,
+      0.0
      ],
      "B": [
-      0,
-      0
+      3.0,
+      5.196
+     ],
+     "D": [
+      9.928,
+      1.196
      ],
      "C": [
-      13,
-      0
+      6.928,
+      -4.0
      ],
      "M": [
-      6.5,
-      0.0
+      4.964,
+      0.598
      ]
     },
     "doan": [
@@ -3142,8 +3156,24 @@
       "B"
      ],
      [
-      "A",
+      "B",
+      "D"
+     ],
+     [
+      "D",
       "C"
+     ],
+     [
+      "C",
+      "A"
+     ],
+     [
+      "A",
+      "M"
+     ],
+     [
+      "M",
+      "D"
      ],
      [
       "B",
@@ -3152,10 +3182,6 @@
      [
       "M",
       "C"
-     ],
-     [
-      "A",
-      "M"
      ]
     ],
     "vuong": [
@@ -3172,35 +3198,29 @@
      "nhan": "",
      "hoi": "AM = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "6,5",
+     "dap_an": "5",
      "chap_nhan": [
-      "6.5",
-      "6,5 cm",
-      "13/2"
+      "5 cm"
      ],
      "loi_giai": [
-      "AM là đường trung tuyến ứng với cạnh huyền BC của tam giác vuông nên AM = BC/2 = 13 : 2 = 6,5 (cm)."
+      "Hai đường chéo của hình chữ nhật bằng nhau và cắt nhau tại trung điểm mỗi đường: AM = AD/2 = BC/2 = 5 cm.",
+      "Đó chính là: trong tam giác vuông ABC, trung tuyến AM ứng với cạnh huyền BC bằng nửa cạnh huyền."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "13",
+       "dap_an": "10",
        "ma": "BANG_CANH_HUYEN",
-       "lo_hong": "Lấy trung tuyến bằng cạnh huyền."
+       "lo_hong": "Lấy AM bằng cả đường chéo (cạnh huyền)."
       },
       {
-       "dap_an": "26",
+       "dap_an": "20",
        "ma": "NHAN_DOI",
-       "lo_hong": "Nhân đôi cạnh huyền thay vì chia đôi."
+       "lo_hong": "Nhân đôi thay vì chia đôi."
       },
       {
        "dap_an": "2,5",
-       "ma": "NUA_CANH_GOC_VUONG",
-       "lo_hong": "Lấy nửa cạnh góc vuông AB."
-      },
-      {
-       "dap_an": "6",
-       "ma": "NUA_CANH_GOC_VUONG",
-       "lo_hong": "Lấy nửa cạnh góc vuông AC."
+       "ma": "CHIA_4",
+       "lo_hong": "Chia 4 (lẫn \"nửa\" hai lần)."
       }
      ],
      "manh": "T5",
@@ -3208,13 +3228,12 @@
     }
    ],
    "kieu_hong": [
-    "Máy tính cầm tay: chỉ bấm 13 : 2; đáp số vẫn mang mã nhờ số liệu (mỗi lỗi một số).",
-    "Không cần Pythagore (BC cho sẵn)."
+    "Một thao tác. Câu đầu của mảnh T5 (do_thi.json đặt KC:T5-2 trước KC:T5)."
    ],
    "phut": 0.5,
-   "kiem_tra": "Python: 5² + 12² = 13² (dữ kiện nhất quán); B(0;0), C(13;0), A(25/13; 60/13): AB = 5, AC = 12; M = (6,5; 0), AM = 6,5 = BC/2. Đáp án sai 13; 26; 2,5; 6 khác nhau và khác 6,5.",
-   "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một thao tác)"
+   "kiem_tra": "Toạ độ (trước khi xoay) A(0;0), B(0;6), D(8;6), C(8;0): BC = AD = 10, M(4;3), AM = 5 (assert). Đáp án sai 10, 20, 2,5 khác 5.",
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một thao tác) | 5 (17/12 founder: đơn giản hoá): đặt tam giác vuông ABC trong hình chữ nhật ABDC có hai đường chéo (founder: tiêu đề hình chữ nhật mà câu toàn tam giác); BC = 10, AM = 5; bỏ hai cạnh góc vuông nhiễu",
+   "muc": 1
   },
   {
    "id": "KC8H-T5b-02",
@@ -3230,28 +3249,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (mo-ta-trang). Trang đề chỉ có MÔ TẢ dạng, không phải nguyên văn.. Chỉ có mô tả \"Tính cạnh huyền từ trung tuyến\" (đề giữa HK1 2026–2027)."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Trang đề chỉ mô tả dạng. Soạn câu theo chiều ngược của T5b-01: biết trung tuyến, tính cạnh huyền (lỗi chia đôi thay vì nhân đôi).",
+   "da_doi": "Trang đề chỉ mô tả dạng. Câu ngược chiều T5b-01: biết trung tuyến, tính cạnh huyền. Vòng 5: hình vẽ nét đứt điểm G để DEGF là hình chữ nhật (liên hệ với hình chữ nhật), số nhỏ (DI = 6).",
    "ban_giay": "(Ý đầu bài hình giữa kì, chỉ có mô tả.)",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 4,5 (bằng), 2,25 (chia đôi).",
-   "de_bai": "Cho ΔDEF vuông tại D, I là trung điểm của EF, DI = 4,5 cm. Tính EF (cm).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 6 (bằng), 3 (chia đôi), 24 (nhân 4).",
+   "de_bai": "Cho ΔDEF vuông tại D, I là trung điểm của cạnh huyền EF, DI = 6 cm (nét đứt: DEGF là hình chữ nhật). Tính EF (cm).",
    "hinh": {
-    "mo_ta": "ΔDEF vuông tại D (D dưới trái, E trên, F phải), I trung điểm EF; DI ghi 4,5 cm. Hình minh hoạ (tỉ lệ đúng: EF = 9).",
+    "mo_ta": "ΔDEF vuông tại D (D dưới trái, E trên, F phải), I trung điểm EF; DI ghi 6 cm. Nét đứt EG, GF vẽ thêm điểm G để DEGF là hình chữ nhật (không vẽ IG: tên I sẽ đè nét). Tỉ lệ đúng: EF = 12.",
     "diem": {
      "D": [
-      0.0,
-      0.0
+      0,
+      0
      ],
      "E": [
-      0.0,
-      3.937
+      0,
+      7.2
      ],
      "F": [
-      8.093,
-      0.0
+      9.6,
+      0
+     ],
+     "G": [
+      9.6,
+      7.2
      ],
      "I": [
-      4.047,
-      1.969
+      4.8,
+      3.6
      ]
     },
     "doan": [
@@ -3276,6 +3299,16 @@
       "I"
      ]
     ],
+    "net_dut": [
+     [
+      "E",
+      "G"
+     ],
+     [
+      "G",
+      "F"
+     ]
+    ],
     "vuong": [
      {
       "dinh": "D",
@@ -3289,7 +3322,7 @@
        "D",
        "I"
       ],
-      "text": "4,5 cm"
+      "text": "6 cm"
      }
     ]
    },
@@ -3298,23 +3331,29 @@
      "nhan": "",
      "hoi": "EF = ? (cm, chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "9",
+     "dap_an": "12",
      "chap_nhan": [
-      "9 cm"
+      "12 cm"
      ],
      "loi_giai": [
-      "DI là trung tuyến ứng với cạnh huyền nên DI = EF/2, suy ra EF = 2 · 4,5 = 9 (cm)."
+      "DEGF là hình chữ nhật nên hai đường chéo DG = EF và I là trung điểm của cả hai: DI = EF/2.",
+      "EF = 2 · 6 = 12 (cm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "4,5",
+       "dap_an": "6",
        "ma": "BANG_CANH_HUYEN",
        "lo_hong": "Lấy cạnh huyền bằng trung tuyến."
       },
       {
-       "dap_an": "2,25",
+       "dap_an": "3",
        "ma": "CHIA_DOI_NGUOC",
-       "lo_hong": "Chia đôi trung tuyến thay vì nhân đôi (nhớ \"một nửa\" nhưng áp ngược chiều)."
+       "lo_hong": "Chia đôi trung tuyến thay vì nhân đôi."
+      },
+      {
+       "dap_an": "24",
+       "ma": "NHAN_4",
+       "lo_hong": "Nhân 4."
       }
      ],
      "manh": "T5",
@@ -3322,13 +3361,13 @@
     }
    ],
    "kieu_hong": [
-    "Vòng 2: bỏ ý \"IE = ?\" vì IE = DI = 4,5 chính là số ghi trên hình (đoán được).",
+    "Một thao tác.",
     "Nguồn chỉ là mô tả dạng."
    ],
    "phut": 0.5,
-   "kiem_tra": "Hình đã co giãn để EF = 9, DI = 4,5 (kiểm toạ độ). EF = 2·4,5 = 9. Đáp án sai khác nhau và khác đáp án.",
-   "muc": 1,
-   "sua_vong": "2 (16/12 giải mù): bỏ ý b (IE = DI = 4,5 chính là nhãn trên hình) | 3 (16/12 dò gốc): gắn mức 1"
+   "kiem_tra": "Toạ độ: EF = 12, DI = 6, G(9,6; 7,2), DEGF là hình chữ nhật (assert DI = 6). Đáp án sai khác nhau.",
+   "sua_vong": "2 (16/12 giải mù): bỏ ý b (IE = DI = 4,5 chính là nhãn trên hình) | 3 (16/12 dò gốc): gắn mức 1 | 5 (17/12 founder: đơn giản hoá): nét đứt dựng hình chữ nhật DEGF; DI = 6, EF = 12",
+   "muc": 1
   },
   {
    "id": "KC8H-T5b-03",
@@ -3344,12 +3383,12 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Đầu bài (TL5a): \"Cho tam giác ABC vuông tại A (AB < AC), đường cao AH…\". Cùng kiểu: Lê Quý Đôn 2026–2027 TL4.2 (mô tả \"tính số đo góc nhờ trung tuyến ứng cạnh huyền\")."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Đề gốc: chứng minh ΔAMC cân (tự luận) rồi dùng tiếp. Trên máy: gõ số đo góc MAC (vòng 2: bỏ ý \"chọn tam giác cân\" vì dẫn thẳng tới đáp số) khi biết góc C = 42° (số liệu để nhầm sang góc MAB, góc AMC, góc AMB ra ba số khác nhau).",
+   "da_doi": "Đề gốc: chứng minh ΔAMC cân (tự luận) rồi dùng tiếp. Trên máy: gõ số đo góc MAC (vòng 2: bỏ ý \"chọn tam giác cân\" vì dẫn thẳng tới đáp số) khi biết góc C = 40° (số liệu để nhầm sang góc MAB, góc AMC, góc AMB ra ba số khác nhau).",
    "ban_giay": "Tự luận chứng minh tam giác cân.",
    "tren_may": "Gõ số. Em phải tự nhận ra ΔAMC cân (không được gợi ý). Máy tính cầm tay không giúp gì.",
-   "de_bai": "Cho ΔABC vuông tại A có góc C = 42°, M là trung điểm của BC.",
+   "de_bai": "Cho ΔABC vuông tại A có góc C = 40°, M là trung điểm của BC (nét đứt: ABDC là hình chữ nhật).",
    "hinh": {
-    "mo_ta": "ΔABC vuông tại A (A dưới trái, B trên, C phải), góc C ghi 42°; M trung điểm BC, nối AM. Không ghi góc nào khác.",
+    "mo_ta": "ΔABC vuông tại A (A dưới trái, B trên, C phải), góc C ghi 40°; M trung điểm BC, nối AM; nét đứt BD, DC dựng hình chữ nhật ABDC (vòng 5; không vẽ MD vì tên M sẽ đè nét). Không ghi góc nào khác.",
     "diem": {
      "A": [
       0,
@@ -3357,7 +3396,7 @@
      ],
      "B": [
       0,
-      5.402
+      5.035
      ],
      "C": [
       6,
@@ -3365,7 +3404,11 @@
      ],
      "M": [
       3.0,
-      2.701
+      2.517
+     ],
+     "D": [
+      6,
+      5.035
      ]
     },
     "doan": [
@@ -3390,6 +3433,16 @@
       "M"
      ]
     ],
+    "net_dut": [
+     [
+      "B",
+      "D"
+     ],
+     [
+      "D",
+      "C"
+     ]
+    ],
     "vuong": [
      {
       "dinh": "A",
@@ -3402,7 +3455,7 @@
       "dinh": "C",
       "tu": "B",
       "den": "A",
-      "text": "42°"
+      "text": "40°"
      }
     ],
     "nhan": []
@@ -3412,33 +3465,33 @@
      "nhan": "",
      "hoi": "Góc MAC bằng bao nhiêu độ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "42",
+     "dap_an": "40",
      "chap_nhan": [
-      "42°",
-      "42 độ"
+      "40°",
+      "40 độ"
      ],
      "loi_giai": [
       "AM là trung tuyến ứng với cạnh huyền nên MA = MC = BC/2: ΔAMC cân tại M.",
-      "Vậy góc MAC = góc MCA = 42°."
+      "Vậy góc MAC = góc MCA = 40°."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "48",
+       "dap_an": "50",
        "ma": "NHAM_GOC_MAB",
-       "lo_hong": "Tính góc MAB (= góc B = 48°) thay vì góc MAC, hoặc lấy 90° − 42°."
+       "lo_hong": "Tính góc MAB (= góc B = 50°) thay vì góc MAC, hoặc lấy 90° − 40°."
       },
       {
-       "dap_an": "96",
+       "dap_an": "100",
        "ma": "NHAM_GOC_AMC",
-       "lo_hong": "Tính góc ở đỉnh AMC (180° − 2·42°)."
+       "lo_hong": "Tính góc ở đỉnh AMC (180° − 2·40°)."
       },
       {
-       "dap_an": "84",
+       "dap_an": "80",
        "ma": "NHAM_GOC_AMB",
-       "lo_hong": "Tính góc AMB (= 2·42°)."
+       "lo_hong": "Tính góc AMB (= 2·40°)."
       },
       {
-       "dap_an": "21",
+       "dap_an": "20",
        "ma": "CHIA_DOI_GOC",
        "lo_hong": "Coi AM là phân giác của góc C hoặc chia đôi góc."
       }
@@ -3448,12 +3501,12 @@
     }
    ],
    "kieu_hong": [
-    "Một ý; mỗi nhầm góc ra một số riêng (48, 96, 84, 21)."
+    "Một ý; mỗi nhầm góc ra một số riêng (48, 100, 84, 21)."
    ],
    "phut": 1,
-   "kiem_tra": "Toạ độ A(0;0), C(6;0), B(0; 6·tan42°), M trung điểm BC: góc MAC đo lại = 42,00°; góc MAB = 48°, góc AMC = 96°, góc AMB = 84°. Các đáp án sai khác nhau.",
+   "kiem_tra": "Toạ độ A(0;0), C(6;0), B(0; 6·tan40°), M trung điểm BC: góc MAC đo lại = 40,00°; góc MAB = 50°, góc AMC = 100°, góc AMB = 80°. Các đáp án sai khác nhau.",
    "muc": 2,
-   "sua_vong": "2 (16/12 giải mù): bỏ ý a (chọn tam giác cân) vì dẫn thẳng tới góc MAC; còn một ý gõ số | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "2 (16/12 giải mù): bỏ ý a (chọn tam giác cân) vì dẫn thẳng tới góc MAC; còn một ý gõ số | 3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 5 (17/12 founder: đơn giản hoá): góc C = 40° (tròn chục); nét đứt dựng hình chữ nhật ABDC"
   },
   {
    "id": "KC8H-T5b-04",
@@ -4750,40 +4803,40 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ dạng tỉ số hai đoạn khác đơn vị. Đổi AB = 10 dm, CD = 5 m thành AB = 30 cm, CD = 1,2 m (KIEN-THUC nêu đúng ví dụ lỗi này) và gõ phân số thay 4 lựa chọn.",
+   "da_doi": "Giữ dạng tỉ số hai đoạn khác đơn vị. Đổi AB = 10 dm, CD = 5 m thành AB = 20 cm, CD = 1 m (vòng 5: số nhỏ, đổi đơn vị một bước) và gõ phân số thay 4 lựa chọn.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (1/5; 2; 5; 1/2).",
-   "tren_may": "Gõ phân số tối giản hoặc số thập phân. Mỗi lỗi một số: 25 (không đổi đơn vị: 30/1,2), 4 (đảo), 1/25.",
-   "de_bai": "Cho AB = 30 cm và CD = 1,2 m. Tỉ số AB/CD bằng bao nhiêu?",
+   "tren_may": "Gõ phân số tối giản hoặc số thập phân. Mỗi lỗi một số: 20 (không đổi đơn vị: 20/1), 5 (đảo), 1/20.",
+   "de_bai": "Cho AB = 20 cm và CD = 1 m. Tỉ số AB/CD bằng bao nhiêu?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
      "hoi": "AB/CD = ? (gõ phân số tối giản hoặc số thập phân)",
      "kieu": "ans",
-     "dap_an": "1/4",
+     "dap_an": "1/5",
      "chap_nhan": [
-      "0,25",
-      "0.25",
-      "30/120"
+      "0,2",
+      "0.2",
+      "20/100"
      ],
      "loi_giai": [
-      "Đổi cùng đơn vị: CD = 1,2 m = 120 cm. AB/CD = 30/120 = 1/4."
+      "Đổi cùng đơn vị: CD = 1 m = 100 cm. AB/CD = 20/100 = 1/5."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "25",
+       "dap_an": "20",
        "ma": "KHONG_DOI_DON_VI",
-       "lo_hong": "Không đổi cùng đơn vị: 30/1,2 = 25."
+       "lo_hong": "Không đổi cùng đơn vị: 20/1 = 20."
       },
       {
-       "dap_an": "4",
+       "dap_an": "5",
        "ma": "DAO_TI_SO",
        "lo_hong": "Đảo tỉ số: CD/AB."
       },
       {
-       "dap_an": "1/25",
+       "dap_an": "1/20",
        "ma": "KHONG_DOI_DON_VI",
-       "lo_hong": "Không đổi đơn vị và đảo tỉ số: 1,2/30."
+       "lo_hong": "Không đổi đơn vị và đảo tỉ số: 1/20."
       }
      ],
      "manh": "L1",
@@ -4794,9 +4847,9 @@
     "Máy tính cầm tay chia hộ, nhưng không đổi đơn vị hộ: lỗi vẫn ra số riêng."
    ],
    "phut": 0.5,
-   "kiem_tra": "Fraction: 30/120 = 1/4; 30/1,2 = 25; 120/30 = 4; 1,2/30 = 1/25. Khác nhau.",
+   "kiem_tra": "Fraction: 20/100 = 1/5; 20/1 = 20; 100/20 = 5; 1/20. Khác nhau.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 4 (16/12 nền lớp 7): xếp lên đầu KC:L1 (câu gõ số)"
+   "sua_vong": "3 (16/12 dò gốc): thêm câu mức 1 (một thao tác, ≤ 45 giây) đặt đầu vị trí | 4 (16/12 nền lớp 7): xếp lên đầu KC:L1 (câu gõ số) | 5 (17/12 founder: đơn giản hoá): số nhỏ: AB = 20 cm, CD = 1 m, đáp số 1/5"
   },
   {
    "id": "KC8H-L1-04",
@@ -4926,32 +4979,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Hình gốc: Tam giác ABC, D trên AB, E trên AC, DE // BC; AD = 4, AE = 6, EC = 3."
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ hình và vị trí ẩn (DB). Đổi AD = 4, AE = 6 thành AD = 6, AE = 4 để đáp số không tròn (4,5) và mỗi lỗi lập tỉ lệ ra một số riêng; tách bước chọn tỉ lệ thức khỏi bước tính.",
+   "da_doi": "Giữ hình, số liệu (AD = 4, AE = 6, EC = 3) và vị trí ẩn (DB) của đề gốc (vòng 5: trở về số gốc, đáp số nguyên 2); tách bước chọn tỉ lệ thức khỏi bước tính.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (2; 3; 4; 5).",
-   "tren_may": "Ý a chọn tỉ lệ thức (đo lỗi Thalès: lệch cặp, đảo); ý b gõ DB (máy tính cầm tay làm phép nhân chia, số liệu để lỗi ra số riêng: 10,5; 8; 2).",
-   "de_bai": "Cho ΔABC có DE // BC (D ∈ AB, E ∈ AC), AD = 6 cm, AE = 4 cm, EC = 3 cm.",
+   "tren_may": "Ý a chọn tỉ lệ thức (đo lỗi Thalès: lệch cặp, đảo); ý b gõ DB (máy tính cầm tay làm phép nhân chia, số liệu để lỗi ra số riêng: 6; 8; 4,5).",
+   "de_bai": "Cho ΔABC có DE // BC (D ∈ AB, E ∈ AC), AD = 4 cm, AE = 6 cm, EC = 3 cm.",
    "hinh": {
-    "mo_ta": "ΔABC, D trên AB, E trên AC, DE // BC (ghi trong đề); ghi AD = 6 cm, AE = 4 cm, EC = 3 cm. Vẽ đúng tỉ lệ (DB = 4,5), BC hơi nghiêng để chữ không đè nét.",
+    "mo_ta": "ΔABC, D trên AB, E trên AC, DE // BC (ghi trong đề); ghi AD = 4 cm, AE = 6 cm, EC = 3 cm. Vẽ đúng tỉ lệ (DB = 2), hình xoay để chữ không đè nét.",
     "diem": {
      "A": [
-      7.364,
-      7.484
+      -5.042,
+      3.252
      ],
      "B": [
       0.0,
       0.0
      ],
      "C": [
-      11.818,
-      2.084
+      3.857,
+      4.596
      ],
      "D": [
-      3.156,
-      3.208
+      -1.681,
+      1.084
      ],
      "E": [
-      9.909,
-      4.398
+      0.89,
+      4.148
      ]
     },
     "doan": [
@@ -4986,14 +5039,14 @@
        "A",
        "D"
       ],
-      "text": "6 cm"
+      "text": "4 cm"
      },
      {
       "giua": [
        "A",
        "E"
       ],
-      "text": "4 cm"
+      "text": "6 cm"
      },
      {
       "giua": [
@@ -5043,30 +5096,28 @@
      "nhan": "b",
      "hoi": "DB = ? (cm, chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "4,5",
+     "dap_an": "2",
      "chap_nhan": [
-      "4.5",
-      "4,5 cm",
-      "9/2"
+      "2 cm"
      ],
      "loi_giai": [
-      "6/DB = 4/3 ⇒ DB = 6 · 3 : 4 = 4,5 (cm)."
+      "4/DB = 6/3 ⇒ DB = 4 · 3 : 6 = 2 (cm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "10,5",
+       "dap_an": "6",
        "ma": "LECH_CAP",
-       "lo_hong": "Dùng AD/DB = AE/AC: DB = 6 · 7 : 4 = 10,5 (thật ra là AB)."
+       "lo_hong": "Dùng AD/DB = AE/AC: DB = 4 · 9 : 6 = 6 (thật ra là AB)."
       },
       {
        "dap_an": "8",
        "ma": "DAO_TI_SO",
-       "lo_hong": "Dùng AD/DB = EC/AE: DB = 6 · 4 : 3 = 8."
+       "lo_hong": "Dùng AD/DB = EC/AE: DB = 4 · 6 : 3 = 8."
       },
       {
-       "dap_an": "2",
+       "dap_an": "4,5",
        "ma": "NHAN_CHEO_SAI",
-       "lo_hong": "Nhân chéo sai: DB = AE · EC : AD = 4 · 3 : 6."
+       "lo_hong": "Nhân chéo sai: DB = AE · EC : AD = 6 · 3 : 4."
       }
      ],
      "manh": "L1",
@@ -5074,13 +5125,13 @@
     }
    ],
    "kieu_hong": [
-    "Máy tính cầm tay làm phép tính; đáp số b vẫn mang mã nhờ số liệu. Riêng tỉ lệ sai \"AD/AB = AE/EC\" ở ý a cho AB = 4,5 = đúng đáp số DB (trùng số vốn có của công thức), nên lỗi này chỉ bắt ở ý a.",
+    "Máy tính cầm tay làm phép tính; đáp số b vẫn mang mã nhờ số liệu. Riêng tỉ lệ sai \"AD/AB = AE/EC\" ở ý a cho AB = 2 = đúng đáp số DB (trùng số vốn có của công thức), nên lỗi này chỉ bắt ở ý a.",
     "Song song ghi trong đề (hình không có kí hiệu song song)."
    ],
    "phut": 1.5,
-   "kiem_tra": "Fraction: DB = 6·3/4 = 9/2; lệch AE/AC: 6·7/4 = 21/2; đảo: 6·4/3 = 8; nhân chéo sai 4·3/6 = 2. Toạ độ: D, E chia AB, AC theo tỉ số 6/10,5 = 4/7 nên DE // BC (assert). Các đáp số khác nhau.",
+   "kiem_tra": "Fraction: DB = 4·3/6 = 2; lệch AE/AC: 4·9/6 = 6 (= AB); đảo: 4·6/3 = 8; nhân chéo sai 6·3/4 = 4,5. Toạ độ: D, E chia AB, AC theo 2/3 nên DE // BC (assert). Các đáp số khác nhau.",
    "muc": 2,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 5 (17/12 founder: đơn giản hoá): trở về số đề gốc AD = 4, AE = 6, EC = 3 (DB = 2, số nguyên)"
   },
   {
    "id": "KC8H-L1-02",
@@ -5247,32 +5298,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-chu). Hình gốc: Tam giác ABC, MN // BC, các đoạn ghi 9 cm, 4,5 cm, 2,5 cm.. Cùng kiểu \"tìm x trên hình\": Đông Mỹ 2025–2026 TN8."
    },
    "quan_he": "doi-so",
-   "da_doi": "Đề gốc hỏi cả cạnh AB từ hình có ba số đo (9 cm; 4,5 cm; 2,5 cm). Đổi số đo (AM = 3, AN = 4, NC = 6) để đáp số 7,5 và mỗi lỗi một số; khác L1-01, L1-02 ở chỗ ẩn là cả cạnh (phải dùng AC = AN + NC, hoặc tính MB rồi cộng).",
+   "da_doi": "Đề gốc hỏi cả cạnh AB từ hình có ba số đo (9 cm; 4,5 cm; 2,5 cm). Đổi số đo (AM = 2, AN = 3, NC = 6; vòng 5: số nhỏ, đáp số nguyên 6) để mỗi lỗi một số; khác L1-01, L1-02 ở chỗ ẩn là cả cạnh (phải dùng AC = AN + NC, hoặc tính MB rồi cộng).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Ý a chọn tỉ lệ thức, ý b gõ AB. Lỗi \"tính được MB rồi quên cộng\" ra 4,5; đảo ra 1,2; lệch cặp AM/MB = AN/AC ra 10,5.",
-   "de_bai": "Cho ΔABC có MN // BC (M ∈ AB, N ∈ AC), AM = 3 cm, AN = 4 cm, NC = 6 cm.",
+   "tren_may": "Ý a chọn tỉ lệ thức, ý b gõ AB. Lỗi \"tính được MB rồi quên cộng\" ra 4; đảo ra 2/3; lệch cặp AM/MB = AN/AC ra 8.",
+   "de_bai": "Cho ΔABC có MN // BC (M ∈ AB, N ∈ AC), AM = 2 cm, AN = 3 cm, NC = 6 cm.",
    "hinh": {
-    "mo_ta": "ΔABC, M trên AB, N trên AC, MN // BC (ghi trong đề); ghi AM = 3 cm, AN = 4 cm, NC = 6 cm. Vẽ đúng tỉ lệ (AB = 7,5).",
+    "mo_ta": "ΔABC, M trên AB, N trên AC, MN // BC (ghi trong đề); ghi AM = 2 cm, AN = 3 cm, NC = 6 cm. Vẽ đúng tỉ lệ (AB = 6), hình xoay để chữ không đè nét.",
     "diem": {
      "A": [
-      4.817,
-      5.748
+      -5.042,
+      3.252
      ],
      "B": [
       0.0,
       0.0
      ],
      "C": [
-      13.0,
-      0.0
+      3.857,
+      4.596
      ],
      "M": [
-      2.89,
-      3.449
+      -3.362,
+      2.168
      ],
      "N": [
-      8.09,
-      3.449
+      -2.076,
+      3.7
      ]
     },
     "doan": [
@@ -5307,14 +5358,14 @@
        "A",
        "M"
       ],
-      "text": "3 cm"
+      "text": "2 cm"
      },
      {
       "giua": [
        "A",
        "N"
       ],
-      "text": "4 cm"
+      "text": "3 cm"
      },
      {
       "giua": [
@@ -5364,30 +5415,28 @@
      "nhan": "b",
      "hoi": "AB = ? (cm, chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "7,5",
+     "dap_an": "6",
      "chap_nhan": [
-      "7.5",
-      "7,5 cm",
-      "15/2"
+      "6 cm"
      ],
      "loi_giai": [
-      "AC = 4 + 6 = 10 (cm). 3/AB = 4/10 ⇒ AB = 3 · 10 : 4 = 7,5 (cm)."
+      "AC = 3 + 6 = 9 (cm). 2/AB = 3/9 ⇒ AB = 2 · 9 : 3 = 6 (cm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "4,5",
+       "dap_an": "4",
        "ma": "QUEN_CONG",
-       "lo_hong": "Tính được MB = 4,5 (hoặc dùng AM/AB = AN/NC) rồi lấy luôn làm AB."
+       "lo_hong": "Tính được MB = 4 (hoặc dùng AM/AB = AN/NC) rồi lấy luôn làm AB."
       },
       {
-       "dap_an": "1,2",
+       "dap_an": "2/3",
        "ma": "DAO_TI_SO",
-       "lo_hong": "Dùng AB/AM = AN/AC: AB = 3 · 4 : 10."
+       "lo_hong": "Dùng AB/AM = AN/AC: AB = 2 · 3 : 9."
       },
       {
-       "dap_an": "10,5",
+       "dap_an": "8",
        "ma": "LECH_CAP",
-       "lo_hong": "Dùng AM/MB = AN/AC: MB = 7,5 rồi AB = 10,5."
+       "lo_hong": "Dùng AM/MB = AN/AC: MB = 6 rồi AB = 8."
       }
      ],
      "manh": "L1",
@@ -5395,12 +5444,12 @@
     }
    ],
    "kieu_hong": [
-    "Đáp số sai 4,5 gộp hai lỗi (quên cộng; lệch cặp AM/AB = AN/NC) vì cùng số; ý a tách được."
+    "Đáp số sai 4 gộp hai lỗi (quên cộng; lệch cặp AM/AB = AN/NC) vì cùng số; ý a tách được."
    ],
    "phut": 1.5,
-   "kiem_tra": "Fraction: AB = 3·10/4 = 15/2; MB = 3·6/4 = 9/2; đảo 3·4/10 = 6/5; lệch AM/MB = AN/AC: MB = 3·10/4 = 15/2, AB = 21/2. Toạ độ: M, N chia AB, AC theo 0,4 nên MN // BC (assert). Đáp số khác nhau.",
+   "kiem_tra": "Fraction: AB = 2·9/3 = 6; MB = 2·6/3 = 4; đảo 2·3/9 = 2/3; lệch AM/MB = AN/AC: MB = 2·9/3 = 6, AB = 8. Toạ độ: M, N chia AB, AC theo 1/3 nên MN // BC (assert). Đáp số khác nhau.",
    "muc": 2,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 5 (17/12 founder: đơn giản hoá): số nhỏ: AM = 2, AN = 3, NC = 6, AB = 6"
   },
   {
    "id": "KC8H-L3-01",
@@ -5416,32 +5465,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ nguyên dạng (biết đường trung bình, tính cạnh thứ ba). Đổi DE = 5 thành 4,5 cm và gõ số thay cho 4 lựa chọn.",
+   "da_doi": "Giữ nguyên dạng (biết đường trung bình, tính cạnh thứ ba). Đổi DE = 5 thành 6 cm và gõ số thay cho 4 lựa chọn.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (2,5; 5; 10; 15).",
-   "tren_may": "Gõ số; lỗi chia đôi (2,25) và lấy bằng (4,5) ra số riêng. Máy tính cầm tay chỉ nhân 2.",
-   "de_bai": "Cho ΔABC, D và E lần lượt là trung điểm của AB và AC, DE = 4,5 cm. Tính BC (cm).",
+   "tren_may": "Gõ số; lỗi chia đôi (3) và lấy bằng (6) ra số riêng. Máy tính cầm tay chỉ nhân 2.",
+   "de_bai": "Cho ΔABC, D và E lần lượt là trung điểm của AB và AC, DE = 6 cm. Tính BC (cm).",
    "hinh": {
-    "mo_ta": "ΔABC, D, E trung điểm AB, AC (ghi trong đề), nối DE; DE ghi 4,5 cm. Vẽ đúng tỉ lệ (BC = 9).",
+    "mo_ta": "ΔABC, D, E trung điểm AB, AC (ghi trong đề), nối DE; DE ghi 6 cm. Vẽ đúng tỉ lệ (BC = 12).",
     "diem": {
      "A": [
-      3.778,
-      4.661
+      4.5,
+      6.614
      ],
      "B": [
       0.0,
       0.0
      ],
      "C": [
-      9.0,
+      12.0,
       0.0
      ],
      "D": [
-      1.889,
-      2.331
+      2.25,
+      3.307
      ],
      "E": [
-      6.389,
-      2.331
+      8.25,
+      3.307
      ]
     },
     "doan": [
@@ -5476,7 +5525,7 @@
        "D",
        "E"
       ],
-      "text": "4,5 cm"
+      "text": "6 cm"
      }
     ]
    },
@@ -5485,21 +5534,21 @@
      "nhan": "",
      "hoi": "BC = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "9",
+     "dap_an": "12",
      "chap_nhan": [
-      "9 cm"
+      "12 cm"
      ],
      "loi_giai": [
-      "DE là đường trung bình của ΔABC nên DE = BC/2, suy ra BC = 2 · 4,5 = 9 (cm)."
+      "DE là đường trung bình của ΔABC nên DE = BC/2, suy ra BC = 2 · 6 = 12 (cm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "2,25",
+       "dap_an": "3",
        "ma": "TINH_NGUOC",
        "lo_hong": "Biết \"bằng nửa\" nhưng áp ngược: BC = DE/2."
       },
       {
-       "dap_an": "4,5",
+       "dap_an": "6",
        "ma": "BANG_CANH_THU_BA",
        "lo_hong": "Lấy cạnh thứ ba bằng đường trung bình."
       }
@@ -5512,9 +5561,9 @@
     "Câu dễ, chỉ đo tính chất \"bằng nửa cạnh thứ ba\" theo chiều ngược."
    ],
    "phut": 0.5,
-   "kiem_tra": "Toạ độ: D, E trung điểm, DE = 4,5 = BC/2 (BC = 9). Đáp số sai khác nhau.",
+   "kiem_tra": "Toạ độ: D, E trung điểm, DE = 6 = BC/2 (BC = 12). Đáp số sai khác nhau.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một thao tác)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một thao tác) | 5 (17/12 founder: đơn giản hoá): DE = 6 cm, BC = 12 (số nguyên)"
   },
   {
    "id": "KC8H-L3-02",
@@ -5530,32 +5579,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh). Hình gốc: Kệ hình tam giác ABC, DE nối trung điểm hai cạnh."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ bối cảnh kệ gỗ và BC = 36 cm, nói rõ D, E là trung điểm (đề gốc chỉ có trên hình). Thêm độ dài hai cạnh bên (50 cm, 44 cm) để lỗi \"bằng nửa cạnh kề\" ra số riêng (25, 22).",
+   "da_doi": "Giữ bối cảnh kệ gỗ; vòng 5 đổi BC = 16 cm thành 16 cm (số nhỏ), nói rõ D, E là trung điểm (đề gốc chỉ có trên hình). Thêm độ dài hai cạnh bên (14 cm, 12 cm) để lỗi \"bằng nửa cạnh kề\" ra số riêng (7, 6).",
    "ban_giay": "Tự luận 0,5 điểm.",
-   "tren_may": "Gõ số. Mỗi lỗi một số: 36 (bằng), 72 (nhân đôi), 25, 22 (nửa cạnh kề).",
-   "de_bai": "Một kệ để đồ bằng gỗ có dạng tam giác ABC (hình bên), tấm ván giữa DE nối trung điểm D của AB và trung điểm E của AC. Biết AB = 50 cm, AC = 44 cm, BC = 36 cm. Tính chiều dài tấm ván DE (cm).",
+   "tren_may": "Gõ số. Mỗi lỗi một số: 16 (bằng), 32 (nhân đôi), 7, 6 (nửa cạnh kề).",
+   "de_bai": "Một kệ để đồ bằng gỗ có dạng tam giác ABC (hình bên), tấm ván giữa DE nối trung điểm D của AB và trung điểm E của AC. Biết AB = 14 cm, AC = 12 cm, BC = 16 cm. Tính chiều dài tấm ván DE (cm).",
    "hinh": {
-    "mo_ta": "Kệ gỗ hình tam giác ABC (A ở trên), tấm ván giữa DE nối trung điểm D của AB và E của AC (ghi trong đề). Độ dài AB = 50, AC = 44, BC = 36 chỉ ghi trong đề: nhãn giữa cạnh sẽ trùng chỗ tên trung điểm D, E.",
+    "mo_ta": "Kệ gỗ hình tam giác ABC (A ở trên), tấm ván giữa DE nối trung điểm D của AB và E của AC (ghi trong đề). Độ dài AB = 14, AC = 12, BC = 16 chỉ ghi trong đề: nhãn giữa cạnh sẽ trùng chỗ tên trung điểm D, E.",
     "diem": {
      "A": [
-      25.833,
-      42.809
+      9.625,
+      10.167
      ],
      "B": [
       0.0,
       0.0
      ],
      "C": [
-      36.0,
+      16.0,
       0.0
      ],
      "D": [
-      12.917,
-      21.405
+      4.812,
+      5.083
      ],
      "E": [
-      30.917,
-      21.405
+      12.812,
+      5.083
      ]
     },
     "doan": [
@@ -5591,31 +5640,31 @@
      "nhan": "",
      "hoi": "DE = ? (chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "18",
+     "dap_an": "8",
      "chap_nhan": [
-      "18 cm"
+      "8 cm"
      ],
      "loi_giai": [
-      "DE là đường trung bình của ΔABC nên DE = BC/2 = 36 : 2 = 18 (cm)."
+      "DE là đường trung bình của ΔABC nên DE = BC/2 = 16 : 2 = 8 (cm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "36",
+       "dap_an": "16",
        "ma": "BANG_CANH_THU_BA",
        "lo_hong": "Lấy đường trung bình bằng cạnh thứ ba."
       },
       {
-       "dap_an": "72",
+       "dap_an": "32",
        "ma": "TINH_NGUOC",
        "lo_hong": "Nhân đôi thay vì chia đôi."
       },
       {
-       "dap_an": "25",
+       "dap_an": "7",
        "ma": "NUA_CANH_KE",
        "lo_hong": "Lấy nửa cạnh AB (cạnh chứa D), không phải cạnh thứ ba."
       },
       {
-       "dap_an": "22",
+       "dap_an": "6",
        "ma": "NUA_CANH_KE",
        "lo_hong": "Lấy nửa cạnh AC (cạnh chứa E), không phải cạnh thứ ba."
       }
@@ -5628,9 +5677,9 @@
     "Dạng thực tế (L3.thuc-te), cùng mảnh L3; khác L3-01 ở chiều tính và có số liệu nhiễu."
    ],
    "phut": 0.5,
-   "kiem_tra": "Toạ độ tam giác 50–44–36, D, E trung điểm: DE = 18,000. Đáp số sai 36, 72, 25, 22 khác nhau.",
+   "kiem_tra": "Toạ độ tam giác 14–12–16, D, E trung điểm: DE = 8,000. Đáp số sai 16, 32, 7, 6 khác nhau.",
    "muc": 1,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một thao tác)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 1 (một thao tác) | 5 (17/12 founder: đơn giản hoá): số nhỏ: AB = 14, AC = 12, BC = 16, DE = 8"
   },
   {
    "id": "KC8H-L3-03",
@@ -5646,32 +5695,32 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc)"
    },
    "quan_he": "phat-trien",
-   "da_doi": "Đề gốc: chọn khẳng định SAI (A. EF // NP; B. EF là đường trung bình; C. NP = 7 cm; D. NP = 5 cm). Đổi thành chọn mọi khẳng định đúng; thay \"NP = 5 cm\" (sai hiển nhiên) bằng ba khẳng định sai ứng ba lỗi: tính ngược (1,75), bằng nửa cạnh kề (EF = MN/2), song song nhầm cạnh (EF // MN).",
+   "da_doi": "Đề gốc: chọn khẳng định SAI (A. EF // NP; B. EF là đường trung bình; C. NP = 7 cm; D. NP = 5 cm). Vòng 5: EF = 4 cm (số nguyên). Đổi thành chọn mọi khẳng định đúng; thay \"NP = 5 cm\" (sai hiển nhiên) bằng ba khẳng định sai ứng ba lỗi: tính ngược (1,75), bằng nửa cạnh kề (EF = MN/2), song song nhầm cạnh (EF // MN).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, chọn câu sai.",
    "tren_may": "Chọn mọi khẳng định đúng (3/6), không báo số.",
-   "de_bai": "Cho ΔMNP, E và F lần lượt là trung điểm của MN và MP, EF = 3,5 cm. Chọn mọi khẳng định đúng.",
+   "de_bai": "Cho ΔMNP, E và F lần lượt là trung điểm của MN và MP, EF = 4 cm. Chọn mọi khẳng định đúng.",
    "hinh": {
-    "mo_ta": "ΔMNP (M ở trên), E, F trung điểm MN, MP (ghi trong đề), nối EF; EF ghi 3,5 cm. Vẽ đúng tỉ lệ (NP = 7, MN = 5,2).",
+    "mo_ta": "ΔMNP (M ở trên), E, F trung điểm MN, MP (ghi trong đề), nối EF; EF ghi 4 cm. Vẽ đúng tỉ lệ (NP = 8, MN = 6).",
     "diem": {
      "M": [
-      2.506,
-      4.556
+      3.188,
+      5.083
      ],
      "N": [
       0.0,
       0.0
      ],
      "P": [
-      7.0,
+      8.0,
       0.0
      ],
      "E": [
-      1.253,
-      2.278
+      1.594,
+      2.542
      ],
      "F": [
-      4.753,
-      2.278
+      5.594,
+      2.542
      ]
     },
     "doan": [
@@ -5706,7 +5755,7 @@
        "E",
        "F"
       ],
-      "text": "3,5 cm"
+      "text": "4 cm"
      }
     ]
    },
@@ -5717,25 +5766,25 @@
      "kieu": "multi",
      "phuong_an": [
       "EF = MN/2",
-      "NP = 1,75 cm",
+      "NP = 2 cm",
       "EF // NP",
-      "NP = 7 cm",
+      "NP = 8 cm",
       "EF // MN",
       "EF là đường trung bình của ΔMNP"
      ],
      "dap_an": [
       "EF // NP",
-      "NP = 7 cm",
+      "NP = 8 cm",
       "EF là đường trung bình của ΔMNP"
      ],
      "loi_giai": [
-      "EF nối trung điểm hai cạnh MN, MP nên là đường trung bình của ΔMNP: EF // NP và EF = NP/2, suy ra NP = 7 cm.",
+      "EF nối trung điểm hai cạnh MN, MP nên là đường trung bình của ΔMNP: EF // NP và EF = NP/2, suy ra NP = 8 cm.",
       "EF không bằng nửa cạnh MN (cạnh chứa E) và không song song với MN."
      ],
      "dap_an_sai": [
       {
        "dap_an": [
-        "NP = 1,75 cm",
+        "NP = 2 cm",
         "EF // NP",
         "EF là đường trung bình của ΔMNP"
        ],
@@ -5746,7 +5795,7 @@
        "dap_an": [
         "EF = MN/2",
         "EF // NP",
-        "NP = 7 cm",
+        "NP = 8 cm",
         "EF là đường trung bình của ΔMNP"
        ],
        "ma": "NUA_CANH_KE",
@@ -5755,7 +5804,7 @@
       {
        "dap_an": [
         "EF // NP",
-        "NP = 7 cm",
+        "NP = 8 cm",
         "EF // MN",
         "EF là đường trung bình của ΔMNP"
        ],
@@ -5773,7 +5822,7 @@
       {
        "dap_an": [
         "EF // NP",
-        "NP = 7 cm"
+        "NP = 8 cm"
        ],
        "ma": "KHONG_BIET_DINH_NGHIA",
        "lo_hong": "Không nhận EF là đường trung bình (định nghĩa: nối trung điểm hai cạnh)."
@@ -5788,9 +5837,9 @@
     "Hình vẽ đúng tỉ lệ (MN = 5,2): EF ≠ MN/2 cả trên hình, nên nhìn hình không làm phương án sai thành đúng."
    ],
    "phut": 1,
-   "kiem_tra": "Toạ độ ΔMNP (MN 5,2; MP 6,4; NP 7), E, F trung điểm: EF = 3,5, EF // NP, EF không song song MN. Kiểm từng khẳng định; check_y.",
+   "kiem_tra": "Toạ độ ΔMNP (MN 6; MP 7; NP 8), E, F trung điểm: EF = 4, EF // NP, EF không song song MN. Kiểm từng khẳng định; check_y.",
    "muc": 2,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 5 (17/12 founder: đơn giản hoá): EF = 4 cm, NP = 8 (số nguyên)"
   },
   {
    "id": "KC8H-L3-04",
@@ -5965,28 +6014,28 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-chu). Hình gốc: Tam giác ABC, AD phân giác, AB = 6 cm, AC = 4,5 cm (theo hình), BD = y, DC = x.. Cùng kiểu: Lương Thế Vinh 2025–2026 TN6 (KN/KP), Đông Mỹ 2025–2026 TN7 (y/x)."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ hình và số liệu (AB = 6, AC = 4,5; x = DC, y = BD; hỏi x/y). Đổi 4 lựa chọn thành gõ phân số. Đề gốc đặt x ở phía C, y ở phía B, nên đọc \"x trước y\" dễ ghép đảo: đó đúng là lỗi cần đo.",
+   "da_doi": "Giữ hình (x = DC, y = BD; hỏi x/y); vòng 5 đổi AB = 6, AC = 4,5 thành AB = 8, AC = 6 (số nguyên, cùng tỉ số 3/4). Đổi 4 lựa chọn thành gõ phân số. Đề gốc đặt x ở phía C, y ở phía B, nên đọc \"x trước y\" dễ ghép đảo: đó đúng là lỗi cần đo.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (3/4; 2/3; 4/3; 3/2).",
    "tren_may": "Gõ phân số tối giản hoặc số thập phân. Máy tính cầm tay không giúp chọn cạnh nào ứng với đoạn nào. Mỗi lỗi một số: 4/3 (đảo), 3/7 và 4/7 (lấy cả cạnh BC).",
    "de_bai": "Cho ΔABC có AD là đường phân giác (hình bên). Tính tỉ số x/y.",
    "hinh": {
-    "mo_ta": "ΔABC, AD phân giác (hai cung góc bằng nhau ở A); ghi AB = 6 cm, AC = 4,5 cm, BD = y, DC = x (x nằm phía C, y phía B, như đề gốc).",
+    "mo_ta": "ΔABC, AD phân giác (hai cung góc bằng nhau ở A); ghi AB = 8 cm, AC = 6 cm, BD = y, DC = x (x nằm phía C, y phía B, như đề gốc). Hình xoay −70° để nhãn không đè nét.",
     "diem": {
      "A": [
-      5.138,
-      3.099
+      7.34,
+      -3.181
      ],
      "B": [
       0.0,
       0.0
      ],
      "C": [
-      8.4,
-      0.0
+      2.394,
+      -6.578
      ],
      "D": [
-      4.8,
-      0.0
+      1.368,
+      -3.759
      ]
     },
     "doan": [
@@ -6031,14 +6080,14 @@
        "A",
        "B"
       ],
-      "text": "6 cm"
+      "text": "8 cm"
      },
      {
       "giua": [
        "A",
        "C"
       ],
-      "text": "4,5 cm"
+      "text": "6 cm"
      },
      {
       "giua": [
@@ -6069,7 +6118,7 @@
       "6/8"
      ],
      "loi_giai": [
-      "AD là phân giác nên DC/DB = AC/AB, tức x/y = 4,5/6 = 3/4."
+      "AD là phân giác nên DC/DB = AC/AB, tức x/y = 6/8 = 3/4."
      ],
      "dap_an_sai": [
       {
@@ -6097,9 +6146,9 @@
     "Dạng L4.ti-so (cùng mảnh L4)."
    ],
    "phut": 0.5,
-   "kiem_tra": "Toạ độ: D chia BC theo 6 : 4,5 nên DC/DB = 0.7500 = 0,75 = 3/4; góc BAD = góc DAC (assert). Đáp án sai 4/3, 3/7, 4/7 khác nhau, khác 3/4.",
+   "kiem_tra": "Toạ độ: D chia BC theo 8 : 6 nên DC/DB = 0.7499 = 0,75 = 3/4; góc BAD = góc DAC (assert). Đáp án sai 4/3, 3/7, 4/7 khác nhau, khác 3/4.",
    "muc": 1,
-   "sua_vong": "2 (16/12 giải mù): xác nhận chap_nhan nhận cả 3/4, 0,75, 6/8 | 3 (16/12 dò gốc): gắn mức 1"
+   "sua_vong": "2 (16/12 giải mù): xác nhận chap_nhan nhận cả 3/4, 0,75, 6/8 | 3 (16/12 dò gốc): gắn mức 1 | 5 (17/12 founder: đơn giản hoá): AB = 8, AC = 6 (số nguyên, cùng tỉ số 3/4), BC = 7"
   },
   {
    "id": "KC8H-L4-04",
@@ -6236,27 +6285,27 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (pdf-xem-anh)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ dạng (biết hai cạnh và một đoạn, tính đoạn còn lại). Đổi AB = 10, AC = 19 thành 8 và 12 cm để đáp số 7,5 và mỗi lỗi một số; tách bước chọn tỉ lệ thức khỏi bước tính.",
+   "da_doi": "Giữ dạng (biết hai cạnh và một đoạn, tính đoạn còn lại). Đổi AB = 10, AC = 19, BD = 5 thành 8, 12, 4 cm (vòng 5: đáp số nguyên 6) để mỗi lỗi một số; tách bước chọn tỉ lệ thức khỏi bước tính.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn (20; 38; 9,5; 50/19).",
-   "tren_may": "Ý a chọn tỉ lệ thức (lỗi đảo cạnh, lấy cả cạnh BC); ý b gõ CD. Mỗi lỗi một số: 10/3 (đảo), 5 (coi phân giác chia đôi), 19,2 (nhân chéo sai), 2,5 (lấy cả cạnh BC).",
-   "de_bai": "Cho ΔABC có AD là đường phân giác (D ∈ BC), AB = 8 cm, AC = 12 cm, BD = 5 cm.",
+   "tren_may": "Ý a chọn tỉ lệ thức (lỗi đảo cạnh, lấy cả cạnh BC); ý b gõ CD. Mỗi lỗi một số: 8/3 (đảo), 4 (coi phân giác chia đôi), 24 (nhân chéo sai), 2 (lấy cả cạnh BC).",
+   "de_bai": "Cho ΔABC có AD là đường phân giác (D ∈ BC), AB = 8 cm, AC = 12 cm, BD = 4 cm.",
    "hinh": {
-    "mo_ta": "ΔABC, AD phân giác (hai cung góc bằng nhau ở A), D trên BC; chỉ ghi BD = 5 cm trên hình; AB = 8 cm, AC = 12 cm ghi trong đề (hai cạnh dốc, nhãn đặt cạnh sẽ đè nét ở mọi góc xoay đã thử). Vẽ đúng tỉ lệ (DC = 7,5).",
+    "mo_ta": "ΔABC, AD phân giác (hai cung góc bằng nhau ở A), D trên BC; chỉ ghi BD = 4 cm trên hình; AB = 8 cm, AC = 12 cm ghi trong đề (hai cạnh dốc, nhãn đặt cạnh sẽ đè nét ở mọi góc xoay đã thử). Vẽ đúng tỉ lệ (DC = 6).",
     "diem": {
      "A": [
-      3.05,
-      7.396
+      1.0,
+      7.937
      ],
      "B": [
       0.0,
       0.0
      ],
      "C": [
-      12.5,
+      10.0,
       0.0
      ],
      "D": [
-      5.0,
+      4.0,
       0.0
      ]
     },
@@ -6302,7 +6351,7 @@
        "B",
        "D"
       ],
-      "text": "5 cm"
+      "text": "4 cm"
      }
     ],
     "an_ten": []
@@ -6346,35 +6395,33 @@
      "nhan": "b",
      "hoi": "CD = ? (cm, chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "7,5",
+     "dap_an": "6",
      "chap_nhan": [
-      "7.5",
-      "7,5 cm",
-      "15/2"
+      "6 cm"
      ],
      "loi_giai": [
-      "5/DC = 8/12 ⇒ DC = 5 · 12 : 8 = 7,5 (cm)."
+      "4/DC = 8/12 ⇒ DC = 4 · 12 : 8 = 6 (cm)."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "10/3",
+       "dap_an": "8/3",
        "ma": "DAO_CANH",
-       "lo_hong": "Dùng DB/DC = AC/AB: DC = 5 · 8 : 12."
+       "lo_hong": "Dùng DB/DC = AC/AB: DC = 4 · 8 : 12."
       },
       {
-       "dap_an": "5",
+       "dap_an": "4",
        "ma": "CHIA_DOI",
        "lo_hong": "Coi phân giác chia cạnh đối diện thành hai đoạn bằng nhau."
       },
       {
-       "dap_an": "19,2",
+       "dap_an": "24",
        "ma": "NHAN_CHEO_SAI",
        "lo_hong": "Nhân chéo sai: DC = AB · AC : BD."
       },
       {
-       "dap_an": "2,5",
+       "dap_an": "2",
        "ma": "LAY_CA_CANH",
-       "lo_hong": "Dùng DB/BC = AB/AC: BC = 7,5 rồi DC = 2,5."
+       "lo_hong": "Dùng DB/BC = AB/AC: BC = 6 rồi DC = 2."
       }
      ],
      "manh": "L4",
@@ -6383,12 +6430,12 @@
    ],
    "kieu_hong": [
     "Máy tính cầm tay làm phép tính; đáp số vẫn mang mã nhờ số liệu.",
-    "Đáp số sai 10/3 không hữu hạn: em gõ 3,33 thì máy cần so gần đúng (vấn đề mở: quy ước so đáp án sai gần đúng)."
+    "Đáp số sai 8/3 không hữu hạn: em gõ 2,67 thì máy cần so gần đúng (vấn đề mở: quy ước so đáp án sai gần đúng)."
    ],
    "phut": 1.5,
-   "kiem_tra": "Fraction: DC = 5·12/8 = 15/2; đảo 5·8/12 = 10/3; chia đôi 5; nhân chéo sai 8·12/5 = 96/5 = 19,2; lấy cả cạnh: BC = 5·12/8 = 7,5 ⇒ DC = 2,5. Toạ độ D chia BC theo 8 : 12, hai góc BAD = DAC (assert). Đáp số khác nhau.",
+   "kiem_tra": "Fraction: DC = 4·12/8 = 6; đảo 4·8/12 = 8/3; chia đôi 4; nhân chéo sai 8·12/4 = 24; lấy cả cạnh: BC = 4·12/8 = 6 ⇒ DC = 2. Toạ độ D chia BC theo 8 : 12, hai góc BAD = DAC (assert). Đáp số khác nhau.",
    "muc": 2,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 5 (17/12 founder: đơn giản hoá): BD = 4 cm, DC = 6 (số nguyên)"
   },
   {
    "id": "KC8H-L4-02",
@@ -6404,28 +6451,28 @@
     "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Hình gốc: Tam giác PQR, PS phân giác.. Cùng kiểu biết ba cạnh: Phan Chu Trinh (Giảng Võ) 2025–2026 TL4.1; Thăng Long 2025–2026 TL5.2a."
    },
    "quan_he": "doi-so",
-   "da_doi": "Giữ bối cảnh và yêu cầu (tính QS, SR). Đổi PQ = 45, PR = 75, QR = 96 thành 30, 50, 64 (đáp số 24 và 40). Tách bước chọn tỉ lệ thức; hai đoạn gõ hai ô có nhãn (đề gốc đã hỏi đủ hai đoạn nên hai ô không lộ gì).",
+   "da_doi": "Giữ bối cảnh và yêu cầu (tính QS, SR). Đổi PQ = 45, PR = 75, QR = 96 thành 60, 100, 80 (vòng 5: số tròn chục, tỉ số 3 : 5 dễ nhẩm; đáp số 30 và 50). Tách bước chọn tỉ lệ thức; hai đoạn gõ hai ô có nhãn (đề gốc đã hỏi đủ hai đoạn nên hai ô không lộ gì).",
    "ban_giay": "Tự luận (dùng dãy tỉ số bằng nhau).",
-   "tren_may": "Ý a chọn tỉ lệ thức; ý b gõ QS và SR. Mỗi lỗi một cặp số: đảo (40; 24), chia đôi (32; 32), quên dãy tỉ số QS = QR · PQ/PR (38,4; 25,6).",
-   "de_bai": "Ba lối đi trong công viên tạo thành tam giác PQR. Lối đi PS là đường phân giác của góc QPR (S thuộc QR). Biết PQ = 30 m, PR = 50 m, QR = 64 m.",
+   "tren_may": "Ý a chọn tỉ lệ thức; ý b gõ QS và SR. Mỗi lỗi một cặp số: đảo (50; 30), chia đôi (40; 40), quên dãy tỉ số QS = QR · PQ/PR (48; 32).",
+   "de_bai": "Ba lối đi trong công viên tạo thành tam giác PQR. Lối đi PS là đường phân giác của góc QPR (S thuộc QR). Biết PQ = 60 m, PR = 100 m, QR = 80 m.",
    "hinh": {
-    "mo_ta": "Ba lối đi tạo thành ΔPQR, lối PS là phân giác góc QPR (hai cung góc bằng nhau ở P), S trên QR; ghi PQ = 30 m, PR = 50 m, QR = 64 m.",
+    "mo_ta": "Ba lối đi tạo thành ΔPQR, lối PS là phân giác góc QPR (hai cung góc bằng nhau ở P), S trên QR; ghi PQ = 60 m, PR = 100 m, QR = 80 m. Hình xoay −90° để nhãn không đè nét.",
     "diem": {
      "P": [
-      19.5,
-      22.798
+      60.0,
+      0.0
      ],
      "Q": [
       0.0,
       0.0
      ],
      "R": [
-      64.0,
-      0.0
+      0.0,
+      -80.0
      ],
      "S": [
-      24.0,
-      0.0
+      0.0,
+      -30.0
      ]
     },
     "doan": [
@@ -6470,21 +6517,21 @@
        "P",
        "Q"
       ],
-      "text": "30 m"
+      "text": "60 m"
      },
      {
       "giua": [
        "P",
        "R"
       ],
-      "text": "50 m"
+      "text": "100 m"
      },
      {
       "giua": [
        "Q",
        "R"
       ],
-      "text": "64 m"
+      "text": "80 m"
      }
     ],
     "an_ten": []
@@ -6527,40 +6574,40 @@
       "SR"
      ],
      "dap_an": [
-      "24",
-      "40"
+      "30",
+      "50"
      ],
      "chap_nhan": [
       [
-       "24 m",
-       "40 m"
+       "30 m",
+       "50 m"
       ]
      ],
      "loi_giai": [
-      "QS/30 = SR/50 = (QS + SR)/(30 + 50) = 64/80 = 0,8 (dãy tỉ số bằng nhau).",
-      "QS = 0,8 · 30 = 24 (m); SR = 0,8 · 50 = 40 (m)."
+      "QS/60 = SR/100 = (QS + SR)/(60 + 100) = 80/160 = 1/2 (dãy tỉ số bằng nhau).",
+      "QS = 60 : 2 = 30 (m); SR = 100 : 2 = 50 (m)."
      ],
      "dap_an_sai": [
       {
        "dap_an": [
-        "40",
-        "24"
+        "50",
+        "30"
        ],
        "ma": "DAO_CANH",
        "lo_hong": "Đảo cạnh: QS ứng với PR."
       },
       {
        "dap_an": [
-        "32",
-        "32"
+        "40",
+        "40"
        ],
        "ma": "CHIA_DOI",
        "lo_hong": "Coi phân giác chia cạnh đối diện thành hai đoạn bằng nhau."
       },
       {
        "dap_an": [
-        "38,4",
-        "25,6"
+        "48",
+        "32"
        ],
        "ma": "QUEN_DAY_TI_SO",
        "lo_hong": "Biết QS/SR = PQ/PR nhưng tính QS = QR · PQ/PR (quên dãy tỉ số bằng nhau), rồi SR = QR − QS."
@@ -6575,9 +6622,9 @@
     "Không thể bấm máy ra ngay: phải lập dãy tỉ số; mỗi lỗi một cặp số."
    ],
    "phut": 1.5,
-   "kiem_tra": "Fraction: QS = 64·30/80 = 24, SR = 40; đảo (40; 24); chia đôi (32; 32); quên dãy tỉ số 64·30/50 = 38,4, SR = 25,6. Toạ độ: S chia QR theo 30 : 50, góc QPS = góc SPR (assert). Các cặp khác nhau.",
+   "kiem_tra": "Fraction: QS = 80·60/160 = 30, SR = 50; đảo (50; 30); chia đôi (40; 40); quên dãy tỉ số 80·60/100 = 48, SR = 32. Toạ độ: S chia QR theo 60 : 100, góc QPS = góc SPR (assert). Các cặp khác nhau.",
    "muc": 2,
-   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật)"
+   "sua_vong": "3 (16/12 dò gốc): gắn mức 2 (câu chọn-mọi/nhiều bước/bài hình thật) | 5 (17/12 founder: đơn giản hoá): PQ = 60, PR = 100, QR = 80 (tỉ số 3 : 5, đáp số 30 và 50)"
   },
   {
    "id": "KC8H-S1-05",
@@ -7372,12 +7419,12 @@
     "url": "https://thcs.toanmath.com/2026/12/de-hoc-ky-1-toan-8-nam-2026-2027-truong-thuc-nghiem-khgd-ha-noi.html",
     "nguyen_van": "c) Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?",
     "do_tin_cay": "nguyen-van",
-    "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Bảng số liệu lấy từ Tân Triều 2025–2026 TL3 (bóng đá 30, cầu lông 18, cờ vua 22, đá cầu 10)."
+    "ghi_chu_nguon": "chép từ toan8/research/de.json (anh-de-goc). Môn thể thao lấy từ Tân Triều 2025–2026 TL3; vòng 5 đổi số liệu nhỏ (10, 5, 3, 2; tổng 20)."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Giữ câu hỏi của Thực Nghiệm TL3c (\"Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?\"), thay số liệu bằng bảng của Tân Triều (tổng 80) để đáp số 37,5 và mỗi lỗi một số.",
+   "da_doi": "Giữ câu hỏi của Thực Nghiệm TL3c (\"Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?\"), thay số liệu bằng bảng môn thể thao của Tân Triều với số nhỏ (tổng 20) để đáp số 50 và mỗi lỗi một số.",
    "ban_giay": "Tự luận.",
-   "tren_may": "Gõ số (đơn vị % ghi sẵn). Hai bước (tính tổng rồi chia): mức 2. Đáp án sai: 30 (lấy số bạn), 42,9 (chia cho phần còn lại 70), 0,375 (quên nhân 100).",
+   "tren_may": "Gõ số (đơn vị % ghi sẵn). Hai bước (tính tổng rồi chia): mức 2. Đáp án sai: 10 (lấy số bạn), 100 (chia cho phần còn lại 10), 0,5 (quên nhân 100).",
    "de_bai": "Bảng thống kê số học sinh lớp 8A yêu thích từng môn thể thao (mỗi bạn chọn một môn). Số bạn yêu thích bóng đá chiếm bao nhiêu phần trăm số bạn cả lớp?",
    "hinh": null,
    "bang": {
@@ -7391,10 +7438,10 @@
     "dong": [
      [
       "Số học sinh",
-      "30",
-      "18",
-      "22",
-      "10"
+      "10",
+      "5",
+      "3",
+      "2"
      ]
     ]
    },
@@ -7403,31 +7450,30 @@
      "nhan": "",
      "hoi": "Tỉ lệ phần trăm (%, chỉ gõ số)",
      "kieu": "ans",
-     "dap_an": "37,5",
+     "dap_an": "50",
      "chap_nhan": [
-      "37.5",
-      "37,5%",
-      "37,5 %"
+      "50%",
+      "50 %"
      ],
      "loi_giai": [
-      "Cả lớp: 30 + 18 + 22 + 10 = 80 (bạn).",
-      "Bóng đá: 30 : 80 · 100% = 37,5%."
+      "Cả lớp: 10 + 5 + 3 + 2 = 20 (bạn).",
+      "Bóng đá: 10 : 20 · 100% = 50%."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "30",
+       "dap_an": "10",
        "ma": "LAY_SO_LUONG",
        "lo_hong": "Lấy số bạn thay cho tỉ lệ phần trăm."
       },
       {
-       "dap_an": "42,9",
+       "dap_an": "100",
        "ma": "CHIA_PHAN_KHAC",
-       "lo_hong": "Chia cho số bạn còn lại (70) thay vì cả lớp (≈ 42,86)."
+       "lo_hong": "Chia cho số bạn còn lại (10) thay vì cả lớp."
       },
       {
-       "dap_an": "0,375",
+       "dap_an": "0,5",
        "ma": "QUEN_NHAN_100",
-       "lo_hong": "Tính tỉ số 30 : 80 nhưng quên nhân 100."
+       "lo_hong": "Tính tỉ số 10 : 20 nhưng quên nhân 100."
       }
      ],
      "manh": "S23",
@@ -7435,13 +7481,12 @@
     }
    ],
    "kieu_hong": [
-    "Hai bước: mức 2.",
-    "Đáp án sai 42,9 là số làm tròn: cần so gần đúng (42,86)."
+    "Hai bước: mức 2. Số nhỏ, không làm tròn."
    ],
    "phut": 0.75,
-   "kiem_tra": "30 + 18 + 22 + 10 = 80; 30/80 = 0,375 = 37,5%; 30/70 ≈ 42,857%.",
+   "kiem_tra": "10 + 5 + 3 + 2 = 20; 10/20 = 50%; 10/10 = 100%.",
    "muc": 2,
-   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:S23, hai bước: mức 2"
+   "sua_vong": "4 (16/12 nền lớp 7): vị trí mới KC:S23, hai bước: mức 2 | 5 (17/12 founder: đơn giản hoá): số nhỏ (10, 5, 3, 2; tổng 20), đáp số 50%"
   }
  ]
 }

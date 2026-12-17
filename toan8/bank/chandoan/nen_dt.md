@@ -71,3 +71,22 @@ Câu nền chỉ được hỏi khi em hổng một mảnh lớp 8 có trường
 
 1. **Chưa có câu gốc lớp 7 nguyên văn.** Nếu cần, mở PDF đề lớp 7 (ví dụ đề HK2 có đa thức một biến) để thay câu nguồn; câu hỏi giữ nguyên.
 2. **BP-01 và BP-02 cùng một câu gốc** (x<sup>2</sup>y<sup>2</sup> − 6xy<sup>2</sup> + 9y<sup>2</sup>). LT-01 và LT-03 cũng cùng một câu gốc.
+
+## Vòng 5 (17/12, chị duyệt: đơn giản hoá)
+
+| Câu | Trước | Sau |
+|---|---|---|
+| NEN-GOP-01 | x<sup>2</sup> + 2x + x<sup>2</sup> + 8x + 16 | x<sup>2</sup> + 2x + x<sup>2</sup> |
+| NEN-GOP-02 | 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7 | 5x<sup>2</sup> − 2x<sup>2</sup> + 1 |
+| NEN-GOP-03 | x<sup>2</sup> − 9 + x<sup>2</sup> − 6 | x<sup>2</sup> − 2 + x<sup>2</sup> − 3 |
+| NEN-NGOAC-01 | −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1) | −(x<sup>2</sup> + 2x − 1) |
+
+Các câu còn lại đã đạt quy tắc (số nhỏ; SO và BP-03 có số âm hay phân số vì đó chính là thứ cần đo).
+
+Kiểm tra (vòng 5):
+- `/tmp/t8-nt/chkall.mjs` chấm 104 ý gõ của kc_dt, kc_nt, nen_dt, bai (biểu thức bằng `gradeAlg`, ô số bằng bộ chấm ô số): 0 lỗi.
+- sympy xác nhận đáp án mọi câu mới.
+- `node --test toan8/web/test-adapt.mjs`: 8/8.
+- `node toan8/web/sim-adapt.mjs 200`: em vững 21,7 phút; em mất gốc đại số 17,3 phút; em rất mất gốc 16,7 phút.
+
+Sửa bằng `/tmp/t8-nt/v5.py`, sửa thẳng JSON từ bản lưu `/tmp/t8-nt/v5bak/`. Các script dựng cũ (`build.mjs`, `nen.mjs`, `/tmp/t8-dt/build.py`, `/tmp/t8-bai/build.py`) không còn là nguồn: chạy lại sẽ mất sửa vòng 5.

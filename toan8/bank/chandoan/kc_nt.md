@@ -156,3 +156,27 @@ Mỗi câu đổi có `sua_vong` bắt đầu bằng "4 (16/12 nền lớp 7): �
   - `gradeAlg` 28 câu: 0 lỗi.
   - Ý `ans` của P4-08 chấm bằng bộ chấm ô số: nhận mọi thứ tự, có hoặc không { }, có "x = …".
   - `test-adapt`: 7/8. Test hỏng là test nền D1 (xem `nen_dt.md`).
+
+## 9. Vòng 5 (17/12, chị duyệt: đơn giản hoá)
+
+| Câu | Trước | Sau |
+|---|---|---|
+| P1-03 (đầu P1) | 12x<sup>2</sup> + 6x | 4x<sup>2</sup> + 2x → 2x(2x + 1). Giữ hai bẫy "quên số 1" và "chưa triệt để". |
+| P4-08 (đầu P4) | 6x(3x − 1) = 0 (nghiệm 1/3) | x(x − 5) = 0 → 0; 5 |
+
+**Đã kiểm, giữ nguyên:** P1-01, P2-03, P2-01, P3-05, P3-06, P4-05.
+
+**KC:P3 "một câu":** câu duy nhất được hỏi là P3-05 (x<sup>2</sup> − 5x + xy − 5y: bốn hạng tử, hệ số ≤ 5, có nhân tử chung ngay). KC:P3-2 toàn mức 2, chỉ để tự luyện. Trả lời nhận xét "trùng P3?": P3-2 là nhóm thành hằng đẳng thức, P3 là nhóm để có nhân tử chung.
+
+**Gõ có dấu cách (nhận xét KC:P4):**
+- Bộ chấm biểu thức nhận "5x (x - 2) (x+2)", "5 x(x – 2)(x + 2)", dấu ·, *, chữ số toàn chiều rộng (đã chạy thử).
+- Ô số nhận "0 ; 5", "5;0", "{0; 5}", "x = 0; x = 5", "0, 5".
+- Gõ chữ ("0 và 5") hoặc chữ số toàn chiều rộng trong ô số thì máy trả "không đọc được": em được nhắc gõ lại, không bị chấm sai.
+
+Kiểm tra (vòng 5):
+- `/tmp/t8-nt/chkall.mjs` chấm 104 ý gõ của kc_dt, kc_nt, nen_dt, bai (biểu thức bằng `gradeAlg`, ô số bằng bộ chấm ô số): 0 lỗi.
+- sympy xác nhận đáp án mọi câu mới.
+- `node --test toan8/web/test-adapt.mjs`: 8/8.
+- `node toan8/web/sim-adapt.mjs 200`: em vững 21,7 phút; em mất gốc đại số 17,3 phút; em rất mất gốc 16,7 phút.
+
+Sửa bằng `/tmp/t8-nt/v5.py`, sửa thẳng JSON từ bản lưu `/tmp/t8-nt/v5bak/`. Các script dựng cũ (`build.mjs`, `nen.mjs`, `/tmp/t8-dt/build.py`, `/tmp/t8-bai/build.py`) không còn là nguồn: chạy lại sẽ mất sửa vòng 5.

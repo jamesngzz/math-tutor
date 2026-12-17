@@ -398,10 +398,10 @@
     "ghi_chu_nguon": "toan8/research/de.json de[2] TL2a (đề lớp 8; độ tin cậy đề: cao). Bước \"x<sup>2</sup> + 2x + x<sup>2</sup> + 8x + 16\" lấy từ hướng dẫn chấm của đề (bieu_diem_trinh_bay)."
    },
    "quan_he": "phat-trien",
-   "da_doi": "Tách bước thu gọn vế trái của bài tìm x \"x(x + 2) + (x + 4)<sup>2</sup> = 2x<sup>2</sup>\" sau khi đã khai triển (đúng dòng hướng dẫn chấm của đề): chỉ gộp hạng tử đồng dạng một biến.",
+   "da_doi": "Tách bước thu gọn vế trái của bài tìm x \"x(x + 2) + (x + 4)<sup>2</sup> = 2x<sup>2</sup>\" sau khi đã khai triển (đúng dòng hướng dẫn chấm của đề): chỉ gộp hạng tử đồng dạng một biến. Vòng 5 (17/12): ba hạng tử, số nhỏ.",
    "ban_giay": "Một dòng 0,25 điểm trong lời giải tìm x.",
    "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
-   "de_bai": "Thu gọn đa thức x<sup>2</sup> + 2x + x<sup>2</sup> + 8x + 16.",
+   "de_bai": "Thu gọn đa thức x<sup>2</sup> + 2x + x<sup>2</sup>.",
    "hinh": null,
    "y": [
     {
@@ -409,30 +409,30 @@
      "manh": "N_GOP",
      "dang": "nen.gop-dong-dang",
      "chap_nhan": [
-      "2x^2+10x+16",
-      "16+10x+2x^2"
+      "2x^2+2x",
+      "2x+2x^2"
      ],
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "2x^2 + 10x + 16",
+     "dap_an": "2x^2 + 2x",
      "loi_giai": [
-      "x<sup>2</sup> + x<sup>2</sup> = 2x<sup>2</sup>; 2x + 8x = 10x.",
-      "Kết quả: 2x<sup>2</sup> + 10x + 16."
+      "x<sup>2</sup> + x<sup>2</sup> = 2x<sup>2</sup>; 2x không có hạng tử đồng dạng.",
+      "Kết quả: 2x<sup>2</sup> + 2x."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "2x^4 + 10x^2 + 16",
+       "dap_an": "2x^4 + 2x",
        "ma": "CONG_SO_MU",
        "lo_hong": "Cộng cả số mũ khi gộp hạng tử đồng dạng."
       },
       {
-       "dap_an": "x^2 + 10x + 16",
+       "dap_an": "x^2 + 2x",
        "ma": "QUEN_HE_SO_1",
        "lo_hong": "Gộp x<sup>2</sup> + x<sup>2</sup> = x<sup>2</sup> (quên hệ số 1 ẩn)."
       },
       {
-       "dap_an": "12x^2 + 16",
+       "dap_an": "4x^2",
        "ma": "GOP_KHAC_LOAI",
        "lo_hong": "Gộp cả hạng tử không đồng dạng (x<sup>2</sup> với x)."
       }
@@ -444,7 +444,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): ba hạng tử, số nhỏ. Trước: x<sup>2</sup> + 2x + x<sup>2</sup> + 8x + 16 (năm hạng tử). | 4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
    "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CONG_SO_MU, QUEN_HE_SO_1, GOP_KHAC_LOAI); gõ lại đề \"x^2 + 2x + x^2 + 8x + 16\" → CHUA_THU_GON."
   },
   {
@@ -460,11 +460,11 @@
     "do_tin_cay": "nguyen-van",
     "ghi_chu_nguon": "toan8/research/de.json de[12] TL1.1 (đề lớp 8; độ tin cậy đề: cao). Bước \"1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7\" lấy từ hướng dẫn chấm của đề (bieu_diem_trinh_bay)."
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Tách bước thu gọn sau khai triển trong bài rút gọn A = (1 − 4x)(1 + 4x) + 7(x<sup>2</sup> + 1) (đúng dòng hướng dẫn chấm \"= 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7 = −9x<sup>2</sup> + 8\"): gộp hạng tử có hệ số âm.",
+   "quan_he": "doi-so",
+   "da_doi": "Tách bước thu gọn sau khai triển trong bài rút gọn A = (1 − 4x)(1 + 4x) + 7(x<sup>2</sup> + 1) (đúng dòng hướng dẫn chấm \"= 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7 = −9x<sup>2</sup> + 8\"): gộp hạng tử có hệ số âm. Vòng 5 (17/12): hệ số nhỏ (không còn 16, 7), ba hạng tử.",
    "ban_giay": "Một dòng trong lời giải rút gọn (0,25 điểm).",
    "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
-   "de_bai": "Thu gọn đa thức 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7.",
+   "de_bai": "Thu gọn đa thức 5x<sup>2</sup> − 2x<sup>2</sup> + 1.",
    "hinh": null,
    "y": [
     {
@@ -472,32 +472,32 @@
      "manh": "N_GOP",
      "dang": "nen.gop-dong-dang",
      "chap_nhan": [
-      "-9x^2+8",
-      "8-9x^2"
+      "3x^2+1",
+      "1+3x^2"
      ],
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "−9x^2 + 8",
+     "dap_an": "3x^2 + 1",
      "loi_giai": [
-      "−16x<sup>2</sup> + 7x<sup>2</sup> = −9x<sup>2</sup>; 1 + 7 = 8.",
-      "Kết quả: −9x<sup>2</sup> + 8."
+      "5x<sup>2</sup> − 2x<sup>2</sup> = 3x<sup>2</sup>; 1 giữ nguyên.",
+      "Kết quả: 3x<sup>2</sup> + 1."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "−23x^2 + 8",
+       "dap_an": "7x^2 + 1",
        "ma": "SAI_DAU_GOP",
-       "lo_hong": "Tính −16 + 7 thành −23."
+       "lo_hong": "Tính 5x<sup>2</sup> − 2x<sup>2</sup> thành 7x<sup>2</sup> (cộng thay trừ)."
       },
       {
-       "dap_an": "9x^2 + 8",
-       "ma": "TRU_NGUOC",
-       "lo_hong": "Lấy 16 − 7 = 9, mất dấu âm."
-      },
-      {
-       "dap_an": "−9x^4 + 8",
+       "dap_an": "3x^4 + 1",
        "ma": "CONG_SO_MU",
        "lo_hong": "Cộng cả số mũ khi gộp."
+      },
+      {
+       "dap_an": "4x^2",
+       "ma": "GOP_KHAC_LOAI",
+       "lo_hong": "Gộp cả hằng số 1 vào hạng tử x<sup>2</sup>."
       }
      ]
     }
@@ -507,7 +507,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): hệ số nhỏ (không còn 16, 7), ba hạng tử. Trước: 1 − 16x<sup>2</sup> + 7x<sup>2</sup> + 7. | 4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
    "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_GOP, TRU_NGUOC, CONG_SO_MU); gõ lại đề \"1 − 16x^2 + 7x^2 + 7\" → CHUA_THU_GON."
   },
   {
@@ -523,11 +523,11 @@
     "do_tin_cay": "dung-lai",
     "ghi_chu_nguon": "toan8/research/de.json de[14] TL1a (đề lớp 8; độ tin cậy đề: trung bình)."
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Tách bước cuối của bài rút gọn A = (x − 3)(x + 3) + (x<sup>3</sup> − 6x) : x (sau khi đã ra x<sup>2</sup> − 9 + x<sup>2</sup> − 6): gộp hạng tử đồng dạng và hai hằng số âm.",
+   "quan_he": "doi-so",
+   "da_doi": "Tách bước cuối của bài rút gọn A = (x − 3)(x + 3) + (x<sup>3</sup> − 6x) : x (sau khi đã ra x<sup>2</sup> − 9 + x<sup>2</sup> − 6): gộp hạng tử đồng dạng và hai hằng số âm. Vòng 5 (17/12): hằng số nhỏ (không còn 9, 6, 15).",
    "ban_giay": "Bước cuối của bài rút gọn 1 điểm.",
    "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
-   "de_bai": "Thu gọn đa thức x<sup>2</sup> − 9 + x<sup>2</sup> − 6.",
+   "de_bai": "Thu gọn đa thức x<sup>2</sup> − 2 + x<sup>2</sup> − 3.",
    "hinh": null,
    "y": [
     {
@@ -535,30 +535,30 @@
      "manh": "N_GOP",
      "dang": "nen.gop-dong-dang",
      "chap_nhan": [
-      "2x^2-15",
-      "-15+2x^2"
+      "2x^2-5",
+      "-5+2x^2"
      ],
      "hoi": "Gõ đa thức đã thu gọn.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "2x^2 − 15",
+     "dap_an": "2x^2 − 5",
      "loi_giai": [
-      "x<sup>2</sup> + x<sup>2</sup> = 2x<sup>2</sup>; −9 − 6 = −15.",
-      "Kết quả: 2x<sup>2</sup> − 15."
+      "x<sup>2</sup> + x<sup>2</sup> = 2x<sup>2</sup>; −2 − 3 = −5.",
+      "Kết quả: 2x<sup>2</sup> − 5."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "2x^2 − 3",
-       "ma": "SAI_DAU_GOP",
-       "lo_hong": "Tính −9 − 6 thành −3."
+       "dap_an": "2x^2 + 1",
+       "ma": "SAI_DAU_HANG_SO",
+       "lo_hong": "Tính −2 − 3 thành +1."
       },
       {
-       "dap_an": "x^2 − 15",
+       "dap_an": "x^2 − 5",
        "ma": "QUEN_HE_SO_1",
        "lo_hong": "Gộp x<sup>2</sup> + x<sup>2</sup> = x<sup>2</sup>."
       },
       {
-       "dap_an": "2x^4 − 15",
+       "dap_an": "2x^4 − 5",
        "ma": "CONG_SO_MU",
        "lo_hong": "Cộng cả số mũ khi gộp."
       }
@@ -571,7 +571,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): hằng số nhỏ (không còn 9, 6, 15). Trước: x<sup>2</sup> − 9 + x<sup>2</sup> − 6. | 4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
    "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (SAI_DAU_GOP, QUEN_HE_SO_1, CONG_SO_MU); gõ lại đề \"x^2 − 9 + x^2 − 6\" → CHUA_THU_GON."
   },
   {
@@ -587,11 +587,11 @@
     "do_tin_cay": "nguyen-van",
     "ghi_chu_nguon": "toan8/research/de.json de[24] TN2 (đề lớp 8; độ tin cậy đề: cao)."
    },
-   "quan_he": "phat-trien",
-   "da_doi": "Tách bước bỏ ngoặc của phép trừ hai đa thức (xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup>−2) − (xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1): chỉ bỏ ngoặc −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1). Kết quả sau khi bỏ ngoặc đã thu gọn, nên đúng một thao tác.",
+   "quan_he": "doi-so",
+   "da_doi": "Tách bước bỏ ngoặc của phép trừ hai đa thức (xy<sup>3</sup> − 2x<sup>2</sup>y<sup>2</sup>−2) − (xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1): chỉ bỏ ngoặc −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1). Kết quả sau khi bỏ ngoặc đã thu gọn, nên đúng một thao tác. Vòng 5 (17/12): một biến, số mũ ≤ 2, kết quả ngắn.",
    "ban_giay": "Bước bỏ ngoặc trong câu trắc nghiệm trừ hai đa thức.",
    "tren_may": "Gõ biểu thức, chấm thu-gon (phải bằng đáp án và đã thu gọn; gõ lại đề → CHUA_THU_GON).",
-   "de_bai": "Bỏ dấu ngoặc: −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1).",
+   "de_bai": "Bỏ dấu ngoặc: −(x<sup>2</sup> + 2x − 1).",
    "hinh": null,
    "y": [
     {
@@ -599,30 +599,30 @@
      "manh": "N_NGOAC",
      "dang": "nen.bo-ngoac-tru",
      "chap_nhan": [
-      "-xy^3-x^2y^2-1",
-      "-x^2y^2-xy^3-1"
+      "-x^2-2x+1",
+      "1-2x-x^2"
      ],
      "hoi": "Gõ kết quả.",
      "kieu": "alg",
      "cham": "thu-gon",
-     "dap_an": "−xy^3 − x^2y^2 − 1",
+     "dap_an": "−x^2 − 2x + 1",
      "loi_giai": [
       "Dấu trừ trước ngoặc: đổi dấu mọi hạng tử trong ngoặc.",
-      "−xy<sup>3</sup> − x<sup>2</sup>y<sup>2</sup> − 1."
+      "−x<sup>2</sup> − 2x + 1."
      ],
      "dap_an_sai": [
       {
-       "dap_an": "−xy^3 + x^2y^2 + 1",
+       "dap_an": "−x^2 + 2x − 1",
        "ma": "CHI_DOI_DAU_DAU",
        "lo_hong": "Chỉ đổi dấu hạng tử đầu tiên trong ngoặc."
       },
       {
-       "dap_an": "xy^3 + x^2y^2 + 1",
+       "dap_an": "x^2 + 2x − 1",
        "ma": "BO_NGOAC_GIU_DAU",
        "lo_hong": "Bỏ ngoặc mà giữ nguyên dấu các hạng tử."
       },
       {
-       "dap_an": "−xy^3 − x^2y^2 + 1",
+       "dap_an": "−x^2 − 2x − 1",
        "ma": "QUEN_DOI_DAU_CUOI",
        "lo_hong": "Quên đổi dấu hạng tử cuối (hằng số)."
       }
@@ -634,7 +634,7 @@
    ],
    "phut": 0.5,
    "muc": 1,
-   "sua_vong": "4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
+   "sua_vong": "5 (17/12 founder: đơn giản hoá): một biến, số mũ ≤ 2, kết quả ngắn. Trước: −(xy<sup>3</sup> + x<sup>2</sup>y<sup>2</sup> + 1). | 4 (16/12 nền lớp 7): câu mới của tầng nền (do_thi.json `nen`), chỉ hỏi khi em hổng mảnh lớp 8 dùng nền này.",
    "kiem_tra": "Tự kiểm /tmp/t8-nt/nen.mjs bằng gradeAlg (poly8.js, cham thu-gon): đáp án + 2 cách gõ ok; 3 đáp án sai ra đúng mã (CHI_DOI_DAU_DAU, BO_NGOAC_GIU_DAU, QUEN_DOI_DAU_CUOI); gõ lại đề \"−(xy^3 + x^2y^2 + 1)\" → CHUA_THU_GON."
   },
   {
