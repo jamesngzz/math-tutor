@@ -5,9 +5,10 @@
 // tín hiệu "đang học", hàng chờ sự kiện theo mã em. Gộp hai bản trạng thái: merge6.js (mergeT9 cho phần chẩn đoán +
 // nlogs, mergeGame cho trò chơi "Đội hình trong mơ" ở S.game, port từ lớp 7: game6.js).
 import { ICON, esc } from '../../../toan9/web/src/diag.js';
-import { diag6Mount, diagProgress, PARTS6 } from './diag6.js';
+import { diag6Mount, diagProgress, PARTS6, summary6 } from './diag6.js';
 import { mergeT6 } from './merge6.js';
 import { de6Mount } from './de6.js';
+import { luyen6Mount, luyen6Leave } from './luyen6.js';
 import {
   gameOf,
   diagUnit,
@@ -15,6 +16,7 @@ import {
   diagLeft,
   deUnit,
   deFinished,
+  luUnit,
   applyGrants,
   homeCard,
   squadView,
@@ -444,6 +446,7 @@ window.addEventListener('t6sync', (e) => {
 const TABS = [
   ['home', 'home', 'Trang chủ'],
   ['diag', 'diag', 'Chẩn đoán'],
+  ['luyen', 'luyen', 'Tự luyện'],
   ['de', 'de', 'Luyện đề'],
   ['squad', 'trophy', 'Đội hình'],
 ];
@@ -484,8 +487,14 @@ function chrome(on, nav) {
     h.dataset.code = S.code;
     h.innerHTML = `<div class="in">${BRAND}<nav class="tabs" aria-label="Mục chính">${TABS.map(([k, ic, t]) => `<button class="tab" type="button" id="tab-${k}" data-nav="${k}">${ICON(ic, 20)}<span>${t}</span></button>`).join('')}</nav><span class="hright"><span class="who"><span class="lbl">Em: </span><b>${esc(S.code)}</b></span><span class="sync" id="sync" role="status"><span class="sdot"></span><span class="lbl"></span></span><button class="btn sm hbtn" id="lo" aria-label="Đăng xuất" title="Đăng xuất">${ICON('out', 16)}<span class="lbl">Đăng xuất</span></button></span></div>`;
     $('lo').onclick = logout;
-    const GO = { home, diag: () => diag('intro'), de: () => de(), squad };
-    h.querySelectorAll('[data-nav]').forEach((b) => (b.onclick = () => GO[b.dataset.nav]()));
+    const GO = { home, diag: () => diag('intro'), luyen: () => luyen(), de: () => de(), squad };
+    h.querySelectorAll('[data-nav]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          luyen6Leave(); // rời câu tự luyện sau khi đã sai: vẫn ghi là chưa đúng ngay
+          GO[b.dataset.nav]();
+        }),
+    );
   }
   setNav(nav);
   paintSync();
@@ -533,6 +542,12 @@ function home() {
     'beforeend',
     `<section class="card" aria-labelledby="h-de"><h2 id="h-de">${ICON('de', 20)} Luyện đề cuối học kỳ I</h2><p class="small mut">Đề kiểm tra thật của các trường Hà Nội, chia thành từng ý để em làm trên máy.${nde ? ` Em đã xong <b>${nde}</b> đề.` : ''}</p><button class="btn" id="gde">Vào luyện đề ${ICON('next')}</button></section>`,
   );
+  const lc = luyenCounts();
+  wrap.insertAdjacentHTML(
+    'beforeend',
+    `<section class="card" aria-labelledby="h-lu"><h2 id="h-lu">${ICON('luyen', 20)} Tự luyện theo dạng</h2><p class="small mut">Luyện từng dạng bài, ưu tiên những dạng em còn hổng ở bài chẩn đoán. Mỗi câu là câu mới.${lc.n ? ` Em đã luyện <b>${lc.n}</b> dạng, thạo <b>${lc.m}</b>.` : ''}</p><button class="btn" id="glu">Vào tự luyện ${ICON('next')}</button></section>`,
+  );
+  $('glu').onclick = () => luyen();
   $('gde').onclick = () => de();
   $('cta').onclick = () => diag(cta[2]);
   $('gspin').onclick = () => spinOverlay(GH, home);
@@ -660,6 +675,37 @@ function de(ma) {
   );
 }
 
+// ---------- tự luyện theo dạng (luyen6.js) ----------
+function luyenCounts() {
+  const sk = (S.learn && S.learn.sk) || {};
+  const v = Object.values(sk);
+  return { n: v.filter((x) => x && x.n).length, m: v.filter((x) => x && x.mast).length };
+}
+function luyen(id) {
+  chrome(true, 'luyen');
+  luyen6Mount(
+    {
+      S: () => S,
+      save: () => save(),
+      exit: home,
+      ev: (k, o) => ev(k, o), // t6_learn, t6_stuck, t6_pending, t6_mastered, t6_idk, t6_retry, t6_step
+      log: (o) => log(o), // o.src = 'prac'
+      diag: () => (S.diag && S.diag.done ? summary6(S.diag) : null),
+      goDiag: () => diag('intro'),
+      // trò chơi: câu làm nghiêm túc (≥ 4 giây), đủ 6 câu +1 lượt; không phụ thuộc đúng/sai (D-001)
+      onItem: (o) => {
+        const n = luUnit(G(), o);
+        save();
+        if (n) {
+          ev('award', { n, why: GAME6.DIAG_PER + ' câu tự luyện' });
+          rewardModal(GH);
+        }
+      },
+    },
+    id,
+  );
+}
+
 window.__t6app = {
   get S() {
     return S;
@@ -667,6 +713,7 @@ window.__t6app = {
   home,
   squad,
   de,
+  luyen,
   pullGrants,
   team: () => teamRating(G()),
   left: () => diagLeft(G()),

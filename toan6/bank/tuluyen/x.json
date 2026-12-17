@@ -1,0 +1,5160 @@
+{
+ "nhom": "x",
+ "lop": 6,
+ "soan_ngay": "2026-12-17",
+ "pham_vi": "Các dạng còn thiếu sau n.json, c.json, h.json: N3.so-sanh-luy-thua, N4.ly-thuyet, C1.chia-co-du, C3.khang-dinh, C5.phan-so-toi-gian, C6.mau-chung, C6.nc-bc-chia-du, C7.bc-du-thieu, C7.bcnn-chu-ki, D1–D3 (đối xứng), T1 (trình bày, dạng ngang).",
+ "quy_uoc": {
+  "id": "TL-<mảnh>-<số>, đánh số liền trong một mảnh theo thứ tự dạng (không trùng id trong n.json, c.json, h.json: các mảnh đó dùng số tiếp theo, xem x.md).",
+  "cau_hoi": "Câu hỏi không xưng hô, viết như đề thi. Không ghi lời nhắc cách gõ riêng trong câu (A10). Không dùng máy tính cầm tay.",
+  "buoc": "Bước cuối là chính câu hỏi (cùng đáp án, đáp án sai). goi_y là lời nhắc khi sai bước đó lần 1, không chứa kết quả (D-014).",
+  "de_nham": "de_nham = true: làm theo lỗi hay gặp (loi_hay_gap của dạng) ra đúng một đáp án sai đã ghi.",
+  "hinh": "Khuôn toan9/bank/chandoan/HINH.md + mở rộng lớp 6 (cac_hinh, chon, luoi) như kc_hinh.json và h.json.",
+  "dong": "Dạng T1 (trình bày): trường dong ở cấp câu = các dòng lời giải của một bạn, hiện như Phần 3 bài chẩn đoán (đánh số dòng); ý hỏi là chọn (choice).",
+  "don_vi": "Ô số có don_vi hiện sẵn cạnh ô; em chỉ gõ số (đơn vị gõ kèm vẫn được nhận)."
+ },
+ "cau": [
+  {
+   "id": "TL-D1-01",
+   "dang": "D1.hinh-co-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Tân Triều",
+    "nam_hoc": "2025–2026",
+    "cau": "TN8",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-6-nam-2025-2026-truong-thcs-tan-trieu-ha-noi.html",
+    "nguyen_van": "Câu 8. Hình nào trong các hình sau không có trục đối xứng:\n[Hình (1) (2) (3) (4)]\nA. Hình (1).  B. Hình (2).  C. Hình (3).  D. Hình (4).",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: trung-binh)",
+    "hinh_goc": "(1) hình bình hành; (2) hình tròn; (3) hình thang cân; (4) hình chữ nhật."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ bốn hình của đề gốc (bình hành, tròn, thang cân, chữ nhật), thêm một hình thang không cân. Đổi sang chọn mọi hình không có trục.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn, đúng một.",
+   "tren_may": "Chọn nhiều (đoán mò 1/31); mỗi hình một ô, không ghi tên hình.",
+   "de_bai": "Chọn mọi hình KHÔNG có trục đối xứng.",
+   "hinh": {
+    "mo_ta": "Năm hình, mỗi hình một ô. Hình 1: hình tròn. Hình 2: tứ giác có hai cặp cạnh đối song song, nghiêng, không có góc vuông. Hình 3: hình thang có hai cạnh bên nghiêng đều. Hình 4: hình chữ nhật. Hình 5: hình thang có cạnh trái thẳng đứng, cạnh phải nghiêng.",
+    "cac_hinh": [
+     {
+      "ten": "Hình 1",
+      "diem": {
+       "o": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "o"
+      ],
+      "doan": [],
+      "duong_tron": [
+       {
+        "tam": "o",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Hình 2",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        3,
+        0
+       ],
+       "s1a": [
+        3,
+        0
+       ],
+       "s1b": [
+        4.2,
+        2
+       ],
+       "s2a": [
+        4.2,
+        2
+       ],
+       "s2b": [
+        1.2,
+        2
+       ],
+       "s3a": [
+        1.2,
+        2
+       ],
+       "s3b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 3",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4.4,
+        0
+       ],
+       "s1a": [
+        4.4,
+        0
+       ],
+       "s1b": [
+        3.4,
+        2.2
+       ],
+       "s2a": [
+        3.4,
+        2.2
+       ],
+       "s2b": [
+        1,
+        2.2
+       ],
+       "s3a": [
+        1,
+        2.2
+       ],
+       "s3b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 4",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4.4,
+        0
+       ],
+       "s1a": [
+        4.4,
+        0
+       ],
+       "s1b": [
+        4.4,
+        2.4
+       ],
+       "s2a": [
+        4.4,
+        2.4
+       ],
+       "s2b": [
+        0,
+        2.4
+       ],
+       "s3a": [
+        0,
+        2.4
+       ],
+       "s3b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 5",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4.4,
+        0
+       ],
+       "s1a": [
+        4.4,
+        0
+       ],
+       "s1b": [
+        2.6,
+        2.4
+       ],
+       "s2a": [
+        2.6,
+        2.4
+       ],
+       "s2b": [
+        0,
+        2.4
+       ],
+       "s3a": [
+        0,
+        2.4
+       ],
+       "s3b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình 2",
+      "Hình 5"
+     ],
+     "phuong_an": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3",
+      "Hình 4",
+      "Hình 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình 5"
+       ],
+       "ma": "BINH_HANH_CO_TRUC",
+       "lo_hong": "Coi hình bình hành có trục đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 2",
+        "Hình 3",
+        "Hình 5"
+       ],
+       "ma": "THANG_CAN_KHONG_TRUC",
+       "lo_hong": "Không biết hình thang cân có trục đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 2"
+       ],
+       "ma": "THANG_LECH_CO_TRUC",
+       "lo_hong": "Coi hình thang có một cạnh thẳng đứng cũng có trục đối xứng."
+      }
+     ],
+     "loi_giai": [
+      "Hình tròn, hình thang cân, hình chữ nhật có trục đối xứng.",
+      "Hình bình hành (Hình 2) và hình thang có hai cạnh bên khác nhau (Hình 5) không có trục đối xứng: gấp theo đường nào hai nửa cũng không trùng khít."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Hình 2 có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Thử gấp hình theo đường dọc qua giữa, rồi theo đường chéo: hai nửa có trùng khít không?"
+    },
+    {
+     "hoi": "Hình 3 có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp theo đường thẳng đứng qua trung điểm hai đáy."
+    },
+    {
+     "hoi": "Chọn mọi hình KHÔNG có trục đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình 2",
+      "Hình 5"
+     ],
+     "phuong_an": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3",
+      "Hình 4",
+      "Hình 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình 5"
+       ],
+       "ma": "BINH_HANH_CO_TRUC",
+       "lo_hong": "Coi hình bình hành có trục đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 2",
+        "Hình 3",
+        "Hình 5"
+       ],
+       "ma": "THANG_CAN_KHONG_TRUC",
+       "lo_hong": "Không biết hình thang cân có trục đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 2"
+       ],
+       "ma": "THANG_LECH_CO_TRUC",
+       "lo_hong": "Coi hình thang có một cạnh thẳng đứng cũng có trục đối xứng."
+      }
+     ],
+     "goi_y": "Với mỗi hình, tìm một đường gấp cho hai nửa trùng khít; không tìm được thì hình không có trục."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; lỗi \"hình bình hành có trục\" ra tập riêng."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: thử đối xứng qua đường dọc giữa: Hình 3 True, Hình 4 True, Hình 5 False; Hình 2 không có trục (hình bình hành không đặc biệt)."
+  },
+  {
+   "id": "TL-D1-02",
+   "dang": "D1.hinh-co-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì 1 Toán 6, Phòng GD&ĐT Quốc Oai",
+    "nam_hoc": "2024–2025",
+    "cau": "TN8",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "nguyen_van": "Câu 8. Trong các biển báo dưới đây, các biển báo có trục đối xứng là:\nA. H1   B. H1, H2   C. H1, H2, H3   D. H1, H2, H3, H4",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)",
+    "hinh_goc": "4 biển báo tròn: H1 cấm đi ngược chiều (vạch trắng ngang trên nền đỏ), H2 cấm đỗ xe (nền xanh, viền đỏ, một vạch chéo), H3 hết hạn chế (nền trắng, viền xanh, các vạch chéo), H4 cấm đi thẳng (mũi tên đen hướng lên, vạch chéo đỏ)."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ bốn biển báo tròn của đề gốc (cấm đi ngược chiều, cấm đỗ xe, cấm đi thẳng…) vẽ bằng nét; thay biển \"hết hạn chế\" bằng hai biển mũi tên. Đổi sang chọn từng biển.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (H1; H1, H2; H1, H2, H3; cả bốn).",
+   "tren_may": "Chọn nhiều (đoán mò 1/31); biển vẽ bằng nét toạ độ để trục chính xác.",
+   "de_bai": "Chọn mọi biển báo có trục đối xứng (chỉ xét hình vẽ, không xét màu).",
+   "hinh": {
+    "mo_ta": "Năm biển báo hình tròn (chỉ vẽ nét), mỗi biển một ô. Biển 1: một vạch ngang dày ở giữa. Biển 2: một vạch chéo. Biển 3: mũi tên thẳng lên. Biển 4: mũi tên thẳng lên bị một vạch chéo cắt qua. Biển 5: mũi tên đi lên rồi rẽ phải.",
+    "cac_hinh": [
+     {
+      "ten": "Biển 1",
+      "diem": {
+       "s0a": [
+        -1.4,
+        -0.35
+       ],
+       "s0b": [
+        1.4,
+        -0.35
+       ],
+       "s1a": [
+        1.4,
+        -0.35
+       ],
+       "s1b": [
+        1.4,
+        0.35
+       ],
+       "s2a": [
+        1.4,
+        0.35
+       ],
+       "s2b": [
+        -1.4,
+        0.35
+       ],
+       "s3a": [
+        -1.4,
+        0.35
+       ],
+       "s3b": [
+        -1.4,
+        -0.35
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 2",
+      "diem": {
+       "s0a": [
+        -1.4,
+        1.4
+       ],
+       "s0b": [
+        1.4,
+        -1.4
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 3",
+      "diem": {
+       "s0a": [
+        0,
+        -1.3
+       ],
+       "s0b": [
+        0,
+        1.3
+       ],
+       "s1a": [
+        -0.6,
+        0.6
+       ],
+       "s1b": [
+        0,
+        1.3
+       ],
+       "s2a": [
+        0.6,
+        0.6
+       ],
+       "s2b": [
+        0,
+        1.3
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 4",
+      "diem": {
+       "s0a": [
+        0,
+        -1.3
+       ],
+       "s0b": [
+        0,
+        1.3
+       ],
+       "s1a": [
+        -0.6,
+        0.6
+       ],
+       "s1b": [
+        0,
+        1.3
+       ],
+       "s2a": [
+        0.6,
+        0.6
+       ],
+       "s2b": [
+        0,
+        1.3
+       ],
+       "s3a": [
+        -1.4,
+        1.4
+       ],
+       "s3b": [
+        1.4,
+        -1.4
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 5",
+      "diem": {
+       "s0a": [
+        -0.6,
+        -1.3
+       ],
+       "s0b": [
+        -0.6,
+        0.5
+       ],
+       "s1a": [
+        -0.6,
+        0.5
+       ],
+       "s1b": [
+        1.2,
+        0.5
+       ],
+       "s2a": [
+        0.6,
+        1.0
+       ],
+       "s2b": [
+        1.2,
+        0.5
+       ],
+       "s3a": [
+        0.6,
+        0.0
+       ],
+       "s3b": [
+        1.2,
+        0.5
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Biển 1",
+      "Biển 2",
+      "Biển 3"
+     ],
+     "phuong_an": [
+      "Biển 1",
+      "Biển 2",
+      "Biển 3",
+      "Biển 4",
+      "Biển 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 3"
+       ],
+       "ma": "TRUC_CHI_DOC_NGANG",
+       "lo_hong": "Chỉ tìm trục thẳng đứng hoặc nằm ngang, bỏ sót trục nghiêng của Biển 2."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 2",
+        "Biển 3",
+        "Biển 4"
+       ],
+       "ma": "CHI_XET_MUI_TEN",
+       "lo_hong": "Chỉ xét mũi tên, quên vạch chéo làm mất trục."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 2",
+        "Biển 3",
+        "Biển 5"
+       ],
+       "ma": "MUI_TEN_RE_CO_TRUC",
+       "lo_hong": "Coi mũi tên rẽ cũng có trục."
+      }
+     ],
+     "loi_giai": [
+      "Biển 1: trục dọc và trục ngang. Biển 2: trục là đường chứa vạch chéo và đường vuông góc với nó tại tâm. Biển 3: trục dọc.",
+      "Biển 4: trục dọc của mũi tên bị vạch chéo phá; Biển 5: không có trục."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Biển 2 có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Trục đối xứng không nhất thiết thẳng đứng hay nằm ngang. Thử gấp theo đường chứa vạch chéo."
+    },
+    {
+     "hoi": "Biển 4 có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp theo đường dọc của mũi tên: vạch chéo có trùng khít không? Gấp theo vạch chéo: mũi tên có trùng khít không?"
+    },
+    {
+     "hoi": "Chọn mọi biển báo có trục đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Biển 1",
+      "Biển 2",
+      "Biển 3"
+     ],
+     "phuong_an": [
+      "Biển 1",
+      "Biển 2",
+      "Biển 3",
+      "Biển 4",
+      "Biển 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 3"
+       ],
+       "ma": "TRUC_CHI_DOC_NGANG",
+       "lo_hong": "Chỉ tìm trục thẳng đứng hoặc nằm ngang, bỏ sót trục nghiêng của Biển 2."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 2",
+        "Biển 3",
+        "Biển 4"
+       ],
+       "ma": "CHI_XET_MUI_TEN",
+       "lo_hong": "Chỉ xét mũi tên, quên vạch chéo làm mất trục."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 2",
+        "Biển 3",
+        "Biển 5"
+       ],
+       "ma": "MUI_TEN_RE_CO_TRUC",
+       "lo_hong": "Coi mũi tên rẽ cũng có trục."
+      }
+     ],
+     "goi_y": "Xét cả trục nghiêng."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; lỗi chỉ tìm trục dọc/ngang ra tập riêng.",
+    "H1: thêm \"không xét màu\"."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: Biển 1 dọc True, ngang True; Biển 3 dọc True; Biển 4 dọc False; Biển 2 đối xứng qua đường y = −x (kiểm tay: đổi (x; y) → (−y; −x) giữ vạch và đường tròn)."
+  },
+  {
+   "id": "TL-D1-03",
+   "dang": "D1.hinh-co-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN6",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 6. Trong các chữ cái dưới đây, chữ cái có trục đối xứng?\nA. A, H, F.   B. A, H, G.   C. B, F.   D. A, B, H, E.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)",
+    "hinh_goc": "Dãy chữ in hoa màu xanh ngọc: A B G H E F."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: chữ A B G H E F, 4 lựa chọn gộp. Đổi bộ chữ sang chữ vẽ được bằng nét thẳng, có N, Z (lỗi nhầm tâm với trục) và E (trục ngang).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (mỗi lựa chọn một nhóm chữ).",
+   "tren_may": "Chọn từng chữ (đoán mò 1/63); chữ vẽ theo toạ độ, không phụ thuộc phông.",
+   "de_bai": "Chọn mọi chữ cái có trục đối xứng.",
+   "hinh": {
+    "mo_ta": "Sáu chữ in hoa vẽ bằng nét thẳng, mỗi chữ một ô: A, E, F, N, T, Z.",
+    "cac_hinh": [
+     {
+      "ten": "A",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        1.2,
+        4
+       ],
+       "s1a": [
+        1.2,
+        4
+       ],
+       "s1b": [
+        2.4,
+        0
+       ],
+       "s2a": [
+        0.48,
+        1.6
+       ],
+       "s2b": [
+        1.92,
+        1.6
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     },
+     {
+      "ten": "E",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        0,
+        4
+       ],
+       "s1a": [
+        0,
+        4
+       ],
+       "s1b": [
+        2.2,
+        4
+       ],
+       "s2a": [
+        0,
+        2
+       ],
+       "s2b": [
+        1.8,
+        2
+       ],
+       "s3a": [
+        0,
+        0
+       ],
+       "s3b": [
+        2.2,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     },
+     {
+      "ten": "F",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        0,
+        4
+       ],
+       "s1a": [
+        0,
+        4
+       ],
+       "s1b": [
+        2.2,
+        4
+       ],
+       "s2a": [
+        0,
+        2
+       ],
+       "s2b": [
+        1.8,
+        2
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     },
+     {
+      "ten": "N",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        0,
+        4
+       ],
+       "s1a": [
+        0,
+        4
+       ],
+       "s1b": [
+        2.4,
+        0
+       ],
+       "s2a": [
+        2.4,
+        0
+       ],
+       "s2b": [
+        2.4,
+        4
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     },
+     {
+      "ten": "T",
+      "diem": {
+       "s0a": [
+        0,
+        4
+       ],
+       "s0b": [
+        2.4,
+        4
+       ],
+       "s1a": [
+        1.2,
+        4
+       ],
+       "s1b": [
+        1.2,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ]
+      ]
+     },
+     {
+      "ten": "Z",
+      "diem": {
+       "s0a": [
+        0,
+        4
+       ],
+       "s0b": [
+        2.4,
+        4
+       ],
+       "s1a": [
+        2.4,
+        4
+       ],
+       "s1b": [
+        0,
+        0
+       ],
+       "s2a": [
+        0,
+        0
+       ],
+       "s2b": [
+        2.4,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "A",
+      "E",
+      "T"
+     ],
+     "phuong_an": [
+      "A",
+      "E",
+      "F",
+      "N",
+      "T",
+      "Z"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "A",
+        "E",
+        "N",
+        "T",
+        "Z"
+       ],
+       "ma": "NHAM_TAM_LA_TRUC",
+       "lo_hong": "Coi chữ N, Z (có tâm đối xứng) là có trục."
+      },
+      {
+       "dap_an": [
+        "A",
+        "T"
+       ],
+       "ma": "CHI_TRUC_DOC",
+       "lo_hong": "Chỉ tìm trục thẳng đứng, bỏ sót trục ngang của chữ E."
+      },
+      {
+       "dap_an": [
+        "A",
+        "E",
+        "F",
+        "T"
+       ],
+       "ma": "F_CO_TRUC",
+       "lo_hong": "Coi chữ F có trục ngang (thiếu nét dưới)."
+      }
+     ],
+     "loi_giai": [
+      "A, T: trục thẳng đứng. E: trục nằm ngang.",
+      "F, N, Z không có trục (N, Z chỉ có tâm đối xứng)."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Chữ E có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Trục có thể nằm ngang. Gấp chữ E theo đường ngang qua nét giữa."
+    },
+    {
+     "hoi": "Chữ N có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Thử gấp N theo đường dọc và theo đường ngang qua giữa: nét chéo đi đâu?"
+    },
+    {
+     "hoi": "Chọn mọi chữ cái có trục đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "A",
+      "E",
+      "T"
+     ],
+     "phuong_an": [
+      "A",
+      "E",
+      "F",
+      "N",
+      "T",
+      "Z"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "A",
+        "E",
+        "N",
+        "T",
+        "Z"
+       ],
+       "ma": "NHAM_TAM_LA_TRUC",
+       "lo_hong": "Coi chữ N, Z (có tâm đối xứng) là có trục."
+      },
+      {
+       "dap_an": [
+        "A",
+        "T"
+       ],
+       "ma": "CHI_TRUC_DOC",
+       "lo_hong": "Chỉ tìm trục thẳng đứng, bỏ sót trục ngang của chữ E."
+      },
+      {
+       "dap_an": [
+        "A",
+        "E",
+        "F",
+        "T"
+       ],
+       "ma": "F_CO_TRUC",
+       "lo_hong": "Coi chữ F có trục ngang (thiếu nét dưới)."
+      }
+     ],
+     "goi_y": "Mỗi chữ thử cả trục dọc và trục ngang."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều 6 chữ.",
+    "H1: vẽ bằng toạ độ."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: A, T đối xứng qua trục dọc; E, F thử trục ngang: {'A': True, 'E': True, 'F': False, 'N': False, 'T': True, 'Z': False}; N, Z thử cả hai trục đều sai: N dọc False, N ngang False, Z dọc False, Z ngang False."
+  },
+  {
+   "id": "TL-D1-04",
+   "dang": "D1.hinh-co-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Phúc Đồng (phường Phúc Lợi)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN7",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "Câu 7. Trong các hình sau, hình nào có trục đối xứng?\n[Hình a) b) c) d)]\nA. Hình a  B. Hình b  C. Hình c  D. Hình d",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: trung-binh)",
+    "hinh_goc": "a) chiếc lá nghiêng; b) giọt nước có vệt sáng lệch; c) biển cấm (hình tròn có vạch ngang trắng); d) hình đầu người nhìn nghiêng."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: chiếc lá nghiêng, giọt nước, biển cấm có vạch ngang, đầu người nhìn nghiêng (hình chụp, không vẽ lại được bằng nét). Giữ ý \"đồ vật, hình quen thuộc\", thay bằng ngôi sao năm cánh, chong chóng (có tâm, không có trục), trái tim, hình bình hành vẽ bằng nét. Không lấy câu con bướm – ngôi sao – trái tim của Cụm 14 vì đó là câu đề luyện D1.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Chọn nhiều (đoán mò 1/15).",
+   "de_bai": "Chọn mọi hình có trục đối xứng.",
+   "hinh": {
+    "mo_ta": "Bốn hình, mỗi hình một ô. Hình 1: ngôi sao năm cánh, một cánh hướng lên. Hình 2: chong chóng bốn cánh hình tam giác xoay cùng chiều. Hình 3: trái tim. Hình 4: hình bình hành.",
+    "cac_hinh": [
+     {
+      "ten": "Hình 1",
+      "diem": {
+       "s0a": [
+        0.0,
+        2.0
+       ],
+       "s0b": [
+        -0.4702,
+        0.6472
+       ],
+       "s1a": [
+        -0.4702,
+        0.6472
+       ],
+       "s1b": [
+        -1.9021,
+        0.618
+       ],
+       "s2a": [
+        -1.9021,
+        0.618
+       ],
+       "s2b": [
+        -0.7608,
+        -0.2472
+       ],
+       "s3a": [
+        -0.7608,
+        -0.2472
+       ],
+       "s3b": [
+        -1.1756,
+        -1.618
+       ],
+       "s4a": [
+        -1.1756,
+        -1.618
+       ],
+       "s4b": [
+        -0.0,
+        -0.8
+       ],
+       "s5a": [
+        -0.0,
+        -0.8
+       ],
+       "s5b": [
+        1.1756,
+        -1.618
+       ],
+       "s6a": [
+        1.1756,
+        -1.618
+       ],
+       "s6b": [
+        0.7608,
+        -0.2472
+       ],
+       "s7a": [
+        0.7608,
+        -0.2472
+       ],
+       "s7b": [
+        1.9021,
+        0.618
+       ],
+       "s8a": [
+        1.9021,
+        0.618
+       ],
+       "s8b": [
+        0.4702,
+        0.6472
+       ],
+       "s9a": [
+        0.4702,
+        0.6472
+       ],
+       "s9b": [
+        0.0,
+        2.0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b",
+       "s8a",
+       "s8b",
+       "s9a",
+       "s9b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ],
+       [
+        "s8a",
+        "s8b"
+       ],
+       [
+        "s9a",
+        "s9b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 2",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        2.0,
+        0.0
+       ],
+       "s1a": [
+        2.0,
+        0.0
+       ],
+       "s1b": [
+        2.0,
+        1.1
+       ],
+       "s2a": [
+        2.0,
+        1.1
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "s3a": [
+        0,
+        0
+       ],
+       "s3b": [
+        0.0,
+        2.0
+       ],
+       "s4a": [
+        0.0,
+        2.0
+       ],
+       "s4b": [
+        -1.1,
+        2.0
+       ],
+       "s5a": [
+        -1.1,
+        2.0
+       ],
+       "s5b": [
+        0,
+        0
+       ],
+       "s6a": [
+        0,
+        0
+       ],
+       "s6b": [
+        -2.0,
+        0.0
+       ],
+       "s7a": [
+        -2.0,
+        0.0
+       ],
+       "s7b": [
+        -2.0,
+        -1.1
+       ],
+       "s8a": [
+        -2.0,
+        -1.1
+       ],
+       "s8b": [
+        0,
+        0
+       ],
+       "s9a": [
+        0,
+        0
+       ],
+       "s9b": [
+        -0.0,
+        -2.0
+       ],
+       "s10a": [
+        -0.0,
+        -2.0
+       ],
+       "s10b": [
+        1.1,
+        -2.0
+       ],
+       "s11a": [
+        1.1,
+        -2.0
+       ],
+       "s11b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b",
+       "s8a",
+       "s8b",
+       "s9a",
+       "s9b",
+       "s10a",
+       "s10b",
+       "s11a",
+       "s11b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ],
+       [
+        "s8a",
+        "s8b"
+       ],
+       [
+        "s9a",
+        "s9b"
+       ],
+       [
+        "s10a",
+        "s10b"
+       ],
+       [
+        "s11a",
+        "s11b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 3",
+      "diem": {
+       "s0a": [
+        -2,
+        0
+       ],
+       "s0b": [
+        0,
+        -2.6
+       ],
+       "s1a": [
+        2,
+        0
+       ],
+       "s1b": [
+        0,
+        -2.6
+       ],
+       "k0": [
+        -1,
+        0
+       ],
+       "k1": [
+        1,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "k0",
+       "k1"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ]
+      ],
+      "cung": [
+       {
+        "tam": "k0",
+        "r": 1,
+        "tu": 0,
+        "den": 180
+       },
+       {
+        "tam": "k1",
+        "r": 1,
+        "tu": 0,
+        "den": 180
+       }
+      ]
+     },
+     {
+      "ten": "Hình 4",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        3,
+        0
+       ],
+       "s1a": [
+        3,
+        0
+       ],
+       "s1b": [
+        4.2,
+        2
+       ],
+       "s2a": [
+        4.2,
+        2
+       ],
+       "s2b": [
+        1.2,
+        2
+       ],
+       "s3a": [
+        1.2,
+        2
+       ],
+       "s3b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình 1",
+      "Hình 3"
+     ],
+     "phuong_an": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3",
+      "Hình 4"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 2",
+        "Hình 3"
+       ],
+       "ma": "XOAY_LA_CO_TRUC",
+       "lo_hong": "Coi hình quay quanh tâm trùng khít (chong chóng) là có trục."
+      },
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 3",
+        "Hình 4"
+       ],
+       "ma": "BINH_HANH_CO_TRUC",
+       "lo_hong": "Coi hình bình hành có trục đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 3"
+       ],
+       "ma": "SAO_KHONG_TRUC",
+       "lo_hong": "Không thấy trục của ngôi sao năm cánh."
+      }
+     ],
+     "loi_giai": [
+      "Ngôi sao năm cánh có 5 trục; trái tim có 1 trục (dọc).",
+      "Chong chóng bốn cánh xoay cùng chiều và hình bình hành không có trục (chỉ có tâm đối xứng)."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Hình 2 (chong chóng) có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp theo đường dọc qua tâm: các cánh có trùng khít không? Quay được trùng khít khác với gấp được trùng khít."
+    },
+    {
+     "hoi": "Hình 4 có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Thử gấp theo đường dọc qua giữa và theo các đường chéo."
+    },
+    {
+     "hoi": "Chọn mọi hình có trục đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình 1",
+      "Hình 3"
+     ],
+     "phuong_an": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3",
+      "Hình 4"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 2",
+        "Hình 3"
+       ],
+       "ma": "XOAY_LA_CO_TRUC",
+       "lo_hong": "Coi hình quay quanh tâm trùng khít (chong chóng) là có trục."
+      },
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 3",
+        "Hình 4"
+       ],
+       "ma": "BINH_HANH_CO_TRUC",
+       "lo_hong": "Coi hình bình hành có trục đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 3"
+       ],
+       "ma": "SAO_KHONG_TRUC",
+       "lo_hong": "Không thấy trục của ngôi sao năm cánh."
+      }
+     ],
+     "goi_y": "Hình có trục khi gấp theo một đường thẳng nào đó hai nửa trùng khít."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; hai lỗi (xoay ⇒ trục, bình hành có trục) ra tập riêng."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: sao đối xứng trục dọc True; chong chóng: trục dọc False, trục ngang False, tâm True; trái tim đối xứng trục dọc (hai cung tâm (±1; 0))."
+  },
+  {
+   "id": "TL-D1-05",
+   "dang": "D1.hinh-co-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề kiểm tra học kỳ I Toán 6, THCS Ngô Sĩ Liên (Hoàn Kiếm)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN8",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ky-1-toan-6-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "Câu 8. Trong các hình biển báo dưới đây, các hình có trục đối xứng là:\n[a)] [b)] [c)] [d)]\nA. a, b, c, d.  B. a, b, d.  C. b, c, d.  D. a, d.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: trung-binh)",
+    "hinh_goc": "4 biển báo tam giác vàng viền đỏ: a) đường bị hẹp cả hai bên (hai vạch cong đối xứng); b) đường hai chiều (hai mũi tên ngược chiều); c) hình chữ T lệch (giao nhau với đường không ưu tiên một bên); d) đèn tín hiệu giao thông (3 chấm đỏ-vàng-xanh dọc)."
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ bốn biển tam giác của đề gốc (đường hẹp hai bên, đường hai chiều, giao nhau lệch, đèn tín hiệu), vẽ bằng nét. Đổi sang chọn từng biển.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (a, b, c, d; a, b, d; b, c, d; a, d).",
+   "tren_may": "Chọn nhiều (đoán mò 1/15).",
+   "de_bai": "Chọn mọi biển báo có trục đối xứng (chỉ xét hình vẽ, không xét màu).",
+   "hinh": {
+    "mo_ta": "Bốn biển báo hình tam giác đều (chỉ vẽ nét), mỗi biển một ô. Biển a: hai vạch nghiêng chụm vào nhau đều hai bên. Biển b: mũi tên lên bên trái, mũi tên xuống bên phải. Biển c: một vạch dọc có nhánh ngang sang phải. Biển d: ba hình tròn nhỏ xếp dọc ở giữa.",
+    "cac_hinh": [
+     {
+      "ten": "Biển a",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4,
+        0
+       ],
+       "s1a": [
+        4,
+        0
+       ],
+       "s1b": [
+        2,
+        3.464
+       ],
+       "s2a": [
+        2,
+        3.464
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "s3a": [
+        1.4,
+        0.6
+       ],
+       "s3b": [
+        1.7,
+        2.0
+       ],
+       "s4a": [
+        2.6,
+        0.6
+       ],
+       "s4b": [
+        2.3,
+        2.0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ]
+      ]
+     },
+     {
+      "ten": "Biển b",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4,
+        0
+       ],
+       "s1a": [
+        4,
+        0
+       ],
+       "s1b": [
+        2,
+        3.464
+       ],
+       "s2a": [
+        2,
+        3.464
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "s3a": [
+        1.5,
+        0.5
+       ],
+       "s3b": [
+        1.5,
+        2.0
+       ],
+       "s4a": [
+        1.25,
+        1.65
+       ],
+       "s4b": [
+        1.5,
+        2.0
+       ],
+       "s5a": [
+        1.75,
+        1.65
+       ],
+       "s5b": [
+        1.5,
+        2.0
+       ],
+       "s6a": [
+        2.5,
+        2.0
+       ],
+       "s6b": [
+        2.5,
+        0.5
+       ],
+       "s7a": [
+        2.25,
+        0.85
+       ],
+       "s7b": [
+        2.5,
+        0.5
+       ],
+       "s8a": [
+        2.75,
+        0.85
+       ],
+       "s8b": [
+        2.5,
+        0.5
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b",
+       "s8a",
+       "s8b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ],
+       [
+        "s8a",
+        "s8b"
+       ]
+      ]
+     },
+     {
+      "ten": "Biển c",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4,
+        0
+       ],
+       "s1a": [
+        4,
+        0
+       ],
+       "s1b": [
+        2,
+        3.464
+       ],
+       "s2a": [
+        2,
+        3.464
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "s3a": [
+        2,
+        0.5
+       ],
+       "s3b": [
+        2,
+        2.2
+       ],
+       "s4a": [
+        2,
+        1.4
+       ],
+       "s4b": [
+        2.7,
+        1.4
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ]
+      ]
+     },
+     {
+      "ten": "Biển d",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4,
+        0
+       ],
+       "s1a": [
+        4,
+        0
+       ],
+       "s1b": [
+        2,
+        3.464
+       ],
+       "s2a": [
+        2,
+        3.464
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "o0": [
+        2,
+        0.7
+       ],
+       "o1": [
+        2,
+        1.3
+       ],
+       "o2": [
+        2,
+        1.9
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "o0",
+       "o1",
+       "o2"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 0.22
+       },
+       {
+        "tam": "o1",
+        "r": 0.22
+       },
+       {
+        "tam": "o2",
+        "r": 0.22
+       }
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Biển a",
+      "Biển d"
+     ],
+     "phuong_an": [
+      "Biển a",
+      "Biển b",
+      "Biển c",
+      "Biển d"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Biển a",
+        "Biển b",
+        "Biển d"
+       ],
+       "ma": "HAI_MUI_TEN_CO_TRUC",
+       "lo_hong": "Coi hai mũi tên ngược chiều (có tâm) là có trục."
+      },
+      {
+       "dap_an": [
+        "Biển a",
+        "Biển c",
+        "Biển d"
+       ],
+       "ma": "NHANH_LECH_CO_TRUC",
+       "lo_hong": "Không để ý nhánh lệch một bên của Biển c."
+      },
+      {
+       "dap_an": [
+        "Biển d"
+       ],
+       "ma": "BO_VACH_NGHIENG",
+       "lo_hong": "Không thấy hai vạch nghiêng của Biển a đối xứng nhau."
+      }
+     ],
+     "loi_giai": [
+      "Biển a, d: trục thẳng đứng qua đỉnh tam giác.",
+      "Biển b: gấp theo trục dọc thì mũi tên lên chồng lên mũi tên xuống, không trùng khít. Biển c: nhánh chỉ có một bên."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": false,
+   "buoc": [
+    {
+     "hoi": "Biển b có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp theo đường dọc qua đỉnh: mũi tên bên trái chồng lên mũi tên bên phải có trùng khít không?"
+    },
+    {
+     "hoi": "Chọn mọi biển báo có trục đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Biển a",
+      "Biển d"
+     ],
+     "phuong_an": [
+      "Biển a",
+      "Biển b",
+      "Biển c",
+      "Biển d"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Biển a",
+        "Biển b",
+        "Biển d"
+       ],
+       "ma": "HAI_MUI_TEN_CO_TRUC",
+       "lo_hong": "Coi hai mũi tên ngược chiều (có tâm) là có trục."
+      },
+      {
+       "dap_an": [
+        "Biển a",
+        "Biển c",
+        "Biển d"
+       ],
+       "ma": "NHANH_LECH_CO_TRUC",
+       "lo_hong": "Không để ý nhánh lệch một bên của Biển c."
+      },
+      {
+       "dap_an": [
+        "Biển d"
+       ],
+       "ma": "BO_VACH_NGHIENG",
+       "lo_hong": "Không thấy hai vạch nghiêng của Biển a đối xứng nhau."
+      }
+     ],
+     "goi_y": "Xét lần lượt từng biển với trục dọc qua đỉnh tam giác."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: trục x = 2: a True, b False, c False, d (tam giác + ba tâm x = 2) True."
+  },
+  {
+   "id": "TL-D1-06",
+   "dang": "D1.so-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, Trường Ban Mai (Ban Mai School)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN6",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-ban-mai-school-ha-noi.html",
+    "nguyen_van": "Câu 6. Số trục đối xứng của hình lục giác đều là\nA. 2.  B. 3.  C. 4.  D. 6.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)"
+   },
+   "quan_he": "giu-nguyen",
+   "da_doi": "Giữ nguyên câu hỏi; bỏ 4 lựa chọn (2; 3; 4; 6), em gõ số.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Gõ số.",
+   "de_bai": "Hình lục giác đều có bao nhiêu trục đối xứng?",
+   "hinh": null,
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "ans",
+     "dap_an": "6",
+     "dap_an_sai": [
+      {
+       "dap_an": "3",
+       "ma": "LUC_GIAC_3_TRUC",
+       "lo_hong": "Chỉ đếm trục qua hai đỉnh đối diện (hoặc chỉ trục qua trung điểm hai cạnh đối)."
+      },
+      {
+       "dap_an": "2",
+       "ma": "HAI_TRUC",
+       "lo_hong": "Chỉ thấy trục dọc và trục ngang."
+      },
+      {
+       "dap_an": "12",
+       "ma": "DEM_GAP_DOI",
+       "lo_hong": "Đếm mỗi trục hai lần (mỗi đầu một lần)."
+      }
+     ],
+     "loi_giai": [
+      "3 trục đi qua hai đỉnh đối diện, 3 trục đi qua trung điểm hai cạnh đối diện.",
+      "Tổng: 6 trục."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Có bao nhiêu trục đối xứng đi qua hai đỉnh đối diện của lục giác đều?",
+     "kieu": "ans",
+     "dap_an": "3",
+     "goi_y": "Lục giác có 6 đỉnh; mỗi trục loại này đi qua 2 đỉnh."
+    },
+    {
+     "hoi": "Có bao nhiêu trục đối xứng đi qua trung điểm của hai cạnh đối diện?",
+     "kieu": "ans",
+     "dap_an": "3",
+     "goi_y": "Lục giác có 6 cạnh; mỗi trục loại này đi qua trung điểm 2 cạnh."
+    },
+    {
+     "hoi": "Hình lục giác đều có bao nhiêu trục đối xứng?",
+     "kieu": "ans",
+     "dap_an": "6",
+     "dap_an_sai": [
+      {
+       "dap_an": "3",
+       "ma": "LUC_GIAC_3_TRUC",
+       "lo_hong": "Chỉ đếm trục qua hai đỉnh đối diện (hoặc chỉ trục qua trung điểm hai cạnh đối)."
+      },
+      {
+       "dap_an": "2",
+       "ma": "HAI_TRUC",
+       "lo_hong": "Chỉ thấy trục dọc và trục ngang."
+      },
+      {
+       "dap_an": "12",
+       "ma": "DEM_GAP_DOI",
+       "lo_hong": "Đếm mỗi trục hai lần (mỗi đầu một lần)."
+      }
+     ],
+     "goi_y": "Cộng hai loại trục."
+    }
+   ],
+   "kieu_hong": [
+    "H2: gõ số thay 4 lựa chọn."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "Đối chiếu SGK KNTT Bài 21: lục giác đều có 6 trục đối xứng."
+  },
+  {
+   "id": "TL-D1-07",
+   "dang": "D1.so-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề kiểm tra cuối kì I Toán 6, Phòng GD&ĐT huyện Chương Mỹ",
+    "nam_hoc": "2024–2025",
+    "cau": "TN11",
+    "url": "https://thcs.toanmath.com/2024/12/de-cuoi-ki-1-toan-6-nam-2024-2025-phong-gddt-chuong-my-ha-noi.html",
+    "nguyen_van": "Câu 11. Phát biểu nào sau đây là đúng?\nA. Hình thoi có 2 trục đối xứng.  B. Hình lục giác đều có 3 trục đối xứng.\nC. Hình vuông có 2 trục đối xứng.  D. Hình tròn có 3 trục đối xứng.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc là câu chọn phát biểu đúng trong 4 (có \"Hình vuông có 2 trục đối xứng\" – sai). Tách thành câu gõ số trục của hình vuông.",
+   "ban_giay": "Trắc nghiệm \"phát biểu nào đúng\".",
+   "tren_may": "Gõ số.",
+   "de_bai": "Hình vuông có bao nhiêu trục đối xứng?",
+   "hinh": null,
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "ans",
+     "dap_an": "4",
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "VUONG_2_TRUC",
+       "lo_hong": "Chỉ đếm hai trục qua trung điểm cạnh đối, quên hai đường chéo."
+      },
+      {
+       "dap_an": "1",
+       "ma": "MOT_TRUC",
+       "lo_hong": "Chỉ thấy một trục."
+      }
+     ],
+     "loi_giai": [
+      "Hình vuông có 4 trục: 2 đường nối trung điểm hai cạnh đối và 2 đường chéo."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Đường chéo của hình vuông có phải là trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp hình vuông theo đường chéo: hai nửa có trùng khít không?"
+    },
+    {
+     "hoi": "Có bao nhiêu trục đối xứng đi qua trung điểm hai cạnh đối của hình vuông?",
+     "kieu": "ans",
+     "dap_an": "2",
+     "goi_y": "Một trục dọc, một trục ngang."
+    },
+    {
+     "hoi": "Hình vuông có bao nhiêu trục đối xứng?",
+     "kieu": "ans",
+     "dap_an": "4",
+     "dap_an_sai": [
+      {
+       "dap_an": "2",
+       "ma": "VUONG_2_TRUC",
+       "lo_hong": "Chỉ đếm hai trục qua trung điểm cạnh đối, quên hai đường chéo."
+      },
+      {
+       "dap_an": "1",
+       "ma": "MOT_TRUC",
+       "lo_hong": "Chỉ thấy một trục."
+      }
+     ],
+     "goi_y": "Cộng các trục là đường chéo và các trục qua trung điểm cạnh."
+    }
+   ],
+   "kieu_hong": [
+    "H2: lỗi \"hình vuông có 2 trục\" ra 2."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "Đối chiếu SGK KNTT Bài 21."
+  },
+  {
+   "id": "TL-D1-08",
+   "dang": "D1.so-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN7",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Câu 7. Khẳng định nào ĐÚNG trong các khẳng định sau:\nA. Đoạn thẳng có vô số trục đối xứng.\nB. Hình bình hành là hình có trục đối xứng.\nC. Hình lục giác đều có nhiều trục đối xứng .\nD. Hình tam giác đều không có trục đối xứng.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: chọn khẳng định đúng về trục (đoạn thẳng, bình hành, lục giác đều, tam giác đều). Bỏ khẳng định về đoạn thẳng (dễ hiểu hai cách); dùng các khẳng định về số trục của các hình đã học.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn, đúng một.",
+   "tren_may": "Chọn mọi khẳng định đúng trong 5 (đoán mò 1/31), cùng khuôn \"… có n trục đối xứng\".",
+   "de_bai": "Chọn mọi khẳng định đúng.",
+   "hinh": null,
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Tam giác đều có 3 trục đối xứng",
+      "Hình tròn có vô số trục đối xứng",
+      "Lục giác đều có 6 trục đối xứng"
+     ],
+     "phuong_an": [
+      "Tam giác đều có 3 trục đối xứng",
+      "Hình thang cân có 2 trục đối xứng",
+      "Hình tròn có vô số trục đối xứng",
+      "Hình chữ nhật có 4 trục đối xứng",
+      "Lục giác đều có 6 trục đối xứng"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Tam giác đều có 3 trục đối xứng",
+        "Hình tròn có vô số trục đối xứng",
+        "Hình chữ nhật có 4 trục đối xứng",
+        "Lục giác đều có 6 trục đối xứng"
+       ],
+       "ma": "CHEO_HCN_LA_TRUC",
+       "lo_hong": "Coi hai đường chéo hình chữ nhật là trục (4 trục)."
+      },
+      {
+       "dap_an": [
+        "Tam giác đều có 3 trục đối xứng",
+        "Hình tròn có vô số trục đối xứng"
+       ],
+       "ma": "LUC_GIAC_3_TRUC",
+       "lo_hong": "Nghĩ lục giác đều chỉ có 3 trục."
+      },
+      {
+       "dap_an": [
+        "Tam giác đều có 3 trục đối xứng",
+        "Hình thang cân có 2 trục đối xứng",
+        "Hình tròn có vô số trục đối xứng",
+        "Lục giác đều có 6 trục đối xứng"
+       ],
+       "ma": "THANG_CAN_2_TRUC",
+       "lo_hong": "Coi hình thang cân có trục nằm ngang."
+      }
+     ],
+     "loi_giai": [
+      "Tam giác đều: 3 trục; hình tròn: vô số trục (mọi đường qua tâm); lục giác đều: 6 trục.",
+      "Hình thang cân chỉ có 1 trục; hình chữ nhật có 2 trục (đường chéo không phải trục)."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Đường chéo của hình chữ nhật có phải trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp một tờ giấy hình chữ nhật (không phải hình vuông) theo đường chéo: hai nửa có trùng khít không?"
+    },
+    {
+     "hoi": "Hình thang cân có bao nhiêu trục đối xứng?",
+     "kieu": "ans",
+     "dap_an": "1",
+     "goi_y": "Gấp theo đường nằm ngang: đáy lớn có chồng lên đáy nhỏ không?"
+    },
+    {
+     "hoi": "Chọn mọi khẳng định đúng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Tam giác đều có 3 trục đối xứng",
+      "Hình tròn có vô số trục đối xứng",
+      "Lục giác đều có 6 trục đối xứng"
+     ],
+     "phuong_an": [
+      "Tam giác đều có 3 trục đối xứng",
+      "Hình thang cân có 2 trục đối xứng",
+      "Hình tròn có vô số trục đối xứng",
+      "Hình chữ nhật có 4 trục đối xứng",
+      "Lục giác đều có 6 trục đối xứng"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Tam giác đều có 3 trục đối xứng",
+        "Hình tròn có vô số trục đối xứng",
+        "Hình chữ nhật có 4 trục đối xứng",
+        "Lục giác đều có 6 trục đối xứng"
+       ],
+       "ma": "CHEO_HCN_LA_TRUC",
+       "lo_hong": "Coi hai đường chéo hình chữ nhật là trục (4 trục)."
+      },
+      {
+       "dap_an": [
+        "Tam giác đều có 3 trục đối xứng",
+        "Hình tròn có vô số trục đối xứng"
+       ],
+       "ma": "LUC_GIAC_3_TRUC",
+       "lo_hong": "Nghĩ lục giác đều chỉ có 3 trục."
+      },
+      {
+       "dap_an": [
+        "Tam giác đều có 3 trục đối xứng",
+        "Hình thang cân có 2 trục đối xứng",
+        "Hình tròn có vô số trục đối xứng",
+        "Lục giác đều có 6 trục đối xứng"
+       ],
+       "ma": "THANG_CAN_2_TRUC",
+       "lo_hong": "Coi hình thang cân có trục nằm ngang."
+      }
+     ],
+     "goi_y": "Nhớ số trục của từng hình."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; mỗi khẳng định cùng khuôn."
+   ],
+   "phut": 1,
+   "kiem_tra": "Đối chiếu SGK KNTT Bài 21."
+  },
+  {
+   "id": "TL-D1-09",
+   "dang": "D1.so-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề kiểm tra học kì 1 Toán 6, Trường Ban Mai (Ban Mai School)",
+    "nam_hoc": "2024–2025",
+    "cau": "TL7",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-hoc-ki-1-toan-6-nam-2024-2025-truong-ban-mai-school-ha-noi.html",
+    "nguyen_van": "Bài 7 (1,0 điểm). Viết tên các hình vẽ sau và cho biết mỗi hình có bao nhiêu trục đối xứng.\n[H1] [H2] [H3] [H4] [H5] [H6]",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)",
+    "hinh_goc": "H1 hình thang cân có vẽ hai đường chéo; H2 tam giác đều; H3 hình vuông; H4 hình chữ nhật; H5 hình thoi (các cạnh có vạch bằng nhau); H6 hình bình hành."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: viết tên các hình và số trục của mỗi hình (có tam giác đều). Trên máy: bấm chọn mọi đường là trục của tam giác đều, có đường ngang qua giữa làm bẫy.",
+   "ban_giay": "Tự luận: viết tên 6 hình và số trục mỗi hình.",
+   "tren_may": "Bấm chọn đường (pick), có nút \"Không có đường nào\" như mọi câu D1.",
+   "de_bai": "Cho tam giác đều như hình dưới. Bấm chọn mọi đường là trục đối xứng của hình. Nếu không có đường nào, bấm \"Không có đường nào\".",
+   "hinh": {
+    "mo_ta": "Tam giác đều, một cạnh nằm ngang ở dưới. Bốn đường nét đứt có nhãn d1 (nằm ngang), d2 (thẳng đứng qua đỉnh trên), d3, d4 (nghiêng, mỗi đường qua một đỉnh ở đáy) cùng đi qua một điểm bên trong tam giác.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      6,
+      0
+     ],
+     "C": [
+      3,
+      5.1962
+     ],
+     "u_d1": [
+      -1.2,
+      1.7321
+     ],
+     "v_d1": [
+      7.2,
+      1.7321
+     ],
+     "u_d2": [
+      3,
+      -1.0
+     ],
+     "v_d2": [
+      3,
+      6.1962
+     ],
+     "u_d3": [
+      -0.866,
+      -0.5
+     ],
+     "v_d3": [
+      5.5392,
+      3.1981
+     ],
+     "u_d4": [
+      6.866,
+      -0.5
+     ],
+     "v_d4": [
+      0.4608,
+      3.1981
+     ]
+    },
+    "an_ten": [
+     "A",
+     "B",
+     "C"
+    ],
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "A"
+     ]
+    ],
+    "chon": [
+     {
+      "id": "d1",
+      "duong": [
+       "u_d1",
+       "v_d1"
+      ],
+      "nhan_tai": "v_d1"
+     },
+     {
+      "id": "d2",
+      "duong": [
+       "u_d2",
+       "v_d2"
+      ],
+      "nhan_tai": "v_d2"
+     },
+     {
+      "id": "d3",
+      "duong": [
+       "u_d3",
+       "v_d3"
+      ],
+      "nhan_tai": "v_d3"
+     },
+     {
+      "id": "d4",
+      "duong": [
+       "u_d4",
+       "v_d4"
+      ],
+      "nhan_tai": "v_d4"
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "pick",
+     "dap_an": [
+      "d2",
+      "d3",
+      "d4"
+     ],
+     "phuong_an": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "Không có đường nào"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "d2"
+       ],
+       "ma": "CHI_TRUC_DOC",
+       "lo_hong": "Chỉ coi đường thẳng đứng là trục."
+      },
+      {
+       "dap_an": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+       ],
+       "ma": "QUA_TAM_LA_TRUC",
+       "lo_hong": "Coi mọi đường qua điểm chính giữa là trục."
+      },
+      {
+       "dap_an": [
+        "d1",
+        "d2"
+       ],
+       "ma": "CHI_DOC_NGANG",
+       "lo_hong": "Chỉ chọn đường dọc và đường ngang."
+      }
+     ],
+     "loi_giai": [
+      "Tam giác đều có 3 trục: mỗi trục đi qua một đỉnh và trung điểm cạnh đối diện (d2, d3, d4).",
+      "d1 nằm ngang qua giữa: gấp theo d1 đỉnh trên không chồng lên đáy → không phải trục."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Tam giác đều có bao nhiêu trục đối xứng?",
+     "kieu": "ans",
+     "dap_an": "3",
+     "goi_y": "Mỗi đỉnh cho một trục: đi qua đỉnh và trung điểm cạnh đối diện."
+    },
+    {
+     "hoi": "Đường d1 (nằm ngang) có phải trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp theo d1: đỉnh trên rơi vào đâu? Có trùng với điểm nào của tam giác không?"
+    },
+    {
+     "hoi": "Bấm chọn mọi đường là trục đối xứng.",
+     "kieu": "pick",
+     "dap_an": [
+      "d2",
+      "d3",
+      "d4"
+     ],
+     "phuong_an": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "Không có đường nào"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "d2"
+       ],
+       "ma": "CHI_TRUC_DOC",
+       "lo_hong": "Chỉ coi đường thẳng đứng là trục."
+      },
+      {
+       "dap_an": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+       ],
+       "ma": "QUA_TAM_LA_TRUC",
+       "lo_hong": "Coi mọi đường qua điểm chính giữa là trục."
+      },
+      {
+       "dap_an": [
+        "d1",
+        "d2"
+       ],
+       "ma": "CHI_DOC_NGANG",
+       "lo_hong": "Chỉ chọn đường dọc và đường ngang."
+      }
+     ],
+     "goi_y": "Trục của tam giác đều đi qua một đỉnh."
+    }
+   ],
+   "kieu_hong": [
+    "H2: không báo số trục; lỗi chỉ chọn trục dọc ra tập riêng.",
+    "A10: nhãn chỉ là d1…d4."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: d3 qua A và trung điểm BC [4.5, 2.5981], d4 qua B và trung điểm AC [1.5, 2.5981]; bốn đường qua G = [3, 1.7321]; phản xạ tam giác qua d1 (y = 1.732) đưa C tới (3; -1.732) không phải đỉnh."
+  },
+  {
+   "id": "TL-D1-10",
+   "dang": "D1.so-truc",
+   "manh": "D1",
+   "nguon": {
+    "de": "Đề kiểm tra học kỳ I Toán 6, THCS Ngô Sĩ Liên (Hoàn Kiếm)",
+    "nam_hoc": "2024–2025",
+    "cau": "TL4b",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ky-1-toan-6-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.html",
+    "nguyen_van": "b) Hình chữ nhật có bao nhiêu trục đối xứng ?",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: trung-binh)"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc chỉ hỏi số trục của hình chữ nhật (2). Phát triển: chọn trong sáu hình đã học (như Bài 7 đề Ba Vì) mọi hình có đúng 2 trục, để hình chữ nhật đứng cạnh hình vuông, hình thoi, hình bình hành.",
+   "ban_giay": "Tự luận ngắn: hình chữ nhật có bao nhiêu trục đối xứng?",
+   "tren_may": "Chọn nhiều trong 6 tên hình.",
+   "de_bai": "Chọn mọi hình có đúng 2 trục đối xứng.",
+   "hinh": null,
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình chữ nhật",
+      "Hình thoi"
+     ],
+     "phuong_an": [
+      "Hình thang cân",
+      "Tam giác đều",
+      "Hình vuông",
+      "Hình chữ nhật",
+      "Hình thoi",
+      "Hình bình hành"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình vuông",
+        "Hình chữ nhật",
+        "Hình thoi"
+       ],
+       "ma": "VUONG_2_TRUC",
+       "lo_hong": "Nghĩ hình vuông chỉ có 2 trục."
+      },
+      {
+       "dap_an": [
+        "Hình chữ nhật",
+        "Hình thoi",
+        "Hình bình hành"
+       ],
+       "ma": "BINH_HANH_CO_TRUC",
+       "lo_hong": "Coi hình bình hành có 2 trục."
+      },
+      {
+       "dap_an": [
+        "Hình chữ nhật"
+       ],
+       "ma": "THOI_KHONG_2_TRUC",
+       "lo_hong": "Không biết hai đường chéo hình thoi là trục."
+      }
+     ],
+     "loi_giai": [
+      "Số trục: thang cân 1; tam giác đều 3; hình vuông 4; hình chữ nhật 2; hình thoi 2; hình bình hành 0.",
+      "Đúng 2 trục: hình chữ nhật, hình thoi."
+     ],
+     "manh": "D1"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Hình vuông có bao nhiêu trục đối xứng?",
+     "kieu": "ans",
+     "dap_an": "4",
+     "goi_y": "Đừng quên hai đường chéo."
+    },
+    {
+     "hoi": "Hình thoi có bao nhiêu trục đối xứng?",
+     "kieu": "ans",
+     "dap_an": "2",
+     "goi_y": "Trục của hình thoi là hai đường chéo."
+    },
+    {
+     "hoi": "Chọn mọi hình có đúng 2 trục đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình chữ nhật",
+      "Hình thoi"
+     ],
+     "phuong_an": [
+      "Hình thang cân",
+      "Tam giác đều",
+      "Hình vuông",
+      "Hình chữ nhật",
+      "Hình thoi",
+      "Hình bình hành"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình vuông",
+        "Hình chữ nhật",
+        "Hình thoi"
+       ],
+       "ma": "VUONG_2_TRUC",
+       "lo_hong": "Nghĩ hình vuông chỉ có 2 trục."
+      },
+      {
+       "dap_an": [
+        "Hình chữ nhật",
+        "Hình thoi",
+        "Hình bình hành"
+       ],
+       "ma": "BINH_HANH_CO_TRUC",
+       "lo_hong": "Coi hình bình hành có 2 trục."
+      },
+      {
+       "dap_an": [
+        "Hình chữ nhật"
+       ],
+       "ma": "THOI_KHONG_2_TRUC",
+       "lo_hong": "Không biết hai đường chéo hình thoi là trục."
+      }
+     ],
+     "goi_y": "Nhớ số trục của từng hình."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều."
+   ],
+   "phut": 1,
+   "kiem_tra": "Đối chiếu SGK KNTT Bài 21."
+  },
+  {
+   "id": "TL-D2-01",
+   "dang": "D2.hinh-co-tam",
+   "manh": "D2",
+   "nguon": {
+    "de": "Đề kiểm tra học kì I Toán 6, THCS Phúc Diễn (Bắc Từ Liêm)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN7",
+    "url": "https://thcs.toanmath.com/2024/12/de-hoc-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dien-ha-noi.html",
+    "nguyen_van": "Câu 7. Hình không có tâm đối xứng là:\nA. Tam giác đều.  C. Hình vuông.\nB. Hình bình hành.  D. Hình chữ nhật.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: trung-binh)"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Giữ câu hỏi \"hình không có tâm đối xứng\" và tam giác đều, hình vuông, hình chữ nhật của đề gốc; thay hình bình hành bằng hình thang cân, thêm hình tròn. Chọn nhiều. Bộ hình khác câu chẩn đoán KCH-D2-04 (tam giác đều, thang cân, bình hành, lục giác đều, thoi).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn, đúng một.",
+   "tren_may": "Chọn nhiều 5 tên hình (đoán mò 1/31).",
+   "de_bai": "Chọn mọi hình KHÔNG có tâm đối xứng.",
+   "hinh": null,
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Tam giác đều",
+      "Hình thang cân"
+     ],
+     "phuong_an": [
+      "Tam giác đều",
+      "Hình vuông",
+      "Hình thang cân",
+      "Hình chữ nhật",
+      "Hình tròn"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Tam giác đều"
+       ],
+       "ma": "THANG_CAN_CO_TAM",
+       "lo_hong": "Coi hình thang cân có tâm đối xứng (giao hai đường chéo)."
+      },
+      {
+       "dap_an": [
+        "Hình thang cân"
+       ],
+       "ma": "TAM_GIAC_DEU_CO_TAM",
+       "lo_hong": "Thấy tam giác đều có nhiều trục nên nghĩ có tâm đối xứng."
+      },
+      {
+       "dap_an": [
+        "Tam giác đều",
+        "Hình thang cân",
+        "Hình chữ nhật"
+       ],
+       "ma": "HCN_KHONG_TAM",
+       "lo_hong": "Nghĩ hình chữ nhật không có tâm đối xứng (chỉ hình vuông mới có)."
+      }
+     ],
+     "loi_giai": [
+      "Hình vuông, hình chữ nhật, hình tròn có tâm đối xứng (quay nửa vòng quanh tâm thì trùng khít).",
+      "Tam giác đều và hình thang cân không có tâm đối xứng."
+     ],
+     "manh": "D2"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Quay tam giác đều nửa vòng quanh điểm chính giữa của nó, hình mới có trùng với hình cũ không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Đỉnh ở trên sau khi quay nửa vòng sẽ chỉ xuống dưới."
+    },
+    {
+     "hoi": "Hình thang cân có tâm đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Quay nửa vòng thì đáy lớn ở dưới chuyển lên trên, có trùng đáy nhỏ không?"
+    },
+    {
+     "hoi": "Chọn mọi hình KHÔNG có tâm đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Tam giác đều",
+      "Hình thang cân"
+     ],
+     "phuong_an": [
+      "Tam giác đều",
+      "Hình vuông",
+      "Hình thang cân",
+      "Hình chữ nhật",
+      "Hình tròn"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Tam giác đều"
+       ],
+       "ma": "THANG_CAN_CO_TAM",
+       "lo_hong": "Coi hình thang cân có tâm đối xứng (giao hai đường chéo)."
+      },
+      {
+       "dap_an": [
+        "Hình thang cân"
+       ],
+       "ma": "TAM_GIAC_DEU_CO_TAM",
+       "lo_hong": "Thấy tam giác đều có nhiều trục nên nghĩ có tâm đối xứng."
+      },
+      {
+       "dap_an": [
+        "Tam giác đều",
+        "Hình thang cân",
+        "Hình chữ nhật"
+       ],
+       "ma": "HCN_KHONG_TAM",
+       "lo_hong": "Nghĩ hình chữ nhật không có tâm đối xứng (chỉ hình vuông mới có)."
+      }
+     ],
+     "goi_y": "Có trục đối xứng chưa chắc có tâm."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; hai lỗi hay gặp ra hai tập riêng."
+   ],
+   "phut": 0.5,
+   "kiem_tra": "Đối chiếu SGK KNTT Bài 22."
+  },
+  {
+   "id": "TL-D2-02",
+   "dang": "D2.hinh-co-tam",
+   "manh": "D2",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Ái Mộ (phường Bồ Đề)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN8",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-ai-mo-ha-noi.html",
+    "nguyen_van": "Câu 8. Trong các chữ cái dưới đây, chữ cái nào có tâm đối xứng?\nA. Chữ H, X.   B. Chữ H, N, X.\nC. Chữ H, M, N, X.   D. Chữ M, N, X.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)",
+    "hinh_goc": "Dãy chữ in hoa màu xanh: H K M N X."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: chữ H K M N X (bài chẩn đoán D2-03 dùng đúng bộ này). Đổi sang bộ A E I O T Z: có Z (có tâm, không có trục) và A, T, E (có trục, không có tâm).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (nhóm chữ).",
+   "tren_may": "Chọn từng chữ (đoán mò 1/63).",
+   "de_bai": "Chọn mọi chữ cái có tâm đối xứng.",
+   "hinh": {
+    "mo_ta": "Sáu chữ in hoa vẽ bằng nét, mỗi chữ một ô: A, E, I (có gạch ngang ở hai đầu), O (hình tròn), T, Z.",
+    "cac_hinh": [
+     {
+      "ten": "A",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        1.2,
+        4
+       ],
+       "s1a": [
+        1.2,
+        4
+       ],
+       "s1b": [
+        2.4,
+        0
+       ],
+       "s2a": [
+        0.48,
+        1.6
+       ],
+       "s2b": [
+        1.92,
+        1.6
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     },
+     {
+      "ten": "E",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        0,
+        4
+       ],
+       "s1a": [
+        0,
+        4
+       ],
+       "s1b": [
+        2.2,
+        4
+       ],
+       "s2a": [
+        0,
+        2
+       ],
+       "s2b": [
+        1.8,
+        2
+       ],
+       "s3a": [
+        0,
+        0
+       ],
+       "s3b": [
+        2.2,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ]
+     },
+     {
+      "ten": "I",
+      "diem": {
+       "s0a": [
+        1.2,
+        0
+       ],
+       "s0b": [
+        1.2,
+        4
+       ],
+       "s1a": [
+        0.4,
+        4
+       ],
+       "s1b": [
+        2.0,
+        4
+       ],
+       "s2a": [
+        0.4,
+        0
+       ],
+       "s2b": [
+        2.0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     },
+     {
+      "ten": "O",
+      "diem": {
+       "o": [
+        1.2,
+        2
+       ]
+      },
+      "an_ten": [
+       "o"
+      ],
+      "doan": [],
+      "duong_tron": [
+       {
+        "tam": "o",
+        "r": 1.8
+       }
+      ]
+     },
+     {
+      "ten": "T",
+      "diem": {
+       "s0a": [
+        0,
+        4
+       ],
+       "s0b": [
+        2.4,
+        4
+       ],
+       "s1a": [
+        1.2,
+        4
+       ],
+       "s1b": [
+        1.2,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ]
+      ]
+     },
+     {
+      "ten": "Z",
+      "diem": {
+       "s0a": [
+        0,
+        4
+       ],
+       "s0b": [
+        2.4,
+        4
+       ],
+       "s1a": [
+        2.4,
+        4
+       ],
+       "s1b": [
+        0,
+        0
+       ],
+       "s2a": [
+        0,
+        0
+       ],
+       "s2b": [
+        2.4,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "I",
+      "O",
+      "Z"
+     ],
+     "phuong_an": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "T",
+      "Z"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "A",
+        "E",
+        "I",
+        "O",
+        "T"
+       ],
+       "ma": "NHAM_TRUC_LA_TAM",
+       "lo_hong": "Coi chữ có trục là có tâm, chữ không có trục (Z) là không có tâm."
+      },
+      {
+       "dap_an": [
+        "I",
+        "O"
+       ],
+       "ma": "CHI_XET_TRUC",
+       "lo_hong": "Bỏ chữ Z vì Z không có trục."
+      },
+      {
+       "dap_an": [
+        "I",
+        "O",
+        "T",
+        "Z"
+       ],
+       "ma": "NHAM_TRUC_LA_TAM",
+       "lo_hong": "Coi chữ T (chỉ có trục dọc) là có tâm."
+      }
+     ],
+     "loi_giai": [
+      "Quay nửa vòng quanh điểm chính giữa: I, O, Z trùng lại chính nó.",
+      "A, T chỉ có trục dọc; E chỉ có trục ngang; không có tâm."
+     ],
+     "manh": "D2"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Chữ Z có trục đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Gấp Z theo đường dọc và theo đường ngang qua giữa."
+    },
+    {
+     "hoi": "Quay chữ Z nửa vòng quanh điểm chính giữa, chữ mới có trùng chữ cũ không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Xoay tờ giấy ngược đầu rồi nhìn lại chữ Z."
+    },
+    {
+     "hoi": "Chọn mọi chữ cái có tâm đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "I",
+      "O",
+      "Z"
+     ],
+     "phuong_an": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "T",
+      "Z"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "A",
+        "E",
+        "I",
+        "O",
+        "T"
+       ],
+       "ma": "NHAM_TRUC_LA_TAM",
+       "lo_hong": "Coi chữ có trục là có tâm, chữ không có trục (Z) là không có tâm."
+      },
+      {
+       "dap_an": [
+        "I",
+        "O"
+       ],
+       "ma": "CHI_XET_TRUC",
+       "lo_hong": "Bỏ chữ Z vì Z không có trục."
+      },
+      {
+       "dap_an": [
+        "I",
+        "O",
+        "T",
+        "Z"
+       ],
+       "ma": "NHAM_TRUC_LA_TAM",
+       "lo_hong": "Coi chữ T (chỉ có trục dọc) là có tâm."
+      }
+     ],
+     "goi_y": "Tâm đối xứng xét bằng quay nửa vòng, không phải bằng gấp."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; Z tách lỗi \"có tâm phải có trục\"."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: đối xứng tâm (1,2; 2): {'A': False, 'E': False, 'I': True, 'T': False, 'Z': True}; O là đường tròn tâm (1,2; 2)."
+  },
+  {
+   "id": "TL-D2-03",
+   "dang": "D2.hinh-co-tam",
+   "manh": "D2",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TN12",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Câu 12. Trong các hình sau, những hình có tâm đối xứng là\nA. Hình B, D   B. Hình A, C   C. Hình A, B, C   D. Hình A, D",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)",
+    "hinh_goc": "A: biển cấm đi ngược chiều (tròn đỏ, vạch trắng ngang); B: ngôi sao vàng 5 cánh; C: trái tim đỏ; D: hình bông hoa 4 cánh viền tím."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: biển cấm đi ngược chiều, ngôi sao, trái tim, bông hoa 4 cánh; 4 lựa chọn nhóm. Đổi sang 5 biển báo vẽ bằng nét, có biển có trục nhưng không có tâm (mũi tên, tam giác).",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn (nhóm hình).",
+   "tren_may": "Chọn nhiều (đoán mò 1/31).",
+   "de_bai": "Chọn mọi biển báo có tâm đối xứng (chỉ xét hình vẽ, không xét màu).",
+   "hinh": {
+    "mo_ta": "Năm biển báo (chỉ vẽ nét), mỗi biển một ô. Biển 1: hình tròn có vạch ngang dày. Biển 2: hình tròn có mũi tên thẳng lên. Biển 3: tam giác đều có dấu chấm than. Biển 4: hình tròn có một vạch chéo. Biển 5: hình vuông đặt đứng trên một đỉnh, bên trong có hình vuông nhỏ cùng tâm.",
+    "cac_hinh": [
+     {
+      "ten": "Biển 1",
+      "diem": {
+       "s0a": [
+        -1.4,
+        -0.35
+       ],
+       "s0b": [
+        1.4,
+        -0.35
+       ],
+       "s1a": [
+        1.4,
+        -0.35
+       ],
+       "s1b": [
+        1.4,
+        0.35
+       ],
+       "s2a": [
+        1.4,
+        0.35
+       ],
+       "s2b": [
+        -1.4,
+        0.35
+       ],
+       "s3a": [
+        -1.4,
+        0.35
+       ],
+       "s3b": [
+        -1.4,
+        -0.35
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 2",
+      "diem": {
+       "s0a": [
+        0,
+        -1.3
+       ],
+       "s0b": [
+        0,
+        1.3
+       ],
+       "s1a": [
+        -0.6,
+        0.6
+       ],
+       "s1b": [
+        0,
+        1.3
+       ],
+       "s2a": [
+        0.6,
+        0.6
+       ],
+       "s2b": [
+        0,
+        1.3
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 3",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        4,
+        0
+       ],
+       "s1a": [
+        4,
+        0
+       ],
+       "s1b": [
+        2,
+        3.464
+       ],
+       "s2a": [
+        2,
+        3.464
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "s3a": [
+        2,
+        1.2
+       ],
+       "s3b": [
+        2,
+        2.4
+       ],
+       "o0": [
+        2,
+        0.75
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 0.15
+       }
+      ]
+     },
+     {
+      "ten": "Biển 4",
+      "diem": {
+       "s0a": [
+        -1.4,
+        1.4
+       ],
+       "s0b": [
+        1.4,
+        -1.4
+       ],
+       "o0": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "o0"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ]
+      ],
+      "duong_tron": [
+       {
+        "tam": "o0",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Biển 5",
+      "diem": {
+       "s0a": [
+        0,
+        2
+       ],
+       "s0b": [
+        2,
+        0
+       ],
+       "s1a": [
+        2,
+        0
+       ],
+       "s1b": [
+        0,
+        -2
+       ],
+       "s2a": [
+        0,
+        -2
+       ],
+       "s2b": [
+        -2,
+        0
+       ],
+       "s3a": [
+        -2,
+        0
+       ],
+       "s3b": [
+        0,
+        2
+       ],
+       "s4a": [
+        0,
+        1.3
+       ],
+       "s4b": [
+        1.3,
+        0
+       ],
+       "s5a": [
+        1.3,
+        0
+       ],
+       "s5b": [
+        0,
+        -1.3
+       ],
+       "s6a": [
+        0,
+        -1.3
+       ],
+       "s6b": [
+        -1.3,
+        0
+       ],
+       "s7a": [
+        -1.3,
+        0
+       ],
+       "s7b": [
+        0,
+        1.3
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Biển 1",
+      "Biển 4",
+      "Biển 5"
+     ],
+     "phuong_an": [
+      "Biển 1",
+      "Biển 2",
+      "Biển 3",
+      "Biển 4",
+      "Biển 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 2",
+        "Biển 4",
+        "Biển 5"
+       ],
+       "ma": "TRUC_LA_TAM",
+       "lo_hong": "Coi biển có trục (mũi tên thẳng) là có tâm."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 3",
+        "Biển 4",
+        "Biển 5"
+       ],
+       "ma": "TAM_GIAC_CO_TAM",
+       "lo_hong": "Coi biển tam giác có tâm đối xứng."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 5"
+       ],
+       "ma": "CHEO_KHONG_TAM",
+       "lo_hong": "Bỏ biển có vạch chéo (nghĩ vạch chéo làm mất tâm)."
+      }
+     ],
+     "loi_giai": [
+      "Biển 1, 4, 5: quay nửa vòng quanh tâm thì trùng khít.",
+      "Biển 2: mũi tên quay nửa vòng thành chỉ xuống. Biển 3: tam giác không có tâm đối xứng."
+     ],
+     "manh": "D2"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Biển 2 có tâm đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Quay biển nửa vòng: mũi tên chỉ hướng nào?"
+    },
+    {
+     "hoi": "Biển 4 có tâm đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Quay nửa vòng quanh tâm hình tròn: vạch chéo đi đâu?"
+    },
+    {
+     "hoi": "Chọn mọi biển báo có tâm đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Biển 1",
+      "Biển 4",
+      "Biển 5"
+     ],
+     "phuong_an": [
+      "Biển 1",
+      "Biển 2",
+      "Biển 3",
+      "Biển 4",
+      "Biển 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 2",
+        "Biển 4",
+        "Biển 5"
+       ],
+       "ma": "TRUC_LA_TAM",
+       "lo_hong": "Coi biển có trục (mũi tên thẳng) là có tâm."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 3",
+        "Biển 4",
+        "Biển 5"
+       ],
+       "ma": "TAM_GIAC_CO_TAM",
+       "lo_hong": "Coi biển tam giác có tâm đối xứng."
+      },
+      {
+       "dap_an": [
+        "Biển 1",
+        "Biển 5"
+       ],
+       "ma": "CHEO_KHONG_TAM",
+       "lo_hong": "Bỏ biển có vạch chéo (nghĩ vạch chéo làm mất tâm)."
+      }
+     ],
+     "goi_y": "Xét từng biển bằng cách quay nửa vòng quanh điểm chính giữa."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; lỗi \"có trục thì có tâm\" ra tập riêng."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: tâm (0;0): Biển 1 True, Biển 2 False, Biển 4 True, Biển 5 True; Biển 3 là tam giác (không có tâm)."
+  },
+  {
+   "id": "TL-D2-04",
+   "dang": "D2.hinh-co-tam",
+   "manh": "D2",
+   "nguon": {
+    "de": "Đề cuối HK1 Toán 6, THCS Hát Môn (xã Hát Môn)",
+    "nam_hoc": "2025–2026",
+    "cau": "TL3.1",
+    "url": "https://thcs.toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-6-nam-2025-2026-truong-thcs-hat-mon-ha-noi.html",
+    "nguyen_van": "Bài 3. (2 điểm)\n1) Vẽ trục đối xứng và tâm đối xứng của hình chữ nhật.",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)"
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc yêu cầu vẽ trục và tâm đối xứng của hình chữ nhật. Phần tâm: bấm chọn điểm là tâm trong ba điểm (phần trục đo ở D1). Không vẽ đường chéo để khỏi lộ.",
+   "ban_giay": "Tự luận: vẽ trục và tâm đối xứng của hình chữ nhật.",
+   "tren_may": "Bấm chọn điểm (pick), có nút \"Hình không có tâm đối xứng\".",
+   "de_bai": "Cho hình chữ nhật ABCD như hình dưới. Bấm chọn điểm là tâm đối xứng của hình. Nếu hình không có tâm đối xứng, bấm \"Hình không có tâm đối xứng\".",
+   "hinh": {
+    "mo_ta": "Hình chữ nhật ABCD nằm ngang. Ba điểm P, Q, R nằm trong lòng hình: P và R cùng nằm trên một đường thẳng đứng, P ở cao hơn R; Q ở phía dưới bên phải.",
+    "diem": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      8,
+      0
+     ],
+     "C": [
+      8,
+      5
+     ],
+     "D": [
+      0,
+      5
+     ],
+     "P": [
+      4,
+      3.8
+     ],
+     "Q": [
+      5.8,
+      1.3
+     ],
+     "R": [
+      4,
+      2.5
+     ]
+    },
+    "doan": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "C"
+     ],
+     [
+      "C",
+      "D"
+     ],
+     [
+      "D",
+      "A"
+     ]
+    ],
+    "chon": [
+     {
+      "id": "P",
+      "diem": "P"
+     },
+     {
+      "id": "Q",
+      "diem": "Q"
+     },
+     {
+      "id": "R",
+      "diem": "R"
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "pick",
+     "dap_an": [
+      "R"
+     ],
+     "phuong_an": [
+      "P",
+      "Q",
+      "R",
+      "Hình không có tâm đối xứng"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "P"
+       ],
+       "ma": "TREN_TRUC_LA_TAM",
+       "lo_hong": "Chọn điểm nằm trên trục dọc nhưng không phải điểm chính giữa."
+      },
+      {
+       "dap_an": [
+        "Q"
+       ],
+       "ma": "UOC_LUONG",
+       "lo_hong": "Chọn tâm theo ước lượng."
+      },
+      {
+       "dap_an": [
+        "Hình không có tâm đối xứng"
+       ],
+       "ma": "HCN_KHONG_TAM",
+       "lo_hong": "Nghĩ hình chữ nhật không có tâm đối xứng."
+      }
+     ],
+     "loi_giai": [
+      "Tâm đối xứng của hình chữ nhật là giao điểm hai đường chéo (trung điểm mỗi đường chéo): (4; 2,5) → R."
+     ],
+     "manh": "D2"
+    }
+   ],
+   "de_nham": false,
+   "buoc": [
+    {
+     "hoi": "Tâm đối xứng của hình chữ nhật là điểm nào?",
+     "kieu": "choice",
+     "dap_an": "Giao điểm hai đường chéo",
+     "phuong_an": [
+      "Giao điểm hai đường chéo",
+      "Trung điểm cạnh AB",
+      "Đỉnh A",
+      "Hình chữ nhật không có tâm đối xứng"
+     ],
+     "goi_y": "Nhớ lại SGK: tâm đối xứng của hình chữ nhật, hình bình hành."
+    },
+    {
+     "hoi": "Bấm chọn điểm là tâm đối xứng.",
+     "kieu": "pick",
+     "dap_an": [
+      "R"
+     ],
+     "phuong_an": [
+      "P",
+      "Q",
+      "R",
+      "Hình không có tâm đối xứng"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "P"
+       ],
+       "ma": "TREN_TRUC_LA_TAM",
+       "lo_hong": "Chọn điểm nằm trên trục dọc nhưng không phải điểm chính giữa."
+      },
+      {
+       "dap_an": [
+        "Q"
+       ],
+       "ma": "UOC_LUONG",
+       "lo_hong": "Chọn tâm theo ước lượng."
+      },
+      {
+       "dap_an": [
+        "Hình không có tâm đối xứng"
+       ],
+       "ma": "HCN_KHONG_TAM",
+       "lo_hong": "Nghĩ hình chữ nhật không có tâm đối xứng."
+      }
+     ],
+     "goi_y": "Nối thầm A với C, B với D: hai đường cắt nhau ở đâu?"
+    }
+   ],
+   "kieu_hong": [
+    "H2: ba điểm đều nằm trong lòng hình; P nằm trên trục dọc làm bẫy.",
+    "H1: tên P, Q, R không dùng O để khỏi gợi ý."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: trung điểm AC = trung điểm BD = (4; 2,5) = R; P(4; 3,8) và Q(5,8; 1,3) khác."
+  },
+  {
+   "id": "TL-D2-05",
+   "dang": "D2.hinh-co-tam",
+   "manh": "D2",
+   "nguon": {
+    "de": "Đề kiểm tra cuối học kì 1 Toán 6, THCS Phúc Đồng (Long Biên)",
+    "nam_hoc": "2024–2025",
+    "cau": "TN7",
+    "url": "https://thcs.toanmath.com/2025/01/de-cuoi-ki-1-toan-6-nam-2024-2025-truong-thcs-phuc-dong-ha-noi.html",
+    "nguyen_van": "Câu 7. Trong các hình sau, hình nào không có tâm đối xứng?\nA. Hình 1   B. Hình 2   C. Hình 3   D. Hình 4",
+    "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: cao)",
+    "hinh_goc": "Hình 1 hình chữ nhật, Hình 2 hình mũi tên bốn hướng (chữ thập), Hình 3 tam giác, Hình 4 hình tròn."
+   },
+   "quan_he": "phat-trien",
+   "da_doi": "Đề gốc: hình chữ nhật, chữ thập, tam giác, hình tròn; hỏi hình không có tâm. Giữ chữ thập, tam giác, hình tròn; thêm ngôi sao năm cánh (có trục, không có tâm) và chong chóng (có tâm, không có trục). Hỏi: chọn mọi hình có tâm.",
+   "ban_giay": "Trắc nghiệm 4 lựa chọn.",
+   "tren_may": "Chọn nhiều (đoán mò 1/31).",
+   "de_bai": "Chọn mọi hình có tâm đối xứng.",
+   "hinh": {
+    "mo_ta": "Năm hình, mỗi hình một ô. Hình 1: chữ thập (dấu cộng). Hình 2: tam giác có hai cạnh bằng nhau, đỉnh hướng lên. Hình 3: hình tròn. Hình 4: ngôi sao năm cánh. Hình 5: chong chóng bốn cánh xoay cùng chiều.",
+    "cac_hinh": [
+     {
+      "ten": "Hình 1",
+      "diem": {
+       "s0a": [
+        -0.6,
+        -2
+       ],
+       "s0b": [
+        0.6,
+        -2
+       ],
+       "s1a": [
+        0.6,
+        -2
+       ],
+       "s1b": [
+        0.6,
+        -0.6
+       ],
+       "s2a": [
+        0.6,
+        -0.6
+       ],
+       "s2b": [
+        2,
+        -0.6
+       ],
+       "s3a": [
+        2,
+        -0.6
+       ],
+       "s3b": [
+        2,
+        0.6
+       ],
+       "s4a": [
+        2,
+        0.6
+       ],
+       "s4b": [
+        0.6,
+        0.6
+       ],
+       "s5a": [
+        0.6,
+        0.6
+       ],
+       "s5b": [
+        0.6,
+        2
+       ],
+       "s6a": [
+        0.6,
+        2
+       ],
+       "s6b": [
+        -0.6,
+        2
+       ],
+       "s7a": [
+        -0.6,
+        2
+       ],
+       "s7b": [
+        -0.6,
+        0.6
+       ],
+       "s8a": [
+        -0.6,
+        0.6
+       ],
+       "s8b": [
+        -2,
+        0.6
+       ],
+       "s9a": [
+        -2,
+        0.6
+       ],
+       "s9b": [
+        -2,
+        -0.6
+       ],
+       "s10a": [
+        -2,
+        -0.6
+       ],
+       "s10b": [
+        -0.6,
+        -0.6
+       ],
+       "s11a": [
+        -0.6,
+        -0.6
+       ],
+       "s11b": [
+        -0.6,
+        -2
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b",
+       "s8a",
+       "s8b",
+       "s9a",
+       "s9b",
+       "s10a",
+       "s10b",
+       "s11a",
+       "s11b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ],
+       [
+        "s8a",
+        "s8b"
+       ],
+       [
+        "s9a",
+        "s9b"
+       ],
+       [
+        "s10a",
+        "s10b"
+       ],
+       [
+        "s11a",
+        "s11b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 2",
+      "diem": {
+       "s0a": [
+        -1.5,
+        -2
+       ],
+       "s0b": [
+        1.5,
+        -2
+       ],
+       "s1a": [
+        1.5,
+        -2
+       ],
+       "s1b": [
+        0,
+        2
+       ],
+       "s2a": [
+        0,
+        2
+       ],
+       "s2b": [
+        -1.5,
+        -2
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 3",
+      "diem": {
+       "o": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "o"
+      ],
+      "doan": [],
+      "duong_tron": [
+       {
+        "tam": "o",
+        "r": 2
+       }
+      ]
+     },
+     {
+      "ten": "Hình 4",
+      "diem": {
+       "s0a": [
+        0.0,
+        2.0
+       ],
+       "s0b": [
+        -0.4702,
+        0.6472
+       ],
+       "s1a": [
+        -0.4702,
+        0.6472
+       ],
+       "s1b": [
+        -1.9021,
+        0.618
+       ],
+       "s2a": [
+        -1.9021,
+        0.618
+       ],
+       "s2b": [
+        -0.7608,
+        -0.2472
+       ],
+       "s3a": [
+        -0.7608,
+        -0.2472
+       ],
+       "s3b": [
+        -1.1756,
+        -1.618
+       ],
+       "s4a": [
+        -1.1756,
+        -1.618
+       ],
+       "s4b": [
+        -0.0,
+        -0.8
+       ],
+       "s5a": [
+        -0.0,
+        -0.8
+       ],
+       "s5b": [
+        1.1756,
+        -1.618
+       ],
+       "s6a": [
+        1.1756,
+        -1.618
+       ],
+       "s6b": [
+        0.7608,
+        -0.2472
+       ],
+       "s7a": [
+        0.7608,
+        -0.2472
+       ],
+       "s7b": [
+        1.9021,
+        0.618
+       ],
+       "s8a": [
+        1.9021,
+        0.618
+       ],
+       "s8b": [
+        0.4702,
+        0.6472
+       ],
+       "s9a": [
+        0.4702,
+        0.6472
+       ],
+       "s9b": [
+        0.0,
+        2.0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b",
+       "s8a",
+       "s8b",
+       "s9a",
+       "s9b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ],
+       [
+        "s8a",
+        "s8b"
+       ],
+       [
+        "s9a",
+        "s9b"
+       ]
+      ]
+     },
+     {
+      "ten": "Hình 5",
+      "diem": {
+       "s0a": [
+        0,
+        0
+       ],
+       "s0b": [
+        2.0,
+        0.0
+       ],
+       "s1a": [
+        2.0,
+        0.0
+       ],
+       "s1b": [
+        2.0,
+        1.1
+       ],
+       "s2a": [
+        2.0,
+        1.1
+       ],
+       "s2b": [
+        0,
+        0
+       ],
+       "s3a": [
+        0,
+        0
+       ],
+       "s3b": [
+        0.0,
+        2.0
+       ],
+       "s4a": [
+        0.0,
+        2.0
+       ],
+       "s4b": [
+        -1.1,
+        2.0
+       ],
+       "s5a": [
+        -1.1,
+        2.0
+       ],
+       "s5b": [
+        0,
+        0
+       ],
+       "s6a": [
+        0,
+        0
+       ],
+       "s6b": [
+        -2.0,
+        0.0
+       ],
+       "s7a": [
+        -2.0,
+        0.0
+       ],
+       "s7b": [
+        -2.0,
+        -1.1
+       ],
+       "s8a": [
+        -2.0,
+        -1.1
+       ],
+       "s8b": [
+        0,
+        0
+       ],
+       "s9a": [
+        0,
+        0
+       ],
+       "s9b": [
+        -0.0,
+        -2.0
+       ],
+       "s10a": [
+        -0.0,
+        -2.0
+       ],
+       "s10b": [
+        1.1,
+        -2.0
+       ],
+       "s11a": [
+        1.1,
+        -2.0
+       ],
+       "s11b": [
+        0,
+        0
+       ]
+      },
+      "an_ten": [
+       "s0a",
+       "s0b",
+       "s1a",
+       "s1b",
+       "s2a",
+       "s2b",
+       "s3a",
+       "s3b",
+       "s4a",
+       "s4b",
+       "s5a",
+       "s5b",
+       "s6a",
+       "s6b",
+       "s7a",
+       "s7b",
+       "s8a",
+       "s8b",
+       "s9a",
+       "s9b",
+       "s10a",
+       "s10b",
+       "s11a",
+       "s11b"
+      ],
+      "doan": [
+       [
+        "s0a",
+        "s0b"
+       ],
+       [
+        "s1a",
+        "s1b"
+       ],
+       [
+        "s2a",
+        "s2b"
+       ],
+       [
+        "s3a",
+        "s3b"
+       ],
+       [
+        "s4a",
+        "s4b"
+       ],
+       [
+        "s5a",
+        "s5b"
+       ],
+       [
+        "s6a",
+        "s6b"
+       ],
+       [
+        "s7a",
+        "s7b"
+       ],
+       [
+        "s8a",
+        "s8b"
+       ],
+       [
+        "s9a",
+        "s9b"
+       ],
+       [
+        "s10a",
+        "s10b"
+       ],
+       [
+        "s11a",
+        "s11b"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    {
+     "hoi": "",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình 1",
+      "Hình 3",
+      "Hình 5"
+     ],
+     "phuong_an": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3",
+      "Hình 4",
+      "Hình 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 3",
+        "Hình 4",
+        "Hình 5"
+       ],
+       "ma": "SAO_CO_TAM",
+       "lo_hong": "Coi ngôi sao năm cánh (nhiều trục) là có tâm đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 3"
+       ],
+       "ma": "KHONG_TRUC_NEN_KHONG_TAM",
+       "lo_hong": "Bỏ chong chóng vì không có trục: nghĩ phải có trục mới có tâm."
+      },
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 2",
+        "Hình 3",
+        "Hình 5"
+       ],
+       "ma": "TAM_GIAC_CO_TAM",
+       "lo_hong": "Coi tam giác cân có tâm đối xứng."
+      }
+     ],
+     "loi_giai": [
+      "Chữ thập, hình tròn, chong chóng: quay nửa vòng quanh tâm thì trùng khít.",
+      "Tam giác và ngôi sao năm cánh: quay nửa vòng thì đỉnh trên chuyển xuống dưới → không có tâm."
+     ],
+     "manh": "D2"
+    }
+   ],
+   "de_nham": true,
+   "buoc": [
+    {
+     "hoi": "Quay ngôi sao năm cánh nửa vòng quanh điểm chính giữa, hình mới có trùng hình cũ không?",
+     "kieu": "choice",
+     "dap_an": "Không",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Sau khi quay nửa vòng, cánh đang chỉ lên trên sẽ chỉ về đâu? Ở đó có cánh nào không?"
+    },
+    {
+     "hoi": "Hình 5 (chong chóng) có tâm đối xứng không?",
+     "kieu": "choice",
+     "dap_an": "Có",
+     "phuong_an": [
+      "Có",
+      "Không"
+     ],
+     "goi_y": "Quay nửa vòng: mỗi cánh chuyển tới vị trí của cánh đối diện."
+    },
+    {
+     "hoi": "Chọn mọi hình có tâm đối xứng.",
+     "kieu": "multi",
+     "dap_an": [
+      "Hình 1",
+      "Hình 3",
+      "Hình 5"
+     ],
+     "phuong_an": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3",
+      "Hình 4",
+      "Hình 5"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 3",
+        "Hình 4",
+        "Hình 5"
+       ],
+       "ma": "SAO_CO_TAM",
+       "lo_hong": "Coi ngôi sao năm cánh (nhiều trục) là có tâm đối xứng."
+      },
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 3"
+       ],
+       "ma": "KHONG_TRUC_NEN_KHONG_TAM",
+       "lo_hong": "Bỏ chong chóng vì không có trục: nghĩ phải có trục mới có tâm."
+      },
+      {
+       "dap_an": [
+        "Hình 1",
+        "Hình 2",
+        "Hình 3",
+        "Hình 5"
+       ],
+       "ma": "TAM_GIAC_CO_TAM",
+       "lo_hong": "Coi tam giác cân có tâm đối xứng."
+      }
+     ],
+     "goi_y": "Có trục chưa chắc có tâm; không có trục vẫn có thể có tâm."
+    }
+   ],
+   "kieu_hong": [
+    "H2: chọn nhiều; hai lỗi nhầm trục/tâm ra hai tập riêng."
+   ],
+   "phut": 1,
+   "kiem_tra": "Script hd.py: tâm (0;0): chữ thập True, tam giác False, sao False, chong chóng True."
+  }
+ ]
+}

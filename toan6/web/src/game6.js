@@ -52,6 +52,7 @@ export const G0 = () => ({
   diagCnt: 0,
   diagDone: 0,
   deCnt: 0,
+  luCnt: 0,
   deDone: {},
   hist: [],
   grantIds: [],
@@ -123,6 +124,12 @@ export function deUnit(g, { ms, redo } = {}, now = Date.now()) {
   if (redo || !(ms >= GAME6.MIN_MS)) return 0;
   g.deCnt = (g.deCnt || 0) + 1;
   return g.deCnt % GAME6.DIAG_PER === 0 ? award(g, 1, `${GAME6.DIAG_PER} ý luyện đề`, now) : 0;
+}
+/** Tự luyện: câu làm nghiêm túc (≥ 4 giây) được tính, đủ 6 câu +1 lượt; không phụ thuộc đúng/sai (D-001). */
+export function luUnit(g, { ms } = {}, now = Date.now()) {
+  if (!(ms >= GAME6.MIN_MS)) return 0;
+  g.luCnt = (g.luCnt || 0) + 1;
+  return g.luCnt % GAME6.DIAG_PER === 0 ? award(g, 1, `${GAME6.DIAG_PER} câu tự luyện`, now) : 0;
 }
 /** Làm xong một đề (mọi ý có kết quả): +1 lượt, mỗi đề một lần. */
 export function deFinished(g, ma, now = Date.now()) {
@@ -279,6 +286,7 @@ export function mergeGame(ga, gb) {
     diagCnt: Math.max(ga.diagCnt || 0, gb.diagCnt || 0),
     diagDone: ga.diagDone || gb.diagDone || 0,
     deCnt: Math.max(ga.deCnt || 0, gb.deCnt || 0),
+    luCnt: Math.max(ga.luCnt || 0, gb.luCnt || 0),
     deDone: Object.assign({}, obj(gb.deDone), obj(ga.deDone)),
     grantIds: uniq(ga.grantIds, gb.grantIds),
   });
