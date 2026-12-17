@@ -55,7 +55,7 @@ select
   e.student_id,
   coalesce(e.ts_client, e.ts_server) at time zone 'Asia/Ho_Chi_Minh',
   coalesce(e.payload ->> 'src', case when e.payload ? 'p' then 'diag' end),
-  coalesce(e.payload ->> 'part', e.payload ->> 'p', e.payload ->> 'sk'),
+  coalesce(e.payload ->> 'part', e.payload ->> 'p', e.payload ->> 'sk', e.payload ->> 'node'),
   coalesce(e.payload ->> 'id', e.payload ->> 'sk', e.payload ->> 'k'),
   left(e.payload ->> 'q', 500),
   left(case when jsonb_typeof(e.payload -> 'a') = 'string' then e.payload ->> 'a' else (e.payload -> 'a')::text end, 300),

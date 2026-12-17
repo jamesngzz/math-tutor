@@ -1,6 +1,6 @@
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(4);
+select plan(5);
 
 insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000e1', 'e@test.local');
 insert into public.teachers (id, email) values ('00000000-0000-0000-0000-0000000000e1', 'e@test.local');
@@ -17,6 +17,7 @@ select is((select so_cau from public.v_activity where student_code = 'T8-Q1'), 2
 select is((select lop from public.v_activity where student_code = 'T8-Q1'), 8, 'lớp 8: cột lop = 8');
 select is((select phut from public.v_activity where student_code = 'T8-Q1'), 1::numeric, 'lớp 8: phút = số t8_hb × 30 giây');
 select is((select loi from public.v_answers where student_code = 'T8-Q1' and dung = false), array['THIEU_2AB'], 'lớp 8: v_answers đọc t8_log');
+select is((select phan from public.v_answers where student_code = 'T8-Q1' and cau = 'D1-05'), 'D1', 'lớp 8: v_answers đọc node vào cột phan');
 
 select * from finish();
 rollback;

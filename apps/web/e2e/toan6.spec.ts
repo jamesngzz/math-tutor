@@ -114,7 +114,7 @@ test('Toán 6: làm hết bài chẩn đoán bằng đáp án đúng, tải lạ
   await login6(page, code, password);
   await expect(page.getByRole('heading', { name: `Chào em ${code}` })).toBeVisible();
   await expect(page.locator('#tab-diag')).toBeVisible();
-  expect(await page.locator('.tabs .tab').count()).toBe(3);
+  expect(await page.locator('.tabs .tab').count()).toBe(5);
   expect(await page.locator('a[href]').count()).toBe(0);
   await page.locator('#cta').click();
   await expect(page.getByText('Không dùng máy tính cầm tay.').first()).toBeVisible();

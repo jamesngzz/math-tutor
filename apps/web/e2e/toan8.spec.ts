@@ -53,6 +53,20 @@ test('toán 8: em mất gốc bấm "chưa làm được" → dò nền lớp 7 
   await page.waitForTimeout(2500);
   await page.reload();
   await expect(page.locator('#cta')).toContainText('Xem kết quả');
+
+  // trang chị (/chi) thấy học sinh lớp 8: Bài chẩn đoán lớp 8 xong, số câu và từng câu trả lời
+  const chi = await browser.newPage();
+  await chi.goto('/chi');
+  await chi.locator('#em').fill('chi@test.local');
+  await chi.locator('#pw').fill('matkhau-local');
+  await chi.locator('#li').click();
+  await expect(chi.locator(`[data-s="${code}"]`)).toBeVisible();
+  await chi.locator(`[data-s="${code}"]`).click();
+  await expect(chi.locator('.kpi')).toContainText('Bài chẩn đoán lớp 8');
+  await expect(chi.locator('.kpi')).toContainText('Xong');
+  await expect(chi.locator('.kpi')).toContainText('Kết quả dò gốc');
+  await expect(chi.locator('table')).toContainText('D1 ·');
+  await chi.close();
 });
 
 test('mã lớp khác không vào được /toan8', async ({ browser, page }) => {

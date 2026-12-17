@@ -29,8 +29,6 @@ async function login6(page: Page, code: string, password: string) {
   await page.locator('#lf button').click();
   await expect(page.locator('#cta')).toBeVisible();
 }
-// eslint-disable-next-line @typescript-eslint/no-explicit-any -- hook kiểm thử, kiểu tự do
-const hook = () => (window as any).__t6luyen;
 
 test('tự luyện lớp 6: xem lại, dẫn từng bước, gần thạo, lưu lên máy chủ', async ({ browser, page }) => {
   test.setTimeout(120_000);
@@ -83,7 +81,9 @@ test('tự luyện lớp 6: xem lại, dẫn từng bước, gần thạo, lưu 
   let reached = false;
   for (let k = 0; k < 5 && !reached; k++) {
     const answers: string[] = await page.evaluate(() =>
-      hook().cur.item.ys.map((y: { ans: string }) => String(y.ans)),
+      (
+        window as unknown as { __t6luyen: { cur: { item: { ys: { ans: string }[] } } } }
+      ).__t6luyen.cur.item.ys.map((y) => String(y.ans)),
     );
     for (const a of answers) {
       await page.locator('#ys .cur input').first().fill(a);
