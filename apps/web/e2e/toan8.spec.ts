@@ -1,0 +1,66 @@
+import { expect, test, type Browser, type Page } from '@playwright/test';
+
+// Web Toán 8 (/toan8, 17/12): chị tạo mã T8- → em đăng nhập → bài chẩn đoán dò gốc: không báo đúng/sai (D-001),
+// "Em chưa làm được" → máy dò xuống nền lớp 7 → kết quả "Cần ôn trước" + "Kiến thức nền lớp 7" → máy chủ lưu S.d8,
+// tải lại trang thấy "Xem kết quả". Mã T6- không vào được /toan8.
+
+const IPD = { 'x-forwarded-for': '10.66.0.18' }; // IP riêng: giới hạn đăng nhập 10 lần/phút/IP
+test.use({ extraHTTPHeaders: IPD });
+
+async function createStudent(browser: Browser, code: string) {
+  const chi = await browser.newPage();
+  await chi.goto('/chi');
+  await chi.locator('#em').fill('chi@test.local');
+  await chi.locator('#pw').fill('matkhau-local');
+  await chi.locator('#li').click();
+  await expect(chi.locator('#nc')).toBeVisible();
+  await chi.locator('#nc').fill(code);
+  await chi.locator('#add').click();
+  const pwBox = chi.locator('b[style*="letter-spacing"]');
+  await expect(pwBox).toHaveText(/^\d{6}$/);
+  const password = (await pwBox.textContent())!.trim();
+  await chi.close();
+  return password;
+}
+async function login8(page: Page, code: string, password: string) {
+  await page.goto('/toan8');
+  await page.locator('#lc').fill(code);
+  await page.locator('#lp').fill(password);
+  await page.locator('#lf button').click();
+  await expect(page.locator('#cta')).toBeVisible();
+}
+
+test('toán 8: em mất gốc bấm "chưa làm được" → dò nền lớp 7 → kết quả lưu lên máy chủ', async ({
+  browser,
+  page,
+}) => {
+  test.setTimeout(120_000);
+  const code = 'T8-E' + String(Date.now()).slice(-5);
+  const pw = await createStudent(browser, code);
+  await login8(page, code, pw);
+  await page.locator('#cta').click();
+  await page.locator('#go').click();
+  // câu đầu: gõ một đáp án → không có chữ đúng/sai nào
+  await page.locator('.yc input').first().fill('1');
+  await page.locator('#chk').click();
+  await expect(page.locator('body')).not.toContainText('Chưa đúng');
+  for (let i = 0; i < 80 && !(await page.locator('#home').count()); i++) {
+    await page.locator('#idk').click();
+  }
+  await expect(page.locator('h1')).toContainText('Em đã làm xong');
+  await expect(page.locator('.r8c.no').first()).toContainText('D1');
+  await expect(page.locator('body')).toContainText('Kiến thức nền lớp 7');
+  await page.waitForTimeout(2500);
+  await page.reload();
+  await expect(page.locator('#cta')).toContainText('Xem kết quả');
+});
+
+test('mã lớp khác không vào được /toan8', async ({ browser, page }) => {
+  const code = 'T6-X' + String(Date.now()).slice(-5);
+  const pw = await createStudent(browser, code);
+  await page.goto('/toan8');
+  await page.locator('#lc').fill(code);
+  await page.locator('#lp').fill(pw);
+  await page.locator('#lf button').click();
+  await expect(page.locator('#msg')).toContainText('chưa đúng');
+});

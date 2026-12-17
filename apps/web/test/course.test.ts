@@ -1,5 +1,16 @@
 import { describe, expect, it } from 'vitest';
-import { cookieOf, courseOf, homeOf, isT6Code, isT9Code, T6_COOKIE, T9_COOKIE } from '@/lib/course';
+import {
+  cookieOf,
+  courseOf,
+  homeOf,
+  isT6Code,
+  isT8Code,
+  isT9Code,
+  T6_COOKIE,
+  T8_COOKIE,
+  T9_COOKIE,
+} from '@/lib/course';
+import { t8Regressions } from '@/lib/t8-progress';
 import { t6Regressions } from '@/lib/t6-progress';
 import { SESSION_COOKIE } from '@/lib/session';
 import { t9Regressions } from '@/lib/t9-progress';
@@ -95,5 +106,24 @@ describe('t6Regressions', () => {
     expect(t6Regressions({ nlogs: 5, game: { got: 3, coll: ['Messi'] } }, g)).toEqual(['game.coll']);
     expect(t6Regressions({ nlogs: 5 }, g)).toEqual(['game.got', 'game.coll']);
     expect(t6Regressions(g, { nlogs: 5 })).toEqual([]);
+  });
+});
+
+describe('Toán 8 (mã T8-, 17/12)', () => {
+  it('mã T8- là lớp 8, cookie và trang riêng', () => {
+    expect(isT8Code('T8-01')).toBe(true);
+    expect(isT8Code('t8-test')).toBe(true);
+    expect(isT8Code('T6-01')).toBe(false);
+    expect(courseOf('T8-02')).toBe('t8');
+    expect(cookieOf('t8')).toBe(T8_COOKIE);
+    expect(homeOf('t8')).toBe('/toan8');
+    expect(courseOf('T6-01')).toBe('t6');
+  });
+  it('chặn ghi lùi: số câu, bài chẩn đoán đã xong, số câu trong bài', () => {
+    const cur = { nlogs: 10, d8: { done: false, A: { log: [1, 2, 3] } } };
+    expect(t8Regressions({ nlogs: 11, d8: { done: false, A: { log: [1, 2, 3, 4] } } }, cur)).toEqual([]);
+    expect(t8Regressions({ nlogs: 10, d8: { done: false, A: { log: [1] } } }, cur)).toEqual(['d8.log']);
+    expect(t8Regressions({ nlogs: 10, d8: { done: false } }, { ...cur, d8: { done: true } })).toEqual(['d8']);
+    expect(t8Regressions({ nlogs: 2 }, cur)).toContain('nlogs');
   });
 });
