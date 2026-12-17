@@ -2007,15 +2007,15 @@
     "bien_the_khop": "tinh-tong"
    },
    "quan_he": "doi-so",
-   "da_doi": "Đề gốc C = 1 + 4 + … + 4⁶ = (4⁷ − 1) : 3. Đổi cơ số 4 thành 5 và số mũ cuối 6 thành 8. Bài nâng cao 0,5 điểm (founder: chỉ để tự luyện).",
-   "ban_giay": "Trên giấy: tính 4C − C rồi suy ra C.",
+   "da_doi": "Đề gốc C = 1 + 4 + … + 4⁶, chứng minh C = (4⁷ − 1) : 3. Đổi cơ số 4 thành 5 và số mũ cuối 6 thành 8; vòng 2: đề không cho sẵn kết quả, em phải tính 5D − D để tìm số mũ k. Bài nâng cao 0,5 điểm (founder: chỉ để tự luyện).",
+   "ban_giay": "Trên giấy: chứng minh D = (5⁹ − 1) : 4 bằng cách tính 5D − D.",
    "tren_may": "K8: điền số mũ k trong kết quả (bước nhân với cơ số rồi trừ). Các bước: hệ số của D sau khi trừ, số hạng cuối của 5D.",
-   "de_bai": "Cho D = 1 + 5 + 5<sup>2</sup> + 5<sup>3</sup> + … + 5<sup>8</sup>. Chứng minh rằng D = (5<sup>9</sup> − 1) : 4.",
+   "de_bai": "Cho D = 1 + 5 + 5<sup>2</sup> + 5<sup>3</sup> + … + 5<sup>8</sup>.",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Viết D = (5<sup>k</sup> − 1) : 4. Tìm k.",
+     "hoi": "Viết D dưới dạng (5<sup>k</sup> − 1) : 4. Tìm k.",
      "kieu": "ans",
      "dap_an": "9",
      "chap_nhan": [],
@@ -2057,7 +2057,7 @@
      "goi_y": "Nhân từng số hạng của D với 5; số hạng cuối 5<sup>8</sup> nhân với 5 thành bao nhiêu?"
     },
     {
-     "hoi": "Viết D = (5<sup>k</sup> − 1) : 4. Tìm k.",
+     "hoi": "Viết D dưới dạng (5<sup>k</sup> − 1) : 4. Tìm k.",
      "kieu": "ans",
      "dap_an": "9",
      "chap_nhan": [],
@@ -2072,10 +2072,11 @@
     }
    ],
    "kieu_hong": [
-    "Đề cho sẵn kết quả 5⁹ nên ý chính lộ k = 9; giữ vì đề gốc là chứng minh đẳng thức cho trước. Bước 2 (p) mới là chỗ đo lỗi."
+    "Vòng 2: đề không ghi sẵn (5⁹ − 1) : 4 (vòng 1 ghi sẵn nên ý tìm k chép ra 9); em phải tự nhân 5 và trừ."
    ],
    "phut": 1.5,
-   "kiem_tra": "Tự giải bằng script /tmp/tl6-c/c1nc.py (vét cạn/gcd/lcm/kiểm nguyên tố, không chép lời giải): D = 1 + … + 5⁸, 5D − D = 5⁹ − 1 nên D = (5⁹ − 1) : 4 (kiểm bằng số); viết 5D có số hạng cuối 5⁸ → k = 8. Chấm thử bằng gradeY6 của toan6/web/src/bank6.js (ý chính + 3 bước): đáp án và mọi chap_nhan được chấm đúng, mỗi đáp án sai ra đúng mã; đáp án sai không trùng nhau, không trùng đáp án đúng."
+   "kiem_tra": "Tự giải bằng script /tmp/tl6-c/c1nc.py (vét cạn/gcd/lcm/kiểm nguyên tố, không chép lời giải): D = 1 + … + 5⁸, 5D − D = 5⁹ − 1 nên D = (5⁹ − 1) : 4 (kiểm bằng số); viết 5D có số hạng cuối 5⁸ → k = 8. Chấm thử bằng gradeY6 của toan6/web/src/bank6.js (ý chính + 3 bước): đáp án và mọi chap_nhan được chấm đúng, mỗi đáp án sai ra đúng mã; đáp án sai không trùng nhau, không trùng đáp án đúng.",
+   "sua_vong": "2 (17/12 giải mù): bỏ \"Chứng minh rằng D = (5⁹ − 1) : 4\" khỏi đề (lộ k = 9); đề chỉ cho D, ý chính hỏi viết D dưới dạng (5^k − 1) : 4 và tìm k."
   },
   {
    "id": "TL-C1-20",
@@ -3230,11 +3231,127 @@
     "bien_the_khop": "dem-quy-luat"
    },
    "quan_he": "doi-so",
-   "da_doi": "Đề gốc \"đúng 60 hình tam giác\" có hình minh họa 3 bước. Chưa có khuôn hình lồng tứ giác nên thay hình bằng câu nói rõ sau bước 1 có 4 tam giác ở bốn góc; đổi 60 thành 36. Bài nâng cao 0,5 điểm (founder: chỉ để tự luyện).",
+   "da_doi": "Đề gốc \"đúng 60 hình tam giác\" có hình minh họa 3 bước. Đổi 60 thành 36; vòng 2: thêm hình sau bước 2 (khuôn hình lồng tứ giác) và câu nói rõ chỉ đếm tam giác nhỏ ở góc. Bài nâng cao 0,5 điểm (founder: chỉ để tự luyện).",
    "ban_giay": "Trên giấy: nhìn hình, tìm quy luật số tam giác, tính số bước.",
-   "tren_may": "K1 đáp số; bước K8 điền số tam giác sau bước 1, bước 2.",
-   "de_bai": "Cho một hình chữ nhật. Người ta vẽ hình như sau: Bước 1: Nối các điểm chính giữa mỗi cạnh của hình chữ nhật đó ta được một hình thoi (bên ngoài hình thoi có 4 hình tam giác ở bốn góc hình chữ nhật). Bước 2: Nối các điểm chính giữa mỗi cạnh của hình thoi vừa thu được ta có một hình chữ nhật mới. Cứ tiếp tục vẽ theo quy luật đó cho đến khi trên hình có đúng 36 hình tam giác. Hỏi hình đã được vẽ bao nhiêu bước theo quy luật trên (không tính bước vẽ hình chữ nhật đầu tiên)?",
-   "hinh": null,
+   "tren_may": "K1 đáp số; bước K8: đếm trên hình số tam giác sau bước 1, bước 2.",
+   "de_bai": "Cho một hình chữ nhật. Người ta vẽ hình như sau: Bước 1: nối các điểm chính giữa mỗi cạnh của hình chữ nhật đó, được một hình thoi. Bước 2: nối các điểm chính giữa mỗi cạnh của hình thoi vừa thu được, được một hình chữ nhật mới. Cứ tiếp tục vẽ theo quy luật đó cho đến khi trên hình có đúng 36 hình tam giác. Hình dưới đây là hình sau bước 2. Chỉ đếm các tam giác nhỏ nằm ở góc mỗi tứ giác (không đếm hình ghép từ nhiều phần). Hỏi hình đã được vẽ bao nhiêu bước theo quy luật trên (không tính bước vẽ hình chữ nhật đầu tiên)?",
+   "hinh": {
+    "mo_ta": "Hình chữ nhật 8 × 4; nối trung điểm bốn cạnh được hình thoi (4 tam giác ở bốn góc hình chữ nhật); nối trung điểm bốn cạnh hình thoi được hình chữ nhật nhỏ (4 tam giác ở bốn góc hình thoi). Hình sau bước 2.",
+    "diem": {
+     "r1": [
+      0,
+      0
+     ],
+     "r2": [
+      8,
+      0
+     ],
+     "r3": [
+      8,
+      4
+     ],
+     "r4": [
+      0,
+      4
+     ],
+     "m1": [
+      4,
+      0
+     ],
+     "m2": [
+      8,
+      2
+     ],
+     "m3": [
+      4,
+      4
+     ],
+     "m4": [
+      0,
+      2
+     ],
+     "n1": [
+      2,
+      1
+     ],
+     "n2": [
+      6,
+      1
+     ],
+     "n3": [
+      6,
+      3
+     ],
+     "n4": [
+      2,
+      3
+     ]
+    },
+    "an_ten": [
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "n1",
+     "n2",
+     "n3",
+     "n4"
+    ],
+    "doan": [
+     [
+      "r1",
+      "r2"
+     ],
+     [
+      "r2",
+      "r3"
+     ],
+     [
+      "r3",
+      "r4"
+     ],
+     [
+      "r4",
+      "r1"
+     ],
+     [
+      "m1",
+      "m2"
+     ],
+     [
+      "m2",
+      "m3"
+     ],
+     [
+      "m3",
+      "m4"
+     ],
+     [
+      "m4",
+      "m1"
+     ],
+     [
+      "n1",
+      "n2"
+     ],
+     [
+      "n2",
+      "n3"
+     ],
+     [
+      "n3",
+      "n4"
+     ],
+     [
+      "n4",
+      "n1"
+     ]
+    ]
+   },
    "y": [
     {
      "nhan": "",
@@ -3249,9 +3366,9 @@
        "lo_hong": "Tính cả bước vẽ hình chữ nhật ban đầu."
       },
       {
-       "dap_an": "18",
-       "ma": "MOI_BUOC_2_TAM_GIAC",
-       "lo_hong": "Cho rằng mỗi bước chỉ tạo thêm 2 tam giác."
+       "dap_an": "8",
+       "ma": "TRU_BUOC_DAU",
+       "lo_hong": "Tìm đúng 36 : 4 = 9 rồi lại trừ đi 1 (nghĩ phải bỏ bước vẽ hình chữ nhật đầu tiên)."
       }
      ],
      "loi_giai": [
@@ -3268,14 +3385,14 @@
      "kieu": "ans",
      "dap_an": "4",
      "chap_nhan": [],
-     "goi_y": "Đọc lại phần mô tả bước 1."
+     "goi_y": "Đếm trên hình các tam giác nằm giữa hình chữ nhật ngoài cùng và hình thoi."
     },
     {
      "hoi": "Sau bước 2, trên hình có bao nhiêu hình tam giác?",
      "kieu": "ans",
      "dap_an": "8",
      "chap_nhan": [],
-     "goi_y": "Bước 2 nối trung điểm các cạnh hình thoi: tạo thêm tam giác ở mỗi góc của hình thoi."
+     "goi_y": "Đếm thêm các tam giác nằm giữa hình thoi và hình chữ nhật nhỏ."
     },
     {
      "hoi": "Số bước đã vẽ là:",
@@ -3289,19 +3406,20 @@
        "lo_hong": "Tính cả bước vẽ hình chữ nhật ban đầu."
       },
       {
-       "dap_an": "18",
-       "ma": "MOI_BUOC_2_TAM_GIAC",
-       "lo_hong": "Cho rằng mỗi bước chỉ tạo thêm 2 tam giác."
+       "dap_an": "8",
+       "ma": "TRU_BUOC_DAU",
+       "lo_hong": "Tìm đúng 36 : 4 = 9 rồi lại trừ đi 1 (nghĩ phải bỏ bước vẽ hình chữ nhật đầu tiên)."
       }
      ],
      "goi_y": "Mỗi bước thêm cùng một số tam giác như nhau."
     }
    ],
    "kieu_hong": [
-    "Không có hình: lời dẫn nói rõ bước 1 tạo 4 tam giác (đề gốc thấy qua hình)."
+    "Vòng 2: có hình sau bước 2; đề nói rõ chỉ đếm tam giác nhỏ ở góc (không đếm hình ghép) để cách đếm không hiểu hai cách."
    ],
    "phut": 1.5,
-   "kiem_tra": "Tự giải bằng script /tmp/tl6-c/c1nc.py (vét cạn/gcd/lcm/kiểm nguyên tố, không chép lời giải): mỗi bước thêm 4 tam giác (bốn góc của hình vẽ ở bước trước): 4k = 36 ⇒ k = 9; đếm cả hình chữ nhật đầu → 10; mỗi bước 2 tam giác → 18. Chấm thử bằng gradeY6 của toan6/web/src/bank6.js (ý chính + 3 bước): đáp án và mọi chap_nhan được chấm đúng, mỗi đáp án sai ra đúng mã; đáp án sai không trùng nhau, không trùng đáp án đúng."
+   "kiem_tra": "Tự giải bằng script /tmp/tl6-c/c1nc.py (vét cạn/gcd/lcm/kiểm nguyên tố, không chép lời giải): mỗi bước thêm 4 tam giác (bốn góc của hình vẽ ở bước trước): 4k = 36 ⇒ k = 9; đếm cả hình chữ nhật đầu → 10; 9 − 1 → 8 (vòng 2 bỏ đáp án sai 18 \"mỗi bước 2 tam giác\": có hình thì lỗi này không còn tự nhiên). Chấm thử bằng gradeY6 của toan6/web/src/bank6.js (ý chính + 3 bước): đáp án và mọi chap_nhan được chấm đúng, mỗi đáp án sai ra đúng mã; đáp án sai không trùng nhau, không trùng đáp án đúng.",
+   "sua_vong": "2 (17/12 giải mù): thêm hình sau bước 2 và câu \"chỉ đếm các tam giác nhỏ nằm ở góc mỗi tứ giác (không đếm hình ghép từ nhiều phần)\"; hai bước đầu đếm trên hình; đổi đáp án sai 18 thành 8 (trừ thừa bước đầu)."
   },
   {
    "id": "TL-C2-01",

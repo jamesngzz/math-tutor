@@ -563,3 +563,10 @@ table.rw td {
     animation: none;
   }
 }
+
+/* 5 tab trên thanh đầu (thêm Tự luyện 17/12): màn laptop hẹp thì nút đăng xuất chỉ còn biểu tượng, khỏi xuống dòng */
+@media (max-width: 1440px) {
+  .hbtn .lbl {
+    display: none;
+  }
+}

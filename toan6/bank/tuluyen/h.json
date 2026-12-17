@@ -35,8 +35,8 @@
       "ten": "Hình 1",
       "diem": {
        "p0": [
-        0.0,
-        2.0
+        0,
+        2
        ],
        "p1": [
         -1.9021,
@@ -89,28 +89,28 @@
       "ten": "Hình 2",
       "diem": {
        "p0": [
-        0.0,
-        2.0
+        0,
+        2
        ],
        "p1": [
         -1.7321,
-        1.0
+        1
        ],
        "p2": [
         -1.7321,
-        -1.0
+        -1
        ],
        "p3": [
-        -0.0,
-        -2.0
+        0,
+        -2
        ],
        "p4": [
         1.7321,
-        -1.0
+        -1
        ],
        "p5": [
         1.7321,
-        1.0
+        1
        ]
       },
       "an_ten": [
@@ -233,27 +233,27 @@
       "ten": "Hình 4",
       "diem": {
        "p0": [
-        2.0,
-        0.0
+        2,
+        0
        ],
        "p1": [
-        1.0,
+        1,
         1.7321
        ],
        "p2": [
-        -1.0,
+        -1,
         1.7321
        ],
        "p3": [
-        -2.0,
-        0.0
+        -2,
+        0
        ],
        "p4": [
-        -1.0,
+        -1,
         -1.7321
        ],
        "p5": [
-        1.0,
+        1,
         -1.7321
        ]
       },
@@ -296,19 +296,19 @@
       "ten": "Hình 5",
       "diem": {
        "p0": [
-        0.0,
-        0.0
+        0,
+        0
        ],
        "p1": [
-        2.0,
-        0.0
+        2,
+        0
        ],
        "p2": [
-        2.0,
-        2.0
+        2,
+        2
        ],
        "p3": [
-        1.0,
+        1,
         3.7321
        ],
        "p4": [
@@ -317,7 +317,7 @@
        ],
        "p5": [
         -1.7321,
-        1.0
+        1
        ]
       },
       "an_ten": [
@@ -947,13 +947,13 @@
    "da_doi": "Giữ nguyên tình huống khung gỗ lục giác đều có một thanh ngang. Ảnh thật đổi thành hình vẽ khung (chỉ nét). Bốn lựa chọn gộp đổi thành chọn từng hình.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, mỗi lựa chọn là một cặp hình.",
    "tren_may": "Chọn nhiều từ 5 tên hình (đoán mò 1/31); ba lựa chọn sai của đề gốc giữ thành mã lỗi.",
-   "de_bai": "Khung gỗ trang trí dưới đây gồm khung ngoài và một thanh ngang. Khung gỗ có hình ảnh của những hình nào? Chọn mọi đáp án đúng.",
+   "de_bai": "Khung gỗ trang trí dưới đây gồm khung ngoài và một thanh ngang (độ dài ghi theo cm). Khung ngoài có sáu góc bằng nhau; thanh ngang song song với cạnh trên và cạnh dưới của khung. Khung gỗ có hình ảnh của những hình nào? Chọn mọi đáp án đúng.",
    "hinh": {
-    "mo_ta": "Khung gỗ: khung ngoài sáu cạnh bằng nhau, đặt có một đỉnh bên trái và một đỉnh bên phải; một thanh ngang nối hai đỉnh đó.",
+    "mo_ta": "Khung gỗ: khung ngoài sáu cạnh ghi 30, đặt có một đỉnh bên trái và một đỉnh bên phải; một thanh ngang ghi 60 nối hai đỉnh đó.",
     "diem": {
      "p0": [
-      3.0,
-      0.0
+      3,
+      0
      ],
      "p1": [
       1.5,
@@ -964,8 +964,8 @@
       2.5981
      ],
      "p3": [
-      -3.0,
-      0.0
+      -3,
+      0
      ],
      "p4": [
       -1.5,
@@ -1013,6 +1013,57 @@
       "p0",
       "p3"
      ]
+    ],
+    "nhan": [
+     {
+      "giua": [
+       "p0",
+       "p1"
+      ],
+      "text": "30"
+     },
+     {
+      "giua": [
+       "p1",
+       "p2"
+      ],
+      "text": "30"
+     },
+     {
+      "giua": [
+       "p2",
+       "p3"
+      ],
+      "text": "30"
+     },
+     {
+      "giua": [
+       "p3",
+       "p4"
+      ],
+      "text": "30"
+     },
+     {
+      "giua": [
+       "p4",
+       "p5"
+      ],
+      "text": "30"
+     },
+     {
+      "giua": [
+       "p5",
+       "p0"
+      ],
+      "text": "30"
+     },
+     {
+      "giua": [
+       "p0",
+       "p3"
+      ],
+      "text": "60"
+     }
     ]
    },
    "y": [
@@ -1149,10 +1200,12 @@
    ],
    "kieu_hong": [
     "H2: chọn nhiều, không báo số đáp án.",
-    "A10: đề không nói tên khung ngoài, em tự nhận dạng."
+    "A10: đề không nói tên khung ngoài, em tự nhận dạng.",
+    "H1 (vòng 2): ghi độ dài sáu cạnh, thanh ngang, và nói sáu góc bằng nhau, thanh ngang song song cạnh trên, dưới — em không phải khẳng định \"đều\", \"cân\", \"song song\" bằng mắt."
    ],
    "phut": 1,
-   "kiem_tra": "Script h1.py: lục giác đều bán kính 3; mỗi ngăn có đáy 6 và 3, hai cạnh bên bằng 3 → hình thang cân."
+   "kiem_tra": "Script h1.py: lục giác đều bán kính 3; mỗi ngăn có đáy 6 và 3, hai cạnh bên bằng 3 → hình thang cân.",
+   "sua_vong": "2 (17/12 giải mù): thêm dữ kiện để không phải nhìn bằng mắt: độ dài ghi trên hình (sáu cạnh 30, thanh ngang 60), đề nói khung ngoài có sáu góc bằng nhau và thanh ngang song song với cạnh trên, cạnh dưới."
   },
   {
    "id": "TL-H1-04",
@@ -1607,9 +1660,9 @@
    "da_doi": "Giữ bốn đồ vật và bốn phát biểu của đề gốc; chỉ đổi phát biểu về khung cửa sổ (\"hình thoi\" → \"hình thang cân\", đúng với hình). Ảnh thật đổi thành hình vẽ viền có số đo cạnh, để nhận dạng dựa vào cạnh và góc.",
    "ban_giay": "Trắc nghiệm \"tìm phát biểu đúng\", 4 lựa chọn, đúng một.",
    "tren_may": "Chọn mọi phát biểu đúng (đoán mò 1/15); bốn phát biểu cùng khuôn \"… (Hình n) có dạng …\".",
-   "de_bai": "Quan sát các hình vẽ dưới đây (độ dài ghi theo cm) và chọn mọi phát biểu đúng.",
+   "de_bai": "Quan sát các hình vẽ dưới đây (độ dài ghi theo cm). Biết cạnh trên của khung cửa sổ (Hình 3) song song với cạnh dưới; mặt đồng hồ (Hình 4) có sáu góc bằng nhau. Chọn mọi phát biểu đúng.",
    "hinh": {
-    "mo_ta": "Bốn hình vẽ viền đồ vật, mỗi hình một ô. Hình 1 (chiếc ê ke): tam giác có kí hiệu góc vuông, ba cạnh ghi 30, 40, 50. Hình 2 (khung gỗ trang trí): tứ giác bốn cạnh ghi 25, không có kí hiệu góc vuông, đặt lệch. Hình 3 (khung cửa sổ): tứ giác hai cạnh trên dưới nằm ngang, cạnh trên ngắn hơn, hai cạnh bên nghiêng đều. Hình 4 (mặt đồng hồ): hình sáu cạnh đều.",
+    "mo_ta": "Bốn hình vẽ viền đồ vật, mỗi hình một ô. Hình 1 (chiếc ê ke): tam giác có kí hiệu góc vuông, ba cạnh ghi 30, 40, 50. Hình 2 (khung gỗ trang trí): tứ giác bốn cạnh ghi 25, một góc ghi 120°. Hình 3 (khung cửa sổ): tứ giác cạnh dưới 60, cạnh trên 40, hai cạnh bên 30. Hình 4 (mặt đồng hồ): hình sáu cạnh, mỗi cạnh ghi 20.",
     "cac_hinh": [
      {
       "ten": "Hình 1",
@@ -1760,6 +1813,14 @@
         ],
         "text": "25"
        }
+      ],
+      "goc": [
+       {
+        "dinh": "b",
+        "tu": "a",
+        "den": "c",
+        "text": "120°"
+       }
       ]
      },
      {
@@ -1805,34 +1866,72 @@
         "d",
         "a"
        ]
+      ],
+      "nhan": [
+       {
+        "giua": [
+         "a",
+         "b"
+        ],
+        "text": "60"
+       },
+       {
+        "giua": [
+         "b",
+         "c"
+        ],
+        "text": "30"
+       },
+       {
+        "giua": [
+         "c",
+         "d"
+        ],
+        "text": "40"
+       },
+       {
+        "giua": [
+         "d",
+         "a"
+        ],
+        "text": "30"
+       }
       ]
      },
      {
       "ten": "Hình 4",
       "diem": {
        "p0": [
-        2.0,
-        0.0
+        2,
+        0
        ],
        "p1": [
-        1.0,
+        1,
         1.7321
        ],
        "p2": [
-        -1.0,
+        -1,
         1.7321
        ],
        "p3": [
-        -2.0,
-        0.0
+        -2,
+        0
        ],
        "p4": [
-        -1.0,
+        -1,
         -1.7321
        ],
        "p5": [
-        1.0,
+        1,
         -1.7321
+       ],
+       "_t": [
+        0,
+        2.5
+       ],
+       "_b": [
+        0,
+        -2.5
        ]
       },
       "an_ten": [
@@ -1841,7 +1940,9 @@
        "p2",
        "p3",
        "p4",
-       "p5"
+       "p5",
+       "_t",
+       "_b"
       ],
       "doan": [
        [
@@ -1868,6 +1969,50 @@
         "p5",
         "p0"
        ]
+      ],
+      "nhan": [
+       {
+        "giua": [
+         "p0",
+         "p1"
+        ],
+        "text": "20"
+       },
+       {
+        "giua": [
+         "p1",
+         "p2"
+        ],
+        "text": "20"
+       },
+       {
+        "giua": [
+         "p2",
+         "p3"
+        ],
+        "text": "20"
+       },
+       {
+        "giua": [
+         "p3",
+         "p4"
+        ],
+        "text": "20"
+       },
+       {
+        "giua": [
+         "p4",
+         "p5"
+        ],
+        "text": "20"
+       },
+       {
+        "giua": [
+         "p5",
+         "p0"
+        ],
+        "text": "20"
+       }
       ]
      }
     ]
@@ -1915,8 +2060,8 @@
      ],
      "loi_giai": [
       "Hình 1: ba cạnh 30, 40, 50 khác nhau, có góc vuông → không phải tam giác đều.",
-      "Hình 2: bốn cạnh bằng nhau nhưng không có góc vuông → hình thoi, không phải hình vuông.",
-      "Hình 3: hình thang cân. Hình 4: lục giác đều."
+      "Hình 2: bốn cạnh bằng nhau nhưng có góc 120° (không vuông) → hình thoi, không phải hình vuông.",
+      "Hình 3: hai đáy song song (40 và 60), hai cạnh bên bằng nhau (30) → hình thang cân. Hình 4: sáu cạnh bằng nhau (20), sáu góc bằng nhau → lục giác đều."
      ],
      "manh": "H1"
     }
@@ -1931,7 +2076,7 @@
       "Có",
       "Không"
      ],
-     "goi_y": "Đặt góc vuông của ê ke vào một đỉnh của Hình 2 và so."
+     "goi_y": "Đọc số đo góc ghi trên Hình 2; góc vuông bằng bao nhiêu độ?"
     },
     {
      "hoi": "Vậy khung gỗ (Hình 2) có dạng hình gì?",
@@ -2000,10 +2145,11 @@
    ],
    "kieu_hong": [
     "H2: chọn nhiều; bốn phát biểu cùng khuôn, không phát biểu nào dài hay khác dạng.",
-    "H1: số đo ghi trên hình nên em không phải đoán cạnh có bằng nhau không."
+    "H1: số đo ghi trên hình (cạnh, góc 120° của Hình 2) và đề nói song song, sáu góc bằng nhau, nên em không phải khẳng định \"đều\", \"cân\", \"vuông\" bằng mắt (vòng 2)."
    ],
    "phut": 1.5,
-   "kiem_tra": "Script h1.py: Hình 1 tam giác vuông 30-40-50 (30² + 40² = 50²); Hình 2 góc 60° và 120°, bốn cạnh bằng nhau; Hình 3 hai cạnh bên dài bằng nhau √(1² + 2,8²); Hình 4 lục giác đều."
+   "kiem_tra": "Script h1.py: Hình 1 tam giác vuông 30-40-50 (30² + 40² = 50²); Hình 2 góc 60° và 120°, bốn cạnh bằng nhau; Hình 3 hai cạnh bên dài bằng nhau √(1² + 2,8²); Hình 4 lục giác đều.",
+   "sua_vong": "2 (17/12 giải mù): thêm dữ kiện: Hình 2 ghi góc 120°, Hình 3 ghi bốn cạnh (60, 30, 40, 30), Hình 4 ghi sáu cạnh 20; đề nói cạnh trên khung cửa sổ song song cạnh dưới, mặt đồng hồ có sáu góc bằng nhau."
   },
   {
    "id": "TL-H1-06",
@@ -3017,7 +3163,7 @@
    "da_doi": "Giữ nguyên câu hỏi \"hình thoi không có tính chất nào\" và bốn lựa chọn của đề gốc, thêm \"Hai đường chéo bằng nhau\" (lỗi hay gặp nhất). Đổi sang chọn mọi tính chất hình thoi không có.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, đúng một.",
    "tren_may": "Chọn nhiều, đáp án có hai tính chất (đoán mò 1/31).",
-   "de_bai": "Chọn mọi tính chất mà một hình thoi bất kì KHÔNG có.",
+   "de_bai": "Chọn mọi tính chất mà không phải hình thoi nào cũng có.",
    "hinh": null,
    "y": [
     {
@@ -3061,7 +3207,7 @@
      ],
      "loi_giai": [
       "Hình thoi: bốn cạnh bằng nhau, các cạnh đối song song, hai đường chéo vuông góc với nhau.",
-      "Hình thoi bất kì không có các góc bằng nhau và hai đường chéo không bằng nhau (trừ khi là hình vuông)."
+      "Không phải hình thoi nào cũng có các góc bằng nhau, cũng không phải hình thoi nào cũng có hai đường chéo bằng nhau (chỉ hình thoi đặc biệt là hình vuông mới có)."
      ],
      "manh": "H2"
     }
@@ -3081,7 +3227,7 @@
      "goi_y": "Nhớ lại hình thoi trong SGK: hai đường chéo có quan hệ gì?"
     },
     {
-     "hoi": "Một hình thoi bất kì có chắc chắn có bốn góc bằng nhau không?",
+     "hoi": "Có phải hình thoi nào cũng có bốn góc bằng nhau không?",
      "kieu": "choice",
      "dap_an": "Không",
      "phuong_an": [
@@ -3091,7 +3237,7 @@
      "goi_y": "Nghĩ tới khung hình thoi bị \"xô lệch\": cạnh không đổi, còn góc thì sao?"
     },
     {
-     "hoi": "Chọn mọi tính chất mà một hình thoi bất kì KHÔNG có.",
+     "hoi": "Chọn mọi tính chất mà không phải hình thoi nào cũng có.",
      "kieu": "multi",
      "dap_an": [
       "Các góc bằng nhau",
@@ -3134,10 +3280,11 @@
    ],
    "kieu_hong": [
     "H2: chọn nhiều; lỗi \"hình thoi có hai đường chéo bằng nhau\" ra tập riêng.",
-    "H1: chữ \"bất kì\" để hình vuông (thoi đặc biệt) không gây hiểu hai cách."
+    "H1: hỏi \"không phải hình thoi nào cũng có\" (vòng 1 viết \"hình thoi bất kì KHÔNG có\" dễ hiểu hai cách vì hình vuông cũng là hình thoi)."
    ],
    "phut": 1,
-   "kiem_tra": "Đối chiếu SGK KNTT Bài 19 (hình thoi)."
+   "kiem_tra": "Đối chiếu SGK KNTT Bài 19 (hình thoi).",
+   "sua_vong": "2 (17/12 giải mù): đổi \"tính chất mà một hình thoi bất kì KHÔNG có\" thành \"tính chất mà không phải hình thoi nào cũng có\" (đề, bước 2, bước 3, lời giải)."
   },
   {
    "id": "TL-H2-03",
@@ -3477,7 +3624,7 @@
      ],
      "I": [
       4.5,
-      2.0
+      2
      ]
     },
     "doan": [
@@ -3623,31 +3770,31 @@
     "hinh_goc": "4 hình trên lưới ô vuông: Hình 1 hình chữ nhật MNPQ; Hình 2 hình vuông ABCD; Hình 3 hình thoi TRSI; Hình 4 hình thang cân EFGH (đáy nhỏ EF ở trên)."
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ dạng đề gốc: các tứ giác vẽ trên lưới ô vuông, chọn hình thang cân. Đổi hình: thêm hình thang cân đặt ngược, hình thang có hai cạnh bên không bằng nhau và hình bình hành.",
+   "da_doi": "Giữ dạng đề gốc: các tứ giác vẽ trên lưới ô vuông, chọn hình thang cân. Đổi hình: thêm hình thang cân đặt ngược, hình thang có hai cạnh bên không bằng nhau, hình bình hành và một tứ giác không có cạnh nào song song (thay hình chữ nhật của vòng 1: hình chữ nhật cũng thỏa hai đáy song song, hai cạnh bên bằng nhau nên gây hai cách hiểu).",
    "ban_giay": "Trắc nghiệm 4 lựa chọn, đúng một hình.",
    "tren_may": "Chọn nhiều (đoán mò 1/31); mỗi hình một ô lưới.",
    "de_bai": "Các hình dưới đây vẽ trên lưới ô vuông. Chọn mọi hình là hình thang cân.",
    "hinh": {
-    "mo_ta": "Năm tứ giác trên lưới ô vuông (mỗi ô lưới 5 × 4), hai cạnh trên dưới nằm ngang. Hình 1: 5 ô × 2 ô, cạnh theo đường lưới. Hình 2: cạnh dưới 3 ô, cạnh trên 5 ô, hai cạnh bên nghiêng đều ra ngoài. Hình 3: cạnh trên, dưới 3 ô, hai cạnh bên nghiêng cùng chiều. Hình 4: cạnh dưới 5 ô, cạnh trên 3 ô, hai cạnh bên nghiêng đều vào trong. Hình 5: cạnh dưới 5 ô, cạnh trên 3 ô, cạnh trái thẳng đứng, cạnh phải nghiêng.",
+    "mo_ta": "Năm tứ giác trên lưới ô vuông (mỗi ô lưới 5 × 4). Hình 1: tứ giác dạng cánh diều, đỉnh trái và đỉnh phải nằm trên cùng một đường ngang, đỉnh trên và đỉnh dưới cùng một cột; không có hai cạnh nào song song. Hình 2–5: hai cạnh trên dưới nằm ngang. Hình 2: cạnh dưới 3 ô, cạnh trên 5 ô, hai cạnh bên nghiêng đều ra ngoài. Hình 3: cạnh trên, dưới 3 ô, hai cạnh bên nghiêng cùng chiều. Hình 4: cạnh dưới 5 ô, cạnh trên 3 ô, hai cạnh bên nghiêng đều vào trong. Hình 5: cạnh dưới 5 ô, cạnh trên 3 ô, cạnh trái thẳng đứng, cạnh phải nghiêng.",
     "cac_hinh": [
      {
       "ten": "Hình 1",
       "diem": {
        "a": [
         0,
-        1
+        2
        ],
        "b": [
-        5,
-        1
+        3,
+        0
        ],
        "c": [
         5,
-        3
+        2
        ],
        "d": [
-        0,
-        3
+        3,
+        4
        ],
        "g0": [
         0,
@@ -4007,7 +4154,7 @@
      "loi_giai": [
       "Hình thang cân: hai đáy song song, hai cạnh bên bằng nhau (nghiêng đều về hai phía).",
       "Hình 2 và Hình 4: cạnh bên trái và phải đều đi 1 ô ngang, 2 ô dọc, nghiêng đối xứng → hình thang cân (Hình 2 đặt ngược).",
-      "Hình 5: cạnh trái 2 ô, cạnh phải đi 2 ô ngang 2 ô dọc → không bằng nhau. Hình 3: hai cạnh bên song song → hình bình hành. Hình 1: hình chữ nhật."
+      "Hình 5: cạnh trái 2 ô, cạnh phải đi 2 ô ngang 2 ô dọc → không bằng nhau. Hình 3: hai cạnh bên song song → hình bình hành. Hình 1: không có hai cạnh nào song song → không phải hình thang."
      ],
      "manh": "H2"
     }
@@ -4085,7 +4232,8 @@
     "H1: đỉnh ở nút lưới, cạnh bên so được bằng đếm ô."
    ],
    "phut": 1,
-   "kiem_tra": "Script h2.py: độ dài cạnh (dưới, phải, trên, trái) — H1 [5.0, 2.0, 5.0, 2.0]; H2 [3.0, 2.236, 5.0, 2.236]; H3 [3.0, 2.828, 3.0, 2.828]; H4 [5.0, 2.236, 3.0, 2.236]; H5 [5.0, 2.828, 3.0, 2.0]."
+   "kiem_tra": "Script h2.py + /tmp/tl6-fix/fix_h.mjs: độ dài cạnh (dưới, phải, trên, trái) — H2 [3.0, 2.236, 5.0, 2.236]; H3 [3.0, 2.828, 3.0, 2.828]; H4 [5.0, 2.236, 3.0, 2.236]; H5 [5.0, 2.828, 3.0, 2.0]. H1 (vòng 2) cạnh ab, bc, cd, da = √13, √8, √8, √13; hệ số góc −2/3, −1, 1, 2/3 → không cặp cạnh nào song song. Ảnh kiểm chữ không đè nét: /tmp/tl6-fix/png.",
+   "sua_vong": "2 (17/12 giải mù): Hình 1 (hình chữ nhật, cũng thỏa tính chất hình thang cân → hai đáp án) thay bằng tứ giác dạng cánh diều không có cạnh nào song song; sửa mô tả hình và lời giải."
   },
   {
    "id": "TL-H2-07",
@@ -5457,7 +5605,7 @@
     "mo_ta": "Hình vẽ chiếc thang: hai thanh dọc chụm dần lên trên, năm bậc ngang song song.",
     "diem": {
      "l0": [
-      0.0,
+      0,
       -0.4
      ],
      "l1": [
@@ -5465,7 +5613,7 @@
       8.6
      ],
      "r0": [
-      6.0,
+      6,
       -0.4
      ],
      "r1": [
@@ -5498,11 +5646,11 @@
      ],
      "u3": [
       0.8,
-      6.0
+      6
      ],
      "v3": [
       5.2,
-      6.0
+      6
      ],
      "u4": [
       1.025,
@@ -5865,11 +6013,11 @@
       6
      ],
      "l0": [
-      0.0,
+      0,
       0
      ],
      "r0": [
-      6.0,
+      6,
       0
      ],
      "l1": [
@@ -7951,20 +8099,20 @@
       0
      ],
      "C": [
-      16.0,
+      16,
       8
      ],
      "D": [
-      6.0,
+      6,
       8
      ],
      "H": [
-      6.0,
+      6,
       0
      ],
      "Lh": [
       7.6,
-      4.0
+      4
      ]
     },
     "an_ten": [
@@ -8963,7 +9111,7 @@
         4
        ],
        "_mb": [
-        3.0,
+        3,
         -0.6
        ]
       },
@@ -9117,19 +9265,19 @@
         0
        ],
        "b": [
-        5.0,
-        -2.0
+        5,
+        -2
        ],
        "c": [
         10,
         0
        ],
        "d": [
-        5.0,
-        2.0
+        5,
+        2
        ],
        "o": [
-        5.0,
+        5,
         0
        ],
        "lp": [
@@ -9142,11 +9290,11 @@
        ],
        "_ml": [
         -0.3,
-        0.0
+        0
        ],
        "_mr": [
         10.3,
-        0.0
+        0
        ]
       },
       "an_ten": [
@@ -9346,7 +9494,7 @@
         6
        ],
        "_mb": [
-        3.0,
+        3,
         -0.6
        ]
       },
@@ -9419,7 +9567,7 @@
         3
        ],
        "_mb": [
-        5.0,
+        5,
         -0.6
        ]
       },
@@ -9497,7 +9645,7 @@
        ],
        "lh": [
         5.572,
-        2.0
+        2
        ],
        "_mb": [
         6.236,
@@ -9573,7 +9721,7 @@
         0
        ],
        "b": [
-        7.0,
+        7,
         -2.5
        ],
        "c": [
@@ -9581,11 +9729,11 @@
         0
        ],
        "d": [
-        7.0,
+        7,
         2.5
        ],
        "o": [
-        7.0,
+        7,
         0
        ],
        "lp": [
@@ -9598,11 +9746,11 @@
        ],
        "_ml": [
         -0.3,
-        0.0
+        0
        ],
        "_mr": [
         14.3,
-        0.0
+        0
        ]
       },
       "an_ten": [
@@ -10741,7 +10889,7 @@
       22
      ],
      "L": [
-      20.0,
+      20,
       12.5
      ]
     },
@@ -10974,7 +11122,7 @@
      ],
      "L": [
       2.6,
-      9.0
+      9
      ],
      "L4a": [
       -2.2,
@@ -13409,7 +13557,7 @@
    "da_doi": "Đề gốc: cạnh 243 cm, chia đến lần thứ tư (đề luyện D3 đã dùng). Đổi thành cạnh 81 cm, chia đến lần thứ ba.",
    "ban_giay": "Tự luận nâng cao.",
    "tren_may": "Gõ số; mỗi lần chia một bước.",
-   "de_bai": "Tấm thảm Sierpinski được tạo ra như sau: Đầu tiên cho một hình vuông. Chia hình vuông này thành 9 phần bằng nhau, rồi tô đen phần chính giữa. Tiếp theo, chia mỗi phần trong 8 phần còn lại thành 9 phần, rồi lại tô đen phần chính giữa (nhỏ hơn) của chúng. Cứ như thế. Biết ban đầu tấm thảm là hình vuông cạnh 81 cm. Hỏi khi chia đến lần thứ ba thì tổng diện tích các phần tô đen là bao nhiêu xăng-ti-mét vuông?",
+   "de_bai": "Tấm thảm Sierpinski được tạo ra như sau: Đầu tiên cho một hình vuông. Chia hình vuông này thành 9 phần bằng nhau, rồi tô đen phần chính giữa. Tiếp theo, chia mỗi phần trong 8 phần còn lại thành 9 phần, rồi lại tô đen phần chính giữa (nhỏ hơn) của chúng. Cứ như thế. Biết ban đầu tấm thảm là hình vuông cạnh 81 cm. Hỏi tổng diện tích phần tô đen sau cả ba lần chia là bao nhiêu xăng-ti-mét vuông?",
    "hinh": null,
    "y": [
     {
@@ -13471,7 +13619,7 @@
      "goi_y": "Lần trước còn lại bao nhiêu ô trắng để chia tiếp?"
     },
     {
-     "hoi": "Tổng diện tích các phần tô đen sau ba lần chia.",
+     "hoi": "Tổng diện tích phần tô đen sau cả ba lần chia là bao nhiêu xăng-ti-mét vuông?",
      "kieu": "ans",
      "dap_an": "1953",
      "chap_nhan": [
@@ -13503,7 +13651,8 @@
     "Câu nâng cao, chỉ tự luyện."
    ],
    "phut": 3,
-   "kiem_tra": "Script h5.py: [729, 648, 576] → 1953."
+   "kiem_tra": "Script h5.py: [729, 648, 576] → 1953.",
+   "sua_vong": "2 (17/12 giải mù): nói rõ \"tổng diện tích phần tô đen sau cả ba lần chia\" (vòng 1 \"khi chia đến lần thứ ba\" dễ hiểu là chỉ phần tô ở lần thứ ba)."
   },
   {
    "id": "TL-H5-24",
@@ -13518,11 +13667,127 @@
     "do_tin_cay": "nguyen-van (chép từ de.json; độ tin cậy của đề: trung-binh)"
    },
    "quan_he": "doi-so",
-   "da_doi": "Đề gốc: diện tích ban đầu 2¹⁵ cm², vẽ đến khi có 60 tam giác. Đổi thành 2¹⁰ cm² và 40 tam giác; gộp ý a (số bước) vào bước dẫn.",
+   "da_doi": "Đề gốc: diện tích ban đầu 2¹⁵ cm², vẽ đến khi có 60 tam giác, có hình minh họa. Đổi thành 2¹⁰ cm² và 40 tam giác; gộp ý a (số bước) vào bước dẫn. Vòng 2: viết lại ngắn, thêm hình sau hai lần vẽ, nói rõ chỉ đếm tam giác ở góc (mỗi lần 4 tam giác).",
    "ban_giay": "Tự luận nâng cao 2 ý (số bước; tổng diện tích tam giác).",
-   "tren_may": "Gõ số; các bước: số tam giác mỗi bước → số bước → diện tích bước 1 → tổng.",
-   "de_bai": "Cho một hình chữ nhật có diện tích 2¹⁰ cm². Người ta vẽ hình như sau: Bước 1: nối các điểm chính giữa mỗi cạnh của hình chữ nhật, được một hình thoi; Bước 2: nối các điểm chính giữa mỗi cạnh của hình thoi vừa thu được, được một hình chữ nhật mới. Cứ tiếp tục vẽ theo quy luật đó cho đến khi trên hình có đúng 40 hình tam giác. Biết sau mỗi lần vẽ, tổng diện tích các tam giác mới tạo thành bằng một nửa diện tích tứ giác vẽ ở bước trước đó. Tính tổng diện tích các tam giác có trên hình.",
-   "hinh": null,
+   "tren_may": "Gõ số; các bước: số lần vẽ → diện tích 4 tam giác lần đầu → tổng.",
+   "de_bai": "Một hình chữ nhật có diện tích 2<sup>10</sup> cm². Mỗi lần vẽ, người ta nối trung điểm bốn cạnh của tứ giác vẽ ở lần trước (lần đầu: của hình chữ nhật), được một tứ giác mới và 4 tam giác ở bốn góc. Hình dưới đây là hình sau hai lần vẽ. Ở mỗi lần vẽ, 4 tam giác mới có tổng diện tích bằng một nửa diện tích tứ giác vẽ ở lần trước. Người ta vẽ đến khi có tất cả 40 tam giác ở góc như thế. Tính tổng diện tích của 40 tam giác đó.",
+   "hinh": {
+    "mo_ta": "Hình chữ nhật 8 × 4; nối trung điểm bốn cạnh được hình thoi (4 tam giác ở bốn góc hình chữ nhật); nối trung điểm bốn cạnh hình thoi được hình chữ nhật nhỏ (4 tam giác ở bốn góc hình thoi). Hình sau hai lần vẽ.",
+    "diem": {
+     "r1": [
+      0,
+      0
+     ],
+     "r2": [
+      8,
+      0
+     ],
+     "r3": [
+      8,
+      4
+     ],
+     "r4": [
+      0,
+      4
+     ],
+     "m1": [
+      4,
+      0
+     ],
+     "m2": [
+      8,
+      2
+     ],
+     "m3": [
+      4,
+      4
+     ],
+     "m4": [
+      0,
+      2
+     ],
+     "n1": [
+      2,
+      1
+     ],
+     "n2": [
+      6,
+      1
+     ],
+     "n3": [
+      6,
+      3
+     ],
+     "n4": [
+      2,
+      3
+     ]
+    },
+    "an_ten": [
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "n1",
+     "n2",
+     "n3",
+     "n4"
+    ],
+    "doan": [
+     [
+      "r1",
+      "r2"
+     ],
+     [
+      "r2",
+      "r3"
+     ],
+     [
+      "r3",
+      "r4"
+     ],
+     [
+      "r4",
+      "r1"
+     ],
+     [
+      "m1",
+      "m2"
+     ],
+     [
+      "m2",
+      "m3"
+     ],
+     [
+      "m3",
+      "m4"
+     ],
+     [
+      "m4",
+      "m1"
+     ],
+     [
+      "n1",
+      "n2"
+     ],
+     [
+      "n2",
+      "n3"
+     ],
+     [
+      "n3",
+      "n4"
+     ],
+     [
+      "n4",
+      "n1"
+     ]
+    ]
+   },
    "y": [
     {
      "hoi": "",
@@ -13551,8 +13816,8 @@
       }
      ],
      "loi_giai": [
-      "Mỗi bước nối trung điểm tạo thêm 4 tam giác; 40 tam giác → 10 bước.",
-      "Bước 1: các tam giác chiếm nửa hình chữ nhật = 2⁹; bước 2: nửa hình thoi = 2⁸; … bước 10: 2⁰ = 1.",
+      "Mỗi lần vẽ được 4 tam giác ở góc; 40 tam giác → 10 lần vẽ.",
+      "Lần 1: 4 tam giác chiếm nửa hình chữ nhật = 2⁹; lần 2: nửa hình thoi = 2⁸; … lần 10: 2⁰ = 1.",
       "Tổng: 2⁹ + 2⁸ + … + 1 = 2¹⁰ − 1 = 1023 (cm²)."
      ],
      "manh": "H5"
@@ -13561,26 +13826,20 @@
    "de_nham": false,
    "buoc": [
     {
-     "hoi": "Mỗi bước vẽ tạo thêm bao nhiêu hình tam giác?",
-     "kieu": "ans",
-     "dap_an": "4",
-     "goi_y": "Nối trung điểm bốn cạnh: ở mỗi góc của tứ giác cũ có một tam giác."
-    },
-    {
-     "hoi": "Đã vẽ bao nhiêu bước (không tính hình chữ nhật đầu tiên)?",
+     "hoi": "Người ta đã vẽ bao nhiêu lần?",
      "kieu": "ans",
      "dap_an": "10",
-     "goi_y": "Chia tổng số tam giác cho số tam giác mỗi bước."
+     "goi_y": "Mỗi lần vẽ thêm 4 tam giác; có tất cả 40 tam giác."
     },
     {
-     "hoi": "Tổng diện tích các tam giác tạo ra ở bước 1 bằng bao nhiêu xăng-ti-mét vuông?",
+     "hoi": "Tổng diện tích 4 tam giác của lần vẽ thứ nhất bằng bao nhiêu xăng-ti-mét vuông?",
      "kieu": "ans",
      "dap_an": "512",
      "don_vi": "cm²",
      "goi_y": "Bằng một nửa diện tích hình chữ nhật ban đầu."
     },
     {
-     "hoi": "Tính tổng diện tích các tam giác có trên hình.",
+     "hoi": "Tính tổng diện tích của 40 tam giác.",
      "kieu": "ans",
      "dap_an": "1023",
      "chap_nhan": [
@@ -13610,10 +13869,11 @@
    ],
    "kieu_hong": [
     "Câu nâng cao, chỉ tự luyện.",
-    "Không vẽ hình (đề đã mô tả đủ quy luật)."
+    "Có hình hai lần vẽ đầu; đề nói rõ mỗi lần vẽ được 4 tam giác ở góc để cách đếm không hiểu hai cách."
    ],
    "phut": 3,
-   "kiem_tra": "Script h5.py: [512, 256, 128, 64, 32, 16, 8, 4, 2, 1] → 1023 = 2¹⁰ − 1."
+   "kiem_tra": "Script h5.py: [512, 256, 128, 64, 32, 16, 8, 4, 2, 1] → 1023 = 2¹⁰ − 1.",
+   "sua_vong": "2 (17/12 giải mù): viết lại đề ngắn gọn, thêm hình sau hai lần vẽ, nói rõ chỉ đếm tam giác ở góc (mỗi lần 4 tam giác); bỏ bước \"mỗi bước tạo bao nhiêu tam giác\" (đề đã cho), còn 3 bước."
   },
   {
    "id": "TL-H5-25",

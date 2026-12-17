@@ -69,7 +69,7 @@ Soạn 16/12/2026 theo `toan6/bank/tuluyen/BRIEF.md`. Dữ liệu: `c.json` (95 
 | TL-C1-27 | Đề giữa HK1 Toán 6, THCS Thiên Lộc (xã Thiên Lộc) 2026-2027, Bài 6 | phat-trien | phuong-trinh-luy-thua | ans | có: QUEN_XET_X_0, DAO_THU_TU | 4 |
 | TL-C1-28 | Đề giữa HK1 Toán 6, Trường THCS & THPT Lương Thế Vinh (Hà Nội) 2026-2027, Bài 5 | doi-so | dirichlet-bang-so | ans | có: CHI_TINH_MOT_LAN, MOT_DUONG_CHEO | 4 |
 | TL-C1-29 | Đề kiểm tra học kì 1 Toán 6, Trường THCS và THPT M.V. Lô-mô-nô-xốp (Nam Từ Liêm) 2024-2025, Bài V.1 | doi-so | dirichlet-bang-so | order | không | 3 |
-| TL-C1-30 | Đề giữa HK1 Toán 6, THCS Giảng Võ (phường Giảng Võ) 2026-2027, Bài V a | doi-so | dem-quy-luat | ans | có: TINH_CA_BUOC_DAU, MOI_BUOC_2_TAM_GIAC | 3 |
+| TL-C1-30 | Đề giữa HK1 Toán 6, THCS Giảng Võ (phường Giảng Võ) 2026-2027, Bài V a | doi-so | dem-quy-luat | ans | có: TINH_CA_BUOC_DAU, TRU_BUOC_DAU | 3 |
 
 ### `C2.nhan-biet` · Dấu hiệu chia hết cho 2, 5, 3, 9: nhận biết
 
@@ -215,7 +215,8 @@ Soạn 16/12/2026 theo `toan6/bank/tuluyen/BRIEF.md`. Dữ liệu: `c.json` (95 
 2. **Ô gõ cặp theo thứ tự** (TL-C1-26, TL-C1-27, TL-C3-07, TL-C7-07, bước TL-C5-18): dùng `cham: theo-thu-tu` + nút "Không có giá trị nào" (để bắt lỗi "quên x = 0", "quên số nguyên tố 2"). Câu hỏi ghi "(x; y)" / "lần lượt là" để biết thứ tự; không ghi lời nhắc gõ riêng.
 3. **Bước kiểu `choice`, `multi`, `two`, `order`**: `toan9/web/src/steps9.js` hiện dẫn bước bằng ô số và `choice`; web lớp 6 cần dùng chung bộ ô của bài chẩn đoán lớp 6 (`bank6.js`) cho bước (đã chấm thử được bằng `gradeY6`).
 4. **Bài nâng cao chứng minh** (K5 sắp xếp: TL-C1-29, TL-C3-06, TL-C5-12, TL-C5-13): ý chính kiểu `order` không có `chap_nhan` cho thứ tự khác (máy chấm `order` chỉ nhận một thứ tự), nên các dòng được viết để thứ tự là duy nhất ("Tương tự", "11 tổng này", "Vậy"). Câu `order` không đánh dấu dễ nhầm.
-5. **TL-C1-30 (đếm theo quy luật hình)**: đề gốc có hình minh họa 3 bước; chưa có khuôn hình lồng tứ giác nên thay bằng lời nói rõ "bước 1 có 4 tam giác ở bốn góc". Nên vẽ hình khi renderer hỗ trợ.
-6. **TL-C1-19, TL-C5-15**: đáp số của ý chính có thể đoán từ điều phải chứng minh (k = 9 trong 5⁹; hiệu bằng 1). Giữ vì là đề chứng minh đẳng thức/nguyên tố cùng nhau cho sẵn; câu vẫn bắt được lỗi "số mũ không tăng" (ở bước) và "cộng thay trừ" (29).
+5. ~~**TL-C1-30**~~ (đã xử lý vòng 2, 17/12): đã có hình lồng tứ giác sau bước 2 và câu "chỉ đếm các tam giác nhỏ nằm ở góc mỗi tứ giác (không đếm hình ghép từ nhiều phần)"; hai bước đầu đếm trên hình; đáp án sai 18 thay bằng 8.
+6. **TL-C5-15**: đáp số của ý chính có thể đoán từ điều phải chứng minh (hiệu bằng 1). Giữ vì là đề chứng minh nguyên tố cùng nhau cho sẵn; câu vẫn bắt được lỗi "cộng thay trừ" (29). TL-C1-19 đã sửa ở vòng 2 (17/12): đề không còn ghi sẵn (5⁹ − 1) : 4, em phải tính để tìm k.
 7. **Số câu dễ nhầm**: mỗi dạng có ≥ 3 câu `de_nham` (đếm ở bảng). Một số câu đánh dấu dễ nhầm vì lỗi đếm/biên (SAI_BIEN, QUEN_0) — đúng `loi_hay_gap` của dạng, nhưng chị có thể muốn chỉ coi là dễ nhầm các lỗi khái niệm (ƯC ↔ BC, 3 ↔ 9).
 8. **C3.nc-so-nguyen-to-p, C5.nc-ucln, C5.ucln-uc, C6.bcnn-bc** có 3–4 câu gốc: câu thứ 4–5 là `phat-trien` (lý do ở `da_doi`). TL-C3-08 dùng "số chính phương" như đề thật Giảng Võ 2.
+9. **Vòng 2 (17/12, sau giải mù vòng 1 — khớp đáp án 100%)**: sửa thiết kế TL-C1-19 (bỏ kết quả cho sẵn trong đề), TL-C1-30 (thêm hình, nói rõ cách đếm). Mỗi câu sửa có trường `sua_vong`. Kiểm lại: `node toan6/bank/tuluyen/build.mjs && node --test toan6/web/test-luyen.mjs` qua hết.

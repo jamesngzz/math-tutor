@@ -375,9 +375,9 @@
     "khop_dang": "N1.liet-ke-tap"
    },
    "quan_he": "doi-so",
-   "da_doi": "Đề gốc: tập các số nguyên tố nhỏ hơn 6 (cần mảnh C3, có thể chưa học khi luyện N1). Đổi thành “số tự nhiên lẻ nhỏ hơn 6”, giữ nguyên khuôn 4 cách viết (dấu ; hay dấu phẩy × ngoặc nhọn hay ngoặc tròn).",
+   "da_doi": "Đề gốc: tập các số nguyên tố nhỏ hơn 6 (cần mảnh C3). Đổi thành \"số tự nhiên lẻ nhỏ hơn 6\". Vòng 2: bỏ hai phương án chỉ khác nhau ở dấu phẩy/dấu chấm phẩy (chỉ sai theo quy ước, dễ gây tranh cãi), thay bằng phương án sai thật: nhầm chẵn/lẻ, bỏ điều kiện lẻ; giữ phương án ngoặc tròn.",
    "ban_giay": "Trắc nghiệm 4 lựa chọn.",
-   "tren_may": "Giữ choice 4 lựa chọn, lưới 2 × 2 (ngoặc × dấu ngăn cách) nên không đoán theo hình thức được; mỗi phương án sai một lỗi cách viết.",
+   "tren_may": "Choice 4 lựa chọn; mỗi phương án sai một lỗi thật: nhầm chẵn lẻ, ngoặc tròn, bỏ điều kiện lẻ.",
    "de_bai": "Cho tập hợp M các số tự nhiên lẻ nhỏ hơn 6. Cách viết nào sau đây là đúng?",
    "hinh": null,
    "y": [
@@ -388,16 +388,16 @@
      "dap_an": "M = {1; 3; 5}",
      "chap_nhan": [],
      "phuong_an": [
-      "M = {1, 3, 5}",
+      "M = {0; 2; 4}",
       "M = {1; 3; 5}",
-      "M = (1, 3, 5)",
-      "M = (1; 3; 5)"
+      "M = (1; 3; 5)",
+      "M = {1; 2; 3; 4; 5}"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "M = {1, 3, 5}",
-       "ma": "DAU_PHAY",
-       "lo_hong": "Dùng dấu phẩy ngăn cách phần tử (quy ước dùng dấu ;)."
+       "dap_an": "M = {0; 2; 4}",
+       "ma": "NHAM_CHAN_LE",
+       "lo_hong": "Nhầm số lẻ với số chẵn."
       },
       {
        "dap_an": "M = (1; 3; 5)",
@@ -405,9 +405,9 @@
        "lo_hong": "Dùng ngoặc tròn thay ngoặc nhọn."
       },
       {
-       "dap_an": "M = (1, 3, 5)",
-       "ma": "NGOAC_TRON_DAU_PHAY",
-       "lo_hong": "Sai cả ngoặc lẫn dấu ngăn cách."
+       "dap_an": "M = {1; 2; 3; 4; 5}",
+       "ma": "BO_DIEU_KIEN_LE",
+       "lo_hong": "Bỏ quên điều kiện \"lẻ\", liệt kê mọi số tự nhiên khác 0 nhỏ hơn 6."
       }
      ],
      "loi_giai": [
@@ -454,16 +454,16 @@
      "dap_an": "M = {1; 3; 5}",
      "chap_nhan": [],
      "phuong_an": [
-      "M = {1, 3, 5}",
+      "M = {0; 2; 4}",
       "M = {1; 3; 5}",
-      "M = (1, 3, 5)",
-      "M = (1; 3; 5)"
+      "M = (1; 3; 5)",
+      "M = {1; 2; 3; 4; 5}"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "M = {1, 3, 5}",
-       "ma": "DAU_PHAY",
-       "lo_hong": "Dùng dấu phẩy ngăn cách phần tử (quy ước dùng dấu ;)."
+       "dap_an": "M = {0; 2; 4}",
+       "ma": "NHAM_CHAN_LE",
+       "lo_hong": "Nhầm số lẻ với số chẵn."
       },
       {
        "dap_an": "M = (1; 3; 5)",
@@ -471,20 +471,21 @@
        "lo_hong": "Dùng ngoặc tròn thay ngoặc nhọn."
       },
       {
-       "dap_an": "M = (1, 3, 5)",
-       "ma": "NGOAC_TRON_DAU_PHAY",
-       "lo_hong": "Sai cả ngoặc lẫn dấu ngăn cách."
+       "dap_an": "M = {1; 2; 3; 4; 5}",
+       "ma": "BO_DIEU_KIEN_LE",
+       "lo_hong": "Bỏ quên điều kiện \"lẻ\", liệt kê mọi số tự nhiên khác 0 nhỏ hơn 6."
       }
      ],
-     "goi_y": "Ngoài loại ngoặc, xem cả dấu dùng để ngăn cách các phần tử."
+     "goi_y": "Kiểm cả loại ngoặc lẫn từng phần tử: có đúng là số lẻ, nhỏ hơn 6 không?"
     }
    ],
    "kieu_hong": [
     "Tự luyện không dùng máy tính cầm tay (như bài chẩn đoán, đề luyện lớp 6).",
-    "Câu về quy ước cách viết: không gắn lỗi kiến thức số; de_nham = false."
+    "Vòng 2: phương án sai là lỗi kiến thức thật (nhầm chẵn/lẻ, bỏ điều kiện) và lỗi kí hiệu ngoặc; không còn phương án chỉ khác dấu phẩy."
    ],
    "phut": 1,
-   "kiem_tra": "Tự giải lại bằng /tmp/tl6-n/ (python, tính trực tiếp/vét cạn, không dùng lời giải): phần tử = {1; 3; 5}. Chấm thử bằng gradeY6 của web lớp 6 (/tmp/tl6-n/grade.mjs): đáp án, chap_nhan đúng; mỗi đáp án sai ra đúng mã."
+   "kiem_tra": "Tự giải lại bằng /tmp/tl6-n/ (python, tính trực tiếp/vét cạn, không dùng lời giải): phần tử = {1; 3; 5}. Chấm thử bằng gradeY6 của web lớp 6 (/tmp/tl6-n/grade.mjs): đáp án, chap_nhan đúng; mỗi đáp án sai ra đúng mã.",
+   "sua_vong": "2 (17/12 giải mù): thay hai phương án dùng dấu phẩy (chỉ sai theo quy ước) bằng M = {0; 2; 4} (nhầm chẵn/lẻ) và M = {1; 2; 3; 4; 5} (bỏ điều kiện lẻ); giữ M = (1; 3; 5) (ngoặc tròn)."
   },
   {
    "id": "TL-N1-05",
@@ -3169,41 +3170,42 @@
     "khop_dang": "N2.tien-mua-hang"
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề (giá ghi bằng nghìn đồng). Ý chính hỏi số tiền theo đồng (đơn vị in sau ô) để đo lỗi lẫn nghìn đồng/đồng; em gõ “670 nghìn đồng” vẫn được nhận.",
+   "da_doi": "Giữ nguyên đề (giá ghi bằng nghìn đồng). Vòng 2: ô trả lời ghi theo nghìn đồng như dữ kiện (vòng 1 dữ kiện nghìn đồng mà ô ghi đồng); nhận cả cách viết có đơn vị \"670 nghìn đồng\", \"670 000 đồng\".",
    "ban_giay": "Bài lời văn 1,5đ: lời giải từng dòng + đáp số.",
-   "tren_may": "K2: tiền từng món (nghìn đồng) → tổng (đồng).",
+   "tren_may": "K2: tiền từng món → tổng (nghìn đồng).",
    "de_bai": "Để chuẩn bị cho buổi liên hoan của lớp 6A1, các bác phụ huynh đã mua 5 hộp bánh, mỗi hộp bánh giá 53 nghìn đồng; 45 gói bim bim, mỗi gói bim bim giá 9 nghìn đồng. Hỏi các bác phụ huynh đã mua hết tất cả bao nhiêu tiền?",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Số tiền đã mua là:",
+     "hoi": "Số tiền đã mua là bao nhiêu nghìn đồng?",
      "kieu": "ans",
-     "dap_an": "670000",
+     "dap_an": "670",
      "chap_nhan": [
-      "670 000",
       "670 nghìn đồng",
-      "670 nghìn"
+      "670 nghìn",
+      "670000 đồng",
+      "670 000 đồng"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "670",
-       "ma": "NHAM_DON_VI",
-       "lo_hong": "Viết số nghìn đồng vào ô đồng (thiếu ba chữ số 0)."
-      },
-      {
-       "dap_an": "62000",
+       "dap_an": "62",
        "ma": "QUEN_NHAN_SO_LUONG",
        "lo_hong": "Cộng giá một hộp và một gói, quên nhân số lượng."
+      },
+      {
+       "dap_an": "670000",
+       "ma": "NHAM_DON_VI",
+       "lo_hong": "Đổi ra đồng nhưng ô ghi theo nghìn đồng (thừa ba chữ số 0)."
       }
      ],
      "loi_giai": [
       "5 hộp bánh: 5 · 53 = 265 (nghìn đồng).",
       "45 gói bim bim: 45 · 9 = 405 (nghìn đồng).",
-      "Tổng: 265 + 405 = 670 nghìn đồng = 670 000 đồng."
+      "Tổng: 265 + 405 = 670 (nghìn đồng)."
      ],
      "manh": "N2",
-     "don_vi": "đồng"
+     "don_vi": "nghìn đồng"
     }
    ],
    "de_nham": true,
@@ -3225,36 +3227,38 @@
      "don_vi": "nghìn đồng"
     },
     {
-     "hoi": "Số tiền đã mua là:",
+     "hoi": "Số tiền đã mua là bao nhiêu nghìn đồng?",
      "kieu": "ans",
-     "dap_an": "670000",
+     "dap_an": "670",
      "chap_nhan": [
-      "670 000",
       "670 nghìn đồng",
-      "670 nghìn"
+      "670 nghìn",
+      "670000 đồng",
+      "670 000 đồng"
      ],
      "dap_an_sai": [
       {
-       "dap_an": "670",
-       "ma": "NHAM_DON_VI",
-       "lo_hong": "Viết số nghìn đồng vào ô đồng (thiếu ba chữ số 0)."
-      },
-      {
-       "dap_an": "62000",
+       "dap_an": "62",
        "ma": "QUEN_NHAN_SO_LUONG",
        "lo_hong": "Cộng giá một hộp và một gói, quên nhân số lượng."
+      },
+      {
+       "dap_an": "670000",
+       "ma": "NHAM_DON_VI",
+       "lo_hong": "Đổi ra đồng nhưng ô ghi theo nghìn đồng (thừa ba chữ số 0)."
       }
      ],
-     "don_vi": "đồng",
-     "goi_y": "Cộng tiền hai loại; ô này ghi theo đồng: 1 nghìn đồng = 1 000 đồng."
+     "don_vi": "nghìn đồng",
+     "goi_y": "Cộng tiền hai loại vừa tính (cùng đơn vị nghìn đồng)."
     }
    ],
    "kieu_hong": [
     "Tự luyện không dùng máy tính cầm tay (như bài chẩn đoán, đề luyện lớp 6).",
-    "H1: chấp nhận “670 nghìn đồng”; đơn vị in sau ô là “đồng”."
+    "H1: đơn vị in sau ô là \"nghìn đồng\" (cùng đơn vị dữ kiện); nhận \"670 nghìn đồng\", \"670 000 đồng\"; gõ 670000 không kèm đơn vị vào ô nghìn đồng là sai đơn vị."
    ],
    "phut": 2,
-   "kiem_tra": "Tự giải lại bằng /tmp/tl6-n/ (python, tính trực tiếp/vét cạn, không dùng lời giải): tổng (đồng) = 670000; quên nhân = 62000. Chấm thử bằng gradeY6 của web lớp 6 (/tmp/tl6-n/grade.mjs): đáp án, chap_nhan đúng; mỗi đáp án sai ra đúng mã."
+   "kiem_tra": "Tự giải lại bằng /tmp/tl6-n/ (python, tính trực tiếp): tổng = 670 (nghìn đồng); quên nhân = 53 + 9 = 62. Vòng 2: chấm lại bằng toan6/web/test-luyen.mjs.",
+   "sua_vong": "2 (17/12 giải mù): thống nhất đơn vị: ô trả lời ghi \"nghìn đồng\" như dữ kiện, đáp án 670, nhận \"670 nghìn đồng\", \"670 nghìn\", \"670000 đồng\", \"670 000 đồng\"; đáp án sai 62 (quên nhân số lượng), 670000 không đơn vị (nhầm đơn vị)."
   },
   {
    "id": "TL-N2-12",
@@ -3272,15 +3276,39 @@
     "khop_dang": "N2.tien-mua-hang"
    },
    "quan_he": "giu-nguyen",
-   "da_doi": "Giữ nguyên đề (gộp ý a vào bước dẫn). Trên giấy ý b hỏi đủ hay không và thừa/thiếu bao nhiêu; trên máy ý chính là số tiền thừa/thiếu (không lộ đủ hay thiếu), việc so sánh hỏi ở bước dẫn.",
+   "da_doi": "Giữ nguyên số liệu (gộp ý a vào bước dẫn). Vòng 2: tách ý b thành hai ý như đề giấy — chọn \"thừa tiền / thiếu tiền / vừa đủ\" rồi gõ số tiền thừa hoặc thiếu (vòng 1 hỏi hai ý mà chỉ một ô).",
    "ban_giay": "Bài 3 (2đ): a) tổng tiền; b) đủ hay không, thừa/thiếu bao nhiêu.",
-   "tren_may": "K2: tổng tiền → tiền trong ví → đủ/không → thừa/thiếu.",
-   "de_bai": "Bác Lan đi siêu thị dự định mua một số vật dụng cần thiết. Bác định mua 2 bao gạo giá 220 000 đồng/bao; 3 kg lạc giá 50 000 đồng/kg; 5 gói gia vị giá 5 000 đồng/gói, 2 chai dầu ăn giá 40 000 đồng/chai. Trong ví bác Lan có 5 tờ 50 000 đồng và 3 tờ 200 000 đồng thì bác có đủ tiền trả hay không? Số tiền thừa hay thiếu là bao nhiêu?",
+   "tren_may": "Hai ý: chọn thừa/thiếu/vừa đủ → gõ số tiền. Bước dẫn (khi sai ý số tiền): tổng tiền → tiền trong ví → số tiền thừa/thiếu.",
+   "de_bai": "Bác Lan đi siêu thị dự định mua một số vật dụng cần thiết. Bác định mua 2 bao gạo giá 220 000 đồng/bao; 3 kg lạc giá 50 000 đồng/kg; 5 gói gia vị giá 5 000 đồng/gói, 2 chai dầu ăn giá 40 000 đồng/chai. Trong ví bác Lan có 5 tờ 50 000 đồng và 3 tờ 200 000 đồng.",
    "hinh": null,
    "y": [
     {
      "nhan": "",
-     "hoi": "Số tiền thừa (hoặc thiếu) là bao nhiêu đồng?",
+     "hoi": "Bác Lan trả xong thì thừa tiền, thiếu tiền hay vừa đủ?",
+     "kieu": "choice",
+     "dap_an": "Thừa tiền",
+     "chap_nhan": [],
+     "phuong_an": [
+      "Thừa tiền",
+      "Thiếu tiền",
+      "Vừa đủ"
+     ],
+     "dap_an_sai": [
+      {
+       "dap_an": "Thiếu tiền",
+       "ma": "QUEN_NHAN_SO_TO",
+       "lo_hong": "Tính 3 tờ 200 000 đồng như 1 tờ (trong ví 450 000 đồng < 695 000 đồng)."
+      }
+     ],
+     "loi_giai": [
+      "Phải trả 695 000 đồng; trong ví 850 000 đồng.",
+      "850 000 > 695 000 nên bác đủ tiền và còn thừa."
+     ],
+     "manh": "N2"
+    },
+    {
+     "nhan": "",
+     "hoi": "Số tiền thừa hoặc thiếu là bao nhiêu đồng?",
      "kieu": "ans",
      "dap_an": "155000",
      "chap_nhan": [
@@ -3350,18 +3378,7 @@
      "don_vi": "đồng"
     },
     {
-     "hoi": "Bác Lan có đủ tiền trả không?",
-     "kieu": "choice",
-     "dap_an": "Đủ",
-     "chap_nhan": [],
-     "phuong_an": [
-      "Đủ",
-      "Không đủ"
-     ],
-     "goi_y": "So sánh tiền trong ví với tiền phải trả."
-    },
-    {
-     "hoi": "Số tiền thừa (hoặc thiếu) là bao nhiêu đồng?",
+     "hoi": "Số tiền thừa hoặc thiếu là bao nhiêu đồng?",
      "kieu": "ans",
      "dap_an": "155000",
      "chap_nhan": [
@@ -3390,10 +3407,11 @@
    ],
    "kieu_hong": [
     "Tự luyện không dùng máy tính cầm tay (như bài chẩn đoán, đề luyện lớp 6).",
-    "Ý chính không lộ đủ hay thiếu (cùng một ô cho cả hai trường hợp); đủ/không đo ở bước dẫn (choice 2 lựa chọn, chỉ là bước)."
+    "Vòng 2: ý 1 chọn thừa/thiếu/vừa đủ (ba lựa chọn), ý 2 gõ số tiền; câu hỏi ý 2 viết \"thừa hoặc thiếu\" nên không lộ ý 1."
    ],
    "phut": 3,
-   "kiem_tra": "Tự giải lại bằng /tmp/tl6-n/ (python, tính trực tiếp/vét cạn, không dùng lời giải): phải trả = 695000; ví = 850000; thừa = 155000; quên nhân dầu = 195000; bỏ gia vị = 180000; quên 3 tờ = 245000. Chấm thử bằng gradeY6 của web lớp 6 (/tmp/tl6-n/grade.mjs): đáp án, chap_nhan đúng; mỗi đáp án sai ra đúng mã."
+   "kiem_tra": "Tự giải lại bằng /tmp/tl6-n/ (python, tính trực tiếp/vét cạn, không dùng lời giải): phải trả = 695000; ví = 850000; thừa = 155000; quên nhân dầu = 195000; bỏ gia vị = 180000; quên 3 tờ = 245000. Chấm thử bằng gradeY6 của web lớp 6 (/tmp/tl6-n/grade.mjs): đáp án, chap_nhan đúng; mỗi đáp án sai ra đúng mã.",
+   "sua_vong": "2 (17/12 giải mù): tách thành 2 ý: (1) chọn \"Thừa tiền / Thiếu tiền / Vừa đủ\", (2) gõ số tiền thừa hoặc thiếu; câu hỏi chuyển khỏi đề bài sang hai ý; bỏ bước \"đủ không\" (đã là ý 1), bước dẫn còn 3 bước gắn với ý 2."
   },
   {
    "id": "TL-N2-13",

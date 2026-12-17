@@ -57,7 +57,8 @@ test('máy chấm: mọi đáp án và cách viết được chấp nhận đề
       for (const [a, code, again] of wrongInputs(y)) {
         const g = gradeTl(y, a);
         if (again) continue;
-        if (!g || g.ok || !g.e.includes(code))
+        if (!g || !g.e.includes(code) || (g.ok && !/^GHI_NHAN/.test(code)))
+          // mã "chỉ ghi nhận" được phép ok
           bad.push(`${tag}: ${JSON.stringify(a)} → ${JSON.stringify(g)} (mong ${code})`);
       }
     }
