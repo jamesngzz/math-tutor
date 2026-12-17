@@ -57,7 +57,7 @@ for (const f of FILES)
   }
 const TBL = (RAW.tb && RAW.tb.quy_uoc && RAW.tb.quy_uoc.loai) || {};
 const partOf = (v) => {
-  if (v.startsWith('BAI:')) return 'bai';
+  if (v.startsWith('BAI:')) return G.bai.some((b) => b.vi_tri === v) ? 'bai' : 'khong';
   if (v.startsWith('TB:')) return 'tb';
   if (nenOfSlot(v)) return 'nen';
   const m = manhOfSlot(v);
@@ -69,7 +69,8 @@ const titleOf = (v) => {
   if (nn) return `${nn.ma} · ${nn.ten}`;
   if (v.startsWith('KC:')) {
     const b = k.replace(/-\d+$/, '');
-    return `${k} · ${MANH[b] || (GM[b] && GM[b].ten) || ''}`.trim();
+    const sub = (G.vi_tri_ten || {})[v];
+    return `${k} · ${(GM[b] && GM[b].ten) || MANH[b] || ''}${sub ? ' — ' + sub : ''}`.trim();
   }
   if (v.startsWith('TB:')) return k === '0' ? 'Lời giải đủ điểm' : `${k}. ${TBL[k] || 'Loại lỗi ' + k}`;
   const first = ITEMS[BY[v][0]];
@@ -104,6 +105,7 @@ export const PARTS = {
       ]),
   ),
   kc: 'Mảnh chưa xếp vào cây',
+  khong: 'Không dùng trong bài chẩn đoán (giữ để luyện đề / tự luyện)',
   nen: 'Nền lớp 7 · chỉ hỏi khi em hổng một mảnh lớp 8 dùng nó (dò xuống)',
   bai: 'Câu dạng đề · chỉ hỏi khi đã qua đủ mảnh cấu thành',
   tb: 'Tìm lỗi trình bày · ở cuối, nếu còn thời gian',

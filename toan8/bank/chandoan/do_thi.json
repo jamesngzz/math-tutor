@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "Bài chẩn đoán lớp 8 dò gốc thích ứng (founder 16/12 21h): chỉ trong lớp 8, TỪ GỐC LÊN, tối đa 30 phút, tìm lỗi trình bày ở cuối. Một mảnh chỉ được hỏi khi mọi mảnh trong `can` đã qua. Mỗi mảnh: hỏi câu mức 1 đầu tiên; đúng ngay → qua; sai (hoặc 'chưa làm được') → hỏi câu mức 1 thứ hai: đúng → 'chưa chắc' (vẫn cho lên), sai → 'hổng' (dừng: mọi mảnh phía trên cần nó ghi 'chưa đo vì gốc hổng'). Câu dạng đề (BAI) chỉ hỏi khi mọi mảnh trong `can` đã qua; tìm lỗi trình bày (TB) chỉ hỏi loại có nhánh đã qua, khi còn thời gian. | 16/12 22h: thêm tầng nền lớp 7 (mảng nen; chỉ hỏi khi em hổng một mảnh lớp 8 có trường nen), mảnh D2, T1, S23; nới can; bỏ TB:5; TL1 bỏ khi qua ngay cả ba mảnh; trắc nghiệm một lựa chọn ở mức 1 phải đúng cả hai câu mới qua.",
+ "_ghi_chu": "Bài chẩn đoán lớp 8 dò gốc thích ứng (founder 16/12 21h): chỉ trong lớp 8, TỪ GỐC LÊN, tối đa 30 phút, tìm lỗi trình bày ở cuối. Một mảnh chỉ được hỏi khi mọi mảnh trong `can` đã qua. Mỗi mảnh: hỏi câu mức 1 đầu tiên; đúng ngay → qua; sai (hoặc 'chưa làm được') → hỏi câu mức 1 thứ hai: đúng → 'chưa chắc' (vẫn cho lên), sai → 'hổng' (dừng: mọi mảnh phía trên cần nó ghi 'chưa đo vì gốc hổng'). Câu dạng đề (BAI) chỉ hỏi khi mọi mảnh trong `can` đã qua; tìm lỗi trình bày (TB) chỉ hỏi loại có nhánh đã qua, khi còn thời gian. | 16/12 22h: thêm tầng nền lớp 7 (mảng nen; chỉ hỏi khi em hổng một mảnh lớp 8 có trường nen), mảnh D2, T1, S23; nới can; bỏ TB:5; TL1 bỏ khi qua ngay cả ba mảnh; trắc nghiệm một lựa chọn ở mức 1 phải đúng cả hai câu mới qua. | 17/12 founder duyệt: gộp H3+H4 thành một câu lập phương; P3 một câu; bỏ TL2 (trùng mảnh phân tích nhân tử); tách TL3 thành TL3 (dữ liệu) + TL5 (Thalès thực tế); mảnh mot_cau: sai một câu là hổng, không hỏi thêm.",
  "thoi_gian_toi_da_phut": 30,
  "du_tru_cuoi_phut": 3,
  "manh": [
@@ -17,7 +17,7 @@
   },
   {
    "ma": "D2",
-   "ten": "Đa thức nhiều biến: thu gọn, bậc, giá trị",
+   "ten": "Đa thức: thu gọn MỘT đa thức, tìm bậc, tính giá trị",
    "can": [
     "D1"
    ],
@@ -30,7 +30,7 @@
   },
   {
    "ma": "D3",
-   "ten": "Cộng, trừ đa thức",
+   "ten": "Cộng, trừ HAI đa thức (bỏ ngoặc, gộp hạng tử đồng dạng)",
    "can": [
     "D2"
    ],
@@ -69,7 +69,7 @@
   },
   {
    "ma": "H1",
-   "ten": "Bình phương của một tổng, một hiệu",
+   "ten": "Hằng đẳng thức 1–2: bình phương của một tổng, một hiệu",
    "can": [
     "D4"
    ],
@@ -83,7 +83,7 @@
   },
   {
    "ma": "H2",
-   "ten": "Hiệu hai bình phương",
+   "ten": "Hằng đẳng thức 3: hiệu hai bình phương",
    "can": [],
    "vi_tri": [
     "KC:H2"
@@ -94,23 +94,15 @@
   },
   {
    "ma": "H3",
-   "ten": "Lập phương của một tổng, một hiệu",
+   "ten": "Hằng đẳng thức 4–7: lập phương (một câu)",
    "can": [
     "H1"
    ],
    "vi_tri": [
-    "KC:H3"
-   ]
-  },
-  {
-   "ma": "H4",
-   "ten": "Tổng, hiệu hai lập phương",
-   "can": [
-    "H3"
-   ],
-   "vi_tri": [
+    "KC:H3",
     "KC:H4"
-   ]
+   ],
+   "mot_cau": true
   },
   {
    "ma": "P1",
@@ -138,7 +130,7 @@
   },
   {
    "ma": "P3",
-   "ten": "Nhóm hạng tử, phối hợp",
+   "ten": "Phân tích bằng cách nhóm hạng tử (một câu)",
    "can": [
     "P1",
     "P2"
@@ -146,7 +138,8 @@
    "vi_tri": [
     "KC:P3",
     "KC:P3-2"
-   ]
+   ],
+   "mot_cau": true
   },
   {
    "ma": "P4",
@@ -207,7 +200,7 @@
   },
   {
    "ma": "T5",
-   "ten": "Hình chữ nhật (dấu hiệu, trung tuyến ứng cạnh huyền)",
+   "ten": "Hình chữ nhật (dấu hiệu, tính chất; hệ quả trong tam giác vuông)",
    "can": [
     "T4"
    ],
@@ -297,19 +290,10 @@
    "bo_khi_qua_ngay": true
   },
   {
-   "vi_tri": "BAI:TL2",
-   "ten": "Phân tích đa thức thành nhân tử, tìm x",
-   "can": [
-    "P3",
-    "P4"
-   ]
-  },
-  {
    "vi_tri": "BAI:TL3",
-   "ten": "Dữ liệu và đo đạc thực tế",
+   "ten": "Dữ liệu: đọc biểu đồ rồi tính",
    "can": [
-    "S23",
-    "L1"
+    "S23"
    ]
   },
   {
@@ -318,6 +302,13 @@
    "can": [
     "T5",
     "T4"
+   ]
+  },
+  {
+   "vi_tri": "BAI:TL5",
+   "ten": "Định lí Thalès trong thực tế (có hình)",
+   "can": [
+    "L1"
    ]
   }
  ],
@@ -417,5 +408,17 @@
     "NEN:TLT"
    ]
   }
- ]
+ ],
+ "vi_tri_ten": {
+  "KC:H1": "chiều xuôi: khai triển (a ± b)²",
+  "KC:H1-2": "chiều ngược: nhận ra, viết về dạng (a ± b)² (câu hỏi thêm khi sai câu đầu)",
+  "KC:H3": "lập phương của một tổng, một hiệu",
+  "KC:H4": "tổng, hiệu hai lập phương (chỉ dùng hỏi lại / tự luyện)",
+  "KC:P3": "nhóm hạng tử có nhân tử chung ngay",
+  "KC:P3-2": "nhóm để xuất hiện hằng đẳng thức (chỉ dùng hỏi lại / tự luyện)",
+  "KC:T5": "dấu hiệu, tính chất hình chữ nhật",
+  "KC:T5-2": "hệ quả của hình chữ nhật: đường trung tuyến ứng với cạnh huyền trong tam giác vuông bằng nửa cạnh huyền",
+  "KC:D2": "một đa thức: thu gọn, bậc, giá trị",
+  "KC:D3": "hai đa thức: cộng, trừ"
+ }
 }

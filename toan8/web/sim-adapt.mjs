@@ -61,7 +61,7 @@ export const KIEU = [
   ],
   [
     '4. Trung bình yếu: hổng HĐT bậc 3, nhóm, hình vuông, đường TB, chia đa thức',
-    all(minus(L8, 'H3', 'H4', 'P3', 'T7', 'L3', 'D5'), NEN),
+    all(minus(L8, 'H3', 'P3', 'T7', 'L3', 'D5'), NEN),
     0.3,
   ],
   ['5. Trung bình: hổng 2 chỗ giữa cây (H1, T4)', all(minus(L8, 'H1', 'T4'), NEN), 0.2],

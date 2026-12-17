@@ -87,3 +87,17 @@ test('phân tích có hai biến, nhóm hạng tử', () => {
   assert.equal(gradeAlg(y2, 'x(x^2-4)').e[0], 'CHUA_TRIET_DE');
   assert.deepEqual(gradeAlg(y2, 'x(x+2)(x-2)'), { ok: true, e: [] });
 });
+
+test('gõ có dấu cách, kí tự toàn chiều rộng, dấu nhân kiểu khác vẫn chấm đúng (founder 17/12)', () => {
+  const y = { cham: 'nhan-tu', ans: '5(x - 1)(x + 2)', acc: [], errs: [] };
+  for (const raw of [
+    '5 (x - 1) (x+2)',
+    '5 ( x − 1 )( x + 2 )',
+    '5·(x−1)·(x+2)',
+    '5*(x-1)*(x+2)',
+    '(x+2) (x-1) 5',
+    '５（x－1）（x＋2）',
+    '5 (x\u00a0-1)(x+ 2) ',
+  ])
+    assert.equal(gradeAlg(y, raw).ok, true, raw);
+});

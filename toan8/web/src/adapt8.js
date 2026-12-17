@@ -152,7 +152,10 @@ export function record(G, S, q, { ok, ms, ma }) {
   }
   if (q.kind === 'manh' || q.kind === 'nen') {
     const n = S.node[q.key];
-    if (!n) S.node[q.key] = ok ? { st: isChoice(q.item) ? 'xac-nhan-tn' : ST.QUA } : { st: 'xac-nhan' };
+    const m1 = allNodes(G).find((z) => z.ma === q.key);
+    // mảnh "một câu" (founder 17/12: H3 lập phương, P3 nhóm hạng tử): không hỏi câu thứ hai
+    if (!n && m1 && m1.mot_cau) S.node[q.key] = { st: ok ? ST.QUA : ST.HONG };
+    else if (!n) S.node[q.key] = ok ? { st: isChoice(q.item) ? 'xac-nhan-tn' : ST.QUA } : { st: 'xac-nhan' };
     else if (n.st === 'xac-nhan') S.node[q.key] = { st: ok ? ST.CHUA_CHAC : ST.HONG };
     else if (n.st === 'xac-nhan-tn') S.node[q.key] = { st: ok ? ST.QUA : ST.CHUA_CHAC };
     if (q.kind === 'manh' && S.node[q.key].st === ST.HONG) {

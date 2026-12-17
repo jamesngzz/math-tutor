@@ -125,7 +125,7 @@ test('hổng từ gốc D1: chỉ hỏi D1 (2 câu) ở nhánh đại số, mọ
 test('hổng giữa chừng H1: D1, D3, D4 qua; gốc hổng đúng là H1; H3, P2, P3 chặn; P1, P4 vẫn đo', () => {
   const { S, R } = run(withGaps(['H1']));
   assert.deepEqual(R.goc_hong, ['H1']);
-  for (const k of ['H3', 'H4', 'P2', 'P3']) assert.equal(S.node[k].st, ST.CHAN, k);
+  for (const k of ['H3', 'P2', 'P3']) assert.equal(S.node[k].st, ST.CHAN, k);
   for (const k of ['D1', 'D3', 'D4', 'P1', 'P4', 'T4', 'L1']) assert.equal(S.node[k].st, ST.QUA, k);
   assert.ok(R.phut <= G.thoi_gian_toi_da_phut);
 });

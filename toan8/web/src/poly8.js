@@ -176,7 +176,10 @@ export function parseAlg(src, vars = VARS) {
   let s = String(src ?? '')
     .replace(/<sup>\s*([^<]*?)\s*<\/sup>/gi, '^($1)') // số mũ viết bằng <sup> như đề hiển thị
     .replace(/\^\((\d+)\)/g, '^$1')
-    .replace(/[−–—]/g, '-')
+    // bàn phím tiếng Việt/IME hay sinh kí tự toàn chiều rộng: （ ） ＋ － ＊ ／ ＝ và chữ số ０–９ (founder 17/12: đừng chấm sai vì gõ)
+    .replace(/[\uFF01-\uFF5E]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/[\u00A0\u2009\u202F]/g, ' ')
+    .replace(/[−–—‐]/g, '-')
     .replace(/[×·]/g, '*')
     .replace(/[[{]/g, '(')
     .replace(/[\]}]/g, ')')
