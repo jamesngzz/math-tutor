@@ -19,7 +19,7 @@ export const GET = route(async (req: NextRequest) => {
       .not(
         'kind',
         'in',
-        '(hb,click,screen,t9_hb,t9_idle_start,t9_idle_end,t9_vis,t6_hb,t6_idle_start,t6_idle_end,t6_vis,t8_hb,t8_idle_start,t8_idle_end,t8_vis)',
+        '(hb,click,screen,t9_hb,t9_idle_start,t9_idle_end,t6_hb,t6_idle_start,t6_idle_end,t8_hb,t8_idle_start,t8_idle_end)',
       )
       .order('ts_server', { ascending: false })
       .limit(80),

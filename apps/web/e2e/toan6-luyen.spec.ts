@@ -63,14 +63,21 @@ test('tự luyện lớp 6: xem lại, dẫn từng bước, gần thạo, lưu 
   await expect(page.locator('#ys .nob').first()).toContainText('Chưa đúng');
   // đi hết các bước bằng đáp án đúng (nếu có bước)
   for (let i = 0; i < 6 && (await page.locator('.stps .stp.cur').count()); i++) {
-    const ans = await page.evaluate((i2) => {
+    const step = await page.evaluate((i2) => {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any -- hook kiểm thử
-      const c = (window as any).__t6luyen.cur;
-      return String(c.item.steps[i2].ans);
+      const s = (window as any).__t6luyen.cur.item.steps[i2];
+      return { kind: s.kind, ans: s.ans };
     }, i);
     const st = page.locator('.stps .stp.cur');
-    if (await st.locator('input').count()) await st.locator('input').first().fill(ans);
-    else await st.locator(`.opt[data-k="${ans.replace(/"/g, '\\"')}"]`).click();
+    if (step.kind === 'two') {
+      const vals = Array.isArray(step.ans) ? step.ans : String(step.ans).split(';');
+      await st.locator('input').nth(0).fill(String(vals[0]).trim());
+      await st.locator('input').nth(1).fill(String(vals[1]).trim());
+    } else if (await st.locator('input').count()) {
+      await st.locator('input').first().fill(String(step.ans));
+    } else {
+      await st.locator(`.opt[data-k="${String(step.ans).replace(/"/g, '\\"')}"]`).click();
+    }
     await st.locator('.sact button').click();
   }
   const ny = page.locator('#ny');

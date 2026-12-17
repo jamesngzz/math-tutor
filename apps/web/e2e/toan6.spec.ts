@@ -361,3 +361,35 @@ test('Toán 6 · trò chơi: chị thưởng lượt ở /chi → em lớp 6 nh�
   expect((await page.request.get('/api/grants')).status()).toBe(401);
   expect((await page.request.get('/api/me')).status()).toBe(401);
 });
+
+test('Toán 6: làm sai / chưa học hiện chi tiết câu sai và đáp án đúng ở trang kết quả', async ({
+  page,
+  browser,
+}) => {
+  test.setTimeout(120_000);
+  const code = `T6-W${Date.now() % 100000}`;
+  const password = await createStudent(browser, code);
+  await login6(page, code, password);
+  await page.locator('#cta').click();
+  await page.locator('#new').click();
+
+  // câu đầu: nhập sai (gõ '999999' nếu là ô số, hoặc chọn phương án sai nếu trắc nghiệm) rồi bỏ qua phần còn lại
+  const firstStep = await readStep(page);
+  if (firstStep.t === 'kc' && (firstStep.y.kind === 'ans' || firstStep.y.kind === 'two')) {
+    await page.locator('.yc input').first().fill('999999');
+    if ((await page.locator('.yc input').count()) > 1) await page.locator('.yc input').nth(1).fill('999999');
+    await page.locator('#chk').click();
+    if (await page.locator('.yc input').count()) {
+      await expect(page.locator('.yc input').first()).toHaveValue('');
+    }
+  }
+  for (let i = 0; i < 120; i++) {
+    if (await page.getByRole('heading', { name: 'Kết quả bài chẩn đoán' }).isVisible()) break;
+    if (await page.locator('#ds').isVisible()) await page.locator('#ds').click();
+    if (await page.locator('#skip').count()) await page.locator('#skip').click();
+    else await answer(page, await readStep(page));
+  }
+  await expect(page.getByRole('heading', { name: 'Kết quả bài chẩn đoán' })).toBeVisible();
+  await expect(page.locator('.r8rev')).toContainText('Chi tiết câu làm sai hoặc chưa làm được');
+  await expect(page.locator('.r8rev')).toContainText('Đáp án đúng:');
+});

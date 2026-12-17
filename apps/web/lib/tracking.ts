@@ -51,6 +51,7 @@ export type SessionStat = {
 
 export type Tracking = ReturnType<typeof computeTracking>;
 
+export const baseKind = (k: string) => k.replace(/^t[689]_/, '');
 const TIMELINE_SKIP = new Set(['click', 'hb', 'screen', 'check', 't9_hb', 't6_hb', 't8_hb']);
 const MAX_TIMELINE = 400;
 
@@ -76,7 +77,7 @@ export function unionMs(gaps: [number, number][], lo: number, hi: number): numbe
 
 /** Từ các sự kiện 'check' (mỗi lần bấm Kiểm tra): bao lâu mới bắt đầu gõ, sửa bao nhiêu lần. */
 export function typingStats(ev: RawEvent[]) {
-  const cs = ev.filter((e) => e.kind === 'check' && num(e.p.checks) === 1);
+  const cs = ev.filter((e) => baseKind(e.kind) === 'check' && num(e.p.checks) === 1);
   const firsts = cs
     .map((e) => e.p.first_ms)
     .filter((v): v is number => typeof v === 'number' && v >= 0)
@@ -141,21 +142,22 @@ export function computeTracking(events: RawEvent[]) {
     const gaps: [number, number][] = []; // khoảng không học: rời tab, ngồi im (có thể chồng nhau)
     gapsBySid.set(sid, gaps);
     for (const e of list) {
-      if (e.kind === 'idle_end') {
+      const bk = baseKind(e.kind);
+      if (bk === 'idle_end') {
         idleMs += num(e.p.ms);
         gaps.push([e.t - num(e.p.ms), e.t]);
-      } else if (e.kind === 'vis' && e.p.s === 'visible') {
+      } else if (bk === 'vis' && e.p.s === 'visible') {
         awayMs += num(e.p.away);
         gaps.push([e.t - num(e.p.away), e.t]);
-      } else if (e.kind === 'focus') {
+      } else if (bk === 'focus') {
         appMs += num(e.p.away);
         gaps.push([e.t - num(e.p.away), e.t]);
-      } else if (e.kind === 'log') {
+      } else if (bk === 'log') {
         answers++;
         if (e.p.ok === true) correct++;
-      } else if (e.kind === 'click') clicks++;
-      else if (e.kind === 'hb') hb++;
-      else if (e.kind === 'open' && !device)
+      } else if (bk === 'click') clicks++;
+      else if (bk === 'hb') hb++;
+      else if (bk === 'open' && !device)
         device = {
           w: num(e.p.w) || undefined,
           h: num(e.p.h) || undefined,
@@ -229,7 +231,7 @@ export function computeTracking(events: RawEvent[]) {
     dayMap.set(d, r);
   }
   for (const e of ev)
-    if (e.kind === 'award') {
+    if (baseKind(e.kind) === 'award') {
       const r = dayMap.get(vnDay(e.t));
       if (r) r.spins += num(e.p.n);
     }
@@ -258,11 +260,15 @@ export function computeTracking(events: RawEvent[]) {
   const errors: Record<string, number> = {};
   const legacyMs = legacyDeltaMs(ev.filter((e) => e.kind === 'log'));
   for (const e of ev) {
-    if (e.kind !== 'log') continue;
-    const part = partOf(e.p.d);
+    if (baseKind(e.kind) !== 'log') continue;
+    const isPrefixed = e.kind !== 'log';
+    const rawPart = isPrefixed
+      ? (e.p.node ?? e.p.part ?? e.p.sk ?? e.p.p ?? e.p.src ?? e.p.d)
+      : partOf(e.p.d);
+    const part = typeof rawPart === 'string' && rawPart ? rawPart : 'KC';
     const r = partMap.get(part) ?? {
       part,
-      name: PART_NAME[part]!,
+      name: PART_NAME[part] ?? part,
       answers: 0,
       correct: 0,
       firstTry: 0,
@@ -274,19 +280,21 @@ export function computeTracking(events: RawEvent[]) {
     };
     r.answers++;
     if (e.p.ok === true) r.correct++;
-    if (e.p.f === true) {
+    if (e.p.f === true || e.p.first === true) {
       r.firstTry++;
       if (e.p.ok === true) r.firstTryOk++;
     }
     // act (từ 14/12): thời gian làm thật, đã bỏ lúc ẩn tab và ngồi im > 20 giây. Dữ liệu cũ: phần riêng của ms legacy.
     if (typeof e.p.act === 'number') r.ms += num(e.p.act);
+    else if (isPrefixed) r.ms += num(e.p.ms);
     else {
       // dữ liệu cũ: phần riêng của dòng, trừ các khoảng ngồi im > 60 giây / rời tab / ở ứng dụng khác nằm trong đó
       const d = legacyMs.get(e) ?? 0;
       const g = gapsBySid.get(e.sid ?? `no-sid:${vnDay(e.t)}`) ?? [];
       r.ms += Math.max(0, d - unionMs(g, e.t - d, e.t));
     }
-    if (e.p.m === 'prac' || e.p.m === 'de' || e.p.m === 'dang') r.prac++;
+    if (e.p.m === 'prac' || e.p.m === 'de' || e.p.m === 'dang' || e.p.src === 'prac' || e.p.src === 'de')
+      r.prac++;
     else r.diag++;
     if (Array.isArray(e.p.e) && !isSummaryLog(e.p))
       for (const c of e.p.e) {
@@ -297,7 +305,14 @@ export function computeTracking(events: RawEvent[]) {
     partMap.set(part, r);
   }
   const order = ['KC', 'EQ', 'TK', 'HINH', 'GUIDE', 'DE'];
-  const byPart = [...partMap.values()].sort((a, b) => order.indexOf(a.part) - order.indexOf(b.part));
+  const byPart = [...partMap.values()].sort((a, b) => {
+    const ia = order.indexOf(a.part),
+      ib = order.indexOf(b.part);
+    if (ia >= 0 && ib >= 0) return ia - ib;
+    if (ia >= 0) return -1;
+    if (ib >= 0) return 1;
+    return a.part.localeCompare(b.part);
+  });
 
   // Trò chơi
   const game = {
@@ -310,13 +325,14 @@ export function computeTracking(events: RawEvent[]) {
     gifts: [] as string[],
   };
   for (const e of ev) {
-    if (e.kind === 'award') game.awarded += num(e.p.n);
-    else if (e.kind === 'spin') game.spins++;
-    else if (e.kind === 'pick') game.picks++;
-    else if (e.kind === 'skip') game.skips++;
-    else if (e.kind === 'place') game.places++;
-    else if (e.kind === 'wish' && typeof e.p.text === 'string' && e.p.text) game.wishes.push(e.p.text);
-    else if (e.kind === 'gift' && typeof e.p.name === 'string') game.gifts.push(e.p.name);
+    const bk = baseKind(e.kind);
+    if (bk === 'award') game.awarded += num(e.p.n);
+    else if (bk === 'spin') game.spins++;
+    else if (bk === 'pick') game.picks++;
+    else if (bk === 'skip') game.skips++;
+    else if (bk === 'place') game.places++;
+    else if (bk === 'wish' && typeof e.p.text === 'string' && e.p.text) game.wishes.push(e.p.text);
+    else if (bk === 'gift' && typeof e.p.name === 'string') game.gifts.push(e.p.name);
   }
 
   const sum = <K extends keyof SessionStat>(k: K) => sessions.reduce((a, s) => a + (s[k] as number), 0);
@@ -333,13 +349,13 @@ export function computeTracking(events: RawEvent[]) {
     answers: sum('answers'),
     correct: sum('correct'),
     clicks: sum('clicks'),
-    tabLeaves: ev.filter((e) => e.kind === 'vis' && e.p.s === 'hidden').length,
-    appSwitches: ev.filter((e) => e.kind === 'blur').length,
+    tabLeaves: ev.filter((e) => baseKind(e.kind) === 'vis' && e.p.s === 'hidden').length,
+    appSwitches: ev.filter((e) => baseKind(e.kind) === 'blur').length,
     appMs: sum('appMs'),
-    pastes: ev.filter((e) => e.kind === 'paste').length,
+    pastes: ev.filter((e) => baseKind(e.kind) === 'paste').length,
     typing: typingStats(ev),
-    idles: ev.filter((e) => e.kind === 'idle_start').length,
-    pauses: ev.filter((e) => e.kind === 'pause').length,
+    idles: ev.filter((e) => baseKind(e.kind) === 'idle_start').length,
+    pauses: ev.filter((e) => baseKind(e.kind) === 'pause').length,
     first: ev[0]?.t ?? null,
     last: ev[ev.length - 1]?.t ?? null,
   };

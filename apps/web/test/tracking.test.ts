@@ -147,3 +147,30 @@ describe('thời gian làm câu và mã lỗi (sửa 14/12)', () => {
     expect(r.byPart[0]!.ms).toBe(41_000);
   });
 });
+
+describe('sự kiện lớp 6, 8, 9 (tiền tố t6_/t8_/t9_)', () => {
+  it('đếm rời tab, chuyển app, dán, thời gian học và từng phần cho t8_/t6_', () => {
+    const r = computeTracking([
+      e('t8_open', 0, { w: 1440, lang: 'vi', ua: 'Chrome' }),
+      e('t8_vis', 10, { s: 'hidden' }),
+      e('t8_vis', 25, { s: 'visible', away: 15_000 }),
+      e('t8_blur', 30, {}),
+      e('t8_focus', 50, { away: 20_000 }),
+      e('t8_paste', 55, { len: 4 }),
+      e('t8_log', 60, { src: 'diag8', node: 'D1', id: 'D1-01', ok: true, ms: 12_000, e: [] }),
+      e('t8_hb', 90, {}),
+    ]);
+    expect(r.totals).toMatchObject({
+      tabLeaves: 1,
+      awayMs: 15_000,
+      appSwitches: 1,
+      appMs: 20_000,
+      pastes: 1,
+      answers: 1,
+      correct: 1,
+    });
+    expect(r.sessions[0]!.activeMs).toBe(30_000);
+    expect(r.sessions[0]!.device).toMatchObject({ w: 1440, lang: 'vi' });
+    expect(r.byPart[0]).toMatchObject({ part: 'D1', answers: 1, correct: 1, ms: 12_000 });
+  });
+});

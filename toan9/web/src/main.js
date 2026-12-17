@@ -16,6 +16,8 @@ import {
   esc,
   strip,
   ICON,
+  watchFocusAndPaste,
+  deviceInfo,
 } from './diag.js';
 import { SKILLS, SKILL, CHUONG, DIAG_MAP } from './skills.js';
 import { CARDS } from './cards.js';
@@ -314,6 +316,7 @@ setInterval(() => {
 setInterval(() => {
   if (S && !idle && !document.hidden && document.hasFocus()) ev('hb', {});
 }, 30e3);
+watchFocusAndPaste(() => !!S, ev);
 // mỗi lần em trả lời một câu (giống 'log' của Toán 7)
 function log(o) {
   S.nlogs = (S.nlogs || 0) + 1;
@@ -372,7 +375,7 @@ async function boot() {
     save();
   } else if (!r.body.state) save();
   else backup(false);
-  ev('open', { rev: REV });
+  ev('open', { ...deviceInfo(), rev: REV });
   home();
 }
 function login(msg = '') {

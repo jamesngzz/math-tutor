@@ -1188,3 +1188,56 @@ window.__t9 = {
   },
   summary,
 };
+
+/**
+ * Theo dõi chuyển sang ứng dụng khác (blur/focus khi tab vẫn mở) và dán (paste) vào ô nhập liệu.
+ * Đợi 80ms sau blur rồi mới ghi để phân biệt chuyển tab (visibilitychange: hidden) với chuyển sang app khác.
+ */
+export function watchFocusAndPaste(hasUser, emit) {
+  let blurAt = 0;
+  let blurTimer = null;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && blurTimer) {
+      clearTimeout(blurTimer);
+      blurTimer = null;
+      blurAt = 0;
+    }
+  });
+  window.addEventListener('blur', () => {
+    if (!hasUser() || document.hidden || blurTimer) return;
+    const at = Date.now();
+    blurTimer = setTimeout(() => {
+      blurTimer = null;
+      if (hasUser() && !document.hidden) {
+        blurAt = at;
+        emit('blur', {});
+      }
+    }, 80);
+  });
+  window.addEventListener('focus', () => {
+    if (blurTimer) {
+      clearTimeout(blurTimer);
+      blurTimer = null;
+    }
+    if (blurAt && hasUser()) emit('focus', { away: Date.now() - blurAt });
+    blurAt = 0;
+  });
+  document.addEventListener(
+    'paste',
+    (e) => {
+      const t = e.target;
+      if (!hasUser() || !t || t.tagName !== 'INPUT') return;
+      emit('paste', { len: ((e.clipboardData && e.clipboardData.getData('text')) || '').length });
+    },
+    true,
+  );
+}
+
+export const deviceInfo = () => ({
+  ua: navigator.userAgent.slice(0, 160),
+  w: window.screen?.width,
+  h: window.screen?.height,
+  vw: window.innerWidth,
+  vh: window.innerHeight,
+  lang: navigator.language,
+});

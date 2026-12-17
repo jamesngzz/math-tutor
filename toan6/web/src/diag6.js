@@ -213,7 +213,7 @@ const KEYS6 = ['−', ';', '^', '/'];
 // Giống nhau ở MỌI ô trả lời (A10): ô nhập + "?" + một hàng ký hiệu + nút "Không có giá trị nào".
 // Dùng chung cho luyện đề (de6.js): yInputHTML6, yReader6, yShown6, yMsg6.
 const ansHTML6 = () =>
-  `<div class="ansbox"><div class="arow"><input class="inp wide" id="i0" autocomplete="off" placeholder="Đáp án của em" aria-label="Đáp án của em"><button class="btn sm ahelpb" type="button" aria-expanded="false" aria-label="Cách gõ đáp án" title="Cách gõ đáp án">?</button></div><div class="atools"><div class="fix keys" role="group" aria-label="Ký hiệu">${KEYS6.map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="fix chips"><button class="chip tog" type="button" data-b="${NONE}" aria-pressed="false">Không có giá trị nào</button></div></div><div class="ahelp small" hidden>${ANS_HELP6}</div></div>`;
+  `<div class="ansbox"><div class="arow"><input class="inp wide" id="i0" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Đáp án của em" aria-label="Đáp án của em"><button class="btn sm ahelpb" type="button" aria-expanded="false" aria-label="Cách gõ đáp án" title="Cách gõ đáp án">?</button></div><div class="atools"><div class="fix keys" role="group" aria-label="Ký hiệu">${KEYS6.map((k) => `<button class="btn sm key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="fix chips"><button class="chip tog" type="button" data-b="${NONE}" aria-pressed="false">Không có giá trị nào</button></div></div><div class="ahelp small" hidden>${ANS_HELP6}</div></div>`;
 function wireAns6(root) {
   let btn = null;
   const inp = root.querySelector('#i0');
@@ -372,7 +372,7 @@ function wireOrder(root, y) {
   return () => items().map((li) => y.items[+li.dataset.i]);
 }
 const twoHTML = (y) =>
-  `<div class="two">${y.labels.map((l, i) => `<label>${esc(l)} <input class="inp" id="t${i}" autocomplete="off"></label>`).join('')}</div><div class="small mut">${ANS_HELP6}</div>`;
+  `<div class="two">${y.labels.map((l, i) => `<label>${esc(l)} <input class="inp" id="t${i}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></label>`).join('')}</div><div class="small mut">${ANS_HELP6}</div>`;
 
 export function yInputHTML6(y) {
   if (y.kind === 'ans') return ansHTML6();
@@ -390,9 +390,34 @@ export function yReader6(card, root, y, hinh) {
   if (y.kind === 'order') return wireOrder(root, y);
   return () => [0, 1].map((i) => root.querySelector('#t' + i).value);
 }
+export function blurActive6() {
+  if (document.activeElement && typeof document.activeElement.blur === 'function')
+    document.activeElement.blur();
+}
+export function focusInput6(root) {
+  const fi = root && root.querySelector('input');
+  if (fi) setTimeout(() => fi.isConnected && fi.focus(), 0);
+}
+export function wireEnter6(root, go) {
+  if (!root) return;
+  root.querySelectorAll('input').forEach(
+    (i) =>
+      (i.onkeydown = (e) => {
+        if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) {
+          e.preventDefault();
+          go();
+        }
+      }),
+  );
+}
+
 const optText = (y, k) => {
   const o = y.opts.find((z) => z.k === k);
   return o ? strip(o.t) : String(k);
+};
+const optRich = (y, k) => {
+  const o = y.opts.find((z) => z.k === k);
+  return rich(o ? o.t : String(k));
 };
 export const yShown6 = (y, a) =>
   y.kind === 'ans'
@@ -440,6 +465,7 @@ function kcUnit(u, head) {
     next();
   };
   const render = () => {
+    blurActive6();
     let j = 0;
     while (it.ys[j] && res[j] !== undefined) j++;
     if (!it.ys[j]) return finish(Object.values(res).every((z) => z === 'ok') ? 'ok' : 'no');
@@ -499,12 +525,8 @@ function kcUnit(u, head) {
       render();
     };
     $('chk').onclick = go;
-    root.querySelectorAll('input').forEach(
-      (i) =>
-        (i.onkeydown = (e) => {
-          if (e.key === 'Enter') go();
-        }),
-    );
+    wireEnter6(root, go);
+    focusInput6(root);
   };
   render();
 }
@@ -524,6 +546,7 @@ function baiUnit(u, head) {
   const res = (u.res = u.res || {}); // lab → 'ok' | 'ok2' | 'no' | 'skip'
   let tries = 0;
   const render = () => {
+    blurActive6();
     let j = 0;
     while (B.ys[j] && res[B.ys[j].lab] !== undefined) j++;
     const y = B.ys[j];
@@ -599,18 +622,15 @@ function baiUnit(u, head) {
       fin('no');
     };
     $('chk').onclick = go;
-    root.querySelectorAll('input').forEach(
-      (i) =>
-        (i.onkeydown = (e) => {
-          if (e.key === 'Enter') go();
-        }),
-    );
+    wireEnter6(root, go);
+    focusInput6(root);
   };
   render();
 }
 
 // ---------- Phần 3: tìm lỗi trình bày ----------
 function tbUnit(u, head) {
+  blurActive6();
   const it = item6(u.id);
   const rows = [];
   it.lines.forEach((l, i) => {
@@ -721,7 +741,130 @@ export const CUM6 = [
   ['Số nguyên', /^Z\d/],
   ['Hình & đối xứng', /^[HDT]\d/],
 ];
+function rightY6HTML(y) {
+  if (y.kind === 'ans') {
+    const v = y.ans === 'NONE' ? 'Không có giá trị nào' : rich(String(y.ans));
+    return `<b>${v}</b>${y.unit ? ' ' + esc(y.unit) : ''}`;
+  }
+  if (y.kind === 'choice') return `<b>${optRich(y, y.ans)}</b>`;
+  if (y.kind === 'multi' || y.kind === 'pick')
+    return `<b>${(Array.isArray(y.ans) ? y.ans : []).map((k) => optRich(y, k)).join('; ')}</b>`;
+  if (y.kind === 'two') {
+    const lbs = y.labels || [];
+    const arr = Array.isArray(y.ans) ? y.ans : [];
+    return arr.map((v, i) => `${lbs[i] ? esc(lbs[i]) + ' ' : ''}<b>${rich(String(v))}</b>`).join(' · ');
+  }
+  if (y.kind === 'order')
+    return (Array.isArray(y.ans) ? y.ans : []).map((s, i) => `${i + 1}) ${rich(String(s))}`).join(' → ');
+  return `<b>${rich(String(y.ans))}</b>`;
+}
+function tb6LocText(loc) {
+  if (!loc) return '';
+  if (loc === 'G0') return 'trước dòng 1';
+  if (loc[0] === 'G') return `sau dòng ${loc.slice(1)}`;
+  return `dòng ${+loc.slice(1) + 1}`;
+}
+function rightTb6HTML(it) {
+  if (!it.bad) return '<b>Lời giải đủ điểm</b>';
+  return `<b>Bị trừ điểm</b> (${esc((it.loc || []).map(tb6LocText).join(' hoặc '))}) · Lỗi: ${esc(TBLIST6[it.type] || '')}`;
+}
+function studentTb6HTML(a) {
+  if (!a || typeof a !== 'object') return esc(String(a ?? ''));
+  if (!a.bad) return 'Đủ điểm';
+  const parts = ['Bị trừ điểm'];
+  if (a.loc) parts.push(tb6LocText(a.loc));
+  if (a.type) parts.push(a.type);
+  return esc(parts.join(' · '));
+}
+function wrongReview6HTML(R) {
+  const L = (S && S.logs) || [];
+  const cards = [];
+  const kcGroups = new Map();
+  for (const z of L) {
+    if (z.p !== 'kc') continue;
+    const key = `${z.k}|${z.id}|${z.att || 0}`;
+    if (!kcGroups.has(key)) kcGroups.set(key, { k: z.k, id: z.id, att: z.att || 0, logs: [] });
+    kcGroups.get(key).logs.push(z);
+  }
+  for (const g of kcGroups.values()) {
+    if (g.logs.every((z) => z.ok && !z.skip)) continue;
+    const it = item6(g.id);
+    if (!it) continue;
+    const st = R.kc[g.k] && R.kc[g.k].st;
+    const [cls, badge] =
+      st === 'help'
+        ? ['no', 'Hổng']
+        : st === 'self'
+          ? ['mid', g.att ? 'Chưa chắc (sai câu hỏi thêm)' : 'Chưa chắc']
+          : st === 'unk'
+            ? ['no', 'Chưa học / bỏ qua']
+            : ['no', 'Cần xem lại'];
+    const detail = it.ys
+      .map((y, idx) => {
+        const logY =
+          (y.lab ? g.logs.find((z) => z.y === y.lab && !z.skip) : null) ||
+          g.logs[idx] ||
+          (g.logs[0] && g.logs[0].skip ? g.logs[0] : null);
+        const ask =
+          y.ask || (it.ys.length > 1 && y.lab) ? `<div class="r8ask">${lab(y)}${y.ask || ''}</div>` : '';
+        const mine =
+          logY && logY.skip
+            ? '<div class="r8ans no"><b>Em làm:</b> Bấm "Em chưa học phần này"</div>'
+            : logY
+              ? `<div class="r8ans ${logY.ok ? 'ok' : 'no'}"><b>Em trả lời:</b> ${rich(String(logY.a ?? ''))}</div>`
+              : '';
+        return `<div class="r8y">${ask}${mine}<div class="r8ans ok"><b>Đáp án đúng:</b> ${rightY6HTML(y)}</div></div>`;
+      })
+      .join('');
+    cards.push(`<article class="r8q">
+      <div class="r8qhead"><span class="r8badge ${cls}">${badge}</span><b>Phần 1 · ${esc(MANH6[g.k] || g.k)}</b><span class="small mut">${esc(it.id)}</span></div>
+      ${it.de ? `<div class="qq">${it.de}</div>` : ''}${it.fig ? fig(it.fig) : ''}${detail}
+    </article>`);
+  }
+  for (const u of (S && S.plan) || []) {
+    if (u.t !== 'bai') continue;
+    const B = item6(u.id);
+    if (!B) continue;
+    const ysR = R.bai[u.k] || {};
+    const badYs = B.ys.filter((y) => {
+      const yr = ysR[y.lab || '-'];
+      return yr && yr.st && yr.st !== 'ok';
+    });
+    if (!badYs.length) continue;
+    const detail = badYs
+      .map((y) => {
+        const yr = ysR[y.lab || '-'];
+        const cls = yr.st === 'ok2' ? 'mid' : 'no';
+        const mine =
+          yr.st === 'skip'
+            ? '<div class="r8ans no"><b>Em làm:</b> Bấm "Em chưa làm được ý này"</div>'
+            : `<div class="r8ans ${cls}"><b>Em trả lời:</b> ${yr.tries.map((z) => rich(String(z.a ?? ''))).join(' → ')}</div>`;
+        return `<div class="r8y"><div class="r8ask">${lab(y)}${y.ask || ''} <span class="small mut">(${YST[yr.st][0]})</span></div>${mine}<div class="r8ans ok"><b>Đáp án đúng:</b> ${rightY6HTML(y)}</div></div>`;
+      })
+      .join('');
+    cards.push(`<article class="r8q">
+      <div class="r8qhead"><span class="r8badge ${badYs.some((y) => ysR[y.lab || '-'].st !== 'ok2') ? 'no' : 'mid'}">Phần 2 · Bài kiểu đề</span><b>${esc((BAITITLE[u.k] || u.k).split('·')[0].trim())}</b><span class="small mut">${esc(B.id)}</span></div>
+      ${B.de ? `<div class="qq">${B.de}</div>` : ''}${B.fig ? fig(B.fig) : ''}${detail}
+    </article>`);
+  }
+  for (const z of R.tb || []) {
+    if (z.ok) continue;
+    const it = item6(z.id);
+    if (!it) continue;
+    cards.push(`<article class="r8q">
+      <div class="r8qhead"><span class="r8badge no">Phần 3 · Tìm lỗi trình bày</span><b>${esc(it.bad ? TBLIST6[it.type] : 'Lời giải đủ điểm')}</b><span class="small mut">${esc(it.id)}</span></div>
+      ${it.de ? `<div class="qq">${it.de}</div>` : ''}${it.fig ? fig(it.fig) : ''}
+      <ol class="r8lines">${it.lines.map((l) => `<li>${l}</li>`).join('')}</ol>
+      <div class="r8ans no"><b>Em trả lời:</b> ${studentTb6HTML(z.a)}</div>
+      <div class="r8ans ok"><b>Đáp án đúng:</b> ${rightTb6HTML(it)}</div>
+    </article>`);
+  }
+  if (!cards.length) return '';
+  return `<section class="card r8rev"><h2>Chi tiết câu làm sai hoặc chưa làm được (${cards.length} mục)</h2><p class="small mut">Chị và em xem lại từng câu chưa đúng ngay lần đầu cùng đáp án đúng bên dưới.</p>${cards.join('')}</section>`;
+}
+
 function result() {
+  blurActive6();
   const R = summary6();
   const mins = Math.round((S.active || 0) / 60000);
   const nst = (st) => KC_SLOTS.filter((k) => R.kc[k].st === st).length;
@@ -754,7 +897,8 @@ function result() {
   <div class="pills" style="margin-top:12px"><span class="pill">Phần 1: <b>${nst('ok')}</b> chắc</span><span class="pill"><b>${nst('self')}</b> chưa chắc</span><span class="pill"><b>${nst('help')}</b> hổng</span><span class="pill"><b>${nst('unk')}</b> chưa học</span></div></div></section>
   <div class="legend" style="margin:10px 0"><span><i class="dot ok"></i>chắc / đúng ngay</span><span><i class="dot mid"></i>chưa chắc</span><span><i class="dot no"></i>hổng / sai</span><span><i class="dot unk"></i>chưa học</span></div>
   <div class="rgrid r3">${CUM6.map(cum).join('')}</div>
-  <div class="card"><h2>Phần 3 · Tìm lỗi trình bày</h2>${R.tb.map((z) => `<div class="small yrow"><span class="dot sm ${z.ok ? 'ok' : z.okV ? 'mid' : 'no'}"></span>${z.ans.bad ? esc(z.ans.type) : 'Lời giải đủ điểm'}: ${z.ok ? 'em nhận ra đúng' : !z.okV ? (z.ans.bad ? 'em cho là đủ điểm' : 'em cho là bị trừ điểm') : !z.okL ? 'em thấy bị trừ nhưng chỉ sai chỗ' : 'em chỉ đúng chỗ nhưng sai loại lỗi'}</div>`).join('')}</div>`;
+  <div class="card"><h2>Phần 3 · Tìm lỗi trình bày</h2>${R.tb.map((z) => `<div class="small yrow"><span class="dot sm ${z.ok ? 'ok' : z.okV ? 'mid' : 'no'}"></span>${z.ans.bad ? esc(z.ans.type) : 'Lời giải đủ điểm'}: ${z.ok ? 'em nhận ra đúng' : !z.okV ? (z.ans.bad ? 'em cho là đủ điểm' : 'em cho là bị trừ điểm') : !z.okL ? 'em thấy bị trừ nhưng chỉ sai chỗ' : 'em chỉ đúng chỗ nhưng sai loại lỗi'}</div>`).join('')}</div>
+  ${wrongReview6HTML(R)}`;
 }
 
 window.__t6 = {

@@ -40,19 +40,26 @@ test('toán 8: em mất gốc bấm "chưa làm được" → dò nền lớp 7 
   await login8(page, code, pw);
   await page.locator('#cta').click();
   await page.locator('#go').click();
-  // câu đầu: gõ một đáp án → không có chữ đúng/sai nào
-  await page.locator('.yc input').first().fill('1');
-  await page.locator('#chk').click();
+  // câu đầu: gõ "xy" rồi Enter → sang câu sau ô nhập phải trống, và không có chữ đúng/sai nào
+  await page.locator('.yc input').first().fill('xy');
+  await page.locator('.yc input').first().press('Enter');
   await expect(page.locator('body')).not.toContainText('Chưa đúng');
+  if (await page.locator('.yc input').count()) {
+    await expect(page.locator('.yc input').first()).toHaveValue('');
+  }
   for (let i = 0; i < 80 && !(await page.locator('#home').count()); i++) {
     await page.locator('#idk').click();
   }
   await expect(page.locator('h1')).toContainText('Em đã làm xong');
   await expect(page.locator('.r8c.no').first()).toContainText('D1');
   await expect(page.locator('body')).toContainText('Kiến thức nền lớp 7');
+  await expect(page.locator('.r8rev')).toContainText('Em trả lời: xy');
+  await expect(page.locator('.r8rev')).toContainText('Đáp án đúng:');
   await page.waitForTimeout(2500);
   await page.reload();
   await expect(page.locator('#cta')).toContainText('Xem kết quả');
+  await page.locator('#cta').click();
+  await expect(page.locator('.r8rev')).toContainText('Em trả lời: xy');
 
   // trang chị (/chi) thấy học sinh lớp 8: Bài chẩn đoán lớp 8 xong, số câu và từng câu trả lời
   const chi = await browser.newPage();
@@ -66,6 +73,19 @@ test('toán 8: em mất gốc bấm "chưa làm được" → dò nền lớp 7 
   await expect(chi.locator('.kpi')).toContainText('Xong');
   await expect(chi.locator('.kpi')).toContainText('Kết quả dò gốc');
   await expect(chi.locator('table')).toContainText('D1 ·');
+
+  // mô phỏng rời tab & quay lại ở trang em → kiểm tra /chi/theo-doi hiển thị số lần rời tab của lớp 8
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'hidden', { configurable: true, get: () => true });
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' });
+    document.dispatchEvent(new Event('visibilitychange'));
+    Object.defineProperty(document, 'hidden', { configurable: true, get: () => false });
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'visible' });
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await page.waitForTimeout(4500); // đợi flush sự kiện
+  await chi.goto(`/chi/theo-doi?em=${encodeURIComponent(code)}`);
+  await expect(chi.locator('.kpi')).toContainText(/Rời tab[12] lần/);
   await chi.close();
 });
 

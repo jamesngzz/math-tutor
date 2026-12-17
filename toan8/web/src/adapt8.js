@@ -143,9 +143,16 @@ export function next(G, BANK, S) {
  * Ghi kết quả câu vừa làm. ok = đúng ngay (lần đầu). skip = "chưa làm được" (tính như sai).
  * ma = mã lỗi của đáp án sai khớp (dap_an_sai[].ma), để báo cáo nói em sai vì sao.
  */
-export function record(G, S, q, { ok, ms, ma }) {
+export function record(G, S, q, { ok, ms, ma, ans }) {
   S.t += ms != null ? ms / 60000 : q.item.phut || 1;
-  S.log.push({ kind: q.kind, key: q.key, id: q.item.id, ok: !!ok, ma: ma || null });
+  S.log.push({
+    kind: q.kind,
+    key: q.key,
+    id: q.item.id,
+    ok: !!ok,
+    ma: ma || null,
+    ...(ans && ans.length ? { ans } : {}),
+  });
   if (ma) {
     S.loi = S.loi || {};
     (S.loi[q.key] = S.loi[q.key] || []).push(ma);

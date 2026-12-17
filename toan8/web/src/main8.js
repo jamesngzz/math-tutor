@@ -5,7 +5,7 @@
 // localStorage, kênh giữa các tab và tiền tố sự kiện: gộp khi 409, bản dự phòng localStorage, keepalive khi rời trang,
 // tín hiệu "đang học", hàng chờ sự kiện theo mã em. Gộp hai bản trạng thái: merge6.js (mergeT9 cho phần chẩn đoán +
 // nlogs; bài chẩn đoán ở S.d8 gộp bằng merge8.js).
-import { ICON, esc } from '../../../toan9/web/src/diag.js';
+import { ICON, esc, watchFocusAndPaste, deviceInfo } from '../../../toan9/web/src/diag.js';
 import { diag8Mount, diagStarted, V8 } from './diag8.js';
 import { mergeT8 } from './merge8.js';
 
@@ -286,6 +286,7 @@ setInterval(() => {
 setInterval(() => {
   if (S && !idle && !document.hidden && document.hasFocus()) ev('hb', {});
 }, 30e3);
+watchFocusAndPaste(() => !!S, ev);
 // mỗi lần em trả lời một câu (giống 'log' của Toán 7)
 function log(o) {
   S.nlogs = (S.nlogs || 0) + 1;
@@ -332,7 +333,7 @@ async function boot() {
     save();
   } else if (!r.body.state) save();
   else backup(false);
-  ev('open', { rev: REV });
+  ev('open', { ...deviceInfo(), rev: REV });
   home();
 }
 function login(msg = '') {

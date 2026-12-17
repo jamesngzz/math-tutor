@@ -570,3 +570,72 @@ table.rw td {
     display: none;
   }
 }
+
+/* chi tiết câu sai / chưa làm được ở trang kết quả (dùng chung Toán 6 và Toán 8) */
+.r8rev {
+  margin: 16px 0;
+}
+.r8q {
+  border: 1px solid #d6e1d9;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 12px;
+  background: #fafcfa;
+}
+.r8qhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.r8qhead .mut {
+  margin-left: auto;
+}
+.r8badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.r8badge.no {
+  background: #fdecea;
+  color: #a92b1e;
+}
+.r8badge.mid {
+  background: #fef4e3;
+  color: #9e610c;
+}
+.r8y {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #d6e1d9;
+}
+.r8ask {
+  margin-bottom: 4px;
+}
+.r8ans {
+  padding: 5px 9px;
+  border-radius: 8px;
+  margin-top: 4px;
+  font-size: 0.95rem;
+}
+.r8ans.no {
+  background: #fdecea;
+  color: #7f1f15;
+}
+.r8ans.mid {
+  background: #fef4e3;
+  color: #824d05;
+}
+.r8ans.ok {
+  background: #e9f5ed;
+  color: #135d33;
+}
+.r8lines {
+  margin: 6px 0 8px;
+  padding-left: 22px;
+}
+.r8lines li {
+  margin: 2px 0;
+}

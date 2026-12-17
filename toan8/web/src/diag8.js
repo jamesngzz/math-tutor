@@ -4,7 +4,15 @@
 // Câu nhiều ý: các ý hiện lần lượt; câu tính là "đúng" khi mọi ý đúng. Kết quả cuối bài: mảnh chắc / chưa chắc / hổng,
 // nền lớp 7 cần ôn — chị xem cùng em.
 import { ICON, esc, strip, rich, fig, choiceHTML, wireChoice } from '../../../toan9/web/src/diag.js';
-import { yInputHTML6, yReader6, yShown6, yMsg6 } from '../../../toan6/web/src/diag6.js';
+import {
+  yInputHTML6,
+  yReader6,
+  yShown6,
+  yMsg6,
+  blurActive6,
+  focusInput6,
+  wireEnter6,
+} from '../../../toan6/web/src/diag6.js';
 import { next, record, report, newState, ST } from './adapt8.js';
 import { y8, gradeY8, gradeTb, solution8, solutionTb } from './core8.js';
 import { chartSVG, tableHTML } from './chart8.js';
@@ -69,7 +77,7 @@ function run() {
   if (!D.q) {
     const q = next(G8, BANK8, D.A);
     if (!q) return finish();
-    D.q = { id: q.item.id, kind: q.kind, key: q.key, yi: 0, oks: [], t0: Date.now() };
+    D.q = { id: q.item.id, kind: q.kind, key: q.key, yi: 0, oks: [], ans: [], t0: Date.now() };
     H.save(D);
   }
   const it = byId(D.q.id);
@@ -102,7 +110,7 @@ const askOf = (t) =>
 const ALG_HELP = 'Gõ lũy thừa bằng dấu ^ (ví dụ x^2). Có thể dùng các nút bên dưới.';
 const ALG_KEYS = ['^', '(', ')', '−', '+', '·'];
 const algHTML = () =>
-  `<div class="ansrow"><input class="inp" id="a0" autocomplete="off" spellcheck="false" placeholder="Biểu thức của em"></div><div class="keys">${ALG_KEYS.map((k) => `<button class="key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="small mut">${ALG_HELP}</div><div class="small apv" aria-live="polite"></div>`;
+  `<div class="ansrow"><input class="inp" id="a0" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Biểu thức của em"></div><div class="keys">${ALG_KEYS.map((k) => `<button class="key" type="button" data-k="${k}">${k}</button>`).join('')}</div><div class="small mut">${ALG_HELP}</div><div class="small apv" aria-live="polite"></div>`;
 const supify = (s) =>
   esc(s)
     .replace(/\^\(([^)]*)\)/g, '<sup>$1</sup>')
@@ -164,6 +172,8 @@ function tbReader(root) {
 }
 
 function show(it) {
+  // Kết thúc IME / bỏ focus ô câu trước trước khi thay DOM, tránh chữ đang gõ dở (như "xy") rơi sang ô câu sau.
+  blurActive6();
   const q = D.q;
   const isTb = !!it.tb;
   const ys = isTb ? [] : it.y.map(y8);
@@ -180,24 +190,26 @@ function show(it) {
   const root = card.querySelector('.yc');
   const read = isTb ? tbReader(root) : y.kind === 'alg' ? wireAlg(root) : yReader6(card, root, y, it.hinh);
   CUR = { id: it.id, kind: isTb ? 'tb' : y.kind, sol: isTb ? solutionTb(it.tb) : solution8(y) };
-  const fi = root.querySelector('input');
-  if (fi) fi.focus();
+  focusInput6(root);
   const tY = Date.now();
   const answer = (g, a, skip) => {
     const ms = Date.now() - tY;
+    const shown = skip ? null : isTb ? a : y.kind === 'alg' ? String(a) : yShown6(y, a);
     H.log({
       src: 'diag8',
       id: it.id,
       node: q.key,
       kind: q.kind,
       y: isTb ? 'tb' : q.yi,
-      a: skip ? null : isTb ? a : y.kind === 'alg' ? String(a) : yShown6(y, a),
+      a: shown,
       ok: !!(g && g.ok),
       skip: !!skip,
       e: g ? g.e : [],
       ms,
     });
     q.oks.push(!!(g && g.ok) && !skip);
+    q.ans = q.ans || [];
+    q.ans.push({ y: isTb ? 'tb' : q.yi, a: shown, ok: !!(g && g.ok) && !skip, skip: !!skip });
     q.yi++;
     if (skip || isTb || q.yi >= ys.length) {
       // xong câu: ghi vào cây (adapt8). Bỏ qua một ý = câu chưa làm được.
@@ -207,7 +219,7 @@ function show(it) {
         G8,
         D.A,
         { kind: q.kind, key: q.key, item: it },
-        { ok, ms: Math.min(Date.now() - q.t0, 5 * 60e3), ma },
+        { ok, ms: Math.min(Date.now() - q.t0, 5 * 60e3), ma, ans: q.ans },
       );
       D.q = null;
     }
@@ -231,12 +243,7 @@ function show(it) {
   $('chk').onclick = go;
   $('idk').onclick = () => answer(null, null, true);
   $('out').onclick = () => H.exit();
-  root.querySelectorAll('input').forEach(
-    (i) =>
-      (i.onkeydown = (e) => {
-        if (e.key === 'Enter') go();
-      }),
-  );
+  wireEnter6(root, go);
 }
 
 function finish() {
@@ -249,6 +256,111 @@ function finish() {
 }
 
 // ---------- kết quả (em và chị cùng xem) ----------
+function rightYHTML(y) {
+  if (y.kieu === 'alg') return `<b>${supify(String(y.dap_an))}</b>`;
+  if (y.kieu === 'ans') {
+    const v = y.dap_an === 'NONE' ? 'Không có giá trị nào' : rich(String(y.dap_an));
+    return `<b>${v}</b>${y.don_vi ? ' ' + esc(y.don_vi) : ''}`;
+  }
+  if (y.kieu === 'multi')
+    return `<b>${(Array.isArray(y.dap_an) ? y.dap_an : []).map((x) => rich(String(x))).join('; ')}</b>`;
+  if (y.kieu === 'two') {
+    const lbs = y.nhan_o || y.nhan_hai || [];
+    const arr = Array.isArray(y.dap_an) ? y.dap_an : [];
+    return arr.map((v, i) => `${lbs[i] ? esc(lbs[i]) + ' ' : ''}<b>${rich(String(v))}</b>`).join(' · ');
+  }
+  if (y.kieu === 'order') {
+    const T = Object.fromEntries(Array.isArray(y.dong) && Array.isArray(y.dong[0]) ? y.dong : []);
+    const seq = (Array.isArray(y.dap_an) ? y.dap_an : String(y.dap_an).split(';')).map(
+      (k) => T[String(k).trim()] ?? String(k).trim(),
+    );
+    return seq.map((s, i) => `${i + 1}) ${rich(s)}`).join(' → ');
+  }
+  return `<b>${rich(String(y.dap_an))}</b>`;
+}
+function tbLocText(loc) {
+  if (!loc) return '';
+  if (loc === 'G0') return 'trước dòng 1';
+  if (loc[0] === 'G') return `sau dòng ${loc.slice(1)}`;
+  return `dòng ${+loc.slice(1) + 1}`;
+}
+function rightTbHTML(tb) {
+  if (!(tb.loai > 0)) return '<b>Lời giải đủ điểm</b>';
+  const loc = tb.thieu ? 'G' + (tb.dong_loi ?? 0) : 'L' + ((tb.dong_loi ?? 1) - 1);
+  return `<b>Bị trừ điểm</b> (${esc(tbLocText(loc))}) · Lỗi: ${esc(TBL8[String(tb.loai)] || '')}`;
+}
+function studentTbHTML(a) {
+  if (!a || typeof a !== 'object') return esc(String(a ?? ''));
+  if (!a.bad) return 'Đủ điểm';
+  const parts = ['Bị trừ điểm'];
+  if (a.loc) parts.push(tbLocText(a.loc));
+  if (a.type) parts.push(TBL8[String(a.type)] || `loại ${a.type}`);
+  return esc(parts.join(' · '));
+}
+function statusOfEntry(e) {
+  if (e.kind === 'nen') {
+    const st = D.A.node[e.key]?.st;
+    return st === ST.HONG ? ['no', 'Nền lớp 7 cần ôn'] : ['mid', 'Nền lớp 7 chưa chắc'];
+  }
+  if (e.kind === 'bai') return ['no', 'Bài kiểu đề'];
+  if (e.kind === 'tb') return ['no', 'Tìm lỗi trình bày'];
+  const st = D.A.node[e.key]?.st;
+  if (st === ST.HONG) return ['no', 'Cần ôn trước'];
+  if (st === ST.CHUA_CHAC) return ['mid', 'Chưa chắc'];
+  return ['no', 'Sai ở câu hỏi thêm'];
+}
+function wrongReviewHTML() {
+  const wrong = (D.A.log || []).filter((e) => !e.ok);
+  if (!wrong.length) return '';
+  const cards = wrong
+    .map((e) => {
+      const it = byId(e.id);
+      if (!it) return '';
+      const [cls, badge] = statusOfEntry(e);
+      const title =
+        e.kind === 'bai'
+          ? `${esc(e.key.replace(/^BAI:/, ''))} · Bài kiểu đề`
+          : e.kind === 'tb'
+            ? 'Tìm lỗi trình bày'
+            : `${esc(e.key)} · ${esc(nodeName(e.key))}`;
+      const saved = Array.isArray(e.ans) ? e.ans : null;
+      let detail = '';
+      if (it.tb) {
+        const s = saved && saved[0];
+        const mine = !s
+          ? ''
+          : s.skip
+            ? '<div class="r8ans no"><b>Em làm:</b> Bấm "Em chưa làm được"</div>'
+            : `<div class="r8ans no"><b>Em trả lời:</b> ${studentTbHTML(s.a)}</div>`;
+        detail = `<ol class="r8lines">${it.tb.dong.map((l) => `<li>${rich(l)}</li>`).join('')}</ol>
+          ${mine}<div class="r8ans ok"><b>Đáp án đúng:</b> ${rightTbHTML(it.tb)}</div>`;
+      } else if (it.y) {
+        detail = it.y
+          .map((y, idx) => {
+            const s = saved ? saved.find((z) => z.y === idx) : null;
+            if (saved && !s) return '';
+            const ask = y.hoi
+              ? `<div class="r8ask">${it.y.length > 1 ? `<b>Ý ${idx + 1}.</b> ` : ''}${rich(askOf(y.hoi))}</div>`
+              : '';
+            const mine = !s
+              ? ''
+              : s.skip
+                ? '<div class="r8ans no"><b>Em làm:</b> Bấm "Em chưa làm được"</div>'
+                : `<div class="r8ans ${s.ok ? 'ok' : 'no'}"><b>Em trả lời:</b> ${y.kieu === 'alg' ? supify(String(s.a ?? '')) : rich(String(s.a ?? ''))}</div>`;
+            const right = `<div class="r8ans ok"><b>Đáp án đúng:</b> ${rightYHTML(y)}</div>`;
+            return `<div class="r8y">${ask}${mine}${right}</div>`;
+          })
+          .join('');
+      }
+      return `<article class="r8q">
+        <div class="r8qhead"><span class="r8badge ${cls}">${badge}</span><b>${title}</b><span class="small mut">${esc(it.id)}</span></div>
+        ${it.de ? `<div class="qq">${rich(it.de)}</div>` : ''}${figs(it)}${detail}
+      </article>`;
+    })
+    .join('');
+  return `<section class="card r8rev"><h2>Chi tiết câu làm sai hoặc chưa làm được (${wrong.length} câu)</h2><p class="small mut">Chị và em xem lại từng câu chưa đúng cùng đáp án đúng bên dưới.</p>${cards}</section>`;
+}
+
 function result() {
   narrow(false);
   CUR = null;
@@ -275,6 +387,7 @@ function result() {
   ${R.chan.length ? block('unk', 'Chưa kiểm tra', 'Các phần này cần phần bên dưới chắc trước, nên máy chưa hỏi.', R.chan, chanBy) : ''}
   ${R.het_gio.length ? block('unk', 'Hết giờ, chưa hỏi tới', '', R.het_gio) : ''}
   </div>
+  ${wrongReviewHTML()}
   <div class="row"><button class="btn pri" id="home">Về trang chủ</button></div>`;
   $('home').onclick = () => H.exit();
 }

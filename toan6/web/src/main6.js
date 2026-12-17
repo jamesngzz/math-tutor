@@ -4,7 +4,7 @@
 // localStorage, kênh giữa các tab và tiền tố sự kiện: gộp khi 409, bản dự phòng localStorage, keepalive khi rời trang,
 // tín hiệu "đang học", hàng chờ sự kiện theo mã em. Gộp hai bản trạng thái: merge6.js (mergeT9 cho phần chẩn đoán +
 // nlogs, mergeGame cho trò chơi "Đội hình trong mơ" ở S.game, port từ lớp 7: game6.js).
-import { ICON, esc } from '../../../toan9/web/src/diag.js';
+import { ICON, esc, watchFocusAndPaste, deviceInfo } from '../../../toan9/web/src/diag.js';
 import { diag6Mount, diagProgress, PARTS6, summary6 } from './diag6.js';
 import { mergeT6 } from './merge6.js';
 import { de6Mount } from './de6.js';
@@ -324,6 +324,7 @@ setInterval(() => {
 setInterval(() => {
   if (S && !idle && !document.hidden && document.hasFocus()) ev('hb', {});
 }, 30e3);
+watchFocusAndPaste(() => !!S, ev);
 // mỗi lần em trả lời một câu (giống 'log' của Toán 7)
 function log(o) {
   S.nlogs = (S.nlogs || 0) + 1;
@@ -372,7 +373,7 @@ async function boot() {
   } else if (!r.body.state) save();
   else backup(false);
   gameOf(S);
-  ev('open', { rev: REV });
+  ev('open', { ...deviceInfo(), rev: REV });
   home();
   pullGrants();
 }

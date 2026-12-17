@@ -6,7 +6,7 @@
 //  - độ chắc / gần thạo / thạo / điểm dừng: engine BKT của web Toán 9 (luyen6core.js);
 //  - lượt quay theo số câu làm nghiêm túc (≥ 4 giây), không theo đúng/sai (D-001).
 import { ICON, esc, strip, rich, fig } from '../../../toan9/web/src/diag.js';
-import { yInputHTML6, yReader6, yShown6, yMsg6 } from './diag6.js';
+import { yInputHTML6, yReader6, yShown6, yMsg6, blurActive6, focusInput6, wireEnter6 } from './diag6.js';
 import {
   DANG6,
   DANG,
@@ -293,6 +293,7 @@ function runItem(id, item) {
     };
   };
   const nextY = () => {
+    blurActive6();
     if (yi >= ys.length) return finishItem();
     const y = ys[yi];
     const box = $('ys');
@@ -359,14 +360,8 @@ function runItem(id, item) {
       $('ny').focus();
     };
     $('chk').onclick = go;
-    root.querySelectorAll('input').forEach(
-      (i) =>
-        (i.onkeydown = (e) => {
-          if (e.key === 'Enter') go();
-        }),
-    );
-    const fi = root.querySelector('input');
-    if (fi) fi.focus();
+    wireEnter6(root, go);
+    focusInput6(root);
   };
   nextY();
 }
@@ -423,14 +418,8 @@ export function runSteps6(root, item, card, { ev = () => {}, onDone = () => {} }
       };
     };
     act.querySelector('button').onclick = go;
-    box.querySelectorAll('input').forEach(
-      (z) =>
-        (z.onkeydown = (e) => {
-          if (e.key === 'Enter') go();
-        }),
-    );
-    const first = box.querySelector('input');
-    if (first && first.focus) first.focus();
+    wireEnter6(box, go);
+    focusInput6(box);
   };
   step(0);
 }

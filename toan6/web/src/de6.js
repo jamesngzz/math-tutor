@@ -7,7 +7,7 @@
 //  - ý tìm lỗi trình bày (lời giải có sẵn đáp số các ý trước) chỉ mở khi các ý trước trong câu đã có kết quả.
 // Khác lớp 9: các ý của một câu hiện cùng lời dẫn, ý đã làm hiện ở trên (đã khoá); kết quả theo mảnh kiến thức.
 import { ICON, esc, strip, rich, fig, choiceHTML, wireChoice } from '../../../toan9/web/src/diag.js';
-import { yInputHTML6, yReader6, yShown6, yMsg6 } from './diag6.js';
+import { yInputHTML6, yReader6, yShown6, yMsg6, blurActive6, focusInput6, wireEnter6 } from './diag6.js';
 import { MANH6 } from './bank6data.js';
 import {
   DE6,
@@ -100,6 +100,7 @@ const khungNgan = (D) => {
 // queue: danh sách id ý cần làm lần này (làm lại các ý chưa đúng ngay / làm tiếp ý để sau); không có thì mọi ý chưa
 // có kết quả, theo thứ tự đề.
 function deRun(ma, queue) {
+  blurActive6();
   const D = deById(ma);
   const DS = deS(ma);
   const R = DS.res;
@@ -176,8 +177,7 @@ function deRun(ma, queue) {
   const root = card.querySelector('.yc');
   const read = y.kind === 'tb' ? tbReader(root) : yReader6(card, root, y, c.fig);
   CUR = { de: ma, id: it.id, y, sol: deSolution(y) };
-  const fi = root.querySelector('input');
-  if (fi) fi.focus();
+  focusInput6(root);
   const t0 = Date.now(),
     h0 = hidNow();
   let tries = 0;
@@ -236,12 +236,7 @@ function deRun(ma, queue) {
     finish(g, a);
   };
   $('chk').onclick = go;
-  root.querySelectorAll('input').forEach(
-    (i) =>
-      (i.onkeydown = (e) => {
-        if (e.key === 'Enter') go();
-      }),
-  );
+  wireEnter6(root, go);
 }
 const solHTML = (y) => {
   if (y.kind === 'tb')
