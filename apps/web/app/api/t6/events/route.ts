@@ -13,7 +13,7 @@ export const POST = route(async (req: NextRequest) => {
   const s = await requireStudent(req, 't6');
   await rateLimit(`ev:${s.studentId}`, 30);
   const body = await readJson(req, EventBatch);
-  const { ok: events, rejected } = parseEvents(body.events);
+  const { ok: events, rejected } = parseEvents(body.events, 't6_');
   const now = Date.now();
   const appVersion = req.headers.get('x-app-version')?.slice(0, 60) ?? null;
   const rows = events.map((e) => {
@@ -23,7 +23,7 @@ export const POST = route(async (req: NextRequest) => {
       session_id: s.sessionId,
       cid,
       client_sid: sid ?? null,
-      kind: k,
+      kind: k.startsWith('t6_') ? k : `t6_${k}`,
       ts_client: clientTs(t, now),
       app_version: v ?? appVersion,
       payload: { t, ...rest },
@@ -42,5 +42,10 @@ export const POST = route(async (req: NextRequest) => {
       .update({ last_seen_at: new Date(now).toISOString(), app_version: appVersion })
       .eq('id', s.sessionId);
   }
-  return ok({ accepted, duplicates: rows.length - accepted, rejected });
+  return ok({
+    accepted,
+    duplicates: rows.length - accepted,
+    rejected,
+    acknowledged: events.map((e) => e.cid),
+  });
 });

@@ -35,8 +35,8 @@ export async function readEvents(
   return out;
 }
 
-/** Thời điểm sự kiện: t của máy em (trong payload) nếu có, không thì giờ máy chủ. */
+/** Thời điểm đã được backend kiểm tra; ts_client null thì dùng giờ máy chủ. */
 export const toRaw = (r: EventRow): RawEvent => {
-  const t = typeof r.payload?.t === 'number' ? r.payload.t : Date.parse(r.ts_client ?? r.ts_server);
+  const t = Date.parse(r.ts_client ?? r.ts_server);
   return { kind: r.kind, sid: r.client_sid, t, p: r.payload ?? {} };
 };

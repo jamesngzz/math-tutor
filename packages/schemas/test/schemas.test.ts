@@ -30,6 +30,20 @@ describe('parseEvents', () => {
     expect(r.ok).toHaveLength(1);
     expect(r.rejected).toBe(3);
   });
+  it('chặn sai tiền tố lớp và payload có kiểu sẽ làm hỏng view SQL', () => {
+    const r = parseEvents(
+      [
+        { ...log, k: 't8_log', cid: 'good', ok: true, ms: 1200 },
+        { k: 'vis', t: 1, cid: 'old-client' },
+        { ...log, k: 't6_log', cid: 'wrong-course' },
+        { ...log, k: 't8_log', cid: 'bad-ok', ok: 'true' },
+        { ...log, k: 't8_log', cid: 'bad-ms', ms: '1200' },
+      ],
+      't8_',
+    );
+    expect(r.ok.map((e) => e.cid)).toEqual(['good', 'old-client']);
+    expect(r.rejected).toBe(3);
+  });
 });
 
 describe('attemptFromLog', () => {

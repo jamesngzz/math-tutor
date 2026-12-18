@@ -28,7 +28,7 @@ function mergeIn(st,rev,logs){const before=snapKey(snapshot());const m=mergeStat
  Object.assign(S,{name:m.name,mast:m.mast,diag:m.diag,flags:m.flags,game:m.game,hw:m.hw,gdone:m.gdone,guide:m.guide,de:m.de,dang:m.dang,learn:m.learn,learnOld:m.learnOld});
  mergeLogs(logs);if(rev!=null)S.srev=rev;save();return snapKey(snapshot())!==before}
 async function flush(final){if(!SYNC.on()||SYNC.busy||!SYNC.auth)return;SYNC.busy=true;
- try{while(S.outbox&&S.outbox.length){const n=final?30:200;const batch=S.outbox.slice(0,n);await api('POST','/api/events',{events:batch},final);S.outbox.splice(0,batch.length);const d=DIRTY;save();DIRTY=d;if(final)break}
+ try{while(S.outbox&&S.outbox.length){const n=final?30:200;const batch=S.outbox.slice(0,n);const result=await api('POST','/api/events',{events:batch},final);const ack=Array.isArray(result&&result.acknowledged)?new Set(result.acknowledged):(result&&result.rejected===0?new Set(batch.map(x=>x.cid)):new Set());S.outbox=S.outbox.filter(x=>!ack.has(x.cid));const d=DIRTY;save();DIRTY=d;if(result&&result.rejected){SYNC.err='Có '+result.rejected+' sự kiện chưa được máy chủ nhận';break}if(final)break}
   if(!final&&SYNC.ready){for(let tries=0;tries<3;tries++){const snap=snapshot(),key=snapKey(snap);if(key===LASTSENT&&!DIRTY)break;DIRTY=false;
    try{const r=await api('PUT','/api/state',{state:snap,baseRev:S.srev||0});S.srev=r.rev;LASTSENT=key;save();DIRTY=false;break}
    catch(e){if(e.status===409&&e.body&&e.body.state){/* máy chủ có bản khác (tab khác, máy khác, lần gửi lúc ẩn tab): gộp rồi gửi lại, không ghi đè */

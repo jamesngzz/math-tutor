@@ -55,5 +55,10 @@ export const POST = route(async (req: NextRequest) => {
       .update({ last_seen_at: new Date(now).toISOString(), app_version: appVersion })
       .eq('id', s.sessionId);
   }
-  return ok({ accepted, duplicates: rows.length - accepted, rejected });
+  return ok({
+    accepted,
+    duplicates: rows.length - accepted,
+    rejected,
+    acknowledged: events.map((e) => e.cid),
+  });
 });

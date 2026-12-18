@@ -259,9 +259,15 @@ async function flush(keep) {
       body: JSON.stringify({ events: batch.map(({ _c, ...e }) => e) }),
     });
     if (r.ok) {
-      // chỉ xoá đúng các sự kiện vừa gửi (theo cid), không xoá sự kiện mới vào hàng chờ trong lúc gửi
-      const sent = new Set(batch.map((e) => e.cid));
-      Q = Q.filter((e) => !sent.has(e.cid));
+      const result = await r.json().catch(() => null);
+      // Backend mới ACK từng cid (kể cả bản trùng). Event bị parser từ chối phải ở lại hàng chờ,
+      // không được xoá cả batch như trước. Nhánh rejected=0 giữ tương thích lúc deploy cuốn chiếu.
+      const acknowledged = Array.isArray(result?.acknowledged)
+        ? new Set(result.acknowledged)
+        : result?.rejected === 0
+          ? new Set(batch.map((e) => e.cid))
+          : new Set();
+      Q = Q.filter((e) => !acknowledged.has(e.cid));
       qsave();
     }
   } catch {

@@ -22,14 +22,37 @@ export const EventBatch = z.object({
   events: z.array(z.unknown()).min(1).max(MAX_EVENTS_PER_BATCH),
 });
 
-/** Kiểm từng sự kiện riêng: sự kiện hỏng bị bỏ, sự kiện tốt vẫn được nhận. */
-export function parseEvents(raw: unknown[]): { ok: LegacyEvent[]; rejected: number } {
+/**
+ * Kiểm từng sự kiện riêng: sự kiện hỏng bị bỏ, sự kiện tốt vẫn được nhận.
+ * Các trường mà view SQL ép kiểu phải đúng kiểu để một payload lỗi không làm hỏng cả trang chị.
+ */
+export function parseEvents(
+  raw: unknown[],
+  expectedPrefix?: 't6_' | 't8_' | 't9_',
+): { ok: LegacyEvent[]; rejected: number } {
   const ok: LegacyEvent[] = [];
   let rejected = 0;
   for (const r of raw) {
     const p = LegacyEvent.safeParse(r);
-    if (p.success) ok.push(p.data);
-    else rejected++;
+    if (!p.success) {
+      rejected++;
+      continue;
+    }
+    const e = p.data;
+    const isLog = ['log', 't6_log', 't8_log', 't9_log'].includes(e.k);
+    const badTypedField =
+      (isLog && 'ok' in e && typeof e.ok !== 'boolean') ||
+      (isLog && 'ms' in e && (typeof e.ms !== 'number' || !Number.isFinite(e.ms) || e.ms < 0)) ||
+      (isLog && 'act' in e && (typeof e.act !== 'number' || !Number.isFinite(e.act) || e.act < 0)) ||
+      (['award', 't6_award'].includes(e.k) &&
+        'n' in e &&
+        (typeof e.n !== 'number' || !Number.isInteger(e.n) || e.n < 0));
+    const wrongCoursePrefix = expectedPrefix && /^t[689]_/.test(e.k) && !e.k.startsWith(expectedPrefix);
+    if (wrongCoursePrefix || badTypedField) {
+      rejected++;
+      continue;
+    }
+    ok.push(e);
   }
   return { ok, rejected };
 }
