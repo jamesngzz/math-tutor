@@ -1,5 +1,5 @@
 import type { NextRequest } from 'next/server';
-import { attemptFromLog, clientTs, EventBatch, parseEvents } from '@toan7/schemas';
+import { attemptFromLog, clientTs, EventBatch, parseEvents, droppedCids } from '@toan7/schemas';
 import { db } from '@/lib/db';
 import { ok, rateLimit, readJson, requireStudent, route } from '@/lib/http';
 
@@ -60,5 +60,6 @@ export const POST = route(async (req: NextRequest) => {
     duplicates: rows.length - accepted,
     rejected,
     acknowledged: events.map((e) => e.cid),
+    dropped: droppedCids(body.events, events),
   });
 });

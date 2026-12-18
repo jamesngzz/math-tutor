@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { attemptFromLog, clientTs, parseEvents, StudentCode } from '../src';
+import { attemptFromLog, clientTs, droppedCids, parseEvents, StudentCode } from '../src';
 
 const log = {
   k: 'log',
@@ -43,6 +43,13 @@ describe('parseEvents', () => {
     );
     expect(r.ok.map((e) => e.cid)).toEqual(['good', 'old-client']);
     expect(r.rejected).toBe(3);
+  });
+});
+
+describe('droppedCids', () => {
+  it('trả cid của sự kiện bị từ chối để trang em xoá khỏi hàng chờ, bỏ qua bản không có cid', () => {
+    const raw = [{ cid: 'a' }, { cid: 'bad' }, { k: 'x' }, null, { cid: 'b' }];
+    expect(droppedCids(raw, [{ cid: 'a' }, { cid: 'b' }])).toEqual(['bad']);
   });
 });
 

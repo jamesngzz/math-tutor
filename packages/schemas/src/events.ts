@@ -61,3 +61,17 @@ export function parseEvents(
 export function clientTs(t: number, now: number): string | null {
   return Math.abs(now - t) <= MAX_CLIENT_SKEW_MS ? new Date(t).toISOString() : null;
 }
+
+/**
+ * cid của các sự kiện bị từ chối vĩnh viễn (sai khuôn, sai kiểu, sai lớp). Máy chủ trả về để trang em xoá
+ * khỏi hàng chờ: gửi lại cũng bị từ chối y như vậy, giữ lại thì bị gửi lại mãi ở mỗi lần đồng bộ (18/12).
+ */
+export function droppedCids(raw: unknown[], ok: { cid: string }[]): string[] {
+  const okSet = new Set(ok.map((e) => e.cid));
+  const out: string[] = [];
+  for (const r of raw) {
+    const cid = r && typeof r === 'object' ? (r as { cid?: unknown }).cid : undefined;
+    if (typeof cid === 'string' && cid && !okSet.has(cid)) out.push(cid);
+  }
+  return out;
+}

@@ -259,6 +259,8 @@ async function flush(keep) {
         : result?.rejected === 0
           ? new Set(batch.map((e) => e.cid))
           : new Set();
+      // sự kiện bị từ chối vĩnh viễn (dropped) cũng xoá khỏi hàng chờ: gửi lại vẫn bị từ chối
+      for (const c of Array.isArray(result?.dropped) ? result.dropped : []) acknowledged.add(c);
       Q = Q.filter((e) => !acknowledged.has(e.cid));
       qsave();
     }
